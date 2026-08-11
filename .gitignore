@@ -1,0 +1,6 @@
+certs/
+.env
+*.pem
+__pycache__/
+*.bak
+*.log
