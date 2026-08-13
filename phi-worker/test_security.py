@@ -104,11 +104,12 @@ def test_secret_data_is_not_sent_to_phi_or_qwen():
     with patch("router.call_phi_for_category") as call_phi, patch("router.call_qwen_gateway") as call_qwen:
         result = analyze_job(SECRET_DATA, SecurityLevel.SECRET)
 
-    assert result == {
-        "route": "BLOCK",
-        "reason": "SECRET_DATA",
-        "security_level": "SECRET",
-    }
+    assert result["route"] == "BLOCK"
+    assert result["reason"] == "SECRET_DATA"
+    assert result["security_level"] == "SECRET"
+    assert result["source"] == "USER"
+    assert result["hop_count"] == 0
+    assert result["request_id"]
     call_phi.assert_not_called()
     call_qwen.assert_not_called()
 

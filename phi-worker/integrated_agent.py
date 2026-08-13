@@ -8,13 +8,13 @@ from job_agent_gui import mask_sensitive, phi_job_analysis
 from job_recommendation import ingest_job, ingest_user_submission, score_job
 from mail_readonly import ingest_mail, build_analysis_input
 from gmail_sync import analyze_mail_with_phi, classify_stage, import_gmail_results, recommend_next_action
-from review_pipeline import ReviewCase, Status, request_claude_review, request_codex_review, save_phi_learning_case
+from review_pipeline import ReviewCase, Status, load_review_case, request_claude_review, request_codex_review, save_phi_learning_case, save_review_case
 
 
 class IntegratedAgent(tk.Tk):
     def __init__(self):
         super().__init__(); self.title("AleFrontier · 노트북 에이전트"); self.geometry("1000x760")
-        self.case = None; self.latest_phi = None; self._build()
+        self.case = load_review_case("case-local-001"); self.latest_phi = None; self._build()
 
     def _build(self):
         tabs = ttk.Notebook(self); tabs.pack(fill="both", expand=True, padx=10, pady=10)
@@ -87,6 +87,7 @@ class IntegratedAgent(tk.Tk):
         if not self.latest_phi:
             return messagebox.showwarning("Phi 결과 없음", "먼저 외주 일감 또는 Gmail 문의를 분석하세요.")
         self.case = ReviewCase("case-local-001", {"source": self.latest_phi["source"]}, self.latest_phi["analysis"])
+        save_review_case(self.case)
         self._refresh_review()
 
     def advance(self, action):
@@ -111,6 +112,7 @@ class IntegratedAgent(tk.Tk):
                 self.case.sanitize_for_phi(); self.case.mark_phi_learning_ready(); path = save_phi_learning_case(self.case)
                 self.review_status.set(f"{self.case.status.value} · 저장: {path}")
             elif action == "complete": self.case.complete("user completed")
+            save_review_case(self.case)
             self._refresh_review()
         except Exception as exc: messagebox.showerror("순서 오류", str(exc))
 

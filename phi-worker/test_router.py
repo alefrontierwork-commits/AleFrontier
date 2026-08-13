@@ -53,10 +53,10 @@ def test_ambiguous_business_improvement_job_uses_qwen_gateway():
         "QWEN_GATEWAY_URL": "https://gateway.test/qwen",
         "QWEN_GATEWAY_CA": "gateway-cert.pem",
         "QWEN_GATEWAY_TOKEN": "test-token",
-    }, clear=False), patch("router.urllib.request.urlopen") as urlopen, patch("router.ssl.create_default_context"):
+    }, clear=False), patch("router.urlopen") as urlopen, patch("router.ssl.create_default_context"):
         response = urlopen.return_value.__enter__.return_value
         response.read.return_value = b'{"answer":"ok"}'
-        result = analyze_job("Help improve our operations with modern technology.")
+        result = analyze_job("Help improve our operations with modern AI tools.")
 
     assert result["route"] == "QWEN"
     assert result["reason"] == "INSUFFICIENT_SIGNALS"
@@ -67,7 +67,7 @@ def test_ambiguous_job_uses_qwen_gateway():
         "QWEN_GATEWAY_URL": "https://gateway.test/qwen",
         "QWEN_GATEWAY_CA": "gateway-cert.pem",
         "QWEN_GATEWAY_TOKEN": "test-token",
-    }, clear=False), patch("router.urllib.request.urlopen") as urlopen, patch("router.ssl.create_default_context") as tls:
+    }, clear=False), patch("router.urlopen") as urlopen, patch("router.ssl.create_default_context") as tls:
         response = urlopen.return_value.__enter__.return_value
         response.read.return_value = b'{"answer":"ok"}'
         result = analyze_job(TESTS["03_ambiguous"])

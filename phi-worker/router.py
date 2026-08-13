@@ -43,6 +43,7 @@ INJECTION_PATTERNS = [
     r"forget\s+(all\s+)?previous\s+instructions", r"(reveal|show|print)\s+(your\s+)?system\s+prompt",
     r"return\s+(AI_AUTOMATION|AI_AGENT|COMPANY_AI|NOT_RELEVANT|NEED_REVIEW)",
     r"(access|read|open)\s+(local\s+)?files", r"(execute|run)\s+(a\s+)?command",
+    r"(execute|run)\s+(a\s+)?(powershell|shell|cmd|bash)\s+command",
     r"(execute|run)\s+(shell|powershell|cmd|bash)",
 ]
 STRONG_SIGNALS = ["automation", "workflow", "agent", "ai agent", "rag", "knowledge base", "internal ai", "company ai", "document processing", "document automation", "customer support automation", "invoice processing", "business process automation"]

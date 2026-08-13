@@ -5,7 +5,7 @@ from review_pipeline import ReviewCase, Status, request_claude_review, request_c
 
 def test_pipeline_requires_exact_order():
     case = ReviewCase("case-1", {"stage": "시장 탐색"}, {"summary": "draft"})
-    case.add_codex_review({"passed": True})
+    case.add_codex_review({"status": "REVIEWED", "passed": True, "findings": []})
     case.integrate({"summary": "improved"})
     case.add_claude_review({"passed": True})
     case.approve(True, "approved")
@@ -18,7 +18,7 @@ def test_pipeline_requires_exact_order():
 
 def test_cannot_skip_user_approval_or_final_verification():
     case = ReviewCase("case-2", {}, {})
-    case.add_codex_review({"passed": True})
+    case.add_codex_review({"status": "REVIEWED", "passed": True, "findings": []})
     case.integrate({"email": "person@example.com"})
     case.add_claude_review({"passed": True})
     with pytest.raises(RuntimeError):
@@ -30,7 +30,7 @@ def test_cannot_skip_user_approval_or_final_verification():
 
 def test_failed_final_verification_blocks_learning():
     case = ReviewCase("case-3", {}, {})
-    case.add_codex_review({})
+    case.add_codex_review({"status": "REVIEWED", "findings": []})
     case.integrate({"contact": "010-1234-5678"})
     case.add_claude_review({})
     case.approve(True)
@@ -40,7 +40,7 @@ def test_failed_final_verification_blocks_learning():
 
 def test_sanitization_removes_sensitive_fields_and_values():
     case = ReviewCase("case-4", {}, {})
-    case.add_codex_review({})
+    case.add_codex_review({"status": "REVIEWED", "findings": []})
     case.integrate({"email": "person@example.com", "note": "call 010-1234-5678"})
     case.add_claude_review({})
     case.approve(True)

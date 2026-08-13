@@ -15,8 +15,8 @@ ROUTER_TOKEN = os.getenv("ROUTER_API_TOKEN")
 def mask_sensitive(text: str) -> str:
     text = re.sub(r"[\w.+-]+@[\w-]+\.[\w.-]+", "[EMAIL]", text)
     text = re.sub(r"(?<!\d)(?:\+?\d[\d ()-]{7,}\d)(?!\d)", "[PHONE]", text)
-    text = re.sub(r"(?:password|passwd|api[_ -]?key|secret|token)\s*[:=]\s*\S+", r"\1=[REDACTED]", text, flags=re.I)
-    text = re.sub(r"(?:담당자|이름|성명)\s*[:=]\s*[^,\n]+", r"\1=[PERSON]", text)
+    text = re.sub(r"(?:password|passwd|api[_ -]?key|secret|token)\s*[:=]\s*\S+", "[SECRET]", text, flags=re.I)
+    text = re.sub(r"(?:담당자|이름|성명)\s*[:=]\s*[^,\n]+", "[PERSON]", text)
     return text
 
 
