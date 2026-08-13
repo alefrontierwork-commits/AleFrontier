@@ -129,3 +129,17 @@ def test_final_claude_verification_requires_user_approval(monkeypatch):
     monkeypatch.delenv("CLAUDE_REVIEW_URL", raising=False)
     case = ReviewCase("final-check", {}, {})
     assert request_claude_verification(case)["status"] == "CLAUDE_VERIFICATION_BLOCKED"
+
+
+def test_phi_learning_case_is_not_duplicated(tmp_path):
+    case = ReviewCase("dedupe-case", {}, {})
+    case.add_codex_review({"status": "REVIEWED", "findings": []})
+    case.integrate({"summary": "final"})
+    case.add_claude_review({"status": "REVIEWED"})
+    case.approve(True)
+    case.verify_with_claude({"passed": True})
+    case.sanitize_for_phi(); case.mark_phi_learning_ready()
+    path = str(tmp_path / "learning.jsonl")
+    save_phi_learning_case(case, path)
+    save_phi_learning_case(case, path)
+    assert len((tmp_path / "learning.jsonl").read_text(encoding="utf-8").splitlines()) == 1

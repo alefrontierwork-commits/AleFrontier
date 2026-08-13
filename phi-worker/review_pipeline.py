@@ -127,8 +127,10 @@ def save_phi_learning_case(case: ReviewCase, path: str | None = None) -> str:
     target = Path(path or os.getenv("PHI_LEARNING_FILE", str(Path.home() / "AleFrontier" / "phi_learning.jsonl")))
     target.parent.mkdir(parents=True, exist_ok=True)
     record = {"schema_version": 1, "case_id": case.case_id, "status": case.status.value, "created_at": datetime.now(timezone.utc).isoformat(), "data": case.learning_data}
-    with target.open("a", encoding="utf-8") as stream:
-        stream.write(json.dumps(record, ensure_ascii=False) + "\n")
+    existing = load_phi_learning_cases(str(target))
+    if not any(item.get("case_id") == case.case_id for item in existing):
+        with target.open("a", encoding="utf-8") as stream:
+            stream.write(json.dumps(record, ensure_ascii=False) + "\n")
     return str(target)
 
 

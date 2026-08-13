@@ -75,6 +75,24 @@ def recommend_tasks():
     return recommendations
 
 
+VALID_WORK_STATUSES = {"DRAFT", "APPROVED", "ON_HOLD", "IN_PROGRESS", "COMPLETED"}
+
+
+def update_record_status(record_id, status, note=""):
+    """Update a local work item; external customer actions remain human-only."""
+    if status not in VALID_WORK_STATUSES:
+        raise ValueError(f"invalid work status: {status}")
+    records = _read(DATA_FILE)
+    for record in records:
+        if record.get("id") == record_id:
+            record["status"] = status
+            record["status_note"] = note
+            record["updated_at"] = datetime.now(timezone.utc).isoformat()
+            _write(DATA_FILE, records)
+            return record
+    raise KeyError(record_id)
+
+
 def save_record(role, task, text, result):
     records = _read(DATA_FILE)
     record = {"id": f"work-{len(records) + 1:05d}", "created_at": datetime.now(timezone.utc).isoformat(), "role": role, "task": task, "status": "DRAFT", "customer": None, "deadline": None, "expected_value": None, "last_contact_at": None, "input": text, "result": result}

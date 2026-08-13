@@ -1,4 +1,4 @@
-from gmail_sync import analyze_mail_with_phi, classify_stage, import_gmail_results, process_gmail_payload, recommend_next_action
+from gmail_sync import analyze_mail_with_phi, classify_stage, import_gmail_results, process_gmail_payload, process_new_gmail_payload, recommend_next_action
 
 
 def test_gmail_sync_keeps_body_only_and_attachment_metadata(tmp_path):
@@ -32,3 +32,10 @@ def test_process_gmail_payload_adds_classification_and_recommendation():
     result = process_gmail_payload({"emails": [{"id": "m2", "from_": "customer@example.com", "subject": "Inquiry", "body": "Need help."}]})
     assert "classification" in result[0]["analysis"]
     assert result[0]["recommendation"]["requires_human_approval"] is True
+
+
+def test_process_new_gmail_payload_deduplicates_without_mailbox_writes(tmp_path):
+    payload = {"emails": [{"id": "m3", "from_": "customer@example.com", "subject": "Inquiry", "body": "Need help."}]}
+    state = str(tmp_path / "seen.json")
+    assert len(process_new_gmail_payload(payload, state_file=state)) == 1
+    assert process_new_gmail_payload(payload, state_file=state) == []

@@ -83,3 +83,15 @@ def process_gmail_payload(payload: dict[str, Any], token: str | None = None) -> 
             "attachment_review_required": record["mail"]["requires_human_attachment_review"],
         })
     return processed
+
+
+def process_new_gmail_payload(payload: dict[str, Any], token: str | None = None, state_file: str | None = None) -> list[dict[str, Any]]:
+    """Process only unseen message IDs; never changes Gmail state."""
+    path = Path(state_file or (Path.home() / "AleFrontier" / "gmail_seen_ids.json"))
+    seen = set(json.loads(path.read_text(encoding="utf-8"))) if path.exists() else set()
+    fresh = [item for item in payload.get("emails", []) if (item.get("id") or item.get("message_id")) not in seen]
+    result = process_gmail_payload({"emails": fresh}, token)
+    seen.update(item["mail"]["message_id"] for item in result)
+    path.parent.mkdir(parents=True, exist_ok=True)
+    path.write_text(json.dumps(sorted(seen), ensure_ascii=False, indent=2), encoding="utf-8")
+    return result
