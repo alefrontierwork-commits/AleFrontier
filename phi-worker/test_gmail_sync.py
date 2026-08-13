@@ -1,0 +1,28 @@
+from gmail_sync import analyze_mail_with_phi, classify_stage, import_gmail_results, recommend_next_action
+
+
+def test_gmail_sync_keeps_body_only_and_attachment_metadata(tmp_path):
+    result = import_gmail_results({"emails": [{
+        "id": "m1", "from_": "customer@example.com", "subject": "Inquiry", "snippet": "Need an agent.",
+        "attachments": [{"name": "brief.pdf", "mime_type": "application/pdf", "size": 100, "content": "blocked"}],
+    }]}, str(tmp_path / "mail.json"))
+    assert result[0]["mail"]["subject"] == "Inquiry"
+    assert result[0]["mail"]["attachments"][0]["name"] == "brief.pdf"
+    assert "brief.pdf" not in result[0]["phi_input"]
+    assert "content" not in result[0]["mail"]["attachments"][0]
+
+
+def test_phi_analysis_stays_pending_without_token():
+    result = import_gmail_results({"emails": [{"id": "m1", "from_": "a@example.com", "subject": "Hi", "snippet": "Need help."}]})
+    analysis = analyze_mail_with_phi(result[0])
+    assert analysis["status"] == "PHI_PENDING"
+
+
+def test_stage_classification_uses_phi_or_safe_fallback():
+    assert classify_stage({"stage": "제안·계약"})["stage_source"] == "PHI"
+    assert classify_stage({}, "견적과 계약 범위를 확인하고 싶습니다.")["stage"] == "제안·계약"
+
+
+def test_next_action_requires_human_approval():
+    result = recommend_next_action({"classification": {"stage": "리드 확보"}})
+    assert result["requires_human_approval"] is True
