@@ -10,7 +10,7 @@ from gmail_poll import process_payload
 def main():
     try:
         result = process_payload(read_inbox())
-        write_event("gmail_api_poll", "completed")
+        write_event("gmail_api_poll", "completed", processed=result["processed"], registered=result["registered"])
         print(json.dumps(result, ensure_ascii=False))
     except Exception as exc:
         write_event("gmail_api_poll", "failed", error_code=type(exc).__name__)

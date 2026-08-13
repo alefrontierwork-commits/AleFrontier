@@ -27,7 +27,8 @@ def main():
     try:
         payload = json.loads(args.input.read_text(encoding="utf-8-sig"))
         result = process_payload(payload, args.output, args.state)
-        write_event("gmail_poll", "completed", path=os.getenv("ALEFRONTIER_AUDIT_FILE"))
+        write_event("gmail_poll", "completed", path=os.getenv("ALEFRONTIER_AUDIT_FILE"),
+                    processed=result["processed"], registered=result["registered"])
         print(json.dumps(result, ensure_ascii=False))
     except Exception as exc:
         write_event("gmail_poll", "failed", error_code=type(exc).__name__, path=os.getenv("ALEFRONTIER_AUDIT_FILE"))

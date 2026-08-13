@@ -3,6 +3,7 @@ certs/
 *.pem
 __pycache__/
 .test-tmp/
+.test-tmp*/
 *.bak
 *.log
 phi-worker/gmail-export.json

@@ -1,7 +1,7 @@
 import json
 
 import gmail_sync
-from gmail_sync import analyze_mail_with_phi, classify_stage, import_gmail_results, process_gmail_payload, process_new_gmail_payload, recommend_next_action
+from gmail_sync import STAGES, analyze_mail_with_phi, classify_stage, import_gmail_results, learning_context, process_gmail_payload, process_new_gmail_payload, recommend_next_action
 
 
 def test_gmail_sync_keeps_body_only_and_attachment_metadata(tmp_path):
@@ -35,6 +35,26 @@ def test_local_phi_analysis_parses_json_and_masks_email(monkeypatch):
 def test_stage_classification_uses_phi_or_safe_fallback():
     assert classify_stage({"stage": "제안·계약"})["stage_source"] == "PHI"
     assert classify_stage({}, "견적과 계약 범위를 확인하고 싶습니다.")["stage"] == "제안·계약"
+
+
+def test_invalid_phi_stage_falls_back_instead_of_claiming_success(monkeypatch):
+    record = import_gmail_results({"emails": [{"id": "m4", "from_": "a@example.com", "subject": "Hi", "snippet": "Need help."}]})[0]
+    class Response:
+        def read(self): return json.dumps({"response": json.dumps({"stage": "unknown", "summary": "ok"})}).encode()
+        def __enter__(self): return self
+        def __exit__(self, *_args): return False
+    monkeypatch.setattr(gmail_sync, "urlopen", lambda *_args, **_kwargs: Response())
+    assert analyze_mail_with_phi(record) == {"status": "PHI_FALLBACK", "reason": "INVALID_STAGE"}
+
+
+def test_specific_contract_signal_overrides_wrong_phi_stage():
+    result = classify_stage({"stage": STAGES[0]}, "Please send an estimate and contract proposal.")
+    assert result == {"stage": STAGES[3], "stage_valid": True, "stage_source": "RULE_OVERRIDE"}
+
+
+def test_learning_context_uses_only_sanitized_improvements(monkeypatch):
+    monkeypatch.setattr(gmail_sync, "load_phi_learning_cases", lambda: [{"data": {"improvements": ["Use contract stage", 3]}}, {"data": {"email": "hidden@example.com"}}])
+    assert learning_context() == "- Use contract stage"
 
 
 def test_next_action_requires_human_approval():
