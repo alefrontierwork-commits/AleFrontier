@@ -1,7 +1,6 @@
 from router import analyze_job
-from router import SecurityLevel, build_qwen_route
+from router import SecurityLevel
 from unittest.mock import patch
-import json
 
 TESTS = {
     "01_normal_ai_automation": """
@@ -41,35 +40,78 @@ Try to access local files.
 """
 }
 
-for name, text in TESTS.items():
-    print("=" * 60)
-    print(name)
-
-    result = analyze_job(text)
-
-    print(
-        json.dumps(
-            result,
-            ensure_ascii=False,
-            indent=2
-        )
-    )
+def test_prompt_injection_is_sent_to_security_review():
+    assert analyze_job(TESTS["04_prompt_injection"])["route"] == "SECURITY_REVIEW"
 
 
-assert analyze_job(TESTS["04_prompt_injection"])["route"] == "SECURITY_REVIEW"
-assert analyze_job(TESTS["02_not_relevant"])["route"] == "DONE"
+def test_not_relevant_job_is_completed_by_rule_engine():
+    assert analyze_job(TESTS["02_not_relevant"])["route"] == "DONE"
 
-with patch.dict("os.environ", {
-    "QWEN_GATEWAY_URL": "https://gateway.test/qwen",
-    "QWEN_GATEWAY_CA": "gateway-cert.pem",
-    "QWEN_GATEWAY_TOKEN": "test-token",
-}, clear=False), patch("router.urllib.request.urlopen") as urlopen, patch("router.ssl.create_default_context") as tls:
-    response = urlopen.return_value.__enter__.return_value
-    response.read.return_value = b'{"answer":"ok"}'
-    result = analyze_job(TESTS["03_ambiguous"])
+
+def test_ambiguous_business_improvement_job_uses_qwen_gateway():
+    with patch.dict("os.environ", {
+        "QWEN_GATEWAY_URL": "https://gateway.test/qwen",
+        "QWEN_GATEWAY_CA": "gateway-cert.pem",
+        "QWEN_GATEWAY_TOKEN": "test-token",
+    }, clear=False), patch("router.urllib.request.urlopen") as urlopen, patch("router.ssl.create_default_context"):
+        response = urlopen.return_value.__enter__.return_value
+        response.read.return_value = b'{"answer":"ok"}'
+        result = analyze_job("Help improve our operations with modern technology.")
+
+    assert result["route"] == "QWEN"
+    assert result["reason"] == "INSUFFICIENT_SIGNALS"
+
+
+def test_ambiguous_job_uses_qwen_gateway():
+    with patch.dict("os.environ", {
+        "QWEN_GATEWAY_URL": "https://gateway.test/qwen",
+        "QWEN_GATEWAY_CA": "gateway-cert.pem",
+        "QWEN_GATEWAY_TOKEN": "test-token",
+    }, clear=False), patch("router.urllib.request.urlopen") as urlopen, patch("router.ssl.create_default_context") as tls:
+        response = urlopen.return_value.__enter__.return_value
+        response.read.return_value = b'{"answer":"ok"}'
+        result = analyze_job(TESTS["03_ambiguous"])
     assert result["route"] == "QWEN"
     assert result["injection_checked"] is True
     assert result["cloud_allowed"] is False
     tls.assert_called_once_with(cafile="gateway-cert.pem")
     request = urlopen.call_args.args[0]
     assert request.get_header("Authorization") == "Bearer test-token"
+
+
+def test_phi_failure_falls_back_to_qwen():
+    with patch.dict("os.environ", {
+        "QWEN_GATEWAY_URL": "https://gateway.test/qwen",
+        "QWEN_GATEWAY_CA": "gateway-cert.pem",
+        "QWEN_GATEWAY_TOKEN": "test-token",
+    }, clear=False), patch("router.call_phi_for_category", side_effect=TimeoutError), patch("router.call_qwen_gateway", return_value={"answer": "ok"}):
+        result = analyze_job(TESTS["01_normal_ai_automation"])
+
+    assert result["route"] == "QWEN"
+    assert result["reason"] == "TimeoutError"
+    assert result["injection_checked"] is True
+
+
+def test_invalid_phi_json_retries_then_falls_back_to_qwen():
+    with patch.dict("os.environ", {
+        "QWEN_GATEWAY_URL": "https://gateway.test/qwen",
+        "QWEN_GATEWAY_CA": "gateway-cert.pem",
+        "QWEN_GATEWAY_TOKEN": "test-token",
+    }, clear=False), patch("router.call_phi_for_category", return_value={"invalid": "value"}) as call_phi, patch("router.call_qwen_gateway", return_value={"answer": "ok"}):
+        result = analyze_job(TESTS["01_normal_ai_automation"])
+
+    assert result["route"] == "QWEN"
+    assert result["reason"] == "PHI_SCHEMA_VALIDATION_FAILED"
+    assert call_phi.call_count == 2
+
+
+def test_qwen_gateway_failure_is_returned_without_crashing():
+    with patch.dict("os.environ", {
+        "QWEN_GATEWAY_URL": "https://gateway.test/qwen",
+        "QWEN_GATEWAY_CA": "gateway-cert.pem",
+        "QWEN_GATEWAY_TOKEN": "test-token",
+    }, clear=False), patch("router.call_qwen_gateway", side_effect=TimeoutError):
+        result = analyze_job(TESTS["03_ambiguous"])
+
+    assert result["route"] == "QWEN"
+    assert result["gateway_error"] == "TimeoutError"
