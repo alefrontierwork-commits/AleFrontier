@@ -3,7 +3,7 @@ import json
 import threading
 from http.server import BaseHTTPRequestHandler, ThreadingHTTPServer
 
-from review_pipeline import ReviewCase, Status, request_claude_review, request_claude_verification, request_codex_review, save_phi_learning_case
+from review_pipeline import ReviewCase, Status, request_claude_review, request_claude_verification, request_codex_review, sanitize, save_phi_learning_case
 
 
 def test_pipeline_requires_exact_order():
@@ -50,6 +50,10 @@ def test_sanitization_removes_sensitive_fields_and_values():
     case.verify_with_claude({"passed": True})
     case.sanitize_for_phi()
     assert case.learning_data == {"note": "call [PHONE]"}
+
+
+def test_sanitization_preserves_iso_utc_timestamp():
+    assert sanitize("2026-08-13T13:24:34.285702+00:00") == "2026-08-13T13:24:34.285702+00:00"
 
 
 def test_codex_review_requires_explicit_gateway(monkeypatch):

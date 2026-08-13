@@ -111,6 +111,8 @@ def sanitize(value):
     if isinstance(value, list):
         return [sanitize(item) for item in value]
     if isinstance(value, str):
+        if re.fullmatch(r"\d{4}-\d{2}-\d{2}T\d{2}:\d{2}:\d{2}(?:\.\d+)?(?:Z|[+-]\d{2}:\d{2})", value):
+            return value
         value = re.sub(r"\b\d{6}[- ]?\d{7}\b", "[NATIONAL_ID]", value)
         value = re.sub(r"\b\d{3}-\d{2}-\d{4}\b", "[TAX_ID]", value)
         value = re.sub(r"(?:api[_ -]?key|token|password|secret)\s*[:=]\s*\S+", "[SECRET]", value, flags=re.I)
