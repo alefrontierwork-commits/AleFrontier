@@ -4,3 +4,6 @@ certs/
 __pycache__/
 *.bak
 *.log
+phi-worker/gmail-export.json
+phi-worker/credentials.json
+phi-worker/gmail-token.json
