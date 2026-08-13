@@ -6,6 +6,7 @@ from tkinter import filedialog, messagebox, ttk
 
 from laptop_agent import DATA_FILE, _read, update_record_status
 from manual_review import apply_review, export_packet, start_case
+from pc_sync import dispatch_to_pc, sync_pc_results
 from review_pipeline import Status, load_review_case, save_phi_learning_case, save_review_case
 
 CASE_FILE = Path.home() / "AleFrontier" / "review_cases.json"
@@ -15,7 +16,7 @@ PACKET_DIR = Path.home() / "AleFrontier" / "review_packets"
 def task_values(record):
     recommendation = record.get("result", {}).get("recommendation", {})
     return (record.get("id", ""), record.get("task", ""), record.get("status", ""),
-            record.get("result", {}).get("analysis_status", ""), recommendation.get("next_action", ""))
+            record.get("pc_sync", {}).get("status", ""), record.get("result", {}).get("analysis_status", ""), recommendation.get("next_action", ""))
 
 
 class TaskBoard(tk.Tk):
@@ -23,8 +24,8 @@ class TaskBoard(tk.Tk):
         super().__init__()
         self.title("AleFrontier 업무 목록")
         self.geometry("1040x520")
-        self.table = ttk.Treeview(self, columns=("id", "stage", "status", "phi", "next"), show="headings")
-        for key, label, width in (("id", "업무 ID", 120), ("stage", "단계", 180), ("status", "상태", 120), ("phi", "Phi 분석", 130), ("next", "다음 행동", 330)):
+        self.table = ttk.Treeview(self, columns=("id", "stage", "status", "pc", "phi", "next"), show="headings")
+        for key, label, width in (("id", "업무 ID", 110), ("stage", "단계", 160), ("status", "상태", 105), ("pc", "PC 상태", 105), ("phi", "Phi 분석", 120), ("next", "다음 행동", 280)):
             self.table.heading(key, text=label); self.table.column(key, width=width, anchor="w")
         self.table.pack(fill="both", expand=True, padx=12, pady=12)
         buttons = ttk.Frame(self); buttons.pack(pady=(0, 12))
@@ -36,6 +37,9 @@ class TaskBoard(tk.Tk):
         ttk.Button(buttons, text="검수 결과 반영", command=self.apply_review_file).pack(side="left", padx=3)
         ttk.Button(buttons, text="사용자 승인", command=lambda: self.review_action("approve")).pack(side="left", padx=3)
         ttk.Button(buttons, text="Phi 학습 저장", command=lambda: self.review_action("learn")).pack(side="left", padx=3)
+        ttk.Separator(buttons, orient="vertical").pack(side="left", fill="y", padx=8)
+        ttk.Button(buttons, text="PC 전달", command=self.dispatch_pc).pack(side="left", padx=3)
+        ttk.Button(buttons, text="PC 결과 동기화", command=self.sync_pc).pack(side="left", padx=3)
         self.refresh()
 
     def refresh(self):
@@ -52,6 +56,22 @@ class TaskBoard(tk.Tk):
         record_id = self.selected_id()
         if record_id:
             update_record_status(record_id, status, "user updated in task board"); self.refresh()
+
+    def dispatch_pc(self):
+        record_id = self.selected_id()
+        if not record_id: return
+        try:
+            task = dispatch_to_pc(record_id)
+            messagebox.showinfo("PC 전달", f"PC 작업 큐에 전달했습니다.\n{task['task_id']}")
+            self.refresh()
+        except Exception as exc: messagebox.showerror("PC 전달 오류", str(exc))
+
+    def sync_pc(self):
+        try:
+            result = sync_pc_results()
+            messagebox.showinfo("PC 결과 동기화", f"업데이트: {result['updated']}건")
+            self.refresh()
+        except Exception as exc: messagebox.showerror("PC 동기화 오류", str(exc))
 
     def review_action(self, action):
         record_id = self.selected_id()
