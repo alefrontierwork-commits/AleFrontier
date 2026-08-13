@@ -1,6 +1,9 @@
 import pytest
+import json
+import threading
+from http.server import BaseHTTPRequestHandler, ThreadingHTTPServer
 
-from review_pipeline import ReviewCase, Status, request_claude_review, request_codex_review, save_phi_learning_case
+from review_pipeline import ReviewCase, Status, request_claude_review, request_claude_verification, request_codex_review, save_phi_learning_case
 
 
 def test_pipeline_requires_exact_order():
@@ -81,3 +84,48 @@ def test_phi_learning_case_is_saved_only_after_all_gates(tmp_path):
     path = save_phi_learning_case(case, str(tmp_path / "learning.jsonl"))
     assert "learning.jsonl" in path
     assert "case-8" in (tmp_path / "learning.jsonl").read_text(encoding="utf-8")
+
+
+def test_configured_review_gateways_round_trip(monkeypatch):
+    received = []
+
+    class Handler(BaseHTTPRequestHandler):
+        def do_POST(self):
+            size = int(self.headers.get("Content-Length", "0"))
+            received.append(json.loads(self.rfile.read(size)))
+            response = {"status": "REVIEWED", "findings": []}
+            data = json.dumps(response).encode()
+            self.send_response(200)
+            self.send_header("Content-Type", "application/json")
+            self.send_header("Content-Length", str(len(data)))
+            self.end_headers()
+            self.wfile.write(data)
+
+        def log_message(self, *_args):
+            pass
+
+    server = ThreadingHTTPServer(("127.0.0.1", 0), Handler)
+    thread = threading.Thread(target=server.serve_forever, daemon=True)
+    thread.start()
+    base = f"http://127.0.0.1:{server.server_port}"
+    monkeypatch.setenv("CODEX_REVIEW_URL", base + "/codex")
+    monkeypatch.setenv("CLAUDE_REVIEW_URL", base + "/claude")
+    try:
+        case = ReviewCase("gateway-case", {"email": "hidden@example.com"}, {"summary": "draft"})
+        codex = request_codex_review(case)
+        assert codex["status"] == "REVIEWED"
+        case.add_codex_review(codex)
+        case.integrate({"summary": "integrated", "phone": "010-1234-5678"})
+        claude = request_claude_review(case)
+        assert claude["status"] == "REVIEWED"
+        assert "email" not in received[0]["input"]
+        assert "phone" not in received[1]["integrated_result"]
+    finally:
+        server.shutdown()
+        thread.join(timeout=2)
+
+
+def test_final_claude_verification_requires_user_approval(monkeypatch):
+    monkeypatch.delenv("CLAUDE_REVIEW_URL", raising=False)
+    case = ReviewCase("final-check", {}, {})
+    assert request_claude_verification(case)["status"] == "CLAUDE_VERIFICATION_BLOCKED"

@@ -68,3 +68,18 @@ def import_gmail_results(payload: dict[str, Any], output_file: str | None = None
         path = Path(output_file); path.parent.mkdir(parents=True, exist_ok=True)
         path.write_text(json.dumps(records, ensure_ascii=False, indent=2), encoding="utf-8")
     return records
+
+
+def process_gmail_payload(payload: dict[str, Any], token: str | None = None) -> list[dict[str, Any]]:
+    """Run the complete read-only mail pipeline on connector search output."""
+    processed = []
+    for record in import_gmail_results(payload):
+        analysis = analyze_mail_with_phi(record, token)
+        analysis["classification"] = classify_stage(analysis, record["mail"]["body"])
+        processed.append({
+            "mail": record["mail"],
+            "analysis": analysis,
+            "recommendation": recommend_next_action(analysis),
+            "attachment_review_required": record["mail"]["requires_human_attachment_review"],
+        })
+    return processed

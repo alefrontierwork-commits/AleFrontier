@@ -1,4 +1,4 @@
-from gmail_sync import analyze_mail_with_phi, classify_stage, import_gmail_results, recommend_next_action
+from gmail_sync import analyze_mail_with_phi, classify_stage, import_gmail_results, process_gmail_payload, recommend_next_action
 
 
 def test_gmail_sync_keeps_body_only_and_attachment_metadata(tmp_path):
@@ -26,3 +26,9 @@ def test_stage_classification_uses_phi_or_safe_fallback():
 def test_next_action_requires_human_approval():
     result = recommend_next_action({"classification": {"stage": "리드 확보"}})
     assert result["requires_human_approval"] is True
+
+
+def test_process_gmail_payload_adds_classification_and_recommendation():
+    result = process_gmail_payload({"emails": [{"id": "m2", "from_": "customer@example.com", "subject": "Inquiry", "body": "Need help."}]})
+    assert "classification" in result[0]["analysis"]
+    assert result[0]["recommendation"]["requires_human_approval"] is True

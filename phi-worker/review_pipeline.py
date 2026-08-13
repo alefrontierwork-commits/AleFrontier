@@ -193,3 +193,26 @@ def request_claude_review(case: ReviewCase) -> dict:
         return result if isinstance(result, dict) else {"status": "CLAUDE_INVALID_RESPONSE"}
     except Exception as exc:
         return {"status": "CLAUDE_REVIEW_FAILED", "error": type(exc).__name__}
+
+
+def request_claude_verification(case: ReviewCase) -> dict:
+    """Run the final Claude integrity check only after user approval."""
+    if case.status != Status.USER_APPROVED:
+        return {"status": "CLAUDE_VERIFICATION_BLOCKED", "reason": "USER_APPROVAL_REQUIRED"}
+    url = os.getenv("CLAUDE_REVIEW_URL")
+    if not url:
+        return {"status": "CLAUDE_VERIFICATION_PENDING", "reason": "CLAUDE_REVIEW_URL_NOT_CONFIGURED"}
+    payload = json.dumps({
+        "case_id": case.case_id,
+        "mode": "FINAL_INTEGRITY_CHECK",
+        "integrated_result": sanitize(case.integrated_result or {}),
+        "claude_review": sanitize(case.claude_review or {}),
+        "user_approval": case.user_approval,
+    }).encode()
+    request = Request(url, data=payload, headers={"Content-Type": "application/json"}, method="POST")
+    try:
+        with urlopen(request, timeout=120) as response:
+            result = json.loads(response.read().decode())
+        return result if isinstance(result, dict) else {"status": "CLAUDE_INVALID_RESPONSE"}
+    except Exception as exc:
+        return {"status": "CLAUDE_VERIFICATION_FAILED", "error": type(exc).__name__}

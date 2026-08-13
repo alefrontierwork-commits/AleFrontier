@@ -8,7 +8,7 @@ from job_agent_gui import mask_sensitive, phi_job_analysis
 from job_recommendation import ingest_job, ingest_user_submission, score_job
 from mail_readonly import ingest_mail, build_analysis_input
 from gmail_sync import analyze_mail_with_phi, classify_stage, import_gmail_results, recommend_next_action
-from review_pipeline import ReviewCase, Status, load_review_case, request_claude_review, request_codex_review, save_phi_learning_case, save_review_case
+from review_pipeline import ReviewCase, Status, load_review_case, request_claude_review, request_claude_verification, request_codex_review, save_phi_learning_case, save_review_case
 
 
 class IntegratedAgent(tk.Tk):
@@ -107,7 +107,10 @@ class IntegratedAgent(tk.Tk):
                 self.case.add_claude_review(review)
             elif action == "approve": self.case.approve(True, "user approved")
             elif action == "defer": self.case.defer("user deferred")
-            elif action == "verify": self.case.verify_with_claude({"passed": True})
+            elif action == "verify":
+                verification = request_claude_verification(self.case)
+                if verification.get("status") != "REVIEWED": raise RuntimeError(json.dumps(verification, ensure_ascii=False))
+                self.case.verify_with_claude(verification)
             elif action == "learn":
                 self.case.sanitize_for_phi(); self.case.mark_phi_learning_ready(); path = save_phi_learning_case(self.case)
                 self.review_status.set(f"{self.case.status.value} · 저장: {path}")
