@@ -93,6 +93,34 @@ def update_record_status(record_id, status, note=""):
     raise KeyError(record_id)
 
 
+def import_gmail_recommendations(items):
+    """Register read-only Gmail recommendations as local approval tasks."""
+    records = _read(DATA_FILE)
+    known = {record.get("source_message_id") for record in records}
+    added = []
+    for item in items:
+        message_id = item["mail"]["message_id"]
+        if message_id in known:
+            continue
+        recommendation = item["recommendation"]
+        record = {
+            "id": f"work-{len(records) + 1:05d}",
+            "created_at": datetime.now(timezone.utc).isoformat(),
+            "role": "Operations",
+            "task": recommendation["stage"],
+            "status": "DRAFT",
+            "source": "GMAIL_READONLY",
+            "source_message_id": message_id,
+            "input": None,
+            "result": {"recommendation": recommendation, "analysis_status": item["analysis"].get("status")},
+        }
+        records.append(record)
+        added.append(record)
+    if added:
+        _write(DATA_FILE, records)
+    return added
+
+
 def save_record(role, task, text, result):
     records = _read(DATA_FILE)
     record = {"id": f"work-{len(records) + 1:05d}", "created_at": datetime.now(timezone.utc).isoformat(), "role": role, "task": task, "status": "DRAFT", "customer": None, "deadline": None, "expected_value": None, "last_contact_at": None, "input": text, "result": result}
