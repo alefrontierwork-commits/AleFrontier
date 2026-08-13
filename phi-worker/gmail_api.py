@@ -8,7 +8,9 @@ SCOPES = ["https://www.googleapis.com/auth/gmail.readonly"]
 
 def _paths():
     base = Path.home() / "AleFrontier"
-    return Path(os.getenv("GMAIL_OAUTH_CREDENTIALS", base / "credentials.json")), Path(os.getenv("GMAIL_OAUTH_TOKEN", base / "gmail-token.json"))
+    local = Path(__file__).with_name("credentials.json")
+    credentials = Path(os.getenv("GMAIL_OAUTH_CREDENTIALS", local if local.exists() else base / "credentials.json"))
+    return credentials, Path(os.getenv("GMAIL_OAUTH_TOKEN", base / "gmail-token.json"))
 
 
 def gmail_service():
