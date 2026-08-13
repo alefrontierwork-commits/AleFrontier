@@ -14,3 +14,11 @@ def test_poll_writes_only_recommendations_and_seen_state(tmp_path, monkeypatch):
     result = json.loads(output.read_text(encoding="utf-8"))
     assert len(result) == 1
     assert state.exists()
+
+
+def test_poll_accepts_power_shell_utf8_bom_export(tmp_path, monkeypatch):
+    source = tmp_path / "export.json"
+    source.write_bytes(b'\xef\xbb\xbf' + json.dumps({"emails": []}).encode())
+    monkeypatch.setenv("ALEFRONTIER_AUDIT_FILE", str(tmp_path / "audit.jsonl"))
+    monkeypatch.setattr("sys.argv", ["gmail_poll.py", str(source), "--output", str(tmp_path / "result.json"), "--state", str(tmp_path / "seen.json")])
+    gmail_poll.main()

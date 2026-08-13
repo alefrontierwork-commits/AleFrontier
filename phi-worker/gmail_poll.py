@@ -15,7 +15,7 @@ def main():
     parser.add_argument("--state", type=Path, default=Path.home() / "AleFrontier" / "gmail_seen_ids.json")
     args = parser.parse_args()
     try:
-        payload = json.loads(args.input.read_text(encoding="utf-8"))
+        payload = json.loads(args.input.read_text(encoding="utf-8-sig"))
         result = process_new_gmail_payload(payload, state_file=str(args.state))
         args.output.parent.mkdir(parents=True, exist_ok=True)
         args.output.write_text(json.dumps(result, ensure_ascii=False, indent=2), encoding="utf-8")
