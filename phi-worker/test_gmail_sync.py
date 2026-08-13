@@ -1,3 +1,6 @@
+import json
+
+import gmail_sync
 from gmail_sync import analyze_mail_with_phi, classify_stage, import_gmail_results, process_gmail_payload, process_new_gmail_payload, recommend_next_action
 
 
@@ -12,10 +15,21 @@ def test_gmail_sync_keeps_body_only_and_attachment_metadata(tmp_path):
     assert "content" not in result[0]["mail"]["attachments"][0]
 
 
-def test_phi_analysis_stays_pending_without_token():
+def test_local_phi_analysis_parses_json_and_masks_email(monkeypatch):
     result = import_gmail_results({"emails": [{"id": "m1", "from_": "a@example.com", "subject": "Hi", "snippet": "Need help."}]})
+    captured = {}
+    class Response:
+        def read(self): return json.dumps({"response": json.dumps({"stage": "접촉·상담", "summary": "ok"})}, ensure_ascii=False).encode()
+        def __enter__(self): return self
+        def __exit__(self, *_args): return False
+    def fake_open(request, timeout):
+        captured["body"] = request.data.decode()
+        return Response()
+    monkeypatch.setattr(gmail_sync, "urlopen", fake_open)
     analysis = analyze_mail_with_phi(result[0])
-    assert analysis["status"] == "PHI_PENDING"
+    assert analysis["status"] == "PHI_ANALYZED"
+    assert analysis["stage"] == "접촉·상담"
+    assert "a@example.com" not in captured["body"]
 
 
 def test_stage_classification_uses_phi_or_safe_fallback():

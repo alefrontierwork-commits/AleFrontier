@@ -11,6 +11,7 @@ def task_values(record):
         record.get("id", ""),
         record.get("task", ""),
         record.get("status", ""),
+        record.get("result", {}).get("analysis_status", ""),
         recommendation.get("next_action", ""),
     )
 
@@ -20,8 +21,8 @@ class TaskBoard(tk.Tk):
         super().__init__()
         self.title("AleFrontier 업무 목록")
         self.geometry("920x480")
-        self.table = ttk.Treeview(self, columns=("id", "stage", "status", "next"), show="headings")
-        for key, label, width in (("id", "업무 ID", 120), ("stage", "단계", 180), ("status", "상태", 120), ("next", "다음 행동", 460)):
+        self.table = ttk.Treeview(self, columns=("id", "stage", "status", "phi", "next"), show="headings")
+        for key, label, width in (("id", "업무 ID", 120), ("stage", "단계", 180), ("status", "상태", 120), ("phi", "Phi 분석", 130), ("next", "다음 행동", 330)):
             self.table.heading(key, text=label)
             self.table.column(key, width=width, anchor="w")
         self.table.pack(fill="both", expand=True, padx=12, pady=12)
