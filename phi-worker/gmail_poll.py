@@ -5,11 +5,13 @@ import os
 from pathlib import Path
 
 from audit_log import write_event
+from automation_control import ensure_automation_allowed
 from gmail_sync import process_new_gmail_payload
 from laptop_agent import import_gmail_recommendations
 
 
 def process_payload(payload, output=None, state=None):
+    ensure_automation_allowed("gmail_poll")
     result = process_new_gmail_payload(payload, state_file=str(state) if state else None)
     registered = import_gmail_recommendations(result)
     if output:
