@@ -1,46 +1,77 @@
-# Laptop-PC work synchronization
+# 노트북-PC 동기화 런북
 
-This MVP exchanges approved development work through one shared folder. It never sends mail bodies, attachments, customer details, credentials, or source `input` fields.
+이 기능은 승인된 업무만 안전하게 PC 큐로 전달하고, PC 처리 결과를 노트북에서 수집하기 위한 기본 동기화 절차입니다.  
+메일 본문/첨부/고객 개인식별 정보/자격증명은 큐와 결과 파일에 저장되지 않습니다.
 
-## Shared folder
+## 공유 큐 폴더(OneDrive 미사용)
 
-Create one folder synchronized on both machines, for example `Google Drive\AleFrontier-PC-Queue`. Set the same value on both machines before running a command:
+노트북과 PC가 동시에 읽고 쓸 수 있는 하나의 공용 폴더를 사용합니다. 예:
 
 ```powershell
-$env:ALEFRONTIER_PC_QUEUE = 'G:\My Drive\AleFrontier-PC-Queue'
+\\NAS01\AleFrontier\pc_queue
 ```
 
-For a persistent user setting, use Windows Environment Variables and restart the terminal afterward.
+### SMB(권장) 접속 방식
 
-## Workflow
+- UNC 직접 사용(권장): `\\NAS01\AleFrontier\pc_queue`
+- 영구 매핑:
 
-1. In the laptop task board, set an `Agent 설계·구축`, `테스트·데모`, or `운영·개선` work item to `APPROVED`.
-2. Dispatch it:
+```powershell
+net use P: \\NAS01\AleFrontier /persistent:yes /user:DOMAIN\svc_alefrontier
+```
+
+실행 전 양쪽 장치에서 동일 값으로 설정:
+
+```powershell
+$env:ALEFRONTIER_PC_QUEUE = '\\NAS01\AleFrontier\pc_queue'
+```
+
+동일 사용자 권한으로 접근되지 않으면 아래로 즉시 점검하세요.
+
+```powershell
+net use
+cmdkey /list
+Test-Path "\\NAS01\AleFrontier\pc_queue"
+Test-Path "\\NAS01\AleFrontier\pc_queue\\requests"
+```
+
+운영에서 고정하려면 Windows 환경변수 등록 또는 `control_center_profile.json`에 값을 저장한 뒤 앱을 재시작합니다.
+
+## 표준 워크플로
+
+1. 노트북에서 업무 단계(`Agent 설계·구축`, `테스트·데모`, `운영·개선`)를 `APPROVED`로 변경
+2. 업무를 PC 큐로 전송
 
 ```powershell
 C:\AleFrontier\phi-worker\run_pc_sync.cmd dispatch --work-id work-00001
 ```
 
-3. On the PC, claim the next task:
+3. PC에서 다음 작업을 수락
 
 ```powershell
 C:\AleFrontier\phi-worker\run_pc_sync.cmd claim --worker-id pc-main
 ```
 
-4. When PC work ends, report a short non-sensitive result:
+4. PC 작업 완료 후 결과 보고
 
 ```powershell
-C:\AleFrontier\phi-worker\run_pc_sync.cmd complete --task-id pc-work-00001 --summary "Tests passed" --next-action "Review release"
+C:\AleFrontier\phi-worker\run_pc_sync.cmd complete --task-id pc-work-00001 --summary "테스트 통과" --next-action "릴리스 검수"
 ```
 
-5. On the laptop, bring the result into the task record:
+실패 시에는 `complete` 대신 `fail` 사용:
+
+```powershell
+C:\AleFrontier\phi-worker\run_pc_sync.cmd fail --task-id pc-work-00001 --summary "요건 미충족" --next-action "요건 보완 필요"
+```
+
+5. 노트북에서 동기화 반영
 
 ```powershell
 C:\AleFrontier\phi-worker\run_pc_sync.cmd sync
 ```
 
-`fail` may be used instead of `complete`. It requires the same `--task-id` and summary.
+## 운영 경계
 
-## MVP boundary
-
-One PC worker is supported. The PC never automatically executes arbitrary instructions from a queue item; it only receives a sanitized task specification and reports a result. Add a server queue only when multiple PCs or concurrent workers are actually needed.
+- 현재는 1대 PC 워커 동작을 기준으로 합니다.
+- PC는 큐 항목의 임의 실행을 하지 않으며, 큐는 이미 안전 처리된 사양만 전달받아 결과만 기록합니다.
+- 다중 PC/동시 워커가 필요해질 경우 서버형 큐로 확장하세요.

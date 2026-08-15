@@ -40,6 +40,55 @@ def _paths(root=None):
     return paths["requests"], paths["results"]
 
 
+def queue_paths(root=None):
+    """Expose queue folder mapping for external callers."""
+    return _layout(root)
+
+
+def build_pc_request_payload(record: dict) -> dict:
+    """Validate a payload-like record and build the sanitized queue request body."""
+    if not isinstance(record, dict):
+        raise RuntimeError("record must be a dictionary")
+    if record.get("status") != "APPROVED":
+        raise RuntimeError("PC dispatch requires APPROVED work")
+    task_type = record.get("task") or record.get("stage")
+    if task_type not in ALLOWED_STAGES:
+        raise RuntimeError("This stage is not eligible for PC dispatch")
+    work_id = record.get("id") or record.get("work_id")
+    if not work_id:
+        raise RuntimeError("work id is required")
+    return sanitize({
+        "schema_version": 2,
+        "task_id": f"pc-{work_id}",
+        "work_id": work_id,
+        "idempotency_key": f"pc-{work_id}",
+        "stage": task_type,
+        "approval_status": "APPROVED",
+        "risk_level": record.get("risk_level", "REVIEW_REQUIRED"),
+        "request": record.get("result", record),
+        "created_at": _now(),
+        "sensitive_data_included": False,
+    })
+
+
+def dispatch_payload(payload: dict, root=None):
+    """Write a validated payload directly into the shared queue request folder."""
+    ensure_automation_allowed("pc_dispatch", root)
+    request = build_pc_request_payload(payload)
+    paths = _layout(root)
+    target = paths["requests"] / f"{request['task_id']}.json"
+    if target.exists():
+        try:
+            existing = _load(target)
+        except (OSError, json.JSONDecodeError) as exc:
+            raise RuntimeError(f"Existing PC request is unreadable: {target.name}") from exc
+        if existing.get("work_id") != request["work_id"]:
+            raise RuntimeError(f"Existing PC request does not match work item: {target.name}")
+        return existing
+    _atomic_json(target, request)
+    return request
+
+
 def _now():
     return datetime.now(timezone.utc).isoformat()
 
@@ -74,28 +123,14 @@ def dispatch_to_pc(record_id, data_file=DATA_FILE, root=None):
     record = next((item for item in records if item.get("id") == record_id), None)
     if not record:
         raise KeyError(record_id)
-    if record.get("status") != "APPROVED":
-        raise RuntimeError("PC dispatch requires APPROVED work")
-    if record.get("task") not in ALLOWED_STAGES:
-        raise RuntimeError("This stage is not eligible for PC dispatch")
-    task_id = f"pc-{record_id}"
-    paths = _layout(root)
-    target = paths["requests"] / f"{task_id}.json"
-    if target.exists():
-        try:
-            existing = _load(target)
-        except (OSError, json.JSONDecodeError) as exc:
-            raise RuntimeError(f"Existing PC request is unreadable: {target.name}") from exc
-        if existing.get("work_id") != record_id:
-            raise RuntimeError(f"Existing PC request does not match work item: {target.name}")
-        return existing
-    payload = sanitize({
-        "schema_version": 2, "task_id": task_id, "work_id": record_id,
-        "idempotency_key": task_id, "stage": record["task"], "approval_status": "APPROVED",
+    payload = dispatch_payload({
+        "id": record_id,
+        "status": record.get("status"),
+        "task": record.get("task"),
         "risk_level": record.get("result", {}).get("risk_level", "REVIEW_REQUIRED"),
-        "request": record.get("result", {}), "created_at": _now(), "sensitive_data_included": False,
-    })
-    _atomic_json(target, payload)
+        "result": record.get("result", {}),
+    }, root)
+    task_id = payload["task_id"]
     record["pc_sync"] = {"task_id": task_id, "status": "SENT", "updated_at": _now()}
     _write(Path(data_file), records)
     return payload
@@ -268,23 +303,25 @@ def retry_recovery(root=None, max_retries=3):
 
 def queue_health(root=None, stale_seconds=300):
     paths = _layout(root)
-    stale = 0
+    processing = stale = 0
     now = datetime.now(timezone.utc)
     for path in paths["processing"].glob("*.json"):
         try:
             item = _load(path)
+            is_in_progress = item.get("status") == "IN_PROGRESS"
+            processing += int(is_in_progress)
             heartbeat = _parse_time(item.get("heartbeat_at"))
-            stale += int(item.get("status") == "IN_PROGRESS" and (heartbeat is None or now - heartbeat > timedelta(seconds=stale_seconds)))
+            stale += int(is_in_progress and (heartbeat is None or now - heartbeat > timedelta(seconds=stale_seconds)))
         except (OSError, json.JSONDecodeError):
             stale += 1
-    report = {"at": _now(), "requests": len(list(paths["requests"].glob("*.json"))), "processing": len(list(paths["processing"].glob("*.json"))),
+    report = {"at": _now(), "requests": len(list(paths["requests"].glob("*.json"))), "processing": processing,
               "results": len(list(paths["results"].glob("*.json"))), "recovery": len(list(paths["recovery"].glob("*.json"))),
               "failed": len(list(paths["failed"].glob("*.json"))), "quarantine": len(list(paths["quarantine"].glob("*.json"))), "stale_claims": stale}
     try:
         _atomic_json(paths["health"] / "queue_health.json", report)
     except OSError as exc:
-        # Diagnosis must remain available even when a OneDrive permission or
-        # sync conflict prevents publishing the optional health snapshot.
+        # Keep diagnosis available even when queue permission conflicts
+        # or file-sync contention prevents publishing the health snapshot.
         report["health_snapshot_error"] = type(exc).__name__
     return report
 
