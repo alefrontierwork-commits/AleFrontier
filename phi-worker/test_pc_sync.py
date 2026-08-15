@@ -1,8 +1,10 @@
 import json
 
+import os
+
 import pytest
 
-from pc_sync import dispatch_to_pc, pc_claim_next, pc_submit_result, sync_pc_results
+from pc_sync import dispatch_to_pc, pc_claim_next, pc_submit_result, queue_root, sync_pc_results
 
 
 def test_approved_work_round_trips_to_pc_without_sensitive_input(tmp_path):
@@ -35,3 +37,13 @@ def test_claim_does_not_return_already_claimed_task(tmp_path):
     dispatch_to_pc("work-1", data, tmp_path / "queue")
     assert pc_claim_next("pc-one", tmp_path / "queue")
     assert pc_claim_next("pc-two", tmp_path / "queue") is None
+
+
+def test_queue_root_uses_process_environment(monkeypatch, tmp_path):
+    monkeypatch.setenv("ALEFRONTIER_PC_QUEUE", str(tmp_path / "shared"))
+    assert queue_root() == tmp_path / "shared"
+
+
+def test_invalid_task_id_is_rejected(tmp_path):
+    with pytest.raises(KeyError):
+        pc_submit_result("pc-missing", "COMPLETED", "done", root=tmp_path / "queue")

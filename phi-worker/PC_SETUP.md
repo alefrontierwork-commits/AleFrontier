@@ -4,15 +4,14 @@ Copy the `phi-worker` folder from the laptop to the PC as `C:\AleFrontier\phi-wo
 
 Install Python 3.11+ from [python.org](https://www.python.org/downloads/windows/) and select **Add Python to PATH**. No additional Python packages are needed.
 
-On the PC, open a new PowerShell and configure the shared Google Drive folder:
+On the PC, register the automatic local-Qwen worker once. It starts at logon and polls the local shared folder every five seconds:
 
 ```powershell
-$env:ALEFRONTIER_PC_QUEUE = 'I:\내 드라이브\AleFrontier-PC-Queue'
-[Environment]::SetEnvironmentVariable('ALEFRONTIER_PC_QUEUE', 'I:\내 드라이브\AleFrontier-PC-Queue', 'User')
+powershell -ExecutionPolicy Bypass -File C:\AleFrontier\phi-worker\register_pc_auto_worker.ps1
 ```
 
-Verify installation:
+For a one-time diagnostic run:
 
 ```powershell
-C:\AleFrontier\phi-worker\run_pc_sync.cmd claim --worker-id pc-main
+C:\AleFrontier\phi-worker\run_pc_auto_worker.cmd --once
 ```

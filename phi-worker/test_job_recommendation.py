@@ -31,3 +31,16 @@ def test_sensitive_data_is_masked_before_phi():
     assert "person@example.com" not in safe
     assert "010-1234-5678" not in safe
     assert "secret" not in safe
+
+
+@pytest.mark.parametrize("field", ["job_id", "title", "description"])
+def test_missing_required_job_field_is_rejected(field):
+    payload = {"job_id": "u1", "title": "LLM automation", "description": "Python API"}
+    payload[field] = ""
+    with pytest.raises(ValueError):
+        ingest_job(payload)
+
+
+def test_recommendation_has_required_json_fields():
+    result = score_job(ingest_job({"job_id": "u1", "title": "LLM automation", "description": "Python API", "budget": 2000, "deadline_days": 10, "skills": ["Python"]}))
+    assert {"job_id", "platform", "title", "score", "recommendation", "reasons", "risks", "next_action", "requires_human_approval"} <= result.keys()

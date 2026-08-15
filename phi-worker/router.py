@@ -16,6 +16,8 @@ from http.server import BaseHTTPRequestHandler, ThreadingHTTPServer
 from urllib.error import HTTPError, URLError
 from urllib.request import Request, urlopen
 
+from automation_control import get_state, NORMAL
+from pc_sync import queue_root
 from safe_audit import record
 
 
@@ -143,6 +145,9 @@ def analyze_job(text, security_level=SecurityLevel.PUBLIC, request_id=None, sour
         raise ValueError("text must be a non-empty string")
     level = SecurityLevel(security_level)
     meta = _meta(request_id, source, hop_count)
+    control = get_state(queue_root())
+    if control["state"] != NORMAL:
+        return {"route": "BLOCK", "reason": "AUTOMATION_PAUSED", "security_level": level.value, **meta}
     if source != "USER" or hop_count != 0:
         return {"route": "BLOCK", "reason": "INVALID_ANALYZE_ORIGIN", "security_level": level.value, **meta}
     if level == SecurityLevel.SECRET:

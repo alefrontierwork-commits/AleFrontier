@@ -1,11 +1,13 @@
 """File-based, approval-gated work exchange between the laptop and one PC."""
 
 import argparse
+import hashlib
 import json
 import os
 from datetime import datetime, timezone
 from pathlib import Path
 
+from automation_control import require_normal
 from laptop_agent import DATA_FILE, _read, _write
 from review_pipeline import sanitize
 
@@ -13,18 +15,64 @@ ALLOWED_STAGES = {"Agent 설계·구축", "테스트·데모", "운영·개선"}
 
 
 def queue_root(root=None):
-    return Path(root or os.getenv("ALEFRONTIER_PC_QUEUE", Path.home() / "AleFrontier" / "pc_queue"))
+    if root:
+        return Path(root)
+    configured = os.getenv("ALEFRONTIER_PC_QUEUE")
+    if not configured and os.name == "nt":
+        try:
+            import winreg
+            configured = winreg.QueryValueEx(winreg.OpenKey(winreg.HKEY_CURRENT_USER, "Environment"), "ALEFRONTIER_PC_QUEUE")[0]
+        except OSError:
+            pass
+    return Path(configured or Path.home() / "AleFrontier" / "pc_queue")
+
+
+def _queue_paths(root=None):
+    base = queue_root(root)
+    paths = {name: base / name for name in ("requests", "processing", "results", "failed", "dead_letter", "quarantine", "recovery", "control", "health")}
+    for path in paths.values():
+        path.mkdir(parents=True, exist_ok=True)
+    return paths
 
 
 def _paths(root=None):
-    base = queue_root(root)
-    requests, results = base / "requests", base / "results"
-    requests.mkdir(parents=True, exist_ok=True); results.mkdir(parents=True, exist_ok=True)
-    return requests, results
+    paths = _queue_paths(root)
+    return paths["requests"], paths["results"]
 
 
 def _now():
     return datetime.now(timezone.utc).isoformat()
+
+
+def _atomic_json(path, payload):
+    temporary = path.with_suffix(path.suffix + ".tmp")
+    temporary.write_text(json.dumps(payload, ensure_ascii=False, indent=2), encoding="utf-8")
+    os.replace(temporary, path)
+
+
+def _audit(root, event, **fields):
+    """Store operational metadata only; task prompts and summaries never enter audit logs."""
+    path = _queue_paths(root)["control"] / "audit.jsonl"
+    payload = {"at": _now(), "event": event, **{key: value for key, value in fields.items() if value is not None}}
+    with path.open("a", encoding="utf-8") as stream:
+        stream.write(json.dumps(payload, ensure_ascii=False, separators=(",", ":")) + "\n")
+
+
+def record_audit(event, root=None, **fields):
+    _audit(root, event, **fields)
+
+
+def _quarantine(path, root, reason):
+    paths = _queue_paths(root)
+    target = paths["quarantine"] / path.name
+    try:
+        payload = json.loads(path.read_text(encoding="utf-8"))
+    except (OSError, json.JSONDecodeError):
+        payload = {"schema_version": 1, "status": "QUARANTINED", "source_file": path.name}
+    payload.update({"status": "QUARANTINED", "quarantine_reason": reason, "quarantined_at": _now()})
+    _atomic_json(target, payload)
+    path.unlink(missing_ok=True)
+    _audit(root, "PC_JOB_QUARANTINED", file=path.name, reason=reason)
 
 
 def dispatch_to_pc(record_id, data_file=DATA_FILE, root=None):
@@ -38,8 +86,12 @@ def dispatch_to_pc(record_id, data_file=DATA_FILE, root=None):
     if record.get("task") not in ALLOWED_STAGES:
         raise RuntimeError("This stage is not eligible for PC dispatch")
     task_id = f"pc-{record_id}"
-    requests, _ = _paths(root)
+    paths = _queue_paths(root)
+    require_normal(paths["control"].parent)
+    requests = paths["requests"]
     target = requests / f"{task_id}.json"
+    if target.exists():
+        return json.loads(target.read_text(encoding="utf-8"))
     payload = sanitize({
         "schema_version": 1, "task_id": task_id, "work_id": record_id,
         "stage": record["task"], "approval_status": "APPROVED",
@@ -47,9 +99,8 @@ def dispatch_to_pc(record_id, data_file=DATA_FILE, root=None):
         "request": record.get("result", {}), "created_at": _now(),
         "sensitive_data_included": False,
     })
-    temporary = target.with_suffix(".tmp")
-    temporary.write_text(json.dumps(payload, ensure_ascii=False, indent=2), encoding="utf-8")
-    temporary.replace(target)
+    _atomic_json(target, payload)
+    _audit(root, "PC_JOB_DISPATCHED", task_id=task_id, work_id=record_id)
     record["pc_sync"] = {"task_id": task_id, "status": "SENT", "updated_at": _now()}
     _write(Path(data_file), records)
     return payload
@@ -57,19 +108,26 @@ def dispatch_to_pc(record_id, data_file=DATA_FILE, root=None):
 
 def pc_claim_next(worker_id, root=None):
     """Claim the oldest unclaimed task. One PC worker is supported in this MVP."""
-    requests, results = _paths(root)
+    paths = _queue_paths(root)
+    require_normal(paths["control"].parent)
+    requests, processing, results = paths["requests"], paths["processing"], paths["results"]
     for request_file in sorted(requests.glob("*.json")):
-        task = json.loads(request_file.read_text(encoding="utf-8"))
         result_file = results / request_file.name
         if result_file.exists():
             continue
-        result = {"schema_version": 1, "task_id": task["task_id"], "work_id": task["work_id"],
-                  "status": "IN_PROGRESS", "worker_id": worker_id, "updated_at": _now()}
         try:
-            with result_file.open("x", encoding="utf-8") as stream:
-                json.dump(result, stream, ensure_ascii=False, indent=2)
-        except FileExistsError:
+            request_file.replace(processing / request_file.name)
+        except FileNotFoundError:
             continue
+        claimed_file = processing / request_file.name
+        try:
+            task = json.loads(claimed_file.read_text(encoding="utf-8"))
+        except json.JSONDecodeError:
+            _quarantine(claimed_file, root, "INVALID_REQUEST_JSON")
+            continue
+        task.update({"status": "CLAIMED", "worker_id": worker_id, "claimed_at": _now(), "last_heartbeat_at": _now(), "attempt": task.get("attempt", 1)})
+        _atomic_json(claimed_file, task)
+        _audit(root, "PC_JOB_CLAIMED", task_id=task["task_id"], worker_id=worker_id, attempt=task["attempt"])
         return task
     return None
 
@@ -77,49 +135,156 @@ def pc_claim_next(worker_id, root=None):
 def pc_submit_result(task_id, status, summary, next_action="", root=None):
     if status not in {"COMPLETED", "FAILED"}:
         raise ValueError("PC result status must be COMPLETED or FAILED")
-    requests, results = _paths(root)
-    request_file = requests / f"{task_id}.json"
+    paths = _queue_paths(root)
+    processing, results, failed = paths["processing"], paths["results"], paths["failed"]
+    request_file = processing / f"{task_id}.json"
     if not request_file.exists():
         raise KeyError(task_id)
     task = json.loads(request_file.read_text(encoding="utf-8"))
-    target = results / f"{task_id}.json"
+    target = (results if status == "COMPLETED" else failed) / f"{task_id}.json"
     existing = json.loads(target.read_text(encoding="utf-8")) if target.exists() else {}
     result = sanitize({**existing, "schema_version": 1, "task_id": task_id, "work_id": task["work_id"],
-                       "status": status, "summary": summary, "next_action": next_action, "updated_at": _now()})
-    target.write_text(json.dumps(result, ensure_ascii=False, indent=2), encoding="utf-8")
+                       "status": status, "summary": summary, "next_action": next_action, "updated_at": _now(),
+                       "result_hash": hashlib.sha256((status + summary + next_action).encode("utf-8")).hexdigest()})
+    _atomic_json(target, result)
+    request_file.unlink()
+    _audit(root, "PC_JOB_COMPLETED" if status == "COMPLETED" else "PC_JOB_FAILED", task_id=task_id, work_id=task["work_id"])
     return result
+
+
+def update_pc_job(task_id, status, root=None):
+    paths = _queue_paths(root)
+    path = paths["processing"] / f"{task_id}.json"
+    if not path.exists():
+        raise KeyError(task_id)
+    task = json.loads(path.read_text(encoding="utf-8"))
+    task.update({"status": status, "last_heartbeat_at": _now(), "updated_at": _now()})
+    _atomic_json(path, task)
+    return task
+
+
+def heartbeat_pc_job(task_id, root=None):
+    paths = _queue_paths(root)
+    path = paths["processing"] / f"{task_id}.json"
+    if not path.exists():
+        return None
+    task = json.loads(path.read_text(encoding="utf-8"))
+    task.update({"last_heartbeat_at": _now(), "updated_at": _now()})
+    _atomic_json(path, task)
+    return task
+
+
+def record_worker_health(worker_id, status, root=None, current_task_id=None):
+    paths = _queue_paths(root)
+    payload = {"worker_id": worker_id, "status": status, "current_task_id": current_task_id, "last_heartbeat_at": _now()}
+    _atomic_json(paths["health"] / f"{worker_id}.json", payload)
+    return payload
+
+
+def scan_stale_jobs(root=None, stale_seconds=60):
+    paths = _queue_paths(root)
+    now = datetime.now(timezone.utc)
+    recovered = []
+    for path in paths["processing"].glob("*.json"):
+        try:
+            task = json.loads(path.read_text(encoding="utf-8"))
+            heartbeat = datetime.fromisoformat(task.get("last_heartbeat_at", "1970-01-01T00:00:00+00:00"))
+        except (ValueError, json.JSONDecodeError):
+            _quarantine(path, root, "INVALID_PROCESSING_JSON")
+            continue
+        if (now - heartbeat).total_seconds() <= stale_seconds:
+            continue
+        task.update({"status": "RECOVERY_REQUIRED", "stale_detected_at": _now()})
+        target = paths["recovery"] / path.name
+        _atomic_json(target, task)
+        path.unlink()
+        _audit(root, "PC_JOB_STALE_DETECTED", task_id=task.get("task_id"))
+        recovered.append(task["task_id"])
+    return recovered
+
+
+def recover_job(task_id, action, root=None, reason="MANUAL_RECOVERY"):
+    """Apply one explicit human recovery decision to a stale PC job."""
+    if action not in {"retry", "fail", "quarantine"}:
+        raise ValueError("invalid recovery action")
+    paths = _queue_paths(root)
+    source = paths["recovery"] / f"{task_id}.json"
+    if not source.exists():
+        raise KeyError(task_id)
+    task = json.loads(source.read_text(encoding="utf-8"))
+    if action == "quarantine":
+        _quarantine(source, root, reason)
+        return {"task_id": task_id, "status": "QUARANTINED"}
+    if action == "fail":
+        target = paths["failed"] / source.name
+        task.update({"status": "FAILED", "error_code": reason, "updated_at": _now()})
+        _atomic_json(target, task); source.unlink()
+        _audit(root, "PC_JOB_RECOVERY_FAILED", task_id=task_id, reason=reason)
+        return task
+    attempt, maximum = int(task.get("attempt", 1)) + 1, int(task.get("max_attempts", 3))
+    if attempt > maximum:
+        target = paths["dead_letter"] / source.name
+        task.update({"status": "RECOVERY_REQUIRED", "error_code": "PC_MAX_RETRY_EXCEEDED", "updated_at": _now()})
+        _atomic_json(target, task); source.unlink()
+        _audit(root, "PC_JOB_DEAD_LETTERED", task_id=task_id, attempt=attempt)
+        return task
+    task.update({"status": "QUEUED", "attempt": attempt, "retry_reason": reason, "retried_at": _now(), "last_heartbeat_at": None})
+    _atomic_json(paths["requests"] / source.name, task); source.unlink()
+    _audit(root, "PC_JOB_RETRIED", task_id=task_id, attempt=attempt, reason=reason)
+    return task
+
+
+def recover_partial_results(root=None):
+    paths = _queue_paths(root)
+    moved = []
+    for folder in (paths["results"], paths["failed"]):
+        for path in folder.glob("*.tmp"):
+            _quarantine(path, root, "PC_RESULT_PARTIAL_WRITE")
+            moved.append(path.name)
+    return moved
 
 
 def sync_pc_results(data_file=DATA_FILE, root=None):
     """Copy PC metadata/results to local work records; no raw inputs are read back."""
     records = _read(Path(data_file))
-    _, results = _paths(root)
+    paths = _queue_paths(root)
+    require_normal(paths["control"].parent)
+    recover_partial_results(root)
+    result_files = [*paths["results"].glob("*.json"), *paths["failed"].glob("*.json")]
     by_work_id = {record.get("id"): record for record in records}
     changed = 0
-    for result_file in results.glob("*.json"):
-        result = json.loads(result_file.read_text(encoding="utf-8"))
+    for result_file in result_files:
+        try:
+            result = json.loads(result_file.read_text(encoding="utf-8"))
+        except json.JSONDecodeError:
+            _quarantine(result_file, root, "INVALID_RESULT_JSON")
+            continue
         record = by_work_id.get(result.get("work_id"))
         if not record:
             continue
-        safe = sanitize({key: result.get(key) for key in ("task_id", "status", "worker_id", "summary", "next_action", "updated_at") if key in result})
-        if record.get("pc_sync") != safe:
+        safe = sanitize({key: result.get(key) for key in ("task_id", "status", "worker_id", "summary", "next_action", "updated_at", "result_hash") if key in result})
+        if record.get("pc_sync", {}).get("result_hash") != safe.get("result_hash"):
+            safe["applied_at"] = _now()
             record["pc_sync"] = safe; changed += 1
     if changed:
         _write(Path(data_file), records)
-    return {"updated": changed, "results_seen": len(list(results.glob("*.json")))}
+    return {"updated": changed, "results_seen": len(result_files)}
 
 
 def main():
     parser = argparse.ArgumentParser(description="Approved laptop-PC work synchronization")
-    parser.add_argument("action", choices=("dispatch", "claim", "complete", "fail", "sync"))
+    parser.add_argument("action", choices=("dispatch", "claim", "complete", "fail", "sync", "scan-recovery", "recover"))
     parser.add_argument("--work-id"); parser.add_argument("--task-id"); parser.add_argument("--worker-id", default="pc-1")
     parser.add_argument("--summary", default=""); parser.add_argument("--next-action", default="")
+    parser.add_argument("--decision", choices=("retry", "fail", "quarantine")); parser.add_argument("--reason", default="MANUAL_RECOVERY")
     parser.add_argument("--queue"); parser.add_argument("--data-file")
     args = parser.parse_args()
     if args.action == "dispatch": result = dispatch_to_pc(args.work_id, args.data_file or DATA_FILE, args.queue)
     elif args.action == "claim": result = pc_claim_next(args.worker_id, args.queue)
     elif args.action in {"complete", "fail"}: result = pc_submit_result(args.task_id, "COMPLETED" if args.action == "complete" else "FAILED", args.summary, args.next_action, args.queue)
-    else: result = sync_pc_results(args.data_file or DATA_FILE, args.queue)
+    elif args.action == "sync": result = sync_pc_results(args.data_file or DATA_FILE, args.queue)
+    elif args.action == "scan-recovery": result = {"stale": scan_stale_jobs(args.queue), "partial_results": recover_partial_results(args.queue)}
+    else: result = recover_job(args.task_id, args.decision, args.queue, args.reason)
     print(json.dumps(result, ensure_ascii=False, indent=2))
 
 

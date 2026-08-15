@@ -21,5 +21,16 @@ def create_backup(source: str | None = None, target: str | None = None) -> str:
     return str(out)
 
 
+def restore_backup(backup: str, target: str, key: str | None = None) -> None:
+    secret = key or os.getenv("ALEFRONTIER_BACKUP_KEY")
+    if not secret:
+        raise RuntimeError("ALEFRONTIER_BACKUP_KEY is required")
+    payload = json.loads(Fernet(secret.encode()).decrypt(Path(backup).read_bytes()))
+    root = Path(target)
+    root.mkdir(parents=True, exist_ok=True)
+    for name, contents in payload.items():
+        (root / name).write_text(contents, encoding="utf-8")
+
+
 def generate_key() -> str:
     return Fernet.generate_key().decode()

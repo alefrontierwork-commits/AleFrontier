@@ -5,7 +5,9 @@ from pathlib import Path
 from typing import Any
 from urllib.request import Request, urlopen
 
+from automation_control import require_normal
 from mail_readonly import ingest_mail, build_analysis_input
+from pc_sync import queue_root
 from review_pipeline import load_phi_learning_cases, sanitize
 
 OLLAMA_URL = os.getenv("OLLAMA_URL", "http://127.0.0.1:11434/api/generate")
@@ -121,6 +123,7 @@ def process_gmail_payload(payload: dict[str, Any], token: str | None = None) -> 
 
 def process_new_gmail_payload(payload: dict[str, Any], token: str | None = None, state_file: str | None = None) -> list[dict[str, Any]]:
     """Process only unseen message IDs; never changes Gmail state."""
+    require_normal(queue_root())
     path = Path(state_file or (Path.home() / "AleFrontier" / "gmail_seen_ids.json"))
     seen = set(json.loads(path.read_text(encoding="utf-8"))) if path.exists() else set()
     fresh = [item for item in payload.get("emails", []) if (item.get("id") or item.get("message_id")) not in seen]

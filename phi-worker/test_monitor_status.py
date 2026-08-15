@@ -13,4 +13,5 @@ def test_monitor_returns_counters_without_mail_content(tmp_path):
 
     assert status["work_status_counts"] == {"DRAFT": 1}
     assert status["last_event"]["processed"] == 2
+    assert status["pc_queue"]["automation_state"] in {"NORMAL", "PAUSED", "EMERGENCY_STOP", "RECOVERY_REQUIRED"}
     assert "private mail body" not in json.dumps(status)

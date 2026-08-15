@@ -21,19 +21,21 @@ For a persistent user setting, use Windows Environment Variables and restart the
 C:\AleFrontier\phi-worker\run_pc_sync.cmd dispatch --work-id work-00001
 ```
 
-3. On the PC, claim the next task:
+3. On the PC, start the automatic worker once. It claims approved work, asks the local Qwen model for a result, runs a second local-Qwen QA pass, and writes `COMPLETED` or `FAILED` automatically:
 
 ```powershell
-C:\AleFrontier\phi-worker\run_pc_sync.cmd claim --worker-id pc-main
+C:\AleFrontier\phi-worker\run_pc_auto_worker.cmd
 ```
 
-4. When PC work ends, report a short non-sensitive result:
+To keep it running after restart without opening PowerShell for each task, register the PC logon task once:
 
 ```powershell
-C:\AleFrontier\phi-worker\run_pc_sync.cmd complete --task-id pc-work-00001 --summary "Tests passed" --next-action "Review release"
+powershell -ExecutionPolicy Bypass -File C:\AleFrontier\phi-worker\register_pc_auto_worker.ps1
 ```
 
-5. On the laptop, bring the result into the task record:
+For a one-time diagnostic run, use `run_pc_auto_worker.cmd --once`. The worker never runs shell commands or accesses files requested by a queue item.
+
+4. The laptop brings the result into the task record:
 
 ```powershell
 C:\AleFrontier\phi-worker\run_pc_sync.cmd sync
@@ -43,4 +45,4 @@ C:\AleFrontier\phi-worker\run_pc_sync.cmd sync
 
 ## MVP boundary
 
-One PC worker is supported. The PC never automatically executes arbitrary instructions from a queue item; it only receives a sanitized task specification and reports a result. Add a server queue only when multiple PCs or concurrent workers are actually needed.
+One PC worker is supported. The PC never automatically executes arbitrary instructions from a queue item; it only sends the sanitized task specification to local Qwen and records the resulting QA outcome. Add a server queue only when multiple PCs or concurrent workers are actually needed.
