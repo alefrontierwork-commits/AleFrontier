@@ -10,6 +10,7 @@ import argparse
 import hashlib
 import json
 import os
+import re
 from datetime import datetime, timedelta, timezone
 from pathlib import Path
 
@@ -21,6 +22,14 @@ from review_pipeline import sanitize
 ALLOWED_STAGES = {"Agent 설계·구축", "테스트·데모", "운영·개선"}
 QUEUE_FOLDERS = ("requests", "results", "processing", "failed", "quarantine", "recovery", "control", "health")
 FINAL_STATUSES = {"COMPLETED", "FAILED"}
+
+
+def _normalize_stage(value: str) -> str:
+    if not isinstance(value, str):
+        return value
+    normalized = value.strip()
+    normalized = re.sub(r"\s*·\s*", "·", normalized)
+    return normalized
 
 
 def queue_root(root=None):
@@ -51,9 +60,10 @@ def build_pc_request_payload(record: dict) -> dict:
         raise RuntimeError("record must be a dictionary")
     if record.get("status") != "APPROVED":
         raise RuntimeError("PC dispatch requires APPROVED work")
-    task_type = record.get("task") or record.get("stage")
+    task_type = _normalize_stage(record.get("task") or record.get("stage"))
     if task_type not in ALLOWED_STAGES:
-        raise RuntimeError("This stage is not eligible for PC dispatch")
+        allowed = ", ".join(sorted(ALLOWED_STAGES))
+        raise RuntimeError(f"This stage is not eligible for PC dispatch (received='{task_type}', allowed='{allowed}')")
     work_id = record.get("id") or record.get("work_id")
     if not work_id:
         raise RuntimeError("work id is required")
@@ -87,6 +97,26 @@ def dispatch_payload(payload: dict, root=None):
         return existing
     _atomic_json(target, request)
     return request
+
+
+def list_dispatchable(data_file=DATA_FILE):
+    """Return approved work items that satisfy dispatch-stage policy."""
+    records = _read(Path(data_file))
+    result = []
+    for record in records:
+        if record.get("status") != "APPROVED":
+            continue
+        task_type = _normalize_stage(record.get("task") or record.get("stage"))
+        if task_type not in ALLOWED_STAGES:
+            continue
+        result.append({
+            "id": record.get("id"),
+            "task": task_type,
+            "status": record.get("status"),
+            "risk_level": record.get("risk_level", record.get("result", {}).get("risk_level")),
+            "summary": (record.get("result") or {}).get("objective") or (record.get("result") or {}).get("summary"),
+        })
+    return result
 
 
 def _now():
@@ -132,7 +162,12 @@ def dispatch_to_pc(record_id, data_file=DATA_FILE, root=None):
     }, root)
     task_id = payload["task_id"]
     record["pc_sync"] = {"task_id": task_id, "status": "SENT", "updated_at": _now()}
-    _write(Path(data_file), records)
+    try:
+        _write(Path(data_file), records)
+    except OSError as exc:
+        raise RuntimeError(
+            f"Cannot update work board data file: {exc} (possible lock/permission issue: {Path(data_file)})"
+        ) from exc
     return payload
 
 
@@ -352,23 +387,29 @@ def sync_pc_results(data_file=DATA_FILE, root=None):
             record["status_note"] = "PC worker failed; human review required"; record_changed = True
         changed += int(record_changed)
     if changed:
-        _write(Path(data_file), records)
+        try:
+            _write(Path(data_file), records)
+        except OSError as exc:
+            raise RuntimeError(
+                f"Cannot sync results to work board: {exc} (possible lock/permission issue: {Path(data_file)})"
+            ) from exc
     return {"updated": changed, "results_seen": len(list(results.glob("*.json"))), "ignored": ignored}
 
 
 def main():
     parser = argparse.ArgumentParser(description="Approved, recoverable laptop-PC work synchronization")
-    parser.add_argument("action", choices=("dispatch", "claim", "complete", "fail", "sync", "heartbeat", "recover", "retry", "health"))
+    parser.add_argument("action", choices=("dispatch", "claim", "complete", "fail", "sync", "heartbeat", "recover", "retry", "health", "scan-recovery", "eligible"))
     parser.add_argument("--work-id"); parser.add_argument("--task-id"); parser.add_argument("--worker-id", default="pc-1")
     parser.add_argument("--summary", default=""); parser.add_argument("--next-action", default=""); parser.add_argument("--stale-seconds", type=int, default=300); parser.add_argument("--max-retries", type=int, default=3)
     parser.add_argument("--queue"); parser.add_argument("--data-file")
     args = parser.parse_args()
     if args.action == "dispatch": result = dispatch_to_pc(args.work_id, args.data_file or DATA_FILE, args.queue)
+    elif args.action == "eligible": result = list_dispatchable(args.data_file or DATA_FILE)
     elif args.action == "claim": result = pc_claim_next(args.worker_id, args.queue)
     elif args.action in {"complete", "fail"}: result = pc_submit_result(args.task_id, "COMPLETED" if args.action == "complete" else "FAILED", args.summary, args.next_action, args.queue)
     elif args.action == "sync": result = sync_pc_results(args.data_file or DATA_FILE, args.queue)
     elif args.action == "heartbeat": result = pc_heartbeat(args.task_id, args.worker_id, args.queue)
-    elif args.action == "recover": result = recover_stale_claims(args.queue, args.stale_seconds, args.max_retries)
+    elif args.action in {"recover", "scan-recovery"}: result = recover_stale_claims(args.queue, args.stale_seconds, args.max_retries)
     elif args.action == "retry": result = retry_recovery(args.queue, args.max_retries)
     else: result = queue_health(args.queue, args.stale_seconds)
     print(json.dumps(result, ensure_ascii=False, indent=2))

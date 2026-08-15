@@ -52,16 +52,43 @@ C:\AleFrontier\phi-worker\run_pc_sync.cmd dispatch --work-id work-00001
 C:\AleFrontier\phi-worker\run_pc_sync.cmd claim --worker-id pc-main
 ```
 
+```powershell
+# claim 결과가 null이면 즉시 중단(아직 처리할 요청이 없음)
+$claimed = .\run_pc_sync.cmd claim --worker-id pc-main
+if (-not $claimed) {
+  Write-Host "현재 처리 대기 큐가 비어 있습니다."
+  return
+}
+$task = $claimed | ConvertFrom-Json
+if (-not $task.task_id) {
+  Write-Host "유효하지 않은 claim 응답입니다."
+  $claimed
+  return
+}
+.\run_pc_sync.cmd complete --task-id $task.task_id --summary "테스트 완료" --next-action "검수"
+```
+
+## 먼저 후보를 먼저 확인하고 보내기 (권장)
+
+```powershell
+Set-Location 'C:\AleFrontier\phi-worker'
+$env:ALEFRONTIER_AGENT_DATA = 'C:\Users\ahnse\AleFrontier\agent_records.json'
+$env:ALEFRONTIER_PC_QUEUE = 'C:\AleFrontier\pc_queue'
+
+# 현재 바로 PC로 보낼 수 있는 APPROVED 항목만 출력
+.\run_pc_sync.cmd eligible
+```
+
 4. PC 작업 완료 후 결과 보고
 
 ```powershell
-C:\AleFrontier\phi-worker\run_pc_sync.cmd complete --task-id pc-work-00001 --summary "테스트 통과" --next-action "릴리스 검수"
+.\run_pc_sync.cmd complete --task-id pc-work-00002 --summary "테스트 통과" --next-action "릴리스 검수"
 ```
 
 실패 시에는 `complete` 대신 `fail` 사용:
 
 ```powershell
-C:\AleFrontier\phi-worker\run_pc_sync.cmd fail --task-id pc-work-00001 --summary "요건 미충족" --next-action "요건 보완 필요"
+.\run_pc_sync.cmd fail --task-id pc-work-00002 --summary "요건 미충족" --next-action "요건 보완 필요"
 ```
 
 5. 노트북에서 동기화 반영
@@ -69,6 +96,14 @@ C:\AleFrontier\phi-worker\run_pc_sync.cmd fail --task-id pc-work-00001 --summary
 ```powershell
 C:\AleFrontier\phi-worker\run_pc_sync.cmd sync
 ```
+
+> PowerShell에서 `C:\Users\ahnse\` 같은 사용자 홈 경로에서 `python pc_sync.py ...`를 바로 실행하면 `pc_sync.py`를 찾지 못합니다.
+> `run_pc_sync.cmd`는 항상 스크립트 폴더로 이동해서 실행하므로, 가능하면 꼭 `run_pc_sync.cmd`를 사용하세요.
+
+> `<task-id>` 표기는 자리표시자입니다. 실제 명령에서는 `pc-work-xxxxx`처럼 실제 값으로 바꿔야 합니다.
+
+> Windows마다 스크립트 버전이 다를 수 있어 `pc_sync.py --help`의 액션 목록이 달라질 수 있습니다.
+> 예전 빌드에서는 `scan-recovery`만 보일 수 있습니다. 지금은 `recover`를 사용하지만, 호환성을 위해 `scan-recovery`도 지원합니다.
 
 ## 운영 경계
 
