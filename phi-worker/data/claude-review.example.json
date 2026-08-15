@@ -1,0 +1,8 @@
+{
+  "overall_opinion": "Replace this example with Claude's overall opinion of the technical specification.",
+  "scope_and_customer_clarity": "Replace this example with whether the scope, outcomes, and exclusions are clear.",
+  "safety_and_risk": "Replace this example with identified safety, privacy, or operational risks.",
+  "required_changes": "Replace this example with required changes before implementation.",
+  "test_scenarios": "Replace this example with missing synthetic or safety test scenarios.",
+  "decision": "REVISE"
+}

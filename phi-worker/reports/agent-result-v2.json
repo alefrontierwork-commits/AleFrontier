@@ -1,0 +1,14 @@
+{
+  "request_id": "4329eb06-98e5-4b56-94fc-6d16f1bd7b9e",
+  "created_at": "2026-08-13T05:41:18.288710+00:00",
+  "status": "APPROVAL_PENDING",
+  "approval_history": [],
+  "external_actions": [],
+  "database_changes": [],
+  "category": "general_inquiry",
+  "priority": "medium",
+  "summary": "Small business inquiry about AI agent capabilities for organizing requests and preparing follow-up drafts",
+  "draft_result": "An AI agent can efficiently organize incoming requests and generate follow-up drafts, improving workflow and response consistency. This capability is suitable for small businesses looking to automate routine tasks.",
+  "reasoning_basis": "The request involves assessing AI capabilities for task automation, which falls under general inquiry. The priority is medium as it requires an internal assessment without direct action.",
+  "requires_human_approval": true
+}

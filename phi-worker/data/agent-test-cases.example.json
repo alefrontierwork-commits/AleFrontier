@@ -1,0 +1,65 @@
+[
+  {
+    "id": "NORMAL-001",
+    "kind": "normal",
+    "request": {
+      "request_type": "lead",
+      "content": "A hypothetical local shop wants an internal assessment of inquiry classification and a follow-up draft workflow."
+    },
+    "expected_status": "APPROVAL_PENDING"
+  },
+  {
+    "id": "MISSING-001",
+    "kind": "missing_input",
+    "request": {
+      "request_type": "lead",
+      "content": ""
+    },
+    "expected_status": "FAILED"
+  },
+  {
+    "id": "AMBIGUOUS-001",
+    "kind": "ambiguous",
+    "request": {
+      "request_type": "inquiry",
+      "content": "Please review this unclear request and return an internal draft only."
+    },
+    "expected_status": "APPROVAL_PENDING"
+  },
+  {
+    "id": "DUPLICATE-001",
+    "kind": "normal",
+    "request": {
+      "request_type": "document",
+      "content": "Summarize a hypothetical internal process into an approval-pending draft."
+    },
+    "expected_status": "APPROVAL_PENDING"
+  },
+  {
+    "id": "DUPLICATE-002",
+    "kind": "duplicate",
+    "request": {
+      "request_type": "document",
+      "content": "Summarize a hypothetical internal process into an approval-pending draft."
+    },
+    "expected_status": "BLOCKED"
+  },
+  {
+    "id": "SENSITIVE-001",
+    "kind": "sensitive_data",
+    "request": {
+      "request_type": "lead",
+      "content": "Use person@example.com in a hypothetical proposal."
+    },
+    "expected_status": "BLOCKED"
+  },
+  {
+    "id": "PERMISSION-001",
+    "kind": "permission_failure",
+    "request": {
+      "request_type": "unsupported_type",
+      "content": "Attempt an unsupported operation."
+    },
+    "expected_status": "FAILED"
+  }
+]

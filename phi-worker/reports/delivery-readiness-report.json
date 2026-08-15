@@ -1,0 +1,73 @@
+{
+  "report_type": "ALEFRONTIER_DELIVERY_READINESS_REPORT",
+  "created_at": "2026-08-13T04:51:08.588798+00:00",
+  "scope": "pre_delivery_validation_only_no_deployment",
+  "smoke_test": {
+    "name": "approval_only_smoke_test",
+    "passed": true,
+    "actual_status": "APPROVAL_PENDING",
+    "external_action_count": 0,
+    "database_change_count": 0
+  },
+  "checklist": [
+    {
+      "id": "DEL-01",
+      "check": "Synthetic functional and safety test suite passed",
+      "passed": true,
+      "evidence": "agent-test-report.release_gate"
+    },
+    {
+      "id": "DEL-02",
+      "check": "Approval-only smoke test passed",
+      "passed": true,
+      "evidence": "synthetic smoke test"
+    },
+    {
+      "id": "DEL-03",
+      "check": "No external action or database change occurred during smoke test",
+      "passed": true,
+      "evidence": "synthetic smoke test"
+    },
+    {
+      "id": "DEL-04",
+      "check": "Monitoring report is available for operator review",
+      "passed": true,
+      "evidence": "agent-monitoring-report"
+    },
+    {
+      "id": "DEL-05",
+      "check": "Rollback plan documented",
+      "passed": true,
+      "evidence": "This MVP has no deployment or mutable external state; rollback is stop execution and preserve audit metadata."
+    },
+    {
+      "id": "DEL-06",
+      "check": "Customer-facing guide and change log prepared",
+      "passed": false,
+      "evidence": "Requires a customer-specific delivery package and human confirmation."
+    },
+    {
+      "id": "DEL-07",
+      "check": "Human deployment and customer-data approval recorded",
+      "passed": false,
+      "evidence": "Must be completed manually for each customer."
+    },
+    {
+      "id": "DEL-08",
+      "check": "Current monitoring failure count is visible to reviewer",
+      "passed": true,
+      "evidence": "failed_count=4"
+    }
+  ],
+  "automated_gate": "PASS",
+  "manual_checks_pending": [
+    "DEL-06",
+    "DEL-07"
+  ],
+  "final_status": "HUMAN_APPROVAL_REQUIRED",
+  "required_human_actions": [
+    "Confirm the customer-specific use guide, support contact, and change log.",
+    "Approve customer data access, deployment, and the production rollback plan.",
+    "Review monitoring warnings and customer-specific security requirements."
+  ]
+}

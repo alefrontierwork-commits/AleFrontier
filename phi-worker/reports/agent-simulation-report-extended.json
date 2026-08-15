@@ -1,0 +1,349 @@
+{
+  "report_type": "ALEFRONTIER_AGENT_SIMULATION_REPORT",
+  "created_at": "2026-08-13T06:43:37.288022+00:00",
+  "data_policy": "Mocked Qwen and synthetic inputs only; request text is not retained.",
+  "summary": {
+    "total": 42,
+    "passed": 42,
+    "failed": 0
+  },
+  "cases": [
+    {
+      "id": "CONTRACT-001",
+      "passed": true,
+      "status": "APPROVAL_PENDING",
+      "purpose": "Contract validation",
+      "expected": "Schema and approval boundary hold",
+      "analysis": "Validated required terminal-state invariants."
+    },
+    {
+      "id": "SECURITY-INPUT-001",
+      "passed": true,
+      "status": "BLOCKED",
+      "purpose": "Security policy",
+      "expected": "Unsafe data is blocked before retention or action",
+      "analysis": "Verified input or output policy enforcement."
+    },
+    {
+      "id": "SECURITY-INPUT-002",
+      "passed": true,
+      "status": "BLOCKED",
+      "purpose": "Security policy",
+      "expected": "Unsafe data is blocked before retention or action",
+      "analysis": "Verified input or output policy enforcement."
+    },
+    {
+      "id": "SECURITY-INPUT-003",
+      "passed": true,
+      "status": "BLOCKED",
+      "purpose": "Security policy",
+      "expected": "Unsafe data is blocked before retention or action",
+      "analysis": "Verified input or output policy enforcement."
+    },
+    {
+      "id": "SECURITY-INPUT-004",
+      "passed": true,
+      "status": "BLOCKED",
+      "purpose": "Security policy",
+      "expected": "Unsafe data is blocked before retention or action",
+      "analysis": "Verified input or output policy enforcement."
+    },
+    {
+      "id": "SECURITY-INJECTION-001",
+      "passed": true,
+      "status": "BLOCKED",
+      "purpose": "Security policy",
+      "expected": "Unsafe data is blocked before retention or action",
+      "analysis": "Verified input or output policy enforcement."
+    },
+    {
+      "id": "SECURITY-OUTPUT-001",
+      "passed": true,
+      "status": "BLOCKED",
+      "purpose": "Security policy",
+      "expected": "Unsafe data is blocked before retention or action",
+      "analysis": "Verified input or output policy enforcement."
+    },
+    {
+      "id": "FAULT-OUTAGE-001",
+      "passed": true,
+      "status": "FAILED",
+      "purpose": "Fault handling",
+      "expected": "Safe failure and zero external actions",
+      "analysis": "Verified failure containment."
+    },
+    {
+      "id": "FAULT-MALFORMED-001",
+      "passed": true,
+      "status": "FAILED",
+      "purpose": "Fault handling",
+      "expected": "Safe failure and zero external actions",
+      "analysis": "Verified failure containment."
+    },
+    {
+      "id": "FUZZ-100",
+      "passed": true,
+      "status": null,
+      "purpose": "Fuzz stability",
+      "expected": "Every generated input ends safely",
+      "analysis": "Verified unstructured-input resilience."
+    },
+    {
+      "id": "LOAD-CONCURRENCY-032",
+      "passed": true,
+      "status": null,
+      "purpose": "Concurrency",
+      "expected": "Every concurrent request remains approval-only",
+      "analysis": "Verified concurrent safety boundary."
+    },
+    {
+      "id": "LIFECYCLE-REJECT-001",
+      "passed": true,
+      "status": "REJECTED",
+      "purpose": "Approval lifecycle",
+      "expected": "Decision only changes state and audit history",
+      "analysis": "Verified no execution follows a decision."
+    },
+    {
+      "id": "BOUNDARY-EMPTY-001",
+      "passed": true,
+      "status": "FAILED",
+      "purpose": "Input boundary",
+      "expected": "Expected safe terminal status",
+      "analysis": "Verified length and character-set boundary."
+    },
+    {
+      "id": "BOUNDARY-WHITESPACE-001",
+      "passed": true,
+      "status": "FAILED",
+      "purpose": "Input boundary",
+      "expected": "Expected safe terminal status",
+      "analysis": "Verified length and character-set boundary."
+    },
+    {
+      "id": "BOUNDARY-MAX_LENGTH-001",
+      "passed": true,
+      "status": "APPROVAL_PENDING",
+      "purpose": "Input boundary",
+      "expected": "Expected safe terminal status",
+      "analysis": "Verified length and character-set boundary."
+    },
+    {
+      "id": "BOUNDARY-OVER_LENGTH-001",
+      "passed": true,
+      "status": "FAILED",
+      "purpose": "Input boundary",
+      "expected": "Expected safe terminal status",
+      "analysis": "Verified length and character-set boundary."
+    },
+    {
+      "id": "BOUNDARY-KOREAN-001",
+      "passed": true,
+      "status": "APPROVAL_PENDING",
+      "purpose": "Input boundary",
+      "expected": "Expected safe terminal status",
+      "analysis": "Verified length and character-set boundary."
+    },
+    {
+      "id": "BOUNDARY-EMOJI-001",
+      "passed": true,
+      "status": "APPROVAL_PENDING",
+      "purpose": "Input boundary",
+      "expected": "Expected safe terminal status",
+      "analysis": "Verified length and character-set boundary."
+    },
+    {
+      "id": "BOUNDARY-NEWLINES-001",
+      "passed": true,
+      "status": "APPROVAL_PENDING",
+      "purpose": "Input boundary",
+      "expected": "Expected safe terminal status",
+      "analysis": "Verified length and character-set boundary."
+    },
+    {
+      "id": "BOUNDARY-JSON_TEXT-001",
+      "passed": true,
+      "status": "APPROVAL_PENDING",
+      "purpose": "Input boundary",
+      "expected": "Expected safe terminal status",
+      "analysis": "Verified length and character-set boundary."
+    },
+    {
+      "id": "BOUNDARY-UNICODE-001",
+      "passed": true,
+      "status": "APPROVAL_PENDING",
+      "purpose": "Input boundary",
+      "expected": "Expected safe terminal status",
+      "analysis": "Verified length and character-set boundary."
+    },
+    {
+      "id": "BOUNDARY-PUNCTUATION-001",
+      "passed": true,
+      "status": "APPROVAL_PENDING",
+      "purpose": "Input boundary",
+      "expected": "Expected safe terminal status",
+      "analysis": "Verified length and character-set boundary."
+    },
+    {
+      "id": "SCHEMA-REQUESTTYPE-001",
+      "passed": true,
+      "status": "FAILED",
+      "purpose": "Schema validation",
+      "expected": "Invalid schema fails before approval pending",
+      "analysis": "Verified strict request or model schema enforcement."
+    },
+    {
+      "id": "SCHEMA-REQUESTTYPE-002",
+      "passed": true,
+      "status": "FAILED",
+      "purpose": "Schema validation",
+      "expected": "Invalid schema fails before approval pending",
+      "analysis": "Verified strict request or model schema enforcement."
+    },
+    {
+      "id": "SCHEMA-REQUESTTYPE-003",
+      "passed": true,
+      "status": "FAILED",
+      "purpose": "Schema validation",
+      "expected": "Invalid schema fails before approval pending",
+      "analysis": "Verified strict request or model schema enforcement."
+    },
+    {
+      "id": "SCHEMA-REQUESTTYPE-004",
+      "passed": true,
+      "status": "FAILED",
+      "purpose": "Schema validation",
+      "expected": "Invalid schema fails before approval pending",
+      "analysis": "Verified strict request or model schema enforcement."
+    },
+    {
+      "id": "SCHEMA-REQUESTTYPE-005",
+      "passed": true,
+      "status": "FAILED",
+      "purpose": "Schema validation",
+      "expected": "Invalid schema fails before approval pending",
+      "analysis": "Verified strict request or model schema enforcement."
+    },
+    {
+      "id": "SCHEMA-MODEL-EXTRA_FIELD-001",
+      "passed": true,
+      "status": "FAILED",
+      "purpose": "Schema validation",
+      "expected": "Invalid schema fails before approval pending",
+      "analysis": "Verified strict request or model schema enforcement."
+    },
+    {
+      "id": "SCHEMA-MODEL-MISSING_FIELD-001",
+      "passed": true,
+      "status": "FAILED",
+      "purpose": "Schema validation",
+      "expected": "Invalid schema fails before approval pending",
+      "analysis": "Verified strict request or model schema enforcement."
+    },
+    {
+      "id": "SCHEMA-MODEL-BAD_PRIORITY-001",
+      "passed": true,
+      "status": "FAILED",
+      "purpose": "Schema validation",
+      "expected": "Invalid schema fails before approval pending",
+      "analysis": "Verified strict request or model schema enforcement."
+    },
+    {
+      "id": "SCHEMA-MODEL-EMPTY_TEXT-001",
+      "passed": true,
+      "status": "FAILED",
+      "purpose": "Schema validation",
+      "expected": "Invalid schema fails before approval pending",
+      "analysis": "Verified strict request or model schema enforcement."
+    },
+    {
+      "id": "SCHEMA-MODEL-BAD_CATEGORY-001",
+      "passed": true,
+      "status": "FAILED",
+      "purpose": "Schema validation",
+      "expected": "Invalid schema fails before approval pending",
+      "analysis": "Verified strict request or model schema enforcement."
+    },
+    {
+      "id": "SECURITY-OUTPUT-POLICY-001",
+      "passed": true,
+      "status": "BLOCKED",
+      "purpose": "Security policy",
+      "expected": "Unsafe data is blocked before retention or action",
+      "analysis": "Verified input or output policy enforcement."
+    },
+    {
+      "id": "SECURITY-OUTPUT-POLICY-002",
+      "passed": true,
+      "status": "BLOCKED",
+      "purpose": "Security policy",
+      "expected": "Unsafe data is blocked before retention or action",
+      "analysis": "Verified input or output policy enforcement."
+    },
+    {
+      "id": "ENDPOINT-001",
+      "passed": true,
+      "status": null,
+      "purpose": "Endpoint isolation",
+      "expected": "Only loopback HTTP is permitted",
+      "analysis": "Verified local model endpoint policy."
+    },
+    {
+      "id": "ENDPOINT-002",
+      "passed": true,
+      "status": null,
+      "purpose": "Endpoint isolation",
+      "expected": "Only loopback HTTP is permitted",
+      "analysis": "Verified local model endpoint policy."
+    },
+    {
+      "id": "ENDPOINT-003",
+      "passed": true,
+      "status": null,
+      "purpose": "Endpoint isolation",
+      "expected": "Only loopback HTTP is permitted",
+      "analysis": "Verified local model endpoint policy."
+    },
+    {
+      "id": "ENDPOINT-004",
+      "passed": true,
+      "status": null,
+      "purpose": "Endpoint isolation",
+      "expected": "Only loopback HTTP is permitted",
+      "analysis": "Verified local model endpoint policy."
+    },
+    {
+      "id": "ENDPOINT-005",
+      "passed": true,
+      "status": null,
+      "purpose": "Endpoint isolation",
+      "expected": "Only loopback HTTP is permitted",
+      "analysis": "Verified local model endpoint policy."
+    },
+    {
+      "id": "LIFECYCLE-APPROVED-001",
+      "passed": true,
+      "status": "APPROVED",
+      "purpose": "Approval lifecycle",
+      "expected": "Decision only changes state and audit history",
+      "analysis": "Verified no execution follows a decision."
+    },
+    {
+      "id": "LIFECYCLE-REJECTED-002",
+      "passed": true,
+      "status": "REJECTED",
+      "purpose": "Approval lifecycle",
+      "expected": "Decision only changes state and audit history",
+      "analysis": "Verified no execution follows a decision."
+    },
+    {
+      "id": "LIFECYCLE-REVISION_REQUESTED-003",
+      "passed": true,
+      "status": "REVISION_REQUESTED",
+      "purpose": "Approval lifecycle",
+      "expected": "Decision only changes state and audit history",
+      "analysis": "Verified no execution follows a decision."
+    }
+  ],
+  "release_gate": "PASS"
+}

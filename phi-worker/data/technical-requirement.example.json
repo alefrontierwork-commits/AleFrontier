@@ -1,0 +1,8 @@
+{
+  "project_name": "Internal Lead Assessment Agent",
+  "business_problem": "The team needs a consistent internal assessment draft for incoming automation inquiries.",
+  "workflow_goal": "Classify an inquiry, create a summary and a follow-up draft, then hold it for human approval.",
+  "success_criteria": "A synthetic inquiry produces a categorized, approval-pending draft with no external actions.",
+  "allowed_tools": "Local Qwen analysis and local JSON result files only.",
+  "approval_actions": "Any external message, database update, account connection, cost-incurring call, or deployment requires a human approval."
+}

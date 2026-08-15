@@ -1,0 +1,10 @@
+[
+  {
+    "candidate_id": "v01",
+    "claude_opinion": "Keep the proposal focused on a single repeatable workflow and make the human approval boundary explicit.",
+    "codex_opinion": "Use a typed input schema and add a regression test for the changed decision rule.",
+    "required_changes": "Add an approval-pending state and document the rollback behavior.",
+    "test_notes": "Test normal input, missing required input, and a simulated integration timeout.",
+    "status": "REVISE"
+  }
+]

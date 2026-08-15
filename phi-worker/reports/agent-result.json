@@ -1,0 +1,13 @@
+{
+  "request_id": "c5156e4b-41d3-469a-950b-56bd3152deeb",
+  "created_at": "2026-08-13T04:33:46.153827+00:00",
+  "status": "APPROVAL_PENDING",
+  "external_actions": [],
+  "database_changes": [],
+  "category": "lead",
+  "priority": "low",
+  "summary": "A small business inquires about an AI agent's ability to organize incoming requests and prepare follow-up drafts.",
+  "draft_result": "The AI agent can organize incoming requests and prepare follow-up drafts based on predefined rules and templates. This functionality is available internally and can be configured to meet specific business needs.",
+  "reasoning_basis": "The request is for an internal assessment of AI capabilities, which aligns with the available tools and functions. No external data or action is required.",
+  "requires_human_approval": true
+}

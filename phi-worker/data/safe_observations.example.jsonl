@@ -1,0 +1,5 @@
+{"event_type":"lead_classification","component":"sales_agent","outcome":"ok","duration_ms":420,"occurred_on":"2026-08-13"}
+{"event_type":"lead_classification","component":"sales_agent","outcome":"needs_human_review","duration_ms":610,"occurred_on":"2026-08-13"}
+{"event_type":"knowledge_lookup","component":"knowledge_agent","outcome":"no_source_found","error_category":"missing_knowledge","duration_ms":840,"occurred_on":"2026-08-13"}
+{"event_type":"approval_gate","component":"sales_agent","outcome":"approved","duration_ms":120,"occurred_on":"2026-08-13"}
+{"event_type":"integration_call","component":"crm_connector","outcome":"retry_required","error_category":"timeout","duration_ms":3000,"occurred_on":"2026-08-13"}

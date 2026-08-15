@@ -115,7 +115,23 @@ def sanitize(value):
         value = re.sub(r"\b\d{3}-\d{2}-\d{4}\b", "[TAX_ID]", value)
         value = re.sub(r"(?:api[_ -]?key|token|password|secret)\s*[:=]\s*\S+", "[SECRET]", value, flags=re.I)
         value = re.sub(r"[\w.+-]+@[\w-]+\.[\w.-]+", "[EMAIL]", value)
+        # Keep ISO 8601 timestamps intact.  The phone pattern below otherwise
+        # mistakes the time component (for example, ``12:34:56``) for a phone
+        # number when it follows a date.
+        timestamp_pattern = re.compile(
+            r"\b\d{4}-\d{2}-\d{2}[Tt ]\d{2}:\d{2}:\d{2}"
+            r"(?:\.\d+)?(?:[Zz]|[+-]\d{2}:?\d{2})?\b"
+        )
+        timestamps = []
+
+        def preserve_timestamp(match):
+            timestamps.append(match.group(0))
+            return f"__TIMESTAMP_{len(timestamps) - 1}__"
+
+        value = timestamp_pattern.sub(preserve_timestamp, value)
         value = re.sub(r"(?<!\d)(?:\+?\d[\d ()-]{7,}\d)(?!\d)", "[PHONE]", value)
+        for index, timestamp in enumerate(timestamps):
+            value = value.replace(f"__TIMESTAMP_{index}__", timestamp)
         return value
     return value
 

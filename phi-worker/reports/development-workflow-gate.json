@@ -1,0 +1,44 @@
+{
+  "packet_type": "ALEFRONTIER_QWEN_FIRST_WORKFLOW_GATE",
+  "created_at": "2026-08-13T06:01:34.422844+00:00",
+  "stage": "development",
+  "status": "QWEN_WORK_PENDING",
+  "gates": [
+    {
+      "id": "qwen",
+      "owner": "Code, prompt, and test draft; self-test and revision.",
+      "instruction": "Code, prompt, and test draft; self-test and revision.",
+      "status": "PENDING",
+      "evidence": null
+    },
+    {
+      "id": "technical_review",
+      "owner": "Codex",
+      "instruction": "Codex: code, security, and regression-test review.",
+      "status": "PENDING",
+      "evidence": null
+    },
+    {
+      "id": "qwen_revision",
+      "owner": "Qwen",
+      "instruction": "Qwen: version-2 code plan or patch incorporating Codex feedback.",
+      "status": "PENDING",
+      "evidence": null
+    },
+    {
+      "id": "quality_review",
+      "owner": "Claude",
+      "instruction": "Claude: requirements-to-result consistency review of version 2.",
+      "status": "PENDING",
+      "evidence": null
+    },
+    {
+      "id": "human",
+      "owner": "Human",
+      "instruction": "Human: implementation approval.",
+      "status": "PENDING",
+      "evidence": null
+    }
+  ],
+  "rule": "No implementation, deployment, external action, or customer-data use is authorized by this packet."
+}
