@@ -16,4 +16,6 @@ $settings = New-ScheduledTaskSettingsSet -ExecutionTimeLimit ([TimeSpan]::Zero) 
     -RestartCount 3 -RestartInterval (New-TimeSpan -Minutes 1) `
     -MultipleInstances IgnoreNew -AllowStartIfOnBatteries -DontStopIfGoingOnBatteries
 Set-ScheduledTask -TaskName $taskName -Settings $settings | Out-Null
+schtasks.exe /run /tn $taskName
+if ($LASTEXITCODE -ne 0) { throw "Task Scheduler start failed: $LASTEXITCODE" }
 schtasks.exe /query /tn $taskName /fo LIST /v
