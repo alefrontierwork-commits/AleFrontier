@@ -35,6 +35,5 @@ foreach ($path in @($env:QWEN_GATEWAY_CA, $env:ROUTER_TLS_CERT, $env:ROUTER_TLS_
 }
 
 Add-Content -LiteralPath $stdoutLog -Value "$(Get-Date -Format o) router service starting"
-$process = Start-Process -FilePath $python -ArgumentList @('-u', $entryPoint) -Wait -PassThru -NoNewWindow `
-    -RedirectStandardOutput $stdoutLog -RedirectStandardError $stderrLog
-exit $process.ExitCode
+& $python -u $entryPoint 1>> $stdoutLog 2>> $stderrLog
+exit $LASTEXITCODE

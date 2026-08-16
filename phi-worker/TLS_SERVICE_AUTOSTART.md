@@ -7,6 +7,7 @@
 - **노트북:** `AleFrontier-Router-TLS` 작업이 `start_router_tls_service.ps1`을 실행한다.
 - **PC:** `AleFrontier-Qwen-Gateway-TLS` 작업이 `start_qwen_gateway_tls_service.ps1`을 실행한다.
 - 두 시작 스크립트는 사용자 환경 변수에서 토큰을 읽고, 인증서 파일이 있는지 확인한 뒤 프로젝트 `.venv`의 Python 3.12을 실행한다.
+- Python 프로세스는 예약 작업의 자식으로 유지된다. 따라서 비정상 종료 시 작업 스케줄러의 재시작 정책이 적용된다.
 - 표준 출력과 오류는 Git에 올리지 않는 `C:\AleFrontier\service-logs\`에 기록된다. 토큰 내용은 기록하지 않는다.
 
 ## 실행 순서
