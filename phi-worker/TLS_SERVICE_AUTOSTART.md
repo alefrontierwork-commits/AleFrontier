@@ -27,3 +27,21 @@ schtasks.exe /query /tn 'AleFrontier-Router-TLS' /fo LIST /v
 Get-Content C:\AleFrontier\service-logs\qwen-gateway.stderr.log -Tail 50
 Get-Content C:\AleFrontier\service-logs\router.stderr.log -Tail 50
 ```
+
+## 운영 명령
+
+각 명령은 **해당 서비스를 실행하는 장치에서 관리자 PowerShell**로 실행한다. `Status`는 읽기 전용이며 서비스를 중단하지 않는다.
+
+```powershell
+# 노트북 Router 상태
+.\manage_tls_service.ps1 -Role Router -Action Status
+
+# PC Qwen Gateway 상태
+.\manage_tls_service.ps1 -Role QwenGateway -Action Status
+
+# 문제가 있을 때만 해당 장치의 서비스 재시작
+.\manage_tls_service.ps1 -Role Router -Action Restart
+.\manage_tls_service.ps1 -Role QwenGateway -Action Restart
+```
+
+`Listening: True`와 `TaskState: Running`이면 정상이다. 재시작 후 20초 안에 포트가 열리지 않으면 스크립트가 실패하고, 같은 출력에 표시된 오류 로그 경로를 확인한다.
