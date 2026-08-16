@@ -15,6 +15,7 @@ phi-worker/build/
 phi-worker/dist/
 .pytest_cache/
 pytest-*/
+/.pytest-temp*/
 tmp*/
 phi-worker/.pytest_cache/
 phi-worker/.venv/
