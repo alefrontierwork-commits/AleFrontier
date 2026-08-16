@@ -53,6 +53,13 @@ if ($Action -eq 'Restart') {
         Stop-ScheduledTask -TaskName $configuration.TaskName
         Start-Sleep -Seconds 2
     }
+    $orphanListener = Get-NetTCPConnection -LocalPort $configuration.Port -State Listen -ErrorAction SilentlyContinue |
+        Select-Object -First 1
+    if ($orphanListener) {
+        Write-Warning "Stopping the existing process $($orphanListener.OwningProcess) on port $($configuration.Port) before restart."
+        Stop-Process -Id $orphanListener.OwningProcess -Force
+        Start-Sleep -Seconds 1
+    }
     Start-ScheduledTask -TaskName $configuration.TaskName
 
     $deadline = (Get-Date).AddSeconds(20)

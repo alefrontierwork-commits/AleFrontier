@@ -45,4 +45,4 @@ Get-Content C:\AleFrontier\service-logs\router.stderr.log -Tail 50
 .\manage_tls_service.ps1 -Role QwenGateway -Action Restart
 ```
 
-`Listening: True`와 `TaskState: Running`이면 정상이다. 재시작 후 20초 안에 포트가 열리지 않으면 스크립트가 실패하고, 같은 출력에 표시된 오류 로그 경로를 확인한다.
+`Listening: True`와 `TaskState: Running`이면 정상이다. 재시작 명령은 먼저 예약 작업을 중지하고, 같은 포트를 아직 점유한 이전 서비스 프로세스가 있으면 그 프로세스도 종료한 뒤 새 작업을 시작한다. 재시작 후 20초 안에 포트가 열리지 않으면 스크립트가 실패하고, 같은 출력에 표시된 오류 로그 경로를 확인한다.
