@@ -12,6 +12,8 @@
 - `SECRET` 데이터의 LLM 파이프라인 차단
 - Phi 판단 실패 또는 추가 검토 시 Qwen 라우팅 구조
 - Qwen Gateway 호출을 위한 TLS 및 Bearer Token 설정 구조
+- PC 로컬 Ollama `qwen3:8b` 실제 연결 및 GPU 실행 확인 (2026-08-15)
+- PC Worker Qwen 어댑터의 실제 JSON 응답 및 성능 샘플 기록: `phi-worker/PC_QWEN_VALIDATION.md`
 
 ## 다음 작업 순서
 
@@ -22,11 +24,11 @@
 - `SECRET` 입력이 실제로 Phi를 호출하지 않는지 확인
 - Ollama 인터넷 차단 상태 재확인
 
-### 2. PC Qwen 구축
+### 2. PC Qwen 구축 (로컬 모델 연결 완료)
 
-PC의 CPU, RAM, GPU, VRAM을 먼저 확인한 뒤 적절한 Qwen 7B/14B/30B급 모델을 선정한다.
+로컬 Ollama `qwen3:8b` 모델을 설치하고 PC Worker 기본값으로 설정했다. 실제 어댑터 호출과 GPU 실행은 확인했다. 더 큰 모델로 변경할 때만 PC의 CPU, RAM, GPU, VRAM을 재확인해 14B/30B급 모델을 재선정한다.
 
-- GPU 가속 확인
+- GPU 가속 확인 (완료: `ollama ps`에서 100% GPU)
 - Qwen 전용 System Prompt 작성
 - Phi보다 강한 추론 능력을 허용하되 권한은 제한
 - 외부 인터넷 접근을 기본 차단

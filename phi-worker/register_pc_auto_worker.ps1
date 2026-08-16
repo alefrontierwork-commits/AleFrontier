@@ -16,5 +16,13 @@ $worker = Join-Path $PSScriptRoot 'pc_auto_worker.py'
 $command = "`"$pythonw`" `"$worker`" --interval $Seconds"
 schtasks.exe /create /tn $name /tr $command /sc onlogon /ru $env:USERNAME /it /rl LIMITED /f
 if ($LASTEXITCODE -ne 0) { throw "Task Scheduler registration failed: $LASTEXITCODE" }
+$settings = New-ScheduledTaskSettingsSet `
+  -ExecutionTimeLimit ([TimeSpan]::Zero) `
+  -RestartCount 3 `
+  -RestartInterval (New-TimeSpan -Minutes 1) `
+  -MultipleInstances IgnoreNew `
+  -AllowStartIfOnBatteries `
+  -DontStopIfGoingOnBatteries
+Set-ScheduledTask -TaskName $name -Settings $settings | Out-Null
 schtasks.exe /run /tn $name
 schtasks.exe /query /tn $name /fo LIST

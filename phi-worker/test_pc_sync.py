@@ -78,3 +78,44 @@ def test_claim_does_not_return_already_claimed_task(tmp_path):
     dispatch_to_pc("work-1", data, tmp_path / "queue")
     assert pc_claim_next("pc-one", tmp_path / "queue")
     assert pc_claim_next("pc-two", tmp_path / "queue") is None
+
+
+def test_failed_result_syncs_without_changing_approved_board_status(tmp_path):
+    data = tmp_path / "records.json"
+    data.write_text(json.dumps([{"id": "work-1", "task": "운영·개선", "status": "APPROVED", "result": {}}]), encoding="utf-8")
+    queue = tmp_path / "queue"
+    dispatch_to_pc("work-1", data, queue)
+    pc_claim_next("pc-one", queue)
+    pc_submit_result("pc-work-1", "FAILED", "safe failure summary", "review failure", queue)
+
+    assert sync_pc_results(data, queue)["updated"] == 1
+    stored = json.loads(data.read_text(encoding="utf-8"))[0]
+    assert stored["status"] == "APPROVED"
+    assert stored["pc_sync"]["status"] == "FAILED"
+    assert stored["status_note"] == "PC worker failed; human review required"
+    assert (queue / "failed" / "pc-work-1.json").exists()
+
+
+def test_invalid_result_status_is_rejected_without_writing_a_result(tmp_path):
+    data = tmp_path / "records.json"
+    data.write_text(json.dumps([{"id": "work-1", "task": "테스트·데모", "status": "APPROVED", "result": {}}]), encoding="utf-8")
+    queue = tmp_path / "queue"
+    dispatch_to_pc("work-1", data, queue)
+    pc_claim_next("pc-one", queue)
+
+    with pytest.raises(ValueError, match="COMPLETED or FAILED"):
+        pc_submit_result("pc-work-1", "IN_PROGRESS", "not final", root=queue)
+    assert not (queue / "results" / "pc-work-1.json").exists()
+
+
+def test_missing_queue_folder_is_created_and_duplicate_sync_is_a_noop(tmp_path):
+    data = tmp_path / "records.json"
+    data.write_text(json.dumps([{"id": "work-1", "task": "Agent 설계·구축", "status": "APPROVED", "result": {}}]), encoding="utf-8")
+    queue = tmp_path / "previously-missing-queue"
+
+    dispatch_to_pc("work-1", data, queue)
+    assert (queue / "requests" / "pc-work-1.json").exists()
+    pc_claim_next("pc-one", queue)
+    pc_submit_result("pc-work-1", "COMPLETED", "done", root=queue)
+    assert sync_pc_results(data, queue)["updated"] == 1
+    assert sync_pc_results(data, queue)["updated"] == 0

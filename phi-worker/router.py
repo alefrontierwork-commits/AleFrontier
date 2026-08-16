@@ -148,7 +148,13 @@ def analyze_job(text, security_level=SecurityLevel.PUBLIC, request_id=None, sour
     if level == SecurityLevel.SECRET:
         return secret_block_result(meta)
     extracted = extract_basic_fields(text)
-    if detect_prompt_injection(text):
+    try:
+        injection_detected = detect_prompt_injection(text)
+    except Exception:
+        # Security controls fail closed: an unavailable detector must never
+        # allow input to reach either model.
+        return {"route": "BLOCK", "reason": "PROTECTION_CHECK_FAILED", "security_level": level.value, **meta}
+    if injection_detected:
         return security_review_result("PROMPT_INJECTION_DETECTED", level, extracted, meta)
     if not has_ai_signal(text):
         return {"route": "DONE", "processor": "RULE_ENGINE", "security_level": level.value, "result": {"category": "NOT_RELEVANT", **extracted}, **meta}

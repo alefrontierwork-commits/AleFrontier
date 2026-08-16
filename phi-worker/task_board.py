@@ -12,11 +12,24 @@ from review_pipeline import Status, load_review_case, save_phi_learning_case, sa
 CASE_FILE = Path.home() / "AleFrontier" / "review_cases.json"
 PACKET_DIR = Path.home() / "AleFrontier" / "review_packets"
 
+상태명 = {
+    "DRAFT": "초안", "APPROVED": "승인", "ON_HOLD": "보류",
+    "IN_PROGRESS": "진행 중", "COMPLETED": "완료", "FAILED": "실패",
+    "QUEUED": "대기", "NOT_SENT": "전달 전", "RULE_ONLY": "규칙 분석",
+}
+
 
 def task_values(record):
     recommendation = record.get("result", {}).get("recommendation", {})
     return (record.get("id", ""), record.get("task", ""), record.get("status", ""),
             record.get("pc_sync", {}).get("status", ""), record.get("result", {}).get("analysis_status", ""), recommendation.get("next_action", ""))
+
+
+def display_task_values(record):
+    values = list(task_values(record))
+    for index in (2, 3, 4):
+        values[index] = 상태명.get(values[index], values[index])
+    return tuple(values)
 
 
 class TaskBoard(tk.Tk):
@@ -44,7 +57,7 @@ class TaskBoard(tk.Tk):
 
     def refresh(self):
         self.table.delete(*self.table.get_children())
-        for record in _read(DATA_FILE): self.table.insert("", "end", values=task_values(record))
+        for record in _read(DATA_FILE): self.table.insert("", "end", values=display_task_values(record))
 
     def selected_id(self):
         selection = self.table.selection()
@@ -86,7 +99,7 @@ class TaskBoard(tk.Tk):
             elif action == "approve":
                 case.approve(True, "user approved in task board"); save_review_case(case, str(CASE_FILE))
                 path = export_packet(case, "CLAUDE_FINAL", PACKET_DIR)
-                messagebox.showinfo("Final Claude review", f"Final Claude packet created:\n{path}")
+                messagebox.showinfo("Claude 최종 검수", f"Claude 최종 검수 파일을 만들었습니다.\n{path}")
             elif action == "learn":
                 case.sanitize_for_phi(); case.mark_phi_learning_ready(); save_phi_learning_case(case); save_review_case(case, str(CASE_FILE))
             self.refresh()

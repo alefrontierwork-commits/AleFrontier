@@ -91,6 +91,15 @@ def ensure_automation_allowed(action: str, root=None) -> dict:
     return state
 
 
+def require_normal(root=None, action: str = "pc_sync"):
+    """Backward-compatible alias for older callers.
+
+    Some older versions used `require_normal(path)` as an admission check while newer
+    code uses `ensure_automation_allowed(action, root)`.
+    """
+    return ensure_automation_allowed(action, root)
+
+
 def main() -> None:
     parser = argparse.ArgumentParser(description="Inspect or operate the AleFrontier Kill Switch.")
     parser.add_argument("action", choices=("status", "set"))

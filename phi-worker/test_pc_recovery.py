@@ -75,6 +75,17 @@ def test_final_result_is_immutable_and_worker_lock_is_exclusive(tmp_path):
     release_worker_lock(lock)
 
 
+def test_health_excludes_completed_claims_from_active_processing(tmp_path):
+    data = _data(tmp_path)
+    dispatch_to_pc("work-1", data, tmp_path)
+    pc_claim_next("pc-a", tmp_path)
+    pc_submit_result("pc-work-1", "COMPLETED", "done", root=tmp_path)
+
+    health = queue_health(tmp_path)
+    assert health["processing"] == 0
+    assert health["stale_claims"] == 0
+
+
 def test_health_reports_stale_claims_without_mutating_them(tmp_path):
     data = _data(tmp_path)
     dispatch_to_pc("work-1", data, tmp_path)

@@ -7,12 +7,22 @@ import time
 import threading
 from urllib.request import Request, urlopen
 
+from automation_control import AutomationBlocked
 from pc_sync import acquire_worker_lock, pc_claim_next, pc_heartbeat, pc_submit_result, release_worker_lock
 from review_pipeline import sanitize
+from safe_audit import record
 
 
 OLLAMA_URL = os.getenv("PC_QWEN_URL", "http://127.0.0.1:11434/api/generate")
 QWEN_MODEL = os.getenv("PC_QWEN_MODEL", "qwen3:8b")
+
+
+def _record(event, **fields):
+    """Operational telemetry must never stop the local worker."""
+    try:
+        record("pc_auto_worker", event, **fields)
+    except OSError:
+        pass
 
 
 def _model_json(prompt):
@@ -56,11 +66,21 @@ def _heartbeat_loop(task_id, worker_id, root, interval, stopped, failures):
 
 
 def run_once(worker_id="pc-main", root=None, heartbeat_seconds=5):
-    lock = acquire_worker_lock(worker_id, root)
+    task = None
+    try:
+        lock = acquire_worker_lock(worker_id, root)
+    except (OSError, ValueError) as exc:
+        _record("worker_cycle_failed", worker_id=worker_id, error=type(exc).__name__)
+        return None
     if lock is None:
         return None
     try:
-        task = pc_claim_next(worker_id, root)
+        try:
+            task = pc_claim_next(worker_id, root)
+        except AutomationBlocked:
+            # PAUSED / emergency states are an intentional admission control,
+            # not a worker crash.  The service loop will retry after interval.
+            return None
         if task is None:
             return None
         pc_heartbeat(task["task_id"], worker_id, root)
@@ -74,9 +94,20 @@ def run_once(worker_id="pc-main", root=None, heartbeat_seconds=5):
         qa = qa_result(task, result)
         status = "COMPLETED" if qa["passed"] else "FAILED"
         summary = result.get("summary", "") if qa["passed"] else "QA failed: " + ", ".join(qa["issues"])
-        return pc_submit_result(task["task_id"], status, summary, "Sync the PC result on the laptop.", root)
-    except (OSError, KeyError, TypeError, ValueError, json.JSONDecodeError) as exc:
-        return pc_submit_result(task["task_id"], "FAILED", f"PC worker failed: {type(exc).__name__}", "Check the local Qwen worker and retry.", root)
+        saved = pc_submit_result(task["task_id"], status, summary, "Sync the PC result on the laptop.", root)
+        _record("worker_task_finished", worker_id=worker_id, status=status)
+        return saved
+    except (OSError, KeyError, RuntimeError, TypeError, ValueError, json.JSONDecodeError) as exc:
+        if task is None:
+            _record("worker_cycle_failed", worker_id=worker_id, error=type(exc).__name__)
+            return None
+        try:
+            saved = pc_submit_result(task["task_id"], "FAILED", f"PC worker failed: {type(exc).__name__}", "Check the local Qwen worker and retry.", root)
+        except (OSError, KeyError, RuntimeError, TypeError, ValueError, json.JSONDecodeError) as submit_exc:
+            _record("worker_result_save_failed", worker_id=worker_id, error=type(submit_exc).__name__)
+            return None
+        _record("worker_task_failed", worker_id=worker_id, error=type(exc).__name__)
+        return saved
     finally:
         if "stopped" in locals():
             stopped.set()
@@ -86,6 +117,7 @@ def run_once(worker_id="pc-main", root=None, heartbeat_seconds=5):
 
 
 def serve(worker_id="pc-main", root=None, interval=5, heartbeat_seconds=5):
+    _record("worker_started", worker_id=worker_id, interval_seconds=interval)
     while True:
         run_once(worker_id, root, heartbeat_seconds)
         time.sleep(interval)
