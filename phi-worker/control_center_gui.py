@@ -3,6 +3,7 @@
 from __future__ import annotations
 
 import json
+import sys
 import threading
 import tkinter as tk
 import uuid
@@ -73,7 +74,13 @@ from pc_sync import queue_paths
     "고객": ("고객 수첩", "소중한 고객과의 관계를 기록해요.", "♧"),
     "수금": ("수금 장부", "예정 금액과 입금 내역을 꼼꼼히 확인해요.", "₩"),
     "시스템": ("안전 설정", "자동화 상태와 자료 보관을 관리해요.", "⚙"),
+    "블로그": ("블로그 생성", "블로그 원고를 자동으로 만들어요.", "✎"),
 }
+
+
+def blog_generator_app_dir() -> Path:
+    base = Path(getattr(sys, "_MEIPASS", Path(__file__).resolve().parent))
+    return base / "blog_generator_app"
 
 
 def 금액표시(value) -> str:
@@ -314,7 +321,7 @@ class 관제실(tk.Tk):
         tk.Label(brand_text, text="AleFrontier", bg=사이드색, fg="white", font=("맑은 고딕", 16, "bold"), anchor="w").pack(fill="x")
         tk.Label(brand_text, text="나만의 작은 관제실  ✦", bg=사이드색, fg="#E1D9F4", font=("맑은 고딕", 8), anchor="w").pack(fill="x")
         tk.Label(sidebar, text="  둘러보기", bg=사이드색, fg="#D9D0EF", font=("맑은 고딕", 9, "bold"), anchor="w").pack(fill="x", padx=18, pady=(0, 8))
-        for name, icon in (("홈", "⌂"), ("분석함", "◇"), ("검수", "✓"), ("업무", "▤"), ("고객", "♧"), ("수금", "₩"), ("시스템", "⚙")):
+        for name, icon in (("홈", "⌂"), ("분석함", "◇"), ("검수", "✓"), ("업무", "▤"), ("고객", "♧"), ("수금", "₩"), ("블로그", "✎"), ("시스템", "⚙")):
             button = tk.Button(sidebar, text=f"  {icon}    {name}", command=lambda n=name: self.show_page(n), bg=사이드색, fg="#FFFFFF", activebackground=사이드선택색, activeforeground="#FFFFFF", bd=0, anchor="w", font=("맑은 고딕", 10, "bold"), padx=18, pady=10, cursor="hand2", relief="flat")
             button.pack(fill="x", padx=11, pady=3)
             button.bind("<Enter>", lambda _event, b=button, n=name: b.configure(bg=사이드호버색) if self.current_page != n else None)
@@ -447,7 +454,7 @@ class 관제실(tk.Tk):
             button.configure(bg=사이드선택색 if key == name else 사이드색)
         for child in self.content.winfo_children():
             child.destroy()
-        {"홈": self.home, "분석함": self.analysis_box, "검수": self.review, "업무": self.works, "고객": self.customers, "수금": self.payments, "시스템": self.system}[name]()
+        {"홈": self.home, "분석함": self.analysis_box, "검수": self.review, "업무": self.works, "고객": self.customers, "수금": self.payments, "블로그": self.blog_page, "시스템": self.system}[name]()
 
     def refresh(self):
         self.show_page(self.current_page)
@@ -937,6 +944,21 @@ class 관제실(tk.Tk):
                 self.status_text.set("수금 내역을 추가했습니다.")
             except Exception as exc:
                 self.error(exc)
+
+    def blog_page(self):
+        app_dir = blog_generator_app_dir()
+        if str(app_dir) not in sys.path:
+            sys.path.insert(0, str(app_dir))
+        try:
+            from blog_app import BlogApp
+        except Exception as exc:
+            panel = tk.Frame(self.content, bg=카드색, highlightthickness=1, highlightbackground=테두리색)
+            panel.pack(fill="both", expand=True)
+            tk.Label(panel, text="블로그 생성기를 불러오지 못했어요.", bg=카드색, fg=본문색, font=("맑은 고딕", 11, "bold")).pack(padx=24, pady=(24, 6), anchor="w")
+            tk.Label(panel, text=str(exc), bg=카드색, fg=보조색, font=("맑은 고딕", 9), wraplength=760, justify="left").pack(padx=24, pady=(0, 16), anchor="w")
+            return
+        self.blog_app = BlogApp(self.content)
+        self.blog_app.pack(fill="both", expand=True)
 
     def system(self):
         settings = self._resolved_settings()
