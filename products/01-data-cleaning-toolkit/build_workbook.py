@@ -1,0 +1,145 @@
+"""Build the Data Cleaning Toolkit workbook (Excel, imports cleanly into Google Sheets)."""
+from openpyxl import Workbook
+from openpyxl.styles import Font, PatternFill, Alignment
+from openpyxl.utils import get_column_letter
+
+FONT = "Arial"
+HEADER_FILL = PatternFill("solid", fgColor="305496")
+HEADER_FONT = Font(name=FONT, bold=True, color="FFFFFF")
+BODY_FONT = Font(name=FONT)
+FLAG_FONT = Font(name=FONT, color="C00000", bold=True)
+OK_FONT = Font(name=FONT, color="1B7A1B")
+
+wb = Workbook()
+
+# ---------------------------------------------------------------- Read Me
+ws = wb.active
+ws.title = "Read Me"
+ws.column_dimensions["A"].width = 90
+lines = [
+    ("Data Cleaning Toolkit", Font(name=FONT, bold=True, size=16)),
+    ("", BODY_FONT),
+    ("What this is", Font(name=FONT, bold=True, size=12)),
+    ("A self-serve workbook that flags and cleans messy order/customer data:", BODY_FONT),
+    ("duplicate IDs, missing contact fields, inconsistent date formats, and quantity", BODY_FONT),
+    ("values that don't match their order status.", BODY_FONT),
+    ("", BODY_FONT),
+    ("How to use (Google Sheets)", Font(name=FONT, bold=True, size=12)),
+    ("1. File > Import this workbook into a new or existing Google Sheet.", BODY_FONT),
+    ("2. Open the 'Input' tab. Row 2 onward is sample data - delete it and paste your own", BODY_FONT),
+    ("   starting at row 2, keeping the same column headers in row 1.", BODY_FONT),
+    ("3. Column K (QA Flag) updates automatically and tells you what's wrong per row.", BODY_FONT),
+    ("4. Extensions > Apps Script > paste in cleaning_script.gs (included separately) > Save.", BODY_FONT),
+    ("5. Reload the sheet. A new menu 'Data Cleaning Toolkit' appears at the top.", BODY_FONT),
+    ("6. Click Data Cleaning Toolkit > Run Cleaning. Results land in 'Cleaned'; a summary", BODY_FONT),
+    ("   of what was changed lands in 'Change Log'.", BODY_FONT),
+    ("", BODY_FONT),
+    ("Tabs", Font(name=FONT, bold=True, size=12)),
+    ("Input       - your raw data goes here (blue header = edit this)", BODY_FONT),
+    ("Cleaned     - output after running the script", BODY_FONT),
+    ("Change Log  - counts of what was fixed and why", BODY_FONT),
+]
+for i, (text, font) in enumerate(lines, start=1):
+    c = ws.cell(row=i, column=1, value=text)
+    c.font = font
+
+# ---------------------------------------------------------------- Input
+ws = wb.create_sheet("Input")
+headers = ["OrderID", "OrderDate", "CustomerName", "Email", "Phone",
+           "Product", "Quantity", "UnitPrice", "Currency", "Status", "QA Flag"]
+for col, h in enumerate(headers, start=1):
+    c = ws.cell(row=1, column=col, value=h)
+    c.font = HEADER_FONT
+    c.fill = HEADER_FILL
+    c.alignment = Alignment(horizontal="center")
+
+# Synthetic messy sample data - patterns modeled on UCI Online Retail
+# (returns/cancellations, missing CustomerID-equivalent fields), Olist
+# (multi-channel, mixed currency), and Superstore (clean baseline rows
+# mixed in so not everything is broken).
+rows = [
+    ("ORD-1001", "2026-01-05", "  john smith", "john.smith@example.com", "010-1234-5678", "Wireless Mouse", 2, 15.99, "USD", "Completed"),
+    ("ORD-1002", "01/06/2026", "Jane Doe ", "jane.doe@example.com", "+1 (555) 123-4567", "usb-c cable", 1, 9.5, "USD", "Completed"),
+    ("ORD-1003", "6-Jan-26", "Maria Garcia", "", "5551234567", "Bluetooth Speaker", -1, 45.0, "EUR", "Returned"),
+    ("ORD-1004", "2026-01-07", "Tom Lee", "tom.lee@example.com", "010-9876-5432", "Laptop Stand", 1, 32.0, "USD", "Completed"),
+    ("ORD-1004", "2026-01-07", "Tom Lee", "tom.lee@example.com", "010-9876-5432", "Laptop Stand", 1, 32.0, "USD", "Completed"),
+    ("ORD-1005", "2026.01.08", "SARA KIM", "sara.kim@example.com", "010-1111-2222", "  Phone Case", 3, 8.75, "KRW", "Completed"),
+    ("ORD-1006", "2026-01-09", "", "n.patel@example.com", "010-3333-4444", "HDMI Cable", 2, 6.25, "USD", "Completed"),
+    ("ORD-1007", "09/01/2026", "Chris Park", "chris.park@example.com", "010-5555-6666", "Webcam", -2, 55.0, "USD", "Completed"),
+    ("ORD-1008", "2026-01-10", "Anna Novak", "anna.novak@example.com", "+44 20 7946 0958", "Keyboard", 1, 41.2, "EUR", "Completed"),
+    ("ORD-1009", "10-Jan-2026", "david o'neil", "david.oneil@example.com", "010-7777-8888", "Monitor Arm", 1, 68.0, "USD", "Completed"),
+    ("ORD-1010", "2026-01-11", "Grace Han", "grace.han@example.com", "010-2222-3333", "Desk Mat", 2, 12.5, "KRW", "Completed"),
+    ("ORD-1011", "11/01/2026", "Peter Wu", "peter.wu@example.com", "010-4444-5555", "usb hub", 1, 19.99, "USD", "Cancelled"),
+    ("ORD-1012", "2026-01-12", "Nina Alvarez", "", "010-6666-7777", "Mechanical Keyboard", 1, 89.0, "USD", "Completed"),
+    ("ORD-1013", "2026-01-13", "Leo Fischer", "leo.fischer@example.com", "010-8888-9999", "Mouse Pad", 4, 5.5, "EUR", "Completed"),
+    ("ORD-1014", "13.01.2026", "  Emma Ross  ", "emma.ross@example.com", "010-9999-0000", "Cable Organizer", 2, 7.0, "USD", "Completed"),
+    ("ORD-1015", "2026-01-14", "Ravi Shah", "ravi.shah@example.com", "010-1212-3434", "Laptop Sleeve", 1, 24.0, "USD", "Completed"),
+    ("ORD-1016", "2026-01-15", "Yuki Tanaka", "yuki.tanaka@example.com", "010-5656-7878", "Wireless Charger", -1, 22.5, "USD", "Returned"),
+    ("ORD-1017", "15/01/2026", "OLIVIA BROWN", "olivia.brown@example.com", "010-3434-5656", "Bluetooth Adapter", 1, 14.0, "KRW", "Completed"),
+    ("ORD-1018", "2026-01-16", "Ahmed Hassan", "ahmed.hassan@example.com", "010-7878-9090", "Screen Protector", 3, 4.25, "USD", "Completed"),
+    ("ORD-1019", "2026-01-17", "sophie martin", "", "010-1010-2020", "Laptop Cooling Pad", 1, 27.5, "EUR", "Completed"),
+    ("ORD-1020", "17-Jan-26", "Lucas Silva", "lucas.silva@example.com", "010-2020-3030", "Ergonomic Mouse", 2, 18.0, "USD", "Completed"),
+    ("ORD-1021", "2026-01-18", "Hannah Kim", "hannah.kim@example.com", "010-3030-4040", "Docking Station", 1, 76.0, "USD", "Completed"),
+    ("ORD-1022", "2026-01-19", "  Ben Turner", "ben.turner@example.com", "010-4040-5050", "Monitor Stand", -1, 39.0, "USD", "Completed"),
+    ("ORD-1023", "19/01/2026", "Isabel Cruz", "isabel.cruz@example.com", "010-5050-6060", "usb flash drive", 5, 6.0, "KRW", "Completed"),
+    ("ORD-1024", "2026-01-20", "Marco Rossi", "marco.rossi@example.com", "010-6060-7070", "Wireless Keyboard", 1, 34.5, "EUR", "Completed"),
+    ("ORD-1025", "2026-01-21", "Ella Wright", "", "010-7070-8080", "Cable Ties (50pk)", 2, 3.5, "USD", "Completed"),
+    ("ORD-1026", "21.01.2026", "Noah Clark", "noah.clark@example.com", "010-8080-9090", "Laptop Bag", 1, 45.0, "USD", "Completed"),
+    ("ORD-1027", "2026-01-22", "AVA scott", "ava.scott@example.com", "010-9090-1010", "Portable SSD", 1, 99.0, "USD", "Completed"),
+    ("ORD-1028", "22-Jan-2026", "Mia Chen", "mia.chen@example.com", "010-1111-3333", "Wireless Earbuds", -3, 58.0, "USD", "Completed"),
+    ("ORD-1029", "2026-01-23", "Jack Wilson", "jack.wilson@example.com", "010-2222-4444", "Laptop Riser", 1, 21.0, "KRW", "Completed"),
+    ("ORD-1030", "23/01/2026", "Zoe Adams", "zoe.adams@example.com", "010-3333-5555", "Cable Clips", 6, 2.75, "USD", "Completed"),
+    ("ORD-1031", "2026-01-24", "Ethan Baker", "ethan.baker@example.com", "010-4444-6666", "USB-C Hub", 1, 29.99, "USD", "Completed"),
+    ("ORD-1032", "2026-01-25", "Chloe Nelson", "chloe.nelson@example.com", "010-5555-7777", "Monitor Light Bar", 1, 52.0, "EUR", "Completed"),
+]
+
+for r, row in enumerate(rows, start=2):
+    for c, value in enumerate(row, start=1):
+        cell = ws.cell(row=r, column=c, value=value)
+        cell.font = BODY_FONT
+        if c == 2:  # OrderDate stays literal text so mixed formats survive
+            cell.number_format = "@"
+
+    last = len(rows) + 1
+    flag_core = (
+        f'IF(COUNTIF($A$2:$A${last},A{r})>1,"Duplicate ID; ","")&'
+        f'IF(OR(TRIM(C{r})="",TRIM(D{r})=""),"Missing contact; ","")&'
+        f'IF(AND(G{r}<0,J{r}<>"Returned",J{r}<>"Cancelled"),"Neg qty; ","")&'
+        f'IF(IFERROR(ISNUMBER(DATEVALUE(B{r})),FALSE)=FALSE,"Bad date; ","")'
+    )
+    formula = f'=IF(LEN({flag_core})=0,"OK",{flag_core})'
+    qa_cell = ws.cell(row=r, column=11, value=formula)
+    qa_cell.font = BODY_FONT
+
+for col in range(1, 12):
+    ws.column_dimensions[get_column_letter(col)].width = 18
+ws.column_dimensions["K"].width = 30
+ws.freeze_panes = "A2"
+
+# ---------------------------------------------------------------- Cleaned
+ws = wb.create_sheet("Cleaned")
+for col, h in enumerate(headers[:-1], start=1):  # no QA Flag column here
+    c = ws.cell(row=1, column=col, value=h)
+    c.font = HEADER_FONT
+    c.fill = HEADER_FILL
+note = ws.cell(row=3, column=1,
+                value="Run Data Cleaning Toolkit > Run Cleaning from the menu to populate this tab.")
+note.font = Font(name=FONT, italic=True, color="808080")
+for col in range(1, 11):
+    ws.column_dimensions[get_column_letter(col)].width = 18
+
+# ---------------------------------------------------------------- Change Log
+ws = wb.create_sheet("Change Log")
+log_headers = ["Metric", "Count"]
+for col, h in enumerate(log_headers, start=1):
+    c = ws.cell(row=1, column=col, value=h)
+    c.font = HEADER_FONT
+    c.fill = HEADER_FILL
+note = ws.cell(row=3, column=1,
+                value="Populated automatically after Run Cleaning.")
+note.font = Font(name=FONT, italic=True, color="808080")
+ws.column_dimensions["A"].width = 30
+ws.column_dimensions["B"].width = 12
+
+wb.save("data_cleaning_toolkit.xlsx")
+print("saved")
