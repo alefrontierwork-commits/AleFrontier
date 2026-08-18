@@ -43,10 +43,16 @@
    근거: GPU 100% 실행 확인, 실제 어댑터 호출 검증(`PC_QWEN_VALIDATION.md`),
    워커 프롬프트 존재(`pc_qwen_worker.py:25`)
 
-3. **노트북 ↔ PC 보안 통신 — ⚠️ 미완료**
-   TLS 코드(SSLContext, `router.py`/`pc_qwen_worker.py`)와 자동화 테스트는 있다.
-   남은 일: 두 장비를 동시에 켜고 실제 TLS 핸드셰이크를 한 번 확인하고 기록하는 것
-   (`TLS_SERVICE_AUTOSTART.md` 실행 순서 5번, 아직 기록 없음)
+3. **노트북 ↔ PC 보안 통신 — ✅ 완료 (2026-08-18)**
+   `TLS_SERVICE_AUTOSTART.md` 실행 순서 5번 실측 완료: 노트북에서
+   `schtasks /run /tn AleFrontier-Router-TLS`로 예약 작업을 실행해 8080에서
+   TLS 리스너가 뜬 것을 확인했고(`manage_tls_service.ps1 -Role Router -Action Status` →
+   `Listening: True`), 동시에 PC의 `AleFrontier-Qwen-Gateway-TLS`(8090)에도
+   `https://192.168.0.142:8090/` 요청으로 실제 TLS 핸드셰이크가 성공함을 확인했다
+   (둘 다 라우트 없음에 따른 HTTP 501 응답 — 핸드셰이크 자체는 정상).
+   참고: 같은 작업의 이전 자동 실행 이력에는 비정상 종료(`STATUS_CONTROL_C_EXIT`,
+   08-18 12:49 실행분)가 남아 있었으나, 이번 수동 트리거로는 정상 기동을 확인했다.
+   이전 실패 이력의 원인은 미조사 상태.
 
 4. **Router → Qwen 실제 호출 연결 — ✅ 완료**
    근거: `PC_QWEN_VALIDATION.md`, `SECURITY_ROUTER_TEST_VALIDATION_20260815.md`
@@ -62,8 +68,8 @@
    `monitoring_report.py`가 읽는 `agent_runner.jsonl`은 실제 승급이 라이브로 일어나야
    의미 있는 값이 쌓인다. 3번의 라이브 확인이 끝나기 전까지는 검증 불가능.
 
-**남은 일 정리**: 3번(라이브 TLS 확인) → 그 결과로 실사용 로그 축적 → 7번(승급률
-지표 검증). 둘 다 코드가 아니라 "실행하고 기록"이 남은 일이다.
+**남은 일 정리**: 3번(라이브 TLS 확인, 완료) → 이제 실사용 로그 축적 → 7번(승급률
+지표 검증). 7번은 여전히 코드가 아니라 "실행하고 기록"이 남은 일이다.
 
 ## 목표 구조
 
@@ -143,3 +149,44 @@ VPN(SBN)으로 노트북이 외부망에서도 공유 큐(NAS/SMB)에 접근한�
 첫 고객군 선정 → 아픈 업무 확인 → 판매 문장 → 첫 유료 오퍼 → MVP 범위의 5단계는
 11월 Gig 판매 데이터가 쌓이기 전까지는 착수하지 않는다. 지금 채우면 추측이고,
 11월 판매 데이터로 채우면 실측이 된다.
+
+## 노트북 세션 점검 결과 (2026-08-18, PC 세션 인수인계)
+
+`CLAUDE.md`의 "남은 작업 (노트북 세션에서 진행)" 체크리스트를 모두 확인했다.
+
+- **`git pull`** — 최신 상태, CLAUDE.md 반영 확인됨
+- **`.venv`** — `phi-worker/.venv`에 존재
+- **`credentials.json` / `gmail-token.json`** — 둘 다 존재
+  (`gmail-token.json`은 문서와 다르게 `C:\Users\ahnse\AleFrontier\gmail-token.json`에 있음,
+  `phi-worker/` 안이 아님 — `GMAIL_API_SETUP.md` 경로 표기와 일치)
+- **`AleFrontier-Router-TLS` 스케줄 작업** — 등록 확인, 위 3번 항목에 실측 완료 기록함
+- **Codex/Claude CLI 로그인** — 둘 다 인증됨 (`~/.codex/auth.json`, `~/.claude/.credentials.json`)
+- **`.env`** — `phi-worker/.env`를 문서용으로만 생성함 (아래 참고)
+
+### 발견한 것 — `.env`는 코드에서 로드되지 않는다
+
+`phi-worker/` 전체에 `python-dotenv` 등 `.env` 로더가 없다. `os.getenv()` /
+`[Environment]::GetEnvironmentVariable(...)`만 쓰는데, 이건 **실제 OS 프로세스
+환경변수**만 본다. 즉 `.env.example`을 복사해 `.env`에 값을 채워도 아무 코드도
+그 파일을 읽지 않으므로 동작에 영향이 없다 — 순수 문서 파일이다.
+
+지금 `phi-worker/.env`에는 토큰 값 없이, 각 변수가 실제로 어디서 관리되는지만
+주석으로 남겨뒀다:
+- `ROUTER_API_TOKEN`은 이 노트북의 Windows User 환경변수에 이미 등록되어 있고
+  `start_router_tls_service.ps1`이 거기서 직접 읽는다.
+- `CODEX_REVIEW_URL` / `CLAUDE_REVIEW_URL`은 현재 미사용 — 자동 검수 서버가 없고
+  `MANUAL_REVIEW_RUNBOOK.md`의 수동 워크플로를 쓴다. 비어 있으면
+  `review_pipeline.py`가 fail-closed로 안전하게 PENDING 처리한다.
+- `PHI_LEARNING_FILE`은 비워두면 기본값(`%USERPROFILE%\AleFrontier\phi_learning.jsonl`)
+  사용.
+
+**PC에서 확인할 것**: PC 쪽 `.env`(있다면)도 같은 구조인지, 혹은 PC 워커가 실제로
+`.env`를 로드하는 별도 로직이 있는지 확인 필요 — 노트북 쪽 `phi-worker` 코드만
+확인했다.
+
+### 발견한 것 — 스케줄 작업의 이전 실패 이력 (미조사)
+
+`AleFrontier-Router-TLS`의 자동 실행 이력 중 2026-08-18 12:49 실행분이
+`STATUS_CONTROL_C_EXIT`(비정상 종료)로 남아 있었다. 오늘 `schtasks /run`으로
+수동 트리거했을 때는 정상 기동(8080 리스닝, TLS 핸드셰이크 성공)을 확인했으므로
+지금 당장 막는 문제는 아니지만, 왜 그 실행이 죽었는지는 원인 미조사 상태다.
