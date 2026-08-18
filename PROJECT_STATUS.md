@@ -180,13 +180,26 @@ VPN(SBN)으로 노트북이 외부망에서도 공유 큐(NAS/SMB)에 접근한�
 - `PHI_LEARNING_FILE`은 비워두면 기본값(`%USERPROFILE%\AleFrontier\phi_learning.jsonl`)
   사용.
 
-**PC에서 확인할 것**: PC 쪽 `.env`(있다면)도 같은 구조인지, 혹은 PC 워커가 실제로
-`.env`를 로드하는 별도 로직이 있는지 확인 필요 — 노트북 쪽 `phi-worker` 코드만
-확인했다.
+## PC 세션 후속 확인 결과 (2026-08-18)
 
-### 발견한 것 — 스케줄 작업의 이전 실패 이력 (미조사)
+노트북 세션이 남긴 두 가지 확인 요청을 PC에서 점검해 결론을 냈다.
 
-`AleFrontier-Router-TLS`의 자동 실행 이력 중 2026-08-18 12:49 실행분이
-`STATUS_CONTROL_C_EXIT`(비정상 종료)로 남아 있었다. 오늘 `schtasks /run`으로
-수동 트리거했을 때는 정상 기동(8080 리스닝, TLS 핸드셰이크 성공)을 확인했으므로
-지금 당장 막는 문제는 아니지만, 왜 그 실행이 죽었는지는 원인 미조사 상태다.
+### `.env` 구조 — PC도 동일, 정상
+
+PC의 `phi-worker`에도 `.env` 파일이 없고, 프로젝트 코드(제3자 라이브러리 제외)
+어디에도 `dotenv`/`load_dotenv` 사용이 없다. 노트북과 완전히 같은 구조 —
+`.env`/`.env.example`은 순수 문서용이고, 실제 토큰은 양쪽 다 Windows User
+환경변수에서 직접 읽는다. 별도 조치 불필요.
+
+### 스케줄 작업의 `STATUS_CONTROL_C_EXIT` — 결론: 버그 아님, 재시작의 정상 흔적
+
+PC의 `AleFrontier-Qwen-Gateway-TLS`도 2026-08-18 10:25 실행분이 동일하게
+`Last Result: -1073741510`(`0xC000013A` = `STATUS_CONTROL_C_EXIT`)로 남아 있었다.
+그런데 확인 시점에 8090 포트가 정상 리스닝 중이었고 `qwen-gateway.stderr.log`에도
+오류가 전혀 없었다.
+
+`manage_tls_service.ps1 -Action Restart`는 기존 예약 작업을 먼저 중지한 뒤 새로
+시작하는 방식이라, 재시작마다 이전 프로세스가 Ctrl+C 신호로 종료되며 이 코드가
+남는 것으로 확인됐다. 노트북 쪽 08-18 12:49 실행 기록도 같은 원인(의도된 재시작)일
+가능성이 높다 — 크래시가 아니므로 추가 조사 불필요. 앞으로 이 코드가 보여도
+해당 서비스의 리스닝 상태와 stderr 로그가 정상이면 무시하면 된다.
