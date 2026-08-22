@@ -122,11 +122,31 @@ VPN(SBN)으로 노트북이 외부망에서도 공유 큐(NAS/SMB)에 접근한�
 
 ## 즉시 다음 작업
 
-**1. 파이프라인 입력원 (11/10 전 구축 예정)**
+**1. 파이프라인 입력원 — ✅ 구축 완료 (2026-08-21), ToS 안전 경로로 확정**
 
-`AI_WORKFORCE_ARCHITECTURE.md`가 전제한 "외주 공고 1,000개"를 수집하는 코드가
-아직 저장소에 없다. Gig 채널 등록과 별개로, 이 자동 수집·처리 파이프라인의 입력원을
-11/10 전에 확정·구축한다.
+`AI_WORKFORCE_ARCHITECTURE.md`(폐기 표시된 문서)가 전제했던 "Upwork 자동 스크래핑"은
+쓰지 않기로 했다 — `job_recommendation.py`/`job_agent_gui.py`가 이미 "URL을 절대
+fetch하지 않는다"는 원칙으로 만들어져 있었고, 이걸 깨는 크롤러는 이용약관(ToS) 위반과
+봇 탐지 우회 문제가 있어 채택하지 않았다.
+
+대신 **Upwork가 사용자에게 이미 보내는 저장 검색(Saved Search) 알림 이메일**을
+읽기 전용 Gmail 연동(`gmail_api.py`)으로 받아 파싱하는 방식으로 구축했다. 스크래핑이
+아니라 "이미 동의하고 구독 중인 이메일을 읽는 것"이라 ToS·봇탐지 리스크가 없다.
+
+- `phi-worker/upwork_job_mail.py` — Upwork 알림 메일 본문에서 공고 여러 건을 분리
+  파싱(제목·예산·기술스택·URL). URL을 fetch하지 않고 이메일 본문만 읽음
+- `phi-worker/job_mail_poll.py` — 파싱된 공고를 `job_recommendation.score_job()`으로
+  점수화하고, job_id 기준 중복 제거 후 `laptop_agent.import_job_recommendations()`로
+  로컬 업무 목록(`agent_records.json`)에 DRAFT로 등록 (TaskBoard에서 바로 확인 가능)
+- `phi-worker/job_mail_api_poll.py` — 실제 Gmail에서 라이브로 읽어오는 진입점
+  (`gmail_api_poll.py`와 동일한 패턴)
+- `laptop_agent.py`에 `import_job_recommendations()` 추가
+- 테스트: `test_upwork_job_mail.py`, `test_job_mail_poll.py` (신규 8건 포함 전체
+  158 passed, 1 skipped 확인)
+
+**다음 단계**: 실제로 Upwork에서 저장 검색을 몇 개 등록해 알림 이메일이 오는지
+확인하고, `job_mail_api_poll.py`를 스케줄 작업으로 등록해 라이브 데이터가 쌓이는지
+검증. 아직 실사용 검증 전이라 "구축 완료"이지 "운영 검증 완료"는 아니다.
 
 **2. Gig 채널 등록 — 10곳 동시 게시, 응대는 Fiverr 집중, 판매량으로 채널별 방향 결정**
 

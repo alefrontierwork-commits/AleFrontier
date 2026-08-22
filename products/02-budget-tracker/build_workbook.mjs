@@ -3,6 +3,7 @@ import { SpreadsheetFile, Workbook } from '@oai/artifact-tool';
 
 const outputPath = 'C:/AleFrontier/products/02-budget-tracker/budget_expense_tracker.xlsx';
 const outDir = 'C:/AleFrontier/products/02-budget-tracker';
+const transactionLastRow = 1005;
 
 const palette = {
   navy: '#17324D',
@@ -151,25 +152,25 @@ for (let monthIndex = 0; monthIndex < 8; monthIndex++) {
 }
 transactions.getRange(`A7:H${6 + samples.length}`).values = samples;
 transactions.getRange('G7').formulas = [['=IF(A7="","",EOMONTH(A7,0))']];
-transactions.getRange(`G7:G205`).fillDown();
-transactions.getRange('A7:A205').format.numberFormat = 'yyyy-mm-dd';
-transactions.getRange('F7:F205').format.numberFormat = '$#,##0.00';
-transactions.getRange('G7:G205').format.numberFormat = 'mmm yyyy';
+transactions.getRange(`G7:G${transactionLastRow}`).fillDown();
+transactions.getRange(`A7:A${transactionLastRow}`).format.numberFormat = 'yyyy-mm-dd';
+transactions.getRange(`F7:F${transactionLastRow}`).format.numberFormat = '$#,##0.00';
+transactions.getRange(`G7:G${transactionLastRow}`).format.numberFormat = 'mmm yyyy';
 transactions.getRange(`A7:H${6 + samples.length}`).format.borders = { preset: 'insideHorizontal', style: 'thin', color: palette.line };
-transactions.getRange('F7:F205').format.horizontalAlignment = 'right';
-transactions.getRange('A7:H205').format.verticalAlignment = 'center';
-transactions.getRange('A7:H205').format.rowHeight = 20;
-transactions.getRange('C7:C205').dataValidation = { rule: { type: 'list', values: ['Income', 'Expense'] } };
-transactions.getRange('D7:D205').dataValidation = { rule: { type: 'list', formula1: "'Categories'!$A$7:$A$18" } };
-transactions.getRange('E7:E205').dataValidation = { rule: { type: 'list', values: ['Card', 'Bank Transfer', 'Cash', 'Other'] } };
-transactions.getRange('A1:A205').format.columnWidth = 13;
-transactions.getRange('B1:B205').format.columnWidth = 24;
-transactions.getRange('C1:C205').format.columnWidth = 12;
-transactions.getRange('D1:D205').format.columnWidth = 22;
-transactions.getRange('E1:E205').format.columnWidth = 18;
-transactions.getRange('F1:F205').format.columnWidth = 14;
-transactions.getRange('G1:G205').format.columnWidth = 14;
-transactions.getRange('H1:H205').format.columnWidth = 20;
+transactions.getRange(`F7:F${transactionLastRow}`).format.horizontalAlignment = 'right';
+transactions.getRange(`A7:H${transactionLastRow}`).format.verticalAlignment = 'center';
+transactions.getRange(`A7:H${transactionLastRow}`).format.rowHeight = 20;
+transactions.getRange(`C7:C${transactionLastRow}`).dataValidation = { rule: { type: 'list', values: ['Income', 'Expense'] } };
+transactions.getRange(`D7:D${transactionLastRow}`).dataValidation = { rule: { type: 'list', formula1: "'Categories'!$A$7:$A$18" } };
+transactions.getRange(`E7:E${transactionLastRow}`).dataValidation = { rule: { type: 'list', values: ['Card', 'Bank Transfer', 'Cash', 'Other'] } };
+transactions.getRange(`A1:A${transactionLastRow}`).format.columnWidth = 13;
+transactions.getRange(`B1:B${transactionLastRow}`).format.columnWidth = 24;
+transactions.getRange(`C1:C${transactionLastRow}`).format.columnWidth = 12;
+transactions.getRange(`D1:D${transactionLastRow}`).format.columnWidth = 22;
+transactions.getRange(`E1:E${transactionLastRow}`).format.columnWidth = 18;
+transactions.getRange(`F1:F${transactionLastRow}`).format.columnWidth = 14;
+transactions.getRange(`G1:G${transactionLastRow}`).format.columnWidth = 14;
+transactions.getRange(`H1:H${transactionLastRow}`).format.columnWidth = 20;
 transactions.freezePanes.freezeRows(6);
 transactions.tables.add(`A6:H${6 + samples.length}`, true, 'TransactionsTable').style = 'TableStyleMedium2';
 
@@ -183,7 +184,7 @@ monthly.getRange('A6:F6').values = [['Month', 'Income', 'Expenses', 'Net Cash Fl
 header(monthly, 'A6:F6');
 for (let i = 0; i < 8; i++) monthly.getRange(`A${7 + i}`).values = [[monthEnd(2026, i)]];
 monthly.getRange('A7:A14').format.numberFormat = 'mmm yyyy';
-monthly.getRange('B7').formulas = [["=SUMIFS('Transactions'!$F$7:$F$205,'Transactions'!$C$7:$C$205,\"Income\",'Transactions'!$G$7:$G$205,A7)", "=SUMIFS('Transactions'!$F$7:$F$205,'Transactions'!$C$7:$C$205,\"Expense\",'Transactions'!$G$7:$G$205,A7)", '=B7-C7', "=SUMIFS('Categories'!$B$7:$B$18,'Categories'!$C$7:$C$18,\"Expense\")", '=E7-C7']];
+monthly.getRange('B7').formulas = [[`=SUMIFS('Transactions'!$F$7:$F$${transactionLastRow},'Transactions'!$C$7:$C$${transactionLastRow},"Income",'Transactions'!$G$7:$G$${transactionLastRow},A7)`, `=SUMIFS('Transactions'!$F$7:$F$${transactionLastRow},'Transactions'!$C$7:$C$${transactionLastRow},"Expense",'Transactions'!$G$7:$G$${transactionLastRow},A7)`, '=B7-C7', "=SUMIFS('Categories'!$B$7:$B$18,'Categories'!$C$7:$C$18,\"Expense\")", '=E7-C7']];
 monthly.getRange('B7:F14').fillDown();
 monthly.getRange('B7:F14').format.numberFormat = '$#,##0';
 monthly.getRange('A7:F14').format.borders = { preset: 'insideHorizontal', style: 'thin', color: palette.line };
@@ -205,13 +206,13 @@ monthly.freezePanes.freezeRows(6);
 title(dashboard, 'A1:H1', 'Budget & Expense Tracker | Dashboard');
 dashboard.getRange('A3').values = [['Dashboard month']];
 dashboard.getRange('A3').format = { fill: palette.sky, font: { bold: true, color: palette.navy }, horizontalAlignment: 'center' };
-dashboard.getRange('B3').formulas = [["=EOMONTH(MAX('Transactions'!$A$7:$A$205),0)"]];
+dashboard.getRange('B3').formulas = [[`=EOMONTH(MAX('Transactions'!$A$7:$A$${transactionLastRow}),0)`]];
 dashboard.getRange('B3').format = { fill: palette.cream, font: { bold: true, color: palette.navy }, horizontalAlignment: 'center', numberFormat: 'mmm yyyy', borders: { preset: 'outside', style: 'thin', color: palette.line } };
 dashboard.mergeCells('D3:H3');
 dashboard.getRange('D3:H3').values = [['To review another month, replace the formula in B3 with that month’s final date.']];
 dashboard.getRange('D3:H3').format = { font: { color: palette.muted, italic: true }, verticalAlignment: 'center' };
-card(dashboard, 'A5:B5', 'A6:B7', 'INCOME', "=SUMIFS('Transactions'!$F$7:$F$205,'Transactions'!$C$7:$C$205,\"Income\",'Transactions'!$G$7:$G$205,$B$3)", palette.mint);
-card(dashboard, 'C5:D5', 'C6:D7', 'EXPENSES', "=SUMIFS('Transactions'!$F$7:$F$205,'Transactions'!$C$7:$C$205,\"Expense\",'Transactions'!$G$7:$G$205,$B$3)", palette.redSoft);
+card(dashboard, 'A5:B5', 'A6:B7', 'INCOME', `=SUMIFS('Transactions'!$F$7:$F$${transactionLastRow},'Transactions'!$C$7:$C$${transactionLastRow},"Income",'Transactions'!$G$7:$G$${transactionLastRow},$B$3)`, palette.mint);
+card(dashboard, 'C5:D5', 'C6:D7', 'EXPENSES', `=SUMIFS('Transactions'!$F$7:$F$${transactionLastRow},'Transactions'!$C$7:$C$${transactionLastRow},"Expense",'Transactions'!$G$7:$G$${transactionLastRow},$B$3)`, palette.redSoft);
 card(dashboard, 'E5:F5', 'E6:F7', 'NET CASH FLOW', '=A6-C6', palette.sky);
 card(dashboard, 'G5:H5', 'G6:H7', 'SAVINGS RATE', '=IFERROR(E6/A6,0)', palette.cream);
 dashboard.getRange('G6:H7').format.numberFormat = '0.0%';
@@ -222,7 +223,7 @@ dashboard.getRange('A12').formulas = [["='Categories'!A7"]];
 dashboard.getRange('A12:A21').fillDown();
 dashboard.getRange('B12').formulas = [["='Categories'!B7"]];
 dashboard.getRange('B12:B21').fillDown();
-dashboard.getRange('C12').formulas = [["=SUMIFS('Transactions'!$F$7:$F$205,'Transactions'!$C$7:$C$205,\"Expense\",'Transactions'!$D$7:$D$205,A12,'Transactions'!$G$7:$G$205,$B$3)"]];
+dashboard.getRange('C12').formulas = [[`=SUMIFS('Transactions'!$F$7:$F$${transactionLastRow},'Transactions'!$C$7:$C$${transactionLastRow},"Expense",'Transactions'!$D$7:$D$${transactionLastRow},A12,'Transactions'!$G$7:$G$${transactionLastRow},$B$3)`]];
 dashboard.getRange('C12:C21').fillDown();
 dashboard.getRange('D12').formulas = [['=B12-C12']];
 dashboard.getRange('D12:D21').fillDown();

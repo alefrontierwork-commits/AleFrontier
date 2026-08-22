@@ -32,6 +32,8 @@ agent_records_working_copy.json
 *-smoke-*/
 *-test-*/
 *-run-*/
+*.inspect.ndjson
+orca-agent-context.json
 phi-worker/codex-pc-qwen-*/
 phi-worker/gmail-readonly-test-*/
 phi-worker/revalidation-*/

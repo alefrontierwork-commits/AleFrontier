@@ -1,7 +1,12 @@
 """Build the Data Cleaning Toolkit workbook (Excel, imports cleanly into Google Sheets)."""
 from openpyxl import Workbook
 from openpyxl.styles import Font, PatternFill, Alignment
-from openpyxl.utils import get_column_letter
+from openpyxl.utils import get_column_letter, column_index_from_string
+from pathlib import Path
+import sys
+
+sys.path.insert(0, str(Path(__file__).parent))
+from qa_date_formula import formulas_for_row, ROLES
 
 FONT = "Arial"
 HEADER_FILL = PatternFill("solid", fgColor="305496")
@@ -25,14 +30,16 @@ lines = [
     ("values that don't match their order status.", BODY_FONT),
     ("", BODY_FONT),
     ("How to use (Google Sheets)", Font(name=FONT, bold=True, size=12)),
-    ("1. File > Import this workbook into a new or existing Google Sheet.", BODY_FONT),
+    ("1. Import this workbook into Google Sheets, then save a copy before editing.", BODY_FONT),
     ("2. Open the 'Input' tab. Row 2 onward is sample data - delete it and paste your own", BODY_FONT),
     ("   starting at row 2, keeping the same column headers in row 1.", BODY_FONT),
     ("3. Column K (QA Flag) updates automatically and tells you what's wrong per row.", BODY_FONT),
-    ("4. Extensions > Apps Script > paste in cleaning_script.gs (included separately) > Save.", BODY_FONT),
+    ("4. Optional automation: Extensions > Apps Script > paste in cleaning_script.gs > Save.", BODY_FONT),
     ("5. Reload the sheet. A new menu 'Data Cleaning Toolkit' appears at the top.", BODY_FONT),
     ("6. Click Data Cleaning Toolkit > Run Cleaning. Results land in 'Cleaned'; a summary", BODY_FONT),
     ("   of what was changed lands in 'Change Log'.", BODY_FONT),
+    ("7. Excel supports the workbook QA flags. The Run Cleaning menu requires Google Sheets.", BODY_FONT),
+    ("8. Your data stays in your own workbook. This toolkit does not send it to an external server.", BODY_FONT),
     ("", BODY_FONT),
     ("Tabs", Font(name=FONT, bold=True, size=12)),
     ("Input       - your raw data goes here (blue header = edit this)", BODY_FONT),
@@ -93,6 +100,21 @@ rows = [
     ("ORD-1032", "2026-01-25", "Chloe Nelson", "chloe.nelson@example.com", "010-5555-7777", "Monitor Light Bar", 1, 52.0, "EUR", "Completed"),
 ]
 
+# QA Flag's date check used to be a single DATEVALUE() call, but that
+# disagreed with cleaning_script.gs's actual date parser on genuinely
+# parseable formats (e.g. "13.01.2026", "15/01/2026") - it flagged them as
+# bad here while Run Cleaning accepted them without complaint. That mismatch
+# looks like a broken product to a buyer. These helper columns (hidden,
+# starting at L) recompute the same yes/no answer as normalizeDateDetailed()
+# in cleaning_script.gs using only cross-compatible spreadsheet functions
+# (no REGEX - Excel doesn't have it), so QA Flag and the Apps Script always
+# agree. Verified against normalizeDateDetailed() for all 33 sample dates
+# plus edge cases (Feb 31, non-leap Feb 29, invalid ISO month, native date
+# cells) via the `formulas` Excel-emulation package - see qa_date_formula.py.
+HELPER_START_COL = 12  # column L
+col_map = {role: get_column_letter(HELPER_START_COL + i) for i, role in enumerate(ROLES)}
+date_ok_col = col_map["date_ok"]
+
 for r, row in enumerate(rows, start=2):
     for c, value in enumerate(row, start=1):
         cell = ws.cell(row=r, column=c, value=value)
@@ -105,15 +127,22 @@ for r, row in enumerate(rows, start=2):
         f'IF(COUNTIF($A$2:$A${last},A{r})>1,"Duplicate ID; ","")&'
         f'IF(OR(TRIM(C{r})="",TRIM(D{r})=""),"Missing contact; ","")&'
         f'IF(AND(G{r}<0,J{r}<>"Returned",J{r}<>"Cancelled"),"Neg qty; ","")&'
-        f'IF(IFERROR(ISNUMBER(DATEVALUE(B{r})),FALSE)=FALSE,"Bad date; ","")'
+        f'IF({date_ok_col}{r}=FALSE,"Review date; ","")'
     )
     formula = f'=IF(LEN({flag_core})=0,"OK",{flag_core})'
     qa_cell = ws.cell(row=r, column=11, value=formula)
     qa_cell.font = BODY_FONT
 
-for col in range(1, 12):
-    ws.column_dimensions[get_column_letter(col)].width = 18
-ws.column_dimensions["K"].width = 30
+    for role, cell_formula in formulas_for_row(r, col_map, date_col="B").items():
+        ws.cell(row=r, column=column_index_from_string(col_map[role]), value=cell_formula)
+
+for role in ROLES:
+    header_cell = ws.cell(row=1, column=column_index_from_string(col_map[role]), value=f"_{role}")
+    header_cell.font = Font(name=FONT, italic=True, color="808080", size=8)
+    ws.column_dimensions[col_map[role]].hidden = True
+
+for col, width in enumerate([14, 15, 20, 30, 20, 24, 12, 14, 12, 14, 30], start=1):
+    ws.column_dimensions[get_column_letter(col)].width = width
 ws.freeze_panes = "A2"
 
 # ---------------------------------------------------------------- Cleaned
@@ -123,10 +152,10 @@ for col, h in enumerate(headers[:-1], start=1):  # no QA Flag column here
     c.font = HEADER_FONT
     c.fill = HEADER_FILL
 note = ws.cell(row=3, column=1,
-                value="Run Data Cleaning Toolkit > Run Cleaning from the menu to populate this tab.")
+                value="Run Data Cleaning Toolkit > Run Cleaning in Google Sheets to populate this tab. Rows without an OrderID are kept for manual review.")
 note.font = Font(name=FONT, italic=True, color="808080")
-for col in range(1, 11):
-    ws.column_dimensions[get_column_letter(col)].width = 18
+for col, width in enumerate([14, 15, 20, 30, 20, 24, 12, 14, 12, 14], start=1):
+    ws.column_dimensions[get_column_letter(col)].width = width
 
 # ---------------------------------------------------------------- Change Log
 ws = wb.create_sheet("Change Log")
@@ -136,10 +165,10 @@ for col, h in enumerate(log_headers, start=1):
     c.font = HEADER_FONT
     c.fill = HEADER_FILL
 note = ws.cell(row=3, column=1,
-                value="Populated automatically after Run Cleaning.")
+                value="Populated automatically after Run Cleaning in Google Sheets. Check ambiguous dates and rows without an OrderID before using the output.")
 note.font = Font(name=FONT, italic=True, color="808080")
 ws.column_dimensions["A"].width = 30
 ws.column_dimensions["B"].width = 12
 
-wb.save("data_cleaning_toolkit.xlsx")
+wb.save(Path(__file__).with_name("data_cleaning_toolkit.xlsx"))
 print("saved")

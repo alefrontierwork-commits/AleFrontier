@@ -19,7 +19,7 @@ budget planner, expense tracker, google sheets template, monthly budget, persona
 | Monthly dashboard + charts | Apps Script quick-entry menu | 30 days of post-delivery support |
 | Synthetic sample data | 1 revision | 2 revisions |
 
-**5-product bundle**: $59 (combined offer across the full template collection)
+**Collection bundle**: $59 (combined offer across the full template collection)
 
 ## Description Draft
 
@@ -42,6 +42,7 @@ HOW IT WORKS
 WHAT YOU GET
 - Google Sheets-ready Excel workbook (.xlsx)
 - Formula-driven dashboard with category and monthly summaries
+- 1,000 prepared transaction rows with formulas and validated dropdowns
 - Optional Google Apps Script for quick transaction entry
 - Synthetic demo data so you can see the workflow immediately
 - Reusable template: buy once and use every month
@@ -59,7 +60,7 @@ are invented for demonstration only; no real customer or personal data is includ
 
 ## Delivery Notes
 
-- Buyer imports the `.xlsx` into Google Sheets.
+- Buyer opens the `.xlsx` in Google Sheets and saves it as a Google Sheets file before using the optional script.
 - For the optional menu, buyer pastes `budget_tracker_script.gs` into Extensions > Apps
   Script, saves it, and reloads the spreadsheet.
 - Screenshots for the Gig should use the Dashboard and the clearly marked synthetic

@@ -16,7 +16,7 @@ excel cleanup, csv cleaning, data cleaning template, data entry, spreadsheet aut
 | 즉시 QA 플래그 컬럼 | + Change Log 요약 | + SKU 중복 매칭 |
 | 1회 사용 | 재사용 가능 | 재사용 가능 + 사용법 화상 안내 |
 
-**5종 번들**: $59 (전체 상품 통합 오퍼, 평균 단가를 끌어올리는 메인 오퍼)
+**컬렉션 번들**: $59 (전체 상품 통합 오퍼, 평균 단가를 끌어올리는 메인 오퍼)
 
 ## 설명 초안
 
@@ -29,15 +29,19 @@ WHAT IT CATCHES
 - Missing name or email fields
 - Negative quantities that don't match a Returned/Cancelled status
 - Dates in mixed formats (2026-01-05, 01/06/2026, 6-Jan-26...)
+- Ambiguous dates where day/month order can't be determined from the format
+  alone — flagged in the Change Log for a quick manual check instead of
+  silently guessing wrong
 
 HOW IT WORKS
 1. Paste your data into the Input tab
 2. The QA Flag column tells you what's wrong, row by row
-3. One click (Run Cleaning) produces a clean copy + a change summary
+3. Optional Google Sheets automation produces a clean copy + a change summary
 
 WHAT YOU GET
-- Google Sheets template (works in Excel too)
-- One-click Apps Script automation
+- Excel-compatible QA workbook, designed for Google Sheets
+- Optional Apps Script automation for Google Sheets (one-time setup)
+- No external data upload: your file stays in your own workbook
 - Reusable on any future file — buy once, use forever
 ```
 

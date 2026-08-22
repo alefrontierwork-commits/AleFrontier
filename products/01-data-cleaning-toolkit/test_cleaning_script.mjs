@@ -1,0 +1,225 @@
+// cleaning_script.gs의 normalizeDate()를 실제 소스 그대로 로드해서 검증한다.
+// GAS 전역(Utilities, Session)만 로컬 시간 기준으로 최소 스텁 처리한다 —
+// 이렇게 해야 별도로 복사한 로직이 아니라 실제 배포되는 .gs 파일을 테스트한다.
+import { test } from 'node:test';
+import assert from 'node:assert/strict';
+import { readFileSync } from 'node:fs';
+import { fileURLToPath } from 'node:url';
+import path from 'node:path';
+import vm from 'node:vm';
+
+const scriptPath = path.join(path.dirname(fileURLToPath(import.meta.url)), 'cleaning_script.gs');
+const source = readFileSync(scriptPath, 'utf8');
+
+function loadSandbox() {
+  const sandbox = {
+    Utilities: {
+      formatDate(date) {
+        const y = date.getFullYear();
+        const m = String(date.getMonth() + 1).padStart(2, '0');
+        const d = String(date.getDate()).padStart(2, '0');
+        return `${y}-${m}-${d}`;
+      },
+    },
+    Session: { getScriptTimeZone: () => 'UTC' },
+  };
+  vm.createContext(sandbox);
+  vm.runInContext(source, sandbox, { filename: scriptPath });
+  return sandbox;
+}
+
+const sandbox = loadSandbox();
+const normalizeDate = sandbox.normalizeDate;
+const normalizeDateDetailed = sandbox.normalizeDateDetailed;
+const titleCaseName = sandbox.titleCaseName;
+
+// Runs the real runCleaning() against mocked Input/Cleaned/Change Log sheets
+// and returns what it wrote, so the end-to-end row transform (not just the
+// helper functions in isolation) stays covered.
+function runCleaningWithMockSheets(inputRows) {
+  function makeSheet(rows) {
+    let written = null;
+    return {
+      getLastRow: () => rows.length + 1,
+      getMaxRows: () => rows.length + 1,
+      getRange: () => ({
+        getValues: () => rows,
+        clearContent: () => {},
+        setValues: (v) => { written = v; },
+      }),
+      writtenValues: () => written,
+    };
+  }
+  const inputSheet = makeSheet(inputRows);
+  const cleanedSheet = makeSheet([]);
+  const logSheet = makeSheet([]);
+  const runSandbox = {
+    SpreadsheetApp: {
+      getActiveSpreadsheet: () => ({
+        getSheetByName: (name) => ({ Input: inputSheet, Cleaned: cleanedSheet, 'Change Log': logSheet }[name]),
+      }),
+      getUi: () => ({ alert: () => {}, createMenu: () => ({ addItem: () => ({ addToUi: () => {} }) }) }),
+    },
+    Utilities: {
+      formatDate(date) {
+        const y = date.getFullYear();
+        const m = String(date.getMonth() + 1).padStart(2, '0');
+        const d = String(date.getDate()).padStart(2, '0');
+        return `${y}-${m}-${d}`;
+      },
+    },
+    Session: { getScriptTimeZone: () => 'UTC' },
+  };
+  vm.createContext(runSandbox);
+  vm.runInContext(source, runSandbox, { filename: scriptPath });
+  runSandbox.runCleaning();
+  // JSON round-trip strips the vm context's realm identity so arrays compare
+  // structurally against plain Node arrays instead of failing deepEqual on
+  // cross-realm prototypes.
+  return {
+    cleaned: JSON.parse(JSON.stringify(cleanedSheet.writtenValues())),
+    log: JSON.parse(JSON.stringify(logSheet.writtenValues())),
+  };
+}
+
+test('dot separator parses as DD.MM.YYYY (European) and does not roll over the year', () => {
+  assert.equal(normalizeDate('13.01.2026'), '2026-01-13');
+});
+
+test('slash separator defaults to MM/DD/YYYY (US) when unambiguous', () => {
+  assert.equal(normalizeDate('01/13/2026'), '2026-01-13');
+});
+
+test('slash separator swaps when the assumed month is impossible', () => {
+  assert.equal(normalizeDate('13/01/2026'), '2026-01-13');
+});
+
+test('ambiguous MM/DD pair keeps the documented US default', () => {
+  assert.equal(normalizeDate('12/31/2025'), '2025-12-31');
+});
+
+test('ISO YYYY-MM-DD passes through unchanged', () => {
+  assert.equal(normalizeDate('2026-01-13'), '2026-01-13');
+});
+
+test('D-Mon-YY text format still parses via the native fallback', () => {
+  assert.equal(normalizeDate('5-Jan-26'), '2026-01-05');
+});
+
+test('two-digit year normalizes into the 2000s', () => {
+  assert.equal(normalizeDate('1.1.26'), '2026-01-01');
+});
+
+test('impossible day-of-month (Feb 31) is rejected instead of rolling into March', () => {
+  assert.equal(normalizeDate('31.02.2026'), null);
+});
+
+test('Feb 29 on a non-leap year is rejected instead of rolling into March 1', () => {
+  assert.equal(normalizeDate('02/29/2026'), null);
+});
+
+test('Feb 29 on a leap year is accepted', () => {
+  assert.equal(normalizeDate('02/29/2024'), '2024-02-29');
+});
+
+test('invalid ISO month is rejected instead of rolling into the next year', () => {
+  assert.equal(normalizeDate('2026-13-01'), null);
+});
+
+test('unparseable text returns null', () => {
+  assert.equal(normalizeDate('not a date'), null);
+});
+
+test('a real Date object is formatted directly', () => {
+  assert.equal(normalizeDate(new Date(2026, 0, 13)), '2026-01-13');
+});
+
+test('genuinely ambiguous slash date (both readings valid) is flagged', () => {
+  // Matches the shipped Input sample data: could mean Jan 9 (DD/MM) or Sep 1 (MM/DD).
+  const result = normalizeDateDetailed('09/01/2026');
+  assert.equal(result.value, '2026-09-01');
+  assert.equal(result.ambiguous, true);
+});
+
+test('unambiguous slash date (day > 12) is not flagged even though it was swapped', () => {
+  const result = normalizeDateDetailed('13/01/2026');
+  assert.equal(result.value, '2026-01-13');
+  assert.equal(result.ambiguous, false);
+});
+
+test('dot-separated DD.MM.YYYY is not flagged (fixed convention, not a guess)', () => {
+  const result = normalizeDateDetailed('13.01.2026');
+  assert.equal(result.value, '2026-01-13');
+  assert.equal(result.ambiguous, false);
+});
+
+test('same day and month number is not ambiguous', () => {
+  const result = normalizeDateDetailed('05/05/2026');
+  assert.equal(result.value, '2026-05-05');
+  assert.equal(result.ambiguous, false);
+});
+
+test('ISO dates are never flagged as ambiguous', () => {
+  const result = normalizeDateDetailed('2026-01-13');
+  assert.equal(result.value, '2026-01-13');
+  assert.equal(result.ambiguous, false);
+});
+
+test('unparseable dates are not flagged as ambiguous', () => {
+  const result = normalizeDateDetailed('not a date');
+  assert.equal(result.value, null);
+  assert.equal(result.ambiguous, false);
+});
+
+test('titleCaseName capitalizes after an apostrophe (surname prefix)', () => {
+  assert.equal(titleCaseName("david o'neil"), "David O'Neil");
+});
+
+test('titleCaseName capitalizes after a hyphen', () => {
+  assert.equal(titleCaseName('mary-jane smith'), 'Mary-Jane Smith');
+});
+
+test('titleCaseName normalizes all-caps input', () => {
+  assert.equal(titleCaseName("d'angelo, JEAN-PAUL"), "D'Angelo, Jean-Paul");
+});
+
+test('titleCaseName collapses repeated internal whitespace', () => {
+  assert.equal(titleCaseName('  jane   doe '), 'Jane Doe');
+});
+
+test('blank OrderIDs are kept rather than treated as duplicate records', () => {
+  const blankIdRows = [
+    ['', '2026-01-01', 'First Buyer', 'first@example.com', '', 'Item A', 1, 10, 'USD', 'Completed'],
+    ['', '2026-01-02', 'Second Buyer', 'second@example.com', '', 'Item B', 1, 10, 'USD', 'Completed'],
+  ];
+  const result = runCleaningWithMockSheets(blankIdRows);
+  assert.equal(result.cleaned.length, 2);
+  assert.equal(JSON.stringify(result.log.find((row) => row[0] === 'Duplicate IDs removed')), JSON.stringify(['Duplicate IDs removed', 0]));
+  assert.equal(JSON.stringify(result.log.find((row) => row[0] === 'Rows with a missing OrderID (kept for review)')), JSON.stringify(['Rows with a missing OrderID (kept for review)', 2]));
+});
+
+test('runCleaning end-to-end: normalizes rows and tallies the Change Log correctly', () => {
+  const rows = [
+    ['ORD-1', '13.01.2026', 'david o\'neil', '  John@Example.COM ', '010-1', 'Widget', 1, 10, 'USD', 'Completed'],
+    ['ORD-2', '09/01/2026', 'mary-jane smith', 'mary@example.com', '010-2', 'Gadget', 2, 20, 'USD', 'Completed'],
+    ['ORD-2', '09/01/2026', 'mary-jane smith', 'mary@example.com', '010-2', 'Gadget', 2, 20, 'USD', 'Completed'], // duplicate ID
+    ['ORD-3', 'not a date', 'Jane Doe', '', '010-3', 'Cable', -1, 5, 'USD', 'Completed'], // missing email + neg qty
+    ['', '', '', '', '', '', '', '', '', ''], // blank row, skipped
+  ];
+
+  const { cleaned, log } = runCleaningWithMockSheets(rows);
+
+  assert.equal(JSON.stringify(cleaned[0]), JSON.stringify(['ORD-1', '2026-01-13', "David O'Neil", 'john@example.com', '010-1', 'Widget', 1, 10, 'USD', 'Completed']));
+  assert.equal(JSON.stringify(cleaned[1]), JSON.stringify(['ORD-2', '2026-09-01', 'Mary-Jane Smith', 'mary@example.com', '010-2', 'Gadget', 2, 20, 'USD', 'Completed']));
+  assert.equal(JSON.stringify(cleaned[2]), JSON.stringify(['ORD-3', 'not a date', 'Jane Doe', '', '010-3', 'Cable', -1, 5, 'USD', 'Completed']));
+  assert.equal(cleaned.length, 3); // duplicate + blank row dropped
+
+  const asObject = Object.fromEntries(log.map(([label, value]) => [label, value]));
+  assert.equal(asObject['Rows processed'], 5); // raw row count from the sheet, blank row included
+  assert.equal(asObject['Rows kept'], 3);
+  assert.equal(asObject['Duplicate IDs removed'], 1);
+  assert.equal(asObject['Missing name/email'], 1);
+  assert.equal(asObject['Negative qty without Returned/Cancelled status'], 1);
+  assert.equal(asObject['Dates that could not be parsed (kept as-is)'], 1);
+  assert.equal(asObject['Ambiguous D/M dates resolved via MM/DD default (verify manually)'], 1);
+});

@@ -121,6 +121,35 @@ def import_gmail_recommendations(items):
     return added
 
 
+def import_job_recommendations(items):
+    """Register scored Upwork job-alert candidates as local approval tasks."""
+    records = _read(DATA_FILE)
+    known = {record.get("source_message_id") for record in records if record.get("source") == "UPWORK_JOB_ALERT_READONLY"}
+    added = []
+    for item in items:
+        dedup_key = f"{item['source_message_id']}:{item['job']['job_id']}"
+        if dedup_key in known:
+            continue
+        score = item["score"]
+        record = {
+            "id": f"work-{len(records) + 1:05d}",
+            "created_at": datetime.now(timezone.utc).isoformat(),
+            "role": "Sales",
+            "task": f"외주 공고 검토 · {score['recommendation']}",
+            "status": "DRAFT",
+            "source": "UPWORK_JOB_ALERT_READONLY",
+            "source_message_id": dedup_key,
+            "input": None,
+            "result": {"recommendation": score, "job": item["job"], "source_url": item["source_url"]},
+        }
+        records.append(record)
+        added.append(record)
+        known.add(dedup_key)
+    if added:
+        _write(DATA_FILE, records)
+    return added
+
+
 def save_record(role, task, text, result):
     records = _read(DATA_FILE)
     record = {"id": f"work-{len(records) + 1:05d}", "created_at": datetime.now(timezone.utc).isoformat(), "role": role, "task": task, "status": "DRAFT", "customer": None, "deadline": None, "expected_value": None, "last_contact_at": None, "input": text, "result": result}
