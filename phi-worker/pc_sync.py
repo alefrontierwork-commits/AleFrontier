@@ -4,6 +4,8 @@ import argparse
 import hashlib
 import json
 import os
+import time
+import uuid
 from datetime import datetime, timedelta, timezone
 from pathlib import Path
 
@@ -73,9 +75,27 @@ def _now():
 
 
 def _atomic_json(path, payload):
-    temporary = path.with_suffix(path.suffix + ".tmp")
+    """Replace a queue record atomically, tolerating brief Windows file locks.
+
+    Antivirus and indexers can hold a just-read JSON file briefly on Windows.
+    Use a unique sibling temporary file so concurrent recovery paths cannot
+    overwrite one another, and retry only the replace operation a few times.
+    The original error is raised if the lock is not transient.
+    """
+    path = Path(path)
+    temporary = path.with_name(f"{path.name}.{uuid.uuid4().hex}.tmp")
     temporary.write_text(json.dumps(payload, ensure_ascii=False, indent=2), encoding="utf-8")
-    os.replace(temporary, path)
+    try:
+        for attempt in range(3):
+            try:
+                os.replace(temporary, path)
+                return
+            except PermissionError:
+                if attempt == 2:
+                    raise
+                time.sleep(0.05 * (attempt + 1))
+    finally:
+        temporary.unlink(missing_ok=True)
 
 
 def _audit(root, event, **fields):

@@ -2,6 +2,7 @@ import json
 from datetime import datetime, timedelta, timezone
 
 import pytest
+import pc_sync
 
 from pc_sync import (
     acquire_worker_lock,
@@ -110,3 +111,23 @@ def test_recovery_releases_only_stale_worker_locks(tmp_path):
     lock.write_text(json.dumps({"worker_id": "pc-a", "acquired_at": "2000-01-01T00:00:00+00:00"}), encoding="utf-8")
     assert recover_stale_claims(tmp_path, stale_seconds=1)["locks_released"] == 1
     assert not lock.exists()
+
+
+def test_atomic_json_retries_a_transient_windows_replace_lock(tmp_path, monkeypatch):
+    target = tmp_path / "queue-record.json"
+    original_replace = pc_sync.os.replace
+    calls = 0
+
+    def replace_with_one_transient_lock(source, destination):
+        nonlocal calls
+        calls += 1
+        if calls == 1:
+            raise PermissionError(5, "Access is denied")
+        return original_replace(source, destination)
+
+    monkeypatch.setattr(pc_sync.os, "replace", replace_with_one_transient_lock)
+    pc_sync._atomic_json(target, {"status": "SAFE"})
+
+    assert calls == 2
+    assert json.loads(target.read_text(encoding="utf-8")) == {"status": "SAFE"}
+    assert not list(tmp_path.glob("*.tmp"))

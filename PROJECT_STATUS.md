@@ -17,6 +17,12 @@
 
 ## 현재 완료
 
+- Harness v0.1 기반 정리 완료 (2026-08-24): 최상위 `AGENTS.md`를 작업 지도 역할로
+  정리하고, 활성 아키텍처·보안 규칙·운영 Runbook·설계 결정 문서와 작업 명세 템플릿을
+  추가했다. Harness v0.2에는 `scripts/harness_check.ps1`을 추가해 문서·작업 명세·검증
+  진입점의 연결을 먼저 확인한다. 통합 관제실에는 Harness 검증 화면과 로컬 검증 실행 버튼을
+  추가했다. `scripts/verify.ps1`은 이 검사를 선행한 뒤 격리된 테스트 경로에서 전체 테스트를
+  실행하며, 2026-08-24 실측 결과는 152 passed, 1 skipped다.
 - 노트북 Phi-4-mini 설치 및 GPU 구동
 - AleFrontier 전용 Phi 모델 및 한국어 정책
 - Ollama localhost 제한 및 인터넷 차단

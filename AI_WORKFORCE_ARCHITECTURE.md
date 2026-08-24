@@ -2,6 +2,10 @@
 
 > **[2026-08-17] 폐기된 초기 구상안. 구현 기준 아님.**
 >
+> **Harness status: archived reference only.** Do not use this document to
+> assign work or define permissions. The current operating architecture is
+> `docs/architecture.md`; active decisions are in `docs/decisions.md`.
+>
 > 이 문서는 노트북(Phi)과 PC(Qwen)가 **일을 나눠 갖는** 구조를 전제로 쓰였다.
 > 확정된 실제 원칙은 그 반대다.
 >

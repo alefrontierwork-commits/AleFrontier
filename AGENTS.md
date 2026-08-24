@@ -1,5 +1,23 @@
 # AleFrontier — Codex 작업 지침
 
+## Harness map
+
+This file is the entry point, not a full operating manual. Read only the
+documents needed for the task:
+
+- `PROJECT_STATUS.md`: current business and implementation status
+- `docs/architecture.md`: active Harness architecture and component ownership
+- `docs/security.md`: evidence, approval, and data-handling boundaries
+- `docs/runbook.md`: task lifecycle and verification commands
+- `docs/decisions.md`: active decisions and retired designs
+- `docs/harness-roadmap.md`: verification order and autonomy milestones
+- `specs/tasks/`: task-specific goals and acceptance criteria
+
+For any code or operational change, use the smallest safe change, run
+`scripts/harness_check.ps1` followed by `scripts/verify.ps1`, and report the commands and results. A failed or skipped
+verification is never a completed task. Do not treat a model response as
+evidence. High-risk or external actions always require explicit human approval.
+
 ## 사업 맥락
 
 1인 사업. 11월은 Fiverr 등 10개 채널에 **제품형 Gig**(한 번 만들어 반복 판매하는 다운로드

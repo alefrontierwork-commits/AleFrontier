@@ -3,6 +3,8 @@
 from __future__ import annotations
 
 import json
+import re
+import subprocess
 import sys
 import threading
 import tkinter as tk
@@ -75,6 +77,7 @@ from pc_sync import queue_paths
     "수금": ("수금 장부", "예정 금액과 입금 내역을 꼼꼼히 확인해요.", "₩"),
     "시스템": ("안전 설정", "자동화 상태와 자료 보관을 관리해요.", "⚙"),
     "블로그": ("블로그 생성", "블로그 원고를 자동으로 만들어요.", "✎"),
+    "Harness": ("Harness 관제", "AI 작업 규칙과 검증 결과를 한 화면에서 확인해요.", "◈"),
 }
 
 
@@ -94,6 +97,35 @@ def 날짜표시(value) -> str:
         return datetime.fromisoformat(value.replace("Z", "+00:00")).astimezone().strftime("%Y-%m-%d %H:%M")
     except (ValueError, TypeError):
         return str(value)
+
+
+def harness_workspace_root() -> Path:
+    """Find the workspace for source runs and the packaged Control Center."""
+    source_root = Path(__file__).resolve().parent.parent
+    executable = Path(sys.executable).resolve()
+    candidates = [source_root]
+    if getattr(sys, "frozen", False):
+        candidates.extend(executable.parent.parents)
+    for candidate in candidates:
+        if (candidate / "scripts" / "harness_check.ps1").is_file():
+            return candidate
+    return source_root
+
+
+def harness_command(full_verification: bool) -> list[str]:
+    script = "verify.ps1" if full_verification else "harness_check.ps1"
+    return ["powershell", "-NoProfile", "-ExecutionPolicy", "Bypass", "-File", str(harness_workspace_root() / "scripts" / script)]
+
+
+def parse_verification_output(output: str, return_code: int) -> dict:
+    """Convert safe, local verification console output into a display summary."""
+    match = re.search(r"(\d+) passed(?:, (\d+) skipped)?", output)
+    return {
+        "passed": return_code == 0 and "Harness check passed:" in output,
+        "tests_passed": int(match.group(1)) if match else None,
+        "tests_skipped": int(match.group(2) or 0) if match else None,
+        "output": output.strip(),
+    }
 
 
 def 정수변환(value: str, field: str, *, allow_empty: bool = True) -> int | None:
@@ -321,7 +353,7 @@ class 관제실(tk.Tk):
         tk.Label(brand_text, text="AleFrontier", bg=사이드색, fg="white", font=("맑은 고딕", 16, "bold"), anchor="w").pack(fill="x")
         tk.Label(brand_text, text="나만의 작은 관제실  ✦", bg=사이드색, fg="#E1D9F4", font=("맑은 고딕", 8), anchor="w").pack(fill="x")
         tk.Label(sidebar, text="  둘러보기", bg=사이드색, fg="#D9D0EF", font=("맑은 고딕", 9, "bold"), anchor="w").pack(fill="x", padx=18, pady=(0, 8))
-        for name, icon in (("홈", "⌂"), ("분석함", "◇"), ("검수", "✓"), ("업무", "▤"), ("고객", "♧"), ("수금", "₩"), ("블로그", "✎"), ("시스템", "⚙")):
+        for name, icon in (("홈", "⌂"), ("Harness", "◈"), ("분석함", "◇"), ("검수", "✓"), ("업무", "▤"), ("고객", "♧"), ("수금", "₩"), ("블로그", "✎"), ("시스템", "⚙")):
             button = tk.Button(sidebar, text=f"  {icon}    {name}", command=lambda n=name: self.show_page(n), bg=사이드색, fg="#FFFFFF", activebackground=사이드선택색, activeforeground="#FFFFFF", bd=0, anchor="w", font=("맑은 고딕", 10, "bold"), padx=18, pady=10, cursor="hand2", relief="flat")
             button.pack(fill="x", padx=11, pady=3)
             button.bind("<Enter>", lambda _event, b=button, n=name: b.configure(bg=사이드호버색) if self.current_page != n else None)
@@ -454,7 +486,7 @@ class 관제실(tk.Tk):
             button.configure(bg=사이드선택색 if key == name else 사이드색)
         for child in self.content.winfo_children():
             child.destroy()
-        {"홈": self.home, "분석함": self.analysis_box, "검수": self.review, "업무": self.works, "고객": self.customers, "수금": self.payments, "블로그": self.blog_page, "시스템": self.system}[name]()
+        {"홈": self.home, "Harness": self.harness, "분석함": self.analysis_box, "검수": self.review, "업무": self.works, "고객": self.customers, "수금": self.payments, "블로그": self.blog_page, "시스템": self.system}[name]()
 
     def refresh(self):
         self.show_page(self.current_page)
@@ -513,6 +545,75 @@ class 관제실(tk.Tk):
             table.insert("", "end", values=(item["title"], 상태명.get(item["status"], item["status"]), 우선순위명.get(item["priority"], item["priority"]), item.get("due_date") or "-"))
         if not works:
             table.insert("", "end", values=("아직 등록된 업무가 없어요  ♡", "-", "-", "-"))
+
+    def harness(self):
+        workspace = harness_workspace_root()
+        hero = tk.Frame(self.content, bg=연한보라색, highlightthickness=1, highlightbackground="#DDD1FA")
+        hero.pack(fill="x", pady=(0, 16))
+        tk.Label(hero, text="◈  AI 작업 환경 검증", bg=연한보라색, fg=사이드색, font=("맑은 고딕", 15, "bold"), anchor="w").pack(fill="x", padx=22, pady=(18, 3))
+        tk.Label(hero, text="작업 규칙 → 테스트 → 사람 승인 순서를 지키는지 먼저 확인합니다. 검증은 로컬에서만 실행되며 외부 작업을 수행하지 않습니다.", bg=연한보라색, fg=보조색, font=("맑은 고딕", 9), anchor="w", justify="left", wraplength=820).pack(fill="x", padx=22, pady=(0, 14))
+
+        cards = tk.Frame(self.content, bg=배경색)
+        cards.pack(fill="x")
+        for col in range(3):
+            cards.columnconfigure(col, weight=1)
+        self._card(cards, "1. Harness 계약", "먼저 확인", "문서·규칙·명세 연결", 0)
+        self._card(cards, "2. 전체 테스트", "그다음 실행", "Python 회귀 테스트", 1)
+        self._card(cards, "3. 외부 실행", "사람 승인", "자동 실행하지 않음", 2)
+
+        actions = tk.Frame(self.content, bg=카드색, highlightthickness=1, highlightbackground=테두리색)
+        actions.pack(fill="x", pady=(0, 16))
+        tk.Label(actions, text="검증 실행", bg=카드색, fg=본문색, font=("맑은 고딕", 13, "bold"), anchor="w").pack(fill="x", padx=20, pady=(16, 4))
+        tk.Label(actions, text=f"저장소: {workspace}", bg=카드색, fg=보조색, font=("맑은 고딕", 8), anchor="w").pack(fill="x", padx=20, pady=(0, 10))
+        buttons = tk.Frame(actions, bg=카드색)
+        buttons.pack(fill="x", padx=16, pady=(0, 16))
+        ttk.Button(buttons, text="Harness Check 실행", command=self.run_harness_check).pack(side="left", padx=4)
+        ttk.Button(buttons, text="전체 검증 실행", style="강조.TButton", command=self.run_full_verification).pack(side="left", padx=4)
+        ttk.Button(buttons, text="로드맵 열기", command=self.show_harness_roadmap).pack(side="left", padx=4)
+
+        result = tk.Frame(self.content, bg=카드색, highlightthickness=1, highlightbackground=테두리색)
+        result.pack(fill="both", expand=True)
+        tk.Label(result, text="최근 검증 결과", bg=카드색, fg=본문색, font=("맑은 고딕", 13, "bold"), anchor="w").pack(fill="x", padx=20, pady=(16, 2))
+        tk.Label(result, text="명령 출력에는 고객 데이터나 비밀값을 표시하지 않습니다.", bg=카드색, fg=보조색, font=("맑은 고딕", 8), anchor="w").pack(fill="x", padx=20)
+        self.harness_result_box = self._result_box(result)
+        self._show_result(self.harness_result_box, {"status": "READY", "next_step": "Harness Check 또는 전체 검증 실행", "roadmap": "docs/harness-roadmap.md"})
+
+    def _run_harness_command(self, full_verification: bool):
+        label = "전체 검증" if full_verification else "Harness Check"
+
+        def operation():
+            completed = subprocess.run(
+                harness_command(full_verification), cwd=harness_workspace_root(), capture_output=True,
+                text=True, encoding="utf-8", errors="replace", timeout=300,
+            )
+            output = "\n".join(part for part in (completed.stdout, completed.stderr) if part)
+            return {"command": " ".join(harness_command(full_verification)), "return_code": completed.returncode, **parse_verification_output(output, completed.returncode)}
+
+        def complete(result):
+            if hasattr(self, "harness_result_box") and self.harness_result_box.winfo_exists():
+                self._show_result(self.harness_result_box, result)
+            self.status_text.set(f"{label}: {'통과' if result['passed'] else '실패'}")
+
+        self._background(label, operation, complete)
+
+    def run_harness_check(self):
+        self._run_harness_command(False)
+
+    def run_full_verification(self):
+        self._run_harness_command(True)
+
+    def show_harness_roadmap(self):
+        path = harness_workspace_root() / "docs" / "harness-roadmap.md"
+        try:
+            content = path.read_text(encoding="utf-8")
+        except OSError as exc:
+            return self.error(exc, "로드맵 열기 실패")
+        dialog = 입력창(self, "Harness 검증 로드맵", width=780, height=620)
+        dialog.body.destroy()
+        text = tk.Text(dialog, wrap="word", relief="flat", font=("맑은 고딕", 10), bg="#FFFCFD", fg=본문색, padx=20, pady=16)
+        text.pack(fill="both", expand=True)
+        text.insert("1.0", content)
+        text.configure(state="disabled")
 
     def _tree(self, parent, columns):
         holder = tk.Frame(parent, bg=카드색)
