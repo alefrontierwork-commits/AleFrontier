@@ -418,7 +418,11 @@ class BlogApp(tk.Frame):
 
         tk.Label(opt_row, text="난이도:",
                  font=("Malgun Gothic", 10), bg=BG2, fg=FG).pack(side="left", padx=(12, 0))
-        self.topic_level_var = tk.StringVar(value="전체")
+        # "글 생성" 패널의 난이도 선택(self.level_var)을 그대로 따라간다.
+        # 별도로 어긋나 있으면 거기서 "초보"를 골라도 주제 풀은 계속 "전체" 난이도로 생성되는
+        # 혼란이 생기기 때문 (2026-08-26 실측 확인).
+        self.topic_level_var = tk.StringVar(value=self.level_var.get())
+        self.level_var.trace_add("write", lambda *_: self.topic_level_var.set(self.level_var.get()))
         ttk.Combobox(
             opt_row, textvariable=self.topic_level_var,
             values=["전체"] + LEVEL_NAMES, state="readonly",
