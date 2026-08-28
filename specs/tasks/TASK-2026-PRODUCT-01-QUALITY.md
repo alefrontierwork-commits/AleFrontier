@@ -44,7 +44,8 @@ without exposing internal source or test files.
 
 ## Completion record
 
-- Status: VERIFIED — Git commit and requested remote push are pending.
+- Status: COMPLETE — all verification passed; commit `826a8dd` was pushed to
+  `origin/codex/alefrontier-baseline-20260816`.
 - Files changed: `cleaning_script.gs`, `test_cleaning_script.mjs`,
   `build_workbook.py`, `qa_date_formula.py`, `data_cleaning_toolkit.xlsx`,
   `LISTING.md`, `PRODUCT_SCOPE.md`, `QUICK_START.md`,
@@ -71,5 +72,6 @@ without exposing internal source or test files.
     passed: 160 passed, 1 skipped.
 - Remaining risks: Buyer input must retain the documented header contract and
   correct any row marked for date review before using cleaned output.
-- Next action: commit and push the verified change set, then open the updated
-  workbook and buyer ZIP from another checkout before any external listing.
+- Next action: open the updated workbook and buyer ZIP from another checkout
+  before any external listing, then create the separate free data-checklist
+  asset for the blog-to-product path.
