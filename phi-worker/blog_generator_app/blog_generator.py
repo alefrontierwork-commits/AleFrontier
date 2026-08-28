@@ -31,8 +31,8 @@ from example_generator import generate_example_file
 # ── 설정 ──────────────────────────────────────────────────
 APP_DIR = Path(__file__).resolve().parent
 OUTPUT_DIR = APP_DIR / "output"      # 저장 폴더
-MIN_CHARS   = 5000               # 최소 글자 수 (Q&A 제외, 한국어 기준)
-MIN_WORDS_EN = 1500              # 최소 단어 수 (Q&A 제외, 영어 기준)
+MIN_CHARS   = 1500               # 최소 글자 수 (Q&A 제외, 한국어 기준)
+# 영어는 한국어 분량에 맞춰 작성하되 별도 숫자 기준 없음 (measure_length가 minimum=None 반환)
 MAX_RETRY   = 3                  # 최대 재시도 횟수
 QUALITY_PASS_SCORE = 35          # 50점 만점 중 통과 기준
 
@@ -409,18 +409,18 @@ def count_chars_without_qa(content: str) -> int:
         re.DOTALL | re.IGNORECASE
     )
     content_without_qa = qa_pattern.split(content)[0]
-    # 줄바꿈만 제거 (공백은 포함) — 한국어 5,000자 기준
+    # 줄바꿈만 제거 (공백은 포함) — 한국어 1,500자 기준
     return len(content_without_qa.replace("\n", ""))
 
 
-def measure_length(content: str, language: str = "한국어") -> tuple[int, int, str]:
+def measure_length(content: str, language: str = "한국어") -> tuple[int, int | None, str]:
     """
     언어별 분량 측정 — (측정값, 최소 기준, 단위) 반환.
-    한국어: Q&A 제외 글자 수 / 영어: Q&A 제외 단어 수.
+    한국어: Q&A 제외 글자 수 (기준 1,500자) / 영어: Q&A 제외 단어 수 (별도 숫자 기준 없음 — minimum=None).
     """
     if language == "English":
         from rule_checks import count_words_without_qa
-        return count_words_without_qa(content), MIN_WORDS_EN, "단어"
+        return count_words_without_qa(content), None, "단어"
     return count_chars_without_qa(content), MIN_CHARS, "자"
 
 
@@ -811,10 +811,13 @@ def run(category_num: int = None, topic: str = None, language: str = "한국어"
 
         # 분량 체크 (규칙 — LLM 호출 전 값싼 선검사)
         length, minimum, unit = measure_length(content, language)
-        print(f"   분량: {length:,}{unit} (기준: {minimum:,}{unit})")
-        if length < minimum:
-            print(f"   ⚠️ 분량 부족 — 재생성")
-            continue
+        if minimum is None:
+            print(f"   분량: {length:,}{unit} (한국어 {MIN_CHARS:,}자 분량 기준에 맞춰 작성 — 별도 숫자 기준 없음)")
+        else:
+            print(f"   분량: {length:,}{unit} (기준: {minimum:,}{unit})")
+            if length < minimum:
+                print(f"   ⚠️ 분량 부족 — 재생성")
+                continue
 
         # 규칙 검사 + LLM 품질 검사 결합 리포트
         report = build_review_report(category, topic, content, platform=platform, language=language)

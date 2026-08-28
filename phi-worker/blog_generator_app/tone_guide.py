@@ -20,7 +20,7 @@ STRUCTURE_RULE = """
 1. 서론 / Introduction
 2. 본론1: 개념 설명 / Main Part 1: Concept explanation
 3. 본론2: 실제 연습 1개 / Main Part 2: exactly ONE practical exercise
-4. FAQ: exactly 5 questions and answers
+4. FAQ: exactly 3 questions and answers
 5. 결론 / Conclusion
 Do not create three examples, multiple exercises, or extra major sections.
 """
@@ -167,7 +167,7 @@ SECTION_RULES = """
 - 스크린샷 없이도 따라할 수 있도록 UI 위치를 텍스트로 완전히 설명
 
 [Q&A]
-- 반드시 정확히 5개 작성 (4개 이하·6개 이상 모두 불합격)
+- 반드시 정확히 3개 작성 (2개 이하·4개 이상 모두 불합격)
 - 질문은 반드시 이 글의 주제와 본문 내용을 기반으로 작성 (엉뚱한 일반 질문 금지)
   예: 주제가 "Teams 채널 만들기"라면 → "채널 삭제는 어떻게 하나요?", "채널 이름을 바꾸고 싶은데 어디서 하나요?" 처럼 주제 연관 질문
 - 실제 독자가 글을 읽다가 생길 법한 궁금증 위주로 (검색창에 직접 칠 법한 질문)
@@ -197,7 +197,7 @@ PLATFORM_RULES = {
 - 단락은 2~3문장 이내로 짧게 끊기 (모바일 가독성)
 - 볼드(**굵게**)로 핵심 키워드 자주 강조
 - 첫 문장은 질문이나 공감으로 시작 (예: "혹시 이런 적 있으세요?")
-- 이모지 적극 사용 (✅ ❗ 💡 📌 등)
+- 이모지는 사용하지 말 것
 
 네이버 SEO 포인트:
 - 제목에 검색 키워드를 자연스럽게 2~3개 포함
@@ -205,7 +205,7 @@ PLATFORM_RULES = {
 - 소제목(##)마다 키워드 포함
 
 마무리 필수 요소:
-- "도움이 됐다면 공감 꾹 눌러주세요 😊"
+- "도움이 됐다면 공감 눌러주세요"
 - "궁금한 거 있으면 댓글로 남겨주세요!"
 - 마지막에 관련 해시태그 5개 이상 (예: #Office365 #엑셀초보 #오피스365사용법)
 """,
@@ -243,7 +243,7 @@ PLATFORM_RULES = {
 - 전문 용어 옆에 영문 병기 (예: 피벗 테이블(Pivot Table))
 
 구글 AdSense/SEO 포인트:
-- 제목과 H2에 상업적 키워드 포함 (예: "추천", "최고의", "2025년", "비교")
+- 제목과 H2에 상업적 키워드 포함 (예: "추천", "최고의", "2026년", "비교")
 - FAQ 섹션을 구조화된 Q&A 형식으로 작성 (FAQ Schema 적합)
 - 글 초반에 "결론 먼저" 제시 → 독자 이탈 방지, 체류시간 증가
 - 영어 키워드 자연스럽게 병기 (해외 검색 트래픽 유입)
@@ -293,7 +293,7 @@ def get_outline_prompt(category: str, topic: str, platform: str = "티스토리"
 아래 조건에 맞는 목차를 생성해주세요:
 1. 주제와 완전히 일치하는 내용으로만 구성
 2. 선택한 난이도({level})의 독자 수준과 결과물에 맞게 구성
-3. 서론 / 본문1 / 본문2(예제 3종) / Q&A / 결론 구조 유지
+3. 서론 / 본문1 / 본문2(실습 1개) / Q&A / 결론 구조 유지
 4. 각 섹션에 다룰 내용을 1~2줄로 설명
 5. {platform} 플랫폼 특성에 맞게 소제목 스타일 조정
 6. 목차의 모든 내용은 반드시 "{language}"로 작성
@@ -301,10 +301,8 @@ def get_outline_prompt(category: str, topic: str, platform: str = "티스토리"
 출력 형식:
 - 서론: [내용 설명]
 - 본문1: [내용 설명]
-- 본문2 예제1: [내용 설명]
-- 본문2 예제2: [내용 설명]
-- 본문2 예제3: [내용 설명]
-- Q&A: [예상 질문 정확히 5개]
+- 본문2 실습: [내용 설명]
+- Q&A: [예상 질문 정확히 3개]
 - 결론: [내용 설명]
 """
 
@@ -350,7 +348,7 @@ def get_content_prompt(category: str, topic: str, outline: str, platform: str = 
         if bilingual else
         "- English translation has no separate length limit; preserve the fixed structure and meaning"
         if is_en else
-        "- Q&A를 제외한 전체 글자 수 5,000자 이상 (공백 포함 기준 — 반드시 충족)"
+        "- Q&A를 제외한 전체 글자 수 1,500자 이상 (공백 포함 기준 — 반드시 충족)"
     )
     year_rule = (
         '- 연도 표기는 "as of 2026"으로 통일 (2024·2025 표기 절대 금지)'
@@ -382,11 +380,11 @@ def get_content_prompt(category: str, topic: str, outline: str, platform: str = 
 
 추가 규칙:
 {length_rule}
-- Q&A는 반드시 정확히 5개 작성 (4개 이하·6개 이상 불합격)
+- Q&A는 반드시 정확히 3개 작성 (2개 이하·4개 이상 불합격)
 - Q&A 질문은 이 글의 주제·내용과 직접 연관된 것만 (엉뚱한 일반 질문 금지)
 - Q&A 답변은 반드시 5줄 이상 — 이유·방법·경로·예시 포함, 단순 한두 줄 답변은 불합격
 - 본문1은 개념 3~5개를 각각 4~6문장으로 충분히 설명할 것
-- 본문2의 예제 3종은 각 예제마다 STEP을 5개 이상 포함, 실제로 따라할 수 있는 구체적인 내용
+- 본문2의 실습 1개는 STEP을 5개 이상 포함하고, 실제로 따라할 수 있는 구체적인 내용
 - 오류 재현 상황은 반드시 포함
 - 사람이 직접 쓴 것처럼 자연스럽게 작성
 - 절대 "오늘은 ~에 대해 알아보겠습니다"로 시작 금지
@@ -472,7 +470,7 @@ def get_quality_check_prompt(category: str, topic: str, content: str, platform: 
 1. topic_fit    — 주제 일치도: 글 전체가 "{topic}"에 집중되어 있는가?
 2. beginner     — 난이도 적합도: 글의 깊이와 설명이 선택 난이도({level})에 적합한가? 중급 이상이라면 초보 설명에 머물지 않는가?
 3. naturalness  — 자연스러움: 사람이 쓴 것처럼 자연스러운가? ({language} 기준)
-4. examples     — 응용 완성도: 실제 수요가 있는 문제 3개, 입력/출력, 검증 기준, 실패 시 수정법, 재사용 산출물이 있는가?
+4. examples     — 응용 완성도: 실제 수요가 있는 문제 1개에 입력/출력, 검증 기준, 실패 시 수정법, 재사용 산출물이 있는가?
 5. platform_fit — 플랫폼 적합도: {platform} 플랫폼 특화 규칙이 잘 반영됐는가?
 
 반드시 아래 JSON 형식으로만 답하세요. 코드블록(```)이나 다른 설명 없이 순수 JSON만 출력합니다.
@@ -514,7 +512,7 @@ def get_revise_prompt(category: str, topic: str, content: str, outline: str,
     length_rule = ("- Korean text 2,000자 이하 + 각 블록 직후 English translation"
                    if bilingual else
                    "- English translation has no separate length limit; preserve the fixed structure and meaning"
-                   if is_en else "- Q&A 제외 본문 5,000자 이상")
+                   if is_en else "- Q&A 제외 본문 1,500자 이상")
     year_rule = ('- 연도 표기는 "as of 2026"으로 통일 (2024·2025 금지)'
                  if is_en else '- 연도 표기는 "2026년 기준"으로 통일 (2024·2025 금지)')
 
@@ -539,7 +537,7 @@ def get_revise_prompt(category: str, topic: str, content: str, outline: str,
 
 [수정 시 반드시 지킬 것]
 - 글 전체를 "{language}" 언어로 유지
-- Q&A는 정확히 5개 (주제와 직접 연관, 답변 5줄 이상)
+- Q&A는 정확히 3개 (주제와 직접 연관, 답변 5줄 이상)
 {length_rule}
 {year_rule}
 - 메뉴/버튼 위치는 "[메뉴] → [옵션]" 경로 형식, 클릭 단계는 ①②③ 번호

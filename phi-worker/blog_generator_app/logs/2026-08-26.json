@@ -1,0 +1,28 @@
+[
+  {
+    "timestamp": "2026-08-26T23:36:58.981748",
+    "category": "Office 365",
+    "topic": "워드 맞춤법 검사 기능 사용법, 빨간 줄 안 없어질 때 해결 방법",
+    "platform": "네이버",
+    "language": "한글+English 병렬",
+    "chars": 4379,
+    "quality_score": 0,
+    "success": false,
+    "file": "C:\\AleFrontier\\phi-worker\\blog_generator_app\\output\\Office 365\\네이버\\20260826_2336_naver_워드 맞춤법 검사 기능 사용법, 빨간 줄 안 없어질 때.md",
+    "review_saved": null,
+    "registered": null
+  },
+  {
+    "timestamp": "2026-08-26T23:49:36.809030",
+    "category": "Office 365",
+    "topic": "워드 맞춤법 검사 기능 사용법, 빨간 줄 안 없어질 때 해결 방법",
+    "platform": "네이버",
+    "language": "한글+English 병렬",
+    "chars": 4191,
+    "quality_score": 0,
+    "success": false,
+    "file": "C:\\AleFrontier\\phi-worker\\blog_generator_app\\output\\Office 365\\네이버\\20260826_2348_naver_워드 맞춤법 검사 기능 사용법, 빨간 줄 안 없어질 때.md",
+    "review_saved": null,
+    "registered": null
+  }
+]

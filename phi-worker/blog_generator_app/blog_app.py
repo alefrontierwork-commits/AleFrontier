@@ -133,7 +133,7 @@ class BlogApp(tk.Frame):
         header.pack(fill="x")
         tk.Label(header, text="✦  블로그 글 자동 생성기",
                  font=("Malgun Gothic", 17, "bold"), bg=BG2, fg=ACCENT).pack()
-        tk.Label(header, text="Claude 우선 · Codex 대체  |  카테고리 11종  |  중복 방지  |  5,000자 보장",
+        tk.Label(header, text="Claude 우선 · Codex 대체  |  카테고리 11종  |  중복 방지  |  1,500자 보장",
                  font=("Malgun Gothic", 9), bg=BG2, fg=FG2).pack(pady=(2, 0))
 
         # 메인
@@ -227,7 +227,7 @@ class BlogApp(tk.Frame):
             rb.pack(side="left", padx=2)
 
         platform_desc = {
-            "네이버": "구어체·이모지·해시태그·공감 유도",
+            "네이버": "구어체·해시태그·공감 유도",
             "티스토리": "구글 SEO·H2/H3 구조·기술적 정확성",
             "블로그스팟": "AdSense 친화·영문 키워드 병기·FAQ 구조",
         }
@@ -257,8 +257,8 @@ class BlogApp(tk.Frame):
                 cursor="hand2",
             ).pack(side="left", padx=2)
         lang_desc = {
-            "한국어": "5,000자 기준 · 한국어 존댓말",
-            "English": "1,500단어 기준 · 자연스러운 영어",
+            "한국어": "1,500자 기준 · 한국어 존댓말",
+            "English": "한글 기준 분량에 맞춰 작성 · 자연스러운 영어",
         }
         self.lang_desc_var = tk.StringVar(value=lang_desc.get("한국어", ""))
         self.language_var.trace_add("write", lambda *_: self.lang_desc_var.set(
@@ -729,10 +729,13 @@ class BlogApp(tk.Frame):
                 content = new_content
 
                 length, minimum, unit = measure_length(content, language)
-                self._log(self.log_box, f"  {length:,}{unit}\n",
-                          "ok" if length >= minimum else "warn")
-                if length < minimum:
-                    self._log(self.log_box, "  ⚠ 분량 부족\n", "warn"); continue
+                if minimum is None:
+                    self._log(self.log_box, f"  {length:,}{unit} (기준 없음 — 한글 분량 기준에 맞춰 작성)\n", "ok")
+                else:
+                    self._log(self.log_box, f"  {length:,}{unit}\n",
+                              "ok" if length >= minimum else "warn")
+                    if length < minimum:
+                        self._log(self.log_box, "  ⚠ 분량 부족\n", "warn"); continue
 
                 self._log(self.log_box, "🧪  품질 검사 중... (규칙 + LLM)", "dim")
                 self._set_status("품질 검사 중...")
