@@ -1,0 +1,1331 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//AleFrontier//Revised Plan//KO
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:alefrontier-revised-hack-1@local
+DTSTAMP:20260827T000000Z
+DTSTART;VALUE=DATE:20260828
+DTEND;VALUE=DATE:20260829
+SUMMARY:프로젝트 A-1
+DESCRIPTION:프로젝트명: OpenCV AI Competition 2026\n프로젝트 코드: A-1\n분류: 일반 참가 가능 해커톤\n세부 작업: OpenCV 요구사항 체크리스트·재사용 자산 선정\n할 일: 일정에 적힌 범위를 실제 산출물로 완료하고 관련 링크와 결정 사항을 작업 기록에 남긴다.\n산출물: 당일 작업 결과\, 결정 사항\, 다음 작업 입력값이 남은 진행 기록\n완료 조건: 산출물을 다시 열거나 실행해 확인하고\, 막힌 항목·남은 위험·다음 행동을 기록한다.\n운영 원칙: 모든 대회를 준비하며 주력/비주력으로 나누지 않는다. 실제 고객 데이터는 사용하지 않는다. 일요일 작업은 토요일에 앞당겨 처리한다.
+END:VEVENT
+BEGIN:VEVENT
+UID:alefrontier-revised-hack-2@local
+DTSTAMP:20260827T000000Z
+DTSTART;VALUE=DATE:20260829
+DTEND;VALUE=DATE:20260830
+SUMMARY:프로젝트 A-1
+DESCRIPTION:프로젝트명: OpenCV AI Competition 2026\n프로젝트 코드: A-1\n분류: 일반 참가 가능 해커톤\n세부 작업: OpenCV 5·AWS 개발환경과 최소 파이프라인 검증\n할 일: 일정에 적힌 범위를 실제 산출물로 완료하고 관련 링크와 결정 사항을 작업 기록에 남긴다.\n산출물: 실행 명령\, 테스트 또는 측정 결과\, 실패 사례와 수정 내역\n완료 조건: 산출물을 다시 열거나 실행해 확인하고\, 막힌 항목·남은 위험·다음 행동을 기록한다.\n운영 원칙: 모든 대회를 준비하며 주력/비주력으로 나누지 않는다. 실제 고객 데이터는 사용하지 않는다. 일요일 작업은 토요일에 앞당겨 처리한다.
+END:VEVENT
+BEGIN:VEVENT
+UID:alefrontier-revised-hack-3@local
+DTSTAMP:20260827T000000Z
+DTSTART;VALUE=DATE:20260829
+DTEND;VALUE=DATE:20260830
+SUMMARY:프로젝트 A
+DESCRIPTION:프로젝트명: 일반 참가 해커톤 통합 운영\n프로젝트 코드: A\n분류: 일반 참가 가능 해커톤\n세부 작업: OpenCV 아키텍처 작성·AI Solution 지원 자료 정리\n할 일: 일정에 적힌 범위를 실제 산출물로 완료하고 관련 링크와 결정 사항을 작업 기록에 남긴다.\n산출물: 참가 자격 재확인 기록\, 제출한 신청서 사본 또는 접수 확인 화면\n완료 조건: 산출물을 다시 열거나 실행해 확인하고\, 막힌 항목·남은 위험·다음 행동을 기록한다.\n운영 원칙: 모든 대회를 준비하며 주력/비주력으로 나누지 않는다. 실제 고객 데이터는 사용하지 않는다. 일요일 작업은 토요일에 앞당겨 처리한다.
+END:VEVENT
+BEGIN:VEVENT
+UID:alefrontier-revised-hack-4@local
+DTSTAMP:20260827T000000Z
+DTSTART;VALUE=DATE:20260831
+DTEND;VALUE=DATE:20260901
+SUMMARY:프로젝트 A
+DESCRIPTION:프로젝트명: 일반 참가 해커톤 통합 운영\n프로젝트 코드: A\n분류: 일반 참가 가능 해커톤\n세부 작업: AI Solution Makers 지원·SustainableFinance 참가 신청\n할 일: 일정에 적힌 범위를 실제 산출물로 완료하고 관련 링크와 결정 사항을 작업 기록에 남긴다.\n산출물: 참가 자격 재확인 기록\, 제출한 신청서 사본 또는 접수 확인 화면\n완료 조건: 산출물을 다시 열거나 실행해 확인하고\, 막힌 항목·남은 위험·다음 행동을 기록한다.\n운영 원칙: 모든 대회를 준비하며 주력/비주력으로 나누지 않는다. 실제 고객 데이터는 사용하지 않는다. 일요일 작업은 토요일에 앞당겨 처리한다.
+END:VEVENT
+BEGIN:VEVENT
+UID:alefrontier-revised-hack-5@local
+DTSTAMP:20260827T000000Z
+DTSTART;VALUE=DATE:20260901
+DTEND;VALUE=DATE:20260902
+SUMMARY:프로젝트 A
+DESCRIPTION:프로젝트명: 일반 참가 해커톤 통합 운영\n프로젝트 코드: A\n분류: 일반 참가 가능 해커톤\n세부 작업: SustainableFinance 주제 확인·OpenCV 작업 보드 초기화\n할 일: 일정에 적힌 범위를 실제 산출물로 완료하고 관련 링크와 결정 사항을 작업 기록에 남긴다.\n산출물: 문제 정의\, 대상 사용자\, 성공 지표\, 범위 밖 항목이 포함된 1페이지 결정 기록\n완료 조건: 산출물을 다시 열거나 실행해 확인하고\, 막힌 항목·남은 위험·다음 행동을 기록한다.\n운영 원칙: 모든 대회를 준비하며 주력/비주력으로 나누지 않는다. 실제 고객 데이터는 사용하지 않는다. 일요일 작업은 토요일에 앞당겨 처리한다.
+END:VEVENT
+BEGIN:VEVENT
+UID:alefrontier-revised-hack-6@local
+DTSTAMP:20260827T000000Z
+DTSTART;VALUE=DATE:20260902
+DTEND;VALUE=DATE:20260903
+SUMMARY:프로젝트 A-1
+DESCRIPTION:프로젝트명: OpenCV AI Competition 2026\n프로젝트 코드: A-1\n분류: 일반 참가 가능 해커톤\n세부 작업: OpenCV 데이터 구조·기준선 구현\n할 일: 일정에 적힌 범위를 실제 산출물로 완료하고 관련 링크와 결정 사항을 작업 기록에 남긴다.\n산출물: 실행 가능한 코드 또는 데모\, 최소 테스트\, 현재 한계가 적힌 작업 기록\n완료 조건: 산출물을 다시 열거나 실행해 확인하고\, 막힌 항목·남은 위험·다음 행동을 기록한다.\n운영 원칙: 모든 대회를 준비하며 주력/비주력으로 나누지 않는다. 실제 고객 데이터는 사용하지 않는다. 일요일 작업은 토요일에 앞당겨 처리한다.
+END:VEVENT
+BEGIN:VEVENT
+UID:alefrontier-revised-hack-7@local
+DTSTAMP:20260827T000000Z
+DTSTART;VALUE=DATE:20260903
+DTEND;VALUE=DATE:20260904
+SUMMARY:프로젝트 A-2
+DESCRIPTION:프로젝트명: Wanted AI Championship 2026\n프로젝트 코드: A-2\n분류: 일반 참가 가능 해커톤\n세부 작업: 원티드 출품 서비스 문제·핵심 기능·배포 방식 확정\n할 일: 일정에 적힌 범위를 실제 산출물로 완료하고 관련 링크와 결정 사항을 작업 기록에 남긴다.\n산출물: 최종 제출 링크\, 제출 시각\, 접수 확인 화면\, 제출 파일 체크섬\n완료 조건: 산출물을 다시 열거나 실행해 확인하고\, 막힌 항목·남은 위험·다음 행동을 기록한다.\n운영 원칙: 모든 대회를 준비하며 주력/비주력으로 나누지 않는다. 실제 고객 데이터는 사용하지 않는다. 일요일 작업은 토요일에 앞당겨 처리한다.
+END:VEVENT
+BEGIN:VEVENT
+UID:alefrontier-revised-hack-8@local
+DTSTAMP:20260827T000000Z
+DTSTART;VALUE=DATE:20260904
+DTEND;VALUE=DATE:20260905
+SUMMARY:프로젝트 A-2
+DESCRIPTION:프로젝트명: Wanted AI Championship 2026\n프로젝트 코드: A-2\n분류: 일반 참가 가능 해커톤\n세부 작업: 원티드 서비스 화면 골격·배포 환경 구성\n할 일: 일정에 적힌 범위를 실제 산출물로 완료하고 관련 링크와 결정 사항을 작업 기록에 남긴다.\n산출물: 실행 가능한 코드 또는 데모\, 최소 테스트\, 현재 한계가 적힌 작업 기록\n완료 조건: 산출물을 다시 열거나 실행해 확인하고\, 막힌 항목·남은 위험·다음 행동을 기록한다.\n운영 원칙: 모든 대회를 준비하며 주력/비주력으로 나누지 않는다. 실제 고객 데이터는 사용하지 않는다. 일요일 작업은 토요일에 앞당겨 처리한다.
+END:VEVENT
+BEGIN:VEVENT
+UID:alefrontier-revised-hack-9@local
+DTSTAMP:20260827T000000Z
+DTSTART;VALUE=DATE:20260905
+DTEND;VALUE=DATE:20260906
+SUMMARY:프로젝트 A-1
+DESCRIPTION:프로젝트명: OpenCV AI Competition 2026\n프로젝트 코드: A-1\n분류: 일반 참가 가능 해커톤\n세부 작업: OpenCV 기준선 측정·실패 사례 기록\n할 일: 일정에 적힌 범위를 실제 산출물로 완료하고 관련 링크와 결정 사항을 작업 기록에 남긴다.\n산출물: 실행 명령\, 테스트 또는 측정 결과\, 실패 사례와 수정 내역\n완료 조건: 산출물을 다시 열거나 실행해 확인하고\, 막힌 항목·남은 위험·다음 행동을 기록한다.\n운영 원칙: 모든 대회를 준비하며 주력/비주력으로 나누지 않는다. 실제 고객 데이터는 사용하지 않는다. 일요일 작업은 토요일에 앞당겨 처리한다.
+END:VEVENT
+BEGIN:VEVENT
+UID:alefrontier-revised-hack-10@local
+DTSTAMP:20260827T000000Z
+DTSTART;VALUE=DATE:20260905
+DTEND;VALUE=DATE:20260906
+SUMMARY:프로젝트 A-1
+DESCRIPTION:프로젝트명: OpenCV AI Competition 2026\n프로젝트 코드: A-1\n분류: 일반 참가 가능 해커톤\n세부 작업: 주간 회고·OpenCV 범위 축소·다음 주 구현 목록 확정\n할 일: 일정에 적힌 범위를 실제 산출물로 완료하고 관련 링크와 결정 사항을 작업 기록에 남긴다.\n산출물: 실행 가능한 코드 또는 데모\, 최소 테스트\, 현재 한계가 적힌 작업 기록\n완료 조건: 산출물을 다시 열거나 실행해 확인하고\, 막힌 항목·남은 위험·다음 행동을 기록한다.\n운영 원칙: 모든 대회를 준비하며 주력/비주력으로 나누지 않는다. 실제 고객 데이터는 사용하지 않는다. 일요일 작업은 토요일에 앞당겨 처리한다.
+END:VEVENT
+BEGIN:VEVENT
+UID:alefrontier-revised-hack-11@local
+DTSTAMP:20260827T000000Z
+DTSTART;VALUE=DATE:20260907
+DTEND;VALUE=DATE:20260908
+SUMMARY:프로젝트 A
+DESCRIPTION:프로젝트명: 일반 참가 해커톤 통합 운영\n프로젝트 코드: A\n분류: 일반 참가 가능 해커톤\n세부 작업: OpenCV 상세 설계 확정·Hack Apertus 접근 방법 조사\n할 일: 일정에 적힌 범위를 실제 산출물로 완료하고 관련 링크와 결정 사항을 작업 기록에 남긴다.\n산출물: 문제 정의\, 대상 사용자\, 성공 지표\, 범위 밖 항목이 포함된 1페이지 결정 기록\n완료 조건: 산출물을 다시 열거나 실행해 확인하고\, 막힌 항목·남은 위험·다음 행동을 기록한다.\n운영 원칙: 모든 대회를 준비하며 주력/비주력으로 나누지 않는다. 실제 고객 데이터는 사용하지 않는다. 일요일 작업은 토요일에 앞당겨 처리한다.
+END:VEVENT
+BEGIN:VEVENT
+UID:alefrontier-revised-hack-12@local
+DTSTAMP:20260827T000000Z
+DTSTART;VALUE=DATE:20260908
+DTEND;VALUE=DATE:20260909
+SUMMARY:프로젝트 A-1
+DESCRIPTION:프로젝트명: OpenCV AI Competition 2026\n프로젝트 코드: A-1\n분류: 일반 참가 가능 해커톤\n세부 작업: OpenCV 핵심 기능 1 구현\n할 일: 일정에 적힌 범위를 실제 산출물로 완료하고 관련 링크와 결정 사항을 작업 기록에 남긴다.\n산출물: 실행 가능한 코드 또는 데모\, 최소 테스트\, 현재 한계가 적힌 작업 기록\n완료 조건: 산출물을 다시 열거나 실행해 확인하고\, 막힌 항목·남은 위험·다음 행동을 기록한다.\n운영 원칙: 모든 대회를 준비하며 주력/비주력으로 나누지 않는다. 실제 고객 데이터는 사용하지 않는다. 일요일 작업은 토요일에 앞당겨 처리한다.
+END:VEVENT
+BEGIN:VEVENT
+UID:alefrontier-revised-hack-13@local
+DTSTAMP:20260827T000000Z
+DTSTART;VALUE=DATE:20260909
+DTEND;VALUE=DATE:20260910
+SUMMARY:프로젝트 A-1
+DESCRIPTION:프로젝트명: OpenCV AI Competition 2026\n프로젝트 코드: A-1\n분류: 일반 참가 가능 해커톤\n세부 작업: OpenCV 핵심 기능 2 구현\n할 일: 일정에 적힌 범위를 실제 산출물로 완료하고 관련 링크와 결정 사항을 작업 기록에 남긴다.\n산출물: 실행 가능한 코드 또는 데모\, 최소 테스트\, 현재 한계가 적힌 작업 기록\n완료 조건: 산출물을 다시 열거나 실행해 확인하고\, 막힌 항목·남은 위험·다음 행동을 기록한다.\n운영 원칙: 모든 대회를 준비하며 주력/비주력으로 나누지 않는다. 실제 고객 데이터는 사용하지 않는다. 일요일 작업은 토요일에 앞당겨 처리한다.
+END:VEVENT
+BEGIN:VEVENT
+UID:alefrontier-revised-hack-14@local
+DTSTAMP:20260827T000000Z
+DTSTART;VALUE=DATE:20260910
+DTEND;VALUE=DATE:20260911
+SUMMARY:프로젝트 A
+DESCRIPTION:프로젝트명: 일반 참가 해커톤 통합 운영\n프로젝트 코드: A\n분류: 일반 참가 가능 해커톤\n세부 작업: OpenCV 핵심 기능 3 구현·SustainableFinance 주간 작업\n할 일: 일정에 적힌 범위를 실제 산출물로 완료하고 관련 링크와 결정 사항을 작업 기록에 남긴다.\n산출물: 실행 가능한 코드 또는 데모\, 최소 테스트\, 현재 한계가 적힌 작업 기록\n완료 조건: 산출물을 다시 열거나 실행해 확인하고\, 막힌 항목·남은 위험·다음 행동을 기록한다.\n운영 원칙: 모든 대회를 준비하며 주력/비주력으로 나누지 않는다. 실제 고객 데이터는 사용하지 않는다. 일요일 작업은 토요일에 앞당겨 처리한다.
+END:VEVENT
+BEGIN:VEVENT
+UID:alefrontier-revised-hack-15@local
+DTSTAMP:20260827T000000Z
+DTSTART;VALUE=DATE:20260911
+DTEND;VALUE=DATE:20260912
+SUMMARY:프로젝트 A-1
+DESCRIPTION:프로젝트명: OpenCV AI Competition 2026\n프로젝트 코드: A-1\n분류: 일반 참가 가능 해커톤\n세부 작업: OpenCV 기능 통합·자동 테스트 작성\n할 일: 일정에 적힌 범위를 실제 산출물로 완료하고 관련 링크와 결정 사항을 작업 기록에 남긴다.\n산출물: 실행 명령\, 테스트 또는 측정 결과\, 실패 사례와 수정 내역\n완료 조건: 산출물을 다시 열거나 실행해 확인하고\, 막힌 항목·남은 위험·다음 행동을 기록한다.\n운영 원칙: 모든 대회를 준비하며 주력/비주력으로 나누지 않는다. 실제 고객 데이터는 사용하지 않는다. 일요일 작업은 토요일에 앞당겨 처리한다.
+END:VEVENT
+BEGIN:VEVENT
+UID:alefrontier-revised-hack-16@local
+DTSTAMP:20260827T000000Z
+DTSTART;VALUE=DATE:20260912
+DTEND;VALUE=DATE:20260913
+SUMMARY:프로젝트 A-1
+DESCRIPTION:프로젝트명: OpenCV AI Competition 2026\n프로젝트 코드: A-1\n분류: 일반 참가 가능 해커톤\n세부 작업: OpenCV 데모 v0 배포·실제 입력 검증\n할 일: 일정에 적힌 범위를 실제 산출물로 완료하고 관련 링크와 결정 사항을 작업 기록에 남긴다.\n산출물: 실행 명령\, 테스트 또는 측정 결과\, 실패 사례와 수정 내역\n완료 조건: 산출물을 다시 열거나 실행해 확인하고\, 막힌 항목·남은 위험·다음 행동을 기록한다.\n운영 원칙: 모든 대회를 준비하며 주력/비주력으로 나누지 않는다. 실제 고객 데이터는 사용하지 않는다. 일요일 작업은 토요일에 앞당겨 처리한다.
+END:VEVENT
+BEGIN:VEVENT
+UID:alefrontier-revised-hack-17@local
+DTSTAMP:20260827T000000Z
+DTSTART;VALUE=DATE:20260912
+DTEND;VALUE=DATE:20260913
+SUMMARY:프로젝트 A-1
+DESCRIPTION:프로젝트명: OpenCV AI Competition 2026\n프로젝트 코드: A-1\n분류: 일반 참가 가능 해커톤\n세부 작업: OpenCV 사용자 흐름 점검·개선 백로그 정리\n할 일: 일정에 적힌 범위를 실제 산출물로 완료하고 관련 링크와 결정 사항을 작업 기록에 남긴다.\n산출물: 당일 작업 결과\, 결정 사항\, 다음 작업 입력값이 남은 진행 기록\n완료 조건: 산출물을 다시 열거나 실행해 확인하고\, 막힌 항목·남은 위험·다음 행동을 기록한다.\n운영 원칙: 모든 대회를 준비하며 주력/비주력으로 나누지 않는다. 실제 고객 데이터는 사용하지 않는다. 일요일 작업은 토요일에 앞당겨 처리한다.
+END:VEVENT
+BEGIN:VEVENT
+UID:alefrontier-revised-hack-18@local
+DTSTAMP:20260827T000000Z
+DTSTART;VALUE=DATE:20260914
+DTEND;VALUE=DATE:20260915
+SUMMARY:프로젝트 A-2
+DESCRIPTION:프로젝트명: Wanted AI Championship 2026\n프로젝트 코드: A-2\n분류: 일반 참가 가능 해커톤\n세부 작업: 원티드 핵심 기능 1 구현\n할 일: 일정에 적힌 범위를 실제 산출물로 완료하고 관련 링크와 결정 사항을 작업 기록에 남긴다.\n산출물: 실행 가능한 코드 또는 데모\, 최소 테스트\, 현재 한계가 적힌 작업 기록\n완료 조건: 산출물을 다시 열거나 실행해 확인하고\, 막힌 항목·남은 위험·다음 행동을 기록한다.\n운영 원칙: 모든 대회를 준비하며 주력/비주력으로 나누지 않는다. 실제 고객 데이터는 사용하지 않는다. 일요일 작업은 토요일에 앞당겨 처리한다.
+END:VEVENT
+BEGIN:VEVENT
+UID:alefrontier-revised-hack-19@local
+DTSTAMP:20260827T000000Z
+DTSTART;VALUE=DATE:20260915
+DTEND;VALUE=DATE:20260916
+SUMMARY:프로젝트 A
+DESCRIPTION:프로젝트명: 일반 참가 해커톤 통합 운영\n프로젝트 코드: A\n분류: 일반 참가 가능 해커톤\n세부 작업: 원티드 핵심 기능 2 구현·AI Solution 선발 상태 확인\n할 일: 일정에 적힌 범위를 실제 산출물로 완료하고 관련 링크와 결정 사항을 작업 기록에 남긴다.\n산출물: 실행 가능한 코드 또는 데모\, 최소 테스트\, 현재 한계가 적힌 작업 기록\n완료 조건: 산출물을 다시 열거나 실행해 확인하고\, 막힌 항목·남은 위험·다음 행동을 기록한다.\n운영 원칙: 모든 대회를 준비하며 주력/비주력으로 나누지 않는다. 실제 고객 데이터는 사용하지 않는다. 일요일 작업은 토요일에 앞당겨 처리한다.
+END:VEVENT
+BEGIN:VEVENT
+UID:alefrontier-revised-hack-20@local
+DTSTAMP:20260827T000000Z
+DTSTART;VALUE=DATE:20260916
+DTEND;VALUE=DATE:20260917
+SUMMARY:프로젝트 A-3
+DESCRIPTION:프로젝트명: Hack Apertus\n프로젝트 코드: A-3\n분류: 일반 참가 가능 해커톤\n세부 작업: Hack Apertus 트랙 결정·모델 실험 시작\n할 일: 일정에 적힌 범위를 실제 산출물로 완료하고 관련 링크와 결정 사항을 작업 기록에 남긴다.\n산출물: 문제 정의\, 대상 사용자\, 성공 지표\, 범위 밖 항목이 포함된 1페이지 결정 기록\n완료 조건: 산출물을 다시 열거나 실행해 확인하고\, 막힌 항목·남은 위험·다음 행동을 기록한다.\n운영 원칙: 모든 대회를 준비하며 주력/비주력으로 나누지 않는다. 실제 고객 데이터는 사용하지 않는다. 일요일 작업은 토요일에 앞당겨 처리한다.
+END:VEVENT
+BEGIN:VEVENT
+UID:alefrontier-revised-hack-21@local
+DTSTAMP:20260827T000000Z
+DTSTART;VALUE=DATE:20260917
+DTEND;VALUE=DATE:20260918
+SUMMARY:프로젝트 A-2
+DESCRIPTION:프로젝트명: Wanted AI Championship 2026\n프로젝트 코드: A-2\n분류: 일반 참가 가능 해커톤\n세부 작업: 원티드 서비스 배포·오류 처리·소개 문구 작성\n할 일: 일정에 적힌 범위를 실제 산출물로 완료하고 관련 링크와 결정 사항을 작업 기록에 남긴다.\n산출물: 실행 가능한 코드 또는 데모\, 최소 테스트\, 현재 한계가 적힌 작업 기록\n완료 조건: 산출물을 다시 열거나 실행해 확인하고\, 막힌 항목·남은 위험·다음 행동을 기록한다.\n운영 원칙: 모든 대회를 준비하며 주력/비주력으로 나누지 않는다. 실제 고객 데이터는 사용하지 않는다. 일요일 작업은 토요일에 앞당겨 처리한다.
+END:VEVENT
+BEGIN:VEVENT
+UID:alefrontier-revised-hack-22@local
+DTSTAMP:20260827T000000Z
+DTSTART;VALUE=DATE:20260918
+DTEND;VALUE=DATE:20260919
+SUMMARY:프로젝트 A-2
+DESCRIPTION:프로젝트명: Wanted AI Championship 2026\n프로젝트 코드: A-2\n분류: 일반 참가 가능 해커톤\n세부 작업: 원티드 참가 등록 완료 - 23:59 마감\n할 일: 일정에 적힌 범위를 실제 산출물로 완료하고 관련 링크와 결정 사항을 작업 기록에 남긴다.\n산출물: 참가 자격 재확인 기록\, 제출한 신청서 사본 또는 접수 확인 화면\n완료 조건: 산출물을 다시 열거나 실행해 확인하고\, 막힌 항목·남은 위험·다음 행동을 기록한다.\n운영 원칙: 모든 대회를 준비하며 주력/비주력으로 나누지 않는다. 실제 고객 데이터는 사용하지 않는다. 일요일 작업은 토요일에 앞당겨 처리한다.
+END:VEVENT
+BEGIN:VEVENT
+UID:alefrontier-revised-hack-23@local
+DTSTAMP:20260827T000000Z
+DTSTART;VALUE=DATE:20260919
+DTEND;VALUE=DATE:20260920
+SUMMARY:프로젝트 A-2
+DESCRIPTION:프로젝트명: Wanted AI Championship 2026\n프로젝트 코드: A-2\n분류: 일반 참가 가능 해커톤\n세부 작업: 원티드 사용자 테스트·제출 설명·이미지·AI 활용 내역 작성\n할 일: 일정에 적힌 범위를 실제 산출물로 완료하고 관련 링크와 결정 사항을 작업 기록에 남긴다.\n산출물: 최종 제출 링크\, 제출 시각\, 접수 확인 화면\, 제출 파일 체크섬\n완료 조건: 산출물을 다시 열거나 실행해 확인하고\, 막힌 항목·남은 위험·다음 행동을 기록한다.\n운영 원칙: 모든 대회를 준비하며 주력/비주력으로 나누지 않는다. 실제 고객 데이터는 사용하지 않는다. 일요일 작업은 토요일에 앞당겨 처리한다.
+END:VEVENT
+BEGIN:VEVENT
+UID:alefrontier-revised-hack-24@local
+DTSTAMP:20260827T000000Z
+DTSTART;VALUE=DATE:20260919
+DTEND;VALUE=DATE:20260920
+SUMMARY:프로젝트 A-2
+DESCRIPTION:프로젝트명: Wanted AI Championship 2026\n프로젝트 코드: A-2\n분류: 일반 참가 가능 해커톤\n세부 작업: 원티드 과제 제출·외부 접속 확인 - 23:59 마감\n할 일: 일정에 적힌 범위를 실제 산출물로 완료하고 관련 링크와 결정 사항을 작업 기록에 남긴다.\n산출물: 최종 제출 링크\, 제출 시각\, 접수 확인 화면\, 제출 파일 체크섬\n완료 조건: 산출물을 다시 열거나 실행해 확인하고\, 막힌 항목·남은 위험·다음 행동을 기록한다.\n운영 원칙: 모든 대회를 준비하며 주력/비주력으로 나누지 않는다. 실제 고객 데이터는 사용하지 않는다. 일요일 작업은 토요일에 앞당겨 처리한다.
+END:VEVENT
+BEGIN:VEVENT
+UID:alefrontier-revised-hack-25@local
+DTSTAMP:20260827T000000Z
+DTSTART;VALUE=DATE:20260921
+DTEND;VALUE=DATE:20260922
+SUMMARY:프로젝트 A
+DESCRIPTION:프로젝트명: 일반 참가 해커톤 통합 운영\n프로젝트 코드: A\n분류: 일반 참가 가능 해커톤\n세부 작업: 원티드 투표 페이지 점검·OpenCV 개발 재개\n할 일: 일정에 적힌 범위를 실제 산출물로 완료하고 관련 링크와 결정 사항을 작업 기록에 남긴다.\n산출물: 실행 가능한 코드 또는 데모\, 최소 테스트\, 현재 한계가 적힌 작업 기록\n완료 조건: 산출물을 다시 열거나 실행해 확인하고\, 막힌 항목·남은 위험·다음 행동을 기록한다.\n운영 원칙: 모든 대회를 준비하며 주력/비주력으로 나누지 않는다. 실제 고객 데이터는 사용하지 않는다. 일요일 작업은 토요일에 앞당겨 처리한다.
+END:VEVENT
+BEGIN:VEVENT
+UID:alefrontier-revised-hack-26@local
+DTSTAMP:20260827T000000Z
+DTSTART;VALUE=DATE:20260922
+DTEND;VALUE=DATE:20260923
+SUMMARY:프로젝트 A-1
+DESCRIPTION:프로젝트명: OpenCV AI Competition 2026\n프로젝트 코드: A-1\n분류: 일반 참가 가능 해커톤\n세부 작업: OpenCV 평가 데이터·성능 측정 체계 보강\n할 일: 일정에 적힌 범위를 실제 산출물로 완료하고 관련 링크와 결정 사항을 작업 기록에 남긴다.\n산출물: 실행 명령\, 테스트 또는 측정 결과\, 실패 사례와 수정 내역\n완료 조건: 산출물을 다시 열거나 실행해 확인하고\, 막힌 항목·남은 위험·다음 행동을 기록한다.\n운영 원칙: 모든 대회를 준비하며 주력/비주력으로 나누지 않는다. 실제 고객 데이터는 사용하지 않는다. 일요일 작업은 토요일에 앞당겨 처리한다.
+END:VEVENT
+BEGIN:VEVENT
+UID:alefrontier-revised-hack-27@local
+DTSTAMP:20260827T000000Z
+DTSTART;VALUE=DATE:20260923
+DTEND;VALUE=DATE:20260924
+SUMMARY:프로젝트 A-1
+DESCRIPTION:프로젝트명: OpenCV AI Competition 2026\n프로젝트 코드: A-1\n분류: 일반 참가 가능 해커톤\n세부 작업: OpenCV 실패 사례 개선\n할 일: 일정에 적힌 범위를 실제 산출물로 완료하고 관련 링크와 결정 사항을 작업 기록에 남긴다.\n산출물: 당일 작업 결과\, 결정 사항\, 다음 작업 입력값이 남은 진행 기록\n완료 조건: 산출물을 다시 열거나 실행해 확인하고\, 막힌 항목·남은 위험·다음 행동을 기록한다.\n운영 원칙: 모든 대회를 준비하며 주력/비주력으로 나누지 않는다. 실제 고객 데이터는 사용하지 않는다. 일요일 작업은 토요일에 앞당겨 처리한다.
+END:VEVENT
+BEGIN:VEVENT
+UID:alefrontier-revised-hack-28@local
+DTSTAMP:20260827T000000Z
+DTSTART;VALUE=DATE:20260924
+DTEND;VALUE=DATE:20260925
+SUMMARY:프로젝트 A
+DESCRIPTION:프로젝트명: 일반 참가 해커톤 통합 운영\n프로젝트 코드: A\n분류: 일반 참가 가능 해커톤\n세부 작업: SustainableFinance 주간 작업·Apertus 실험 결과 정리\n할 일: 일정에 적힌 범위를 실제 산출물로 완료하고 관련 링크와 결정 사항을 작업 기록에 남긴다.\n산출물: 당일 작업 결과\, 결정 사항\, 다음 작업 입력값이 남은 진행 기록\n완료 조건: 산출물을 다시 열거나 실행해 확인하고\, 막힌 항목·남은 위험·다음 행동을 기록한다.\n운영 원칙: 모든 대회를 준비하며 주력/비주력으로 나누지 않는다. 실제 고객 데이터는 사용하지 않는다. 일요일 작업은 토요일에 앞당겨 처리한다.
+END:VEVENT
+BEGIN:VEVENT
+UID:alefrontier-revised-hack-29@local
+DTSTAMP:20260827T000000Z
+DTSTART;VALUE=DATE:20260925
+DTEND;VALUE=DATE:20260926
+SUMMARY:프로젝트 A-1
+DESCRIPTION:프로젝트명: OpenCV AI Competition 2026\n프로젝트 코드: A-1\n분류: 일반 참가 가능 해커톤\n세부 작업: OpenCV 핵심 기능 안정화·테스트 보강\n할 일: 일정에 적힌 범위를 실제 산출물로 완료하고 관련 링크와 결정 사항을 작업 기록에 남긴다.\n산출물: 실행 명령\, 테스트 또는 측정 결과\, 실패 사례와 수정 내역\n완료 조건: 산출물을 다시 열거나 실행해 확인하고\, 막힌 항목·남은 위험·다음 행동을 기록한다.\n운영 원칙: 모든 대회를 준비하며 주력/비주력으로 나누지 않는다. 실제 고객 데이터는 사용하지 않는다. 일요일 작업은 토요일에 앞당겨 처리한다.
+END:VEVENT
+BEGIN:VEVENT
+UID:alefrontier-revised-hack-30@local
+DTSTAMP:20260827T000000Z
+DTSTART;VALUE=DATE:20260926
+DTEND;VALUE=DATE:20260927
+SUMMARY:프로젝트 A-4
+DESCRIPTION:프로젝트명: MapleStory Worlds 글로벌 개발 콘테스트\n프로젝트 코드: A-4\n분류: 일반 참가 가능 해커톤\n세부 작업: 메이플스토리 월드 최소 핵심 루프 검증\n할 일: 일정에 적힌 범위를 실제 산출물로 완료하고 관련 링크와 결정 사항을 작업 기록에 남긴다.\n산출물: 실행 명령\, 테스트 또는 측정 결과\, 실패 사례와 수정 내역\n완료 조건: 산출물을 다시 열거나 실행해 확인하고\, 막힌 항목·남은 위험·다음 행동을 기록한다.\n운영 원칙: 모든 대회를 준비하며 주력/비주력으로 나누지 않는다. 실제 고객 데이터는 사용하지 않는다. 일요일 작업은 토요일에 앞당겨 처리한다.
+END:VEVENT
+BEGIN:VEVENT
+UID:alefrontier-revised-hack-31@local
+DTSTAMP:20260827T000000Z
+DTSTART;VALUE=DATE:20260926
+DTEND;VALUE=DATE:20260927
+SUMMARY:프로젝트 A-5
+DESCRIPTION:프로젝트명: AI Solution Makers\n프로젝트 코드: A-5\n분류: 일반 참가 가능 해커톤\n세부 작업: 주간 회고·AI Solution Makers 참가 여부 확인\n할 일: 일정에 적힌 범위를 실제 산출물로 완료하고 관련 링크와 결정 사항을 작업 기록에 남긴다.\n산출물: 당일 작업 결과\, 결정 사항\, 다음 작업 입력값이 남은 진행 기록\n완료 조건: 산출물을 다시 열거나 실행해 확인하고\, 막힌 항목·남은 위험·다음 행동을 기록한다.\n운영 원칙: 모든 대회를 준비하며 주력/비주력으로 나누지 않는다. 실제 고객 데이터는 사용하지 않는다. 일요일 작업은 토요일에 앞당겨 처리한다.
+END:VEVENT
+BEGIN:VEVENT
+UID:alefrontier-revised-hack-32@local
+DTSTAMP:20260827T000000Z
+DTSTART;VALUE=DATE:20260928
+DTEND;VALUE=DATE:20260929
+SUMMARY:프로젝트 A
+DESCRIPTION:프로젝트명: 일반 참가 해커톤 통합 운영\n프로젝트 코드: A\n분류: 일반 참가 가능 해커톤\n세부 작업: 선발 시 AI Solution Makers 시작 / 미선발 시 OpenCV 성능 개선\n할 일: 일정에 적힌 범위를 실제 산출물로 완료하고 관련 링크와 결정 사항을 작업 기록에 남긴다.\n산출물: 당일 작업 결과\, 결정 사항\, 다음 작업 입력값이 남은 진행 기록\n완료 조건: 산출물을 다시 열거나 실행해 확인하고\, 막힌 항목·남은 위험·다음 행동을 기록한다.\n운영 원칙: 모든 대회를 준비하며 주력/비주력으로 나누지 않는다. 실제 고객 데이터는 사용하지 않는다. 일요일 작업은 토요일에 앞당겨 처리한다.
+END:VEVENT
+BEGIN:VEVENT
+UID:alefrontier-revised-hack-33@local
+DTSTAMP:20260827T000000Z
+DTSTART;VALUE=DATE:20260929
+DTEND;VALUE=DATE:20260930
+SUMMARY:프로젝트 A
+DESCRIPTION:프로젝트명: 일반 참가 해커톤 통합 운영\n프로젝트 코드: A\n분류: 일반 참가 가능 해커톤\n세부 작업: 선발 시 AI Solution Makers 구현·테스트 / 미선발 시 OpenCV 문서 초안\n할 일: 일정에 적힌 범위를 실제 산출물로 완료하고 관련 링크와 결정 사항을 작업 기록에 남긴다.\n산출물: 실행 명령\, 테스트 또는 측정 결과\, 실패 사례와 수정 내역\n완료 조건: 산출물을 다시 열거나 실행해 확인하고\, 막힌 항목·남은 위험·다음 행동을 기록한다.\n운영 원칙: 모든 대회를 준비하며 주력/비주력으로 나누지 않는다. 실제 고객 데이터는 사용하지 않는다. 일요일 작업은 토요일에 앞당겨 처리한다.
+END:VEVENT
+BEGIN:VEVENT
+UID:alefrontier-revised-hack-34@local
+DTSTAMP:20260827T000000Z
+DTSTART;VALUE=DATE:20260930
+DTEND;VALUE=DATE:20261001
+SUMMARY:프로젝트 A
+DESCRIPTION:프로젝트명: 일반 참가 해커톤 통합 운영\n프로젝트 코드: A\n분류: 일반 참가 가능 해커톤\n세부 작업: 선발 시 AI Solution Makers 제출 / 미선발 시 OpenCV 데모 개선\n할 일: 일정에 적힌 범위를 실제 산출물로 완료하고 관련 링크와 결정 사항을 작업 기록에 남긴다.\n산출물: 최종 제출 링크\, 제출 시각\, 접수 확인 화면\, 제출 파일 체크섬\n완료 조건: 산출물을 다시 열거나 실행해 확인하고\, 막힌 항목·남은 위험·다음 행동을 기록한다.\n운영 원칙: 모든 대회를 준비하며 주력/비주력으로 나누지 않는다. 실제 고객 데이터는 사용하지 않는다. 일요일 작업은 토요일에 앞당겨 처리한다.
+END:VEVENT
+BEGIN:VEVENT
+UID:alefrontier-revised-hack-35@local
+DTSTAMP:20260827T000000Z
+DTSTART;VALUE=DATE:20261001
+DTEND;VALUE=DATE:20261002
+SUMMARY:프로젝트 A
+DESCRIPTION:프로젝트명: 일반 참가 해커톤 통합 운영\n프로젝트 코드: A\n분류: 일반 참가 가능 해커톤\n세부 작업: Hack Apertus 구현 시작·메이플스토리 월드 MVP 공개 준비\n할 일: 일정에 적힌 범위를 실제 산출물로 완료하고 관련 링크와 결정 사항을 작업 기록에 남긴다.\n산출물: 실행 가능한 코드 또는 데모\, 최소 테스트\, 현재 한계가 적힌 작업 기록\n완료 조건: 산출물을 다시 열거나 실행해 확인하고\, 막힌 항목·남은 위험·다음 행동을 기록한다.\n운영 원칙: 모든 대회를 준비하며 주력/비주력으로 나누지 않는다. 실제 고객 데이터는 사용하지 않는다. 일요일 작업은 토요일에 앞당겨 처리한다.
+END:VEVENT
+BEGIN:VEVENT
+UID:alefrontier-revised-hack-36@local
+DTSTAMP:20260827T000000Z
+DTSTART;VALUE=DATE:20261002
+DTEND;VALUE=DATE:20261003
+SUMMARY:프로젝트 A-3
+DESCRIPTION:프로젝트명: Hack Apertus\n프로젝트 코드: A-3\n분류: 일반 참가 가능 해커톤\n세부 작업: Hack Apertus 핵심 기능 구현\n할 일: 일정에 적힌 범위를 실제 산출물로 완료하고 관련 링크와 결정 사항을 작업 기록에 남긴다.\n산출물: 실행 가능한 코드 또는 데모\, 최소 테스트\, 현재 한계가 적힌 작업 기록\n완료 조건: 산출물을 다시 열거나 실행해 확인하고\, 막힌 항목·남은 위험·다음 행동을 기록한다.\n운영 원칙: 모든 대회를 준비하며 주력/비주력으로 나누지 않는다. 실제 고객 데이터는 사용하지 않는다. 일요일 작업은 토요일에 앞당겨 처리한다.
+END:VEVENT
+BEGIN:VEVENT
+UID:alefrontier-revised-hack-37@local
+DTSTAMP:20260827T000000Z
+DTSTART;VALUE=DATE:20261003
+DTEND;VALUE=DATE:20261004
+SUMMARY:프로젝트 A-1
+DESCRIPTION:프로젝트명: OpenCV AI Competition 2026\n프로젝트 코드: A-1\n분류: 일반 참가 가능 해커톤\n세부 작업: OpenCV 성능·비용·재현성 측정\n할 일: 일정에 적힌 범위를 실제 산출물로 완료하고 관련 링크와 결정 사항을 작업 기록에 남긴다.\n산출물: 실행 명령\, 테스트 또는 측정 결과\, 실패 사례와 수정 내역\n완료 조건: 산출물을 다시 열거나 실행해 확인하고\, 막힌 항목·남은 위험·다음 행동을 기록한다.\n운영 원칙: 모든 대회를 준비하며 주력/비주력으로 나누지 않는다. 실제 고객 데이터는 사용하지 않는다. 일요일 작업은 토요일에 앞당겨 처리한다.
+END:VEVENT
+BEGIN:VEVENT
+UID:alefrontier-revised-hack-38@local
+DTSTAMP:20260827T000000Z
+DTSTART;VALUE=DATE:20261003
+DTEND;VALUE=DATE:20261004
+SUMMARY:프로젝트 A-6
+DESCRIPTION:프로젝트명: SustainableFinance.Live\n프로젝트 코드: A-6\n분류: 일반 참가 가능 해커톤\n세부 작업: SustainableFinance 주간 작업·전체 진척 검토\n할 일: 일정에 적힌 범위를 실제 산출물로 완료하고 관련 링크와 결정 사항을 작업 기록에 남긴다.\n산출물: 당일 작업 결과\, 결정 사항\, 다음 작업 입력값이 남은 진행 기록\n완료 조건: 산출물을 다시 열거나 실행해 확인하고\, 막힌 항목·남은 위험·다음 행동을 기록한다.\n운영 원칙: 모든 대회를 준비하며 주력/비주력으로 나누지 않는다. 실제 고객 데이터는 사용하지 않는다. 일요일 작업은 토요일에 앞당겨 처리한다.
+END:VEVENT
+BEGIN:VEVENT
+UID:alefrontier-revised-hack-39@local
+DTSTAMP:20260827T000000Z
+DTSTART;VALUE=DATE:20261005
+DTEND;VALUE=DATE:20261006
+SUMMARY:프로젝트 A
+DESCRIPTION:프로젝트명: 일반 참가 해커톤 통합 운영\n프로젝트 코드: A\n분류: 일반 참가 가능 해커톤\n세부 작업: 원티드 예선 종료 확인·OpenCV 기술 문서 초안\n할 일: 일정에 적힌 범위를 실제 산출물로 완료하고 관련 링크와 결정 사항을 작업 기록에 남긴다.\n산출물: 검토 가능한 문서·영상·다이어그램 파일과 깨지지 않는 공개 링크\n완료 조건: 산출물을 다시 열거나 실행해 확인하고\, 막힌 항목·남은 위험·다음 행동을 기록한다.\n운영 원칙: 모든 대회를 준비하며 주력/비주력으로 나누지 않는다. 실제 고객 데이터는 사용하지 않는다. 일요일 작업은 토요일에 앞당겨 처리한다.
+END:VEVENT
+BEGIN:VEVENT
+UID:alefrontier-revised-hack-40@local
+DTSTAMP:20260827T000000Z
+DTSTART;VALUE=DATE:20261006
+DTEND;VALUE=DATE:20261007
+SUMMARY:프로젝트 A-4
+DESCRIPTION:프로젝트명: MapleStory Worlds 글로벌 개발 콘테스트\n프로젝트 코드: A-4\n분류: 일반 참가 가능 해커톤\n세부 작업: 메이플스토리 월드 테스트·공개 설정·출품 준비\n할 일: 일정에 적힌 범위를 실제 산출물로 완료하고 관련 링크와 결정 사항을 작업 기록에 남긴다.\n산출물: 최종 제출 링크\, 제출 시각\, 접수 확인 화면\, 제출 파일 체크섬\n완료 조건: 산출물을 다시 열거나 실행해 확인하고\, 막힌 항목·남은 위험·다음 행동을 기록한다.\n운영 원칙: 모든 대회를 준비하며 주력/비주력으로 나누지 않는다. 실제 고객 데이터는 사용하지 않는다. 일요일 작업은 토요일에 앞당겨 처리한다.
+END:VEVENT
+BEGIN:VEVENT
+UID:alefrontier-revised-hack-41@local
+DTSTAMP:20260827T000000Z
+DTSTART;VALUE=DATE:20261007
+DTEND;VALUE=DATE:20261008
+SUMMARY:프로젝트 A
+DESCRIPTION:프로젝트명: 일반 참가 해커톤 통합 운영\n프로젝트 코드: A\n분류: 일반 참가 가능 해커톤\n세부 작업: 메이플스토리 출품 마감 11:00·원티드 TOP20 발표 확인\n할 일: 일정에 적힌 범위를 실제 산출물로 완료하고 관련 링크와 결정 사항을 작업 기록에 남긴다.\n산출물: 최종 제출 링크\, 제출 시각\, 접수 확인 화면\, 제출 파일 체크섬\n완료 조건: 산출물을 다시 열거나 실행해 확인하고\, 막힌 항목·남은 위험·다음 행동을 기록한다.\n운영 원칙: 모든 대회를 준비하며 주력/비주력으로 나누지 않는다. 실제 고객 데이터는 사용하지 않는다. 일요일 작업은 토요일에 앞당겨 처리한다.
+END:VEVENT
+BEGIN:VEVENT
+UID:alefrontier-revised-hack-42@local
+DTSTAMP:20260827T000000Z
+DTSTART;VALUE=DATE:20261008
+DTEND;VALUE=DATE:20261009
+SUMMARY:프로젝트 A-3
+DESCRIPTION:프로젝트명: Hack Apertus\n프로젝트 코드: A-3\n분류: 일반 참가 가능 해커톤\n세부 작업: Hack Apertus 기능 통합·실험 결과 정리\n할 일: 일정에 적힌 범위를 실제 산출물로 완료하고 관련 링크와 결정 사항을 작업 기록에 남긴다.\n산출물: 실행 가능한 코드 또는 데모\, 최소 테스트\, 현재 한계가 적힌 작업 기록\n완료 조건: 산출물을 다시 열거나 실행해 확인하고\, 막힌 항목·남은 위험·다음 행동을 기록한다.\n운영 원칙: 모든 대회를 준비하며 주력/비주력으로 나누지 않는다. 실제 고객 데이터는 사용하지 않는다. 일요일 작업은 토요일에 앞당겨 처리한다.
+END:VEVENT
+BEGIN:VEVENT
+UID:alefrontier-revised-hack-43@local
+DTSTAMP:20260827T000000Z
+DTSTART;VALUE=DATE:20261009
+DTEND;VALUE=DATE:20261010
+SUMMARY:프로젝트 A-3
+DESCRIPTION:프로젝트명: Hack Apertus\n프로젝트 코드: A-3\n분류: 일반 참가 가능 해커톤\n세부 작업: Hack Apertus 데모·제출물 초안 제작\n할 일: 일정에 적힌 범위를 실제 산출물로 완료하고 관련 링크와 결정 사항을 작업 기록에 남긴다.\n산출물: 최종 제출 링크\, 제출 시각\, 접수 확인 화면\, 제출 파일 체크섬\n완료 조건: 산출물을 다시 열거나 실행해 확인하고\, 막힌 항목·남은 위험·다음 행동을 기록한다.\n운영 원칙: 모든 대회를 준비하며 주력/비주력으로 나누지 않는다. 실제 고객 데이터는 사용하지 않는다. 일요일 작업은 토요일에 앞당겨 처리한다.
+END:VEVENT
+BEGIN:VEVENT
+UID:alefrontier-revised-hack-44@local
+DTSTAMP:20260827T000000Z
+DTSTART;VALUE=DATE:20261010
+DTEND;VALUE=DATE:20261011
+SUMMARY:프로젝트 A-1
+DESCRIPTION:프로젝트명: OpenCV AI Competition 2026\n프로젝트 코드: A-1\n분류: 일반 참가 가능 해커톤\n세부 작업: OpenCV 중간 평가·개선 수치 확정\n할 일: 일정에 적힌 범위를 실제 산출물로 완료하고 관련 링크와 결정 사항을 작업 기록에 남긴다.\n산출물: 실행 명령\, 테스트 또는 측정 결과\, 실패 사례와 수정 내역\n완료 조건: 산출물을 다시 열거나 실행해 확인하고\, 막힌 항목·남은 위험·다음 행동을 기록한다.\n운영 원칙: 모든 대회를 준비하며 주력/비주력으로 나누지 않는다. 실제 고객 데이터는 사용하지 않는다. 일요일 작업은 토요일에 앞당겨 처리한다.
+END:VEVENT
+BEGIN:VEVENT
+UID:alefrontier-revised-hack-45@local
+DTSTAMP:20260827T000000Z
+DTSTART;VALUE=DATE:20261010
+DTEND;VALUE=DATE:20261011
+SUMMARY:프로젝트 A
+DESCRIPTION:프로젝트명: 일반 참가 해커톤 통합 운영\n프로젝트 코드: A\n분류: 일반 참가 가능 해커톤\n세부 작업: SustainableFinance 주간 작업·OpenCV 남은 결함 우선순위화\n할 일: 일정에 적힌 범위를 실제 산출물로 완료하고 관련 링크와 결정 사항을 작업 기록에 남긴다.\n산출물: 당일 작업 결과\, 결정 사항\, 다음 작업 입력값이 남은 진행 기록\n완료 조건: 산출물을 다시 열거나 실행해 확인하고\, 막힌 항목·남은 위험·다음 행동을 기록한다.\n운영 원칙: 모든 대회를 준비하며 주력/비주력으로 나누지 않는다. 실제 고객 데이터는 사용하지 않는다. 일요일 작업은 토요일에 앞당겨 처리한다.
+END:VEVENT
+BEGIN:VEVENT
+UID:alefrontier-revised-hack-46@local
+DTSTAMP:20260827T000000Z
+DTSTART;VALUE=DATE:20261012
+DTEND;VALUE=DATE:20261013
+SUMMARY:프로젝트 A-1
+DESCRIPTION:프로젝트명: OpenCV AI Competition 2026\n프로젝트 코드: A-1\n분류: 일반 참가 가능 해커톤\n세부 작업: OpenCV 예외 처리·보안·배포 안정화\n할 일: 일정에 적힌 범위를 실제 산출물로 완료하고 관련 링크와 결정 사항을 작업 기록에 남긴다.\n산출물: 실행 가능한 코드 또는 데모\, 최소 테스트\, 현재 한계가 적힌 작업 기록\n완료 조건: 산출물을 다시 열거나 실행해 확인하고\, 막힌 항목·남은 위험·다음 행동을 기록한다.\n운영 원칙: 모든 대회를 준비하며 주력/비주력으로 나누지 않는다. 실제 고객 데이터는 사용하지 않는다. 일요일 작업은 토요일에 앞당겨 처리한다.
+END:VEVENT
+BEGIN:VEVENT
+UID:alefrontier-revised-hack-47@local
+DTSTAMP:20260827T000000Z
+DTSTART;VALUE=DATE:20261013
+DTEND;VALUE=DATE:20261014
+SUMMARY:프로젝트 A-1
+DESCRIPTION:프로젝트명: OpenCV AI Competition 2026\n프로젝트 코드: A-1\n분류: 일반 참가 가능 해커톤\n세부 작업: OpenCV 재현 가능한 실행·배포 절차 작성\n할 일: 일정에 적힌 범위를 실제 산출물로 완료하고 관련 링크와 결정 사항을 작업 기록에 남긴다.\n산출물: 실행 가능한 코드 또는 데모\, 최소 테스트\, 현재 한계가 적힌 작업 기록\n완료 조건: 산출물을 다시 열거나 실행해 확인하고\, 막힌 항목·남은 위험·다음 행동을 기록한다.\n운영 원칙: 모든 대회를 준비하며 주력/비주력으로 나누지 않는다. 실제 고객 데이터는 사용하지 않는다. 일요일 작업은 토요일에 앞당겨 처리한다.
+END:VEVENT
+BEGIN:VEVENT
+UID:alefrontier-revised-hack-48@local
+DTSTAMP:20260827T000000Z
+DTSTART;VALUE=DATE:20261014
+DTEND;VALUE=DATE:20261015
+SUMMARY:프로젝트 A-1
+DESCRIPTION:프로젝트명: OpenCV AI Competition 2026\n프로젝트 코드: A-1\n분류: 일반 참가 가능 해커톤\n세부 작업: OpenCV 제출 영상 시나리오·아키텍처 다이어그램 작성\n할 일: 일정에 적힌 범위를 실제 산출물로 완료하고 관련 링크와 결정 사항을 작업 기록에 남긴다.\n산출물: 최종 제출 링크\, 제출 시각\, 접수 확인 화면\, 제출 파일 체크섬\n완료 조건: 산출물을 다시 열거나 실행해 확인하고\, 막힌 항목·남은 위험·다음 행동을 기록한다.\n운영 원칙: 모든 대회를 준비하며 주력/비주력으로 나누지 않는다. 실제 고객 데이터는 사용하지 않는다. 일요일 작업은 토요일에 앞당겨 처리한다.
+END:VEVENT
+BEGIN:VEVENT
+UID:alefrontier-revised-hack-49@local
+DTSTAMP:20260827T000000Z
+DTSTART;VALUE=DATE:20261015
+DTEND;VALUE=DATE:20261016
+SUMMARY:프로젝트 A-3
+DESCRIPTION:프로젝트명: Hack Apertus\n프로젝트 코드: A-3\n분류: 일반 참가 가능 해커톤\n세부 작업: Hack Apertus 최종 검증·제출 자료 완성\n할 일: 일정에 적힌 범위를 실제 산출물로 완료하고 관련 링크와 결정 사항을 작업 기록에 남긴다.\n산출물: 최종 제출 링크\, 제출 시각\, 접수 확인 화면\, 제출 파일 체크섬\n완료 조건: 산출물을 다시 열거나 실행해 확인하고\, 막힌 항목·남은 위험·다음 행동을 기록한다.\n운영 원칙: 모든 대회를 준비하며 주력/비주력으로 나누지 않는다. 실제 고객 데이터는 사용하지 않는다. 일요일 작업은 토요일에 앞당겨 처리한다.
+END:VEVENT
+BEGIN:VEVENT
+UID:alefrontier-revised-hack-50@local
+DTSTAMP:20260827T000000Z
+DTSTART;VALUE=DATE:20261016
+DTEND;VALUE=DATE:20261017
+SUMMARY:프로젝트 A
+DESCRIPTION:프로젝트명: 일반 참가 해커톤 통합 운영\n프로젝트 코드: A\n분류: 일반 참가 가능 해커톤\n세부 작업: Hack Apertus 제출 마감 19:00·OpenCV 최종 점검\n할 일: 일정에 적힌 범위를 실제 산출물로 완료하고 관련 링크와 결정 사항을 작업 기록에 남긴다.\n산출물: 최종 제출 링크\, 제출 시각\, 접수 확인 화면\, 제출 파일 체크섬\n완료 조건: 산출물을 다시 열거나 실행해 확인하고\, 막힌 항목·남은 위험·다음 행동을 기록한다.\n운영 원칙: 모든 대회를 준비하며 주력/비주력으로 나누지 않는다. 실제 고객 데이터는 사용하지 않는다. 일요일 작업은 토요일에 앞당겨 처리한다.
+END:VEVENT
+BEGIN:VEVENT
+UID:alefrontier-revised-hack-51@local
+DTSTAMP:20260827T000000Z
+DTSTART;VALUE=DATE:20261017
+DTEND;VALUE=DATE:20261018
+SUMMARY:프로젝트 A
+DESCRIPTION:프로젝트명: 일반 참가 해커톤 통합 운영\n프로젝트 코드: A\n분류: 일반 참가 가능 해커톤\n세부 작업: 선발 시 원티드 Demo Day 발표 / 미선발 시 OpenCV 데모 영상 녹화\n할 일: 일정에 적힌 범위를 실제 산출물로 완료하고 관련 링크와 결정 사항을 작업 기록에 남긴다.\n산출물: 검토 가능한 문서·영상·다이어그램 파일과 깨지지 않는 공개 링크\n완료 조건: 산출물을 다시 열거나 실행해 확인하고\, 막힌 항목·남은 위험·다음 행동을 기록한다.\n운영 원칙: 모든 대회를 준비하며 주력/비주력으로 나누지 않는다. 실제 고객 데이터는 사용하지 않는다. 일요일 작업은 토요일에 앞당겨 처리한다.
+END:VEVENT
+BEGIN:VEVENT
+UID:alefrontier-revised-hack-52@local
+DTSTAMP:20260827T000000Z
+DTSTART;VALUE=DATE:20261017
+DTEND;VALUE=DATE:20261018
+SUMMARY:프로젝트 A-1
+DESCRIPTION:프로젝트명: OpenCV AI Competition 2026\n프로젝트 코드: A-1\n분류: 일반 참가 가능 해커톤\n세부 작업: OpenCV 기술 보고서·한계·실패 사례 정리\n할 일: 일정에 적힌 범위를 실제 산출물로 완료하고 관련 링크와 결정 사항을 작업 기록에 남긴다.\n산출물: 검토 가능한 문서·영상·다이어그램 파일과 깨지지 않는 공개 링크\n완료 조건: 산출물을 다시 열거나 실행해 확인하고\, 막힌 항목·남은 위험·다음 행동을 기록한다.\n운영 원칙: 모든 대회를 준비하며 주력/비주력으로 나누지 않는다. 실제 고객 데이터는 사용하지 않는다. 일요일 작업은 토요일에 앞당겨 처리한다.
+END:VEVENT
+BEGIN:VEVENT
+UID:alefrontier-revised-hack-53@local
+DTSTAMP:20260827T000000Z
+DTSTART;VALUE=DATE:20261019
+DTEND;VALUE=DATE:20261020
+SUMMARY:프로젝트 A-1
+DESCRIPTION:프로젝트명: OpenCV AI Competition 2026\n프로젝트 코드: A-1\n분류: 일반 참가 가능 해커톤\n세부 작업: OpenCV 코드 정리·의존성 고정\n할 일: 일정에 적힌 범위를 실제 산출물로 완료하고 관련 링크와 결정 사항을 작업 기록에 남긴다.\n산출물: 당일 작업 결과\, 결정 사항\, 다음 작업 입력값이 남은 진행 기록\n완료 조건: 산출물을 다시 열거나 실행해 확인하고\, 막힌 항목·남은 위험·다음 행동을 기록한다.\n운영 원칙: 모든 대회를 준비하며 주력/비주력으로 나누지 않는다. 실제 고객 데이터는 사용하지 않는다. 일요일 작업은 토요일에 앞당겨 처리한다.
+END:VEVENT
+BEGIN:VEVENT
+UID:alefrontier-revised-hack-54@local
+DTSTAMP:20260827T000000Z
+DTSTART;VALUE=DATE:20261020
+DTEND;VALUE=DATE:20261021
+SUMMARY:프로젝트 A-1
+DESCRIPTION:프로젝트명: OpenCV AI Competition 2026\n프로젝트 코드: A-1\n분류: 일반 참가 가능 해커톤\n세부 작업: OpenCV 데모 영상·README 완성\n할 일: 일정에 적힌 범위를 실제 산출물로 완료하고 관련 링크와 결정 사항을 작업 기록에 남긴다.\n산출물: 검토 가능한 문서·영상·다이어그램 파일과 깨지지 않는 공개 링크\n완료 조건: 산출물을 다시 열거나 실행해 확인하고\, 막힌 항목·남은 위험·다음 행동을 기록한다.\n운영 원칙: 모든 대회를 준비하며 주력/비주력으로 나누지 않는다. 실제 고객 데이터는 사용하지 않는다. 일요일 작업은 토요일에 앞당겨 처리한다.
+END:VEVENT
+BEGIN:VEVENT
+UID:alefrontier-revised-hack-55@local
+DTSTAMP:20260827T000000Z
+DTSTART;VALUE=DATE:20261021
+DTEND;VALUE=DATE:20261022
+SUMMARY:프로젝트 A-1
+DESCRIPTION:프로젝트명: OpenCV AI Competition 2026\n프로젝트 코드: A-1\n분류: 일반 참가 가능 해커톤\n세부 작업: OpenCV 새 환경 설치·실행 재현 테스트\n할 일: 일정에 적힌 범위를 실제 산출물로 완료하고 관련 링크와 결정 사항을 작업 기록에 남긴다.\n산출물: 실행 명령\, 테스트 또는 측정 결과\, 실패 사례와 수정 내역\n완료 조건: 산출물을 다시 열거나 실행해 확인하고\, 막힌 항목·남은 위험·다음 행동을 기록한다.\n운영 원칙: 모든 대회를 준비하며 주력/비주력으로 나누지 않는다. 실제 고객 데이터는 사용하지 않는다. 일요일 작업은 토요일에 앞당겨 처리한다.
+END:VEVENT
+BEGIN:VEVENT
+UID:alefrontier-revised-hack-56@local
+DTSTAMP:20260827T000000Z
+DTSTART;VALUE=DATE:20261022
+DTEND;VALUE=DATE:20261023
+SUMMARY:프로젝트 A
+DESCRIPTION:프로젝트명: 일반 참가 해커톤 통합 운영\n프로젝트 코드: A\n분류: 일반 참가 가능 해커톤\n세부 작업: SustainableFinance 결과물 정리·OpenCV 최종 피드백 반영\n할 일: 일정에 적힌 범위를 실제 산출물로 완료하고 관련 링크와 결정 사항을 작업 기록에 남긴다.\n산출물: 당일 작업 결과\, 결정 사항\, 다음 작업 입력값이 남은 진행 기록\n완료 조건: 산출물을 다시 열거나 실행해 확인하고\, 막힌 항목·남은 위험·다음 행동을 기록한다.\n운영 원칙: 모든 대회를 준비하며 주력/비주력으로 나누지 않는다. 실제 고객 데이터는 사용하지 않는다. 일요일 작업은 토요일에 앞당겨 처리한다.
+END:VEVENT
+BEGIN:VEVENT
+UID:alefrontier-revised-hack-57@local
+DTSTAMP:20260827T000000Z
+DTSTART;VALUE=DATE:20261023
+DTEND;VALUE=DATE:20261024
+SUMMARY:프로젝트 A-1
+DESCRIPTION:프로젝트명: OpenCV AI Competition 2026\n프로젝트 코드: A-1\n분류: 일반 참가 가능 해커톤\n세부 작업: OpenCV 제출물 동결 후보 생성\n할 일: 일정에 적힌 범위를 실제 산출물로 완료하고 관련 링크와 결정 사항을 작업 기록에 남긴다.\n산출물: 최종 제출 링크\, 제출 시각\, 접수 확인 화면\, 제출 파일 체크섬\n완료 조건: 산출물을 다시 열거나 실행해 확인하고\, 막힌 항목·남은 위험·다음 행동을 기록한다.\n운영 원칙: 모든 대회를 준비하며 주력/비주력으로 나누지 않는다. 실제 고객 데이터는 사용하지 않는다. 일요일 작업은 토요일에 앞당겨 처리한다.
+END:VEVENT
+BEGIN:VEVENT
+UID:alefrontier-revised-hack-58@local
+DTSTAMP:20260827T000000Z
+DTSTART;VALUE=DATE:20261024
+DTEND;VALUE=DATE:20261025
+SUMMARY:프로젝트 A-1
+DESCRIPTION:프로젝트명: OpenCV AI Competition 2026\n프로젝트 코드: A-1\n분류: 일반 참가 가능 해커톤\n세부 작업: OpenCV 제출 패키지·링크·영상·문서 전체 검수\n할 일: 일정에 적힌 범위를 실제 산출물로 완료하고 관련 링크와 결정 사항을 작업 기록에 남긴다.\n산출물: 최종 제출 링크\, 제출 시각\, 접수 확인 화면\, 제출 파일 체크섬\n완료 조건: 산출물을 다시 열거나 실행해 확인하고\, 막힌 항목·남은 위험·다음 행동을 기록한다.\n운영 원칙: 모든 대회를 준비하며 주력/비주력으로 나누지 않는다. 실제 고객 데이터는 사용하지 않는다. 일요일 작업은 토요일에 앞당겨 처리한다.
+END:VEVENT
+BEGIN:VEVENT
+UID:alefrontier-revised-hack-59@local
+DTSTAMP:20260827T000000Z
+DTSTART;VALUE=DATE:20261024
+DTEND;VALUE=DATE:20261025
+SUMMARY:프로젝트 A-1
+DESCRIPTION:프로젝트명: OpenCV AI Competition 2026\n프로젝트 코드: A-1\n분류: 일반 참가 가능 해커톤\n세부 작업: OpenCV 버퍼일 - 치명적 오류만 수정\n할 일: 일정에 적힌 범위를 실제 산출물로 완료하고 관련 링크와 결정 사항을 작업 기록에 남긴다.\n산출물: 당일 작업 결과\, 결정 사항\, 다음 작업 입력값이 남은 진행 기록\n완료 조건: 산출물을 다시 열거나 실행해 확인하고\, 막힌 항목·남은 위험·다음 행동을 기록한다.\n운영 원칙: 모든 대회를 준비하며 주력/비주력으로 나누지 않는다. 실제 고객 데이터는 사용하지 않는다. 일요일 작업은 토요일에 앞당겨 처리한다.
+END:VEVENT
+BEGIN:VEVENT
+UID:alefrontier-revised-hack-60@local
+DTSTAMP:20260827T000000Z
+DTSTART;VALUE=DATE:20261026
+DTEND;VALUE=DATE:20261027
+SUMMARY:프로젝트 A-1
+DESCRIPTION:프로젝트명: OpenCV AI Competition 2026\n프로젝트 코드: A-1\n분류: 일반 참가 가능 해커톤\n세부 작업: OpenCV 조기 제출·제출 상태 확인\n할 일: 일정에 적힌 범위를 실제 산출물로 완료하고 관련 링크와 결정 사항을 작업 기록에 남긴다.\n산출물: 최종 제출 링크\, 제출 시각\, 접수 확인 화면\, 제출 파일 체크섬\n완료 조건: 산출물을 다시 열거나 실행해 확인하고\, 막힌 항목·남은 위험·다음 행동을 기록한다.\n운영 원칙: 모든 대회를 준비하며 주력/비주력으로 나누지 않는다. 실제 고객 데이터는 사용하지 않는다. 일요일 작업은 토요일에 앞당겨 처리한다.
+END:VEVENT
+BEGIN:VEVENT
+UID:alefrontier-revised-hack-61@local
+DTSTAMP:20260827T000000Z
+DTSTART;VALUE=DATE:20261027
+DTEND;VALUE=DATE:20261028
+SUMMARY:프로젝트 A-1
+DESCRIPTION:프로젝트명: OpenCV AI Competition 2026\n프로젝트 코드: A-1\n분류: 일반 참가 가능 해커톤\n세부 작업: OpenCV 공식 마감 전 최종 확인 버퍼\n할 일: 일정에 적힌 범위를 실제 산출물로 완료하고 관련 링크와 결정 사항을 작업 기록에 남긴다.\n산출물: 최종 제출 링크\, 제출 시각\, 접수 확인 화면\, 제출 파일 체크섬\n완료 조건: 산출물을 다시 열거나 실행해 확인하고\, 막힌 항목·남은 위험·다음 행동을 기록한다.\n운영 원칙: 모든 대회를 준비하며 주력/비주력으로 나누지 않는다. 실제 고객 데이터는 사용하지 않는다. 일요일 작업은 토요일에 앞당겨 처리한다.
+END:VEVENT
+BEGIN:VEVENT
+UID:alefrontier-revised-hack-62@local
+DTSTAMP:20260827T000000Z
+DTSTART;VALUE=DATE:20261028
+DTEND;VALUE=DATE:20261029
+SUMMARY:프로젝트 A-6
+DESCRIPTION:프로젝트명: SustainableFinance.Live\n프로젝트 코드: A-6\n분류: 일반 참가 가능 해커톤\n세부 작업: SustainableFinance 마무리·전체 회고·Gig 반영 메모\n할 일: 일정에 적힌 범위를 실제 산출물로 완료하고 관련 링크와 결정 사항을 작업 기록에 남긴다.\n산출물: 당일 작업 결과\, 결정 사항\, 다음 작업 입력값이 남은 진행 기록\n완료 조건: 산출물을 다시 열거나 실행해 확인하고\, 막힌 항목·남은 위험·다음 행동을 기록한다.\n운영 원칙: 모든 대회를 준비하며 주력/비주력으로 나누지 않는다. 실제 고객 데이터는 사용하지 않는다. 일요일 작업은 토요일에 앞당겨 처리한다.
+END:VEVENT
+BEGIN:VEVENT
+UID:alefrontier-ops-1@local
+DTSTAMP:20260827T000000Z
+DTSTART;VALUE=DATE:20260828
+DTEND;VALUE=DATE:20260829
+SUMMARY:프로젝트 AleFrontier
+DESCRIPTION:프로젝트명: AleFrontier\n프로젝트 코드: AleFrontier\n분류: 1인 사업 운영·상품 제작·블로그 연계 판매\n세부 작업: 1번 상품의 고객·문제·제공 파일·제외 범위 확정\n할 일: 세부 작업을 실제 파일·글·검증 기록으로 완료하고 관련 경로와 결정 사항을 남긴다.\n산출물: 세부 작업 결과물\, 확인 가능한 파일 또는 URL\, 검수 결과\, 다음 작업 입력값\n완료 조건: 결과물을 다시 열거나 실행해 확인하고 완료·보류·막힘 상태와 다음 행동을 기록한다.\n운영 원칙: 실제 고객 데이터를 사용하지 않고 외부 게시·판매·결제는 사람 승인 후 진행한다. 일요일 작업은 토요일에 앞당겨 처리한다.
+END:VEVENT
+BEGIN:VEVENT
+UID:alefrontier-ops-2@local
+DTSTAMP:20260827T000000Z
+DTSTART;VALUE=DATE:20260829
+DTEND;VALUE=DATE:20260830
+SUMMARY:프로젝트 AleFrontier
+DESCRIPTION:프로젝트명: AleFrontier\n프로젝트 코드: AleFrontier\n분류: 1인 사업 운영·상품 제작·블로그 연계 판매\n세부 작업: 블로그 상위 글과 연결할 키워드 10개 추출\n할 일: 세부 작업을 실제 파일·글·검증 기록으로 완료하고 관련 경로와 결정 사항을 남긴다.\n산출물: 세부 작업 결과물\, 확인 가능한 파일 또는 URL\, 검수 결과\, 다음 작업 입력값\n완료 조건: 결과물을 다시 열거나 실행해 확인하고 완료·보류·막힘 상태와 다음 행동을 기록한다.\n운영 원칙: 실제 고객 데이터를 사용하지 않고 외부 게시·판매·결제는 사람 승인 후 진행한다. 일요일 작업은 토요일에 앞당겨 처리한다.
+END:VEVENT
+BEGIN:VEVENT
+UID:alefrontier-ops-3@local
+DTSTAMP:20260827T000000Z
+DTSTART;VALUE=DATE:20260831
+DTEND;VALUE=DATE:20260901
+SUMMARY:프로젝트 AleFrontier
+DESCRIPTION:프로젝트명: AleFrontier\n프로젝트 코드: AleFrontier\n분류: 1인 사업 운영·상품 제작·블로그 연계 판매\n세부 작업: Toolkit 최종 폴더 구조와 파일 목록 설계\n할 일: 세부 작업을 실제 파일·글·검증 기록으로 완료하고 관련 경로와 결정 사항을 남긴다.\n산출물: 세부 작업 결과물\, 확인 가능한 파일 또는 URL\, 검수 결과\, 다음 작업 입력값\n완료 조건: 결과물을 다시 열거나 실행해 확인하고 완료·보류·막힘 상태와 다음 행동을 기록한다.\n운영 원칙: 실제 고객 데이터를 사용하지 않고 외부 게시·판매·결제는 사람 승인 후 진행한다. 일요일 작업은 토요일에 앞당겨 처리한다.
+END:VEVENT
+BEGIN:VEVENT
+UID:alefrontier-ops-4@local
+DTSTAMP:20260827T000000Z
+DTSTART;VALUE=DATE:20260901
+DTEND;VALUE=DATE:20260902
+SUMMARY:프로젝트 AleFrontier
+DESCRIPTION:프로젝트명: AleFrontier\n프로젝트 코드: AleFrontier\n분류: 1인 사업 운영·상품 제작·블로그 연계 판매\n세부 작업: 합성 CSV 샘플 데이터 제작\n할 일: 세부 작업을 실제 파일·글·검증 기록으로 완료하고 관련 경로와 결정 사항을 남긴다.\n산출물: 세부 작업 결과물\, 확인 가능한 파일 또는 URL\, 검수 결과\, 다음 작업 입력값\n완료 조건: 결과물을 다시 열거나 실행해 확인하고 완료·보류·막힘 상태와 다음 행동을 기록한다.\n운영 원칙: 실제 고객 데이터를 사용하지 않고 외부 게시·판매·결제는 사람 승인 후 진행한다. 일요일 작업은 토요일에 앞당겨 처리한다.
+END:VEVENT
+BEGIN:VEVENT
+UID:alefrontier-ops-5@local
+DTSTAMP:20260827T000000Z
+DTSTART;VALUE=DATE:20260902
+DTEND;VALUE=DATE:20260903
+SUMMARY:프로젝트 AleFrontier
+DESCRIPTION:프로젝트명: AleFrontier\n프로젝트 코드: AleFrontier\n분류: 1인 사업 운영·상품 제작·블로그 연계 판매\n세부 작업: 워크북 입력·정리·결과 시트 제작\n할 일: 세부 작업을 실제 파일·글·검증 기록으로 완료하고 관련 경로와 결정 사항을 남긴다.\n산출물: 세부 작업 결과물\, 확인 가능한 파일 또는 URL\, 검수 결과\, 다음 작업 입력값\n완료 조건: 결과물을 다시 열거나 실행해 확인하고 완료·보류·막힘 상태와 다음 행동을 기록한다.\n운영 원칙: 실제 고객 데이터를 사용하지 않고 외부 게시·판매·결제는 사람 승인 후 진행한다. 일요일 작업은 토요일에 앞당겨 처리한다.
+END:VEVENT
+BEGIN:VEVENT
+UID:alefrontier-ops-6@local
+DTSTAMP:20260827T000000Z
+DTSTART;VALUE=DATE:20260903
+DTEND;VALUE=DATE:20260904
+SUMMARY:프로젝트 AleFrontier
+DESCRIPTION:프로젝트명: AleFrontier\n프로젝트 코드: AleFrontier\n분류: 1인 사업 운영·상품 제작·블로그 연계 판매\n세부 작업: Toolkit 사용 가이드 초안 작성\n할 일: 세부 작업을 실제 파일·글·검증 기록으로 완료하고 관련 경로와 결정 사항을 남긴다.\n산출물: 세부 작업 결과물\, 확인 가능한 파일 또는 URL\, 검수 결과\, 다음 작업 입력값\n완료 조건: 결과물을 다시 열거나 실행해 확인하고 완료·보류·막힘 상태와 다음 행동을 기록한다.\n운영 원칙: 실제 고객 데이터를 사용하지 않고 외부 게시·판매·결제는 사람 승인 후 진행한다. 일요일 작업은 토요일에 앞당겨 처리한다.
+END:VEVENT
+BEGIN:VEVENT
+UID:alefrontier-ops-7@local
+DTSTAMP:20260827T000000Z
+DTSTART;VALUE=DATE:20260904
+DTEND;VALUE=DATE:20260905
+SUMMARY:프로젝트 AleFrontier
+DESCRIPTION:프로젝트명: AleFrontier\n프로젝트 코드: AleFrontier\n분류: 1인 사업 운영·상품 제작·블로그 연계 판매\n세부 작업: 샘플 데이터로 Toolkit 전체 기능 테스트\n할 일: 세부 작업을 실제 파일·글·검증 기록으로 완료하고 관련 경로와 결정 사항을 남긴다.\n산출물: 세부 작업 결과물\, 확인 가능한 파일 또는 URL\, 검수 결과\, 다음 작업 입력값\n완료 조건: 결과물을 다시 열거나 실행해 확인하고 완료·보류·막힘 상태와 다음 행동을 기록한다.\n운영 원칙: 실제 고객 데이터를 사용하지 않고 외부 게시·판매·결제는 사람 승인 후 진행한다. 일요일 작업은 토요일에 앞당겨 처리한다.
+END:VEVENT
+BEGIN:VEVENT
+UID:alefrontier-ops-8@local
+DTSTAMP:20260827T000000Z
+DTSTART;VALUE=DATE:20260905
+DTEND;VALUE=DATE:20260906
+SUMMARY:프로젝트 AleFrontier
+DESCRIPTION:프로젝트명: AleFrontier\n프로젝트 코드: AleFrontier\n분류: 1인 사업 운영·상품 제작·블로그 연계 판매\n세부 작업: Toolkit 오류·개선 목록 기록\n할 일: 세부 작업을 실제 파일·글·검증 기록으로 완료하고 관련 경로와 결정 사항을 남긴다.\n산출물: 세부 작업 결과물\, 확인 가능한 파일 또는 URL\, 검수 결과\, 다음 작업 입력값\n완료 조건: 결과물을 다시 열거나 실행해 확인하고 완료·보류·막힘 상태와 다음 행동을 기록한다.\n운영 원칙: 실제 고객 데이터를 사용하지 않고 외부 게시·판매·결제는 사람 승인 후 진행한다. 일요일 작업은 토요일에 앞당겨 처리한다.
+END:VEVENT
+BEGIN:VEVENT
+UID:alefrontier-ops-9@local
+DTSTAMP:20260827T000000Z
+DTSTART;VALUE=DATE:20260907
+DTEND;VALUE=DATE:20260908
+SUMMARY:프로젝트 AleFrontier
+DESCRIPTION:프로젝트명: AleFrontier\n프로젝트 코드: AleFrontier\n분류: 1인 사업 운영·상품 제작·블로그 연계 판매\n세부 작업: 티스토리 엑셀·CSV 기존 글 1개 보강\n할 일: 세부 작업을 실제 파일·글·검증 기록으로 완료하고 관련 경로와 결정 사항을 남긴다.\n산출물: 세부 작업 결과물\, 확인 가능한 파일 또는 URL\, 검수 결과\, 다음 작업 입력값\n완료 조건: 결과물을 다시 열거나 실행해 확인하고 완료·보류·막힘 상태와 다음 행동을 기록한다.\n운영 원칙: 실제 고객 데이터를 사용하지 않고 외부 게시·판매·결제는 사람 승인 후 진행한다. 일요일 작업은 토요일에 앞당겨 처리한다.
+END:VEVENT
+BEGIN:VEVENT
+UID:alefrontier-ops-10@local
+DTSTAMP:20260827T000000Z
+DTSTART;VALUE=DATE:20260908
+DTEND;VALUE=DATE:20260909
+SUMMARY:프로젝트 AleFrontier
+DESCRIPTION:프로젝트명: AleFrontier\n프로젝트 코드: AleFrontier\n분류: 1인 사업 운영·상품 제작·블로그 연계 판매\n세부 작업: 티스토리 엑셀 데이터 정리 글 초안\n할 일: 세부 작업을 실제 파일·글·검증 기록으로 완료하고 관련 경로와 결정 사항을 남긴다.\n산출물: 세부 작업 결과물\, 확인 가능한 파일 또는 URL\, 검수 결과\, 다음 작업 입력값\n완료 조건: 결과물을 다시 열거나 실행해 확인하고 완료·보류·막힘 상태와 다음 행동을 기록한다.\n운영 원칙: 실제 고객 데이터를 사용하지 않고 외부 게시·판매·결제는 사람 승인 후 진행한다. 일요일 작업은 토요일에 앞당겨 처리한다.
+END:VEVENT
+BEGIN:VEVENT
+UID:alefrontier-ops-11@local
+DTSTAMP:20260827T000000Z
+DTSTART;VALUE=DATE:20260909
+DTEND;VALUE=DATE:20260910
+SUMMARY:프로젝트 AleFrontier
+DESCRIPTION:프로젝트명: AleFrontier\n프로젝트 코드: AleFrontier\n분류: 1인 사업 운영·상품 제작·블로그 연계 판매\n세부 작업: 티스토리 글 예시·스크린샷·정확성 검증\n할 일: 세부 작업을 실제 파일·글·검증 기록으로 완료하고 관련 경로와 결정 사항을 남긴다.\n산출물: 세부 작업 결과물\, 확인 가능한 파일 또는 URL\, 검수 결과\, 다음 작업 입력값\n완료 조건: 결과물을 다시 열거나 실행해 확인하고 완료·보류·막힘 상태와 다음 행동을 기록한다.\n운영 원칙: 실제 고객 데이터를 사용하지 않고 외부 게시·판매·결제는 사람 승인 후 진행한다. 일요일 작업은 토요일에 앞당겨 처리한다.
+END:VEVENT
+BEGIN:VEVENT
+UID:alefrontier-ops-12@local
+DTSTAMP:20260827T000000Z
+DTSTART;VALUE=DATE:20260910
+DTEND;VALUE=DATE:20260911
+SUMMARY:프로젝트 AleFrontier
+DESCRIPTION:프로젝트명: AleFrontier\n프로젝트 코드: AleFrontier\n분류: 1인 사업 운영·상품 제작·블로그 연계 판매\n세부 작업: 티스토리 글 발행 및 내부링크 연결\n할 일: 세부 작업을 실제 파일·글·검증 기록으로 완료하고 관련 경로와 결정 사항을 남긴다.\n산출물: 세부 작업 결과물\, 확인 가능한 파일 또는 URL\, 검수 결과\, 다음 작업 입력값\n완료 조건: 결과물을 다시 열거나 실행해 확인하고 완료·보류·막힘 상태와 다음 행동을 기록한다.\n운영 원칙: 실제 고객 데이터를 사용하지 않고 외부 게시·판매·결제는 사람 승인 후 진행한다. 일요일 작업은 토요일에 앞당겨 처리한다.
+END:VEVENT
+BEGIN:VEVENT
+UID:alefrontier-ops-13@local
+DTSTAMP:20260827T000000Z
+DTSTART;VALUE=DATE:20260911
+DTEND;VALUE=DATE:20260912
+SUMMARY:프로젝트 AleFrontier
+DESCRIPTION:프로젝트명: AleFrontier\n프로젝트 코드: AleFrontier\n분류: 1인 사업 운영·상품 제작·블로그 연계 판매\n세부 작업: Toolkit 사용 가이드 수정\n할 일: 세부 작업을 실제 파일·글·검증 기록으로 완료하고 관련 경로와 결정 사항을 남긴다.\n산출물: 세부 작업 결과물\, 확인 가능한 파일 또는 URL\, 검수 결과\, 다음 작업 입력값\n완료 조건: 결과물을 다시 열거나 실행해 확인하고 완료·보류·막힘 상태와 다음 행동을 기록한다.\n운영 원칙: 실제 고객 데이터를 사용하지 않고 외부 게시·판매·결제는 사람 승인 후 진행한다. 일요일 작업은 토요일에 앞당겨 처리한다.
+END:VEVENT
+BEGIN:VEVENT
+UID:alefrontier-ops-14@local
+DTSTAMP:20260827T000000Z
+DTSTART;VALUE=DATE:20260912
+DTEND;VALUE=DATE:20260913
+SUMMARY:프로젝트 AleFrontier
+DESCRIPTION:프로젝트명: AleFrontier\n프로젝트 코드: AleFrontier\n분류: 1인 사업 운영·상품 제작·블로그 연계 판매\n세부 작업: 이번 주 조회·검색 유입 기록\n할 일: 세부 작업을 실제 파일·글·검증 기록으로 완료하고 관련 경로와 결정 사항을 남긴다.\n산출물: 세부 작업 결과물\, 확인 가능한 파일 또는 URL\, 검수 결과\, 다음 작업 입력값\n완료 조건: 결과물을 다시 열거나 실행해 확인하고 완료·보류·막힘 상태와 다음 행동을 기록한다.\n운영 원칙: 실제 고객 데이터를 사용하지 않고 외부 게시·판매·결제는 사람 승인 후 진행한다. 일요일 작업은 토요일에 앞당겨 처리한다.
+END:VEVENT
+BEGIN:VEVENT
+UID:alefrontier-ops-15@local
+DTSTAMP:20260827T000000Z
+DTSTART;VALUE=DATE:20260914
+DTEND;VALUE=DATE:20260915
+SUMMARY:프로젝트 AleFrontier
+DESCRIPTION:프로젝트명: AleFrontier\n프로젝트 코드: AleFrontier\n분류: 1인 사업 운영·상품 제작·블로그 연계 판매\n세부 작업: 크몽 상품 제목·패키지 범위 비공개 초안\n할 일: 세부 작업을 실제 파일·글·검증 기록으로 완료하고 관련 경로와 결정 사항을 남긴다.\n산출물: 세부 작업 결과물\, 확인 가능한 파일 또는 URL\, 검수 결과\, 다음 작업 입력값\n완료 조건: 결과물을 다시 열거나 실행해 확인하고 완료·보류·막힘 상태와 다음 행동을 기록한다.\n운영 원칙: 실제 고객 데이터를 사용하지 않고 외부 게시·판매·결제는 사람 승인 후 진행한다. 일요일 작업은 토요일에 앞당겨 처리한다.
+END:VEVENT
+BEGIN:VEVENT
+UID:alefrontier-ops-16@local
+DTSTAMP:20260827T000000Z
+DTSTART;VALUE=DATE:20260915
+DTEND;VALUE=DATE:20260916
+SUMMARY:프로젝트 AleFrontier
+DESCRIPTION:프로젝트명: AleFrontier\n프로젝트 코드: AleFrontier\n분류: 1인 사업 운영·상품 제작·블로그 연계 판매\n세부 작업: Gumroad 영문 상품명·설명 비공개 초안\n할 일: 세부 작업을 실제 파일·글·검증 기록으로 완료하고 관련 경로와 결정 사항을 남긴다.\n산출물: 세부 작업 결과물\, 확인 가능한 파일 또는 URL\, 검수 결과\, 다음 작업 입력값\n완료 조건: 결과물을 다시 열거나 실행해 확인하고 완료·보류·막힘 상태와 다음 행동을 기록한다.\n운영 원칙: 실제 고객 데이터를 사용하지 않고 외부 게시·판매·결제는 사람 승인 후 진행한다. 일요일 작업은 토요일에 앞당겨 처리한다.
+END:VEVENT
+BEGIN:VEVENT
+UID:alefrontier-ops-17@local
+DTSTAMP:20260827T000000Z
+DTSTART;VALUE=DATE:20260916
+DTEND;VALUE=DATE:20260917
+SUMMARY:프로젝트 AleFrontier
+DESCRIPTION:프로젝트명: AleFrontier\n프로젝트 코드: AleFrontier\n분류: 1인 사업 운영·상품 제작·블로그 연계 판매\n세부 작업: Toolkit 미리보기 이미지 3장 제작\n할 일: 세부 작업을 실제 파일·글·검증 기록으로 완료하고 관련 경로와 결정 사항을 남긴다.\n산출물: 세부 작업 결과물\, 확인 가능한 파일 또는 URL\, 검수 결과\, 다음 작업 입력값\n완료 조건: 결과물을 다시 열거나 실행해 확인하고 완료·보류·막힘 상태와 다음 행동을 기록한다.\n운영 원칙: 실제 고객 데이터를 사용하지 않고 외부 게시·판매·결제는 사람 승인 후 진행한다. 일요일 작업은 토요일에 앞당겨 처리한다.
+END:VEVENT
+BEGIN:VEVENT
+UID:alefrontier-ops-18@local
+DTSTAMP:20260827T000000Z
+DTSTART;VALUE=DATE:20260917
+DTEND;VALUE=DATE:20260918
+SUMMARY:프로젝트 AleFrontier
+DESCRIPTION:프로젝트명: AleFrontier\n프로젝트 코드: AleFrontier\n분류: 1인 사업 운영·상품 제작·블로그 연계 판매\n세부 작업: 티스토리 노션 또는 피그마 글 초안\n할 일: 세부 작업을 실제 파일·글·검증 기록으로 완료하고 관련 경로와 결정 사항을 남긴다.\n산출물: 세부 작업 결과물\, 확인 가능한 파일 또는 URL\, 검수 결과\, 다음 작업 입력값\n완료 조건: 결과물을 다시 열거나 실행해 확인하고 완료·보류·막힘 상태와 다음 행동을 기록한다.\n운영 원칙: 실제 고객 데이터를 사용하지 않고 외부 게시·판매·결제는 사람 승인 후 진행한다. 일요일 작업은 토요일에 앞당겨 처리한다.
+END:VEVENT
+BEGIN:VEVENT
+UID:alefrontier-ops-19@local
+DTSTAMP:20260827T000000Z
+DTSTART;VALUE=DATE:20260918
+DTEND;VALUE=DATE:20260919
+SUMMARY:프로젝트 AleFrontier
+DESCRIPTION:프로젝트명: AleFrontier\n프로젝트 코드: AleFrontier\n분류: 1인 사업 운영·상품 제작·블로그 연계 판매\n세부 작업: 티스토리 글 검증·발행·기존 글 연결\n할 일: 세부 작업을 실제 파일·글·검증 기록으로 완료하고 관련 경로와 결정 사항을 남긴다.\n산출물: 세부 작업 결과물\, 확인 가능한 파일 또는 URL\, 검수 결과\, 다음 작업 입력값\n완료 조건: 결과물을 다시 열거나 실행해 확인하고 완료·보류·막힘 상태와 다음 행동을 기록한다.\n운영 원칙: 실제 고객 데이터를 사용하지 않고 외부 게시·판매·결제는 사람 승인 후 진행한다. 일요일 작업은 토요일에 앞당겨 처리한다.
+END:VEVENT
+BEGIN:VEVENT
+UID:alefrontier-ops-20@local
+DTSTAMP:20260827T000000Z
+DTSTART;VALUE=DATE:20260919
+DTEND;VALUE=DATE:20260920
+SUMMARY:프로젝트 AleFrontier
+DESCRIPTION:프로젝트명: AleFrontier\n프로젝트 코드: AleFrontier\n분류: 1인 사업 운영·상품 제작·블로그 연계 판매\n세부 작업: 상품 FAQ 초안 10문항 작성\n할 일: 세부 작업을 실제 파일·글·검증 기록으로 완료하고 관련 경로와 결정 사항을 남긴다.\n산출물: 세부 작업 결과물\, 확인 가능한 파일 또는 URL\, 검수 결과\, 다음 작업 입력값\n완료 조건: 결과물을 다시 열거나 실행해 확인하고 완료·보류·막힘 상태와 다음 행동을 기록한다.\n운영 원칙: 실제 고객 데이터를 사용하지 않고 외부 게시·판매·결제는 사람 승인 후 진행한다. 일요일 작업은 토요일에 앞당겨 처리한다.
+END:VEVENT
+BEGIN:VEVENT
+UID:alefrontier-ops-21@local
+DTSTAMP:20260827T000000Z
+DTSTART;VALUE=DATE:20260921
+DTEND;VALUE=DATE:20260922
+SUMMARY:프로젝트 AleFrontier
+DESCRIPTION:프로젝트명: AleFrontier\n프로젝트 코드: AleFrontier\n분류: 1인 사업 운영·상품 제작·블로그 연계 판매\n세부 작업: 구매 후 자동 안내문 초안 작성\n할 일: 세부 작업을 실제 파일·글·검증 기록으로 완료하고 관련 경로와 결정 사항을 남긴다.\n산출물: 세부 작업 결과물\, 확인 가능한 파일 또는 URL\, 검수 결과\, 다음 작업 입력값\n완료 조건: 결과물을 다시 열거나 실행해 확인하고 완료·보류·막힘 상태와 다음 행동을 기록한다.\n운영 원칙: 실제 고객 데이터를 사용하지 않고 외부 게시·판매·결제는 사람 승인 후 진행한다. 일요일 작업은 토요일에 앞당겨 처리한다.
+END:VEVENT
+BEGIN:VEVENT
+UID:alefrontier-ops-22@local
+DTSTAMP:20260827T000000Z
+DTSTART;VALUE=DATE:20260922
+DTEND;VALUE=DATE:20260923
+SUMMARY:프로젝트 AleFrontier
+DESCRIPTION:프로젝트명: AleFrontier\n프로젝트 코드: AleFrontier\n분류: 1인 사업 운영·상품 제작·블로그 연계 판매\n세부 작업: 환불·수정·지원 범위 문구 작성\n할 일: 세부 작업을 실제 파일·글·검증 기록으로 완료하고 관련 경로와 결정 사항을 남긴다.\n산출물: 세부 작업 결과물\, 확인 가능한 파일 또는 URL\, 검수 결과\, 다음 작업 입력값\n완료 조건: 결과물을 다시 열거나 실행해 확인하고 완료·보류·막힘 상태와 다음 행동을 기록한다.\n운영 원칙: 실제 고객 데이터를 사용하지 않고 외부 게시·판매·결제는 사람 승인 후 진행한다. 일요일 작업은 토요일에 앞당겨 처리한다.
+END:VEVENT
+BEGIN:VEVENT
+UID:alefrontier-ops-23@local
+DTSTAMP:20260827T000000Z
+DTSTART;VALUE=DATE:20260923
+DTEND;VALUE=DATE:20260924
+SUMMARY:프로젝트 AleFrontier
+DESCRIPTION:프로젝트명: AleFrontier\n프로젝트 코드: AleFrontier\n분류: 1인 사업 운영·상품 제작·블로그 연계 판매\n세부 작업: 구매자 관점에서 Toolkit 처음부터 사용\n할 일: 세부 작업을 실제 파일·글·검증 기록으로 완료하고 관련 경로와 결정 사항을 남긴다.\n산출물: 세부 작업 결과물\, 확인 가능한 파일 또는 URL\, 검수 결과\, 다음 작업 입력값\n완료 조건: 결과물을 다시 열거나 실행해 확인하고 완료·보류·막힘 상태와 다음 행동을 기록한다.\n운영 원칙: 실제 고객 데이터를 사용하지 않고 외부 게시·판매·결제는 사람 승인 후 진행한다. 일요일 작업은 토요일에 앞당겨 처리한다.
+END:VEVENT
+BEGIN:VEVENT
+UID:alefrontier-ops-24@local
+DTSTAMP:20260827T000000Z
+DTSTART;VALUE=DATE:20260924
+DTEND;VALUE=DATE:20260925
+SUMMARY:프로젝트 AleFrontier
+DESCRIPTION:프로젝트명: AleFrontier\n프로젝트 코드: AleFrontier\n분류: 1인 사업 운영·상품 제작·블로그 연계 판매\n세부 작업: 막힌 단계와 불명확한 문구 수정\n할 일: 세부 작업을 실제 파일·글·검증 기록으로 완료하고 관련 경로와 결정 사항을 남긴다.\n산출물: 세부 작업 결과물\, 확인 가능한 파일 또는 URL\, 검수 결과\, 다음 작업 입력값\n완료 조건: 결과물을 다시 열거나 실행해 확인하고 완료·보류·막힘 상태와 다음 행동을 기록한다.\n운영 원칙: 실제 고객 데이터를 사용하지 않고 외부 게시·판매·결제는 사람 승인 후 진행한다. 일요일 작업은 토요일에 앞당겨 처리한다.
+END:VEVENT
+BEGIN:VEVENT
+UID:alefrontier-ops-25@local
+DTSTAMP:20260827T000000Z
+DTSTART;VALUE=DATE:20260925
+DTEND;VALUE=DATE:20260926
+SUMMARY:프로젝트 AleFrontier
+DESCRIPTION:프로젝트명: AleFrontier\n프로젝트 코드: AleFrontier\n분류: 1인 사업 운영·상품 제작·블로그 연계 판매\n세부 작업: 티스토리 상위 글 1개 업데이트\n할 일: 세부 작업을 실제 파일·글·검증 기록으로 완료하고 관련 경로와 결정 사항을 남긴다.\n산출물: 세부 작업 결과물\, 확인 가능한 파일 또는 URL\, 검수 결과\, 다음 작업 입력값\n완료 조건: 결과물을 다시 열거나 실행해 확인하고 완료·보류·막힘 상태와 다음 행동을 기록한다.\n운영 원칙: 실제 고객 데이터를 사용하지 않고 외부 게시·판매·결제는 사람 승인 후 진행한다. 일요일 작업은 토요일에 앞당겨 처리한다.
+END:VEVENT
+BEGIN:VEVENT
+UID:alefrontier-ops-26@local
+DTSTAMP:20260827T000000Z
+DTSTART;VALUE=DATE:20260926
+DTEND;VALUE=DATE:20260927
+SUMMARY:프로젝트 AleFrontier
+DESCRIPTION:프로젝트명: AleFrontier\n프로젝트 코드: AleFrontier\n분류: 1인 사업 운영·상품 제작·블로그 연계 판매\n세부 작업: 상품 파일 백업과 버전 번호 부여\n할 일: 세부 작업을 실제 파일·글·검증 기록으로 완료하고 관련 경로와 결정 사항을 남긴다.\n산출물: 세부 작업 결과물\, 확인 가능한 파일 또는 URL\, 검수 결과\, 다음 작업 입력값\n완료 조건: 결과물을 다시 열거나 실행해 확인하고 완료·보류·막힘 상태와 다음 행동을 기록한다.\n운영 원칙: 실제 고객 데이터를 사용하지 않고 외부 게시·판매·결제는 사람 승인 후 진행한다. 일요일 작업은 토요일에 앞당겨 처리한다.
+END:VEVENT
+BEGIN:VEVENT
+UID:alefrontier-ops-27@local
+DTSTAMP:20260827T000000Z
+DTSTART;VALUE=DATE:20260928
+DTEND;VALUE=DATE:20260929
+SUMMARY:프로젝트 AleFrontier
+DESCRIPTION:프로젝트명: AleFrontier\n프로젝트 코드: AleFrontier\n분류: 1인 사업 운영·상품 제작·블로그 연계 판매\n세부 작업: 2번 상품 후보 선정\n할 일: 세부 작업을 실제 파일·글·검증 기록으로 완료하고 관련 경로와 결정 사항을 남긴다.\n산출물: 세부 작업 결과물\, 확인 가능한 파일 또는 URL\, 검수 결과\, 다음 작업 입력값\n완료 조건: 결과물을 다시 열거나 실행해 확인하고 완료·보류·막힘 상태와 다음 행동을 기록한다.\n운영 원칙: 실제 고객 데이터를 사용하지 않고 외부 게시·판매·결제는 사람 승인 후 진행한다. 일요일 작업은 토요일에 앞당겨 처리한다.
+END:VEVENT
+BEGIN:VEVENT
+UID:alefrontier-ops-28@local
+DTSTAMP:20260827T000000Z
+DTSTART;VALUE=DATE:20260929
+DTEND;VALUE=DATE:20260930
+SUMMARY:프로젝트 AleFrontier
+DESCRIPTION:프로젝트명: AleFrontier\n프로젝트 코드: AleFrontier\n분류: 1인 사업 운영·상품 제작·블로그 연계 판매\n세부 작업: 2번 상품 최소 구성 설계\n할 일: 세부 작업을 실제 파일·글·검증 기록으로 완료하고 관련 경로와 결정 사항을 남긴다.\n산출물: 세부 작업 결과물\, 확인 가능한 파일 또는 URL\, 검수 결과\, 다음 작업 입력값\n완료 조건: 결과물을 다시 열거나 실행해 확인하고 완료·보류·막힘 상태와 다음 행동을 기록한다.\n운영 원칙: 실제 고객 데이터를 사용하지 않고 외부 게시·판매·결제는 사람 승인 후 진행한다. 일요일 작업은 토요일에 앞당겨 처리한다.
+END:VEVENT
+BEGIN:VEVENT
+UID:alefrontier-ops-29@local
+DTSTAMP:20260827T000000Z
+DTSTART;VALUE=DATE:20260930
+DTEND;VALUE=DATE:20261001
+SUMMARY:프로젝트 AleFrontier
+DESCRIPTION:프로젝트명: AleFrontier\n프로젝트 코드: AleFrontier\n분류: 1인 사업 운영·상품 제작·블로그 연계 판매\n세부 작업: 2번 상품 샘플 화면 제작\n할 일: 세부 작업을 실제 파일·글·검증 기록으로 완료하고 관련 경로와 결정 사항을 남긴다.\n산출물: 세부 작업 결과물\, 확인 가능한 파일 또는 URL\, 검수 결과\, 다음 작업 입력값\n완료 조건: 결과물을 다시 열거나 실행해 확인하고 완료·보류·막힘 상태와 다음 행동을 기록한다.\n운영 원칙: 실제 고객 데이터를 사용하지 않고 외부 게시·판매·결제는 사람 승인 후 진행한다. 일요일 작업은 토요일에 앞당겨 처리한다.
+END:VEVENT
+BEGIN:VEVENT
+UID:alefrontier-ops-30@local
+DTSTAMP:20260827T000000Z
+DTSTART;VALUE=DATE:20261001
+DTEND;VALUE=DATE:20261002
+SUMMARY:프로젝트 AleFrontier
+DESCRIPTION:프로젝트명: AleFrontier\n프로젝트 코드: AleFrontier\n분류: 1인 사업 운영·상품 제작·블로그 연계 판매\n세부 작업: 티스토리 Windows 또는 Office 오류 글 발행\n할 일: 세부 작업을 실제 파일·글·검증 기록으로 완료하고 관련 경로와 결정 사항을 남긴다.\n산출물: 세부 작업 결과물\, 확인 가능한 파일 또는 URL\, 검수 결과\, 다음 작업 입력값\n완료 조건: 결과물을 다시 열거나 실행해 확인하고 완료·보류·막힘 상태와 다음 행동을 기록한다.\n운영 원칙: 실제 고객 데이터를 사용하지 않고 외부 게시·판매·결제는 사람 승인 후 진행한다. 일요일 작업은 토요일에 앞당겨 처리한다.
+END:VEVENT
+BEGIN:VEVENT
+UID:alefrontier-ops-31@local
+DTSTAMP:20260827T000000Z
+DTSTART;VALUE=DATE:20261002
+DTEND;VALUE=DATE:20261003
+SUMMARY:프로젝트 AleFrontier
+DESCRIPTION:프로젝트명: AleFrontier\n프로젝트 코드: AleFrontier\n분류: 1인 사업 운영·상품 제작·블로그 연계 판매\n세부 작업: 9월 작업 회고와 10월 우선순위 확정\n할 일: 세부 작업을 실제 파일·글·검증 기록으로 완료하고 관련 경로와 결정 사항을 남긴다.\n산출물: 세부 작업 결과물\, 확인 가능한 파일 또는 URL\, 검수 결과\, 다음 작업 입력값\n완료 조건: 결과물을 다시 열거나 실행해 확인하고 완료·보류·막힘 상태와 다음 행동을 기록한다.\n운영 원칙: 실제 고객 데이터를 사용하지 않고 외부 게시·판매·결제는 사람 승인 후 진행한다. 일요일 작업은 토요일에 앞당겨 처리한다.
+END:VEVENT
+BEGIN:VEVENT
+UID:alefrontier-ops-32@local
+DTSTAMP:20260827T000000Z
+DTSTART;VALUE=DATE:20261003
+DTEND;VALUE=DATE:20261004
+SUMMARY:프로젝트 AleFrontier
+DESCRIPTION:프로젝트명: AleFrontier\n프로젝트 코드: AleFrontier\n분류: 1인 사업 운영·상품 제작·블로그 연계 판매\n세부 작업: 크몽 비공개 리스팅 초안 작성\n할 일: 세부 작업을 실제 파일·글·검증 기록으로 완료하고 관련 경로와 결정 사항을 남긴다.\n산출물: 세부 작업 결과물\, 확인 가능한 파일 또는 URL\, 검수 결과\, 다음 작업 입력값\n완료 조건: 결과물을 다시 열거나 실행해 확인하고 완료·보류·막힘 상태와 다음 행동을 기록한다.\n운영 원칙: 실제 고객 데이터를 사용하지 않고 외부 게시·판매·결제는 사람 승인 후 진행한다. 일요일 작업은 토요일에 앞당겨 처리한다.
+END:VEVENT
+BEGIN:VEVENT
+UID:alefrontier-ops-33@local
+DTSTAMP:20260827T000000Z
+DTSTART;VALUE=DATE:20261005
+DTEND;VALUE=DATE:20261006
+SUMMARY:프로젝트 AleFrontier
+DESCRIPTION:프로젝트명: AleFrontier\n프로젝트 코드: AleFrontier\n분류: 1인 사업 운영·상품 제작·블로그 연계 판매\n세부 작업: Gumroad 비공개 리스팅 초안 작성\n할 일: 세부 작업을 실제 파일·글·검증 기록으로 완료하고 관련 경로와 결정 사항을 남긴다.\n산출물: 세부 작업 결과물\, 확인 가능한 파일 또는 URL\, 검수 결과\, 다음 작업 입력값\n완료 조건: 결과물을 다시 열거나 실행해 확인하고 완료·보류·막힘 상태와 다음 행동을 기록한다.\n운영 원칙: 실제 고객 데이터를 사용하지 않고 외부 게시·판매·결제는 사람 승인 후 진행한다. 일요일 작업은 토요일에 앞당겨 처리한다.
+END:VEVENT
+BEGIN:VEVENT
+UID:alefrontier-ops-34@local
+DTSTAMP:20260827T000000Z
+DTSTART;VALUE=DATE:20261006
+DTEND;VALUE=DATE:20261007
+SUMMARY:프로젝트 AleFrontier
+DESCRIPTION:프로젝트명: AleFrontier\n프로젝트 코드: AleFrontier\n분류: 1인 사업 운영·상품 제작·블로그 연계 판매\n세부 작업: Fiverr 영문 Gig 초안 작성\n할 일: 세부 작업을 실제 파일·글·검증 기록으로 완료하고 관련 경로와 결정 사항을 남긴다.\n산출물: 세부 작업 결과물\, 확인 가능한 파일 또는 URL\, 검수 결과\, 다음 작업 입력값\n완료 조건: 결과물을 다시 열거나 실행해 확인하고 완료·보류·막힘 상태와 다음 행동을 기록한다.\n운영 원칙: 실제 고객 데이터를 사용하지 않고 외부 게시·판매·결제는 사람 승인 후 진행한다. 일요일 작업은 토요일에 앞당겨 처리한다.
+END:VEVENT
+BEGIN:VEVENT
+UID:alefrontier-ops-35@local
+DTSTAMP:20260827T000000Z
+DTSTART;VALUE=DATE:20261007
+DTEND;VALUE=DATE:20261008
+SUMMARY:프로젝트 AleFrontier
+DESCRIPTION:프로젝트명: AleFrontier\n프로젝트 코드: AleFrontier\n분류: 1인 사업 운영·상품 제작·블로그 연계 판매\n세부 작업: 플랫폼별 제공물·제외 범위 통일\n할 일: 세부 작업을 실제 파일·글·검증 기록으로 완료하고 관련 경로와 결정 사항을 남긴다.\n산출물: 세부 작업 결과물\, 확인 가능한 파일 또는 URL\, 검수 결과\, 다음 작업 입력값\n완료 조건: 결과물을 다시 열거나 실행해 확인하고 완료·보류·막힘 상태와 다음 행동을 기록한다.\n운영 원칙: 실제 고객 데이터를 사용하지 않고 외부 게시·판매·결제는 사람 승인 후 진행한다. 일요일 작업은 토요일에 앞당겨 처리한다.
+END:VEVENT
+BEGIN:VEVENT
+UID:alefrontier-ops-36@local
+DTSTAMP:20260827T000000Z
+DTSTART;VALUE=DATE:20261008
+DTEND;VALUE=DATE:20261009
+SUMMARY:프로젝트 AleFrontier
+DESCRIPTION:프로젝트명: AleFrontier\n프로젝트 코드: AleFrontier\n분류: 1인 사업 운영·상품 제작·블로그 연계 판매\n세부 작업: 플랫폼별 썸네일·미리보기 규격 맞춤\n할 일: 세부 작업을 실제 파일·글·검증 기록으로 완료하고 관련 경로와 결정 사항을 남긴다.\n산출물: 세부 작업 결과물\, 확인 가능한 파일 또는 URL\, 검수 결과\, 다음 작업 입력값\n완료 조건: 결과물을 다시 열거나 실행해 확인하고 완료·보류·막힘 상태와 다음 행동을 기록한다.\n운영 원칙: 실제 고객 데이터를 사용하지 않고 외부 게시·판매·결제는 사람 승인 후 진행한다. 일요일 작업은 토요일에 앞당겨 처리한다.
+END:VEVENT
+BEGIN:VEVENT
+UID:alefrontier-ops-37@local
+DTSTAMP:20260827T000000Z
+DTSTART;VALUE=DATE:20261009
+DTEND;VALUE=DATE:20261010
+SUMMARY:프로젝트 AleFrontier
+DESCRIPTION:프로젝트명: AleFrontier\n프로젝트 코드: AleFrontier\n분류: 1인 사업 운영·상품 제작·블로그 연계 판매\n세부 작업: 계정·프로필·정산 조건 확인\, 결제 공개 금지\n할 일: 세부 작업을 실제 파일·글·검증 기록으로 완료하고 관련 경로와 결정 사항을 남긴다.\n산출물: 세부 작업 결과물\, 확인 가능한 파일 또는 URL\, 검수 결과\, 다음 작업 입력값\n완료 조건: 결과물을 다시 열거나 실행해 확인하고 완료·보류·막힘 상태와 다음 행동을 기록한다.\n운영 원칙: 실제 고객 데이터를 사용하지 않고 외부 게시·판매·결제는 사람 승인 후 진행한다. 일요일 작업은 토요일에 앞당겨 처리한다.
+END:VEVENT
+BEGIN:VEVENT
+UID:alefrontier-ops-38@local
+DTSTAMP:20260827T000000Z
+DTSTART;VALUE=DATE:20261010
+DTEND;VALUE=DATE:20261011
+SUMMARY:프로젝트 AleFrontier
+DESCRIPTION:프로젝트명: AleFrontier\n프로젝트 코드: AleFrontier\n분류: 1인 사업 운영·상품 제작·블로그 연계 판매\n세부 작업: 2번 상품 최소 기능 버전 제작\n할 일: 세부 작업을 실제 파일·글·검증 기록으로 완료하고 관련 경로와 결정 사항을 남긴다.\n산출물: 세부 작업 결과물\, 확인 가능한 파일 또는 URL\, 검수 결과\, 다음 작업 입력값\n완료 조건: 결과물을 다시 열거나 실행해 확인하고 완료·보류·막힘 상태와 다음 행동을 기록한다.\n운영 원칙: 실제 고객 데이터를 사용하지 않고 외부 게시·판매·결제는 사람 승인 후 진행한다. 일요일 작업은 토요일에 앞당겨 처리한다.
+END:VEVENT
+BEGIN:VEVENT
+UID:alefrontier-ops-39@local
+DTSTAMP:20260827T000000Z
+DTSTART;VALUE=DATE:20261012
+DTEND;VALUE=DATE:20261013
+SUMMARY:프로젝트 AleFrontier
+DESCRIPTION:프로젝트명: AleFrontier\n프로젝트 코드: AleFrontier\n분류: 1인 사업 운영·상품 제작·블로그 연계 판매\n세부 작업: 2번 상품 가이드·샘플 데이터 제작\n할 일: 세부 작업을 실제 파일·글·검증 기록으로 완료하고 관련 경로와 결정 사항을 남긴다.\n산출물: 세부 작업 결과물\, 확인 가능한 파일 또는 URL\, 검수 결과\, 다음 작업 입력값\n완료 조건: 결과물을 다시 열거나 실행해 확인하고 완료·보류·막힘 상태와 다음 행동을 기록한다.\n운영 원칙: 실제 고객 데이터를 사용하지 않고 외부 게시·판매·결제는 사람 승인 후 진행한다. 일요일 작업은 토요일에 앞당겨 처리한다.
+END:VEVENT
+BEGIN:VEVENT
+UID:alefrontier-ops-40@local
+DTSTAMP:20260827T000000Z
+DTSTART;VALUE=DATE:20261013
+DTEND;VALUE=DATE:20261014
+SUMMARY:프로젝트 AleFrontier
+DESCRIPTION:프로젝트명: AleFrontier\n프로젝트 코드: AleFrontier\n분류: 1인 사업 운영·상품 제작·블로그 연계 판매\n세부 작업: 티스토리 피그마 또는 노션 글 초안\n할 일: 세부 작업을 실제 파일·글·검증 기록으로 완료하고 관련 경로와 결정 사항을 남긴다.\n산출물: 세부 작업 결과물\, 확인 가능한 파일 또는 URL\, 검수 결과\, 다음 작업 입력값\n완료 조건: 결과물을 다시 열거나 실행해 확인하고 완료·보류·막힘 상태와 다음 행동을 기록한다.\n운영 원칙: 실제 고객 데이터를 사용하지 않고 외부 게시·판매·결제는 사람 승인 후 진행한다. 일요일 작업은 토요일에 앞당겨 처리한다.
+END:VEVENT
+BEGIN:VEVENT
+UID:alefrontier-ops-41@local
+DTSTAMP:20260827T000000Z
+DTSTART;VALUE=DATE:20261014
+DTEND;VALUE=DATE:20261015
+SUMMARY:프로젝트 AleFrontier
+DESCRIPTION:프로젝트명: AleFrontier\n프로젝트 코드: AleFrontier\n분류: 1인 사업 운영·상품 제작·블로그 연계 판매\n세부 작업: 티스토리 글 검증·발행·기존 글 연결\n할 일: 세부 작업을 실제 파일·글·검증 기록으로 완료하고 관련 경로와 결정 사항을 남긴다.\n산출물: 세부 작업 결과물\, 확인 가능한 파일 또는 URL\, 검수 결과\, 다음 작업 입력값\n완료 조건: 결과물을 다시 열거나 실행해 확인하고 완료·보류·막힘 상태와 다음 행동을 기록한다.\n운영 원칙: 실제 고객 데이터를 사용하지 않고 외부 게시·판매·결제는 사람 승인 후 진행한다. 일요일 작업은 토요일에 앞당겨 처리한다.
+END:VEVENT
+BEGIN:VEVENT
+UID:alefrontier-ops-42@local
+DTSTAMP:20260827T000000Z
+DTSTART;VALUE=DATE:20261015
+DTEND;VALUE=DATE:20261016
+SUMMARY:프로젝트 AleFrontier
+DESCRIPTION:프로젝트명: AleFrontier\n프로젝트 코드: AleFrontier\n분류: 1인 사업 운영·상품 제작·블로그 연계 판매\n세부 작업: 1번·2번 상품 FAQ 통합\n할 일: 세부 작업을 실제 파일·글·검증 기록으로 완료하고 관련 경로와 결정 사항을 남긴다.\n산출물: 세부 작업 결과물\, 확인 가능한 파일 또는 URL\, 검수 결과\, 다음 작업 입력값\n완료 조건: 결과물을 다시 열거나 실행해 확인하고 완료·보류·막힘 상태와 다음 행동을 기록한다.\n운영 원칙: 실제 고객 데이터를 사용하지 않고 외부 게시·판매·결제는 사람 승인 후 진행한다. 일요일 작업은 토요일에 앞당겨 처리한다.
+END:VEVENT
+BEGIN:VEVENT
+UID:alefrontier-ops-43@local
+DTSTAMP:20260827T000000Z
+DTSTART;VALUE=DATE:20261016
+DTEND;VALUE=DATE:20261017
+SUMMARY:프로젝트 AleFrontier
+DESCRIPTION:프로젝트명: AleFrontier\n프로젝트 코드: AleFrontier\n분류: 1인 사업 운영·상품 제작·블로그 연계 판매\n세부 작업: AI 1차 문의 응답 템플릿 작성\n할 일: 세부 작업을 실제 파일·글·검증 기록으로 완료하고 관련 경로와 결정 사항을 남긴다.\n산출물: 세부 작업 결과물\, 확인 가능한 파일 또는 URL\, 검수 결과\, 다음 작업 입력값\n완료 조건: 결과물을 다시 열거나 실행해 확인하고 완료·보류·막힘 상태와 다음 행동을 기록한다.\n운영 원칙: 실제 고객 데이터를 사용하지 않고 외부 게시·판매·결제는 사람 승인 후 진행한다. 일요일 작업은 토요일에 앞당겨 처리한다.
+END:VEVENT
+BEGIN:VEVENT
+UID:alefrontier-ops-44@local
+DTSTAMP:20260827T000000Z
+DTSTART;VALUE=DATE:20261017
+DTEND;VALUE=DATE:20261018
+SUMMARY:프로젝트 AleFrontier
+DESCRIPTION:프로젝트명: AleFrontier\n프로젝트 코드: AleFrontier\n분류: 1인 사업 운영·상품 제작·블로그 연계 판매\n세부 작업: 주문 접수부터 파일 전달까지 모의 실행\n할 일: 세부 작업을 실제 파일·글·검증 기록으로 완료하고 관련 경로와 결정 사항을 남긴다.\n산출물: 세부 작업 결과물\, 확인 가능한 파일 또는 URL\, 검수 결과\, 다음 작업 입력값\n완료 조건: 결과물을 다시 열거나 실행해 확인하고 완료·보류·막힘 상태와 다음 행동을 기록한다.\n운영 원칙: 실제 고객 데이터를 사용하지 않고 외부 게시·판매·결제는 사람 승인 후 진행한다. 일요일 작업은 토요일에 앞당겨 처리한다.
+END:VEVENT
+BEGIN:VEVENT
+UID:alefrontier-ops-45@local
+DTSTAMP:20260827T000000Z
+DTSTART;VALUE=DATE:20261019
+DTEND;VALUE=DATE:20261020
+SUMMARY:프로젝트 AleFrontier
+DESCRIPTION:프로젝트명: AleFrontier\n프로젝트 코드: AleFrontier\n분류: 1인 사업 운영·상품 제작·블로그 연계 판매\n세부 작업: 다운로드 실패·오류·범위 밖 요청 대응문 작성\n할 일: 세부 작업을 실제 파일·글·검증 기록으로 완료하고 관련 경로와 결정 사항을 남긴다.\n산출물: 세부 작업 결과물\, 확인 가능한 파일 또는 URL\, 검수 결과\, 다음 작업 입력값\n완료 조건: 결과물을 다시 열거나 실행해 확인하고 완료·보류·막힘 상태와 다음 행동을 기록한다.\n운영 원칙: 실제 고객 데이터를 사용하지 않고 외부 게시·판매·결제는 사람 승인 후 진행한다. 일요일 작업은 토요일에 앞당겨 처리한다.
+END:VEVENT
+BEGIN:VEVENT
+UID:alefrontier-ops-46@local
+DTSTAMP:20260827T000000Z
+DTSTART;VALUE=DATE:20261020
+DTEND;VALUE=DATE:20261021
+SUMMARY:프로젝트 AleFrontier
+DESCRIPTION:프로젝트명: AleFrontier\n프로젝트 코드: AleFrontier\n분류: 1인 사업 운영·상품 제작·블로그 연계 판매\n세부 작업: 상품 파일을 다른 기기에서 열어보기\n할 일: 세부 작업을 실제 파일·글·검증 기록으로 완료하고 관련 경로와 결정 사항을 남긴다.\n산출물: 세부 작업 결과물\, 확인 가능한 파일 또는 URL\, 검수 결과\, 다음 작업 입력값\n완료 조건: 결과물을 다시 열거나 실행해 확인하고 완료·보류·막힘 상태와 다음 행동을 기록한다.\n운영 원칙: 실제 고객 데이터를 사용하지 않고 외부 게시·판매·결제는 사람 승인 후 진행한다. 일요일 작업은 토요일에 앞당겨 처리한다.
+END:VEVENT
+BEGIN:VEVENT
+UID:alefrontier-ops-47@local
+DTSTAMP:20260827T000000Z
+DTSTART;VALUE=DATE:20261021
+DTEND;VALUE=DATE:20261022
+SUMMARY:프로젝트 AleFrontier
+DESCRIPTION:프로젝트명: AleFrontier\n프로젝트 코드: AleFrontier\n분류: 1인 사업 운영·상품 제작·블로그 연계 판매\n세부 작업: 티스토리 상위 글 1개 대폭 보강\n할 일: 세부 작업을 실제 파일·글·검증 기록으로 완료하고 관련 경로와 결정 사항을 남긴다.\n산출물: 세부 작업 결과물\, 확인 가능한 파일 또는 URL\, 검수 결과\, 다음 작업 입력값\n완료 조건: 결과물을 다시 열거나 실행해 확인하고 완료·보류·막힘 상태와 다음 행동을 기록한다.\n운영 원칙: 실제 고객 데이터를 사용하지 않고 외부 게시·판매·결제는 사람 승인 후 진행한다. 일요일 작업은 토요일에 앞당겨 처리한다.
+END:VEVENT
+BEGIN:VEVENT
+UID:alefrontier-ops-48@local
+DTSTAMP:20260827T000000Z
+DTSTART;VALUE=DATE:20261022
+DTEND;VALUE=DATE:20261023
+SUMMARY:프로젝트 AleFrontier
+DESCRIPTION:프로젝트명: AleFrontier\n프로젝트 코드: AleFrontier\n분류: 1인 사업 운영·상품 제작·블로그 연계 판매\n세부 작업: 블로그 글과 상품 연결 후보 표 작성\n할 일: 세부 작업을 실제 파일·글·검증 기록으로 완료하고 관련 경로와 결정 사항을 남긴다.\n산출물: 세부 작업 결과물\, 확인 가능한 파일 또는 URL\, 검수 결과\, 다음 작업 입력값\n완료 조건: 결과물을 다시 열거나 실행해 확인하고 완료·보류·막힘 상태와 다음 행동을 기록한다.\n운영 원칙: 실제 고객 데이터를 사용하지 않고 외부 게시·판매·결제는 사람 승인 후 진행한다. 일요일 작업은 토요일에 앞당겨 처리한다.
+END:VEVENT
+BEGIN:VEVENT
+UID:alefrontier-ops-49@local
+DTSTAMP:20260827T000000Z
+DTSTART;VALUE=DATE:20261023
+DTEND;VALUE=DATE:20261024
+SUMMARY:프로젝트 AleFrontier
+DESCRIPTION:프로젝트명: AleFrontier\n프로젝트 코드: AleFrontier\n분류: 1인 사업 운영·상품 제작·블로그 연계 판매\n세부 작업: 모의 주문에서 발견한 오류 수정\n할 일: 세부 작업을 실제 파일·글·검증 기록으로 완료하고 관련 경로와 결정 사항을 남긴다.\n산출물: 세부 작업 결과물\, 확인 가능한 파일 또는 URL\, 검수 결과\, 다음 작업 입력값\n완료 조건: 결과물을 다시 열거나 실행해 확인하고 완료·보류·막힘 상태와 다음 행동을 기록한다.\n운영 원칙: 실제 고객 데이터를 사용하지 않고 외부 게시·판매·결제는 사람 승인 후 진행한다. 일요일 작업은 토요일에 앞당겨 처리한다.
+END:VEVENT
+BEGIN:VEVENT
+UID:alefrontier-ops-50@local
+DTSTAMP:20260827T000000Z
+DTSTART;VALUE=DATE:20261024
+DTEND;VALUE=DATE:20261025
+SUMMARY:프로젝트 AleFrontier
+DESCRIPTION:프로젝트명: AleFrontier\n프로젝트 코드: AleFrontier\n분류: 1인 사업 운영·상품 제작·블로그 연계 판매\n세부 작업: 11월 출시 상품 확정\n할 일: 세부 작업을 실제 파일·글·검증 기록으로 완료하고 관련 경로와 결정 사항을 남긴다.\n산출물: 세부 작업 결과물\, 확인 가능한 파일 또는 URL\, 검수 결과\, 다음 작업 입력값\n완료 조건: 결과물을 다시 열거나 실행해 확인하고 완료·보류·막힘 상태와 다음 행동을 기록한다.\n운영 원칙: 실제 고객 데이터를 사용하지 않고 외부 게시·판매·결제는 사람 승인 후 진행한다. 일요일 작업은 토요일에 앞당겨 처리한다.
+END:VEVENT
+BEGIN:VEVENT
+UID:alefrontier-ops-51@local
+DTSTAMP:20260827T000000Z
+DTSTART;VALUE=DATE:20261026
+DTEND;VALUE=DATE:20261027
+SUMMARY:프로젝트 AleFrontier
+DESCRIPTION:프로젝트명: AleFrontier\n프로젝트 코드: AleFrontier\n분류: 1인 사업 운영·상품 제작·블로그 연계 판매\n세부 작업: 크몽·Gumroad·Fiverr 최종 문구 교정\n할 일: 세부 작업을 실제 파일·글·검증 기록으로 완료하고 관련 경로와 결정 사항을 남긴다.\n산출물: 세부 작업 결과물\, 확인 가능한 파일 또는 URL\, 검수 결과\, 다음 작업 입력값\n완료 조건: 결과물을 다시 열거나 실행해 확인하고 완료·보류·막힘 상태와 다음 행동을 기록한다.\n운영 원칙: 실제 고객 데이터를 사용하지 않고 외부 게시·판매·결제는 사람 승인 후 진행한다. 일요일 작업은 토요일에 앞당겨 처리한다.
+END:VEVENT
+BEGIN:VEVENT
+UID:alefrontier-ops-52@local
+DTSTAMP:20260827T000000Z
+DTSTART;VALUE=DATE:20261027
+DTEND;VALUE=DATE:20261028
+SUMMARY:프로젝트 AleFrontier
+DESCRIPTION:프로젝트명: AleFrontier\n프로젝트 코드: AleFrontier\n분류: 1인 사업 운영·상품 제작·블로그 연계 판매\n세부 작업: Gumroad 영문 가이드·라이선스 최종화\n할 일: 세부 작업을 실제 파일·글·검증 기록으로 완료하고 관련 경로와 결정 사항을 남긴다.\n산출물: 세부 작업 결과물\, 확인 가능한 파일 또는 URL\, 검수 결과\, 다음 작업 입력값\n완료 조건: 결과물을 다시 열거나 실행해 확인하고 완료·보류·막힘 상태와 다음 행동을 기록한다.\n운영 원칙: 실제 고객 데이터를 사용하지 않고 외부 게시·판매·결제는 사람 승인 후 진행한다. 일요일 작업은 토요일에 앞당겨 처리한다.
+END:VEVENT
+BEGIN:VEVENT
+UID:alefrontier-ops-53@local
+DTSTAMP:20260827T000000Z
+DTSTART;VALUE=DATE:20261028
+DTEND;VALUE=DATE:20261029
+SUMMARY:프로젝트 AleFrontier
+DESCRIPTION:프로젝트명: AleFrontier\n프로젝트 코드: AleFrontier\n분류: 1인 사업 운영·상품 제작·블로그 연계 판매\n세부 작업: 티스토리 신규 글 발행\n할 일: 세부 작업을 실제 파일·글·검증 기록으로 완료하고 관련 경로와 결정 사항을 남긴다.\n산출물: 세부 작업 결과물\, 확인 가능한 파일 또는 URL\, 검수 결과\, 다음 작업 입력값\n완료 조건: 결과물을 다시 열거나 실행해 확인하고 완료·보류·막힘 상태와 다음 행동을 기록한다.\n운영 원칙: 실제 고객 데이터를 사용하지 않고 외부 게시·판매·결제는 사람 승인 후 진행한다. 일요일 작업은 토요일에 앞당겨 처리한다.
+END:VEVENT
+BEGIN:VEVENT
+UID:alefrontier-ops-54@local
+DTSTAMP:20260827T000000Z
+DTSTART;VALUE=DATE:20261029
+DTEND;VALUE=DATE:20261030
+SUMMARY:프로젝트 AleFrontier
+DESCRIPTION:프로젝트명: AleFrontier\n프로젝트 코드: AleFrontier\n분류: 1인 사업 운영·상품 제작·블로그 연계 판매\n세부 작업: 파일·링크·미리보기·FAQ 최종 점검\n할 일: 세부 작업을 실제 파일·글·검증 기록으로 완료하고 관련 경로와 결정 사항을 남긴다.\n산출물: 세부 작업 결과물\, 확인 가능한 파일 또는 URL\, 검수 결과\, 다음 작업 입력값\n완료 조건: 결과물을 다시 열거나 실행해 확인하고 완료·보류·막힘 상태와 다음 행동을 기록한다.\n운영 원칙: 실제 고객 데이터를 사용하지 않고 외부 게시·판매·결제는 사람 승인 후 진행한다. 일요일 작업은 토요일에 앞당겨 처리한다.
+END:VEVENT
+BEGIN:VEVENT
+UID:alefrontier-ops-55@local
+DTSTAMP:20260827T000000Z
+DTSTART;VALUE=DATE:20261030
+DTEND;VALUE=DATE:20261031
+SUMMARY:프로젝트 AleFrontier
+DESCRIPTION:프로젝트명: AleFrontier\n프로젝트 코드: AleFrontier\n분류: 1인 사업 운영·상품 제작·블로그 연계 판매\n세부 작업: 판매 공개 전 체크리스트 검토\n할 일: 세부 작업을 실제 파일·글·검증 기록으로 완료하고 관련 경로와 결정 사항을 남긴다.\n산출물: 세부 작업 결과물\, 확인 가능한 파일 또는 URL\, 검수 결과\, 다음 작업 입력값\n완료 조건: 결과물을 다시 열거나 실행해 확인하고 완료·보류·막힘 상태와 다음 행동을 기록한다.\n운영 원칙: 실제 고객 데이터를 사용하지 않고 외부 게시·판매·결제는 사람 승인 후 진행한다. 일요일 작업은 토요일에 앞당겨 처리한다.
+END:VEVENT
+BEGIN:VEVENT
+UID:alefrontier-ops-56@local
+DTSTAMP:20260827T000000Z
+DTSTART;VALUE=DATE:20261031
+DTEND;VALUE=DATE:20261101
+SUMMARY:프로젝트 AleFrontier
+DESCRIPTION:프로젝트명: AleFrontier\n프로젝트 코드: AleFrontier\n분류: 1인 사업 운영·상품 제작·블로그 연계 판매\n세부 작업: 상품 파일 최종 동결·백업\n할 일: 세부 작업을 실제 파일·글·검증 기록으로 완료하고 관련 경로와 결정 사항을 남긴다.\n산출물: 세부 작업 결과물\, 확인 가능한 파일 또는 URL\, 검수 결과\, 다음 작업 입력값\n완료 조건: 결과물을 다시 열거나 실행해 확인하고 완료·보류·막힘 상태와 다음 행동을 기록한다.\n운영 원칙: 실제 고객 데이터를 사용하지 않고 외부 게시·판매·결제는 사람 승인 후 진행한다. 일요일 작업은 토요일에 앞당겨 처리한다.
+END:VEVENT
+BEGIN:VEVENT
+UID:alefrontier-ops-57@local
+DTSTAMP:20260827T000000Z
+DTSTART;VALUE=DATE:20261102
+DTEND;VALUE=DATE:20261103
+SUMMARY:프로젝트 AleFrontier
+DESCRIPTION:프로젝트명: AleFrontier\n프로젝트 코드: AleFrontier\n분류: 1인 사업 운영·상품 제작·블로그 연계 판매\n세부 작업: 플랫폼 심사·공개 조건 최종 확인\n할 일: 세부 작업을 실제 파일·글·검증 기록으로 완료하고 관련 경로와 결정 사항을 남긴다.\n산출물: 세부 작업 결과물\, 확인 가능한 파일 또는 URL\, 검수 결과\, 다음 작업 입력값\n완료 조건: 결과물을 다시 열거나 실행해 확인하고 완료·보류·막힘 상태와 다음 행동을 기록한다.\n운영 원칙: 실제 고객 데이터를 사용하지 않고 외부 게시·판매·결제는 사람 승인 후 진행한다. 일요일 작업은 토요일에 앞당겨 처리한다.
+END:VEVENT
+BEGIN:VEVENT
+UID:alefrontier-ops-58@local
+DTSTAMP:20260827T000000Z
+DTSTART;VALUE=DATE:20261103
+DTEND;VALUE=DATE:20261104
+SUMMARY:프로젝트 AleFrontier
+DESCRIPTION:프로젝트명: AleFrontier\n프로젝트 코드: AleFrontier\n분류: 1인 사업 운영·상품 제작·블로그 연계 판매\n세부 작업: 구매 후 메시지·다운로드 안내 최종 검수\n할 일: 세부 작업을 실제 파일·글·검증 기록으로 완료하고 관련 경로와 결정 사항을 남긴다.\n산출물: 세부 작업 결과물\, 확인 가능한 파일 또는 URL\, 검수 결과\, 다음 작업 입력값\n완료 조건: 결과물을 다시 열거나 실행해 확인하고 완료·보류·막힘 상태와 다음 행동을 기록한다.\n운영 원칙: 실제 고객 데이터를 사용하지 않고 외부 게시·판매·결제는 사람 승인 후 진행한다. 일요일 작업은 토요일에 앞당겨 처리한다.
+END:VEVENT
+BEGIN:VEVENT
+UID:alefrontier-ops-59@local
+DTSTAMP:20260827T000000Z
+DTSTART;VALUE=DATE:20261104
+DTEND;VALUE=DATE:20261105
+SUMMARY:프로젝트 AleFrontier
+DESCRIPTION:프로젝트명: AleFrontier\n프로젝트 코드: AleFrontier\n분류: 1인 사업 운영·상품 제작·블로그 연계 판매\n세부 작업: 티스토리 상위 글 보강\, 유료 CTA 금지\n할 일: 세부 작업을 실제 파일·글·검증 기록으로 완료하고 관련 경로와 결정 사항을 남긴다.\n산출물: 세부 작업 결과물\, 확인 가능한 파일 또는 URL\, 검수 결과\, 다음 작업 입력값\n완료 조건: 결과물을 다시 열거나 실행해 확인하고 완료·보류·막힘 상태와 다음 행동을 기록한다.\n운영 원칙: 실제 고객 데이터를 사용하지 않고 외부 게시·판매·결제는 사람 승인 후 진행한다. 일요일 작업은 토요일에 앞당겨 처리한다.
+END:VEVENT
+BEGIN:VEVENT
+UID:alefrontier-ops-60@local
+DTSTAMP:20260827T000000Z
+DTSTART;VALUE=DATE:20261105
+DTEND;VALUE=DATE:20261106
+SUMMARY:프로젝트 AleFrontier
+DESCRIPTION:프로젝트명: AleFrontier\n프로젝트 코드: AleFrontier\n분류: 1인 사업 운영·상품 제작·블로그 연계 판매\n세부 작업: 모든 판매 링크 비공개 상태 최종 확인\n할 일: 세부 작업을 실제 파일·글·검증 기록으로 완료하고 관련 경로와 결정 사항을 남긴다.\n산출물: 세부 작업 결과물\, 확인 가능한 파일 또는 URL\, 검수 결과\, 다음 작업 입력값\n완료 조건: 결과물을 다시 열거나 실행해 확인하고 완료·보류·막힘 상태와 다음 행동을 기록한다.\n운영 원칙: 실제 고객 데이터를 사용하지 않고 외부 게시·판매·결제는 사람 승인 후 진행한다. 일요일 작업은 토요일에 앞당겨 처리한다.
+END:VEVENT
+BEGIN:VEVENT
+UID:alefrontier-ops-61@local
+DTSTAMP:20260827T000000Z
+DTSTART;VALUE=DATE:20261106
+DTEND;VALUE=DATE:20261107
+SUMMARY:프로젝트 AleFrontier
+DESCRIPTION:프로젝트명: AleFrontier\n프로젝트 코드: AleFrontier\n분류: 1인 사업 운영·상품 제작·블로그 연계 판매\n세부 작업: 출시 당일 작업 순서와 문제 대응표 작성\n할 일: 세부 작업을 실제 파일·글·검증 기록으로 완료하고 관련 경로와 결정 사항을 남긴다.\n산출물: 세부 작업 결과물\, 확인 가능한 파일 또는 URL\, 검수 결과\, 다음 작업 입력값\n완료 조건: 결과물을 다시 열거나 실행해 확인하고 완료·보류·막힘 상태와 다음 행동을 기록한다.\n운영 원칙: 실제 고객 데이터를 사용하지 않고 외부 게시·판매·결제는 사람 승인 후 진행한다. 일요일 작업은 토요일에 앞당겨 처리한다.
+END:VEVENT
+BEGIN:VEVENT
+UID:alefrontier-ops-62@local
+DTSTAMP:20260827T000000Z
+DTSTART;VALUE=DATE:20261107
+DTEND;VALUE=DATE:20261108
+SUMMARY:프로젝트 AleFrontier
+DESCRIPTION:프로젝트명: AleFrontier\n프로젝트 코드: AleFrontier\n분류: 1인 사업 운영·상품 제작·블로그 연계 판매\n세부 작업: 판매 시작 전 최종 운영 점검\n할 일: 세부 작업을 실제 파일·글·검증 기록으로 완료하고 관련 경로와 결정 사항을 남긴다.\n산출물: 세부 작업 결과물\, 확인 가능한 파일 또는 URL\, 검수 결과\, 다음 작업 입력값\n완료 조건: 결과물을 다시 열거나 실행해 확인하고 완료·보류·막힘 상태와 다음 행동을 기록한다.\n운영 원칙: 실제 고객 데이터를 사용하지 않고 외부 게시·판매·결제는 사람 승인 후 진행한다. 일요일 작업은 토요일에 앞당겨 처리한다.
+END:VEVENT
+BEGIN:VEVENT
+UID:alefrontier-ops-63@local
+DTSTAMP:20260827T000000Z
+DTSTART;VALUE=DATE:20261109
+DTEND;VALUE=DATE:20261110
+SUMMARY:프로젝트 AleFrontier
+DESCRIPTION:프로젝트명: AleFrontier\n프로젝트 코드: AleFrontier\n분류: 1인 사업 운영·상품 제작·블로그 연계 판매\n세부 작업: 매출 0원·판매 비공개 상태 최종 확인\n할 일: 세부 작업을 실제 파일·글·검증 기록으로 완료하고 관련 경로와 결정 사항을 남긴다.\n산출물: 세부 작업 결과물\, 확인 가능한 파일 또는 URL\, 검수 결과\, 다음 작업 입력값\n완료 조건: 결과물을 다시 열거나 실행해 확인하고 완료·보류·막힘 상태와 다음 행동을 기록한다.\n운영 원칙: 실제 고객 데이터를 사용하지 않고 외부 게시·판매·결제는 사람 승인 후 진행한다. 일요일 작업은 토요일에 앞당겨 처리한다.
+END:VEVENT
+BEGIN:VEVENT
+UID:alefrontier-ops-64@local
+DTSTAMP:20260827T000000Z
+DTSTART;VALUE=DATE:20261110
+DTEND;VALUE=DATE:20261111
+SUMMARY:프로젝트 AleFrontier
+DESCRIPTION:프로젝트명: AleFrontier\n프로젝트 코드: AleFrontier\n분류: 1인 사업 운영·상품 제작·블로그 연계 판매\n세부 작업: 크몽·Gumroad 1번 상품 공개 및 판매 시작\n할 일: 세부 작업을 실제 파일·글·검증 기록으로 완료하고 관련 경로와 결정 사항을 남긴다.\n산출물: 세부 작업 결과물\, 확인 가능한 파일 또는 URL\, 검수 결과\, 다음 작업 입력값\n완료 조건: 결과물을 다시 열거나 실행해 확인하고 완료·보류·막힘 상태와 다음 행동을 기록한다.\n운영 원칙: 실제 고객 데이터를 사용하지 않고 외부 게시·판매·결제는 사람 승인 후 진행한다. 일요일 작업은 토요일에 앞당겨 처리한다.
+END:VEVENT
+BEGIN:VEVENT
+UID:alefrontier-ops-65@local
+DTSTAMP:20260827T000000Z
+DTSTART;VALUE=DATE:20261111
+DTEND;VALUE=DATE:20261112
+SUMMARY:프로젝트 AleFrontier
+DESCRIPTION:프로젝트명: AleFrontier\n프로젝트 코드: AleFrontier\n분류: 1인 사업 운영·상품 제작·블로그 연계 판매\n세부 작업: 결제·다운로드·자동 안내 실제 작동 확인\n할 일: 세부 작업을 실제 파일·글·검증 기록으로 완료하고 관련 경로와 결정 사항을 남긴다.\n산출물: 세부 작업 결과물\, 확인 가능한 파일 또는 URL\, 검수 결과\, 다음 작업 입력값\n완료 조건: 결과물을 다시 열거나 실행해 확인하고 완료·보류·막힘 상태와 다음 행동을 기록한다.\n운영 원칙: 실제 고객 데이터를 사용하지 않고 외부 게시·판매·결제는 사람 승인 후 진행한다. 일요일 작업은 토요일에 앞당겨 처리한다.
+END:VEVENT
+BEGIN:VEVENT
+UID:alefrontier-ops-66@local
+DTSTAMP:20260827T000000Z
+DTSTART;VALUE=DATE:20261112
+DTEND;VALUE=DATE:20261113
+SUMMARY:프로젝트 AleFrontier
+DESCRIPTION:프로젝트명: AleFrontier\n프로젝트 코드: AleFrontier\n분류: 1인 사업 운영·상품 제작·블로그 연계 판매\n세부 작업: 티스토리 관련 글에 상품 CTA 연결\n할 일: 세부 작업을 실제 파일·글·검증 기록으로 완료하고 관련 경로와 결정 사항을 남긴다.\n산출물: 세부 작업 결과물\, 확인 가능한 파일 또는 URL\, 검수 결과\, 다음 작업 입력값\n완료 조건: 결과물을 다시 열거나 실행해 확인하고 완료·보류·막힘 상태와 다음 행동을 기록한다.\n운영 원칙: 실제 고객 데이터를 사용하지 않고 외부 게시·판매·결제는 사람 승인 후 진행한다. 일요일 작업은 토요일에 앞당겨 처리한다.
+END:VEVENT
+BEGIN:VEVENT
+UID:alefrontier-ops-67@local
+DTSTAMP:20260827T000000Z
+DTSTART;VALUE=DATE:20261113
+DTEND;VALUE=DATE:20261114
+SUMMARY:프로젝트 AleFrontier
+DESCRIPTION:프로젝트명: AleFrontier\n프로젝트 코드: AleFrontier\n분류: 1인 사업 운영·상품 제작·블로그 연계 판매\n세부 작업: 첫 문의를 FAQ와 자동 응답에 반영\n할 일: 세부 작업을 실제 파일·글·검증 기록으로 완료하고 관련 경로와 결정 사항을 남긴다.\n산출물: 세부 작업 결과물\, 확인 가능한 파일 또는 URL\, 검수 결과\, 다음 작업 입력값\n완료 조건: 결과물을 다시 열거나 실행해 확인하고 완료·보류·막힘 상태와 다음 행동을 기록한다.\n운영 원칙: 실제 고객 데이터를 사용하지 않고 외부 게시·판매·결제는 사람 승인 후 진행한다. 일요일 작업은 토요일에 앞당겨 처리한다.
+END:VEVENT
+BEGIN:VEVENT
+UID:alefrontier-ops-68@local
+DTSTAMP:20260827T000000Z
+DTSTART;VALUE=DATE:20261114
+DTEND;VALUE=DATE:20261115
+SUMMARY:프로젝트 AleFrontier
+DESCRIPTION:프로젝트명: AleFrontier\n프로젝트 코드: AleFrontier\n분류: 1인 사업 운영·상품 제작·블로그 연계 판매\n세부 작업: 조회·클릭·주문·문의 현황 기록\n할 일: 세부 작업을 실제 파일·글·검증 기록으로 완료하고 관련 경로와 결정 사항을 남긴다.\n산출물: 세부 작업 결과물\, 확인 가능한 파일 또는 URL\, 검수 결과\, 다음 작업 입력값\n완료 조건: 결과물을 다시 열거나 실행해 확인하고 완료·보류·막힘 상태와 다음 행동을 기록한다.\n운영 원칙: 실제 고객 데이터를 사용하지 않고 외부 게시·판매·결제는 사람 승인 후 진행한다. 일요일 작업은 토요일에 앞당겨 처리한다.
+END:VEVENT
+BEGIN:VEVENT
+UID:alefrontier-ops-69@local
+DTSTAMP:20260827T000000Z
+DTSTART;VALUE=DATE:20261116
+DTEND;VALUE=DATE:20261117
+SUMMARY:프로젝트 AleFrontier
+DESCRIPTION:프로젝트명: AleFrontier\n프로젝트 코드: AleFrontier\n분류: 1인 사업 운영·상품 제작·블로그 연계 판매\n세부 작업: Fiverr 또는 오투잡 확장 여부 판단·등록\n할 일: 세부 작업을 실제 파일·글·검증 기록으로 완료하고 관련 경로와 결정 사항을 남긴다.\n산출물: 세부 작업 결과물\, 확인 가능한 파일 또는 URL\, 검수 결과\, 다음 작업 입력값\n완료 조건: 결과물을 다시 열거나 실행해 확인하고 완료·보류·막힘 상태와 다음 행동을 기록한다.\n운영 원칙: 실제 고객 데이터를 사용하지 않고 외부 게시·판매·결제는 사람 승인 후 진행한다. 일요일 작업은 토요일에 앞당겨 처리한다.
+END:VEVENT
+BEGIN:VEVENT
+UID:alefrontier-ops-70@local
+DTSTAMP:20260827T000000Z
+DTSTART;VALUE=DATE:20261117
+DTEND;VALUE=DATE:20261118
+SUMMARY:프로젝트 AleFrontier
+DESCRIPTION:프로젝트명: AleFrontier\n프로젝트 코드: AleFrontier\n분류: 1인 사업 운영·상품 제작·블로그 연계 판매\n세부 작업: 클릭 대비 구매가 낮은 설명 개선\n할 일: 세부 작업을 실제 파일·글·검증 기록으로 완료하고 관련 경로와 결정 사항을 남긴다.\n산출물: 세부 작업 결과물\, 확인 가능한 파일 또는 URL\, 검수 결과\, 다음 작업 입력값\n완료 조건: 결과물을 다시 열거나 실행해 확인하고 완료·보류·막힘 상태와 다음 행동을 기록한다.\n운영 원칙: 실제 고객 데이터를 사용하지 않고 외부 게시·판매·결제는 사람 승인 후 진행한다. 일요일 작업은 토요일에 앞당겨 처리한다.
+END:VEVENT
+BEGIN:VEVENT
+UID:alefrontier-ops-71@local
+DTSTAMP:20260827T000000Z
+DTSTART;VALUE=DATE:20261118
+DTEND;VALUE=DATE:20261119
+SUMMARY:프로젝트 AleFrontier
+DESCRIPTION:프로젝트명: AleFrontier\n프로젝트 코드: AleFrontier\n분류: 1인 사업 운영·상품 제작·블로그 연계 판매\n세부 작업: 구매·문의 기준 FAQ 보완\n할 일: 세부 작업을 실제 파일·글·검증 기록으로 완료하고 관련 경로와 결정 사항을 남긴다.\n산출물: 세부 작업 결과물\, 확인 가능한 파일 또는 URL\, 검수 결과\, 다음 작업 입력값\n완료 조건: 결과물을 다시 열거나 실행해 확인하고 완료·보류·막힘 상태와 다음 행동을 기록한다.\n운영 원칙: 실제 고객 데이터를 사용하지 않고 외부 게시·판매·결제는 사람 승인 후 진행한다. 일요일 작업은 토요일에 앞당겨 처리한다.
+END:VEVENT
+BEGIN:VEVENT
+UID:alefrontier-ops-72@local
+DTSTAMP:20260827T000000Z
+DTSTART;VALUE=DATE:20261119
+DTEND;VALUE=DATE:20261120
+SUMMARY:프로젝트 AleFrontier
+DESCRIPTION:프로젝트명: AleFrontier\n프로젝트 코드: AleFrontier\n분류: 1인 사업 운영·상품 제작·블로그 연계 판매\n세부 작업: 상품과 직접 연결되는 신규 블로그 글 발행\n할 일: 세부 작업을 실제 파일·글·검증 기록으로 완료하고 관련 경로와 결정 사항을 남긴다.\n산출물: 세부 작업 결과물\, 확인 가능한 파일 또는 URL\, 검수 결과\, 다음 작업 입력값\n완료 조건: 결과물을 다시 열거나 실행해 확인하고 완료·보류·막힘 상태와 다음 행동을 기록한다.\n운영 원칙: 실제 고객 데이터를 사용하지 않고 외부 게시·판매·결제는 사람 승인 후 진행한다. 일요일 작업은 토요일에 앞당겨 처리한다.
+END:VEVENT
+BEGIN:VEVENT
+UID:alefrontier-ops-73@local
+DTSTAMP:20260827T000000Z
+DTSTART;VALUE=DATE:20261120
+DTEND;VALUE=DATE:20261121
+SUMMARY:프로젝트 AleFrontier
+DESCRIPTION:프로젝트명: AleFrontier\n프로젝트 코드: AleFrontier\n분류: 1인 사업 운영·상품 제작·블로그 연계 판매\n세부 작업: 첫 주 판매 데이터 정리\n할 일: 세부 작업을 실제 파일·글·검증 기록으로 완료하고 관련 경로와 결정 사항을 남긴다.\n산출물: 세부 작업 결과물\, 확인 가능한 파일 또는 URL\, 검수 결과\, 다음 작업 입력값\n완료 조건: 결과물을 다시 열거나 실행해 확인하고 완료·보류·막힘 상태와 다음 행동을 기록한다.\n운영 원칙: 실제 고객 데이터를 사용하지 않고 외부 게시·판매·결제는 사람 승인 후 진행한다. 일요일 작업은 토요일에 앞당겨 처리한다.
+END:VEVENT
+BEGIN:VEVENT
+UID:alefrontier-ops-74@local
+DTSTAMP:20260827T000000Z
+DTSTART;VALUE=DATE:20261121
+DTEND;VALUE=DATE:20261122
+SUMMARY:프로젝트 AleFrontier
+DESCRIPTION:프로젝트명: AleFrontier\n프로젝트 코드: AleFrontier\n분류: 1인 사업 운영·상품 제작·블로그 연계 판매\n세부 작업: 반응 좋은 플랫폼·글·상품 조합 선정\n할 일: 세부 작업을 실제 파일·글·검증 기록으로 완료하고 관련 경로와 결정 사항을 남긴다.\n산출물: 세부 작업 결과물\, 확인 가능한 파일 또는 URL\, 검수 결과\, 다음 작업 입력값\n완료 조건: 결과물을 다시 열거나 실행해 확인하고 완료·보류·막힘 상태와 다음 행동을 기록한다.\n운영 원칙: 실제 고객 데이터를 사용하지 않고 외부 게시·판매·결제는 사람 승인 후 진행한다. 일요일 작업은 토요일에 앞당겨 처리한다.
+END:VEVENT
+BEGIN:VEVENT
+UID:alefrontier-ops-75@local
+DTSTAMP:20260827T000000Z
+DTSTART;VALUE=DATE:20261123
+DTEND;VALUE=DATE:20261124
+SUMMARY:프로젝트 AleFrontier
+DESCRIPTION:프로젝트명: AleFrontier\n프로젝트 코드: AleFrontier\n분류: 1인 사업 운영·상품 제작·블로그 연계 판매\n세부 작업: 반응 좋은 1번 상품 미리보기·설명 개선\n할 일: 세부 작업을 실제 파일·글·검증 기록으로 완료하고 관련 경로와 결정 사항을 남긴다.\n산출물: 세부 작업 결과물\, 확인 가능한 파일 또는 URL\, 검수 결과\, 다음 작업 입력값\n완료 조건: 결과물을 다시 열거나 실행해 확인하고 완료·보류·막힘 상태와 다음 행동을 기록한다.\n운영 원칙: 실제 고객 데이터를 사용하지 않고 외부 게시·판매·결제는 사람 승인 후 진행한다. 일요일 작업은 토요일에 앞당겨 처리한다.
+END:VEVENT
+BEGIN:VEVENT
+UID:alefrontier-ops-76@local
+DTSTAMP:20260827T000000Z
+DTSTART;VALUE=DATE:20261124
+DTEND;VALUE=DATE:20261125
+SUMMARY:프로젝트 AleFrontier
+DESCRIPTION:프로젝트명: AleFrontier\n프로젝트 코드: AleFrontier\n분류: 1인 사업 운영·상품 제작·블로그 연계 판매\n세부 작업: 2번 상품 출시 여부 결정\n할 일: 세부 작업을 실제 파일·글·검증 기록으로 완료하고 관련 경로와 결정 사항을 남긴다.\n산출물: 세부 작업 결과물\, 확인 가능한 파일 또는 URL\, 검수 결과\, 다음 작업 입력값\n완료 조건: 결과물을 다시 열거나 실행해 확인하고 완료·보류·막힘 상태와 다음 행동을 기록한다.\n운영 원칙: 실제 고객 데이터를 사용하지 않고 외부 게시·판매·결제는 사람 승인 후 진행한다. 일요일 작업은 토요일에 앞당겨 처리한다.
+END:VEVENT
+BEGIN:VEVENT
+UID:alefrontier-ops-77@local
+DTSTAMP:20260827T000000Z
+DTSTART;VALUE=DATE:20261125
+DTEND;VALUE=DATE:20261126
+SUMMARY:프로젝트 AleFrontier
+DESCRIPTION:프로젝트명: AleFrontier\n프로젝트 코드: AleFrontier\n분류: 1인 사업 운영·상품 제작·블로그 연계 판매\n세부 작업: 2번 상품 공개 또는 1번 상품 개선\n할 일: 세부 작업을 실제 파일·글·검증 기록으로 완료하고 관련 경로와 결정 사항을 남긴다.\n산출물: 세부 작업 결과물\, 확인 가능한 파일 또는 URL\, 검수 결과\, 다음 작업 입력값\n완료 조건: 결과물을 다시 열거나 실행해 확인하고 완료·보류·막힘 상태와 다음 행동을 기록한다.\n운영 원칙: 실제 고객 데이터를 사용하지 않고 외부 게시·판매·결제는 사람 승인 후 진행한다. 일요일 작업은 토요일에 앞당겨 처리한다.
+END:VEVENT
+BEGIN:VEVENT
+UID:alefrontier-ops-78@local
+DTSTAMP:20260827T000000Z
+DTSTART;VALUE=DATE:20261126
+DTEND;VALUE=DATE:20261127
+SUMMARY:프로젝트 AleFrontier
+DESCRIPTION:프로젝트명: AleFrontier\n프로젝트 코드: AleFrontier\n분류: 1인 사업 운영·상품 제작·블로그 연계 판매\n세부 작업: 티스토리 상위 글 보강 및 CTA 연결\n할 일: 세부 작업을 실제 파일·글·검증 기록으로 완료하고 관련 경로와 결정 사항을 남긴다.\n산출물: 세부 작업 결과물\, 확인 가능한 파일 또는 URL\, 검수 결과\, 다음 작업 입력값\n완료 조건: 결과물을 다시 열거나 실행해 확인하고 완료·보류·막힘 상태와 다음 행동을 기록한다.\n운영 원칙: 실제 고객 데이터를 사용하지 않고 외부 게시·판매·결제는 사람 승인 후 진행한다. 일요일 작업은 토요일에 앞당겨 처리한다.
+END:VEVENT
+BEGIN:VEVENT
+UID:alefrontier-ops-79@local
+DTSTAMP:20260827T000000Z
+DTSTART;VALUE=DATE:20261127
+DTEND;VALUE=DATE:20261128
+SUMMARY:프로젝트 AleFrontier
+DESCRIPTION:프로젝트명: AleFrontier\n프로젝트 코드: AleFrontier\n분류: 1인 사업 운영·상품 제작·블로그 연계 판매\n세부 작업: 월말 판매·환불·문의 유형 분석\n할 일: 세부 작업을 실제 파일·글·검증 기록으로 완료하고 관련 경로와 결정 사항을 남긴다.\n산출물: 세부 작업 결과물\, 확인 가능한 파일 또는 URL\, 검수 결과\, 다음 작업 입력값\n완료 조건: 결과물을 다시 열거나 실행해 확인하고 완료·보류·막힘 상태와 다음 행동을 기록한다.\n운영 원칙: 실제 고객 데이터를 사용하지 않고 외부 게시·판매·결제는 사람 승인 후 진행한다. 일요일 작업은 토요일에 앞당겨 처리한다.
+END:VEVENT
+BEGIN:VEVENT
+UID:alefrontier-ops-80@local
+DTSTAMP:20260827T000000Z
+DTSTART;VALUE=DATE:20261128
+DTEND;VALUE=DATE:20261129
+SUMMARY:프로젝트 AleFrontier
+DESCRIPTION:프로젝트명: AleFrontier\n프로젝트 코드: AleFrontier\n분류: 1인 사업 운영·상품 제작·블로그 연계 판매\n세부 작업: 12월 상품·플랫폼 우선순위 확정\n할 일: 세부 작업을 실제 파일·글·검증 기록으로 완료하고 관련 경로와 결정 사항을 남긴다.\n산출물: 세부 작업 결과물\, 확인 가능한 파일 또는 URL\, 검수 결과\, 다음 작업 입력값\n완료 조건: 결과물을 다시 열거나 실행해 확인하고 완료·보류·막힘 상태와 다음 행동을 기록한다.\n운영 원칙: 실제 고객 데이터를 사용하지 않고 외부 게시·판매·결제는 사람 승인 후 진행한다. 일요일 작업은 토요일에 앞당겨 처리한다.
+END:VEVENT
+BEGIN:VEVENT
+UID:alefrontier-ops-81@local
+DTSTAMP:20260827T000000Z
+DTSTART;VALUE=DATE:20261130
+DTEND;VALUE=DATE:20261201
+SUMMARY:프로젝트 AleFrontier
+DESCRIPTION:프로젝트명: AleFrontier\n프로젝트 코드: AleFrontier\n분류: 1인 사업 운영·상품 제작·블로그 연계 판매\n세부 작업: 11월 출시 성과 정리와 12월 실행안 확정\n할 일: 세부 작업을 실제 파일·글·검증 기록으로 완료하고 관련 경로와 결정 사항을 남긴다.\n산출물: 세부 작업 결과물\, 확인 가능한 파일 또는 URL\, 검수 결과\, 다음 작업 입력값\n완료 조건: 결과물을 다시 열거나 실행해 확인하고 완료·보류·막힘 상태와 다음 행동을 기록한다.\n운영 원칙: 실제 고객 데이터를 사용하지 않고 외부 게시·판매·결제는 사람 승인 후 진행한다. 일요일 작업은 토요일에 앞당겨 처리한다.
+END:VEVENT
+BEGIN:VEVENT
+UID:alefrontier-revised-sales-1@local
+DTSTAMP:20260827T000000Z
+DTSTART;VALUE=DATE:20260828
+DTEND;VALUE=DATE:20260829
+RRULE:FREQ=DAILY;UNTIL=20260905T235959Z;BYDAY=MO,TU,WE,TH,FR,SA
+SUMMARY:프로젝트 B
+DESCRIPTION:프로젝트명: 20개 고유 판매 오퍼 카탈로그 설계\n프로젝트 코드: B\n할 일: 20개 고유 오퍼의 이름·구매자·범위·가격 단계·납품 형식을 확정한다. 네 Master Product별 다운로드 제품·진단·맞춤 설정·고정 범위 구현 16개와 목적별 번들 4개를 설계한다.\n산출물: 오퍼 카탈로그 표\, 중복 여부 점검표\, 채널별 게시 가능 오퍼 매핑\n당일 완료 조건: 오늘 변경한 파일과 검증 결과를 기록하고 다음 작업의 시작점을 남긴다.\n전체 완료 조건: 정의된 산출물 전부가 검수되고 채널 상태표에 반영된다.\n운영 원칙: 일요일은 작업하지 않으며 외부 공개·결제·KYC는 사람 승인 후 진행한다.
+END:VEVENT
+BEGIN:VEVENT
+UID:alefrontier-revised-sales-2@local
+DTSTAMP:20260827T000000Z
+DTSTART;VALUE=DATE:20260901
+DTEND;VALUE=DATE:20260902
+RRULE:FREQ=DAILY;UNTIL=20260919T235959Z;BYDAY=MO,TU,WE,TH,FR,SA
+SUMMARY:프로젝트 B-1
+DESCRIPTION:프로젝트명: 13개 판매 채널 계정·KYC·정산 준비\n프로젝트 코드: B-1\n할 일: 해외 Gig 10개와 크몽·Gumroad·오투잡의 계정\, KYC\, 정산 수단\, 세금 정보\, 판매자 대시보드의 실제 등록 한도를 확인한다. 결제·신분증 제출은 사람이 직접 승인한다.\n산출물: 13개 채널 상태표: 가입/본인인증/정산/세금/실제 한도/막힘 사유\n당일 완료 조건: 오늘 변경한 파일과 검증 결과를 기록하고 다음 작업의 시작점을 남긴다.\n전체 완료 조건: 정의된 산출물 전부가 검수되고 채널 상태표에 반영된다.\n운영 원칙: 일요일은 작업하지 않으며 외부 공개·결제·KYC는 사람 승인 후 진행한다.
+END:VEVENT
+BEGIN:VEVENT
+UID:alefrontier-revised-sales-3@local
+DTSTAMP:20260827T000000Z
+DTSTART;VALUE=DATE:20260907
+DTEND;VALUE=DATE:20260908
+RRULE:FREQ=DAILY;UNTIL=20260919T235959Z;BYDAY=MO,TU,WE,TH,FR,SA
+SUMMARY:프로젝트 B-2
+DESCRIPTION:프로젝트명: Excel/CSV Data Cleaning Toolkit\n프로젝트 코드: B-2\n할 일: Excel/CSV Data Cleaning Toolkit의 워크북\, Apps Script\, 합성 샘플\, 엣지 케이스\, 안내서\, 판매 이미지와 네 가지 오퍼를 검수한다.\n산출물: 검증 통과 기록\, 납품 ZIP\, LISTING\, 이미지\, FAQ\, 지원 범위\n당일 완료 조건: 오늘 변경한 파일과 검증 결과를 기록하고 다음 작업의 시작점을 남긴다.\n전체 완료 조건: 정의된 산출물 전부가 검수되고 채널 상태표에 반영된다.\n운영 원칙: 일요일은 작업하지 않으며 외부 공개·결제·KYC는 사람 승인 후 진행한다.
+END:VEVENT
+BEGIN:VEVENT
+UID:alefrontier-revised-sales-4@local
+DTSTAMP:20260827T000000Z
+DTSTART;VALUE=DATE:20260921
+DTEND;VALUE=DATE:20260922
+RRULE:FREQ=DAILY;UNTIL=20261003T235959Z;BYDAY=MO,TU,WE,TH,FR,SA
+SUMMARY:프로젝트 B-3
+DESCRIPTION:프로젝트명: Budget & Expense Tracker Dashboard\n프로젝트 코드: B-3\n할 일: Budget & Expense Tracker의 수식\, 집계\, 경계값\, 대시보드\, 합성 샘플\, 안내서와 네 가지 오퍼를 검수한다.\n산출물: 재계산 통과 기록\, 납품 ZIP\, LISTING\, 이미지\, FAQ\, 지원 범위\n당일 완료 조건: 오늘 변경한 파일과 검증 결과를 기록하고 다음 작업의 시작점을 남긴다.\n전체 완료 조건: 정의된 산출물 전부가 검수되고 채널 상태표에 반영된다.\n운영 원칙: 일요일은 작업하지 않으며 외부 공개·결제·KYC는 사람 승인 후 진행한다.
+END:VEVENT
+BEGIN:VEVENT
+UID:alefrontier-revised-sales-5@local
+DTSTAMP:20260827T000000Z
+DTSTART;VALUE=DATE:20261005
+DTEND;VALUE=DATE:20261006
+RRULE:FREQ=DAILY;UNTIL=20261017T235959Z;BYDAY=MO,TU,WE,TH,FR,SA
+SUMMARY:프로젝트 B-4
+DESCRIPTION:프로젝트명: Ecommerce Order\, Inventory & Reconciliation Dashboard\n프로젝트 코드: B-4\n할 일: Ecommerce Order\, Inventory & Reconciliation Dashboard의 데이터 모델\, 집계 규칙\, 예외 처리\, 합성 데이터\, 대시보드와 네 가지 오퍼를 제작·검증한다.\n산출물: 실행 가능한 제품\, 테스트 결과\, 납품 ZIP\, LISTING\, 이미지\, FAQ\n당일 완료 조건: 오늘 변경한 파일과 검증 결과를 기록하고 다음 작업의 시작점을 남긴다.\n전체 완료 조건: 정의된 산출물 전부가 검수되고 채널 상태표에 반영된다.\n운영 원칙: 일요일은 작업하지 않으며 외부 공개·결제·KYC는 사람 승인 후 진행한다.
+END:VEVENT
+BEGIN:VEVENT
+UID:alefrontier-revised-sales-6@local
+DTSTAMP:20260827T000000Z
+DTSTART;VALUE=DATE:20261019
+DTEND;VALUE=DATE:20261020
+RRULE:FREQ=DAILY;UNTIL=20261031T235959Z;BYDAY=MO,TU,WE,TH,FR,SA
+SUMMARY:프로젝트 B-5
+DESCRIPTION:프로젝트명: AI Automation Starter Pack\n프로젝트 코드: B-5\n할 일: AI Automation Starter Pack의 승인 흐름\, 안전한 샘플 입력\, 자동화 예제\, 실패 처리\, 사용 가이드와 네 가지 오퍼를 제작·검증한다.\n산출물: 실행 가능한 제품\, 안전성 점검\, 테스트 결과\, 납품 ZIP\, LISTING\, 이미지\, FAQ\n당일 완료 조건: 오늘 변경한 파일과 검증 결과를 기록하고 다음 작업의 시작점을 남긴다.\n전체 완료 조건: 정의된 산출물 전부가 검수되고 채널 상태표에 반영된다.\n운영 원칙: 일요일은 작업하지 않으며 외부 공개·결제·KYC는 사람 승인 후 진행한다.
+END:VEVENT
+BEGIN:VEVENT
+UID:alefrontier-revised-sales-7@local
+DTSTAMP:20260827T000000Z
+DTSTART;VALUE=DATE:20261026
+DTEND;VALUE=DATE:20261027
+RRULE:FREQ=DAILY;UNTIL=20261107T235959Z;BYDAY=MO,TU,WE,TH,FR,SA
+SUMMARY:프로젝트 B-6
+DESCRIPTION:프로젝트명: 해외 Gig 10개 채널 리스팅 제작\n프로젝트 코드: B-6\n할 일: 번들 4개를 완성하고 해외 10개 Gig 채널용 리스팅을 채널 문법에 맞게 변환한다. 목표 수는 Fiverr 4\, Upwork 20\, Contra 13\, Freelancer 13\, Kwork 20\, Legiit 13\, PeoplePerHour 13\, ComeUp 6\, Truelancer 13\, Zinn Hub 13이다.\n산출물: 해외 Gig 리스팅 초안 128개\, 이미지·가격·요구사항·납품 파일 교차 점검표\n당일 완료 조건: 오늘 변경한 파일과 검증 결과를 기록하고 다음 작업의 시작점을 남긴다.\n전체 완료 조건: 정의된 산출물 전부가 검수되고 채널 상태표에 반영된다.\n운영 원칙: 일요일은 작업하지 않으며 외부 공개·결제·KYC는 사람 승인 후 진행한다.
+END:VEVENT
+BEGIN:VEVENT
+UID:alefrontier-revised-sales-8@local
+DTSTAMP:20260827T000000Z
+DTSTART;VALUE=DATE:20261109
+DTEND;VALUE=DATE:20261110
+SUMMARY:프로젝트 B-7
+DESCRIPTION:프로젝트명: 전체 판매 채널 출시 승인\n프로젝트 코드: B-7\n할 일: 전 채널의 공개 가능 여부\, 심사 상태\, 링크\, 가격\, 파일\, 지원 범위를 최종 확인하고 Go/No-go를 승인한다.\n산출물: 채널별 승인표와 공개/심사대기/보류 상태\, 보류 사유와 후속일\n완료 조건: 산출물을 열어 확인하고 수량·검증 결과·막힘 사유를 기록한다.\n운영 원칙: 일요일은 작업하지 않으며 외부 공개·결제·KYC는 사람 승인 후 진행한다.
+END:VEVENT
+BEGIN:VEVENT
+UID:alefrontier-revised-sales-9@local
+DTSTAMP:20260827T000000Z
+DTSTART;VALUE=DATE:20261110
+DTEND;VALUE=DATE:20261111
+SUMMARY:프로젝트 B-8
+DESCRIPTION:프로젝트명: 해외 Gig 채널 판매 개시\n프로젝트 코드: B-8\n할 일: 승인된 해외 Gig 리스팅을 공개하거나 심사 제출한다. 미완료·KYC 보류·심사 대기는 공개 완료와 구분해 기록한다.\n산출물: 해외 Gig 128개 목표 대비 공개·심사대기·보류 실적과 각 URL\n완료 조건: 산출물을 열어 확인하고 수량·검증 결과·막힘 사유를 기록한다.\n운영 원칙: 일요일은 작업하지 않으며 외부 공개·결제·KYC는 사람 승인 후 진행한다.
+END:VEVENT
+BEGIN:VEVENT
+UID:alefrontier-revised-blog-1@local
+DTSTAMP:20260827T000000Z
+DTSTART;VALUE=DATE:20261026
+DTEND;VALUE=DATE:20261027
+RRULE:FREQ=DAILY;UNTIL=20261107T235959Z;BYDAY=MO,TU,WE,TH,FR,SA
+SUMMARY:프로젝트 C-1
+DESCRIPTION:프로젝트명: 크몽 블로그 연계 판매\n프로젝트 코드: C-1\n채널: 크몽\n할 일: 한국어 다운로드 제품·진단·맞춤 설정·고정 범위 서비스 중 13개를 등록 양식에 맞게 작성하고 블로그 관련 글 CTA를 연결한다.\n산출물: 리스팅 초안 13개\, 이미지·가격·납품·지원 범위 점검표\, 관련 블로그 링크 목록\n당일 완료 조건: 작성·검수한 수량과 반려 가능 요소를 기록한다.\n전체 완료 조건: 11월 10일 기준 공개·심사대기·보류 수량과 URL이 성과 원장에 남아 있다.\n운영 원칙: 일요일은 작업하지 않으며 플랫폼 심사와 사람 승인을 거친다.
+END:VEVENT
+BEGIN:VEVENT
+UID:alefrontier-revised-blog-2@local
+DTSTAMP:20260827T000000Z
+DTSTART;VALUE=DATE:20261026
+DTEND;VALUE=DATE:20261027
+RRULE:FREQ=DAILY;UNTIL=20261107T235959Z;BYDAY=MO,TU,WE,TH,FR,SA
+SUMMARY:프로젝트 C-2
+DESCRIPTION:프로젝트명: Gumroad 블로그 연계 판매\n프로젝트 코드: C-2\n채널: Gumroad\n할 일: 영문 다운로드 제품·에디션·번들 13개를 작성하고 영문 블로그 관련 글 CTA를 연결한다. 외부에서 이행하는 서비스는 등록하지 않는다.\n산출물: 리스팅 초안 13개\, 이미지·가격·납품·지원 범위 점검표\, 관련 블로그 링크 목록\n당일 완료 조건: 작성·검수한 수량과 반려 가능 요소를 기록한다.\n전체 완료 조건: 11월 10일 기준 공개·심사대기·보류 수량과 URL이 성과 원장에 남아 있다.\n운영 원칙: 일요일은 작업하지 않으며 플랫폼 심사와 사람 승인을 거친다.
+END:VEVENT
+BEGIN:VEVENT
+UID:alefrontier-revised-blog-3@local
+DTSTAMP:20260827T000000Z
+DTSTART;VALUE=DATE:20261026
+DTEND;VALUE=DATE:20261027
+RRULE:FREQ=DAILY;UNTIL=20261107T235959Z;BYDAY=MO,TU,WE,TH,FR,SA
+SUMMARY:프로젝트 C-3
+DESCRIPTION:프로젝트명: 오투잡 블로그 연계 판매\n프로젝트 코드: C-3\n채널: 오투잡\n할 일: 검증된 한국어 고정 범위 서비스 13개를 작성하고 관련 블로그 글 CTA를 연결한다.\n산출물: 리스팅 초안 13개\, 이미지·가격·납품·지원 범위 점검표\, 관련 블로그 링크 목록\n당일 완료 조건: 작성·검수한 수량과 반려 가능 요소를 기록한다.\n전체 완료 조건: 11월 10일 기준 공개·심사대기·보류 수량과 URL이 성과 원장에 남아 있다.\n운영 원칙: 일요일은 작업하지 않으며 플랫폼 심사와 사람 승인을 거친다.
+END:VEVENT
+BEGIN:VEVENT
+UID:alefrontier-revised-github-initial-1@local
+DTSTAMP:20260827T000000Z
+DTSTART;VALUE=DATE:20260828
+DTEND;VALUE=DATE:20260829
+SUMMARY:프로젝트 D
+DESCRIPTION:프로젝트명: GitHub 포트폴리오 구조 설계\n프로젝트 코드: D\n할 일: 공개/유료 경계\, 저장소 기본 구조\, 라이선스\, 대표 포트폴리오 인덱스를 설계한다.\n산출물: 저장소 구조안\, 공개 금지 목록\, 대표 README 목차\n완료 조건: 실제 고객 데이터·개인정보·키·토큰·판매용 완제품이 없고\, 링크와 검증 절차가 새 환경에서 동작한다.\n활용: 판매 상품 품질 증거와 데이터 관련 직업 포트폴리오에 함께 사용한다.\n공개 원칙: 외부 게시·홍보는 사람 승인 후 진행한다.
+END:VEVENT
+BEGIN:VEVENT
+UID:alefrontier-revised-github-initial-2@local
+DTSTAMP:20260827T000000Z
+DTSTART;VALUE=DATE:20260904
+DTEND;VALUE=DATE:20260905
+SUMMARY:프로젝트 D-1
+DESCRIPTION:프로젝트명: 데이터 클렌징 제품 포트폴리오\n프로젝트 코드: D-1\n할 일: 데이터 클렌징 제품의 합성 예제\, 전후 비교\, README\, 검증 절차를 준비한다.\n산출물: 합성 CSV\, 스크린샷\, README\, 재현 가능한 검증 결과\n완료 조건: 실제 고객 데이터·개인정보·키·토큰·판매용 완제품이 없고\, 링크와 검증 절차가 새 환경에서 동작한다.\n활용: 판매 상품 품질 증거와 데이터 관련 직업 포트폴리오에 함께 사용한다.\n공개 원칙: 외부 게시·홍보는 사람 승인 후 진행한다.
+END:VEVENT
+BEGIN:VEVENT
+UID:alefrontier-revised-github-initial-3@local
+DTSTAMP:20260827T000000Z
+DTSTART;VALUE=DATE:20260918
+DTEND;VALUE=DATE:20260919
+SUMMARY:프로젝트 D-2
+DESCRIPTION:프로젝트명: 예산·지출 제품 포트폴리오\n프로젝트 코드: D-2\n할 일: 예산·지출 제품의 합성 거래\, 계산 정의\, 대시보드\, 재계산 증거를 반영한다.\n산출물: 합성 데이터\, 계산 정의\, 스크린샷\, 재계산 결과\n완료 조건: 실제 고객 데이터·개인정보·키·토큰·판매용 완제품이 없고\, 링크와 검증 절차가 새 환경에서 동작한다.\n활용: 판매 상품 품질 증거와 데이터 관련 직업 포트폴리오에 함께 사용한다.\n공개 원칙: 외부 게시·홍보는 사람 승인 후 진행한다.
+END:VEVENT
+BEGIN:VEVENT
+UID:alefrontier-revised-github-initial-4@local
+DTSTAMP:20260827T000000Z
+DTSTART;VALUE=DATE:20261016
+DTEND;VALUE=DATE:20261017
+SUMMARY:프로젝트 D-3
+DESCRIPTION:프로젝트명: 이커머스 데이터 제품 포트폴리오\n프로젝트 코드: D-3\n할 일: 이커머스 제품의 데이터 모델\, 집계 검증\, 예외 사례와 스크린샷을 반영한다.\n산출물: 합성 주문·재고·정산\, 데이터 모델\, 검증 결과\, 스크린샷\n완료 조건: 실제 고객 데이터·개인정보·키·토큰·판매용 완제품이 없고\, 링크와 검증 절차가 새 환경에서 동작한다.\n활용: 판매 상품 품질 증거와 데이터 관련 직업 포트폴리오에 함께 사용한다.\n공개 원칙: 외부 게시·홍보는 사람 승인 후 진행한다.
+END:VEVENT
+BEGIN:VEVENT
+UID:alefrontier-revised-github-initial-5@local
+DTSTAMP:20260827T000000Z
+DTSTART;VALUE=DATE:20261030
+DTEND;VALUE=DATE:20261031
+SUMMARY:프로젝트 D-4
+DESCRIPTION:프로젝트명: AI 자동화 제품 포트폴리오\n프로젝트 코드: D-4\n할 일: AI 자동화 제품의 승인 흐름\, 안전한 입력\, 테스트\, 실패 처리와 제한 사항을 반영한다.\n산출물: 안전한 예제\, 실행법\, 테스트 결과\, 제한 사항\n완료 조건: 실제 고객 데이터·개인정보·키·토큰·판매용 완제품이 없고\, 링크와 검증 절차가 새 환경에서 동작한다.\n활용: 판매 상품 품질 증거와 데이터 관련 직업 포트폴리오에 함께 사용한다.\n공개 원칙: 외부 게시·홍보는 사람 승인 후 진행한다.
+END:VEVENT
+BEGIN:VEVENT
+UID:alefrontier-revised-github-initial-6@local
+DTSTAMP:20260827T000000Z
+DTSTART;VALUE=DATE:20261106
+DTEND;VALUE=DATE:20261107
+SUMMARY:프로젝트 D-5
+DESCRIPTION:프로젝트명: 판매 상품·데이터 직무 통합 포트폴리오\n프로젝트 코드: D-5\n할 일: 제품 포트폴리오와 데이터 직무 포트폴리오 인덱스의 판매·블로그 링크\, 이미지\, 실행법을 최종 검수한다.\n산출물: 대표 README\, 프로젝트 인덱스\, 정상 링크\, 새 환경 재현 결과\n완료 조건: 실제 고객 데이터·개인정보·키·토큰·판매용 완제품이 없고\, 링크와 검증 절차가 새 환경에서 동작한다.\n활용: 판매 상품 품질 증거와 데이터 관련 직업 포트폴리오에 함께 사용한다.\n공개 원칙: 외부 게시·홍보는 사람 승인 후 진행한다.
+END:VEVENT
+BEGIN:VEVENT
+UID:alefrontier-github-weekly@local
+DTSTAMP:20260827T000000Z
+DTSTART;VALUE=DATE:20261113
+DTEND;VALUE=DATE:20261114
+RRULE:FREQ=WEEKLY;BYDAY=FR
+SUMMARY:프로젝트 D-6
+DESCRIPTION:프로젝트명: GitHub 주간 유지관리\n프로젝트 코드: D-6\n주기: 매주 금요일\n할 일: 제품 코드·문서·스크린샷·데이터 직무 사례 변경분을 동기화하고 링크\, 테스트\, 비밀정보 포함 여부를 점검한다.\n산출물: 커밋 또는 변경 없음 기록\, 테스트 결과\, 링크 점검 결과\, CHANGELOG\n완료 조건: 기본 브랜치가 재현 가능하고 판매·블로그 링크가 정상이며 민감 정보가 없다.
+END:VEVENT
+BEGIN:VEVENT
+UID:alefrontier-github-monthly@local
+DTSTAMP:20260827T000000Z
+DTSTART;VALUE=DATE:20261205
+DTEND;VALUE=DATE:20261206
+RRULE:FREQ=MONTHLY;BYDAY=1SA
+SUMMARY:프로젝트 D-7
+DESCRIPTION:프로젝트명: GitHub 월간 콘텐츠 갱신\n프로젝트 코드: D-7\n주기: 매월 첫째 토요일\n할 일: README\, 대표 스크린샷\, 성과 수치\, 블로그·판매 링크\, 데이터 직무 포트폴리오 설명을 갱신한다.\n산출물: 월간 변경 기록과 최신 대표 화면\n완료 조건: 오래된 설명과 깨진 링크가 없고 신규 성과가 근거와 함께 반영됐다.
+END:VEVENT
+BEGIN:VEVENT
+UID:alefrontier-github-quarterly@local
+DTSTAMP:20260827T000000Z
+DTSTART;VALUE=DATE:20270104
+DTEND;VALUE=DATE:20270105
+RRULE:FREQ=MONTHLY;INTERVAL=3;BYDAY=1MO
+SUMMARY:프로젝트 D-8
+DESCRIPTION:프로젝트명: GitHub 분기 포트폴리오 검토\n프로젝트 코드: D-8\n주기: 분기 첫째 월요일\n할 일: 저장소 통합·보관\, 의존성\, 라이선스\, 재현성\, 기술 부채\, 채용·판매 활용도를 검토한다.\n산출물: 유지/통합/보관 결정표와 다음 분기 개선 목록\n완료 조건: 각 저장소의 목적과 다음 관리일이 명확하고 불필요한 공개물이 정리됐다.
+END:VEVENT
+END:VCALENDAR
