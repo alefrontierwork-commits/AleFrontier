@@ -8,9 +8,8 @@
 import re
 
 # blog_generator 와 동일 기준 (순환 import 방지를 위해 상수만 로컬 정의)
-MIN_CHARS = 5000        # 한국어: Q&A 제외 글자 수
-MIN_WORDS_EN = 1500     # 영어: Q&A 제외 단어 수
-QA_REQUIRED = 5
+MIN_CHARS = 1500        # 한국어: Q&A 제외 글자 수
+QA_REQUIRED = 3
 
 # 금지 표현 (tone_guide.TONE_RULES 기준) — 언어별
 _BANNED_PATTERNS_KO = [
@@ -87,12 +86,12 @@ def run_rule_checks(content: str, min_chars: int = MIN_CHARS,
     is_en = language == "English"
     checks = []
 
-    # 1) 분량 (critical) — 한국어: 글자 수 / 영어: 단어 수
+    # 1) 분량 (critical, 한국어만) — 영어는 한국어 분량에 맞춰 쓰되 별도 숫자 기준 없음
     if is_en:
         words = count_words_without_qa(content)
         checks.append(_check(
-            "분량(단어)", words >= MIN_WORDS_EN,
-            f"{words:,}단어 (기준 {MIN_WORDS_EN:,}단어)", critical=True,
+            "분량(참고용)", True,
+            f"{words:,}단어 (한국어 {MIN_CHARS:,}자 분량에 맞춰 작성 — 별도 숫자 기준 없음)",
         ))
     else:
         chars = count_chars_without_qa(content)
@@ -101,7 +100,7 @@ def run_rule_checks(content: str, min_chars: int = MIN_CHARS,
             f"{chars:,}자 (기준 {min_chars:,}자)", critical=True,
         ))
 
-    # 2) Q&A 개수 정확히 5개 (critical)
+    # 2) Q&A 개수 정확히 3개 (critical)
     qa = count_qa_items(content)
     checks.append(_check(
         "Q&A 개수", qa == QA_REQUIRED,

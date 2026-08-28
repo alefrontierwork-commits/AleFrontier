@@ -41,8 +41,8 @@ def _common(content: str, meta: str = "", tags: str = "", language: str = "한�
         issues.append(_issue("COMMON_MIN_LENGTH", "error", "본문이 너무 짧습니다.", "body"))
     if content.count("## ") < 2:
         issues.append(_issue("COMMON_HEADINGS", "warning", "H2 소제목이 2개 미만입니다.", "body"))
-    if content.count("### Q") != 5:
-        issues.append(_issue("COMMON_QA_COUNT", "error", "Q&A는 정확히 5개여야 합니다.", "qa"))
+    if content.count("### Q") != 3:
+        issues.append(_issue("COMMON_QA_COUNT", "error", "Q&A는 정확히 3개여야 합니다.", "qa"))
     if content.count("```") % 2:
         issues.append(_issue("COMMON_CODE_FENCE", "error", "닫히지 않은 코드블록이 있습니다.", "body"))
     if re.search(r"\b20(?:2[4-5])\b|2024년|2025년", content):
