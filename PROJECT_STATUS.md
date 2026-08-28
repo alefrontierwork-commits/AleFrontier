@@ -46,7 +46,7 @@
 ## 현재 완료
 
 - 1번 상품 Data Cleaning Toolkit v1 스프레드시트 보강 완료 (2026-08-29): Excel QA
-  수식을 5,000개 데이터 행까지 확장하고, `Settings`에서 `REVIEW` / `MM/DD` /
+  수식을 성능을 고려한 1,000개 데이터 행까지 제공하고, `Settings`에서 `REVIEW` / `MM/DD` /
   `DD/MM` 날짜 규칙을 한 번 선택하도록 통일했다. 실제 워크북 수식과 배포 Apps Script를
   132개 조합으로 비교했고, 판매용 ZIP을 재생성·재개방했다. 전체 저장소 검증은 로컬 Qwen
   선택형 스모크까지 포함해 162 passed, 0 skipped다. 가격은 11월 10일 판매 전 최종 검토에서

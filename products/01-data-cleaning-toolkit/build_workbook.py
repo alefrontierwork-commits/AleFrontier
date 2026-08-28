@@ -15,7 +15,7 @@ HEADER_FONT = Font(name=FONT, bold=True, color="FFFFFF")
 BODY_FONT = Font(name=FONT)
 FLAG_FONT = Font(name=FONT, color="C00000", bold=True)
 OK_FONT = Font(name=FONT, color="1B7A1B")
-QA_MAX_DATA_ROWS = 5000
+QA_MAX_DATA_ROWS = 1000
 QA_LAST_ROW = QA_MAX_DATA_ROWS + 1
 
 wb = Workbook()
@@ -39,7 +39,7 @@ lines = [
     ("3. Open Settings and choose REVIEW, MM/DD, or DD/MM once for slash/dash dates.", BODY_FONT),
     ("   REVIEW never guesses when both readings are possible; MM/DD or DD/MM applies", BODY_FONT),
     ("   your chosen convention consistently to the entire table.", BODY_FONT),
-    ("4. Column K (QA Flag) updates automatically for up to 5,000 data rows.", BODY_FONT),
+    ("4. Column K (QA Flag) updates automatically for up to 1,000 data rows.", BODY_FONT),
     ("   Do not edit or delete hidden helper columns L:AK; QA Flag depends on them.", BODY_FONT),
     ("5. Optional automation: Extensions > Apps Script > paste in cleaning_script.gs > Save.", BODY_FONT),
     ("6. Reload the sheet. A new menu 'Data Cleaning Toolkit' appears at the top.", BODY_FONT),

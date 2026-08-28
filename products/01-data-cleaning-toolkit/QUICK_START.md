@@ -36,10 +36,11 @@ such as `09/01/2026`, stays unchanged and is marked for review.
 
 ## Row capacity
 
-Excel and the formula-only Google Sheets workflow provide QA flags for 5,000
-data rows (rows 2:5001). The Google Sheets script expands `Cleaned` and
-`Change Log` before writing and can process more input rows; rows beyond 5001
-do not receive the workbook's formula QA flag.
+Excel and the formula-only Google Sheets workflow provide QA flags for 1,000
+data rows (rows 2:1001). For a larger table, use the Google Sheets Apps Script:
+it expands `Cleaned` and `Change Log` before writing and can process additional
+input rows. Do not extend the hidden formulas manually; rows beyond 1001 do not
+receive the workbook's formula QA flag.
 
 ## Privacy and limits
 

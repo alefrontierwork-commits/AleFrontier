@@ -22,7 +22,7 @@ REQUIRED_FILES = (
     "preview_read_me.png",
 )
 EXPECTED_SHEETS = ("Read Me", "Input", "Cleaned", "Change Log", "Settings")
-QA_MAX_DATA_ROWS = 5000
+QA_MAX_DATA_ROWS = 1000
 QA_LAST_ROW = QA_MAX_DATA_ROWS + 1
 EXPECTED_HEADERS = (
     "OrderID", "OrderDate", "CustomerName", "Email", "Phone", "Product",
@@ -50,7 +50,19 @@ def main() -> None:
         if input_sheet.cell(row=row, column=1).value not in (None, "")
     )
     require(sample_rows == 33, "expected 33 synthetic sample rows")
-    require(input_sheet.max_row == QA_LAST_ROW, "QA formulas must cover 5,000 data rows")
+    formula_count = sum(
+        1 for row in input_sheet.iter_rows() for cell in row if cell.data_type == "f"
+    )
+    expected_formula_count = QA_MAX_DATA_ROWS * (1 + len(ROLES))
+    require(formula_count == expected_formula_count, "expected exactly 27,000 Input formulas")
+    require(
+        not any(
+            cell.data_type == "f"
+            for row in input_sheet.iter_rows(min_row=QA_LAST_ROW + 1)
+            for cell in row
+        ),
+        "formula cells must not extend beyond row 1001",
+    )
     review_col = get_column_letter(12 + ROLES.index("date_review_required"))
     require(input_sheet[f"{review_col}1"].value == "_date_review_required", "missing strict date-review helper")
     for row in (2, 34, QA_LAST_ROW):
@@ -81,7 +93,7 @@ def main() -> None:
     listing = (ROOT / "LISTING.md").read_text(encoding="utf-8")
     require("WHAT YOU GET" in listing, "listing is missing delivered-file copy")
     require("33행의 합성 샘플 데이터" in listing, "listing must state the 33-row synthetic sample count")
-    print("Product verification passed: 11 artifacts, 5 workbook tabs, 33 synthetic sample rows, 5,000-row QA coverage, Settings date convention, and Date Note output.")
+    print("Product verification passed: 11 artifacts, 5 workbook tabs, 33 synthetic sample rows, 27,000 formulas for 1,000-row QA coverage, Settings date convention, and Date Note output.")
 
 
 if __name__ == "__main__":

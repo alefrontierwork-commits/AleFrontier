@@ -17,7 +17,7 @@ from qa_date_formula import ROLES
 ROOT = Path(__file__).parent
 WORKBOOK = ROOT / "data_cleaning_toolkit.xlsx"
 SCRIPT_RUNNER = ROOT / "date_parity_runner.mjs"
-TEST_ROW = 5001
+TEST_ROW = 1001
 HELPER_START_COLUMN = 12
 
 
