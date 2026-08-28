@@ -10,16 +10,18 @@ Business > Financial Consulting / Data > Data Entry
 
 budget planner, expense tracker, google sheets template, monthly budget, personal finance dashboard
 
-## Pricing
+## Pricing (draft; pre-sale approval required)
 
 | Basic $12 | Standard $24 | Premium $39 |
 |---|---|---|
 | Ready-to-use tracker | Everything in Basic | Everything in Standard |
-| Income and expense log | Custom currency + category list | Personalized categories + budget setup call |
-| Monthly dashboard + charts | Apps Script quick-entry menu | 30 days of post-delivery support |
-| Synthetic sample data | 1 revision | 2 revisions |
+| Income and expense log | Optional Apps Script quick-entry menu | Self-serve category and budget-target personalization worksheet |
+| Monthly dashboard + charts | Formula-driven dashboard review guide | Dashboard customization guide |
+| Synthetic sample data | Synthetic sample data | Synthetic sample data |
 
-**Collection bundle**: $59 (combined offer across the full template collection)
+**Collection bundle**: Not included in this listing. Bundle composition and
+non-binding price hypotheses are managed in `docs/offer-catalog.md` and require
+separate approval before publication.
 
 ## Description Draft
 

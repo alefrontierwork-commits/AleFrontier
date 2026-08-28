@@ -1,0 +1,60 @@
+# TASK-2026-OFFER-CATALOG-B: 20 unique offer catalog
+
+## Goal
+
+Define 20 distinct sale-ready offers for the four active Master Products and
+map their planned eligibility across the approved Gig channels without
+publishing, accepting payment, completing KYC, or receiving customer data.
+
+## Scope
+
+- In scope: Offer names, buyer, fixed scope, exclusions, price tiers, delivery
+  formats, bundle composition, duplication review, and channel-plan evidence.
+- Out of scope: Marketplace publication, account setup, KYC, payment setup,
+  customer data intake, and implementation of products 03 or 04.
+
+## Inputs and evidence
+
+- Relevant files: `PROJECT_STATUS.md`, `docs/security.md`, `docs/runbook.md`,
+  `products/01-data-cleaning-toolkit/PRODUCT_SCOPE.md`, and
+  `products/02-budget-tracker/LISTING.md`.
+- Required evidence: `docs/offer-catalog.md`, official channel-policy links,
+  `scripts/harness_check.ps1`, and `scripts/verify.ps1`.
+
+## Acceptance criteria
+
+- [x] The catalog defines 16 individual offers and 4 purpose-based bundles.
+- [x] Every offer states buyer, scope, price tiers, and delivery format.
+- [x] A duplication review and a channel eligibility map exist.
+- [x] `scripts/harness_check.ps1` and `scripts/verify.ps1` pass.
+
+## Risk and authority
+
+- Risk level: MEDIUM
+- External action required: YES (publication, KYC, and payment require human approval)
+- Sensitive-data handling: No credentials or customer data; service offers
+  describe only the future approved intake boundary.
+
+## Forbidden
+
+- Do not bypass tests or validation.
+- Do not access credentials or SECRET data.
+- Do not change unrelated behavior.
+
+## Completion record
+
+- Files changed: `docs/offer-catalog.md`, `docs/decisions.md`,
+  `PROJECT_STATUS.md`, `products/02-budget-tracker/LISTING.md`, this task
+  file, and the Obsidian `Gig 판매.md` strategy note.
+- Verification command and result: catalog structure check passed (16
+  individual offers + 4 bundles); `scripts/harness_check.ps1` passed; after
+  sandbox-only temporary-folder access was isolated, unrestricted local
+  `scripts/verify.ps1` passed: 161 passed, 1 skipped (2026-08-29).
+- Evidence produced: 20-row catalog, duplication review, channel publication
+  mapping, and current official policy links for supported listing mechanics.
+- Remaining risks: EC and AU product deliverables are not built; every catalog
+  price remains a non-binding hypothesis pending pre-sale review; seller
+  eligibility, country availability, KYC, payment setup, and marketplace
+  publication require explicit human approval. Blog-linked service channel
+  inventory remains unknown and is intentionally unmapped.
+- Confidence: MEDIUM
