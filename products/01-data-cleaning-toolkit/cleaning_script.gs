@@ -13,6 +13,7 @@ function runCleaning() {
   var input = ss.getSheetByName('Input');
   var cleaned = ss.getSheetByName('Cleaned');
   var log = ss.getSheetByName('Change Log');
+  var dateConvention = getDateConvention(ss);
 
   var headers = ['OrderID', 'OrderDate', 'CustomerName', 'Email', 'Phone',
                  'Product', 'Quantity', 'UnitPrice', 'Currency', 'Status', 'Date Note'];
@@ -50,7 +51,7 @@ function runCleaning() {
     phone = String(phone).trim();
     if (email === '' || name === '') missingContact++;
 
-    var dateResult = normalizeDateDetailed(dateRaw);
+    var dateResult = normalizeDateDetailed(dateRaw, dateConvention);
     var isoDate = dateResult.value;
     var dateNote = '';
     if (dateResult.ambiguous) {
@@ -79,11 +80,21 @@ function runCleaning() {
     ['Negative qty without Returned/Cancelled status', negQtyFlagged],
     ['Dates that could not be parsed (kept as-is)', badDates],
     ['Ambiguous numeric dates kept as-is (use YYYY-MM-DD)', ambiguousDates],
+    ['Slash/dash date convention', dateConvention],
     ['Run at', new Date().toISOString()]
   ];
   clearAndWrite(log, summary, 2);
 
   SpreadsheetApp.getUi().alert('Done. See Cleaned and Change Log tabs.');
+}
+
+// Reads the buyer's one-time choice. Missing or invalid settings always fall
+// back to REVIEW so the script never guesses a slash/dash date silently.
+function getDateConvention(ss) {
+  var settings = ss.getSheetByName('Settings');
+  if (!settings) return 'REVIEW';
+  var value = String(settings.getRange('B3').getValue()).trim().toUpperCase();
+  return value === 'MM/DD' || value === 'DD/MM' ? value : 'REVIEW';
 }
 
 // Expands an output sheet before clearing or writing. This lets a buyer paste
@@ -107,22 +118,23 @@ function titleCaseName(raw) {
 }
 
 // Thin wrapper kept for callers that only need the ISO string.
-function normalizeDate(raw) {
-  return normalizeDateDetailed(raw).value;
+function normalizeDate(raw, convention) {
+  return normalizeDateDetailed(raw, convention).value;
 }
 
 // Best-effort normalizer for the common messy formats: YYYY-MM-DD, MM/DD/YYYY,
-// DD/MM/YYYY, D-Mon-YY, DD.MM.YYYY. Dot-separated dates use the DD.MM.YYYY
-// (European) convention. Numeric slash/dash dates with two valid readings are
-// kept as review items; they are never silently assigned a day/month order.
-// When the assumed month is impossible (>12) the two numbers are swapped
-// because only one reading is calendar-valid, and any
+// DD/MM/YYYY, D-Mon-YY, DD.MM.YYYY. Dot-separated dates always use DD.MM.YYYY.
+// Slash/dash dates follow REVIEW, MM/DD, or DD/MM. REVIEW accepts a single
+// calendar-valid reading but keeps two-valid-reading dates for manual review.
+// Any
 // combination that would silently roll over into a different day/month/year
 // (e.g. 31.02.2026, or a bare "2026-13-01") is treated as unparseable rather
 // than corrupted into a wrong date. Slash/dash pairs where both readings are
 // calendar-valid (e.g. "09/01/2026") are genuinely ambiguous — `ambiguous`
 // flags those so the caller can preserve the original value for correction.
-function normalizeDateDetailed(raw) {
+function normalizeDateDetailed(raw, convention) {
+  convention = String(convention || 'REVIEW').trim().toUpperCase();
+  if (convention !== 'MM/DD' && convention !== 'DD/MM') convention = 'REVIEW';
   if (raw instanceof Date) {
     return { value: Utilities.formatDate(raw, Session.getScriptTimeZone(), 'yyyy-MM-dd'), ambiguous: false };
   }
@@ -148,16 +160,21 @@ function normalizeDateDetailed(raw) {
     var first = parseInt(m[1], 10), sep = m[2], second = parseInt(m[3], 10), yy = parseInt(m[4], 10);
     if (yy < 100) yy += 2000;
 
-    var mm, dd, ambiguous = false;
-    if (sep === '.') { dd = first; mm = second; } // DD.MM.YYYY
-    else {
-      mm = first; dd = second; // first interpretation; ambiguity is detected below
-      ambiguous = mm <= 12 && dd <= 12 && mm !== dd; // both readings would be calendar-valid
+    var candidateA = buildValidatedDate(yy, first, second); // MM/DD
+    var candidateB = buildValidatedDate(yy, second, first); // DD/MM
+    var candidate = null;
+    if (sep === '.') {
+      candidate = candidateB;
+    } else if (convention === 'MM/DD') {
+      candidate = candidateA;
+    } else if (convention === 'DD/MM') {
+      candidate = candidateB;
+    } else {
+      if (candidateA && candidateB && first !== second) {
+        return { value: null, ambiguous: true };
+      }
+      candidate = candidateA || candidateB;
     }
-    if (mm > 12 && dd <= 12) { var t = mm; mm = dd; dd = t; ambiguous = false; } // unambiguous: the assumed month was impossible
-
-    var candidate = buildValidatedDate(yy, mm, dd);
-    if (candidate && ambiguous) return { value: null, ambiguous: true };
     return { value: candidate ? Utilities.formatDate(candidate, Session.getScriptTimeZone(), 'yyyy-MM-dd') : null, ambiguous: false };
   }
 

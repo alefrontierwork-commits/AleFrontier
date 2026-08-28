@@ -18,7 +18,8 @@ The product reduces the manual first-pass work caused by duplicate record IDs,
 blank customer-contact fields, negative quantities inconsistent with an order
 status, and mixed or invalid date formats. It makes these conditions visible
 row by row and, in Google Sheets, can generate a cleaned copy and change
-summary. It flags uncertain dates for review instead of silently assigning a
+summary. The buyer chooses one slash/dash date convention for the table, or
+keeps the safe `REVIEW` default so uncertain dates are not silently assigned a
 day/month order.
 
 The outcome is a reviewable starting point for the buyer's own cleanup. It is
@@ -29,7 +30,7 @@ for a specific downstream system.
 
 | File | Buyer use |
 | --- | --- |
-| `data_cleaning_toolkit.xlsx` | Excel-compatible workbook with Read Me, Input, Cleaned, and Change Log tabs. The Input tab contains 33 synthetic example rows and formula-driven QA flags. |
+| `data_cleaning_toolkit.xlsx` | Excel-compatible workbook with Read Me, Input, Cleaned, Change Log, and Settings tabs. The Input tab contains 33 synthetic example rows and formula-driven QA flags for up to 5,000 data rows. |
 | `cleaning_script.gs` | Optional Google Apps Script. When the buyer installs it in their own Google Sheet, it creates the cleaned output, row-level date notes, and change summary. |
 | `QUICK_START.md` | Buyer instructions for Excel, Google Sheets, date handling, and product limits. |
 
@@ -46,9 +47,9 @@ as such.
 The workbook expects one header row followed by data using these fields:
 `OrderID`, `OrderDate`, `CustomerName`, `Email`, `Phone`, `Product`,
 `Quantity`, `UnitPrice`, `Currency`, and `Status`. The formula QA works in
-Excel and Google Sheets. A numeric slash or dash date with two possible
-day/month readings is flagged and must be changed to `YYYY-MM-DD`; the product
-does not choose one interpretation. The optional automated Cleaned and Change Log output
+Excel and Google Sheets for rows 2:5001. Slash/dash dates follow the buyer's
+one-time `REVIEW`, `MM/DD`, or `DD/MM` selection in Settings. `REVIEW` does not
+choose between two valid interpretations. The optional automated Cleaned and Change Log output
 requires the buyer to import the workbook into Google Sheets and install the
 provided Apps Script.
 
@@ -60,8 +61,8 @@ provided Apps Script.
   review service.
 - No fuzzy/entity matching, SKU matching, address normalization, validation
   against external data sources, or deduplication beyond exact `OrderID` QA.
-- No automatic resolution of ambiguous dates; they remain row-level review
-  items until the buyer supplies `YYYY-MM-DD`.
+- No per-row inference of ambiguous slash/dash dates. The buyer must select one
+  table-wide convention or leave ambiguous values as review items.
 - No Excel macro or Excel-based Run Cleaning automation; that action is only
   available through the optional Google Sheets Apps Script.
 - No claim of regulatory, accounting, fraud, or downstream-import compliance.

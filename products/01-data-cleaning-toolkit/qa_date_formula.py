@@ -2,9 +2,9 @@
 QA Flag 날짜 검사를 cleaning_script.gs의 normalizeDateDetailed()와 동일하게
 동작시키기 위한 순수 스프레드시트 수식(Excel/Sheets 공통 함수만 사용, REGEX 불필요).
 
-`formulas` 패키지(Excel 함수 에뮬레이터, DATEVALUE 제외)로 검증됨:
-40개 케이스(정상 33개 실데이터 + Feb 31 / Feb 29 평년/윤년 / 잘못된 ISO 월 /
-텍스트 아닌 값 / 모호한 D-M 쌍) 전부 cleaning_script.gs의 실제 판정과 일치.
+실제 워크북 수식과 cleaning_script.gs의 판정 일치는 test_formula_parity.py가
+검증한다. 이 모듈은 양쪽 구현이 공유하는 수식을 생성할 뿐, 검증 결과 자체를
+주석으로 주장하지 않는다.
 
 ROLES 순서대로 실제 시트 컬럼에 순차 배정한다(문자 이름이 실제 열 문자와
 같다고 가정하지 않는다 - col_map으로 매핑).
@@ -17,7 +17,7 @@ ROLES = ['text', 'is_date', 'sep1pos', 'sep1char', 'num1str', 'sep2pos', 'sep2ch
          'fallback_datevalue', 'date_ok', 'date_review_required']
 
 
-def formulas_for_row(r, col_map, date_col):
+def formulas_for_row(r, col_map, date_col, convention_cell="'Settings'!$B$3"):
     """col_map: role -> column letter (e.g. {'text': 'L', 'is_date': 'M', ...})."""
     B = f'{date_col}{r}'
     c = {role: f'{col_map[role]}{r}' for role in ROLES}
@@ -47,10 +47,10 @@ def formulas_for_row(r, col_map, date_col):
     f['num2'] = f'=IF({c["shape_valid"]},VALUE({c["num2str"]}),"")'
     f['yearraw'] = f'=IF({c["shape_valid"]},VALUE({c["yearstr"]}),"")'
     f['yearnorm'] = f'=IF({c["shape_valid"]},IF({c["yearraw"]}<100,{c["yearraw"]}+2000,{c["yearraw"]}),"")'
-    # Try both (num1=month,num2=day) and (num2=month,num1=day); accept if
-    # either round-trips through DATE(). This is equivalent to
-    # cleaning_script.gs's "default convention, swap if the assumed month is
-    # impossible" rule for the yes/no question this flag needs to answer.
+    # interpA = MM/DD, interpB = DD/MM. Dot-separated input is always DD.MM;
+    # slash/dash input follows the one-time Settings selection. REVIEW accepts
+    # a single calendar-valid interpretation but flags two valid, different
+    # interpretations instead of guessing.
     f['interpA'] = (f'=IF({c["shape_valid"]},IFERROR(AND('
                      f'YEAR(DATE({c["yearnorm"]},{c["num1"]},{c["num2"]}))={c["yearnorm"]},'
                      f'MONTH(DATE({c["yearnorm"]},{c["num1"]},{c["num2"]}))={c["num1"]},'
@@ -59,9 +59,17 @@ def formulas_for_row(r, col_map, date_col):
                      f'YEAR(DATE({c["yearnorm"]},{c["num2"]},{c["num1"]}))={c["yearnorm"]},'
                      f'MONTH(DATE({c["yearnorm"]},{c["num2"]},{c["num1"]}))={c["num2"]},'
                      f'DAY(DATE({c["yearnorm"]},{c["num2"]},{c["num1"]}))={c["num1"]}),FALSE),FALSE)')
-    f['numeric_valid'] = f'=IF({c["shape_valid"]},OR({c["interpA"]},{c["interpB"]}),FALSE)'
-    f['numeric_ambiguous'] = (f'=IF({c["shape_valid"]},AND(OR({c["sep1char"]}="/",{c["sep1char"]}="-"),'
-                              f'{c["interpA"]},{c["interpB"]},{c["num1"]}<>{c["num2"]}),FALSE)')
+    f['numeric_valid'] = (
+        f'=IF({c["shape_valid"]},IF({c["sep1char"]}=".",{c["interpB"]},'
+        f'IF({convention_cell}="MM/DD",{c["interpA"]},'
+        f'IF({convention_cell}="DD/MM",{c["interpB"]},'
+        f'OR({c["interpA"]},{c["interpB"]})))),FALSE)'
+    )
+    f['numeric_ambiguous'] = (
+        f'=IF({c["shape_valid"]},AND({convention_cell}="REVIEW",'
+        f'OR({c["sep1char"]}="/",{c["sep1char"]}="-"),'
+        f'{c["interpA"]},{c["interpB"]},{c["num1"]}<>{c["num2"]}),FALSE)'
+    )
     f['iso_shape'] = (
         f'=IF(AND(LEN({c["text"]})=10,MID({c["text"]},5,1)="-",MID({c["text"]},8,1)="-",'
         f'ISNUMBER(VALUE(LEFT({c["text"]},4))),ISNUMBER(VALUE(MID({c["text"]},6,2))),'

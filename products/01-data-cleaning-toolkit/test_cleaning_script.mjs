@@ -36,7 +36,7 @@ const titleCaseName = sandbox.titleCaseName;
 // Runs the real runCleaning() against mocked Input/Cleaned/Change Log sheets
 // and returns what it wrote, so the end-to-end row transform (not just the
 // helper functions in isolation) stays covered.
-function runCleaningWithMockSheets(inputRows, outputMaxRows = 2) {
+function runCleaningWithMockSheets(inputRows, outputMaxRows = 2, dateConvention = 'REVIEW') {
   function makeSheet(rows, maxRows = rows.length + 1) {
     let written = null;
     let currentMaxRows = maxRows;
@@ -64,10 +64,16 @@ function runCleaningWithMockSheets(inputRows, outputMaxRows = 2) {
   const inputSheet = makeSheet(inputRows);
   const cleanedSheet = makeSheet([], outputMaxRows);
   const logSheet = makeSheet([], outputMaxRows);
+  const settingsSheet = {
+    getRange: (address) => {
+      assert.equal(address, 'B3');
+      return { getValue: () => dateConvention };
+    },
+  };
   const runSandbox = {
     SpreadsheetApp: {
       getActiveSpreadsheet: () => ({
-        getSheetByName: (name) => ({ Input: inputSheet, Cleaned: cleanedSheet, 'Change Log': logSheet }[name]),
+        getSheetByName: (name) => ({ Input: inputSheet, Settings: settingsSheet, Cleaned: cleanedSheet, 'Change Log': logSheet }[name]),
       }),
       getUi: () => ({ alert: () => {}, createMenu: () => ({ addItem: () => ({ addToUi: () => {} }) }) }),
     },
@@ -98,15 +104,15 @@ test('dot separator parses as DD.MM.YYYY (European) and does not roll over the y
   assert.equal(normalizeDate('13.01.2026'), '2026-01-13');
 });
 
-test('slash separator defaults to MM/DD/YYYY (US) when unambiguous', () => {
+test('REVIEW accepts the only calendar-valid slash interpretation', () => {
   assert.equal(normalizeDate('01/13/2026'), '2026-01-13');
 });
 
-test('slash separator swaps when the assumed month is impossible', () => {
+test('REVIEW accepts DD/MM when MM/DD is calendar-invalid', () => {
   assert.equal(normalizeDate('13/01/2026'), '2026-01-13');
 });
 
-test('ambiguous MM/DD pair keeps the documented US default', () => {
+test('REVIEW accepts MM/DD when DD/MM is calendar-invalid', () => {
   assert.equal(normalizeDate('12/31/2025'), '2025-12-31');
 });
 
@@ -149,6 +155,24 @@ test('a real Date object is formatted directly', () => {
 test('genuinely ambiguous slash date is rejected rather than assigned a default', () => {
   // Could mean Jan 9 (DD/MM) or Sep 1 (MM/DD); a self-serve product must not guess.
   const result = normalizeDateDetailed('09/01/2026');
+  assert.equal(result.value, null);
+  assert.equal(result.ambiguous, true);
+});
+
+test('MM/DD resolves an ambiguous slash date consistently', () => {
+  const result = normalizeDateDetailed('09/01/2026', 'MM/DD');
+  assert.equal(result.value, '2026-09-01');
+  assert.equal(result.ambiguous, false);
+});
+
+test('DD/MM resolves an ambiguous slash date consistently', () => {
+  const result = normalizeDateDetailed('09/01/2026', 'DD/MM');
+  assert.equal(result.value, '2026-01-09');
+  assert.equal(result.ambiguous, false);
+});
+
+test('an invalid convention falls back to REVIEW', () => {
+  const result = normalizeDateDetailed('09/01/2026', 'unexpected');
   assert.equal(result.value, null);
   assert.equal(result.ambiguous, true);
 });
@@ -243,4 +267,17 @@ test('runCleaning expands a small Cleaned tab before writing a larger result', (
   const result = runCleaningWithMockSheets(rows, 2);
   assert.equal(result.cleaned.length, 8);
   assert.equal(result.cleanedInsertedRows, 7);
+});
+
+test('runCleaning applies the Settings date convention to every row', () => {
+  const rows = [
+    ['ORD-1', '09/01/2026', 'Buyer One', 'one@example.com', '', 'Item', 1, 10, 'USD', 'Completed'],
+    ['ORD-2', '10/02/2026', 'Buyer Two', 'two@example.com', '', 'Item', 1, 10, 'USD', 'Completed'],
+  ];
+  const result = runCleaningWithMockSheets(rows, 2, 'DD/MM');
+  assert.equal(result.cleaned[0][1], '2026-01-09');
+  assert.equal(result.cleaned[1][1], '2026-02-10');
+  assert.equal(result.cleaned[0][10], '');
+  assert.equal(result.cleaned[1][10], '');
+  assert.equal(Object.fromEntries(result.log)['Slash/dash date convention'], 'DD/MM');
 });

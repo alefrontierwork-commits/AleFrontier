@@ -17,6 +17,8 @@ from an extracted copy before any human-approved external publication.
 - `build_workbook.py`: workbook source generator.
 - `qa_date_formula.py`: hidden QA-formula generator.
 - `test_cleaning_script.mjs`: Apps Script regression tests.
+- `test_formula_parity.py`: workbook-formula and Apps Script parity tests.
+- `date_parity_runner.mjs`: loads the shipped Apps Script for the parity test.
 - `verify_product.py`: internal artifact verifier.
 - `build_delivery_package.py`: internal ZIP builder.
 - `LISTING.md`, `PRODUCT_SCOPE.md`, `DELIVERY_PACKAGE.md`, and preview images:

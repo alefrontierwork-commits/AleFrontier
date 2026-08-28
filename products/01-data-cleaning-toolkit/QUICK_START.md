@@ -10,30 +10,36 @@
 1. Open `data_cleaning_toolkit.xlsx` and read the `Read Me` tab.
 2. Replace the synthetic rows in `Input` from row 2 onward. Keep the header
    row and its ten input columns unchanged.
-3. Review `QA Flag` before using the data elsewhere.
+3. Open `Settings` and choose `REVIEW`, `MM/DD`, or `DD/MM` for slash/dash
+   numeric dates.
+4. Review `QA Flag` before using the data elsewhere. Do not edit or delete
+   hidden helper columns L:AK; `QA Flag` depends on them.
 
 ## Use in Google Sheets
 
 1. Import the workbook into Google Sheets and save a copy.
-2. Paste your data into `Input` from row 2 onward.
-3. Select **Extensions > Apps Script**, replace any starter code with
+2. In `Settings`, choose one slash/dash date convention for the whole table.
+3. Paste your data into `Input` from row 2 onward. Do not edit or delete hidden
+   helper columns L:AK.
+4. Select **Extensions > Apps Script**, replace any starter code with
    `cleaning_script.gs`, save, and reload the spreadsheet.
-4. Select **Data Cleaning Toolkit > Run Cleaning**. Review `Cleaned`,
+5. Select **Data Cleaning Toolkit > Run Cleaning**. Review `Cleaned`,
    including its `Date Note` column, and then review `Change Log`.
 
 ## Date rule
 
-Use `YYYY-MM-DD` whenever possible. `DD.MM.YYYY` and dates with a named month
-are supported. A numeric slash or dash date with two valid readings, such as
-`09/01/2026`, is not guessed: it stays unchanged and is marked with
-`Ambiguous numeric date — use YYYY-MM-DD`. Correct the input to ISO format
-before relying on the result.
+Use `YYYY-MM-DD` whenever possible. `DD.MM.YYYY` always means day.month.year,
+and dates with a named month are supported. For slash/dash dates, select one
+rule in `Settings`: `MM/DD` or `DD/MM` applies that rule consistently to the
+whole table. `REVIEW` is the safe default; a date with two valid readings,
+such as `09/01/2026`, stays unchanged and is marked for review.
 
 ## Row capacity
 
-The Google Sheets script expands `Cleaned` and `Change Log` before writing, so
-there is no template-row cutoff. The practical limit is the buyer's Google
-Sheets cell limit, not the number of sample rows included in this workbook.
+Excel and the formula-only Google Sheets workflow provide QA flags for 5,000
+data rows (rows 2:5001). The Google Sheets script expands `Cleaned` and
+`Change Log` before writing and can process more input rows; rows beyond 5001
+do not receive the workbook's formula QA flag.
 
 ## Privacy and limits
 

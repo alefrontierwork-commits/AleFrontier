@@ -1,6 +1,7 @@
 """Build the Data Cleaning Toolkit workbook (Excel, imports cleanly into Google Sheets)."""
 from openpyxl import Workbook
 from openpyxl.styles import Font, PatternFill, Alignment
+from openpyxl.worksheet.datavalidation import DataValidation
 from openpyxl.utils import get_column_letter, column_index_from_string
 from pathlib import Path
 import sys
@@ -14,6 +15,8 @@ HEADER_FONT = Font(name=FONT, bold=True, color="FFFFFF")
 BODY_FONT = Font(name=FONT)
 FLAG_FONT = Font(name=FONT, color="C00000", bold=True)
 OK_FONT = Font(name=FONT, color="1B7A1B")
+QA_MAX_DATA_ROWS = 5000
+QA_LAST_ROW = QA_MAX_DATA_ROWS + 1
 
 wb = Workbook()
 
@@ -33,20 +36,22 @@ lines = [
     ("1. Import this workbook into Google Sheets, then save a copy before editing.", BODY_FONT),
     ("2. Open the 'Input' tab. Row 2 onward is sample data - delete it and paste your own", BODY_FONT),
     ("   starting at row 2, keeping the same column headers in row 1.", BODY_FONT),
-    ("3. Column K (QA Flag) updates automatically and tells you what's wrong per row.", BODY_FONT),
-    ("   Numeric dates with two possible meanings are marked for review; change them", BODY_FONT),
-    ("   to YYYY-MM-DD before using the output. Slash/dash dates are never guessed.", BODY_FONT),
-    ("4. Optional automation: Extensions > Apps Script > paste in cleaning_script.gs > Save.", BODY_FONT),
-    ("5. Reload the sheet. A new menu 'Data Cleaning Toolkit' appears at the top.", BODY_FONT),
-    ("6. Click Data Cleaning Toolkit > Run Cleaning. Results land in 'Cleaned'; a summary", BODY_FONT),
+    ("3. Open Settings and choose REVIEW, MM/DD, or DD/MM once for slash/dash dates.", BODY_FONT),
+    ("   REVIEW never guesses when both readings are possible; MM/DD or DD/MM applies", BODY_FONT),
+    ("   your chosen convention consistently to the entire table.", BODY_FONT),
+    ("4. Column K (QA Flag) updates automatically for up to 5,000 data rows.", BODY_FONT),
+    ("   Do not edit or delete hidden helper columns L:AK; QA Flag depends on them.", BODY_FONT),
+    ("5. Optional automation: Extensions > Apps Script > paste in cleaning_script.gs > Save.", BODY_FONT),
+    ("6. Reload the sheet. A new menu 'Data Cleaning Toolkit' appears at the top.", BODY_FONT),
+    ("7. Click Data Cleaning Toolkit > Run Cleaning. Results land in 'Cleaned'; a summary", BODY_FONT),
     ("   of what was changed lands in 'Change Log'.", BODY_FONT),
-    ("7. Excel supports the workbook QA flags. The Run Cleaning menu requires Google Sheets.", BODY_FONT),
-    ("8. YYYY-MM-DD is recommended. DD.MM.YYYY is supported; ambiguous numeric slash/dash", BODY_FONT),
-    ("   dates are kept as-is and flagged for manual correction.", BODY_FONT),
-    ("9. Your data stays in your own workbook. This toolkit does not send it to an external server.", BODY_FONT),
+    ("8. Excel supports the workbook QA flags. The Run Cleaning menu requires Google Sheets.", BODY_FONT),
+    ("9. YYYY-MM-DD is recommended. DD.MM.YYYY always uses day.month.year.", BODY_FONT),
+    ("10. Your data stays in your own workbook. This toolkit does not send it to an external server.", BODY_FONT),
     ("", BODY_FONT),
     ("Tabs", Font(name=FONT, bold=True, size=12)),
     ("Input       - your raw data goes here (blue header = edit this)", BODY_FONT),
+    ("Settings    - choose how slash/dash numeric dates are interpreted", BODY_FONT),
     ("Cleaned     - output after running the script", BODY_FONT),
     ("Change Log  - counts of what was fixed and why", BODY_FONT),
 ]
@@ -112,9 +117,8 @@ rows = [
 # starting at L) recompute the same yes/no answer as normalizeDateDetailed()
 # in cleaning_script.gs using only cross-compatible spreadsheet functions
 # (no REGEX - Excel doesn't have it), so QA Flag and the Apps Script always
-# agree. Verified against normalizeDateDetailed() for all 33 sample dates
-# plus edge cases (Feb 31, non-leap Feb 29, invalid ISO month, native date
-# cells) via the `formulas` Excel-emulation package - see qa_date_formula.py.
+# agree. test_formula_parity.py verifies the generated workbook formulas
+# against the shipped Apps Script for sample rows and edge cases.
 HELPER_START_COL = 12  # column L
 col_map = {role: get_column_letter(HELPER_START_COL + i) for i, role in enumerate(ROLES)}
 date_review_col = col_map["date_review_required"]
@@ -126,14 +130,15 @@ for r, row in enumerate(rows, start=2):
         if c == 2:  # OrderDate stays literal text so mixed formats survive
             cell.number_format = "@"
 
-    last = len(rows) + 1
+for r in range(2, QA_LAST_ROW + 1):
+    last = QA_LAST_ROW
     flag_core = (
-        f'IF(COUNTIF($A$2:$A${last},A{r})>1,"Duplicate ID; ","")&'
+        f'IF(AND(TRIM(A{r})<>"",COUNTIF($A$2:$A${last},A{r})>1),"Duplicate ID; ","")&'
         f'IF(OR(TRIM(C{r})="",TRIM(D{r})=""),"Missing contact; ","")&'
         f'IF(AND(G{r}<0,J{r}<>"Returned",J{r}<>"Cancelled"),"Neg qty; ","")&'
         f'IF({date_review_col}{r}=TRUE,"Review date; ","")'
     )
-    formula = f'=IF(LEN({flag_core})=0,"OK",{flag_core})'
+    formula = f'=IF(COUNTA(A{r}:J{r})=0,"",IF(LEN({flag_core})=0,"OK",{flag_core}))'
     qa_cell = ws.cell(row=r, column=11, value=formula)
     qa_cell.font = BODY_FONT
 
@@ -174,6 +179,36 @@ note = ws.cell(row=3, column=1,
 note.font = Font(name=FONT, italic=True, color="808080")
 ws.column_dimensions["A"].width = 30
 ws.column_dimensions["B"].width = 12
+
+# ---------------------------------------------------------------- Settings
+ws = wb.create_sheet("Settings")
+ws["A1"] = "Date Settings"
+ws["A1"].font = Font(name=FONT, bold=True, color="FFFFFF", size=12)
+ws["A1"].fill = HEADER_FILL
+ws["B1"].fill = HEADER_FILL
+ws.merge_cells("A1:B1")
+ws["A3"] = "Slash/dash convention"
+ws["B3"] = "REVIEW"
+ws["A3"].font = Font(name=FONT, bold=True)
+ws["B3"].font = Font(name=FONT, bold=True)
+ws["B3"].fill = PatternFill("solid", fgColor="FFF2CC")
+validation = DataValidation(type="list", formula1='"REVIEW,MM/DD,DD/MM"', allow_blank=False)
+validation.error = "Choose REVIEW, MM/DD, or DD/MM."
+validation.errorTitle = "Invalid date convention"
+validation.prompt = "Choose one rule for all slash/dash numeric dates."
+validation.promptTitle = "Date convention"
+ws.add_data_validation(validation)
+validation.add(ws["B3"])
+settings_lines = [
+    "REVIEW: keep dates such as 09/01/2026 unchanged when both readings are valid.",
+    "MM/DD: interpret 09/01/2026 as 2026-09-01.",
+    "DD/MM: interpret 09/01/2026 as 2026-01-09.",
+    "YYYY-MM-DD and DD.MM.YYYY do not depend on this setting.",
+]
+for row_number, text in enumerate(settings_lines, start=5):
+    ws.cell(row=row_number, column=1, value=text).font = BODY_FONT
+ws.column_dimensions["A"].width = 88
+ws.column_dimensions["B"].width = 18
 
 wb.save(Path(__file__).with_name("data_cleaning_toolkit.xlsx"))
 print("saved")
