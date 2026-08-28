@@ -36,23 +36,34 @@ const titleCaseName = sandbox.titleCaseName;
 // Runs the real runCleaning() against mocked Input/Cleaned/Change Log sheets
 // and returns what it wrote, so the end-to-end row transform (not just the
 // helper functions in isolation) stays covered.
-function runCleaningWithMockSheets(inputRows) {
-  function makeSheet(rows) {
+function runCleaningWithMockSheets(inputRows, outputMaxRows = 2) {
+  function makeSheet(rows, maxRows = rows.length + 1) {
     let written = null;
+    let currentMaxRows = maxRows;
+    let insertedRows = 0;
     return {
       getLastRow: () => rows.length + 1,
-      getMaxRows: () => rows.length + 1,
-      getRange: () => ({
+      getMaxRows: () => currentMaxRows,
+      insertRowsAfter: (afterPosition, howMany) => {
+        assert.equal(afterPosition, currentMaxRows);
+        currentMaxRows += howMany;
+        insertedRows += howMany;
+      },
+      getRange: (startRow, startColumn, numRows, numColumns) => {
+        if (startRow + numRows - 1 > currentMaxRows) throw new RangeError('rows are out of bounds');
+        return {
         getValues: () => rows,
         clearContent: () => {},
         setValues: (v) => { written = v; },
-      }),
+        };
+      },
       writtenValues: () => written,
+      insertedRows: () => insertedRows,
     };
   }
   const inputSheet = makeSheet(inputRows);
-  const cleanedSheet = makeSheet([]);
-  const logSheet = makeSheet([]);
+  const cleanedSheet = makeSheet([], outputMaxRows);
+  const logSheet = makeSheet([], outputMaxRows);
   const runSandbox = {
     SpreadsheetApp: {
       getActiveSpreadsheet: () => ({
@@ -79,6 +90,7 @@ function runCleaningWithMockSheets(inputRows) {
   return {
     cleaned: JSON.parse(JSON.stringify(cleanedSheet.writtenValues())),
     log: JSON.parse(JSON.stringify(logSheet.writtenValues())),
+    cleanedInsertedRows: cleanedSheet.insertedRows(),
   };
 }
 
@@ -134,10 +146,10 @@ test('a real Date object is formatted directly', () => {
   assert.equal(normalizeDate(new Date(2026, 0, 13)), '2026-01-13');
 });
 
-test('genuinely ambiguous slash date (both readings valid) is flagged', () => {
-  // Matches the shipped Input sample data: could mean Jan 9 (DD/MM) or Sep 1 (MM/DD).
+test('genuinely ambiguous slash date is rejected rather than assigned a default', () => {
+  // Could mean Jan 9 (DD/MM) or Sep 1 (MM/DD); a self-serve product must not guess.
   const result = normalizeDateDetailed('09/01/2026');
-  assert.equal(result.value, '2026-09-01');
+  assert.equal(result.value, null);
   assert.equal(result.ambiguous, true);
 });
 
@@ -209,9 +221,9 @@ test('runCleaning end-to-end: normalizes rows and tallies the Change Log correct
 
   const { cleaned, log } = runCleaningWithMockSheets(rows);
 
-  assert.equal(JSON.stringify(cleaned[0]), JSON.stringify(['ORD-1', '2026-01-13', "David O'Neil", 'john@example.com', '010-1', 'Widget', 1, 10, 'USD', 'Completed']));
-  assert.equal(JSON.stringify(cleaned[1]), JSON.stringify(['ORD-2', '2026-09-01', 'Mary-Jane Smith', 'mary@example.com', '010-2', 'Gadget', 2, 20, 'USD', 'Completed']));
-  assert.equal(JSON.stringify(cleaned[2]), JSON.stringify(['ORD-3', 'not a date', 'Jane Doe', '', '010-3', 'Cable', -1, 5, 'USD', 'Completed']));
+  assert.equal(JSON.stringify(cleaned[0]), JSON.stringify(['ORD-1', '2026-01-13', "David O'Neil", 'john@example.com', '010-1', 'Widget', 1, 10, 'USD', 'Completed', '']));
+  assert.equal(JSON.stringify(cleaned[1]), JSON.stringify(['ORD-2', '09/01/2026', 'Mary-Jane Smith', 'mary@example.com', '010-2', 'Gadget', 2, 20, 'USD', 'Completed', 'Ambiguous numeric date — use YYYY-MM-DD']));
+  assert.equal(JSON.stringify(cleaned[2]), JSON.stringify(['ORD-3', 'not a date', 'Jane Doe', '', '010-3', 'Cable', -1, 5, 'USD', 'Completed', 'Invalid or unsupported date — use YYYY-MM-DD']));
   assert.equal(cleaned.length, 3); // duplicate + blank row dropped
 
   const asObject = Object.fromEntries(log.map(([label, value]) => [label, value]));
@@ -221,5 +233,14 @@ test('runCleaning end-to-end: normalizes rows and tallies the Change Log correct
   assert.equal(asObject['Missing name/email'], 1);
   assert.equal(asObject['Negative qty without Returned/Cancelled status'], 1);
   assert.equal(asObject['Dates that could not be parsed (kept as-is)'], 1);
-  assert.equal(asObject['Ambiguous D/M dates resolved via MM/DD default (verify manually)'], 1);
+  assert.equal(asObject['Ambiguous numeric dates kept as-is (use YYYY-MM-DD)'], 1);
+});
+
+test('runCleaning expands a small Cleaned tab before writing a larger result', () => {
+  const rows = Array.from({ length: 8 }, (_, index) => [
+    `ORD-${index + 1}`, '2026-01-01', 'Buyer', 'buyer@example.com', '', 'Item', 1, 10, 'USD', 'Completed',
+  ]);
+  const result = runCleaningWithMockSheets(rows, 2);
+  assert.equal(result.cleaned.length, 8);
+  assert.equal(result.cleanedInsertedRows, 7);
 });

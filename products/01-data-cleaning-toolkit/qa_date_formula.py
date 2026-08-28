@@ -12,9 +12,9 @@ ROLES 순서대로 실제 시트 컬럼에 순차 배정한다(문자 이름이 
 
 ROLES = ['text', 'is_date', 'sep1pos', 'sep1char', 'num1str', 'sep2pos', 'sep2char',
          'num2str', 'yearstr', 'shape_valid', 'num1', 'num2', 'yearraw', 'yearnorm',
-         'interpA', 'interpB', 'numeric_valid',
+         'interpA', 'interpB', 'numeric_valid', 'numeric_ambiguous',
          'iso_shape', 'iso_year', 'iso_month', 'iso_day', 'iso_valid',
-         'fallback_datevalue', 'date_ok']
+         'fallback_datevalue', 'date_ok', 'date_review_required']
 
 
 def formulas_for_row(r, col_map, date_col):
@@ -60,6 +60,8 @@ def formulas_for_row(r, col_map, date_col):
                      f'MONTH(DATE({c["yearnorm"]},{c["num2"]},{c["num1"]}))={c["num2"]},'
                      f'DAY(DATE({c["yearnorm"]},{c["num2"]},{c["num1"]}))={c["num1"]}),FALSE),FALSE)')
     f['numeric_valid'] = f'=IF({c["shape_valid"]},OR({c["interpA"]},{c["interpB"]}),FALSE)'
+    f['numeric_ambiguous'] = (f'=IF({c["shape_valid"]},AND(OR({c["sep1char"]}="/",{c["sep1char"]}="-"),'
+                              f'{c["interpA"]},{c["interpB"]},{c["num1"]}<>{c["num2"]}),FALSE)')
     f['iso_shape'] = (
         f'=IF(AND(LEN({c["text"]})=10,MID({c["text"]},5,1)="-",MID({c["text"]},8,1)="-",'
         f'ISNUMBER(VALUE(LEFT({c["text"]},4))),ISNUMBER(VALUE(MID({c["text"]},6,2))),'
@@ -76,4 +78,5 @@ def formulas_for_row(r, col_map, date_col):
                                 f'IFERROR(ISNUMBER(DATEVALUE({c["text"]})),FALSE))')
     f['date_ok'] = (f'=OR({c["is_date"]},AND({c["iso_shape"]},{c["iso_valid"]}),'
                      f'AND({c["shape_valid"]},{c["numeric_valid"]}),{c["fallback_datevalue"]})')
+    f['date_review_required'] = f'=OR(NOT({c["date_ok"]}),{c["numeric_ambiguous"]})'
     return f

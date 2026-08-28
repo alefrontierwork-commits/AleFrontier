@@ -34,12 +34,16 @@ lines = [
     ("2. Open the 'Input' tab. Row 2 onward is sample data - delete it and paste your own", BODY_FONT),
     ("   starting at row 2, keeping the same column headers in row 1.", BODY_FONT),
     ("3. Column K (QA Flag) updates automatically and tells you what's wrong per row.", BODY_FONT),
+    ("   Numeric dates with two possible meanings are marked for review; change them", BODY_FONT),
+    ("   to YYYY-MM-DD before using the output. Slash/dash dates are never guessed.", BODY_FONT),
     ("4. Optional automation: Extensions > Apps Script > paste in cleaning_script.gs > Save.", BODY_FONT),
     ("5. Reload the sheet. A new menu 'Data Cleaning Toolkit' appears at the top.", BODY_FONT),
     ("6. Click Data Cleaning Toolkit > Run Cleaning. Results land in 'Cleaned'; a summary", BODY_FONT),
     ("   of what was changed lands in 'Change Log'.", BODY_FONT),
     ("7. Excel supports the workbook QA flags. The Run Cleaning menu requires Google Sheets.", BODY_FONT),
-    ("8. Your data stays in your own workbook. This toolkit does not send it to an external server.", BODY_FONT),
+    ("8. YYYY-MM-DD is recommended. DD.MM.YYYY is supported; ambiguous numeric slash/dash", BODY_FONT),
+    ("   dates are kept as-is and flagged for manual correction.", BODY_FONT),
+    ("9. Your data stays in your own workbook. This toolkit does not send it to an external server.", BODY_FONT),
     ("", BODY_FONT),
     ("Tabs", Font(name=FONT, bold=True, size=12)),
     ("Input       - your raw data goes here (blue header = edit this)", BODY_FONT),
@@ -113,7 +117,7 @@ rows = [
 # cells) via the `formulas` Excel-emulation package - see qa_date_formula.py.
 HELPER_START_COL = 12  # column L
 col_map = {role: get_column_letter(HELPER_START_COL + i) for i, role in enumerate(ROLES)}
-date_ok_col = col_map["date_ok"]
+date_review_col = col_map["date_review_required"]
 
 for r, row in enumerate(rows, start=2):
     for c, value in enumerate(row, start=1):
@@ -127,7 +131,7 @@ for r, row in enumerate(rows, start=2):
         f'IF(COUNTIF($A$2:$A${last},A{r})>1,"Duplicate ID; ","")&'
         f'IF(OR(TRIM(C{r})="",TRIM(D{r})=""),"Missing contact; ","")&'
         f'IF(AND(G{r}<0,J{r}<>"Returned",J{r}<>"Cancelled"),"Neg qty; ","")&'
-        f'IF({date_ok_col}{r}=FALSE,"Review date; ","")'
+        f'IF({date_review_col}{r}=TRUE,"Review date; ","")'
     )
     formula = f'=IF(LEN({flag_core})=0,"OK",{flag_core})'
     qa_cell = ws.cell(row=r, column=11, value=formula)
@@ -147,14 +151,15 @@ ws.freeze_panes = "A2"
 
 # ---------------------------------------------------------------- Cleaned
 ws = wb.create_sheet("Cleaned")
-for col, h in enumerate(headers[:-1], start=1):  # no QA Flag column here
+cleaned_headers = headers[:-1] + ["Date Note"]
+for col, h in enumerate(cleaned_headers, start=1):
     c = ws.cell(row=1, column=col, value=h)
     c.font = HEADER_FONT
     c.fill = HEADER_FILL
 note = ws.cell(row=3, column=1,
                 value="Run Data Cleaning Toolkit > Run Cleaning in Google Sheets to populate this tab. Rows without an OrderID are kept for manual review.")
 note.font = Font(name=FONT, italic=True, color="808080")
-for col, width in enumerate([14, 15, 20, 30, 20, 24, 12, 14, 12, 14], start=1):
+for col, width in enumerate([14, 15, 20, 30, 20, 24, 12, 14, 12, 14, 38], start=1):
     ws.column_dimensions[get_column_letter(col)].width = width
 
 # ---------------------------------------------------------------- Change Log

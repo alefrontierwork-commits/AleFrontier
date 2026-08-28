@@ -15,7 +15,7 @@ function runCleaning() {
   var log = ss.getSheetByName('Change Log');
 
   var headers = ['OrderID', 'OrderDate', 'CustomerName', 'Email', 'Phone',
-                 'Product', 'Quantity', 'UnitPrice', 'Currency', 'Status'];
+                 'Product', 'Quantity', 'UnitPrice', 'Currency', 'Status', 'Date Note'];
   var lastRow = input.getLastRow();
   if (lastRow < 2) {
     SpreadsheetApp.getUi().alert('No data found in Input (row 2 onward).');
@@ -52,16 +52,23 @@ function runCleaning() {
 
     var dateResult = normalizeDateDetailed(dateRaw);
     var isoDate = dateResult.value;
-    if (isoDate === null) { badDates++; isoDate = dateRaw; } // keep original if unparseable
-    else if (dateResult.ambiguous) { ambiguousDates++; }
+    var dateNote = '';
+    if (dateResult.ambiguous) {
+      ambiguousDates++;
+      isoDate = dateRaw; // never choose a day/month interpretation silently
+      dateNote = 'Ambiguous numeric date — use YYYY-MM-DD';
+    } else if (isoDate === null) {
+      badDates++;
+      isoDate = dateRaw; // keep original if unparseable
+      dateNote = 'Invalid or unsupported date — use YYYY-MM-DD';
+    }
 
     if (qty < 0 && status !== 'Returned' && status !== 'Cancelled') negQtyFlagged++;
 
-    out.push([id, isoDate, name, email, phone, product, qty, price, currency, status]);
+    out.push([id, isoDate, name, email, phone, product, qty, price, currency, status, dateNote]);
   });
 
-  cleaned.getRange(2, 1, Math.max(cleaned.getMaxRows() - 1, out.length), 10).clearContent();
-  if (out.length > 0) cleaned.getRange(2, 1, out.length, 10).setValues(out);
+  clearAndWrite(cleaned, out, headers.length);
 
   var summary = [
     ['Rows processed', data.length],
@@ -71,13 +78,24 @@ function runCleaning() {
     ['Missing name/email', missingContact],
     ['Negative qty without Returned/Cancelled status', negQtyFlagged],
     ['Dates that could not be parsed (kept as-is)', badDates],
-    ['Ambiguous D/M dates resolved via MM/DD default (verify manually)', ambiguousDates],
+    ['Ambiguous numeric dates kept as-is (use YYYY-MM-DD)', ambiguousDates],
     ['Run at', new Date().toISOString()]
   ];
-  log.getRange(2, 1, Math.max(log.getMaxRows() - 1, summary.length), 2).clearContent();
-  log.getRange(2, 1, summary.length, 2).setValues(summary);
+  clearAndWrite(log, summary, 2);
 
   SpreadsheetApp.getUi().alert('Done. See Cleaned and Change Log tabs.');
+}
+
+// Expands an output sheet before clearing or writing. This lets a buyer paste
+// more input rows than the template initially contains without a range error.
+function clearAndWrite(sheet, rows, width) {
+  var rowsToClear = Math.max(sheet.getLastRow() - 1, rows.length);
+  var requiredRows = rowsToClear + 1; // header row + output rows
+  if (sheet.getMaxRows() < requiredRows) {
+    sheet.insertRowsAfter(sheet.getMaxRows(), requiredRows - sheet.getMaxRows());
+  }
+  if (rowsToClear > 0) sheet.getRange(2, 1, rowsToClear, width).clearContent();
+  if (rows.length > 0) sheet.getRange(2, 1, rows.length, width).setValues(rows);
 }
 
 // Title-cases a name, capitalizing after internal hyphens/apostrophes too
@@ -95,15 +113,15 @@ function normalizeDate(raw) {
 
 // Best-effort normalizer for the common messy formats: YYYY-MM-DD, MM/DD/YYYY,
 // DD/MM/YYYY, D-Mon-YY, DD.MM.YYYY. Dot-separated dates use the DD.MM.YYYY
-// (European) convention; slash/dash defaults to MM/DD (US convention), since
-// that's what most Fiverr buyers export from. When the assumed month is
-// impossible (>12) the two numbers are swapped instead of guessed at, and any
+// (European) convention. Numeric slash/dash dates with two valid readings are
+// kept as review items; they are never silently assigned a day/month order.
+// When the assumed month is impossible (>12) the two numbers are swapped
+// because only one reading is calendar-valid, and any
 // combination that would silently roll over into a different day/month/year
 // (e.g. 31.02.2026, or a bare "2026-13-01") is treated as unparseable rather
 // than corrupted into a wrong date. Slash/dash pairs where both readings are
 // calendar-valid (e.g. "09/01/2026") are genuinely ambiguous — `ambiguous`
-// flags those so the caller can surface them instead of trusting the default
-// silently.
+// flags those so the caller can preserve the original value for correction.
 function normalizeDateDetailed(raw) {
   if (raw instanceof Date) {
     return { value: Utilities.formatDate(raw, Session.getScriptTimeZone(), 'yyyy-MM-dd'), ambiguous: false };
@@ -133,13 +151,14 @@ function normalizeDateDetailed(raw) {
     var mm, dd, ambiguous = false;
     if (sep === '.') { dd = first; mm = second; } // DD.MM.YYYY
     else {
-      mm = first; dd = second; // MM/DD/YYYY or MM-DD-YYYY (default)
+      mm = first; dd = second; // first interpretation; ambiguity is detected below
       ambiguous = mm <= 12 && dd <= 12 && mm !== dd; // both readings would be calendar-valid
     }
     if (mm > 12 && dd <= 12) { var t = mm; mm = dd; dd = t; ambiguous = false; } // unambiguous: the assumed month was impossible
 
     var candidate = buildValidatedDate(yy, mm, dd);
-    return { value: candidate ? Utilities.formatDate(candidate, Session.getScriptTimeZone(), 'yyyy-MM-dd') : null, ambiguous: candidate ? ambiguous : false };
+    if (candidate && ambiguous) return { value: null, ambiguous: true };
+    return { value: candidate ? Utilities.formatDate(candidate, Session.getScriptTimeZone(), 'yyyy-MM-dd') : null, ambiguous: false };
   }
 
   var d = new Date(s);

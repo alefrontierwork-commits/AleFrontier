@@ -35,5 +35,6 @@ agent_records_working_copy.json
 *.inspect.ndjson
 orca-agent-context.json
 phi-worker/codex-pc-qwen-*/
+products/01-data-cleaning-toolkit/dist/
 phi-worker/gmail-readonly-test-*/
 phi-worker/revalidation-*/
