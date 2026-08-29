@@ -1,5 +1,7 @@
 # TASK-2026-GIG-PRODUCTS: Five Master Gig products
 
+> **SUPERSEDED (2026-08-29):** This five-product plan included the retired Game Studio Competitor Research Kit. Use `docs/offer-catalog.md` and `specs/tasks/TASK-2026-OFFER-CATALOG-B.md`, which define four active Master Products and 20 offers/bundles. Do not use this task as an active delivery contract.
+
 ## Goal
 
 Prepare five sale-ready Master Gig products in the approved production order. Each product must use synthetic examples, state its scope clearly, and have executable verification appropriate to its workbook or code.

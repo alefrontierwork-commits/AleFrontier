@@ -4,6 +4,7 @@ param()
 $ErrorActionPreference = 'Stop'
 $workspace = Split-Path -Parent $PSScriptRoot
 $worker = Join-Path $workspace 'phi-worker'
+$competition = Join-Path $workspace 'competitions\opencv-ai-competition-2026'
 $python = Join-Path $worker '.venv\Scripts\python.exe'
 
 & (Join-Path $PSScriptRoot 'harness_check.ps1')
@@ -15,9 +16,12 @@ if (-not (Test-Path -LiteralPath $python)) {
     throw "Python virtual environment not found: $python. Run phi-worker/setup_pc_environment.ps1 first."
 }
 
-$tests = @(Get-ChildItem -LiteralPath $worker -Filter 'test_*.py' -File | ForEach-Object FullName)
+$tests = @(
+    Get-ChildItem -LiteralPath $worker -Filter 'test_*.py' -File | ForEach-Object FullName
+    Get-ChildItem -LiteralPath $competition -Filter 'test_*.py' -File | ForEach-Object FullName
+)
 if ($tests.Count -eq 0) {
-    throw 'No phi-worker test files were found.'
+    throw 'No verification test files were found.'
 }
 
 $testRoot = Join-Path (Join-Path $workspace '.test-tmp') ("pytest-" + [guid]::NewGuid().ToString('N'))

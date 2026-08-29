@@ -15,12 +15,12 @@ Align the Obsidian sales, GitHub, and hackathon plans with the verified channel 
 
 ## Acceptance criteria
 
-- [ ] Ten overseas Gig channels and Kmong/Gumroad/O2job are explicit.
-- [ ] Listing targets distinguish official limits, unlimited limits, and unpublished limits.
-- [ ] Product roadmap excludes the game-studio research product.
-- [ ] Revised ICS contains no Sunday work events.
-- [ ] GitHub portfolio maintenance is recurring and includes product and data-career work.
-- [ ] Harness and repository verification pass.
+- [x] Ten overseas Gig channels and Kmong/Gumroad/O2job are explicit.
+- [x] Listing targets distinguish official limits, unlimited limits, and unpublished limits.
+- [x] Product roadmap excludes the game-studio research product.
+- [x] Revised ICS contains no Sunday work events.
+- [x] GitHub portfolio maintenance is recurring and includes product and data-career work.
+- [x] Harness and repository verification pass.
 
 ## Result
 

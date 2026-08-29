@@ -15,10 +15,10 @@
 
 `scripts/harness_check.ps1` verifies the agent-facing repository contract
 before code tests. `scripts/verify.ps1` runs that check automatically, then
-discovers the project virtual environment, creates a new
-ignored `.test-tmp` directory for each run, and executes every
-`phi-worker/test_*.py` file. It does not use production queues, credentials, or
-live automation state.
+discovers the project virtual environment, creates a new ignored `.test-tmp`
+directory for each run, and executes every `phi-worker/test_*.py` plus
+`competitions/opencv-ai-competition-2026/test_*.py` file. It does not use
+production queues, credentials, or live automation state.
 
 If verification fails, do not claim completion. Diagnose the first failure,
 apply an evidence-backed fix, and rerun the command.
