@@ -45,6 +45,20 @@
 
 ## 현재 완료
 
+- OpenCV(A-1) 아키텍처 문서 작성 완료·AI Solution Makers 지원 자료 정리(부분) (2026-08-29):
+  2026-08-30 일정을 토요일로 앞당겨 처리했다. `competitions/opencv-ai-competition-2026/ARCHITECTURE.md`에
+  구성요소 A~H를 `IMPLEMENTED`/`PLANNED`/`NOT STARTED`로 표시한 제출용 아키텍처 문서를 만들고,
+  문서에 적은 수치(70/70 일치, B0 오통과 50, 임계값 여유)를 suite 재실행으로 확인했다.
+  AWS는 "Lambda 호환 handler 구현 완료, 실제 배포 미실행(계정·권한·예산 승인 없음)"으로 분리 기록했다.
+  AI Solution Makers는 신청서 본문 초안까지 작성했으나 **공식 공고 URL을 저장소·웹 검색 어디서도
+  확인하지 못해 자격 재확인과 2026-08-31 지원 일정이 `BLOCKED`**다. 자격·마감·제출물 요건은
+  `UNKNOWN`으로 남겼고 추정으로 채우지 않았다. 세부 내용은
+  `competitions/ai-solution-makers-2026/APPLICATION_PACKAGE.md`와
+  `specs/tasks/TASK-2026-OPENCV-ARCHITECTURE-AI-SOLUTION-SUPPORT.md`를 따른다.
+  검증: `harness_check.ps1` 통과, `scripts/verify.ps1` 166 passed, 1 skipped (41.43초).
+  같은 날 후속 세션에서 suite와 `scripts/verify.ps1`을 재실행해 같은 수치(70/70, B0 50, 166 passed,
+  1 skipped)를 재확인했고, AI Solution Makers 공식 출처 재검색 2건도 실패해 `BLOCKED`를 유지했다.
+
 - 블로그 상위 글 ↔ 오퍼 연결 키워드 10개 추출 완료 (2026-08-29): `docs/blog-keyword-bridge.md`.
   `docs/blog-portfolio-inventory.md`의 2026-08-27 상위 글 관측과 `docs/offer-catalog.md`의 오퍼 ID를
   대응시켜 키워드 10개를 뽑았다. 1~8번은 근거 상위 글이 있고 9·10번은 근거 글이 없어 신규 글 후보로만
@@ -53,6 +67,14 @@
   같은 날 노션 `블로그 발행 캘린더` DB에 2026-09-01~09-19 작업 9건을 `시작 전`으로 등록했다
   (신규 DB를 만들지 않고 기존 캘린더 재사용). 일요일 배치는 없고 토요일로 앞당겼다. 상세 표는
   `docs/blog-keyword-bridge.md` 하단.
+
+- 3번 상품 Ecommerce Order & Inventory Dashboard v1 제작 완료 (2026-08-29): 하나의
+  호환 주문 내보내기와 하나의 재고 목록을 대상으로 순매출·완료 주문·판매 수량·위험 재고
+  수량·저재고 SKU 수의 5개 KPI를 수식으로 제공한다. 합성 주문·재고 예제, 중복 OrderID
+  QA, 재주문 위험 플래그, 구매자용 ZIP을 만들고 렌더·수식 오류 검사·독립 제품 검증을
+  통과했다. 라이브 연동·다중 소스 병합·회계 조정·고객 데이터 처리는 포함하지 않는다.
+  세부 범위와 검증은 `products/03-ecommerce-dashboard/` 및
+  `specs/tasks/TASK-2026-PRODUCT-03-ECOMMERCE-DASHBOARD.md`를 따른다.
 - 20개 고유 판매 오퍼 카탈로그 설계 완료 (2026-08-29): 카탈로그 마스터 상품 4개를
   다운로드·진단·맞춤 설정·고정 범위 구현으로 나눠 개별 오퍼 16개와 목적별 번들 4개를
   정의했다. 모든 가격은 판매 전 검토와 사람 승인이 필요한 비구속적 가설이며, 외부 게시·KYC·결제·고객 데이터 접수는 수행하지 않는다. 세부 범위·중복 점검·채널별 보수적 매핑은

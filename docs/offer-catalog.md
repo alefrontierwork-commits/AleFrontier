@@ -8,8 +8,8 @@ non-binding hypotheses pending the pre-sale price review and human approval.
 
 ## Catalog rule
 
-The catalog design contains four Master Products: two implemented products
-(Data Cleaning and Budget) and two planned products (Ecommerce and Automation).
+The catalog design contains four Master Products: three implemented products
+(Data Cleaning, Budget, and Ecommerce) and one planned product (Automation).
 Each has four **different
 offer types**: downloadable product, diagnostic, configuration, and fixed-scope
 implementation. The resulting 16 individual offers plus four purpose-based
@@ -99,9 +99,9 @@ have not yet been evidenced.
 
 1. Obtain human approval for marketplace account, KYC, payment, and posting
    activities; none is implied by this document.
-2. Validate the four catalog Master Product deliverables. Products EC and AU
-   are catalog designs only until their product folders, synthetic examples,
-   and executable verification exist; only DC and BG are currently implemented.
+2. Validate the four catalog Master Product deliverables. AU remains a catalog
+   design until its product folder, synthetic examples, and executable
+   verification exist; DC, BG, and EC are implemented.
 3. Write channel-specific listing copies for the four Fiverr initial candidates
    only after approval. Do not publish them in this task.
 4. Build a factual inventory of blog-linked service channels, then add a

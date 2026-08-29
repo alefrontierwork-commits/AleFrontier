@@ -222,3 +222,70 @@ powershell -NoProfile -ExecutionPolicy Bypass -File .\scripts\verify.ps1
 - 위험 신호는 BGR의 red channel이 필요하므로 grayscale 입력을 거부한다. grayscale을 안전한 결과로 강등하지 않는다.
 - 이 회귀 계약의 변형은 x/y -2~+2px, 선 두께 5~7px뿐이다. S-04 sharpness 4.54~4.88 vs `<200`, S-05 coverage 0.398~0.414 vs `<0.50`, S-07 red pixels 435 vs `>=20`이다. 이는 넓은 임계값 여유를 보여 주며, 실제 시설 이미지 일반화 성능을 주장하지 않는다.
 - 검증: OpenProof pytest **5 passed**; `scripts/harness_check.ps1` 통과; A-1을 포함한 `scripts/verify.ps1` **166 passed, 1 skipped** (37.41s).
+
+## 2026-08-29 — 아키텍처 문서 작성·AI Solution Makers 지원 자료 정리
+
+**대상 일정:** 2026-08-30 "OpenCV 아키텍처 작성·AI Solution 지원 자료 정리". 일요일에는 계획
+작업을 넣지 않는 원칙에 따라 토요일인 2026-08-29에 앞당겨 실행했다.
+
+**상태:** OpenCV 아키텍처 문서는 완료. AI Solution Makers는 **공식 출처 미확인으로 자격
+재확인·제출이 `BLOCKED`** 상태다.
+
+### 만든 것
+
+- `competitions/opencv-ai-competition-2026/ARCHITECTURE.md` — 제출용 아키텍처 문서.
+  구성요소 A~H를 각각 `IMPLEMENTED` / `PLANNED` / `NOT STARTED`로 표시하고, OpenCV 5와
+  AWS 박스를 다이어그램에 명시했다(대회 필수 요건인 "아키텍처 다이어그램"의 초안).
+- `competitions/ai-solution-makers-2026/APPLICATION_PACKAGE.md` — 자격 재확인 시도 기록과
+  신청서 본문 초안, 제출 직전 게이트.
+- `specs/tasks/TASK-2026-OPENCV-ARCHITECTURE-AI-SOLUTION-SUPPORT.md` — 작업 명세.
+
+### 결정 사항
+
+1. 아키텍처 문서는 영어로 쓴다. 심사 제출물이기 때문이다. 한국어 작업 기록은 이 파일에
+   계속 남긴다.
+2. 모든 구성요소에 구현 상태 라벨을 붙인다. AWS는 "Lambda 호환 handler는 구현, 실제 배포는
+   미실행"으로 분리해 적고, 미실행 사유(계정·권한·예산 승인 없음)를 같이 남긴다.
+   대회 필수 요건인 AWS 실행 증빙이 아직 없다는 사실을 문서에서 흐리지 않는다.
+3. OpenCV를 Lambda 안에 넣지 않는 구조를 유지한다. layer/container 크기·네이티브 의존성
+   위험을 임계 경로에서 빼기 위해 만든 분리이며, 측정된 요구가 생기기 전에는 바꾸지 않는다.
+4. AI Solution Makers는 공식 URL을 확인하기 전까지 "자격 있음"으로 기록하지 않는다.
+   추정으로 채우면 공통 제출 게이트를 형식적으로만 통과시키는 것이 된다.
+
+### 재측정 결과 (문서에 적은 수치를 다시 실행해 확인)
+
+```powershell
+& .\phi-worker\.venv\Scripts\python.exe .\competitions\opencv-ai-competition-2026\openproof_pipeline.py --suite --output .\.test-tmp\opencv-a2\suite.json
+powershell -NoProfile -ExecutionPolicy Bypass -File .\scripts\harness_check.ps1
+powershell -NoProfile -ExecutionPolicy Bypass -File .\scripts\verify.ps1
+```
+
+- 사례 70건, 기대 `decision`+`next_action` **70/70** 일치, OpenCV `5.0.0`.
+- B0 오통과 **정확히 50건**.
+- 임계값 여유 재측정: S-04 sharpness `4.54~4.88` vs `<200`, S-05 coverage `0.398~0.414`
+  vs `<0.50`, S-07 red pixels `435` vs `>=20`.
+- harness check 통과, 표준 검증 **166 passed, 1 skipped** (41.43초).
+
+### AI Solution Makers 자격 재확인 — 결과
+
+| 확인 항목 | 결과 |
+| --- | --- |
+| 저장소 안 공식 링크 | 없음 (계획서 표 1행이 유일한 언급) |
+| 웹 검색 한국어·영어 각 1회 | 동일 명칭 프로그램 미발견 |
+| 지원 마감일 | `UNKNOWN` (9/28~9/30은 행사 일정이지 지원 마감이 아님) |
+| 자격 상세·제출물 요건 | `UNKNOWN` |
+
+신청서 본문은 저장소에서 실제 검증된 값만으로 미리 써 두었으므로, 공식 URL만 확보되면
+바로 제출 준비가 된다. 접수 확인 화면은 제출하지 않았으므로 존재하지 않는다 —
+만들어 넣지 않았다.
+
+### 막힌 항목·남은 위험·다음 행동
+
+- **막힘:** AI Solution Makers 공식 공고 URL. 사람이 링크를 주면 자격 재확인을 마치고
+  2026-08-31 지원 일정을 진행한다. 프로그램 명칭 자체가 부정확할 가능성도 열어 둔다.
+- **막힘(기존):** AWS 계정·권한·예산 승인. 대회 필수 요건이므로 이 승인이 늦어질수록
+  제출 리스크가 커진다. 10/26 마감 기준으로 역산해 별도 승인 요청이 필요하다.
+- **남은 위험:** 아키텍처 문서의 성능 관련 서술은 전부 고정 합성 회귀 계약에 한정된다.
+  실제 시설 이미지 성능은 여전히 근거가 없다.
+- **다음 행동(일정):** 2026-08-31 "AI Solution Makers 지원·SustainableFinance 참가 신청" —
+  AI Solution Makers는 위 막힘이 풀려야 진행 가능. SustainableFinance는 별도 확인 필요.
