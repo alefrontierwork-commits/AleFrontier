@@ -5,8 +5,9 @@
 2. In `Orders`, preserve the first eight input headers and paste one compatible
    export below them. Use the status values shown in the dropdown.
 3. In `Inventory`, update the five input columns from one inventory list.
-4. Check duplicate OrderID warnings, then review the five KPI cards and
-   low-stock watchlist in `Dashboard`.
+4. Resolve every `Order QA` `REVIEW` flag (duplicate ID, invalid status/date,
+   quantity, or unit price), then review the five KPI cards and low-stock
+   watchlist in `Dashboard`.
 
 The workbook contains synthetic examples only. It does not connect to a
 marketplace, create purchase orders, or perform accounting reconciliation.

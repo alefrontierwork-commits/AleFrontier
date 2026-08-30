@@ -62,6 +62,15 @@ AleFrontier는 검증된 디지털 데이터 업무 도구를 반복 제작·판
 
 ## 현재 완료
 
+- 판매용 스프레드시트 Extreme QA 게이트 구축 완료 (2026-08-30): Data Cleaning Toolkit,
+  Budget Tracker, Ecommerce Dashboard에 대해 빈 행·모호/비정상 날짜·중복 ID·제어값
+  우회·비정상 수치·용량 끝 행을 합성 시나리오로 정의했다. Budget Tracker는 붙여넣기로
+  드롭다운을 우회한 잘못된 날짜·유형·카테고리·0 이하 금액을 `Entry QA`의 `REVIEW`로
+  보이게 했고, Ecommerce Dashboard는 중복 OrderID·잘못된 상태/날짜·0 이하 수량·음수
+  단가를 `Order QA`의 `REVIEW`로 보이게 했다. 공통 회귀 게이트와 출시 절차는
+  `products/EXTREME_QA.md`에 기록했다. 검증: Budget Apps Script 9 passed, 날짜 수식
+  parity 132 cases passed, 표준 `scripts/verify.ps1` 170 passed, 1 skipped (13.99초).
+
 - OpenCV(A-1) 아키텍처 문서 작성 완료·AI Solution Makers 지원 자료 정리(부분) (2026-08-29):
   2026-08-30 일정을 토요일로 앞당겨 처리했다. `competitions/opencv-ai-competition-2026/ARCHITECTURE.md`에
   구성요소 A~H를 `IMPLEMENTED`/`PLANNED`/`NOT STARTED`로 표시한 제출용 아키텍처 문서를 만들고,

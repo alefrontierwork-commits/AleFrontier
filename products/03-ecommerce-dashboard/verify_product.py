@@ -35,8 +35,17 @@ def main() -> None:
     require([dashboard[cell].value for cell in ("A5", "C5", "E5", "G5", "I5")] == ["NET SALES", "FULFILLED ORDERS", "UNITS SOLD", "UNITS AT RISK", "LOW-STOCK SKUS"], "dashboard KPI labels changed")
     require(all(isinstance(dashboard[cell].value, str) and dashboard[cell].value.startswith("=") for cell in ("A6", "C6", "E6", "G6", "I6")), "dashboard KPIs must be formulas")
     orders = workbook["Orders"]
-    require(orders["K17"].value.startswith("=IF(A17"), "duplicate-order QA formula missing")
-    require(orders["K17"].value == orders["K18"].value.replace("18", "17"), "duplicate-order QA formula is not filled consistently")
+    order_qa = orders["K17"].value
+    require(order_qa.startswith("=IF(A17"), "order QA formula missing")
+    for required_message in (
+        "REVIEW: duplicate OrderID",
+        "REVIEW: invalid status",
+        "REVIEW: invalid OrderDate",
+        "REVIEW: invalid quantity",
+        "REVIEW: invalid UnitPrice",
+    ):
+        require(required_message in order_qa, f"order QA does not detect {required_message}")
+    require(order_qa == orders["K18"].value.replace("18", "17"), "order QA formula is not filled consistently")
     require(workbook["Inventory"]["F7"].value.startswith("=IF(A7"), "stock-risk formula missing")
     for sheet in workbook.worksheets:
         for row in sheet.iter_rows():

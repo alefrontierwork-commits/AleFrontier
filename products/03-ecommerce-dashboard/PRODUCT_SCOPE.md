@@ -21,6 +21,11 @@ Net sales, fulfilled orders, and units sold count only rows whose status is
 `Paid`, `Shipped`, or `Delivered`. Units at risk is the sum of OnHand for SKUs
 at or below ReorderPoint. Low-stock SKU count is the number of those SKUs.
 
+`Orders!Order QA` is a fail-visible input gate. Before relying on the dashboard,
+the buyer must resolve every `REVIEW` flag for a duplicate order ID, unsupported
+status, invalid order date, non-positive quantity, or negative unit price. A
+blank QA cell is not proof that source exports are complete or reconciled.
+
 ## Explicit exclusions
 
 - No marketplace, API, payment, or inventory-system connection.

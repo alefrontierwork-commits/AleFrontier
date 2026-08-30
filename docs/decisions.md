@@ -14,6 +14,7 @@
 | Competition eligibility is recorded as `UNKNOWN` until an official source is opened; an unverified requirement is never filled with an assumption | Active | `competitions/ai-solution-makers-2026/APPLICATION_PACKAGE.md`, `docs/obsidian-updates/0. 해커톤 지원 계획.md` |
 | Career positioning is fixed to game planner roles for game-industry employment, and data scientist, data analyst, and data engineer roles for development and business work | Active | `PROJECT_STATUS.md` |
 | Employment is an experience-acquisition route, not an alternative to AleFrontier: maintain the data-specialist direction while employed; use the same direction for entrepreneurship if employment does not materialize | Active | `PROJECT_STATUS.md` |
+| Implemented sale products must fail visibly on documented suspicious input and capacity boundaries; a passing dashboard is never treated as proof that source data is complete or correct | Active | `products/EXTREME_QA.md`, `specs/tasks/TASK-2026-PRODUCT-EXTREME-QA.md` |
 | Laptop Phi / PC Qwen work-sharing design | Retired | `AI_WORKFORCE_ARCHITECTURE.md` |
 
 When an active decision changes, update this file and `PROJECT_STATUS.md` in

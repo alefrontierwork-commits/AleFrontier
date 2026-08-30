@@ -39,12 +39,13 @@ WHAT IT TRACKS
 HOW IT WORKS
 1. Set your monthly budget for each category in the Categories tab
 2. Add transactions in the Transactions tab (or use the optional quick-entry menu)
-3. Review the Dashboard — totals, category variance, and charts update automatically
+3. Resolve any `REVIEW: invalid transaction` Entry QA flag, then review the Dashboard — totals, category variance, and charts update automatically
 
 WHAT YOU GET
 - Google Sheets-ready Excel workbook (.xlsx)
 - Formula-driven dashboard with category and monthly summaries
 - 1,000 prepared transaction rows with formulas and validated dropdowns
+- Visible Entry QA flags for pasted invalid dates, types, categories, or amounts
 - Optional Google Apps Script for quick transaction entry
 - Synthetic demo data so you can see the workflow immediately
 - Reusable template: buy once and use every month
