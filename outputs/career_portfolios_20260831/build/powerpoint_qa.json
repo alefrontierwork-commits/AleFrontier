@@ -1,0 +1,29 @@
+﻿[
+    {
+        "imageShapes":  4,
+        "overflowWarnings":  [
+
+                             ],
+        "file":  "안성찬_포트폴리오_01_채용요약형.pptx",
+        "slides":  8,
+        "textShapes":  95
+    },
+    {
+        "imageShapes":  5,
+        "overflowWarnings":  [
+
+                             ],
+        "file":  "안성찬_포트폴리오_02_실무검증형.pptx",
+        "slides":  12,
+        "textShapes":  142
+    },
+    {
+        "imageShapes":  5,
+        "overflowWarnings":  [
+
+                             ],
+        "file":  "안성찬_포트폴리오_03_비주얼사례형.pptx",
+        "slides":  10,
+        "textShapes":  84
+    }
+]

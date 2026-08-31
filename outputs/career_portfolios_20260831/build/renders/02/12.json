@@ -1,0 +1,939 @@
+{
+  "schema": "openai.presentation.layout/v4",
+  "unit": "px",
+  "slide": {
+    "aid": "sl/tsg6s8",
+    "id": "tsg6s8",
+    "slide": 12,
+    "layoutId": "abe77521-6ab7-4553-b584-2af38afcc038",
+    "layoutName": "Title Slide",
+    "layoutType": "title",
+    "masterLayoutId": "cad643e4-4737-4058-b8bc-4d4058ae250a",
+    "masterLayoutName": "Master",
+    "backgroundColor": "#F7F9FC",
+    "frame": {
+      "left": 0,
+      "top": 0,
+      "width": 1600,
+      "height": 900
+    }
+  },
+  "theme": {
+    "colorSchemeName": "ChatGPT",
+    "colors": {
+      "accent1": "#156082",
+      "accent2": "#E97132",
+      "accent3": "#196B24",
+      "accent4": "#0F9ED5",
+      "accent5": "#A02B93",
+      "accent6": "#4EA72E",
+      "bg1": "#FFFFFF",
+      "bg2": "#000000",
+      "tx1": "#1F1F1F",
+      "tx2": "#FFFFFF",
+      "dk1": "#000000",
+      "lt1": "#FFFFFF",
+      "dk2": "#0E2841",
+      "lt2": "#E8E8E8",
+      "hlink": "#467886",
+      "folHlink": "#96607D"
+    },
+    "typefaces": [
+      "Malgun Gothic"
+    ]
+  },
+  "inheritedLayers": [
+    {
+      "scope": "layout",
+      "id": "abe77521-6ab7-4553-b584-2af38afcc038",
+      "name": "Title Slide",
+      "type": "title",
+      "parentLayoutId": "cad643e4-4737-4058-b8bc-4d4058ae250a",
+      "elements": []
+    },
+    {
+      "scope": "master",
+      "id": "cad643e4-4737-4058-b8bc-4d4058ae250a",
+      "name": "Master",
+      "type": "master",
+      "elements": []
+    }
+  ],
+  "elements": [
+    {
+      "order": 1,
+      "kind": "shape",
+      "scope": "slide",
+      "aid": "sh/na5k3ips",
+      "id": "1",
+      "name": "eyebrow",
+      "bbox": [
+        80,
+        54,
+        1440,
+        30
+      ],
+      "geometry": "rect",
+      "text": "ROLE FIT",
+      "textPreview": "ROLE FIT",
+      "resolvedFontSize": 20,
+      "resolvedTextStyle": {
+        "anchor": 1,
+        "fontSize": 20,
+        "typeface": "Malgun Gothic",
+        "color": "#087F83",
+        "bold": true,
+        "alignment": "left",
+        "verticalAlignment": "top",
+        "wrap": "square",
+        "autoFit": "none",
+        "insets": {
+          "top": 0,
+          "right": 0,
+          "bottom": 0,
+          "left": 0
+        }
+      },
+      "textLayout": {
+        "lineCount": 1,
+        "lines": [
+          {
+            "index": 1,
+            "text": "ROLE FIT"
+          }
+        ]
+      },
+      "paragraphs": [
+        {
+          "index": 1,
+          "text": "ROLE FIT",
+          "resolvedTextStyle": {
+            "fontSize": 20,
+            "typeface": "Malgun Gothic",
+            "color": "#087F83",
+            "bold": true
+          },
+          "runs": [
+            {
+              "index": 1,
+              "text": "ROLE FIT",
+              "fontSize": 20,
+              "typeface": "Malgun Gothic",
+              "color": "#087F83",
+              "bold": true
+            }
+          ],
+          "marginLeft": 0
+        }
+      ],
+      "lineWidth": 0
+    },
+    {
+      "order": 2,
+      "kind": "shape",
+      "scope": "slide",
+      "aid": "sh/ovelc3qd",
+      "id": "2",
+      "name": "title",
+      "bbox": [
+        80,
+        140,
+        1440,
+        172
+      ],
+      "geometry": "rect",
+      "text": "콘텐츠의 구조를 정리하고,\n구현 결과를 플레이에서 확인합니다.",
+      "textPreview": "콘텐츠의 구조를 정리하고, | 구현 결과를 플레이에서 확인합니다.",
+      "resolvedFontSize": 62,
+      "resolvedTextStyle": {
+        "anchor": 1,
+        "fontSize": 62,
+        "typeface": "Malgun Gothic",
+        "color": "#173F66",
+        "bold": true,
+        "alignment": "left",
+        "verticalAlignment": "top",
+        "wrap": "square",
+        "autoFit": "none",
+        "insets": {
+          "top": 0,
+          "right": 0,
+          "bottom": 0,
+          "left": 0
+        }
+      },
+      "textLayout": {
+        "lineCount": 2,
+        "lines": [
+          {
+            "index": 1,
+            "text": "콘텐츠의 구조를 정리하고,"
+          },
+          {
+            "index": 2,
+            "text": "구현 결과를 플레이에서 확인합니다."
+          }
+        ]
+      },
+      "paragraphs": [
+        {
+          "index": 1,
+          "text": "콘텐츠의 구조를 정리하고,",
+          "resolvedTextStyle": {
+            "fontSize": 62,
+            "typeface": "Malgun Gothic",
+            "color": "#173F66",
+            "bold": true
+          },
+          "runs": [
+            {
+              "index": 1,
+              "text": "콘텐츠의 구조를 정리하고,",
+              "fontSize": 62,
+              "typeface": "Malgun Gothic",
+              "color": "#173F66",
+              "bold": true
+            }
+          ],
+          "marginLeft": 0
+        },
+        {
+          "index": 2,
+          "text": "구현 결과를 플레이에서 확인합니다.",
+          "resolvedTextStyle": {
+            "fontSize": 62,
+            "typeface": "Malgun Gothic",
+            "color": "#173F66",
+            "bold": true
+          },
+          "runs": [
+            {
+              "index": 1,
+              "text": "구현 결과를 플레이에서 확인합니다.",
+              "fontSize": 62,
+              "typeface": "Malgun Gothic",
+              "color": "#173F66",
+              "bold": true
+            }
+          ],
+          "marginLeft": 0
+        }
+      ],
+      "lineWidth": 0
+    },
+    {
+      "order": 3,
+      "kind": "shape",
+      "scope": "slide",
+      "aid": "sh/pwn2587y",
+      "id": "3",
+      "name": "item-0-label",
+      "bbox": [
+        80,
+        377,
+        245,
+        62
+      ],
+      "geometry": "rect",
+      "text": "설계",
+      "textPreview": "설계",
+      "resolvedFontSize": 32,
+      "resolvedTextStyle": {
+        "anchor": 1,
+        "fontSize": 32,
+        "typeface": "Malgun Gothic",
+        "color": "#087F83",
+        "bold": true,
+        "alignment": "left",
+        "verticalAlignment": "top",
+        "wrap": "square",
+        "autoFit": "none",
+        "insets": {
+          "top": 0,
+          "right": 0,
+          "bottom": 0,
+          "left": 0
+        }
+      },
+      "textLayout": {
+        "lineCount": 1,
+        "lines": [
+          {
+            "index": 1,
+            "text": "설계"
+          }
+        ]
+      },
+      "paragraphs": [
+        {
+          "index": 1,
+          "text": "설계",
+          "resolvedTextStyle": {
+            "fontSize": 32,
+            "typeface": "Malgun Gothic",
+            "color": "#087F83",
+            "bold": true
+          },
+          "runs": [
+            {
+              "index": 1,
+              "text": "설계",
+              "fontSize": 32,
+              "typeface": "Malgun Gothic",
+              "color": "#087F83",
+              "bold": true
+            }
+          ],
+          "marginLeft": 0
+        }
+      ],
+      "lineWidth": 0
+    },
+    {
+      "order": 4,
+      "kind": "shape",
+      "scope": "slide",
+      "aid": "sh/e5c36t8b",
+      "id": "4",
+      "name": "item-0-body",
+      "bbox": [
+        370,
+        377,
+        1150,
+        92
+      ],
+      "geometry": "rect",
+      "text": "공간과 콘텐츠 구조를 구현 단위로 정리",
+      "textPreview": "공간과 콘텐츠 구조를 구현 단위로 정리",
+      "resolvedFontSize": 30,
+      "resolvedTextStyle": {
+        "anchor": 1,
+        "fontSize": 30,
+        "typeface": "Malgun Gothic",
+        "color": "#344657",
+        "alignment": "left",
+        "verticalAlignment": "top",
+        "wrap": "square",
+        "autoFit": "none",
+        "insets": {
+          "top": 0,
+          "right": 0,
+          "bottom": 0,
+          "left": 0
+        }
+      },
+      "textLayout": {
+        "lineCount": 1,
+        "lines": [
+          {
+            "index": 1,
+            "text": "공간과 콘텐츠 구조를 구현 단위로 정리"
+          }
+        ]
+      },
+      "paragraphs": [
+        {
+          "index": 1,
+          "text": "공간과 콘텐츠 구조를 구현 단위로 정리",
+          "resolvedTextStyle": {
+            "fontSize": 30,
+            "typeface": "Malgun Gothic",
+            "color": "#344657"
+          },
+          "runs": [
+            {
+              "index": 1,
+              "text": "공간과 콘텐츠 구조를 구현 단위로 정리",
+              "fontSize": 30,
+              "typeface": "Malgun Gothic",
+              "color": "#344657"
+            }
+          ],
+          "marginLeft": 0
+        }
+      ],
+      "lineWidth": 0
+    },
+    {
+      "order": 5,
+      "kind": "shape",
+      "scope": "slide",
+      "aid": "sh/f6lkzypg",
+      "id": "5",
+      "name": "separator",
+      "bbox": [
+        80,
+        451,
+        1440,
+        2
+      ],
+      "geometry": "rect",
+      "fillColor": "#CDD9E3",
+      "lineWidth": 0
+    },
+    {
+      "order": 6,
+      "kind": "shape",
+      "scope": "slide",
+      "aid": "sh/07el83q1",
+      "id": "6",
+      "name": "item-1-label",
+      "bbox": [
+        80,
+        477,
+        245,
+        62
+      ],
+      "geometry": "rect",
+      "text": "연결",
+      "textPreview": "연결",
+      "resolvedFontSize": 32,
+      "resolvedTextStyle": {
+        "anchor": 1,
+        "fontSize": 32,
+        "typeface": "Malgun Gothic",
+        "color": "#087F83",
+        "bold": true,
+        "alignment": "left",
+        "verticalAlignment": "top",
+        "wrap": "square",
+        "autoFit": "none",
+        "insets": {
+          "top": 0,
+          "right": 0,
+          "bottom": 0,
+          "left": 0
+        }
+      },
+      "textLayout": {
+        "lineCount": 1,
+        "lines": [
+          {
+            "index": 1,
+            "text": "연결"
+          }
+        ]
+      },
+      "paragraphs": [
+        {
+          "index": 1,
+          "text": "연결",
+          "resolvedTextStyle": {
+            "fontSize": 32,
+            "typeface": "Malgun Gothic",
+            "color": "#087F83",
+            "bold": true
+          },
+          "runs": [
+            {
+              "index": 1,
+              "text": "연결",
+              "fontSize": 32,
+              "typeface": "Malgun Gothic",
+              "color": "#087F83",
+              "bold": true
+            }
+          ],
+          "marginLeft": 0
+        }
+      ],
+      "lineWidth": 0
+    },
+    {
+      "order": 7,
+      "kind": "shape",
+      "scope": "slide",
+      "aid": "sh/18n2187m",
+      "id": "7",
+      "name": "item-1-body",
+      "bbox": [
+        370,
+        477,
+        1150,
+        92
+      ],
+      "geometry": "rect",
+      "text": "NPC·퀘스트·스폰·포털의 관계 확인",
+      "textPreview": "NPC·퀘스트·스폰·포털의 관계 확인",
+      "resolvedFontSize": 30,
+      "resolvedTextStyle": {
+        "anchor": 1,
+        "fontSize": 30,
+        "typeface": "Malgun Gothic",
+        "color": "#344657",
+        "alignment": "left",
+        "verticalAlignment": "top",
+        "wrap": "square",
+        "autoFit": "none",
+        "insets": {
+          "top": 0,
+          "right": 0,
+          "bottom": 0,
+          "left": 0
+        }
+      },
+      "textLayout": {
+        "lineCount": 1,
+        "lines": [
+          {
+            "index": 1,
+            "text": "NPC·퀘스트·스폰·포털의 관계 확인"
+          }
+        ]
+      },
+      "paragraphs": [
+        {
+          "index": 1,
+          "text": "NPC·퀘스트·스폰·포털의 관계 확인",
+          "resolvedTextStyle": {
+            "fontSize": 30,
+            "typeface": "Malgun Gothic",
+            "color": "#344657"
+          },
+          "runs": [
+            {
+              "index": 1,
+              "text": "NPC·퀘스트·스폰·포털의 관계 확인",
+              "fontSize": 30,
+              "typeface": "Malgun Gothic",
+              "color": "#344657"
+            }
+          ],
+          "marginLeft": 0
+        }
+      ],
+      "lineWidth": 0
+    },
+    {
+      "order": 8,
+      "kind": "shape",
+      "scope": "slide",
+      "aid": "sh/61cj2t8z",
+      "id": "8",
+      "name": "separator",
+      "bbox": [
+        80,
+        551,
+        1440,
+        2
+      ],
+      "geometry": "rect",
+      "fillColor": "#CDD9E3",
+      "lineWidth": 0
+    },
+    {
+      "order": 9,
+      "kind": "shape",
+      "scope": "slide",
+      "aid": "sh/r2lkvypk",
+      "id": "9",
+      "name": "item-2-label",
+      "bbox": [
+        80,
+        577,
+        245,
+        62
+      ],
+      "geometry": "rect",
+      "text": "검수",
+      "textPreview": "검수",
+      "resolvedFontSize": 32,
+      "resolvedTextStyle": {
+        "anchor": 1,
+        "fontSize": 32,
+        "typeface": "Malgun Gothic",
+        "color": "#087F83",
+        "bold": true,
+        "alignment": "left",
+        "verticalAlignment": "top",
+        "wrap": "square",
+        "autoFit": "none",
+        "insets": {
+          "top": 0,
+          "right": 0,
+          "bottom": 0,
+          "left": 0
+        }
+      },
+      "textLayout": {
+        "lineCount": 1,
+        "lines": [
+          {
+            "index": 1,
+            "text": "검수"
+          }
+        ]
+      },
+      "paragraphs": [
+        {
+          "index": 1,
+          "text": "검수",
+          "resolvedTextStyle": {
+            "fontSize": 32,
+            "typeface": "Malgun Gothic",
+            "color": "#087F83",
+            "bold": true
+          },
+          "runs": [
+            {
+              "index": 1,
+              "text": "검수",
+              "fontSize": 32,
+              "typeface": "Malgun Gothic",
+              "color": "#087F83",
+              "bold": true
+            }
+          ],
+          "marginLeft": 0
+        }
+      ],
+      "lineWidth": 0
+    },
+    {
+      "order": 10,
+      "kind": "shape",
+      "scope": "slide",
+      "aid": "sh/7mxcfm9k",
+      "id": "10",
+      "name": "item-2-body",
+      "bbox": [
+        370,
+        577,
+        1150,
+        92
+      ],
+      "geometry": "rect",
+      "text": "직군별 반영 기준과 실제 진행 흐름 점검",
+      "textPreview": "직군별 반영 기준과 실제 진행 흐름 점검",
+      "resolvedFontSize": 30,
+      "resolvedTextStyle": {
+        "anchor": 1,
+        "fontSize": 30,
+        "typeface": "Malgun Gothic",
+        "color": "#344657",
+        "alignment": "left",
+        "verticalAlignment": "top",
+        "wrap": "square",
+        "autoFit": "none",
+        "insets": {
+          "top": 0,
+          "right": 0,
+          "bottom": 0,
+          "left": 0
+        }
+      },
+      "textLayout": {
+        "lineCount": 1,
+        "lines": [
+          {
+            "index": 1,
+            "text": "직군별 반영 기준과 실제 진행 흐름 점검"
+          }
+        ]
+      },
+      "paragraphs": [
+        {
+          "index": 1,
+          "text": "직군별 반영 기준과 실제 진행 흐름 점검",
+          "resolvedTextStyle": {
+            "fontSize": 30,
+            "typeface": "Malgun Gothic",
+            "color": "#344657"
+          },
+          "runs": [
+            {
+              "index": 1,
+              "text": "직군별 반영 기준과 실제 진행 흐름 점검",
+              "fontSize": 30,
+              "typeface": "Malgun Gothic",
+              "color": "#344657"
+            }
+          ],
+          "marginLeft": 0
+        }
+      ],
+      "lineWidth": 0
+    },
+    {
+      "order": 11,
+      "kind": "shape",
+      "scope": "slide",
+      "aid": "sh/6lov6hsf",
+      "id": "11",
+      "name": "name",
+      "bbox": [
+        80,
+        721,
+        1440,
+        43
+      ],
+      "geometry": "rect",
+      "text": "안성찬  |  레벨·콘텐츠 기획",
+      "textPreview": "안성찬  |  레벨·콘텐츠 기획",
+      "resolvedFontSize": 28,
+      "resolvedTextStyle": {
+        "anchor": 1,
+        "fontSize": 28,
+        "typeface": "Malgun Gothic",
+        "color": "#173F66",
+        "bold": true,
+        "alignment": "left",
+        "verticalAlignment": "top",
+        "wrap": "square",
+        "autoFit": "none",
+        "insets": {
+          "top": 0,
+          "right": 0,
+          "bottom": 0,
+          "left": 0
+        }
+      },
+      "textLayout": {
+        "lineCount": 1,
+        "lines": [
+          {
+            "index": 1,
+            "text": "안성찬  |  레벨·콘텐츠 기획"
+          }
+        ]
+      },
+      "paragraphs": [
+        {
+          "index": 1,
+          "text": "안성찬  |  레벨·콘텐츠 기획",
+          "resolvedTextStyle": {
+            "fontSize": 28,
+            "typeface": "Malgun Gothic",
+            "color": "#173F66",
+            "bold": true
+          },
+          "runs": [
+            {
+              "index": 1,
+              "text": "안성찬  |  레벨·콘텐츠 기획",
+              "fontSize": 28,
+              "typeface": "Malgun Gothic",
+              "color": "#173F66",
+              "bold": true
+            }
+          ],
+          "marginLeft": 0
+        }
+      ],
+      "lineWidth": 0
+    },
+    {
+      "order": 12,
+      "kind": "shape",
+      "scope": "slide",
+      "aid": "sh/tofuhcrq",
+      "id": "12",
+      "name": "contact-note",
+      "bbox": [
+        80,
+        775,
+        1440,
+        36
+      ],
+      "geometry": "rect",
+      "text": "상세 경력과 연락처는 함께 제출하는 이력서에 기재",
+      "textPreview": "상세 경력과 연락처는 함께 제출하는 이력서에 기재",
+      "resolvedFontSize": 22,
+      "resolvedTextStyle": {
+        "anchor": 1,
+        "fontSize": 22,
+        "typeface": "Malgun Gothic",
+        "color": "#596B7C",
+        "alignment": "left",
+        "verticalAlignment": "top",
+        "wrap": "square",
+        "autoFit": "none",
+        "insets": {
+          "top": 0,
+          "right": 0,
+          "bottom": 0,
+          "left": 0
+        }
+      },
+      "textLayout": {
+        "lineCount": 1,
+        "lines": [
+          {
+            "index": 1,
+            "text": "상세 경력과 연락처는 함께 제출하는 이력서에 기재"
+          }
+        ]
+      },
+      "paragraphs": [
+        {
+          "index": 1,
+          "text": "상세 경력과 연락처는 함께 제출하는 이력서에 기재",
+          "resolvedTextStyle": {
+            "fontSize": 22,
+            "typeface": "Malgun Gothic",
+            "color": "#596B7C"
+          },
+          "runs": [
+            {
+              "index": 1,
+              "text": "상세 경력과 연락처는 함께 제출하는 이력서에 기재",
+              "fontSize": 22,
+              "typeface": "Malgun Gothic",
+              "color": "#596B7C"
+            }
+          ],
+          "marginLeft": 0
+        }
+      ],
+      "lineWidth": 0
+    },
+    {
+      "order": 13,
+      "kind": "shape",
+      "scope": "slide",
+      "aid": "sh/8n6d8ra5",
+      "id": "13",
+      "name": "separator",
+      "bbox": [
+        80,
+        839,
+        1440,
+        2
+      ],
+      "geometry": "rect",
+      "fillColor": "#CDD9E3",
+      "lineWidth": 0
+    },
+    {
+      "order": 14,
+      "kind": "shape",
+      "scope": "slide",
+      "aid": "sh/vqxcjm9w",
+      "id": "14",
+      "name": "footer",
+      "bbox": [
+        80,
+        856,
+        1150,
+        28
+      ],
+      "geometry": "rect",
+      "text": "안성찬  /  실무검증형",
+      "textPreview": "안성찬  /  실무검증형",
+      "resolvedFontSize": 18,
+      "resolvedTextStyle": {
+        "anchor": 1,
+        "fontSize": 18,
+        "typeface": "Malgun Gothic",
+        "color": "#596B7C",
+        "alignment": "left",
+        "verticalAlignment": "top",
+        "wrap": "square",
+        "autoFit": "none",
+        "insets": {
+          "top": 0,
+          "right": 0,
+          "bottom": 0,
+          "left": 0
+        }
+      },
+      "textLayout": {
+        "lineCount": 1,
+        "lines": [
+          {
+            "index": 1,
+            "text": "안성찬  /  실무검증형"
+          }
+        ]
+      },
+      "paragraphs": [
+        {
+          "index": 1,
+          "text": "안성찬  /  실무검증형",
+          "resolvedTextStyle": {
+            "fontSize": 18,
+            "typeface": "Malgun Gothic",
+            "color": "#596B7C"
+          },
+          "runs": [
+            {
+              "index": 1,
+              "text": "안성찬  /  실무검증형",
+              "fontSize": 18,
+              "typeface": "Malgun Gothic",
+              "color": "#596B7C"
+            }
+          ],
+          "marginLeft": 0
+        }
+      ],
+      "lineWidth": 0
+    },
+    {
+      "order": 15,
+      "kind": "shape",
+      "scope": "slide",
+      "aid": "sh/upovahsb",
+      "id": "15",
+      "name": "page",
+      "bbox": [
+        1400,
+        854,
+        120,
+        30
+      ],
+      "geometry": "rect",
+      "text": "12 / 12",
+      "textPreview": "12 / 12",
+      "resolvedFontSize": 20,
+      "resolvedTextStyle": {
+        "anchor": 1,
+        "fontSize": 20,
+        "typeface": "Malgun Gothic",
+        "color": "#596B7C",
+        "alignment": "left",
+        "verticalAlignment": "top",
+        "wrap": "square",
+        "autoFit": "none",
+        "insets": {
+          "top": 0,
+          "right": 0,
+          "bottom": 0,
+          "left": 0
+        }
+      },
+      "textLayout": {
+        "lineCount": 1,
+        "lines": [
+          {
+            "index": 1,
+            "text": "12 / 12"
+          }
+        ]
+      },
+      "paragraphs": [
+        {
+          "index": 1,
+          "text": "12 / 12",
+          "resolvedTextStyle": {
+            "fontSize": 20,
+            "typeface": "Malgun Gothic",
+            "color": "#596B7C"
+          },
+          "runs": [
+            {
+              "index": 1,
+              "text": "12 / 12",
+              "fontSize": 20,
+              "typeface": "Malgun Gothic",
+              "color": "#596B7C"
+            }
+          ],
+          "marginLeft": 0
+        }
+      ],
+      "lineWidth": 0
+    }
+  ],
+  "composeRuns": []
+}

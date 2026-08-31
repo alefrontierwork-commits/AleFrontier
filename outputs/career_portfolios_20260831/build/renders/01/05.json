@@ -1,0 +1,833 @@
+{
+  "schema": "openai.presentation.layout/v4",
+  "unit": "px",
+  "slide": {
+    "aid": "sl/xasily",
+    "id": "xasily",
+    "slide": 5,
+    "layoutId": "1dc82b73-7999-4728-bd7b-40f15b01259c",
+    "layoutName": "Title Slide",
+    "layoutType": "title",
+    "masterLayoutId": "c9658b2f-4c86-4509-ab73-3847909cc146",
+    "masterLayoutName": "Master",
+    "backgroundColor": "#F7F9FC",
+    "frame": {
+      "left": 0,
+      "top": 0,
+      "width": 1600,
+      "height": 900
+    }
+  },
+  "theme": {
+    "colorSchemeName": "ChatGPT",
+    "colors": {
+      "accent1": "#156082",
+      "accent2": "#E97132",
+      "accent3": "#196B24",
+      "accent4": "#0F9ED5",
+      "accent5": "#A02B93",
+      "accent6": "#4EA72E",
+      "bg1": "#FFFFFF",
+      "bg2": "#000000",
+      "tx1": "#1F1F1F",
+      "tx2": "#FFFFFF",
+      "dk1": "#000000",
+      "lt1": "#FFFFFF",
+      "dk2": "#0E2841",
+      "lt2": "#E8E8E8",
+      "hlink": "#467886",
+      "folHlink": "#96607D"
+    },
+    "typefaces": [
+      "Malgun Gothic"
+    ]
+  },
+  "inheritedLayers": [
+    {
+      "scope": "layout",
+      "id": "1dc82b73-7999-4728-bd7b-40f15b01259c",
+      "name": "Title Slide",
+      "type": "title",
+      "parentLayoutId": "c9658b2f-4c86-4509-ab73-3847909cc146",
+      "elements": []
+    },
+    {
+      "scope": "master",
+      "id": "c9658b2f-4c86-4509-ab73-3847909cc146",
+      "name": "Master",
+      "type": "master",
+      "elements": []
+    }
+  ],
+  "elements": [
+    {
+      "order": 1,
+      "kind": "shape",
+      "scope": "slide",
+      "aid": "sh/mxk3u14f",
+      "id": "1",
+      "name": "eyebrow",
+      "bbox": [
+        80,
+        44,
+        1380,
+        30
+      ],
+      "geometry": "rect",
+      "text": "03 / COMBAT SPACE",
+      "textPreview": "03 / COMBAT SPACE",
+      "resolvedFontSize": 20,
+      "resolvedTextStyle": {
+        "anchor": 1,
+        "fontSize": 20,
+        "typeface": "Malgun Gothic",
+        "color": "#087F83",
+        "bold": true,
+        "alignment": "left",
+        "verticalAlignment": "top",
+        "wrap": "square",
+        "autoFit": "none",
+        "insets": {
+          "top": 0,
+          "right": 0,
+          "bottom": 0,
+          "left": 0
+        }
+      },
+      "textLayout": {
+        "lineCount": 1,
+        "lines": [
+          {
+            "index": 1,
+            "text": "03 / COMBAT SPACE"
+          }
+        ]
+      },
+      "paragraphs": [
+        {
+          "index": 1,
+          "text": "03 / COMBAT SPACE",
+          "resolvedTextStyle": {
+            "fontSize": 20,
+            "typeface": "Malgun Gothic",
+            "color": "#087F83",
+            "bold": true
+          },
+          "runs": [
+            {
+              "index": 1,
+              "text": "03 / COMBAT SPACE",
+              "fontSize": 20,
+              "typeface": "Malgun Gothic",
+              "color": "#087F83",
+              "bold": true
+            }
+          ],
+          "marginLeft": 0
+        }
+      ],
+      "lineWidth": 0
+    },
+    {
+      "order": 2,
+      "kind": "shape",
+      "scope": "slide",
+      "aid": "sh/9kb25gn6",
+      "id": "2",
+      "name": "title",
+      "bbox": [
+        80,
+        94,
+        1440,
+        76
+      ],
+      "geometry": "rect",
+      "text": "전투 영역과 스폰의 관계를 점검합니다",
+      "textPreview": "전투 영역과 스폰의 관계를 점검합니다",
+      "resolvedFontSize": 48,
+      "resolvedTextStyle": {
+        "anchor": 1,
+        "fontSize": 48,
+        "typeface": "Malgun Gothic",
+        "color": "#173F66",
+        "bold": true,
+        "alignment": "left",
+        "verticalAlignment": "top",
+        "wrap": "square",
+        "autoFit": "none",
+        "insets": {
+          "top": 0,
+          "right": 0,
+          "bottom": 0,
+          "left": 0
+        }
+      },
+      "textLayout": {
+        "lineCount": 1,
+        "lines": [
+          {
+            "index": 1,
+            "text": "전투 영역과 스폰의 관계를 점검합니다"
+          }
+        ]
+      },
+      "paragraphs": [
+        {
+          "index": 1,
+          "text": "전투 영역과 스폰의 관계를 점검합니다",
+          "resolvedTextStyle": {
+            "fontSize": 48,
+            "typeface": "Malgun Gothic",
+            "color": "#173F66",
+            "bold": true
+          },
+          "runs": [
+            {
+              "index": 1,
+              "text": "전투 영역과 스폰의 관계를 점검합니다",
+              "fontSize": 48,
+              "typeface": "Malgun Gothic",
+              "color": "#173F66",
+              "bold": true
+            }
+          ],
+          "marginLeft": 0
+        }
+      ],
+      "lineWidth": 0
+    },
+    {
+      "order": 3,
+      "kind": "shape",
+      "scope": "slide",
+      "aid": "sh/8z2lwbml",
+      "id": "3",
+      "name": "intro",
+      "bbox": [
+        80,
+        182,
+        1440,
+        62
+      ],
+      "geometry": "rect",
+      "text": "경로·장애물·전투 영역과 스폰 위치를 함께 검수했습니다.",
+      "textPreview": "경로·장애물·전투 영역과 스폰 위치를 함께 검수했습니다.",
+      "resolvedFontSize": 28,
+      "resolvedTextStyle": {
+        "anchor": 1,
+        "fontSize": 28,
+        "typeface": "Malgun Gothic",
+        "color": "#596B7C",
+        "alignment": "left",
+        "verticalAlignment": "top",
+        "wrap": "square",
+        "autoFit": "none",
+        "insets": {
+          "top": 0,
+          "right": 0,
+          "bottom": 0,
+          "left": 0
+        }
+      },
+      "textLayout": {
+        "lineCount": 1,
+        "lines": [
+          {
+            "index": 1,
+            "text": "경로·장애물·전투 영역과 스폰 위치를 함께 검수했습니다."
+          }
+        ]
+      },
+      "paragraphs": [
+        {
+          "index": 1,
+          "text": "경로·장애물·전투 영역과 스폰 위치를 함께 검수했습니다.",
+          "resolvedTextStyle": {
+            "fontSize": 28,
+            "typeface": "Malgun Gothic",
+            "color": "#596B7C"
+          },
+          "runs": [
+            {
+              "index": 1,
+              "text": "경로·장애물·전투 영역과 스폰 위치를 함께 검수했습니다.",
+              "fontSize": 28,
+              "typeface": "Malgun Gothic",
+              "color": "#596B7C"
+            }
+          ],
+          "marginLeft": 0
+        }
+      ],
+      "lineWidth": 0
+    },
+    {
+      "order": 4,
+      "kind": "image",
+      "scope": "slide",
+      "aid": "im/m9gfql0b",
+      "id": "4",
+      "bbox": [
+        169.39,
+        284,
+        771.23,
+        500
+      ],
+      "alt": "전투 공간 블록아웃 원본",
+      "contentType": "image/jpeg",
+      "imageFit": "contain",
+      "asset": {
+        "assetId": "00d402c9-9c93-4dba-8d1e-5719e60cf55c",
+        "contentType": "image/jpeg",
+        "byteLength": 180239
+      }
+    },
+    {
+      "order": 5,
+      "kind": "shape",
+      "scope": "slide",
+      "aid": "sh/yt03q14j",
+      "id": "5",
+      "name": "item-0-label",
+      "bbox": [
+        1080,
+        300,
+        440,
+        50
+      ],
+      "geometry": "rect",
+      "text": "경로",
+      "textPreview": "경로",
+      "resolvedFontSize": 32,
+      "resolvedTextStyle": {
+        "anchor": 1,
+        "fontSize": 32,
+        "typeface": "Malgun Gothic",
+        "color": "#087F83",
+        "bold": true,
+        "alignment": "left",
+        "verticalAlignment": "top",
+        "wrap": "square",
+        "autoFit": "none",
+        "insets": {
+          "top": 0,
+          "right": 0,
+          "bottom": 0,
+          "left": 0
+        }
+      },
+      "textLayout": {
+        "lineCount": 1,
+        "lines": [
+          {
+            "index": 1,
+            "text": "경로"
+          }
+        ]
+      },
+      "paragraphs": [
+        {
+          "index": 1,
+          "text": "경로",
+          "resolvedTextStyle": {
+            "fontSize": 32,
+            "typeface": "Malgun Gothic",
+            "color": "#087F83",
+            "bold": true
+          },
+          "runs": [
+            {
+              "index": 1,
+              "text": "경로",
+              "fontSize": 32,
+              "typeface": "Malgun Gothic",
+              "color": "#087F83",
+              "bold": true
+            }
+          ],
+          "marginLeft": 0
+        }
+      ],
+      "lineWidth": 0
+    },
+    {
+      "order": 6,
+      "kind": "shape",
+      "scope": "slide",
+      "aid": "sh/lwb21wnu",
+      "id": "6",
+      "name": "item-0-body",
+      "bbox": [
+        1080,
+        359,
+        440,
+        105
+      ],
+      "geometry": "rect",
+      "text": "이동 가능한 방향과 접근 경로",
+      "textPreview": "이동 가능한 방향과 접근 경로",
+      "resolvedFontSize": 26,
+      "resolvedTextStyle": {
+        "anchor": 1,
+        "fontSize": 26,
+        "typeface": "Malgun Gothic",
+        "color": "#344657",
+        "alignment": "left",
+        "verticalAlignment": "top",
+        "wrap": "square",
+        "autoFit": "none",
+        "insets": {
+          "top": 0,
+          "right": 0,
+          "bottom": 0,
+          "left": 0
+        }
+      },
+      "textLayout": {
+        "lineCount": 1,
+        "lines": [
+          {
+            "index": 1,
+            "text": "이동 가능한 방향과 접근 경로"
+          }
+        ]
+      },
+      "paragraphs": [
+        {
+          "index": 1,
+          "text": "이동 가능한 방향과 접근 경로",
+          "resolvedTextStyle": {
+            "fontSize": 26,
+            "typeface": "Malgun Gothic",
+            "color": "#344657"
+          },
+          "runs": [
+            {
+              "index": 1,
+              "text": "이동 가능한 방향과 접근 경로",
+              "fontSize": 26,
+              "typeface": "Malgun Gothic",
+              "color": "#344657"
+            }
+          ],
+          "marginLeft": 0
+        }
+      ],
+      "lineWidth": 0
+    },
+    {
+      "order": 7,
+      "kind": "shape",
+      "scope": "slide",
+      "aid": "sh/0v2lsrmp",
+      "id": "7",
+      "name": "item-1-label",
+      "bbox": [
+        1080,
+        463,
+        440,
+        50
+      ],
+      "geometry": "rect",
+      "text": "영역",
+      "textPreview": "영역",
+      "resolvedFontSize": 32,
+      "resolvedTextStyle": {
+        "anchor": 1,
+        "fontSize": 32,
+        "typeface": "Malgun Gothic",
+        "color": "#087F83",
+        "bold": true,
+        "alignment": "left",
+        "verticalAlignment": "top",
+        "wrap": "square",
+        "autoFit": "none",
+        "insets": {
+          "top": 0,
+          "right": 0,
+          "bottom": 0,
+          "left": 0
+        }
+      },
+      "textLayout": {
+        "lineCount": 1,
+        "lines": [
+          {
+            "index": 1,
+            "text": "영역"
+          }
+        ]
+      },
+      "paragraphs": [
+        {
+          "index": 1,
+          "text": "영역",
+          "resolvedTextStyle": {
+            "fontSize": 32,
+            "typeface": "Malgun Gothic",
+            "color": "#087F83",
+            "bold": true
+          },
+          "runs": [
+            {
+              "index": 1,
+              "text": "영역",
+              "fontSize": 32,
+              "typeface": "Malgun Gothic",
+              "color": "#087F83",
+              "bold": true
+            }
+          ],
+          "marginLeft": 0
+        }
+      ],
+      "lineWidth": 0
+    },
+    {
+      "order": 8,
+      "kind": "shape",
+      "scope": "slide",
+      "aid": "sh/jqd4bql8",
+      "id": "8",
+      "name": "item-1-body",
+      "bbox": [
+        1080,
+        522,
+        440,
+        105
+      ],
+      "geometry": "rect",
+      "text": "장애물과 전투 공간의 관계",
+      "textPreview": "장애물과 전투 공간의 관계",
+      "resolvedFontSize": 26,
+      "resolvedTextStyle": {
+        "anchor": 1,
+        "fontSize": 26,
+        "typeface": "Malgun Gothic",
+        "color": "#344657",
+        "alignment": "left",
+        "verticalAlignment": "top",
+        "wrap": "square",
+        "autoFit": "none",
+        "insets": {
+          "top": 0,
+          "right": 0,
+          "bottom": 0,
+          "left": 0
+        }
+      },
+      "textLayout": {
+        "lineCount": 1,
+        "lines": [
+          {
+            "index": 1,
+            "text": "장애물과 전투 공간의 관계"
+          }
+        ]
+      },
+      "paragraphs": [
+        {
+          "index": 1,
+          "text": "장애물과 전투 공간의 관계",
+          "resolvedTextStyle": {
+            "fontSize": 26,
+            "typeface": "Malgun Gothic",
+            "color": "#344657"
+          },
+          "runs": [
+            {
+              "index": 1,
+              "text": "장애물과 전투 공간의 관계",
+              "fontSize": 26,
+              "typeface": "Malgun Gothic",
+              "color": "#344657"
+            }
+          ],
+          "marginLeft": 0
+        }
+      ],
+      "lineWidth": 0
+    },
+    {
+      "order": 9,
+      "kind": "shape",
+      "scope": "slide",
+      "aid": "sh/ip432l4n",
+      "id": "9",
+      "name": "item-2-label",
+      "bbox": [
+        1080,
+        626,
+        440,
+        50
+      ],
+      "geometry": "rect",
+      "text": "연결",
+      "textPreview": "연결",
+      "resolvedFontSize": 32,
+      "resolvedTextStyle": {
+        "anchor": 1,
+        "fontSize": 32,
+        "typeface": "Malgun Gothic",
+        "color": "#087F83",
+        "bold": true,
+        "alignment": "left",
+        "verticalAlignment": "top",
+        "wrap": "square",
+        "autoFit": "none",
+        "insets": {
+          "top": 0,
+          "right": 0,
+          "bottom": 0,
+          "left": 0
+        }
+      },
+      "textLayout": {
+        "lineCount": 1,
+        "lines": [
+          {
+            "index": 1,
+            "text": "연결"
+          }
+        ]
+      },
+      "paragraphs": [
+        {
+          "index": 1,
+          "text": "연결",
+          "resolvedTextStyle": {
+            "fontSize": 32,
+            "typeface": "Malgun Gothic",
+            "color": "#087F83",
+            "bold": true
+          },
+          "runs": [
+            {
+              "index": 1,
+              "text": "연결",
+              "fontSize": 32,
+              "typeface": "Malgun Gothic",
+              "color": "#087F83",
+              "bold": true
+            }
+          ],
+          "marginLeft": 0
+        }
+      ],
+      "lineWidth": 0
+    },
+    {
+      "order": 10,
+      "kind": "shape",
+      "scope": "slide",
+      "aid": "sh/47epwjyh",
+      "id": "10",
+      "name": "item-2-body",
+      "bbox": [
+        1080,
+        685,
+        440,
+        105
+      ],
+      "geometry": "rect",
+      "text": "스폰·퀘스트·포털과 후속 동선",
+      "textPreview": "스폰·퀘스트·포털과 후속 동선",
+      "resolvedFontSize": 26,
+      "resolvedTextStyle": {
+        "anchor": 1,
+        "fontSize": 26,
+        "typeface": "Malgun Gothic",
+        "color": "#344657",
+        "alignment": "left",
+        "verticalAlignment": "top",
+        "wrap": "square",
+        "autoFit": "none",
+        "insets": {
+          "top": 0,
+          "right": 0,
+          "bottom": 0,
+          "left": 0
+        }
+      },
+      "textLayout": {
+        "lineCount": 1,
+        "lines": [
+          {
+            "index": 1,
+            "text": "스폰·퀘스트·포털과 후속 동선"
+          }
+        ]
+      },
+      "paragraphs": [
+        {
+          "index": 1,
+          "text": "스폰·퀘스트·포털과 후속 동선",
+          "resolvedTextStyle": {
+            "fontSize": 26,
+            "typeface": "Malgun Gothic",
+            "color": "#344657"
+          },
+          "runs": [
+            {
+              "index": 1,
+              "text": "스폰·퀘스트·포털과 후속 동선",
+              "fontSize": 26,
+              "typeface": "Malgun Gothic",
+              "color": "#344657"
+            }
+          ],
+          "marginLeft": 0
+        }
+      ],
+      "lineWidth": 0
+    },
+    {
+      "order": 11,
+      "kind": "shape",
+      "scope": "slide",
+      "aid": "sh/58n65of2",
+      "id": "11",
+      "name": "separator",
+      "bbox": [
+        80,
+        839,
+        1440,
+        2
+      ],
+      "geometry": "rect",
+      "fillColor": "#CDD9E3",
+      "lineWidth": 0
+    },
+    {
+      "order": 12,
+      "kind": "shape",
+      "scope": "slide",
+      "aid": "sh/i5c7utgb",
+      "id": "12",
+      "name": "footer",
+      "bbox": [
+        80,
+        856,
+        1150,
+        28
+      ],
+      "geometry": "rect",
+      "text": "안성찬  /  채용요약형",
+      "textPreview": "안성찬  /  채용요약형",
+      "resolvedFontSize": 18,
+      "resolvedTextStyle": {
+        "anchor": 1,
+        "fontSize": 18,
+        "typeface": "Malgun Gothic",
+        "color": "#596B7C",
+        "alignment": "left",
+        "verticalAlignment": "top",
+        "wrap": "square",
+        "autoFit": "none",
+        "insets": {
+          "top": 0,
+          "right": 0,
+          "bottom": 0,
+          "left": 0
+        }
+      },
+      "textLayout": {
+        "lineCount": 1,
+        "lines": [
+          {
+            "index": 1,
+            "text": "안성찬  /  채용요약형"
+          }
+        ]
+      },
+      "paragraphs": [
+        {
+          "index": 1,
+          "text": "안성찬  /  채용요약형",
+          "resolvedTextStyle": {
+            "fontSize": 18,
+            "typeface": "Malgun Gothic",
+            "color": "#596B7C"
+          },
+          "runs": [
+            {
+              "index": 1,
+              "text": "안성찬  /  채용요약형",
+              "fontSize": 18,
+              "typeface": "Malgun Gothic",
+              "color": "#596B7C"
+            }
+          ],
+          "marginLeft": 0
+        }
+      ],
+      "lineWidth": 0
+    },
+    {
+      "order": 13,
+      "kind": "shape",
+      "scope": "slide",
+      "aid": "sh/j6lo3yxw",
+      "id": "13",
+      "name": "page",
+      "bbox": [
+        1400,
+        854,
+        120,
+        30
+      ],
+      "geometry": "rect",
+      "text": "05 / 08",
+      "textPreview": "05 / 08",
+      "resolvedFontSize": 20,
+      "resolvedTextStyle": {
+        "anchor": 1,
+        "fontSize": 20,
+        "typeface": "Malgun Gothic",
+        "color": "#596B7C",
+        "alignment": "left",
+        "verticalAlignment": "top",
+        "wrap": "square",
+        "autoFit": "none",
+        "insets": {
+          "top": 0,
+          "right": 0,
+          "bottom": 0,
+          "left": 0
+        }
+      },
+      "textLayout": {
+        "lineCount": 1,
+        "lines": [
+          {
+            "index": 1,
+            "text": "05 / 08"
+          }
+        ]
+      },
+      "paragraphs": [
+        {
+          "index": 1,
+          "text": "05 / 08",
+          "resolvedTextStyle": {
+            "fontSize": 20,
+            "typeface": "Malgun Gothic",
+            "color": "#596B7C"
+          },
+          "runs": [
+            {
+              "index": 1,
+              "text": "05 / 08",
+              "fontSize": 20,
+              "typeface": "Malgun Gothic",
+              "color": "#596B7C"
+            }
+          ],
+          "marginLeft": 0
+        }
+      ],
+      "lineWidth": 0
+    }
+  ],
+  "composeRuns": []
+}

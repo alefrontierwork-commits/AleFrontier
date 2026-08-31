@@ -1,0 +1,846 @@
+{
+  "schema": "openai.presentation.layout/v4",
+  "unit": "px",
+  "slide": {
+    "aid": "sl/pwhexp",
+    "id": "pwhexp",
+    "slide": 6,
+    "layoutId": "13da48bc-3614-4f4a-9552-d37ada4ad85c",
+    "layoutName": "Title Slide",
+    "layoutType": "title",
+    "masterLayoutId": "d48d4e07-575a-4bd2-b474-1ffd4c1410be",
+    "masterLayoutName": "Master",
+    "backgroundColor": "#F7F9FC",
+    "frame": {
+      "left": 0,
+      "top": 0,
+      "width": 1600,
+      "height": 900
+    }
+  },
+  "theme": {
+    "colorSchemeName": "ChatGPT",
+    "colors": {
+      "accent1": "#156082",
+      "accent2": "#E97132",
+      "accent3": "#196B24",
+      "accent4": "#0F9ED5",
+      "accent5": "#A02B93",
+      "accent6": "#4EA72E",
+      "bg1": "#FFFFFF",
+      "bg2": "#000000",
+      "tx1": "#1F1F1F",
+      "tx2": "#FFFFFF",
+      "dk1": "#000000",
+      "lt1": "#FFFFFF",
+      "dk2": "#0E2841",
+      "lt2": "#E8E8E8",
+      "hlink": "#467886",
+      "folHlink": "#96607D"
+    },
+    "typefaces": [
+      "Malgun Gothic"
+    ]
+  },
+  "inheritedLayers": [
+    {
+      "scope": "layout",
+      "id": "13da48bc-3614-4f4a-9552-d37ada4ad85c",
+      "name": "Title Slide",
+      "type": "title",
+      "parentLayoutId": "d48d4e07-575a-4bd2-b474-1ffd4c1410be",
+      "elements": []
+    },
+    {
+      "scope": "master",
+      "id": "d48d4e07-575a-4bd2-b474-1ffd4c1410be",
+      "name": "Master",
+      "type": "master",
+      "elements": []
+    }
+  ],
+  "elements": [
+    {
+      "order": 1,
+      "kind": "shape",
+      "scope": "slide",
+      "aid": "sh/gbm1w3m1",
+      "id": "1",
+      "name": "eyebrow",
+      "bbox": [
+        80,
+        44,
+        1380,
+        30
+      ],
+      "geometry": "rect",
+      "text": "CASE 02 / BUILD REVIEW",
+      "textPreview": "CASE 02 / BUILD REVIEW",
+      "resolvedFontSize": 20,
+      "resolvedTextStyle": {
+        "anchor": 1,
+        "fontSize": 20,
+        "typeface": "Malgun Gothic",
+        "color": "#087F83",
+        "bold": true,
+        "alignment": "left",
+        "verticalAlignment": "top",
+        "wrap": "square",
+        "autoFit": "none",
+        "insets": {
+          "top": 0,
+          "right": 0,
+          "bottom": 0,
+          "left": 0
+        }
+      },
+      "textLayout": {
+        "lineCount": 1,
+        "lines": [
+          {
+            "index": 1,
+            "text": "CASE 02 / BUILD REVIEW"
+          }
+        ]
+      },
+      "paragraphs": [
+        {
+          "index": 1,
+          "text": "CASE 02 / BUILD REVIEW",
+          "resolvedTextStyle": {
+            "fontSize": 20,
+            "typeface": "Malgun Gothic",
+            "color": "#087F83",
+            "bold": true
+          },
+          "runs": [
+            {
+              "index": 1,
+              "text": "CASE 02 / BUILD REVIEW",
+              "fontSize": 20,
+              "typeface": "Malgun Gothic",
+              "color": "#087F83",
+              "bold": true
+            }
+          ],
+          "marginLeft": 0
+        }
+      ],
+      "lineWidth": 0
+    },
+    {
+      "order": 2,
+      "kind": "shape",
+      "scope": "slide",
+      "aid": "sh/fadknylg",
+      "id": "2",
+      "name": "title",
+      "bbox": [
+        80,
+        94,
+        1440,
+        76
+      ],
+      "geometry": "rect",
+      "text": "환경 반영 뒤에도 기획 의도를 확인합니다",
+      "textPreview": "환경 반영 뒤에도 기획 의도를 확인합니다",
+      "resolvedFontSize": 48,
+      "resolvedTextStyle": {
+        "anchor": 1,
+        "fontSize": 48,
+        "typeface": "Malgun Gothic",
+        "color": "#173F66",
+        "bold": true,
+        "alignment": "left",
+        "verticalAlignment": "top",
+        "wrap": "square",
+        "autoFit": "none",
+        "insets": {
+          "top": 0,
+          "right": 0,
+          "bottom": 0,
+          "left": 0
+        }
+      },
+      "textLayout": {
+        "lineCount": 1,
+        "lines": [
+          {
+            "index": 1,
+            "text": "환경 반영 뒤에도 기획 의도를 확인합니다"
+          }
+        ]
+      },
+      "paragraphs": [
+        {
+          "index": 1,
+          "text": "환경 반영 뒤에도 기획 의도를 확인합니다",
+          "resolvedTextStyle": {
+            "fontSize": 48,
+            "typeface": "Malgun Gothic",
+            "color": "#173F66",
+            "bold": true
+          },
+          "runs": [
+            {
+              "index": 1,
+              "text": "환경 반영 뒤에도 기획 의도를 확인합니다",
+              "fontSize": 48,
+              "typeface": "Malgun Gothic",
+              "color": "#173F66",
+              "bold": true
+            }
+          ],
+          "marginLeft": 0
+        }
+      ],
+      "lineWidth": 0
+    },
+    {
+      "order": 3,
+      "kind": "shape",
+      "scope": "slide",
+      "aid": "sh/e94jud4b",
+      "id": "3",
+      "name": "intro",
+      "bbox": [
+        80,
+        182,
+        1440,
+        62
+      ],
+      "geometry": "rect",
+      "text": "접근·가독성·진행 결과를 기준으로 검수했습니다.",
+      "textPreview": "접근·가독성·진행 결과를 기준으로 검수했습니다.",
+      "resolvedFontSize": 28,
+      "resolvedTextStyle": {
+        "anchor": 1,
+        "fontSize": 28,
+        "typeface": "Malgun Gothic",
+        "color": "#596B7C",
+        "alignment": "left",
+        "verticalAlignment": "top",
+        "wrap": "square",
+        "autoFit": "none",
+        "insets": {
+          "top": 0,
+          "right": 0,
+          "bottom": 0,
+          "left": 0
+        }
+      },
+      "textLayout": {
+        "lineCount": 1,
+        "lines": [
+          {
+            "index": 1,
+            "text": "접근·가독성·진행 결과를 기준으로 검수했습니다."
+          }
+        ]
+      },
+      "paragraphs": [
+        {
+          "index": 1,
+          "text": "접근·가독성·진행 결과를 기준으로 검수했습니다.",
+          "resolvedTextStyle": {
+            "fontSize": 28,
+            "typeface": "Malgun Gothic",
+            "color": "#596B7C"
+          },
+          "runs": [
+            {
+              "index": 1,
+              "text": "접근·가독성·진행 결과를 기준으로 검수했습니다.",
+              "fontSize": 28,
+              "typeface": "Malgun Gothic",
+              "color": "#596B7C"
+            }
+          ],
+          "marginLeft": 0
+        }
+      ],
+      "lineWidth": 0
+    },
+    {
+      "order": 4,
+      "kind": "shape",
+      "scope": "slide",
+      "aid": "sh/pgf2ts3y",
+      "id": "4",
+      "name": "item-0-label",
+      "bbox": [
+        80,
+        300,
+        245,
+        62
+      ],
+      "geometry": "rect",
+      "text": "접근",
+      "textPreview": "접근",
+      "resolvedFontSize": 32,
+      "resolvedTextStyle": {
+        "anchor": 1,
+        "fontSize": 32,
+        "typeface": "Malgun Gothic",
+        "color": "#087F83",
+        "bold": true,
+        "alignment": "left",
+        "verticalAlignment": "top",
+        "wrap": "square",
+        "autoFit": "none",
+        "insets": {
+          "top": 0,
+          "right": 0,
+          "bottom": 0,
+          "left": 0
+        }
+      },
+      "textLayout": {
+        "lineCount": 1,
+        "lines": [
+          {
+            "index": 1,
+            "text": "접근"
+          }
+        ]
+      },
+      "paragraphs": [
+        {
+          "index": 1,
+          "text": "접근",
+          "resolvedTextStyle": {
+            "fontSize": 32,
+            "typeface": "Malgun Gothic",
+            "color": "#087F83",
+            "bold": true
+          },
+          "runs": [
+            {
+              "index": 1,
+              "text": "접근",
+              "fontSize": 32,
+              "typeface": "Malgun Gothic",
+              "color": "#087F83",
+              "bold": true
+            }
+          ],
+          "marginLeft": 0
+        }
+      ],
+      "lineWidth": 0
+    },
+    {
+      "order": 5,
+      "kind": "shape",
+      "scope": "slide",
+      "aid": "sh/of6l0nmd",
+      "id": "5",
+      "name": "item-0-body",
+      "bbox": [
+        370,
+        300,
+        1150,
+        92
+      ],
+      "geometry": "rect",
+      "text": "시작 지점에서 기능으로 향하는 흐름",
+      "textPreview": "시작 지점에서 기능으로 향하는 흐름",
+      "resolvedFontSize": 30,
+      "resolvedTextStyle": {
+        "anchor": 1,
+        "fontSize": 30,
+        "typeface": "Malgun Gothic",
+        "color": "#344657",
+        "alignment": "left",
+        "verticalAlignment": "top",
+        "wrap": "square",
+        "autoFit": "none",
+        "insets": {
+          "top": 0,
+          "right": 0,
+          "bottom": 0,
+          "left": 0
+        }
+      },
+      "textLayout": {
+        "lineCount": 1,
+        "lines": [
+          {
+            "index": 1,
+            "text": "시작 지점에서 기능으로 향하는 흐름"
+          }
+        ]
+      },
+      "paragraphs": [
+        {
+          "index": 1,
+          "text": "시작 지점에서 기능으로 향하는 흐름",
+          "resolvedTextStyle": {
+            "fontSize": 30,
+            "typeface": "Malgun Gothic",
+            "color": "#344657"
+          },
+          "runs": [
+            {
+              "index": 1,
+              "text": "시작 지점에서 기능으로 향하는 흐름",
+              "fontSize": 30,
+              "typeface": "Malgun Gothic",
+              "color": "#344657"
+            }
+          ],
+          "marginLeft": 0
+        }
+      ],
+      "lineWidth": 0
+    },
+    {
+      "order": 6,
+      "kind": "shape",
+      "scope": "slide",
+      "aid": "sh/3exkrils",
+      "id": "6",
+      "name": "separator",
+      "bbox": [
+        80,
+        409,
+        1440,
+        2
+      ],
+      "geometry": "rect",
+      "fillColor": "#CDD9E3",
+      "lineWidth": 0
+    },
+    {
+      "order": 7,
+      "kind": "shape",
+      "scope": "slide",
+      "aid": "sh/2dojyd47",
+      "id": "7",
+      "name": "item-1-label",
+      "bbox": [
+        80,
+        435,
+        245,
+        62
+      ],
+      "geometry": "rect",
+      "text": "가독성",
+      "textPreview": "가독성",
+      "resolvedFontSize": 32,
+      "resolvedTextStyle": {
+        "anchor": 1,
+        "fontSize": 32,
+        "typeface": "Malgun Gothic",
+        "color": "#087F83",
+        "bold": true,
+        "alignment": "left",
+        "verticalAlignment": "top",
+        "wrap": "square",
+        "autoFit": "none",
+        "insets": {
+          "top": 0,
+          "right": 0,
+          "bottom": 0,
+          "left": 0
+        }
+      },
+      "textLayout": {
+        "lineCount": 1,
+        "lines": [
+          {
+            "index": 1,
+            "text": "가독성"
+          }
+        ]
+      },
+      "paragraphs": [
+        {
+          "index": 1,
+          "text": "가독성",
+          "resolvedTextStyle": {
+            "fontSize": 32,
+            "typeface": "Malgun Gothic",
+            "color": "#087F83",
+            "bold": true
+          },
+          "runs": [
+            {
+              "index": 1,
+              "text": "가독성",
+              "fontSize": 32,
+              "typeface": "Malgun Gothic",
+              "color": "#087F83",
+              "bold": true
+            }
+          ],
+          "marginLeft": 0
+        }
+      ],
+      "lineWidth": 0
+    },
+    {
+      "order": 8,
+      "kind": "shape",
+      "scope": "slide",
+      "aid": "sh/d4z2xs3u",
+      "id": "8",
+      "name": "item-1-body",
+      "bbox": [
+        370,
+        435,
+        1150,
+        92
+      ],
+      "geometry": "rect",
+      "text": "이동 경로와 공간 목적의 명확성",
+      "textPreview": "이동 경로와 공간 목적의 명확성",
+      "resolvedFontSize": 30,
+      "resolvedTextStyle": {
+        "anchor": 1,
+        "fontSize": 30,
+        "typeface": "Malgun Gothic",
+        "color": "#344657",
+        "alignment": "left",
+        "verticalAlignment": "top",
+        "wrap": "square",
+        "autoFit": "none",
+        "insets": {
+          "top": 0,
+          "right": 0,
+          "bottom": 0,
+          "left": 0
+        }
+      },
+      "textLayout": {
+        "lineCount": 1,
+        "lines": [
+          {
+            "index": 1,
+            "text": "이동 경로와 공간 목적의 명확성"
+          }
+        ]
+      },
+      "paragraphs": [
+        {
+          "index": 1,
+          "text": "이동 경로와 공간 목적의 명확성",
+          "resolvedTextStyle": {
+            "fontSize": 30,
+            "typeface": "Malgun Gothic",
+            "color": "#344657"
+          },
+          "runs": [
+            {
+              "index": 1,
+              "text": "이동 경로와 공간 목적의 명확성",
+              "fontSize": 30,
+              "typeface": "Malgun Gothic",
+              "color": "#344657"
+            }
+          ],
+          "marginLeft": 0
+        }
+      ],
+      "lineWidth": 0
+    },
+    {
+      "order": 9,
+      "kind": "shape",
+      "scope": "slide",
+      "aid": "sh/cj6l4nm9",
+      "id": "9",
+      "name": "separator",
+      "bbox": [
+        80,
+        544,
+        1440,
+        2
+      ],
+      "geometry": "rect",
+      "fillColor": "#CDD9E3",
+      "lineWidth": 0
+    },
+    {
+      "order": 10,
+      "kind": "shape",
+      "scope": "slide",
+      "aid": "sh/yhwju9sj",
+      "id": "10",
+      "name": "item-2-label",
+      "bbox": [
+        80,
+        570,
+        245,
+        62
+      ],
+      "geometry": "rect",
+      "text": "재확인",
+      "textPreview": "재확인",
+      "resolvedFontSize": 32,
+      "resolvedTextStyle": {
+        "anchor": 1,
+        "fontSize": 32,
+        "typeface": "Malgun Gothic",
+        "color": "#087F83",
+        "bold": true,
+        "alignment": "left",
+        "verticalAlignment": "top",
+        "wrap": "square",
+        "autoFit": "none",
+        "insets": {
+          "top": 0,
+          "right": 0,
+          "bottom": 0,
+          "left": 0
+        }
+      },
+      "textLayout": {
+        "lineCount": 1,
+        "lines": [
+          {
+            "index": 1,
+            "text": "재확인"
+          }
+        ]
+      },
+      "paragraphs": [
+        {
+          "index": 1,
+          "text": "재확인",
+          "resolvedTextStyle": {
+            "fontSize": 32,
+            "typeface": "Malgun Gothic",
+            "color": "#087F83",
+            "bold": true
+          },
+          "runs": [
+            {
+              "index": 1,
+              "text": "재확인",
+              "fontSize": 32,
+              "typeface": "Malgun Gothic",
+              "color": "#087F83",
+              "bold": true
+            }
+          ],
+          "marginLeft": 0
+        }
+      ],
+      "lineWidth": 0
+    },
+    {
+      "order": 11,
+      "kind": "shape",
+      "scope": "slide",
+      "aid": "sh/zi50ne94",
+      "id": "11",
+      "name": "item-2-body",
+      "bbox": [
+        370,
+        570,
+        1150,
+        92
+      ],
+      "geometry": "rect",
+      "text": "환경 반영 뒤 빌드에서 진행 결과 확인",
+      "textPreview": "환경 반영 뒤 빌드에서 진행 결과 확인",
+      "resolvedFontSize": 30,
+      "resolvedTextStyle": {
+        "anchor": 1,
+        "fontSize": 30,
+        "typeface": "Malgun Gothic",
+        "color": "#344657",
+        "alignment": "left",
+        "verticalAlignment": "top",
+        "wrap": "square",
+        "autoFit": "none",
+        "insets": {
+          "top": 0,
+          "right": 0,
+          "bottom": 0,
+          "left": 0
+        }
+      },
+      "textLayout": {
+        "lineCount": 1,
+        "lines": [
+          {
+            "index": 1,
+            "text": "환경 반영 뒤 빌드에서 진행 결과 확인"
+          }
+        ]
+      },
+      "paragraphs": [
+        {
+          "index": 1,
+          "text": "환경 반영 뒤 빌드에서 진행 결과 확인",
+          "resolvedTextStyle": {
+            "fontSize": 30,
+            "typeface": "Malgun Gothic",
+            "color": "#344657"
+          },
+          "runs": [
+            {
+              "index": 1,
+              "text": "환경 반영 뒤 빌드에서 진행 결과 확인",
+              "fontSize": 30,
+              "typeface": "Malgun Gothic",
+              "color": "#344657"
+            }
+          ],
+          "marginLeft": 0
+        }
+      ],
+      "lineWidth": 0
+    },
+    {
+      "order": 12,
+      "kind": "shape",
+      "scope": "slide",
+      "aid": "sh/kje1wzap",
+      "id": "12",
+      "name": "separator",
+      "bbox": [
+        80,
+        839,
+        1440,
+        2
+      ],
+      "geometry": "rect",
+      "fillColor": "#CDD9E3",
+      "lineWidth": 0
+    },
+    {
+      "order": 13,
+      "kind": "shape",
+      "scope": "slide",
+      "aid": "sh/lknip4ra",
+      "id": "13",
+      "name": "footer",
+      "bbox": [
+        80,
+        856,
+        1150,
+        28
+      ],
+      "geometry": "rect",
+      "text": "안성찬  /  비주얼사례형",
+      "textPreview": "안성찬  /  비주얼사례형",
+      "resolvedFontSize": 18,
+      "resolvedTextStyle": {
+        "anchor": 1,
+        "fontSize": 18,
+        "typeface": "Malgun Gothic",
+        "color": "#596B7C",
+        "alignment": "left",
+        "verticalAlignment": "top",
+        "wrap": "square",
+        "autoFit": "none",
+        "insets": {
+          "top": 0,
+          "right": 0,
+          "bottom": 0,
+          "left": 0
+        }
+      },
+      "textLayout": {
+        "lineCount": 1,
+        "lines": [
+          {
+            "index": 1,
+            "text": "안성찬  /  비주얼사례형"
+          }
+        ]
+      },
+      "paragraphs": [
+        {
+          "index": 1,
+          "text": "안성찬  /  비주얼사례형",
+          "resolvedTextStyle": {
+            "fontSize": 18,
+            "typeface": "Malgun Gothic",
+            "color": "#596B7C"
+          },
+          "runs": [
+            {
+              "index": 1,
+              "text": "안성찬  /  비주얼사례형",
+              "fontSize": 18,
+              "typeface": "Malgun Gothic",
+              "color": "#596B7C"
+            }
+          ],
+          "marginLeft": 0
+        }
+      ],
+      "lineWidth": 0
+    },
+    {
+      "order": 14,
+      "kind": "shape",
+      "scope": "slide",
+      "aid": "sh/mlwjy9sv",
+      "id": "14",
+      "name": "page",
+      "bbox": [
+        1400,
+        854,
+        120,
+        30
+      ],
+      "geometry": "rect",
+      "text": "06 / 10",
+      "textPreview": "06 / 10",
+      "resolvedFontSize": 20,
+      "resolvedTextStyle": {
+        "anchor": 1,
+        "fontSize": 20,
+        "typeface": "Malgun Gothic",
+        "color": "#596B7C",
+        "alignment": "left",
+        "verticalAlignment": "top",
+        "wrap": "square",
+        "autoFit": "none",
+        "insets": {
+          "top": 0,
+          "right": 0,
+          "bottom": 0,
+          "left": 0
+        }
+      },
+      "textLayout": {
+        "lineCount": 1,
+        "lines": [
+          {
+            "index": 1,
+            "text": "06 / 10"
+          }
+        ]
+      },
+      "paragraphs": [
+        {
+          "index": 1,
+          "text": "06 / 10",
+          "resolvedTextStyle": {
+            "fontSize": 20,
+            "typeface": "Malgun Gothic",
+            "color": "#596B7C"
+          },
+          "runs": [
+            {
+              "index": 1,
+              "text": "06 / 10",
+              "fontSize": 20,
+              "typeface": "Malgun Gothic",
+              "color": "#596B7C"
+            }
+          ],
+          "marginLeft": 0
+        }
+      ],
+      "lineWidth": 0
+    }
+  ],
+  "composeRuns": []
+}

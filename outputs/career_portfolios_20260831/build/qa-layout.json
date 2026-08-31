@@ -1,0 +1,3564 @@
+[
+  {
+    "deck": "01",
+    "page": 1,
+    "kind": "cover",
+    "issues": [],
+    "objects": [
+      {
+        "name": "eyebrow",
+        "type": "text",
+        "x": 80,
+        "y": 54,
+        "w": 1440,
+        "h": 32,
+        "content": "LEVEL & CONTENT PLANNING",
+        "size": 20
+      },
+      {
+        "name": "title",
+        "type": "text",
+        "x": 80,
+        "y": 145,
+        "w": 1440,
+        "h": 175,
+        "content": "공간과 콘텐츠를 연결하고,\n플레이로 검증하는 기획자",
+        "size": 72
+      },
+      {
+        "name": "name",
+        "type": "text",
+        "x": 80,
+        "y": 423,
+        "w": 520,
+        "h": 75,
+        "content": "안성찬",
+        "size": 56
+      },
+      {
+        "name": "role",
+        "type": "text",
+        "x": 80,
+        "y": 535,
+        "w": 560,
+        "h": 134,
+        "content": "MMORPG 레벨·콘텐츠 기획\n필드·던전·퀘스트에서 구현 검수까지",
+        "size": 28
+      },
+      {
+        "name": "evidence-terrain",
+        "type": "image",
+        "x": 724.922954303932,
+        "y": 370,
+        "w": 755.154091392136,
+        "h": 425
+      },
+      {
+        "name": "footer",
+        "type": "text",
+        "x": 80,
+        "y": 856,
+        "w": 1150,
+        "h": 28,
+        "content": "안성찬  /  채용요약형",
+        "size": 18
+      },
+      {
+        "name": "page",
+        "type": "text",
+        "x": 1400,
+        "y": 854,
+        "w": 120,
+        "h": 30,
+        "content": "01 / 08",
+        "size": 20
+      }
+    ]
+  },
+  {
+    "deck": "01",
+    "page": 2,
+    "kind": "profile",
+    "issues": [],
+    "objects": [
+      {
+        "name": "eyebrow",
+        "type": "text",
+        "x": 80,
+        "y": 44,
+        "w": 1380,
+        "h": 30,
+        "content": "CAREER OVERVIEW",
+        "size": 20
+      },
+      {
+        "name": "title",
+        "type": "text",
+        "x": 80,
+        "y": 94,
+        "w": 1440,
+        "h": 76,
+        "content": "콘텐츠가 실제 플레이로 이어지도록",
+        "size": 48
+      },
+      {
+        "name": "intro",
+        "type": "text",
+        "x": 80,
+        "y": 182,
+        "w": 1440,
+        "h": 62,
+        "content": "공간·데이터·구현의 연결을 관리했습니다.",
+        "size": 28
+      },
+      {
+        "name": "item-0-number",
+        "type": "text",
+        "x": 80,
+        "y": 303,
+        "w": 442.6666666666667,
+        "h": 52,
+        "content": "01",
+        "size": 38
+      },
+      {
+        "name": "item-0-label",
+        "type": "text",
+        "x": 80,
+        "y": 367,
+        "w": 442.6666666666667,
+        "h": 52,
+        "content": "공간",
+        "size": 34
+      },
+      {
+        "name": "item-0-body",
+        "type": "text",
+        "x": 80,
+        "y": 433,
+        "w": 442.6666666666667,
+        "h": 185,
+        "content": "지형·오브젝트·NPC의 배치와\n이동 동선 기획",
+        "size": 28
+      },
+      {
+        "name": "item-1-number",
+        "type": "text",
+        "x": 578.6666666666667,
+        "y": 303,
+        "w": 442.6666666666667,
+        "h": 52,
+        "content": "02",
+        "size": 38
+      },
+      {
+        "name": "item-1-label",
+        "type": "text",
+        "x": 578.6666666666667,
+        "y": 367,
+        "w": 442.6666666666667,
+        "h": 52,
+        "content": "데이터",
+        "size": 34
+      },
+      {
+        "name": "item-1-body",
+        "type": "text",
+        "x": 578.6666666666667,
+        "y": 433,
+        "w": 442.6666666666667,
+        "h": 185,
+        "content": "퀘스트·스폰·포털·대사키의\n연결 확인",
+        "size": 28
+      },
+      {
+        "name": "item-2-number",
+        "type": "text",
+        "x": 1077.3333333333335,
+        "y": 303,
+        "w": 442.6666666666667,
+        "h": 52,
+        "content": "03",
+        "size": 38
+      },
+      {
+        "name": "item-2-label",
+        "type": "text",
+        "x": 1077.3333333333335,
+        "y": 367,
+        "w": 442.6666666666667,
+        "h": 52,
+        "content": "검증",
+        "size": 34
+      },
+      {
+        "name": "item-2-body",
+        "type": "text",
+        "x": 1077.3333333333335,
+        "y": 433,
+        "w": 442.6666666666667,
+        "h": 185,
+        "content": "Unity 빌드에서\n진입·진행·완료 점검",
+        "size": 28
+      },
+      {
+        "name": "career",
+        "type": "text",
+        "x": 80,
+        "y": 682,
+        "w": 1440,
+        "h": 52,
+        "content": "KATKIT  |  2021.03–2026.03  |  레벨·콘텐츠 기획",
+        "size": 34
+      },
+      {
+        "name": "tools",
+        "type": "text",
+        "x": 80,
+        "y": 753,
+        "w": 1440,
+        "h": 46,
+        "content": "Unity Editor · Excel · FBX 블록아웃 · 퀘스트 노드 툴",
+        "size": 26
+      },
+      {
+        "name": "footer",
+        "type": "text",
+        "x": 80,
+        "y": 856,
+        "w": 1150,
+        "h": 28,
+        "content": "안성찬  /  채용요약형",
+        "size": 18
+      },
+      {
+        "name": "page",
+        "type": "text",
+        "x": 1400,
+        "y": 854,
+        "w": 120,
+        "h": 30,
+        "content": "02 / 08",
+        "size": 20
+      }
+    ]
+  },
+  {
+    "deck": "01",
+    "page": 3,
+    "kind": "imageSide",
+    "issues": [],
+    "objects": [
+      {
+        "name": "eyebrow",
+        "type": "text",
+        "x": 80,
+        "y": 44,
+        "w": 1380,
+        "h": 30,
+        "content": "01 / SPACE",
+        "size": 20
+      },
+      {
+        "name": "title",
+        "type": "text",
+        "x": 80,
+        "y": 94,
+        "w": 1440,
+        "h": 76,
+        "content": "공간을 플레이의 조건으로 다룹니다",
+        "size": 48
+      },
+      {
+        "name": "intro",
+        "type": "text",
+        "x": 80,
+        "y": 182,
+        "w": 1440,
+        "h": 62,
+        "content": "이동과 상호작용이 이어지는 구조를 봅니다.",
+        "size": 28
+      },
+      {
+        "name": "evidence-block",
+        "type": "image",
+        "x": 86.6411682892907,
+        "y": 284,
+        "w": 936.7176634214186,
+        "h": 500
+      },
+      {
+        "name": "item-0-label",
+        "type": "text",
+        "x": 1080,
+        "y": 300,
+        "w": 440,
+        "h": 50,
+        "content": "작업 대상",
+        "size": 32
+      },
+      {
+        "name": "item-0-body",
+        "type": "text",
+        "x": 1080,
+        "y": 359,
+        "w": 440,
+        "h": 105,
+        "content": "지형·오브젝트·NPC의 구성과 이동 동선",
+        "size": 26
+      },
+      {
+        "name": "item-1-label",
+        "type": "text",
+        "x": 1080,
+        "y": 463,
+        "w": 440,
+        "h": 50,
+        "content": "판단 기준",
+        "size": 32
+      },
+      {
+        "name": "item-1-body",
+        "type": "text",
+        "x": 1080,
+        "y": 522,
+        "w": 440,
+        "h": 105,
+        "content": "이동 경로와 상호작용 대상의 접근성",
+        "size": 26
+      },
+      {
+        "name": "item-2-label",
+        "type": "text",
+        "x": 1080,
+        "y": 626,
+        "w": 440,
+        "h": 50,
+        "content": "확인 방식",
+        "size": 32
+      },
+      {
+        "name": "item-2-body",
+        "type": "text",
+        "x": 1080,
+        "y": 685,
+        "w": 440,
+        "h": 105,
+        "content": "블록아웃 구조 검토 후\n구현된 이동 흐름 확인",
+        "size": 26
+      },
+      {
+        "name": "footer",
+        "type": "text",
+        "x": 80,
+        "y": 856,
+        "w": 1150,
+        "h": 28,
+        "content": "안성찬  /  채용요약형",
+        "size": 18
+      },
+      {
+        "name": "page",
+        "type": "text",
+        "x": 1400,
+        "y": 854,
+        "w": 120,
+        "h": 30,
+        "content": "03 / 08",
+        "size": 20
+      }
+    ]
+  },
+  {
+    "deck": "01",
+    "page": 4,
+    "kind": "flow",
+    "issues": [],
+    "objects": [
+      {
+        "name": "eyebrow",
+        "type": "text",
+        "x": 80,
+        "y": 44,
+        "w": 1380,
+        "h": 30,
+        "content": "02 / CONTENT",
+        "size": 20
+      },
+      {
+        "name": "title",
+        "type": "text",
+        "x": 80,
+        "y": 94,
+        "w": 1440,
+        "h": 76,
+        "content": "퀘스트를 하나의 진행 경험으로 연결합니다",
+        "size": 48
+      },
+      {
+        "name": "intro",
+        "type": "text",
+        "x": 80,
+        "y": 182,
+        "w": 1440,
+        "h": 62,
+        "content": "시작 조건부터 후속 동선까지 함께 확인했습니다.",
+        "size": 28
+      },
+      {
+        "name": "item-0-number",
+        "type": "text",
+        "x": 80,
+        "y": 310,
+        "w": 442.6666666666667,
+        "h": 52,
+        "content": "01",
+        "size": 38
+      },
+      {
+        "name": "item-0-label",
+        "type": "text",
+        "x": 80,
+        "y": 374,
+        "w": 442.6666666666667,
+        "h": 52,
+        "content": "조건",
+        "size": 34
+      },
+      {
+        "name": "item-0-body",
+        "type": "text",
+        "x": 80,
+        "y": 440,
+        "w": 442.6666666666667,
+        "h": 150,
+        "content": "시작 조건과\n전제 상태",
+        "size": 28
+      },
+      {
+        "name": "item-1-number",
+        "type": "text",
+        "x": 578.6666666666667,
+        "y": 310,
+        "w": 442.6666666666667,
+        "h": 52,
+        "content": "02",
+        "size": 38
+      },
+      {
+        "name": "item-1-label",
+        "type": "text",
+        "x": 578.6666666666667,
+        "y": 374,
+        "w": 442.6666666666667,
+        "h": 52,
+        "content": "진행",
+        "size": 34
+      },
+      {
+        "name": "item-1-body",
+        "type": "text",
+        "x": 578.6666666666667,
+        "y": 440,
+        "w": 442.6666666666667,
+        "h": 150,
+        "content": "NPC·대사키·행동·전투의\n연결",
+        "size": 28
+      },
+      {
+        "name": "item-2-number",
+        "type": "text",
+        "x": 1077.3333333333335,
+        "y": 310,
+        "w": 442.6666666666667,
+        "h": 52,
+        "content": "03",
+        "size": 38
+      },
+      {
+        "name": "item-2-label",
+        "type": "text",
+        "x": 1077.3333333333335,
+        "y": 374,
+        "w": 442.6666666666667,
+        "h": 52,
+        "content": "완료",
+        "size": 34
+      },
+      {
+        "name": "item-2-body",
+        "type": "text",
+        "x": 1077.3333333333335,
+        "y": 440,
+        "w": 442.6666666666667,
+        "h": 150,
+        "content": "보상·종료 처리와\n후속 노드",
+        "size": 28
+      },
+      {
+        "name": "takeaway",
+        "type": "text",
+        "x": 80,
+        "y": 697,
+        "w": 1440,
+        "h": 74,
+        "content": "퀘스트의 상태 변화와 실제 공간의 이동이 맞물리는지 점검했습니다.",
+        "size": 28
+      },
+      {
+        "name": "diagram-note",
+        "type": "text",
+        "x": 80,
+        "y": 785,
+        "w": 1440,
+        "h": 30,
+        "content": "업무 구조 요약",
+        "size": 20
+      },
+      {
+        "name": "footer",
+        "type": "text",
+        "x": 80,
+        "y": 856,
+        "w": 1150,
+        "h": 28,
+        "content": "안성찬  /  채용요약형",
+        "size": 18
+      },
+      {
+        "name": "page",
+        "type": "text",
+        "x": 1400,
+        "y": 854,
+        "w": 120,
+        "h": 30,
+        "content": "04 / 08",
+        "size": 20
+      }
+    ]
+  },
+  {
+    "deck": "01",
+    "page": 5,
+    "kind": "imageSide",
+    "issues": [],
+    "objects": [
+      {
+        "name": "eyebrow",
+        "type": "text",
+        "x": 80,
+        "y": 44,
+        "w": 1380,
+        "h": 30,
+        "content": "03 / COMBAT SPACE",
+        "size": 20
+      },
+      {
+        "name": "title",
+        "type": "text",
+        "x": 80,
+        "y": 94,
+        "w": 1440,
+        "h": 76,
+        "content": "전투 영역과 스폰의 관계를 점검합니다",
+        "size": 48
+      },
+      {
+        "name": "intro",
+        "type": "text",
+        "x": 80,
+        "y": 182,
+        "w": 1440,
+        "h": 62,
+        "content": "경로·장애물·전투 영역과 스폰 위치를 함께 검수했습니다.",
+        "size": 28
+      },
+      {
+        "name": "evidence-combat",
+        "type": "image",
+        "x": 169.38561438561436,
+        "y": 284,
+        "w": 771.2287712287713,
+        "h": 500
+      },
+      {
+        "name": "item-0-label",
+        "type": "text",
+        "x": 1080,
+        "y": 300,
+        "w": 440,
+        "h": 50,
+        "content": "경로",
+        "size": 32
+      },
+      {
+        "name": "item-0-body",
+        "type": "text",
+        "x": 1080,
+        "y": 359,
+        "w": 440,
+        "h": 105,
+        "content": "이동 가능한 방향과 접근 경로",
+        "size": 26
+      },
+      {
+        "name": "item-1-label",
+        "type": "text",
+        "x": 1080,
+        "y": 463,
+        "w": 440,
+        "h": 50,
+        "content": "영역",
+        "size": 32
+      },
+      {
+        "name": "item-1-body",
+        "type": "text",
+        "x": 1080,
+        "y": 522,
+        "w": 440,
+        "h": 105,
+        "content": "장애물과 전투 공간의 관계",
+        "size": 26
+      },
+      {
+        "name": "item-2-label",
+        "type": "text",
+        "x": 1080,
+        "y": 626,
+        "w": 440,
+        "h": 50,
+        "content": "연결",
+        "size": 32
+      },
+      {
+        "name": "item-2-body",
+        "type": "text",
+        "x": 1080,
+        "y": 685,
+        "w": 440,
+        "h": 105,
+        "content": "스폰·퀘스트·포털과 후속 동선",
+        "size": 26
+      },
+      {
+        "name": "footer",
+        "type": "text",
+        "x": 80,
+        "y": 856,
+        "w": 1150,
+        "h": 28,
+        "content": "안성찬  /  채용요약형",
+        "size": 18
+      },
+      {
+        "name": "page",
+        "type": "text",
+        "x": 1400,
+        "y": 854,
+        "w": 120,
+        "h": 30,
+        "content": "05 / 08",
+        "size": 20
+      }
+    ]
+  },
+  {
+    "deck": "01",
+    "page": 6,
+    "kind": "imageTop",
+    "issues": [],
+    "objects": [
+      {
+        "name": "eyebrow",
+        "type": "text",
+        "x": 80,
+        "y": 44,
+        "w": 1380,
+        "h": 30,
+        "content": "04 / BUILD REVIEW",
+        "size": 20
+      },
+      {
+        "name": "title",
+        "type": "text",
+        "x": 80,
+        "y": 94,
+        "w": 1440,
+        "h": 76,
+        "content": "구현된 환경에서 다시 확인합니다",
+        "size": 48
+      },
+      {
+        "name": "intro",
+        "type": "text",
+        "x": 80,
+        "y": 182,
+        "w": 1440,
+        "h": 62,
+        "content": "문서의 완료 이후에도 플레이 흐름을 확인했습니다.",
+        "size": 28
+      },
+      {
+        "name": "evidence-env",
+        "type": "image",
+        "x": 452.7135523613963,
+        "y": 257,
+        "w": 694.5728952772074,
+        "h": 361
+      },
+      {
+        "name": "item-0-label",
+        "type": "text",
+        "x": 80,
+        "y": 654,
+        "w": 440,
+        "h": 49,
+        "content": "진입",
+        "size": 32
+      },
+      {
+        "name": "item-0-body",
+        "type": "text",
+        "x": 80,
+        "y": 718,
+        "w": 440,
+        "h": 89,
+        "content": "포털·스폰을 통한 시작 위치",
+        "size": 26
+      },
+      {
+        "name": "item-1-label",
+        "type": "text",
+        "x": 580,
+        "y": 654,
+        "w": 440,
+        "h": 49,
+        "content": "진행",
+        "size": 32
+      },
+      {
+        "name": "item-1-body",
+        "type": "text",
+        "x": 580,
+        "y": 718,
+        "w": 440,
+        "h": 89,
+        "content": "NPC 대화와 퀘스트 상태 변화",
+        "size": 26
+      },
+      {
+        "name": "item-2-label",
+        "type": "text",
+        "x": 1080,
+        "y": 654,
+        "w": 440,
+        "h": 49,
+        "content": "완료",
+        "size": 32
+      },
+      {
+        "name": "item-2-body",
+        "type": "text",
+        "x": 1080,
+        "y": 718,
+        "w": 440,
+        "h": 89,
+        "content": "보상·종료 처리와 다음 동선",
+        "size": 26
+      },
+      {
+        "name": "footer",
+        "type": "text",
+        "x": 80,
+        "y": 856,
+        "w": 1150,
+        "h": 28,
+        "content": "안성찬  /  채용요약형",
+        "size": 18
+      },
+      {
+        "name": "page",
+        "type": "text",
+        "x": 1400,
+        "y": 854,
+        "w": 120,
+        "h": 30,
+        "content": "06 / 08",
+        "size": 20
+      }
+    ]
+  },
+  {
+    "deck": "01",
+    "page": 7,
+    "kind": "rows",
+    "issues": [],
+    "objects": [
+      {
+        "name": "eyebrow",
+        "type": "text",
+        "x": 80,
+        "y": 44,
+        "w": 1380,
+        "h": 30,
+        "content": "05 / COLLABORATION",
+        "size": 20
+      },
+      {
+        "name": "title",
+        "type": "text",
+        "x": 80,
+        "y": 94,
+        "w": 1440,
+        "h": 76,
+        "content": "협업 문서를 완료 기준으로 정리합니다",
+        "size": 48
+      },
+      {
+        "name": "intro",
+        "type": "text",
+        "x": 80,
+        "y": 182,
+        "w": 1440,
+        "h": 62,
+        "content": "변경 목적과 반영 범위, 확인할 결과를 구분했습니다.",
+        "size": 28
+      },
+      {
+        "name": "item-0-label",
+        "type": "text",
+        "x": 80,
+        "y": 300,
+        "w": 245,
+        "h": 62,
+        "content": "개발",
+        "size": 32
+      },
+      {
+        "name": "item-0-body",
+        "type": "text",
+        "x": 370,
+        "y": 300,
+        "w": 1150,
+        "h": 92,
+        "content": "노드·NPC·대사키·보상·포털·스폰의 구현 기준",
+        "size": 30
+      },
+      {
+        "name": "item-1-label",
+        "type": "text",
+        "x": 80,
+        "y": 435,
+        "w": 245,
+        "h": 62,
+        "content": "아트",
+        "size": 32
+      },
+      {
+        "name": "item-1-body",
+        "type": "text",
+        "x": 370,
+        "y": 435,
+        "w": 1150,
+        "h": 92,
+        "content": "지형·건물·오브젝트·이펙트의 변경 목적과 범위",
+        "size": 30
+      },
+      {
+        "name": "item-2-label",
+        "type": "text",
+        "x": 80,
+        "y": 570,
+        "w": 245,
+        "h": 62,
+        "content": "사운드",
+        "size": 32
+      },
+      {
+        "name": "item-2-body",
+        "type": "text",
+        "x": 370,
+        "y": 570,
+        "w": 1150,
+        "h": 92,
+        "content": "공간·상호작용 상황에 필요한 요소 연동",
+        "size": 30
+      },
+      {
+        "name": "takeaway",
+        "type": "text",
+        "x": 80,
+        "y": 753,
+        "w": 1440,
+        "h": 63,
+        "content": "반영 이후에는 빌드에서 진입·진행·완료를 다시 점검했습니다.",
+        "size": 26
+      },
+      {
+        "name": "footer",
+        "type": "text",
+        "x": 80,
+        "y": 856,
+        "w": 1150,
+        "h": 28,
+        "content": "안성찬  /  채용요약형",
+        "size": 18
+      },
+      {
+        "name": "page",
+        "type": "text",
+        "x": 1400,
+        "y": 854,
+        "w": 120,
+        "h": 30,
+        "content": "07 / 08",
+        "size": 20
+      }
+    ]
+  },
+  {
+    "deck": "01",
+    "page": 8,
+    "kind": "closing",
+    "issues": [],
+    "objects": [
+      {
+        "name": "eyebrow",
+        "type": "text",
+        "x": 80,
+        "y": 54,
+        "w": 1440,
+        "h": 30,
+        "content": "CONTENT PLANNER",
+        "size": 20
+      },
+      {
+        "name": "title",
+        "type": "text",
+        "x": 80,
+        "y": 140,
+        "w": 1440,
+        "h": 172,
+        "content": "설계 의도를 구현 기준으로,\n플레이에서 다시 확인합니다.",
+        "size": 62
+      },
+      {
+        "name": "item-0-label",
+        "type": "text",
+        "x": 80,
+        "y": 377,
+        "w": 245,
+        "h": 62,
+        "content": "공간",
+        "size": 32
+      },
+      {
+        "name": "item-0-body",
+        "type": "text",
+        "x": 370,
+        "y": 377,
+        "w": 1150,
+        "h": 92,
+        "content": "공간과 콘텐츠 구조를 연결하는 기획",
+        "size": 30
+      },
+      {
+        "name": "item-1-label",
+        "type": "text",
+        "x": 80,
+        "y": 477,
+        "w": 245,
+        "h": 62,
+        "content": "데이터",
+        "size": 32
+      },
+      {
+        "name": "item-1-body",
+        "type": "text",
+        "x": 370,
+        "y": 477,
+        "w": 1150,
+        "h": 92,
+        "content": "데이터와 실제 동선의 일치 확인",
+        "size": 30
+      },
+      {
+        "name": "item-2-label",
+        "type": "text",
+        "x": 80,
+        "y": 577,
+        "w": 245,
+        "h": 62,
+        "content": "검수",
+        "size": 32
+      },
+      {
+        "name": "item-2-body",
+        "type": "text",
+        "x": 370,
+        "y": 577,
+        "w": 1150,
+        "h": 92,
+        "content": "직군별 반영 기준과 구현 결과 점검",
+        "size": 30
+      },
+      {
+        "name": "name",
+        "type": "text",
+        "x": 80,
+        "y": 721,
+        "w": 1440,
+        "h": 43,
+        "content": "안성찬  |  레벨·콘텐츠 기획",
+        "size": 28
+      },
+      {
+        "name": "contact-note",
+        "type": "text",
+        "x": 80,
+        "y": 775,
+        "w": 1440,
+        "h": 36,
+        "content": "상세 경력과 연락처는 함께 제출하는 이력서에 기재",
+        "size": 22
+      },
+      {
+        "name": "footer",
+        "type": "text",
+        "x": 80,
+        "y": 856,
+        "w": 1150,
+        "h": 28,
+        "content": "안성찬  /  채용요약형",
+        "size": 18
+      },
+      {
+        "name": "page",
+        "type": "text",
+        "x": 1400,
+        "y": 854,
+        "w": 120,
+        "h": 30,
+        "content": "08 / 08",
+        "size": 20
+      }
+    ]
+  },
+  {
+    "deck": "02",
+    "page": 1,
+    "kind": "cover",
+    "issues": [],
+    "objects": [
+      {
+        "name": "eyebrow",
+        "type": "text",
+        "x": 80,
+        "y": 54,
+        "w": 1440,
+        "h": 32,
+        "content": "GAMEPLAY CONTENT / CASE STUDY",
+        "size": 20
+      },
+      {
+        "name": "title",
+        "type": "text",
+        "x": 80,
+        "y": 145,
+        "w": 1440,
+        "h": 175,
+        "content": "기획을 구현 기준으로,\n구현을 플레이 검증으로",
+        "size": 72
+      },
+      {
+        "name": "name",
+        "type": "text",
+        "x": 80,
+        "y": 423,
+        "w": 520,
+        "h": 75,
+        "content": "안성찬",
+        "size": 56
+      },
+      {
+        "name": "role",
+        "type": "text",
+        "x": 80,
+        "y": 535,
+        "w": 560,
+        "h": 134,
+        "content": "레벨·콘텐츠 기획\n공간·퀘스트·스폰·포털을 연결한 실무 사례",
+        "size": 28
+      },
+      {
+        "name": "evidence-combat",
+        "type": "image",
+        "x": 774.7277722277722,
+        "y": 370,
+        "w": 655.5444555444556,
+        "h": 425
+      },
+      {
+        "name": "footer",
+        "type": "text",
+        "x": 80,
+        "y": 856,
+        "w": 1150,
+        "h": 28,
+        "content": "안성찬  /  실무검증형",
+        "size": 18
+      },
+      {
+        "name": "page",
+        "type": "text",
+        "x": 1400,
+        "y": 854,
+        "w": 120,
+        "h": 30,
+        "content": "01 / 12",
+        "size": 20
+      }
+    ]
+  },
+  {
+    "deck": "02",
+    "page": 2,
+    "kind": "scope",
+    "issues": [],
+    "objects": [
+      {
+        "name": "eyebrow",
+        "type": "text",
+        "x": 80,
+        "y": 44,
+        "w": 1380,
+        "h": 30,
+        "content": "RESPONSIBILITY",
+        "size": 20
+      },
+      {
+        "name": "title",
+        "type": "text",
+        "x": 80,
+        "y": 94,
+        "w": 1440,
+        "h": 76,
+        "content": "레벨·콘텐츠 기획과 구현 검수를 맡았습니다",
+        "size": 48
+      },
+      {
+        "name": "intro",
+        "type": "text",
+        "x": 80,
+        "y": 182,
+        "w": 1440,
+        "h": 62,
+        "content": "KATKIT  |  2021.03–2026.03",
+        "size": 28
+      },
+      {
+        "name": "discipline",
+        "type": "text",
+        "x": 80,
+        "y": 253,
+        "w": 1440,
+        "h": 45,
+        "content": "MMORPG 레벨·콘텐츠 기획",
+        "size": 30
+      },
+      {
+        "name": "item-0-label",
+        "type": "text",
+        "x": 80,
+        "y": 333,
+        "w": 245,
+        "h": 62,
+        "content": "담당 대상",
+        "size": 32
+      },
+      {
+        "name": "item-0-body",
+        "type": "text",
+        "x": 370,
+        "y": 333,
+        "w": 1150,
+        "h": 92,
+        "content": "필드·던전·퀘스트·전투 공간",
+        "size": 30
+      },
+      {
+        "name": "item-1-label",
+        "type": "text",
+        "x": 80,
+        "y": 459,
+        "w": 245,
+        "h": 62,
+        "content": "작업 도구",
+        "size": 32
+      },
+      {
+        "name": "item-1-body",
+        "type": "text",
+        "x": 370,
+        "y": 459,
+        "w": 1150,
+        "h": 92,
+        "content": "Unity Editor · Excel\nFBX 블록아웃 · 퀘스트 노드 툴",
+        "size": 30
+      },
+      {
+        "name": "item-2-label",
+        "type": "text",
+        "x": 80,
+        "y": 585,
+        "w": 245,
+        "h": 62,
+        "content": "협업",
+        "size": 32
+      },
+      {
+        "name": "item-2-body",
+        "type": "text",
+        "x": 370,
+        "y": 585,
+        "w": 1150,
+        "h": 92,
+        "content": "개발·아트·사운드와 반영 기준 조율",
+        "size": 30
+      },
+      {
+        "name": "scope-note",
+        "type": "text",
+        "x": 80,
+        "y": 771,
+        "w": 1440,
+        "h": 52,
+        "content": "담당 기여: 레벨·콘텐츠 기획 및 검수. 수록 화면의 아트 리소스는 팀 제작물입니다.",
+        "size": 22
+      },
+      {
+        "name": "footer",
+        "type": "text",
+        "x": 80,
+        "y": 856,
+        "w": 1150,
+        "h": 28,
+        "content": "안성찬  /  실무검증형",
+        "size": 18
+      },
+      {
+        "name": "page",
+        "type": "text",
+        "x": 1400,
+        "y": 854,
+        "w": 120,
+        "h": 30,
+        "content": "02 / 12",
+        "size": 20
+      }
+    ]
+  },
+  {
+    "deck": "02",
+    "page": 3,
+    "kind": "flow",
+    "issues": [],
+    "objects": [
+      {
+        "name": "eyebrow",
+        "type": "text",
+        "x": 80,
+        "y": 44,
+        "w": 1380,
+        "h": 30,
+        "content": "PLAY FLOW",
+        "size": 20
+      },
+      {
+        "name": "title",
+        "type": "text",
+        "x": 80,
+        "y": 94,
+        "w": 1440,
+        "h": 76,
+        "content": "진입·진행·완료를 연결해서 확인합니다",
+        "size": 48
+      },
+      {
+        "name": "intro",
+        "type": "text",
+        "x": 80,
+        "y": 182,
+        "w": 1440,
+        "h": 62,
+        "content": "데이터와 공간의 연결이 실제 빌드에서 이어지는지 점검했습니다.",
+        "size": 28
+      },
+      {
+        "name": "item-0-number",
+        "type": "text",
+        "x": 80,
+        "y": 310,
+        "w": 442.6666666666667,
+        "h": 52,
+        "content": "01",
+        "size": 38
+      },
+      {
+        "name": "item-0-label",
+        "type": "text",
+        "x": 80,
+        "y": 374,
+        "w": 442.6666666666667,
+        "h": 52,
+        "content": "진입",
+        "size": 34
+      },
+      {
+        "name": "item-0-body",
+        "type": "text",
+        "x": 80,
+        "y": 440,
+        "w": 442.6666666666667,
+        "h": 150,
+        "content": "포털과 스폰을 통한\n시작 위치",
+        "size": 28
+      },
+      {
+        "name": "item-1-number",
+        "type": "text",
+        "x": 578.6666666666667,
+        "y": 310,
+        "w": 442.6666666666667,
+        "h": 52,
+        "content": "02",
+        "size": 38
+      },
+      {
+        "name": "item-1-label",
+        "type": "text",
+        "x": 578.6666666666667,
+        "y": 374,
+        "w": 442.6666666666667,
+        "h": 52,
+        "content": "진행",
+        "size": 34
+      },
+      {
+        "name": "item-1-body",
+        "type": "text",
+        "x": 578.6666666666667,
+        "y": 440,
+        "w": 442.6666666666667,
+        "h": 150,
+        "content": "NPC 대화와 퀘스트\n조건·상태 변화",
+        "size": 28
+      },
+      {
+        "name": "item-2-number",
+        "type": "text",
+        "x": 1077.3333333333335,
+        "y": 310,
+        "w": 442.6666666666667,
+        "h": 52,
+        "content": "03",
+        "size": 38
+      },
+      {
+        "name": "item-2-label",
+        "type": "text",
+        "x": 1077.3333333333335,
+        "y": 374,
+        "w": 442.6666666666667,
+        "h": 52,
+        "content": "완료",
+        "size": 34
+      },
+      {
+        "name": "item-2-body",
+        "type": "text",
+        "x": 1077.3333333333335,
+        "y": 440,
+        "w": 442.6666666666667,
+        "h": 150,
+        "content": "보상·종료 처리와\n후속 동선",
+        "size": 28
+      },
+      {
+        "name": "takeaway",
+        "type": "text",
+        "x": 80,
+        "y": 697,
+        "w": 1440,
+        "h": 74,
+        "content": "개별 기능의 동작뿐 아니라 전체 진행 흐름을 함께 확인했습니다.",
+        "size": 28
+      },
+      {
+        "name": "diagram-note",
+        "type": "text",
+        "x": 80,
+        "y": 785,
+        "w": 1440,
+        "h": 30,
+        "content": "검수 범위 요약",
+        "size": 20
+      },
+      {
+        "name": "footer",
+        "type": "text",
+        "x": 80,
+        "y": 856,
+        "w": 1150,
+        "h": 28,
+        "content": "안성찬  /  실무검증형",
+        "size": 18
+      },
+      {
+        "name": "page",
+        "type": "text",
+        "x": 1400,
+        "y": 854,
+        "w": 120,
+        "h": 30,
+        "content": "03 / 12",
+        "size": 20
+      }
+    ]
+  },
+  {
+    "deck": "02",
+    "page": 4,
+    "kind": "imageSide",
+    "issues": [],
+    "objects": [
+      {
+        "name": "eyebrow",
+        "type": "text",
+        "x": 80,
+        "y": 44,
+        "w": 1380,
+        "h": 30,
+        "content": "SPACE DESIGN",
+        "size": 20
+      },
+      {
+        "name": "title",
+        "type": "text",
+        "x": 80,
+        "y": 94,
+        "w": 1440,
+        "h": 76,
+        "content": "이동과 상호작용의 구조를 먼저 검토합니다",
+        "size": 48
+      },
+      {
+        "name": "intro",
+        "type": "text",
+        "x": 80,
+        "y": 182,
+        "w": 1440,
+        "h": 62,
+        "content": "공간의 기본 구성에서 기능 접근성까지 확인했습니다.",
+        "size": 28
+      },
+      {
+        "name": "evidence-block",
+        "type": "image",
+        "x": 86.6411682892907,
+        "y": 284,
+        "w": 936.7176634214186,
+        "h": 500
+      },
+      {
+        "name": "item-0-label",
+        "type": "text",
+        "x": 1080,
+        "y": 300,
+        "w": 440,
+        "h": 50,
+        "content": "작업",
+        "size": 32
+      },
+      {
+        "name": "item-0-body",
+        "type": "text",
+        "x": 1080,
+        "y": 359,
+        "w": 440,
+        "h": 105,
+        "content": "지형·오브젝트·NPC·동선의 기본 구성",
+        "size": 26
+      },
+      {
+        "name": "item-1-label",
+        "type": "text",
+        "x": 1080,
+        "y": 463,
+        "w": 440,
+        "h": 50,
+        "content": "판단",
+        "size": 32
+      },
+      {
+        "name": "item-1-body",
+        "type": "text",
+        "x": 1080,
+        "y": 522,
+        "w": 440,
+        "h": 105,
+        "content": "이동 경로와 상호작용 대상의 접근성",
+        "size": 26
+      },
+      {
+        "name": "item-2-label",
+        "type": "text",
+        "x": 1080,
+        "y": 626,
+        "w": 440,
+        "h": 50,
+        "content": "확인",
+        "size": 32
+      },
+      {
+        "name": "item-2-body",
+        "type": "text",
+        "x": 1080,
+        "y": 685,
+        "w": 440,
+        "h": 105,
+        "content": "블록아웃 구조 검토와\n구현 후 이동 흐름 점검",
+        "size": 26
+      },
+      {
+        "name": "footer",
+        "type": "text",
+        "x": 80,
+        "y": 856,
+        "w": 1150,
+        "h": 28,
+        "content": "안성찬  /  실무검증형",
+        "size": 18
+      },
+      {
+        "name": "page",
+        "type": "text",
+        "x": 1400,
+        "y": 854,
+        "w": 120,
+        "h": 30,
+        "content": "04 / 12",
+        "size": 20
+      }
+    ]
+  },
+  {
+    "deck": "02",
+    "page": 5,
+    "kind": "rows",
+    "issues": [],
+    "objects": [
+      {
+        "name": "eyebrow",
+        "type": "text",
+        "x": 80,
+        "y": 44,
+        "w": 1380,
+        "h": 30,
+        "content": "QUEST STRUCTURE",
+        "size": 20
+      },
+      {
+        "name": "title",
+        "type": "text",
+        "x": 80,
+        "y": 94,
+        "w": 1440,
+        "h": 76,
+        "content": "조건·목표·결과를 진행 경험으로 정리합니다",
+        "size": 48
+      },
+      {
+        "name": "intro",
+        "type": "text",
+        "x": 80,
+        "y": 182,
+        "w": 1440,
+        "h": 62,
+        "content": "노드의 연결과 실제 플레이 진행을 함께 확인했습니다.",
+        "size": 28
+      },
+      {
+        "name": "item-0-label",
+        "type": "text",
+        "x": 80,
+        "y": 300,
+        "w": 245,
+        "h": 62,
+        "content": "시작 조건",
+        "size": 32
+      },
+      {
+        "name": "item-0-body",
+        "type": "text",
+        "x": 370,
+        "y": 300,
+        "w": 1150,
+        "h": 92,
+        "content": "퀘스트를 시작할 수 있는 전제 상태",
+        "size": 30
+      },
+      {
+        "name": "item-1-label",
+        "type": "text",
+        "x": 80,
+        "y": 435,
+        "w": 245,
+        "h": 62,
+        "content": "진행 목표",
+        "size": 32
+      },
+      {
+        "name": "item-1-body",
+        "type": "text",
+        "x": 370,
+        "y": 435,
+        "w": 1150,
+        "h": 92,
+        "content": "NPC·대사키·행동·전투와 연결되는 진행 요소",
+        "size": 30
+      },
+      {
+        "name": "item-2-label",
+        "type": "text",
+        "x": 80,
+        "y": 570,
+        "w": 245,
+        "h": 62,
+        "content": "종료 결과",
+        "size": 32
+      },
+      {
+        "name": "item-2-body",
+        "type": "text",
+        "x": 370,
+        "y": 570,
+        "w": 1150,
+        "h": 92,
+        "content": "보상·종료 처리·후속 노드와 이동 동선",
+        "size": 30
+      },
+      {
+        "name": "takeaway",
+        "type": "text",
+        "x": 80,
+        "y": 753,
+        "w": 1440,
+        "h": 63,
+        "content": "퀘스트 구조와 공간에서 일어나는 행동을 함께 봅니다.",
+        "size": 26
+      },
+      {
+        "name": "footer",
+        "type": "text",
+        "x": 80,
+        "y": 856,
+        "w": 1150,
+        "h": 28,
+        "content": "안성찬  /  실무검증형",
+        "size": 18
+      },
+      {
+        "name": "page",
+        "type": "text",
+        "x": 1400,
+        "y": 854,
+        "w": 120,
+        "h": 30,
+        "content": "05 / 12",
+        "size": 20
+      }
+    ]
+  },
+  {
+    "deck": "02",
+    "page": 6,
+    "kind": "rows",
+    "issues": [],
+    "objects": [
+      {
+        "name": "eyebrow",
+        "type": "text",
+        "x": 80,
+        "y": 44,
+        "w": 1380,
+        "h": 30,
+        "content": "CONTENT DATA",
+        "size": 20
+      },
+      {
+        "name": "title",
+        "type": "text",
+        "x": 80,
+        "y": 94,
+        "w": 1440,
+        "h": 76,
+        "content": "데이터 항목과 실제 공간의 일치를 확인합니다",
+        "size": 48
+      },
+      {
+        "name": "intro",
+        "type": "text",
+        "x": 80,
+        "y": 182,
+        "w": 1440,
+        "h": 62,
+        "content": "문서의 대상과 빌드에서 만나는 대상이 일치하는지 점검했습니다.",
+        "size": 28
+      },
+      {
+        "name": "item-0-label",
+        "type": "text",
+        "x": 80,
+        "y": 300,
+        "w": 245,
+        "h": 62,
+        "content": "NPC",
+        "size": 32
+      },
+      {
+        "name": "item-0-body",
+        "type": "text",
+        "x": 370,
+        "y": 300,
+        "w": 1150,
+        "h": 92,
+        "content": "대화 대상과 위치",
+        "size": 30
+      },
+      {
+        "name": "item-1-label",
+        "type": "text",
+        "x": 80,
+        "y": 435,
+        "w": 245,
+        "h": 62,
+        "content": "맵·스폰",
+        "size": 32
+      },
+      {
+        "name": "item-1-body",
+        "type": "text",
+        "x": 370,
+        "y": 435,
+        "w": 1150,
+        "h": 92,
+        "content": "진입 후 시작 위치와 전투 영역",
+        "size": 30
+      },
+      {
+        "name": "item-2-label",
+        "type": "text",
+        "x": 80,
+        "y": 570,
+        "w": 245,
+        "h": 62,
+        "content": "포털",
+        "size": 32
+      },
+      {
+        "name": "item-2-body",
+        "type": "text",
+        "x": 370,
+        "y": 570,
+        "w": 1150,
+        "h": 92,
+        "content": "구간 이동과 후속 진행 연결",
+        "size": 30
+      },
+      {
+        "name": "takeaway",
+        "type": "text",
+        "x": 80,
+        "y": 753,
+        "w": 1440,
+        "h": 63,
+        "content": "각 항목을 독립된 값으로 두지 않고 플레이 흐름 속에서 확인했습니다.",
+        "size": 26
+      },
+      {
+        "name": "footer",
+        "type": "text",
+        "x": 80,
+        "y": 856,
+        "w": 1150,
+        "h": 28,
+        "content": "안성찬  /  실무검증형",
+        "size": 18
+      },
+      {
+        "name": "page",
+        "type": "text",
+        "x": 1400,
+        "y": 854,
+        "w": 120,
+        "h": 30,
+        "content": "06 / 12",
+        "size": 20
+      }
+    ]
+  },
+  {
+    "deck": "02",
+    "page": 7,
+    "kind": "imageSide",
+    "issues": [],
+    "objects": [
+      {
+        "name": "eyebrow",
+        "type": "text",
+        "x": 80,
+        "y": 44,
+        "w": 1380,
+        "h": 30,
+        "content": "COMBAT SPACE REVIEW",
+        "size": 20
+      },
+      {
+        "name": "title",
+        "type": "text",
+        "x": 80,
+        "y": 94,
+        "w": 1440,
+        "h": 76,
+        "content": "스폰을 경로·장애물·전투 영역과 함께 봅니다",
+        "size": 48
+      },
+      {
+        "name": "intro",
+        "type": "text",
+        "x": 80,
+        "y": 182,
+        "w": 1440,
+        "h": 62,
+        "content": "스폰 위치와 전투 공간, 후속 진행의 연결을 검토했습니다.",
+        "size": 28
+      },
+      {
+        "name": "evidence-combat",
+        "type": "image",
+        "x": 169.38561438561436,
+        "y": 284,
+        "w": 771.2287712287713,
+        "h": 500
+      },
+      {
+        "name": "item-0-label",
+        "type": "text",
+        "x": 1080,
+        "y": 300,
+        "w": 440,
+        "h": 50,
+        "content": "공간",
+        "size": 32
+      },
+      {
+        "name": "item-0-body",
+        "type": "text",
+        "x": 1080,
+        "y": 359,
+        "w": 440,
+        "h": 105,
+        "content": "이동 경로와 장애물의 구성",
+        "size": 26
+      },
+      {
+        "name": "item-1-label",
+        "type": "text",
+        "x": 1080,
+        "y": 463,
+        "w": 440,
+        "h": 50,
+        "content": "스폰",
+        "size": 32
+      },
+      {
+        "name": "item-1-body",
+        "type": "text",
+        "x": 1080,
+        "y": 522,
+        "w": 440,
+        "h": 105,
+        "content": "배치 위치와 전투 영역의 연결",
+        "size": 26
+      },
+      {
+        "name": "item-2-label",
+        "type": "text",
+        "x": 1080,
+        "y": 626,
+        "w": 440,
+        "h": 50,
+        "content": "진행",
+        "size": 32
+      },
+      {
+        "name": "item-2-body",
+        "type": "text",
+        "x": 1080,
+        "y": 685,
+        "w": 440,
+        "h": 105,
+        "content": "퀘스트·포털·후속 동선과의 접점",
+        "size": 26
+      },
+      {
+        "name": "footer",
+        "type": "text",
+        "x": 80,
+        "y": 856,
+        "w": 1150,
+        "h": 28,
+        "content": "안성찬  /  실무검증형",
+        "size": 18
+      },
+      {
+        "name": "page",
+        "type": "text",
+        "x": 1400,
+        "y": 854,
+        "w": 120,
+        "h": 30,
+        "content": "07 / 12",
+        "size": 20
+      }
+    ]
+  },
+  {
+    "deck": "02",
+    "page": 8,
+    "kind": "flow",
+    "issues": [],
+    "objects": [
+      {
+        "name": "eyebrow",
+        "type": "text",
+        "x": 80,
+        "y": 44,
+        "w": 1380,
+        "h": 30,
+        "content": "IMPLEMENTATION HANDOFF",
+        "size": 20
+      },
+      {
+        "name": "title",
+        "type": "text",
+        "x": 80,
+        "y": 94,
+        "w": 1440,
+        "h": 76,
+        "content": "작업 요청에 목적·범위·완료 기준을 담습니다",
+        "size": 48
+      },
+      {
+        "name": "intro",
+        "type": "text",
+        "x": 80,
+        "y": 182,
+        "w": 1440,
+        "h": 62,
+        "content": "각 직군이 반영할 내용을 구분해 전달했습니다.",
+        "size": 28
+      },
+      {
+        "name": "item-0-number",
+        "type": "text",
+        "x": 80,
+        "y": 310,
+        "w": 442.6666666666667,
+        "h": 52,
+        "content": "01",
+        "size": 38
+      },
+      {
+        "name": "item-0-label",
+        "type": "text",
+        "x": 80,
+        "y": 374,
+        "w": 442.6666666666667,
+        "h": 52,
+        "content": "목적",
+        "size": 34
+      },
+      {
+        "name": "item-0-body",
+        "type": "text",
+        "x": 80,
+        "y": 440,
+        "w": 442.6666666666667,
+        "h": 150,
+        "content": "무엇을\n왜 바꾸는가",
+        "size": 28
+      },
+      {
+        "name": "item-1-number",
+        "type": "text",
+        "x": 578.6666666666667,
+        "y": 310,
+        "w": 442.6666666666667,
+        "h": 52,
+        "content": "02",
+        "size": 38
+      },
+      {
+        "name": "item-1-label",
+        "type": "text",
+        "x": 578.6666666666667,
+        "y": 374,
+        "w": 442.6666666666667,
+        "h": 52,
+        "content": "범위",
+        "size": 34
+      },
+      {
+        "name": "item-1-body",
+        "type": "text",
+        "x": 578.6666666666667,
+        "y": 440,
+        "w": 442.6666666666667,
+        "h": 150,
+        "content": "어디까지 반영하고\n무엇을 제외하는가",
+        "size": 28
+      },
+      {
+        "name": "item-2-number",
+        "type": "text",
+        "x": 1077.3333333333335,
+        "y": 310,
+        "w": 442.6666666666667,
+        "h": 52,
+        "content": "03",
+        "size": 38
+      },
+      {
+        "name": "item-2-label",
+        "type": "text",
+        "x": 1077.3333333333335,
+        "y": 374,
+        "w": 442.6666666666667,
+        "h": 52,
+        "content": "완료",
+        "size": 34
+      },
+      {
+        "name": "item-2-body",
+        "type": "text",
+        "x": 1077.3333333333335,
+        "y": 440,
+        "w": 442.6666666666667,
+        "h": 150,
+        "content": "빌드에서 어떤 결과를\n확인하는가",
+        "size": 28
+      },
+      {
+        "name": "takeaway",
+        "type": "text",
+        "x": 80,
+        "y": 697,
+        "w": 1440,
+        "h": 74,
+        "content": "개발: 구현 기준  /  아트: 변경 목적과 공간 범위  /  사운드: 상황별 연동",
+        "size": 28
+      },
+      {
+        "name": "diagram-note",
+        "type": "text",
+        "x": 80,
+        "y": 785,
+        "w": 1440,
+        "h": 30,
+        "content": "업무 전달 구조",
+        "size": 20
+      },
+      {
+        "name": "footer",
+        "type": "text",
+        "x": 80,
+        "y": 856,
+        "w": 1150,
+        "h": 28,
+        "content": "안성찬  /  실무검증형",
+        "size": 18
+      },
+      {
+        "name": "page",
+        "type": "text",
+        "x": 1400,
+        "y": 854,
+        "w": 120,
+        "h": 30,
+        "content": "08 / 12",
+        "size": 20
+      }
+    ]
+  },
+  {
+    "deck": "02",
+    "page": 9,
+    "kind": "imageTop",
+    "issues": [],
+    "objects": [
+      {
+        "name": "eyebrow",
+        "type": "text",
+        "x": 80,
+        "y": 44,
+        "w": 1380,
+        "h": 30,
+        "content": "IMPLEMENTED ENVIRONMENT",
+        "size": 20
+      },
+      {
+        "name": "title",
+        "type": "text",
+        "x": 80,
+        "y": 94,
+        "w": 1440,
+        "h": 76,
+        "content": "완성된 환경에서도 기획 의도를 확인합니다",
+        "size": 48
+      },
+      {
+        "name": "intro",
+        "type": "text",
+        "x": 80,
+        "y": 182,
+        "w": 1440,
+        "h": 62,
+        "content": "환경 반영 이후의 접근 흐름과 가독성을 검수했습니다.",
+        "size": 28
+      },
+      {
+        "name": "evidence-env",
+        "type": "image",
+        "x": 452.7135523613963,
+        "y": 257,
+        "w": 694.5728952772074,
+        "h": 361
+      },
+      {
+        "name": "item-0-label",
+        "type": "text",
+        "x": 80,
+        "y": 654,
+        "w": 440,
+        "h": 49,
+        "content": "접근",
+        "size": 32
+      },
+      {
+        "name": "item-0-body",
+        "type": "text",
+        "x": 80,
+        "y": 718,
+        "w": 440,
+        "h": 89,
+        "content": "시작 지점에서 기능으로 향하는 흐름",
+        "size": 26
+      },
+      {
+        "name": "item-1-label",
+        "type": "text",
+        "x": 580,
+        "y": 654,
+        "w": 440,
+        "h": 49,
+        "content": "가독성",
+        "size": 32
+      },
+      {
+        "name": "item-1-body",
+        "type": "text",
+        "x": 580,
+        "y": 718,
+        "w": 440,
+        "h": 89,
+        "content": "이동 경로와 공간 목적의 명확성",
+        "size": 26
+      },
+      {
+        "name": "item-2-label",
+        "type": "text",
+        "x": 1080,
+        "y": 654,
+        "w": 440,
+        "h": 49,
+        "content": "확인",
+        "size": 32
+      },
+      {
+        "name": "item-2-body",
+        "type": "text",
+        "x": 1080,
+        "y": 718,
+        "w": 440,
+        "h": 89,
+        "content": "빌드에서의 진행 결과",
+        "size": 26
+      },
+      {
+        "name": "footer",
+        "type": "text",
+        "x": 80,
+        "y": 856,
+        "w": 1150,
+        "h": 28,
+        "content": "안성찬  /  실무검증형",
+        "size": 18
+      },
+      {
+        "name": "page",
+        "type": "text",
+        "x": 1400,
+        "y": 854,
+        "w": 120,
+        "h": 30,
+        "content": "09 / 12",
+        "size": 20
+      }
+    ]
+  },
+  {
+    "deck": "02",
+    "page": 10,
+    "kind": "flow",
+    "issues": [],
+    "objects": [
+      {
+        "name": "eyebrow",
+        "type": "text",
+        "x": 80,
+        "y": 44,
+        "w": 1380,
+        "h": 30,
+        "content": "REVISION & RECHECK",
+        "size": 20
+      },
+      {
+        "name": "title",
+        "type": "text",
+        "x": 80,
+        "y": 94,
+        "w": 1440,
+        "h": 76,
+        "content": "변경 요청의 실제 반영을 다시 확인합니다",
+        "size": 48
+      },
+      {
+        "name": "intro",
+        "type": "text",
+        "x": 80,
+        "y": 182,
+        "w": 1440,
+        "h": 62,
+        "content": "문서 정리에서 빌드 재확인까지 연결했습니다.",
+        "size": 28
+      },
+      {
+        "name": "item-0-number",
+        "type": "text",
+        "x": 80,
+        "y": 310,
+        "w": 442.6666666666667,
+        "h": 52,
+        "content": "01",
+        "size": 38
+      },
+      {
+        "name": "item-0-label",
+        "type": "text",
+        "x": 80,
+        "y": 374,
+        "w": 442.6666666666667,
+        "h": 52,
+        "content": "문서 정리",
+        "size": 34
+      },
+      {
+        "name": "item-0-body",
+        "type": "text",
+        "x": 80,
+        "y": 440,
+        "w": 442.6666666666667,
+        "h": 150,
+        "content": "목적·범위·담당·\n완료 기준 구분",
+        "size": 28
+      },
+      {
+        "name": "item-1-number",
+        "type": "text",
+        "x": 578.6666666666667,
+        "y": 310,
+        "w": 442.6666666666667,
+        "h": 52,
+        "content": "02",
+        "size": 38
+      },
+      {
+        "name": "item-1-label",
+        "type": "text",
+        "x": 578.6666666666667,
+        "y": 374,
+        "w": 442.6666666666667,
+        "h": 52,
+        "content": "반영 확인",
+        "size": 34
+      },
+      {
+        "name": "item-1-body",
+        "type": "text",
+        "x": 578.6666666666667,
+        "y": 440,
+        "w": 442.6666666666667,
+        "h": 150,
+        "content": "개발·아트·사운드\n구현 상태 점검",
+        "size": 28
+      },
+      {
+        "name": "item-2-number",
+        "type": "text",
+        "x": 1077.3333333333335,
+        "y": 310,
+        "w": 442.6666666666667,
+        "h": 52,
+        "content": "03",
+        "size": 38
+      },
+      {
+        "name": "item-2-label",
+        "type": "text",
+        "x": 1077.3333333333335,
+        "y": 374,
+        "w": 442.6666666666667,
+        "h": 52,
+        "content": "빌드 재확인",
+        "size": 34
+      },
+      {
+        "name": "item-2-body",
+        "type": "text",
+        "x": 1077.3333333333335,
+        "y": 440,
+        "w": 442.6666666666667,
+        "h": 150,
+        "content": "진입·진행·완료\n흐름 점검",
+        "size": 28
+      },
+      {
+        "name": "takeaway",
+        "type": "text",
+        "x": 80,
+        "y": 697,
+        "w": 1440,
+        "h": 74,
+        "content": "완료 기준과 구현 결과가 일치하는지 확인했습니다.",
+        "size": 28
+      },
+      {
+        "name": "diagram-note",
+        "type": "text",
+        "x": 80,
+        "y": 785,
+        "w": 1440,
+        "h": 30,
+        "content": "업무 절차 요약",
+        "size": 20
+      },
+      {
+        "name": "footer",
+        "type": "text",
+        "x": 80,
+        "y": 856,
+        "w": 1150,
+        "h": 28,
+        "content": "안성찬  /  실무검증형",
+        "size": 18
+      },
+      {
+        "name": "page",
+        "type": "text",
+        "x": 1400,
+        "y": 854,
+        "w": 120,
+        "h": 30,
+        "content": "10 / 12",
+        "size": 20
+      }
+    ]
+  },
+  {
+    "deck": "02",
+    "page": 11,
+    "kind": "hero",
+    "issues": [],
+    "objects": [
+      {
+        "name": "eyebrow",
+        "type": "text",
+        "x": 80,
+        "y": 44,
+        "w": 1380,
+        "h": 30,
+        "content": "TERRAIN & PATH",
+        "size": 20
+      },
+      {
+        "name": "title",
+        "type": "text",
+        "x": 80,
+        "y": 94,
+        "w": 1440,
+        "h": 76,
+        "content": "높낮이와 길의 연결도 플레이의 일부입니다",
+        "size": 48
+      },
+      {
+        "name": "intro",
+        "type": "text",
+        "x": 80,
+        "y": 182,
+        "w": 1440,
+        "h": 62,
+        "content": "지형의 구조와 이동 경로를 함께 검토했습니다.",
+        "size": 28
+      },
+      {
+        "name": "evidence-terrain",
+        "type": "image",
+        "x": 356.68012752391076,
+        "y": 264,
+        "w": 886.6397449521785,
+        "h": 499
+      },
+      {
+        "name": "caption",
+        "type": "text",
+        "x": 80,
+        "y": 789,
+        "w": 1440,
+        "h": 34,
+        "content": "완성된 공간에서 플레이 영역과 접근 흐름을 확인했습니다.",
+        "size": 22
+      },
+      {
+        "name": "footer",
+        "type": "text",
+        "x": 80,
+        "y": 856,
+        "w": 1150,
+        "h": 28,
+        "content": "안성찬  /  실무검증형",
+        "size": 18
+      },
+      {
+        "name": "page",
+        "type": "text",
+        "x": 1400,
+        "y": 854,
+        "w": 120,
+        "h": 30,
+        "content": "11 / 12",
+        "size": 20
+      }
+    ]
+  },
+  {
+    "deck": "02",
+    "page": 12,
+    "kind": "closing",
+    "issues": [],
+    "objects": [
+      {
+        "name": "eyebrow",
+        "type": "text",
+        "x": 80,
+        "y": 54,
+        "w": 1440,
+        "h": 30,
+        "content": "ROLE FIT",
+        "size": 20
+      },
+      {
+        "name": "title",
+        "type": "text",
+        "x": 80,
+        "y": 140,
+        "w": 1440,
+        "h": 172,
+        "content": "콘텐츠의 구조를 정리하고,\n구현 결과를 플레이에서 확인합니다.",
+        "size": 62
+      },
+      {
+        "name": "item-0-label",
+        "type": "text",
+        "x": 80,
+        "y": 377,
+        "w": 245,
+        "h": 62,
+        "content": "설계",
+        "size": 32
+      },
+      {
+        "name": "item-0-body",
+        "type": "text",
+        "x": 370,
+        "y": 377,
+        "w": 1150,
+        "h": 92,
+        "content": "공간과 콘텐츠 구조를 구현 단위로 정리",
+        "size": 30
+      },
+      {
+        "name": "item-1-label",
+        "type": "text",
+        "x": 80,
+        "y": 477,
+        "w": 245,
+        "h": 62,
+        "content": "연결",
+        "size": 32
+      },
+      {
+        "name": "item-1-body",
+        "type": "text",
+        "x": 370,
+        "y": 477,
+        "w": 1150,
+        "h": 92,
+        "content": "NPC·퀘스트·스폰·포털의 관계 확인",
+        "size": 30
+      },
+      {
+        "name": "item-2-label",
+        "type": "text",
+        "x": 80,
+        "y": 577,
+        "w": 245,
+        "h": 62,
+        "content": "검수",
+        "size": 32
+      },
+      {
+        "name": "item-2-body",
+        "type": "text",
+        "x": 370,
+        "y": 577,
+        "w": 1150,
+        "h": 92,
+        "content": "직군별 반영 기준과 실제 진행 흐름 점검",
+        "size": 30
+      },
+      {
+        "name": "name",
+        "type": "text",
+        "x": 80,
+        "y": 721,
+        "w": 1440,
+        "h": 43,
+        "content": "안성찬  |  레벨·콘텐츠 기획",
+        "size": 28
+      },
+      {
+        "name": "contact-note",
+        "type": "text",
+        "x": 80,
+        "y": 775,
+        "w": 1440,
+        "h": 36,
+        "content": "상세 경력과 연락처는 함께 제출하는 이력서에 기재",
+        "size": 22
+      },
+      {
+        "name": "footer",
+        "type": "text",
+        "x": 80,
+        "y": 856,
+        "w": 1150,
+        "h": 28,
+        "content": "안성찬  /  실무검증형",
+        "size": 18
+      },
+      {
+        "name": "page",
+        "type": "text",
+        "x": 1400,
+        "y": 854,
+        "w": 120,
+        "h": 30,
+        "content": "12 / 12",
+        "size": 20
+      }
+    ]
+  },
+  {
+    "deck": "03",
+    "page": 1,
+    "kind": "visualCover",
+    "issues": [],
+    "objects": [
+      {
+        "name": "eyebrow",
+        "type": "text",
+        "x": 80,
+        "y": 54,
+        "w": 1440,
+        "h": 32,
+        "content": "SELECTED WORK / LEVEL & CONTENT",
+        "size": 20
+      },
+      {
+        "name": "title",
+        "type": "text",
+        "x": 80,
+        "y": 117,
+        "w": 1440,
+        "h": 180,
+        "content": "공간을 설계하고,\n플레이에서 확인합니다.",
+        "size": 70
+      },
+      {
+        "name": "name",
+        "type": "text",
+        "x": 80,
+        "y": 318,
+        "w": 1400,
+        "h": 52,
+        "content": "안성찬  |  레벨·콘텐츠 기획",
+        "size": 30
+      },
+      {
+        "name": "evidence-terrain",
+        "type": "image",
+        "x": 422.422954303932,
+        "y": 385,
+        "w": 755.154091392136,
+        "h": 425
+      },
+      {
+        "name": "footer",
+        "type": "text",
+        "x": 80,
+        "y": 856,
+        "w": 1150,
+        "h": 28,
+        "content": "안성찬  /  비주얼사례형",
+        "size": 18
+      },
+      {
+        "name": "page",
+        "type": "text",
+        "x": 1400,
+        "y": 854,
+        "w": 120,
+        "h": 30,
+        "content": "01 / 10",
+        "size": 20
+      }
+    ]
+  },
+  {
+    "deck": "03",
+    "page": 2,
+    "kind": "scope",
+    "issues": [],
+    "objects": [
+      {
+        "name": "eyebrow",
+        "type": "text",
+        "x": 80,
+        "y": 44,
+        "w": 1380,
+        "h": 30,
+        "content": "MY CONTRIBUTION",
+        "size": 20
+      },
+      {
+        "name": "title",
+        "type": "text",
+        "x": 80,
+        "y": 94,
+        "w": 1440,
+        "h": 76,
+        "content": "공간 구성부터 데이터 연결과 검수까지",
+        "size": 48
+      },
+      {
+        "name": "intro",
+        "type": "text",
+        "x": 80,
+        "y": 182,
+        "w": 1440,
+        "h": 62,
+        "content": "레벨·콘텐츠 기획자로 작업에 참여했습니다.",
+        "size": 28
+      },
+      {
+        "name": "item-0-label",
+        "type": "text",
+        "x": 80,
+        "y": 300,
+        "w": 245,
+        "h": 62,
+        "content": "설계 대상",
+        "size": 32
+      },
+      {
+        "name": "item-0-body",
+        "type": "text",
+        "x": 370,
+        "y": 300,
+        "w": 1150,
+        "h": 92,
+        "content": "필드·던전·퀘스트·전투 공간",
+        "size": 30
+      },
+      {
+        "name": "item-1-label",
+        "type": "text",
+        "x": 80,
+        "y": 426,
+        "w": 245,
+        "h": 62,
+        "content": "판단 기준",
+        "size": 32
+      },
+      {
+        "name": "item-1-body",
+        "type": "text",
+        "x": 370,
+        "y": 426,
+        "w": 1150,
+        "h": 92,
+        "content": "이동 동선·기능 접근성·진행 연결",
+        "size": 30
+      },
+      {
+        "name": "item-2-label",
+        "type": "text",
+        "x": 80,
+        "y": 552,
+        "w": 245,
+        "h": 62,
+        "content": "확인 방식",
+        "size": 32
+      },
+      {
+        "name": "item-2-body",
+        "type": "text",
+        "x": 370,
+        "y": 552,
+        "w": 1150,
+        "h": 92,
+        "content": "Unity 빌드의 진입·진행·완료 점검",
+        "size": 30
+      },
+      {
+        "name": "scope-note",
+        "type": "text",
+        "x": 80,
+        "y": 771,
+        "w": 1440,
+        "h": 52,
+        "content": "담당 기여: 기획 및 검수. 수록 화면의 아트 리소스는 팀 제작물입니다.",
+        "size": 22
+      },
+      {
+        "name": "footer",
+        "type": "text",
+        "x": 80,
+        "y": 856,
+        "w": 1150,
+        "h": 28,
+        "content": "안성찬  /  비주얼사례형",
+        "size": 18
+      },
+      {
+        "name": "page",
+        "type": "text",
+        "x": 1400,
+        "y": 854,
+        "w": 120,
+        "h": 30,
+        "content": "02 / 10",
+        "size": 20
+      }
+    ]
+  },
+  {
+    "deck": "03",
+    "page": 3,
+    "kind": "hero",
+    "issues": [],
+    "objects": [
+      {
+        "name": "eyebrow",
+        "type": "text",
+        "x": 80,
+        "y": 44,
+        "w": 1380,
+        "h": 30,
+        "content": "CASE 01 / BLOCKOUT",
+        "size": 20
+      },
+      {
+        "name": "title",
+        "type": "text",
+        "x": 80,
+        "y": 94,
+        "w": 1440,
+        "h": 76,
+        "content": "완성 화면 이전에 공간 구조를 검토합니다",
+        "size": 48
+      },
+      {
+        "name": "intro",
+        "type": "text",
+        "x": 80,
+        "y": 182,
+        "w": 1440,
+        "h": 62,
+        "content": "NPC·오브젝트·지형의 관계와 이동·상호작용 경로를 확인했습니다.",
+        "size": 28
+      },
+      {
+        "name": "evidence-block",
+        "type": "image",
+        "x": 332.5778859527121,
+        "y": 264,
+        "w": 934.8442280945758,
+        "h": 499
+      },
+      {
+        "name": "caption",
+        "type": "text",
+        "x": 80,
+        "y": 789,
+        "w": 1440,
+        "h": 34,
+        "content": "환경 요소 배치를 위한 공간의 기본 구성과 동선 검토",
+        "size": 22
+      },
+      {
+        "name": "footer",
+        "type": "text",
+        "x": 80,
+        "y": 856,
+        "w": 1150,
+        "h": 28,
+        "content": "안성찬  /  비주얼사례형",
+        "size": 18
+      },
+      {
+        "name": "page",
+        "type": "text",
+        "x": 1400,
+        "y": 854,
+        "w": 120,
+        "h": 30,
+        "content": "03 / 10",
+        "size": 20
+      }
+    ]
+  },
+  {
+    "deck": "03",
+    "page": 4,
+    "kind": "editorial",
+    "issues": [],
+    "objects": [
+      {
+        "name": "eyebrow",
+        "type": "text",
+        "x": 80,
+        "y": 54,
+        "w": 1440,
+        "h": 30,
+        "content": "CASE 01 / DESIGN JUDGMENT",
+        "size": 20
+      },
+      {
+        "name": "title",
+        "type": "text",
+        "x": 80,
+        "y": 140,
+        "w": 1440,
+        "h": 172,
+        "content": "배치된 요소가 실제 진행과\n연결되는지 봅니다.",
+        "size": 62
+      },
+      {
+        "name": "item-0-label",
+        "type": "text",
+        "x": 80,
+        "y": 377,
+        "w": 245,
+        "h": 62,
+        "content": "공간",
+        "size": 32
+      },
+      {
+        "name": "item-0-body",
+        "type": "text",
+        "x": 370,
+        "y": 377,
+        "w": 1150,
+        "h": 92,
+        "content": "NPC·오브젝트·지형의 관계",
+        "size": 30
+      },
+      {
+        "name": "item-1-label",
+        "type": "text",
+        "x": 80,
+        "y": 477,
+        "w": 245,
+        "h": 62,
+        "content": "동선",
+        "size": 32
+      },
+      {
+        "name": "item-1-body",
+        "type": "text",
+        "x": 370,
+        "y": 477,
+        "w": 1150,
+        "h": 92,
+        "content": "이동과 상호작용으로 이어지는 흐름",
+        "size": 30
+      },
+      {
+        "name": "item-2-label",
+        "type": "text",
+        "x": 80,
+        "y": 577,
+        "w": 245,
+        "h": 62,
+        "content": "데이터",
+        "size": 32
+      },
+      {
+        "name": "item-2-body",
+        "type": "text",
+        "x": 370,
+        "y": 577,
+        "w": 1150,
+        "h": 92,
+        "content": "포털·스폰·퀘스트와의 접점",
+        "size": 30
+      },
+      {
+        "name": "footer",
+        "type": "text",
+        "x": 80,
+        "y": 856,
+        "w": 1150,
+        "h": 28,
+        "content": "안성찬  /  비주얼사례형",
+        "size": 18
+      },
+      {
+        "name": "page",
+        "type": "text",
+        "x": 1400,
+        "y": 854,
+        "w": 120,
+        "h": 30,
+        "content": "04 / 10",
+        "size": 20
+      }
+    ]
+  },
+  {
+    "deck": "03",
+    "page": 5,
+    "kind": "hero",
+    "issues": [],
+    "objects": [
+      {
+        "name": "eyebrow",
+        "type": "text",
+        "x": 80,
+        "y": 44,
+        "w": 1380,
+        "h": 30,
+        "content": "CASE 02 / ENVIRONMENT",
+        "size": 20
+      },
+      {
+        "name": "title",
+        "type": "text",
+        "x": 80,
+        "y": 94,
+        "w": 1440,
+        "h": 76,
+        "content": "완성된 공간의 접근 흐름을 확인합니다",
+        "size": 48
+      },
+      {
+        "name": "intro",
+        "type": "text",
+        "x": 80,
+        "y": 182,
+        "w": 1440,
+        "h": 62,
+        "content": "플레이 영역과 이동 경로를 구현된 환경에서 확인했습니다.",
+        "size": 28
+      },
+      {
+        "name": "evidence-env",
+        "type": "image",
+        "x": 319.9558521560575,
+        "y": 264,
+        "w": 960.088295687885,
+        "h": 498.99999999999994
+      },
+      {
+        "name": "caption",
+        "type": "text",
+        "x": 80,
+        "y": 789,
+        "w": 1440,
+        "h": 34,
+        "content": "완성 환경에서 기획 의도와 실제 진행 흐름 검수",
+        "size": 22
+      },
+      {
+        "name": "footer",
+        "type": "text",
+        "x": 80,
+        "y": 856,
+        "w": 1150,
+        "h": 28,
+        "content": "안성찬  /  비주얼사례형",
+        "size": 18
+      },
+      {
+        "name": "page",
+        "type": "text",
+        "x": 1400,
+        "y": 854,
+        "w": 120,
+        "h": 30,
+        "content": "05 / 10",
+        "size": 20
+      }
+    ]
+  },
+  {
+    "deck": "03",
+    "page": 6,
+    "kind": "rows",
+    "issues": [],
+    "objects": [
+      {
+        "name": "eyebrow",
+        "type": "text",
+        "x": 80,
+        "y": 44,
+        "w": 1380,
+        "h": 30,
+        "content": "CASE 02 / BUILD REVIEW",
+        "size": 20
+      },
+      {
+        "name": "title",
+        "type": "text",
+        "x": 80,
+        "y": 94,
+        "w": 1440,
+        "h": 76,
+        "content": "환경 반영 뒤에도 기획 의도를 확인합니다",
+        "size": 48
+      },
+      {
+        "name": "intro",
+        "type": "text",
+        "x": 80,
+        "y": 182,
+        "w": 1440,
+        "h": 62,
+        "content": "접근·가독성·진행 결과를 기준으로 검수했습니다.",
+        "size": 28
+      },
+      {
+        "name": "item-0-label",
+        "type": "text",
+        "x": 80,
+        "y": 300,
+        "w": 245,
+        "h": 62,
+        "content": "접근",
+        "size": 32
+      },
+      {
+        "name": "item-0-body",
+        "type": "text",
+        "x": 370,
+        "y": 300,
+        "w": 1150,
+        "h": 92,
+        "content": "시작 지점에서 기능으로 향하는 흐름",
+        "size": 30
+      },
+      {
+        "name": "item-1-label",
+        "type": "text",
+        "x": 80,
+        "y": 435,
+        "w": 245,
+        "h": 62,
+        "content": "가독성",
+        "size": 32
+      },
+      {
+        "name": "item-1-body",
+        "type": "text",
+        "x": 370,
+        "y": 435,
+        "w": 1150,
+        "h": 92,
+        "content": "이동 경로와 공간 목적의 명확성",
+        "size": 30
+      },
+      {
+        "name": "item-2-label",
+        "type": "text",
+        "x": 80,
+        "y": 570,
+        "w": 245,
+        "h": 62,
+        "content": "재확인",
+        "size": 32
+      },
+      {
+        "name": "item-2-body",
+        "type": "text",
+        "x": 370,
+        "y": 570,
+        "w": 1150,
+        "h": 92,
+        "content": "환경 반영 뒤 빌드에서 진행 결과 확인",
+        "size": 30
+      },
+      {
+        "name": "footer",
+        "type": "text",
+        "x": 80,
+        "y": 856,
+        "w": 1150,
+        "h": 28,
+        "content": "안성찬  /  비주얼사례형",
+        "size": 18
+      },
+      {
+        "name": "page",
+        "type": "text",
+        "x": 1400,
+        "y": 854,
+        "w": 120,
+        "h": 30,
+        "content": "06 / 10",
+        "size": 20
+      }
+    ]
+  },
+  {
+    "deck": "03",
+    "page": 7,
+    "kind": "hero",
+    "issues": [],
+    "objects": [
+      {
+        "name": "eyebrow",
+        "type": "text",
+        "x": 80,
+        "y": 44,
+        "w": 1380,
+        "h": 30,
+        "content": "CASE 03 / COMBAT BLOCKOUT",
+        "size": 20
+      },
+      {
+        "name": "title",
+        "type": "text",
+        "x": 80,
+        "y": 94,
+        "w": 1440,
+        "h": 76,
+        "content": "경로·장애물·스폰을 함께 검토합니다",
+        "size": 48
+      },
+      {
+        "name": "intro",
+        "type": "text",
+        "x": 80,
+        "y": 182,
+        "w": 1440,
+        "h": 62,
+        "content": "각 요소를 전투 영역과의 관계 속에서 확인했습니다.",
+        "size": 28
+      },
+      {
+        "name": "evidence-combat",
+        "type": "image",
+        "x": 415.15684315684314,
+        "y": 264,
+        "w": 769.6863136863137,
+        "h": 499
+      },
+      {
+        "name": "caption",
+        "type": "text",
+        "x": 80,
+        "y": 789,
+        "w": 1440,
+        "h": 34,
+        "content": "전투 공간 블록아웃 — 경로와 전투 영역, 스폰 연결 검토",
+        "size": 22
+      },
+      {
+        "name": "footer",
+        "type": "text",
+        "x": 80,
+        "y": 856,
+        "w": 1150,
+        "h": 28,
+        "content": "안성찬  /  비주얼사례형",
+        "size": 18
+      },
+      {
+        "name": "page",
+        "type": "text",
+        "x": 1400,
+        "y": 854,
+        "w": 120,
+        "h": 30,
+        "content": "07 / 10",
+        "size": 20
+      }
+    ]
+  },
+  {
+    "deck": "03",
+    "page": 8,
+    "kind": "editorial",
+    "issues": [],
+    "objects": [
+      {
+        "name": "eyebrow",
+        "type": "text",
+        "x": 80,
+        "y": 54,
+        "w": 1440,
+        "h": 30,
+        "content": "CASE 03 / FLOW",
+        "size": 20
+      },
+      {
+        "name": "title",
+        "type": "text",
+        "x": 80,
+        "y": 140,
+        "w": 1440,
+        "h": 172,
+        "content": "전투가 일어나는 위치와\n이동 흐름을 함께 봅니다.",
+        "size": 62
+      },
+      {
+        "name": "item-0-label",
+        "type": "text",
+        "x": 80,
+        "y": 377,
+        "w": 245,
+        "h": 62,
+        "content": "경로",
+        "size": 32
+      },
+      {
+        "name": "item-0-body",
+        "type": "text",
+        "x": 370,
+        "y": 377,
+        "w": 1150,
+        "h": 92,
+        "content": "플레이어가 이동하는 방향과 선택지",
+        "size": 30
+      },
+      {
+        "name": "item-1-label",
+        "type": "text",
+        "x": 80,
+        "y": 477,
+        "w": 245,
+        "h": 62,
+        "content": "영역",
+        "size": 32
+      },
+      {
+        "name": "item-1-body",
+        "type": "text",
+        "x": 370,
+        "y": 477,
+        "w": 1150,
+        "h": 92,
+        "content": "스폰 위치와 전투 영역의 관계",
+        "size": 30
+      },
+      {
+        "name": "item-2-label",
+        "type": "text",
+        "x": 80,
+        "y": 577,
+        "w": 245,
+        "h": 62,
+        "content": "진행",
+        "size": 32
+      },
+      {
+        "name": "item-2-body",
+        "type": "text",
+        "x": 370,
+        "y": 577,
+        "w": 1150,
+        "h": 92,
+        "content": "퀘스트·포털·후속 동선과의 연결",
+        "size": 30
+      },
+      {
+        "name": "footer",
+        "type": "text",
+        "x": 80,
+        "y": 856,
+        "w": 1150,
+        "h": 28,
+        "content": "안성찬  /  비주얼사례형",
+        "size": 18
+      },
+      {
+        "name": "page",
+        "type": "text",
+        "x": 1400,
+        "y": 854,
+        "w": 120,
+        "h": 30,
+        "content": "08 / 10",
+        "size": 20
+      }
+    ]
+  },
+  {
+    "deck": "03",
+    "page": 9,
+    "kind": "hero",
+    "issues": [],
+    "objects": [
+      {
+        "name": "eyebrow",
+        "type": "text",
+        "x": 80,
+        "y": 44,
+        "w": 1380,
+        "h": 30,
+        "content": "CASE 04 / TERRAIN",
+        "size": 20
+      },
+      {
+        "name": "title",
+        "type": "text",
+        "x": 80,
+        "y": 94,
+        "w": 1440,
+        "h": 76,
+        "content": "지형의 높낮이와 길의 연결을 검수합니다",
+        "size": 48
+      },
+      {
+        "name": "intro",
+        "type": "text",
+        "x": 80,
+        "y": 182,
+        "w": 1440,
+        "h": 62,
+        "content": "완성된 지형과 경로를 플레이 경험의 일부로 확인했습니다.",
+        "size": 28
+      },
+      {
+        "name": "evidence-terrain",
+        "type": "image",
+        "x": 356.68012752391076,
+        "y": 264,
+        "w": 886.6397449521785,
+        "h": 499
+      },
+      {
+        "name": "caption",
+        "type": "text",
+        "x": 80,
+        "y": 789,
+        "w": 1440,
+        "h": 34,
+        "content": "지형·경로의 전체 구조와 플레이 영역 검토",
+        "size": 22
+      },
+      {
+        "name": "footer",
+        "type": "text",
+        "x": 80,
+        "y": 856,
+        "w": 1150,
+        "h": 28,
+        "content": "안성찬  /  비주얼사례형",
+        "size": 18
+      },
+      {
+        "name": "page",
+        "type": "text",
+        "x": 1400,
+        "y": 854,
+        "w": 120,
+        "h": 30,
+        "content": "09 / 10",
+        "size": 20
+      }
+    ]
+  },
+  {
+    "deck": "03",
+    "page": 10,
+    "kind": "closing",
+    "issues": [],
+    "objects": [
+      {
+        "name": "eyebrow",
+        "type": "text",
+        "x": 80,
+        "y": 54,
+        "w": 1440,
+        "h": 30,
+        "content": "HOW I WORK",
+        "size": 20
+      },
+      {
+        "name": "title",
+        "type": "text",
+        "x": 80,
+        "y": 140,
+        "w": 1440,
+        "h": 172,
+        "content": "설계한 의도를 구현 기준으로,\n실제 플레이 흐름에서 확인합니다.",
+        "size": 62
+      },
+      {
+        "name": "item-0-label",
+        "type": "text",
+        "x": 80,
+        "y": 377,
+        "w": 245,
+        "h": 62,
+        "content": "공간 설계",
+        "size": 32
+      },
+      {
+        "name": "item-0-body",
+        "type": "text",
+        "x": 370,
+        "y": 377,
+        "w": 1150,
+        "h": 92,
+        "content": "플레이가 일어나는 구조를 구성",
+        "size": 30
+      },
+      {
+        "name": "item-1-label",
+        "type": "text",
+        "x": 80,
+        "y": 477,
+        "w": 245,
+        "h": 62,
+        "content": "데이터 연결",
+        "size": 32
+      },
+      {
+        "name": "item-1-body",
+        "type": "text",
+        "x": 370,
+        "y": 477,
+        "w": 1150,
+        "h": 92,
+        "content": "콘텐츠 데이터와 공간의 관계 확인",
+        "size": 30
+      },
+      {
+        "name": "item-2-label",
+        "type": "text",
+        "x": 80,
+        "y": 577,
+        "w": 245,
+        "h": 62,
+        "content": "빌드 검수",
+        "size": 32
+      },
+      {
+        "name": "item-2-body",
+        "type": "text",
+        "x": 370,
+        "y": 577,
+        "w": 1150,
+        "h": 92,
+        "content": "구현 결과에서 진입·진행·완료 점검",
+        "size": 30
+      },
+      {
+        "name": "name",
+        "type": "text",
+        "x": 80,
+        "y": 721,
+        "w": 1440,
+        "h": 43,
+        "content": "안성찬  |  레벨·콘텐츠 기획",
+        "size": 28
+      },
+      {
+        "name": "contact-note",
+        "type": "text",
+        "x": 80,
+        "y": 775,
+        "w": 1440,
+        "h": 36,
+        "content": "상세 경력과 연락처는 함께 제출하는 이력서에 기재",
+        "size": 22
+      },
+      {
+        "name": "footer",
+        "type": "text",
+        "x": 80,
+        "y": 856,
+        "w": 1150,
+        "h": 28,
+        "content": "안성찬  /  비주얼사례형",
+        "size": 18
+      },
+      {
+        "name": "page",
+        "type": "text",
+        "x": 1400,
+        "y": 854,
+        "w": 120,
+        "h": 30,
+        "content": "10 / 10",
+        "size": 20
+      }
+    ]
+  }
+]

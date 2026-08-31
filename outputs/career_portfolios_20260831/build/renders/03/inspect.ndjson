@@ -1,0 +1,99 @@
+{"kind":"slide","id":"sl/83b8rt","slide":1,"title":"SELECTED WORK / LEVEL & CONTENT","textShapes":5}
+{"kind":"textbox","id":"sh/lkn6587a","slide":1,"name":"eyebrow","text":"SELECTED WORK / LEVEL & CONTENT","textPreview":"SELECTED WORK / LEVEL & CONTENT","textChars":31,"textLines":1,"bbox":[80,54,1440,32]}
+{"kind":"textbox","id":"sh/yhw7utoz","slide":1,"name":"title","text":"공간을 설계하고,\n플레이에서 확인합니다.","textPreview":"공간을 설계하고, | 플레이에서 확인합니다.","textChars":22,"textLines":2,"bbox":[80,117,1440,180]}
+{"kind":"textbox","id":"sh/zi5o3ypk","slide":1,"name":"name","text":"안성찬  |  레벨·콘텐츠 기획","textPreview":"안성찬  |  레벨·콘텐츠 기획","textChars":17,"textLines":1,"bbox":[80,318,1400,52]}
+{"kind":"textbox","id":"sh/mlw7ytov","slide":1,"name":"footer","text":"안성찬  /  비주얼사례형","textPreview":"안성찬  /  비주얼사례형","textChars":14,"textLines":1,"bbox":[80,856,1150,28]}
+{"kind":"textbox","id":"sh/7mpo7y5g","slide":1,"name":"page","text":"01 / 10","textPreview":"01 / 10","textChars":7,"textLines":1,"bbox":[1400,854,120,30]}
+{"kind":"image","id":"im/tszq1gve","slide":1,"name":"","alt":"완성 지형과 경로 원본","bbox":[422.42,385,755.15,425]}
+{"kind":"slide","id":"sl/9p1h7q","slide":2,"title":"MY CONTRIBUTION","textShapes":12}
+{"kind":"textbox","id":"sh/mxonyxsr","slide":2,"name":"eyebrow","text":"MY CONTRIBUTION","textPreview":"MY CONTRIBUTION","textChars":15,"textLines":1,"bbox":[80,44,1380,30]}
+{"kind":"textbox","id":"sh/90f6tsri","slide":2,"name":"title","text":"공간 구성부터 데이터 연결과 검수까지","textPreview":"공간 구성부터 데이터 연결과 검수까지","textChars":20,"textLines":1,"bbox":[80,94,1440,76]}
+{"kind":"textbox","id":"sh/8z650nax","slide":2,"name":"intro","text":"레벨·콘텐츠 기획자로 작업에 참여했습니다.","textPreview":"레벨·콘텐츠 기획자로 작업에 참여했습니다.","textChars":23,"textLines":1,"bbox":[80,182,1440,62]}
+{"kind":"textbox","id":"sh/zuxoni9g","slide":2,"name":"item-0-label","text":"설계 대상","textPreview":"설계 대상","textChars":5,"textLines":1,"bbox":[80,300,245,62]}
+{"kind":"textbox","id":"sh/yt4nudsv","slide":2,"name":"item-0-body","text":"필드·던전·퀘스트·전투 공간","textPreview":"필드·던전·퀘스트·전투 공간","textChars":15,"textLines":1,"bbox":[370,300,1150,92]}
+{"kind":"textbox","id":"sh/0v65wnal","slide":2,"name":"item-1-label","text":"판단 기준","textPreview":"판단 기준","textChars":5,"textLines":1,"bbox":[80,426,245,62]}
+{"kind":"textbox","id":"sh/b6dojy94","slide":2,"name":"item-1-body","text":"이동 동선·기능 접근성·진행 연결","textPreview":"이동 동선·기능 접근성·진행 연결","textChars":18,"textLines":1,"bbox":[370,426,1150,92]}
+{"kind":"textbox","id":"sh/0bal03m9","slide":2,"name":"item-2-label","text":"확인 방식","textPreview":"확인 방식","textChars":5,"textLines":1,"bbox":[80,552,245,62]}
+{"kind":"textbox","id":"sh/1cjmt83u","slide":2,"name":"item-2-body","text":"Unity 빌드의 진입·진행·완료 점검","textPreview":"Unity 빌드의 진입·진행·완료 점검","textChars":21,"textLines":1,"bbox":[370,552,1150,92]}
+{"kind":"textbox","id":"sh/e9s3yd43","slide":2,"name":"scope-note","text":"담당 기여: 기획 및 검수. 수록 화면의 아트 리소스는 팀 제작물입니다.","textPreview":"담당 기여: 기획 및 검수. 수록 화면의 아트 리소스는 팀 제작물입니다.","textChars":40,"textLines":1,"bbox":[80,771,1440,52]}
+{"kind":"textbox","id":"sh/s7alw3md","slide":2,"name":"footer","text":"안성찬  /  비주얼사례형","textPreview":"안성찬  /  비주얼사례형","textChars":14,"textLines":1,"bbox":[80,856,1150,28]}
+{"kind":"textbox","id":"sh/d8jmp83y","slide":2,"name":"page","text":"02 / 10","textPreview":"02 / 10","textChars":7,"textLines":1,"bbox":[1400,854,120,30]}
+{"kind":"slide","id":"sl/30sawu","slide":3,"title":"CASE 01 / BLOCKOUT","textShapes":6}
+{"kind":"textbox","id":"sh/rats32xk","slide":3,"name":"eyebrow","text":"CASE 01 / BLOCKOUT","textPreview":"CASE 01 / BLOCKOUT","textChars":18,"textLines":1,"bbox":[80,44,1380,30]}
+{"kind":"textbox","id":"sh/sbm9w7y5","slide":3,"name":"title","text":"완성 화면 이전에 공간 구조를 검토합니다","textPreview":"완성 화면 이전에 공간 구조를 검토합니다","textChars":22,"textLines":1,"bbox":[80,94,1440,76]}
+{"kind":"textbox","id":"sh/tcva5cfq","slide":3,"name":"intro","text":"NPC·오브젝트·지형의 관계와 이동·상호작용 경로를 확인했습니다.","textPreview":"NPC·오브젝트·지형의 관계와 이동·상호작용 경로를 확인했습니다.","textChars":36,"textLines":1,"bbox":[80,182,1440,62]}
+{"kind":"textbox","id":"sh/jmt8z2xo","slide":3,"name":"caption","text":"환경 요소 배치를 위한 공간의 기본 구성과 동선 검토","textPreview":"환경 요소 배치를 위한 공간의 기본 구성과 동선 검토","textChars":29,"textLines":1,"bbox":[80,789,1440,34]}
+{"kind":"textbox","id":"sh/5obq1cfu","slide":3,"name":"footer","text":"안성찬  /  비주얼사례형","textPreview":"안성찬  /  비주얼사례형","textChars":14,"textLines":1,"bbox":[80,856,1150,28]}
+{"kind":"textbox","id":"sh/uh0rmxg7","slide":3,"name":"page","text":"03 / 10","textPreview":"03 / 10","textChars":7,"textLines":1,"bbox":[1400,854,120,30]}
+{"kind":"image","id":"im/ba1sn6dw","slide":3,"name":"","alt":"환경 블록아웃 원본","bbox":[332.58,264,934.84,499]}
+{"kind":"slide","id":"sl/q4gn8q","slide":4,"title":"CASE 01 / DESIGN JUDGMENT","textShapes":10}
+{"kind":"textbox","id":"sh/v2h8fedo","slide":4,"name":"eyebrow","text":"CASE 01 / DESIGN JUDGMENT","textPreview":"CASE 01 / DESIGN JUDGMENT","textChars":25,"textLines":1,"bbox":[80,54,1440,30]}
+{"kind":"textbox","id":"sh/w3qp8ju9","slide":4,"name":"title","text":"배치된 요소가 실제 진행과\n연결되는지 봅니다.","textPreview":"배치된 요소가 실제 진행과 | 연결되는지 봅니다.","textChars":25,"textLines":2,"bbox":[80,140,1440,172]}
+{"kind":"textbox","id":"sh/h4zqhovu","slide":4,"name":"item-0-label","text":"공간","textPreview":"공간","textChars":2,"textLines":1,"bbox":[80,377,245,62]}
+{"kind":"textbox","id":"sh/mxo729c7","slide":4,"name":"item-0-body","text":"NPC·오브젝트·지형의 관계","textPreview":"NPC·오브젝트·지형의 관계","textChars":15,"textLines":1,"bbox":[370,377,1150,92]}
+{"kind":"textbox","id":"sh/8zqp4jud","slide":4,"name":"item-1-label","text":"동선","textPreview":"동선","textChars":2,"textLines":1,"bbox":[80,477,245,62]}
+{"kind":"textbox","id":"sh/90zqdovy","slide":4,"name":"item-1-body","text":"이동과 상호작용으로 이어지는 흐름","textPreview":"이동과 상호작용으로 이어지는 흐름","textChars":18,"textLines":1,"bbox":[370,477,1150,92]}
+{"kind":"textbox","id":"sh/ru18nydw","slide":4,"name":"item-2-label","text":"데이터","textPreview":"데이터","textChars":3,"textLines":1,"bbox":[80,577,245,62]}
+{"kind":"textbox","id":"sh/vipsj2d8","slide":4,"name":"item-2-body","text":"포털·스폰·퀘스트와의 접점","textPreview":"포털·스폰·퀘스트와의 접점","textChars":14,"textLines":1,"bbox":[370,577,1150,92]}
+{"kind":"textbox","id":"sh/xkrulcve","slide":4,"name":"footer","text":"안성찬  /  비주얼사례형","textPreview":"안성찬  /  비주얼사례형","textChars":14,"textLines":1,"bbox":[80,856,1150,28]}
+{"kind":"textbox","id":"sh/wjitc7et","slide":4,"name":"page","text":"04 / 10","textPreview":"04 / 10","textChars":7,"textLines":1,"bbox":[1400,854,120,30]}
+{"kind":"slide","id":"sl/d22dcm","slide":5,"title":"CASE 02 / ENVIRONMENT","textShapes":6}
+{"kind":"textbox","id":"sh/u18j69sf","slide":5,"name":"eyebrow","text":"CASE 02 / ENVIRONMENT","textPreview":"CASE 02 / ENVIRONMENT","textChars":21,"textLines":1,"bbox":[80,44,1380,30]}
+{"kind":"textbox","id":"sh/h4j214r6","slide":5,"name":"title","text":"완성된 공간의 접근 흐름을 확인합니다","textPreview":"완성된 공간의 접근 흐름을 확인합니다","textChars":20,"textLines":1,"bbox":[80,94,1440,76]}
+{"kind":"textbox","id":"sh/g3q18jal","slide":5,"name":"intro","text":"플레이 영역과 이동 경로를 구현된 환경에서 확인했습니다.","textPreview":"플레이 영역과 이동 경로를 구현된 환경에서 확인했습니다.","textChars":31,"textLines":1,"bbox":[80,182,1440,62]}
+{"kind":"textbox","id":"sh/ipsja98r","slide":5,"name":"caption","text":"완성 환경에서 기획 의도와 실제 진행 흐름 검수","textPreview":"완성 환경에서 기획 의도와 실제 진행 흐름 검수","textChars":26,"textLines":1,"bbox":[80,789,1440,34]}
+{"kind":"textbox","id":"sh/4ra1cjqh","slide":5,"name":"footer","text":"안성찬  /  비주얼사례형","textPreview":"안성찬  /  비주얼사례형","textChars":14,"textLines":1,"bbox":[80,856,1150,28]}
+{"kind":"textbox","id":"sh/jux0ru9s","slide":5,"name":"page","text":"05 / 10","textPreview":"05 / 10","textChars":7,"textLines":1,"bbox":[1400,854,120,30]}
+{"kind":"image","id":"im/ipwr25w7","slide":5,"name":"","alt":"구현된 환경 원본","bbox":[319.96,264,960.09,499]}
+{"kind":"slide","id":"sl/pwhexp","slide":6,"title":"CASE 02 / BUILD REVIEW","textShapes":11}
+{"kind":"textbox","id":"sh/gbm1w3m1","slide":6,"name":"eyebrow","text":"CASE 02 / BUILD REVIEW","textPreview":"CASE 02 / BUILD REVIEW","textChars":22,"textLines":1,"bbox":[80,44,1380,30]}
+{"kind":"textbox","id":"sh/fadknylg","slide":6,"name":"title","text":"환경 반영 뒤에도 기획 의도를 확인합니다","textPreview":"환경 반영 뒤에도 기획 의도를 확인합니다","textChars":22,"textLines":1,"bbox":[80,94,1440,76]}
+{"kind":"textbox","id":"sh/e94jud4b","slide":6,"name":"intro","text":"접근·가독성·진행 결과를 기준으로 검수했습니다.","textPreview":"접근·가독성·진행 결과를 기준으로 검수했습니다.","textChars":26,"textLines":1,"bbox":[80,182,1440,62]}
+{"kind":"textbox","id":"sh/pgf2ts3y","slide":6,"name":"item-0-label","text":"접근","textPreview":"접근","textChars":2,"textLines":1,"bbox":[80,300,245,62]}
+{"kind":"textbox","id":"sh/of6l0nmd","slide":6,"name":"item-0-body","text":"시작 지점에서 기능으로 향하는 흐름","textPreview":"시작 지점에서 기능으로 향하는 흐름","textChars":19,"textLines":1,"bbox":[370,300,1150,92]}
+{"kind":"textbox","id":"sh/2dojyd47","slide":6,"name":"item-1-label","text":"가독성","textPreview":"가독성","textChars":3,"textLines":1,"bbox":[80,435,245,62]}
+{"kind":"textbox","id":"sh/d4z2xs3u","slide":6,"name":"item-1-body","text":"이동 경로와 공간 목적의 명확성","textPreview":"이동 경로와 공간 목적의 명확성","textChars":17,"textLines":1,"bbox":[370,435,1150,92]}
+{"kind":"textbox","id":"sh/yhwju9sj","slide":6,"name":"item-2-label","text":"재확인","textPreview":"재확인","textChars":3,"textLines":1,"bbox":[80,570,245,62]}
+{"kind":"textbox","id":"sh/zi50ne94","slide":6,"name":"item-2-body","text":"환경 반영 뒤 빌드에서 진행 결과 확인","textPreview":"환경 반영 뒤 빌드에서 진행 결과 확인","textChars":21,"textLines":1,"bbox":[370,570,1150,92]}
+{"kind":"textbox","id":"sh/lknip4ra","slide":6,"name":"footer","text":"안성찬  /  비주얼사례형","textPreview":"안성찬  /  비주얼사례형","textChars":14,"textLines":1,"bbox":[80,856,1150,28]}
+{"kind":"textbox","id":"sh/mlwjy9sv","slide":6,"name":"page","text":"06 / 10","textPreview":"06 / 10","textChars":7,"textLines":1,"bbox":[1400,854,120,30]}
+{"kind":"slide","id":"sl/979a3m","slide":7,"title":"CASE 03 / COMBAT BLOCKOUT","textShapes":6}
+{"kind":"textbox","id":"sh/s3610vu9","slide":7,"name":"eyebrow","text":"CASE 03 / COMBAT BLOCKOUT","textPreview":"CASE 03 / COMBAT BLOCKOUT","textChars":25,"textLines":1,"bbox":[80,44,1380,30]}
+{"kind":"textbox","id":"sh/72dk7qd4","slide":7,"name":"title","text":"경로·장애물·스폰을 함께 검토합니다","textPreview":"경로·장애물·스폰을 함께 검토합니다","textChars":19,"textLines":1,"bbox":[80,94,1440,76]}
+{"kind":"textbox","id":"sh/6h4jy5cj","slide":7,"name":"intro","text":"각 요소를 전투 영역과의 관계 속에서 확인했습니다.","textPreview":"각 요소를 전투 영역과의 관계 속에서 확인했습니다.","textChars":28,"textLines":1,"bbox":[80,182,1440,62]}
+{"kind":"textbox","id":"sh/kfm1wvud","slide":7,"name":"caption","text":"전투 공간 블록아웃 — 경로와 전투 영역, 스폰 연결 검토","textPreview":"전투 공간 블록아웃 — 경로와 전투 영역, 스폰 연결 검토","textChars":32,"textLines":1,"bbox":[80,789,1440,34]}
+{"kind":"textbox","id":"sh/id4julw7","slide":7,"name":"footer","text":"안성찬  /  비주얼사례형","textPreview":"안성찬  /  비주얼사례형","textChars":14,"textLines":1,"bbox":[80,856,1150,28]}
+{"kind":"textbox","id":"sh/pcz2hkv2","slide":7,"name":"page","text":"07 / 10","textPreview":"07 / 10","textChars":7,"textLines":1,"bbox":[1400,854,120,30]}
+{"kind":"image","id":"im/sjix4ba1","slide":7,"name":"","alt":"전투 공간 블록아웃 원본","bbox":[415.16,264,769.69,499]}
+{"kind":"slide","id":"sl/e207m0","slide":8,"title":"CASE 03 / FLOW","textShapes":10}
+{"kind":"textbox","id":"sh/rq1grepg","slide":8,"name":"eyebrow","text":"CASE 03 / FLOW","textPreview":"CASE 03 / FLOW","textChars":14,"textLines":1,"bbox":[80,54,1440,30]}
+{"kind":"textbox","id":"sh/sraxkj61","slide":8,"name":"title","text":"전투가 일어나는 위치와\n이동 흐름을 함께 봅니다.","textPreview":"전투가 일어나는 위치와 | 이동 흐름을 함께 봅니다.","textChars":27,"textLines":2,"bbox":[80,140,1440,172]}
+{"kind":"textbox","id":"sh/dsjyto76","slide":8,"name":"item-0-label","text":"경로","textPreview":"경로","textChars":2,"textLines":1,"bbox":[80,377,245,62]}
+{"kind":"textbox","id":"sh/i18fe9oj","slide":8,"name":"item-0-body","text":"플레이어가 이동하는 방향과 선택지","textPreview":"플레이어가 이동하는 방향과 선택지","textChars":18,"textLines":1,"bbox":[370,377,1150,92]}
+{"kind":"textbox","id":"sh/4naxgz6p","slide":8,"name":"item-1-label","text":"영역","textPreview":"영역","textChars":2,"textLines":1,"bbox":[80,477,245,62]}
+{"kind":"textbox","id":"sh/5ojep47a","slide":8,"name":"item-1-body","text":"스폰 위치와 전투 영역의 관계","textPreview":"스폰 위치와 전투 영역의 관계","textChars":16,"textLines":1,"bbox":[370,477,1150,92]}
+{"kind":"textbox","id":"sh/nylgzy5o","slide":8,"name":"item-2-label","text":"진행","textPreview":"진행","textChars":2,"textLines":1,"bbox":[80,577,245,62]}
+{"kind":"textbox","id":"sh/fu1wzm1k","slide":8,"name":"item-2-body","text":"퀘스트·포털·후속 동선과의 연결","textPreview":"퀘스트·포털·후속 동선과의 연결","textChars":17,"textLines":1,"bbox":[370,577,1150,92]}
+{"kind":"textbox","id":"sh/1wje1wjq","slide":8,"name":"footer","text":"안성찬  /  비주얼사례형","textPreview":"안성찬  /  비주얼사례형","textChars":14,"textLines":1,"bbox":[80,856,1150,28]}
+{"kind":"textbox","id":"sh/gvaxsr25","slide":8,"name":"page","text":"08 / 10","textPreview":"08 / 10","textChars":7,"textLines":1,"bbox":[1400,854,120,30]}
+{"kind":"slide","id":"sl/qz1cui","slide":9,"title":"CASE 04 / TERRAIN","textShapes":6}
+{"kind":"textbox","id":"sh/pkju14v2","slide":9,"name":"eyebrow","text":"CASE 04 / TERRAIN","textPreview":"CASE 04 / TERRAIN","textChars":17,"textLines":1,"bbox":[80,44,1380,30]}
+{"kind":"textbox","id":"sh/2xsbq9wb","slide":9,"name":"title","text":"지형의 높낮이와 길의 연결을 검수합니다","textPreview":"지형의 높낮이와 길의 연결을 검수합니다","textChars":21,"textLines":1,"bbox":[80,94,1440,76]}
+{"kind":"textbox","id":"sh/3y1czedw","slide":9,"name":"intro","text":"완성된 지형과 경로를 플레이 경험의 일부로 확인했습니다.","textPreview":"완성된 지형과 경로를 플레이 경험의 일부로 확인했습니다.","textChars":31,"textLines":1,"bbox":[80,182,1440,62]}
+{"kind":"textbox","id":"sh/xo3u5ove","slide":9,"name":"caption","text":"지형·경로의 전체 구조와 플레이 영역 검토","textPreview":"지형·경로의 전체 구조와 플레이 영역 검토","textChars":23,"textLines":1,"bbox":[80,789,1440,34]}
+{"kind":"textbox","id":"sh/bmlc3ed8","slide":9,"name":"footer","text":"안성찬  /  비주얼사례형","textPreview":"안성찬  /  비주얼사례형","textChars":14,"textLines":1,"bbox":[80,856,1150,28]}
+{"kind":"textbox","id":"sh/krud03up","slide":9,"name":"page","text":"09 / 10","textPreview":"09 / 10","textChars":7,"textLines":1,"bbox":[1400,854,120,30]}
+{"kind":"image","id":"im/t8fm5s7q","slide":9,"name":"","alt":"완성 지형과 경로 원본","bbox":[356.68,264,886.64,499]}
+{"kind":"slide","id":"sl/ogsvki","slide":10,"title":"HOW I WORK","textShapes":12}
+{"kind":"textbox","id":"sh/nm5o32pw","slide":10,"name":"eyebrow","text":"HOW I WORK","textPreview":"HOW I WORK","textChars":10,"textLines":1,"bbox":[80,54,1440,30]}
+{"kind":"textbox","id":"sh/o7epwn6h","slide":10,"name":"title","text":"설계한 의도를 구현 기준으로,\n실제 플레이 흐름에서 확인합니다.","textPreview":"설계한 의도를 구현 기준으로, | 실제 플레이 흐름에서 확인합니다.","textChars":35,"textLines":2,"bbox":[80,140,1440,172]}
+{"kind":"textbox","id":"sh/p8n65s72","slide":10,"name":"item-0-label","text":"공간 설계","textPreview":"공간 설계","textChars":5,"textLines":1,"bbox":[80,377,245,62]}
+{"kind":"textbox","id":"sh/ehc76dof","slide":10,"name":"item-0-body","text":"플레이가 일어나는 구조를 구성","textPreview":"플레이가 일어나는 구조를 구성","textChars":16,"textLines":1,"bbox":[370,377,1150,92]}
+{"kind":"textbox","id":"sh/0jupsn6l","slide":10,"name":"item-1-label","text":"데이터 연결","textPreview":"데이터 연결","textChars":6,"textLines":1,"bbox":[80,477,245,62]}
+{"kind":"textbox","id":"sh/1k361s76","slide":10,"name":"item-1-body","text":"콘텐츠 데이터와 공간의 관계 확인","textPreview":"콘텐츠 데이터와 공간의 관계 확인","textChars":18,"textLines":1,"bbox":[370,477,1150,92]}
+{"kind":"textbox","id":"sh/zep8bmp4","slide":10,"name":"item-2-label","text":"빌드 검수","textPreview":"빌드 검수","textChars":5,"textLines":1,"bbox":[80,577,245,62]}
+{"kind":"textbox","id":"sh/72dsfmt4","slide":10,"name":"item-2-body","text":"구현 결과에서 진입·진행·완료 점검","textPreview":"구현 결과에서 진입·진행·완료 점검","textChars":19,"textLines":1,"bbox":[370,577,1150,92]}
+{"kind":"textbox","id":"sh/614r6hsz","slide":10,"name":"name","text":"안성찬  |  레벨·콘텐츠 기획","textPreview":"안성찬  |  레벨·콘텐츠 기획","textChars":17,"textLines":1,"bbox":[80,721,1440,43]}
+{"kind":"textbox","id":"sh/tovahwba","slide":10,"name":"contact-note","text":"상세 경력과 연락처는 함께 제출하는 이력서에 기재","textPreview":"상세 경력과 연락처는 함께 제출하는 이력서에 기재","textChars":27,"textLines":1,"bbox":[80,775,1440,36]}
+{"kind":"textbox","id":"sh/fqdsj69g","slide":10,"name":"footer","text":"안성찬  /  비주얼사례형","textPreview":"안성찬  /  비주얼사례형","textChars":14,"textLines":1,"bbox":[80,856,1150,28]}
+{"kind":"textbox","id":"sh/up4ra1sv","slide":10,"name":"page","text":"10 / 10","textPreview":"10 / 10","textChars":7,"textLines":1,"bbox":[1400,854,120,30]}

@@ -1,0 +1,107 @@
+{"kind":"slide","id":"sl/a305qv","slide":1,"title":"LEVEL & CONTENT PLANNING","textShapes":6}
+{"kind":"textbox","id":"sh/idwva9gf","slide":1,"name":"eyebrow","text":"LEVEL & CONTENT PLANNING","textPreview":"LEVEL & CONTENT PLANNING","textChars":24,"textLines":1,"bbox":[80,54,1440,32]}
+{"kind":"textbox","id":"sh/5gnu5of6","slide":1,"name":"title","text":"공간과 콘텐츠를 연결하고,\n플레이로 검증하는 기획자","textPreview":"공간과 콘텐츠를 연결하고, | 플레이로 검증하는 기획자","textChars":28,"textLines":2,"bbox":[80,145,1440,175]}
+{"kind":"textbox","id":"sh/kfedcjyl","slide":1,"name":"name","text":"안성찬","textPreview":"안성찬","textChars":3,"textLines":1,"bbox":[80,423,520,75]}
+{"kind":"textbox","id":"sh/vqlczex4","slide":1,"name":"role","text":"MMORPG 레벨·콘텐츠 기획\n필드·던전·퀘스트에서 구현 검수까지","textPreview":"MMORPG 레벨·콘텐츠 기획 | 필드·던전·퀘스트에서 구현 검수까지","textChars":36,"textLines":2,"bbox":[80,535,560,134]}
+{"kind":"textbox","id":"sh/wred8jyp","slide":1,"name":"footer","text":"안성찬  /  채용요약형","textPreview":"안성찬  /  채용요약형","textChars":13,"textLines":1,"bbox":[80,856,1150,28]}
+{"kind":"textbox","id":"sh/fmpcbyx8","slide":1,"name":"page","text":"01 / 08","textPreview":"01 / 08","textChars":7,"textLines":1,"bbox":[1400,854,120,30]}
+{"kind":"image","id":"im/vm90b6dg","slide":1,"name":"","alt":"완성 지형과 경로 원본","bbox":[724.92,370,755.15,425]}
+{"kind":"slide","id":"sl/n6bjq2","slide":2,"title":"CAREER OVERVIEW","textShapes":16}
+{"kind":"textbox","id":"sh/329s7mxo","slide":2,"name":"eyebrow","text":"CAREER OVERVIEW","textPreview":"CAREER OVERVIEW","textChars":15,"textLines":1,"bbox":[80,44,1380,30]}
+{"kind":"textbox","id":"sh/43i9gry9","slide":2,"name":"title","text":"콘텐츠가 실제 플레이로 이어지도록","textPreview":"콘텐츠가 실제 플레이로 이어지도록","textChars":18,"textLines":1,"bbox":[80,94,1440,76]}
+{"kind":"textbox","id":"sh/54ra9wfu","slide":2,"name":"intro","text":"공간·데이터·구현의 연결을 관리했습니다.","textPreview":"공간·데이터·구현의 연결을 관리했습니다.","textChars":22,"textLines":1,"bbox":[80,182,1440,62]}
+{"kind":"textbox","id":"sh/udgrahg7","slide":2,"name":"item-0-number","text":"01","textPreview":"01","textChars":2,"textLines":1,"bbox":[80,303,442.67,52]}
+{"kind":"textbox","id":"sh/vep83mxs","slide":2,"name":"item-0-label","text":"공간","textPreview":"공간","textChars":2,"textLines":1,"bbox":[80,367,442.67,52]}
+{"kind":"textbox","id":"sh/gfy9c7yd","slide":2,"name":"item-0-body","text":"지형·오브젝트·NPC의 배치와\n이동 동선 기획","textPreview":"지형·오브젝트·NPC의 배치와 | 이동 동선 기획","textChars":25,"textLines":2,"bbox":[80,433,442.67,185]}
+{"kind":"textbox","id":"sh/hgra5cfy","slide":2,"name":"item-1-number","text":"02","textPreview":"02","textChars":2,"textLines":1,"bbox":[578.67,303,442.67,52]}
+{"kind":"textbox","id":"sh/e9krm1gr","slide":2,"name":"item-1-label","text":"데이터","textPreview":"데이터","textChars":3,"textLines":1,"bbox":[578.67,367,442.67,52]}
+{"kind":"textbox","id":"sh/fatsf6xw","slide":2,"name":"item-1-body","text":"퀘스트·스폰·포털·대사키의\n연결 확인","textPreview":"퀘스트·스폰·포털·대사키의 | 연결 확인","textChars":20,"textLines":2,"bbox":[578.67,433,442.67,185]}
+{"kind":"textbox","id":"sh/jmpgf6x4","slide":2,"name":"item-2-number","text":"03","textPreview":"03","textChars":2,"textLines":1,"bbox":[1077.33,303,442.67,52]}
+{"kind":"textbox","id":"sh/ilgzm1gj","slide":2,"name":"item-2-label","text":"검증","textPreview":"검증","textChars":2,"textLines":1,"bbox":[1077.33,367,442.67,52]}
+{"kind":"textbox","id":"sh/5oryhgfa","slide":2,"name":"item-2-body","text":"Unity 빌드에서\n진입·진행·완료 점검","textPreview":"Unity 빌드에서 | 진입·진행·완료 점검","textChars":22,"textLines":2,"bbox":[1077.33,433,442.67,185]}
+{"kind":"textbox","id":"sh/ra9gj6x0","slide":2,"name":"career","text":"KATKIT  |  2021.03–2026.03  |  레벨·콘텐츠 기획","textPreview":"KATKIT  |  2021.03–2026.03  |  레벨·콘텐츠 기획","textChars":40,"textLines":1,"bbox":[80,682,1440,52]}
+{"kind":"textbox","id":"sh/6p0zqlgf","slide":2,"name":"tools","text":"Unity Editor · Excel · FBX 블록아웃 · 퀘스트 노드 툴","textPreview":"Unity Editor · Excel · FBX 블록아웃 · 퀘스트 노드 툴","textChars":42,"textLines":1,"bbox":[80,753,1440,46]}
+{"kind":"textbox","id":"sh/sbihsbyl","slide":2,"name":"footer","text":"안성찬  /  채용요약형","textPreview":"안성찬  /  채용요약형","textChars":13,"textLines":1,"bbox":[80,856,1150,28]}
+{"kind":"textbox","id":"sh/fe9gnqxc","slide":2,"name":"page","text":"02 / 08","textPreview":"02 / 08","textChars":7,"textLines":1,"bbox":[1400,854,120,30]}
+{"kind":"slide","id":"sl/jpk10k","slide":3,"title":"01 / SPACE","textShapes":11}
+{"kind":"textbox","id":"sh/vyl8ry1s","slide":3,"name":"eyebrow","text":"01 / SPACE","textPreview":"01 / SPACE","textChars":10,"textLines":1,"bbox":[80,44,1380,30]}
+{"kind":"textbox","id":"sh/wzu9k32d","slide":3,"name":"title","text":"공간을 플레이의 조건으로 다룹니다","textPreview":"공간을 플레이의 조건으로 다룹니다","textChars":18,"textLines":1,"bbox":[80,94,1440,76]}
+{"kind":"textbox","id":"sh/h03qtojy","slide":3,"name":"intro","text":"이동과 상호작용이 이어지는 구조를 봅니다.","textPreview":"이동과 상호작용이 이어지는 구조를 봅니다.","textChars":23,"textLines":1,"bbox":[80,182,1440,62]}
+{"kind":"textbox","id":"sh/7a18ne1w","slide":3,"name":"item-0-label","text":"작업 대상","textPreview":"작업 대상","textChars":5,"textLines":1,"bbox":[1080,300,440,50]}
+{"kind":"textbox","id":"sh/8bapgj2h","slide":3,"name":"item-0-body","text":"지형·오브젝트·NPC의 구성과 이동 동선","textPreview":"지형·오브젝트·NPC의 구성과 이동 동선","textChars":22,"textLines":1,"bbox":[1080,359,440,105]}
+{"kind":"textbox","id":"sh/9wjqpojm","slide":3,"name":"item-1-label","text":"판단 기준","textPreview":"판단 기준","textChars":5,"textLines":1,"bbox":[1080,463,440,50]}
+{"kind":"textbox","id":"sh/q5crqd0f","slide":3,"name":"item-1-body","text":"이동 경로와 상호작용 대상의 접근성","textPreview":"이동 경로와 상호작용 대상의 접근성","textChars":19,"textLines":1,"bbox":[1080,522,440,105]}
+{"kind":"textbox","id":"sh/r658zi10","slide":3,"name":"item-2-label","text":"확인 방식","textPreview":"확인 방식","textChars":5,"textLines":1,"bbox":[1080,626,440,50]}
+{"kind":"textbox","id":"sh/bu107a58","slide":3,"name":"item-2-body","text":"블록아웃 구조 검토 후\n구현된 이동 흐름 확인","textPreview":"블록아웃 구조 검토 후 | 구현된 이동 흐름 확인","textChars":25,"textLines":2,"bbox":[1080,685,440,105]}
+{"kind":"textbox","id":"sh/xwji9kne","slide":3,"name":"footer","text":"안성찬  /  채용요약형","textPreview":"안성찬  /  채용요약형","textChars":13,"textLines":1,"bbox":[80,856,1150,28]}
+{"kind":"textbox","id":"sh/cvahgfmt","slide":3,"name":"page","text":"03 / 08","textPreview":"03 / 08","textChars":7,"textLines":1,"bbox":[1400,854,120,30]}
+{"kind":"image","id":"im/3ax8nqlw","slide":3,"name":"","alt":"환경 블록아웃 원본","bbox":[86.64,284,936.72,500]}
+{"kind":"slide","id":"sl/yc4v10","slide":4,"title":"02 / CONTENT","textShapes":16}
+{"kind":"textbox","id":"sh/b65k7qh4","slide":4,"name":"eyebrow","text":"02 / CONTENT","textPreview":"02 / CONTENT","textChars":12,"textLines":1,"bbox":[80,44,1380,30]}
+{"kind":"textbox","id":"sh/c7ylgvyp","slide":4,"name":"title","text":"퀘스트를 하나의 진행 경험으로 연결합니다","textPreview":"퀘스트를 하나의 진행 경험으로 연결합니다","textChars":22,"textLines":1,"bbox":[80,94,1440,76]}
+{"kind":"textbox","id":"sh/x87290za","slide":4,"name":"intro","text":"시작 조건부터 후속 동선까지 함께 확인했습니다.","textPreview":"시작 조건부터 후속 동선까지 함께 확인했습니다.","textChars":26,"textLines":1,"bbox":[80,182,1440,62]}
+{"kind":"textbox","id":"sh/y9g3i5gf","slide":4,"name":"item-0-number","text":"01","textPreview":"01","textChars":2,"textLines":1,"bbox":[80,310,442.67,52]}
+{"kind":"textbox","id":"sh/zap4bah0","slide":4,"name":"item-0-label","text":"조건","textPreview":"조건","textChars":2,"textLines":1,"bbox":[80,374,442.67,52]}
+{"kind":"textbox","id":"sh/kbylkfyl","slide":4,"name":"item-0-body","text":"시작 조건과\n전제 상태","textPreview":"시작 조건과 | 전제 상태","textChars":12,"textLines":2,"bbox":[80,440,442.67,150]}
+{"kind":"textbox","id":"sh/lc7mdkz6","slide":4,"name":"item-1-number","text":"02","textPreview":"02","textChars":2,"textLines":1,"bbox":[578.67,310,442.67,52]}
+{"kind":"textbox","id":"sh/mdg3m5gr","slide":4,"name":"item-1-label","text":"진행","textPreview":"진행","textChars":2,"textLines":1,"bbox":[578.67,374,442.67,52]}
+{"kind":"textbox","id":"sh/7e94fahc","slide":4,"name":"item-1-body","text":"NPC·대사키·행동·전투의\n연결","textPreview":"NPC·대사키·행동·전투의 | 연결","textChars":17,"textLines":2,"bbox":[578.67,440,442.67,150]}
+{"kind":"textbox","id":"sh/zutwn6dg","slide":4,"name":"item-2-number","text":"03","textPreview":"03","textChars":2,"textLines":1,"bbox":[1077.33,310,442.67,52]}
+{"kind":"textbox","id":"sh/ytkvu1wv","slide":4,"name":"item-2-label","text":"완료","textPreview":"완료","textChars":2,"textLines":1,"bbox":[1077.33,374,442.67,52]}
+{"kind":"textbox","id":"sh/lwbepgv6","slide":4,"name":"item-2-body","text":"보상·종료 처리와\n후속 노드","textPreview":"보상·종료 처리와 | 후속 노드","textChars":15,"textLines":2,"bbox":[1077.33,440,442.67,150]}
+{"kind":"textbox","id":"sh/bq9wj6d4","slide":4,"name":"takeaway","text":"퀘스트의 상태 변화와 실제 공간의 이동이 맞물리는지 점검했습니다.","textPreview":"퀘스트의 상태 변화와 실제 공간의 이동이 맞물리는지 점검했습니다.","textChars":36,"textLines":1,"bbox":[80,697,1440,74]}
+{"kind":"textbox","id":"sh/qp0vq1wj","slide":4,"name":"diagram-note","text":"업무 구조 요약","textPreview":"업무 구조 요약","textChars":8,"textLines":1,"bbox":[80,785,1440,30]}
+{"kind":"textbox","id":"sh/cridsrep","slide":4,"name":"footer","text":"안성찬  /  채용요약형","textPreview":"안성찬  /  채용요약형","textChars":13,"textLines":1,"bbox":[80,856,1150,28]}
+{"kind":"textbox","id":"sh/vmdwvqd8","slide":4,"name":"page","text":"04 / 08","textPreview":"04 / 08","textChars":7,"textLines":1,"bbox":[1400,854,120,30]}
+{"kind":"slide","id":"sl/xasily","slide":5,"title":"03 / COMBAT SPACE","textShapes":11}
+{"kind":"textbox","id":"sh/mxk3u14f","slide":5,"name":"eyebrow","text":"03 / COMBAT SPACE","textPreview":"03 / COMBAT SPACE","textChars":17,"textLines":1,"bbox":[80,44,1380,30]}
+{"kind":"textbox","id":"sh/9kb25gn6","slide":5,"name":"title","text":"전투 영역과 스폰의 관계를 점검합니다","textPreview":"전투 영역과 스폰의 관계를 점검합니다","textChars":20,"textLines":1,"bbox":[80,94,1440,76]}
+{"kind":"textbox","id":"sh/8z2lwbml","slide":5,"name":"intro","text":"경로·장애물·전투 영역과 스폰 위치를 함께 검수했습니다.","textPreview":"경로·장애물·전투 영역과 스폰 위치를 함께 검수했습니다.","textChars":31,"textLines":1,"bbox":[80,182,1440,62]}
+{"kind":"textbox","id":"sh/yt03q14j","slide":5,"name":"item-0-label","text":"경로","textPreview":"경로","textChars":2,"textLines":1,"bbox":[1080,300,440,50]}
+{"kind":"textbox","id":"sh/lwb21wnu","slide":5,"name":"item-0-body","text":"이동 가능한 방향과 접근 경로","textPreview":"이동 가능한 방향과 접근 경로","textChars":16,"textLines":1,"bbox":[1080,359,440,105]}
+{"kind":"textbox","id":"sh/0v2lsrmp","slide":5,"name":"item-1-label","text":"영역","textPreview":"영역","textChars":2,"textLines":1,"bbox":[1080,463,440,50]}
+{"kind":"textbox","id":"sh/jqd4bql8","slide":5,"name":"item-1-body","text":"장애물과 전투 공간의 관계","textPreview":"장애물과 전투 공간의 관계","textChars":14,"textLines":1,"bbox":[1080,522,440,105]}
+{"kind":"textbox","id":"sh/ip432l4n","slide":5,"name":"item-2-label","text":"연결","textPreview":"연결","textChars":2,"textLines":1,"bbox":[1080,626,440,50]}
+{"kind":"textbox","id":"sh/47epwjyh","slide":5,"name":"item-2-body","text":"스폰·퀘스트·포털과 후속 동선","textPreview":"스폰·퀘스트·포털과 후속 동선","textChars":16,"textLines":1,"bbox":[1080,685,440,105]}
+{"kind":"textbox","id":"sh/i5c7utgb","slide":5,"name":"footer","text":"안성찬  /  채용요약형","textPreview":"안성찬  /  채용요약형","textChars":13,"textLines":1,"bbox":[80,856,1150,28]}
+{"kind":"textbox","id":"sh/j6lo3yxw","slide":5,"name":"page","text":"05 / 08","textPreview":"05 / 08","textChars":7,"textLines":1,"bbox":[1400,854,120,30]}
+{"kind":"image","id":"im/m9gfql0b","slide":5,"name":"","alt":"전투 공간 블록아웃 원본","bbox":[169.39,284,771.23,500]}
+{"kind":"slide","id":"sl/tsd5b6","slide":6,"title":"04 / BUILD REVIEW","textShapes":11}
+{"kind":"textbox","id":"sh/sfm14fyh","slide":6,"name":"eyebrow","text":"04 / BUILD REVIEW","textPreview":"04 / BUILD REVIEW","textChars":17,"textLines":1,"bbox":[80,44,1380,30]}
+{"kind":"textbox","id":"sh/red0vaxw","slide":6,"name":"title","text":"구현된 환경에서 다시 확인합니다","textPreview":"구현된 환경에서 다시 확인합니다","textChars":17,"textLines":1,"bbox":[80,94,1440,76]}
+{"kind":"textbox","id":"sh/qd4z2pgb","slide":6,"name":"intro","text":"문서의 완료 이후에도 플레이 흐름을 확인했습니다.","textPreview":"문서의 완료 이후에도 플레이 흐름을 확인했습니다.","textChars":27,"textLines":1,"bbox":[80,182,1440,62]}
+{"kind":"textbox","id":"sh/4bmh0fy5","slide":6,"name":"item-0-label","text":"진입","textPreview":"진입","textChars":2,"textLines":1,"bbox":[80,654,440,49]}
+{"kind":"textbox","id":"sh/3qt0rah0","slide":6,"name":"item-0-body","text":"포털·스폰을 통한 시작 위치","textPreview":"포털·스폰을 통한 시작 위치","textChars":15,"textLines":1,"bbox":[80,718,440,89]}
+{"kind":"textbox","id":"sh/ipkzy5gf","slide":6,"name":"item-1-label","text":"진행","textPreview":"진행","textChars":2,"textLines":1,"bbox":[580,654,440,49]}
+{"kind":"textbox","id":"sh/98fi54fa","slide":6,"name":"item-1-body","text":"NPC 대화와 퀘스트 상태 변화","textPreview":"NPC 대화와 퀘스트 상태 변화","textChars":17,"textLines":1,"bbox":[580,718,440,89]}
+{"kind":"textbox","id":"sh/o761czyp","slide":6,"name":"item-2-label","text":"완료","textPreview":"완료","textChars":2,"textLines":1,"bbox":[1080,654,440,49]}
+{"kind":"textbox","id":"sh/ipcfy5wb","slide":6,"name":"item-2-body","text":"보상·종료 처리와 다음 동선","textPreview":"보상·종료 처리와 다음 동선","textChars":15,"textLines":1,"bbox":[1080,718,440,89]}
+{"kind":"textbox","id":"sh/krux0feh","slide":6,"name":"footer","text":"안성찬  /  채용요약형","textPreview":"안성찬  /  채용요약형","textChars":13,"textLines":1,"bbox":[80,856,1150,28]}
+{"kind":"textbox","id":"sh/5s3etkv2","slide":6,"name":"page","text":"06 / 08","textPreview":"06 / 08","textChars":7,"textLines":1,"bbox":[1400,854,120,30]}
+{"kind":"image","id":"im/w7epsryp","slide":6,"name":"","alt":"구현된 환경 원본","bbox":[452.71,257,694.57,361]}
+{"kind":"slide","id":"sl/uxehdg","slide":7,"title":"05 / COLLABORATION","textShapes":12}
+{"kind":"textbox","id":"sh/h0je1sby","slide":7,"name":"eyebrow","text":"05 / COLLABORATION","textPreview":"05 / COLLABORATION","textChars":18,"textLines":1,"bbox":[80,44,1380,30]}
+{"kind":"textbox","id":"sh/ax8v6ds7","slide":7,"name":"title","text":"협업 문서를 완료 기준으로 정리합니다","textPreview":"협업 문서를 완료 기준으로 정리합니다","textChars":20,"textLines":1,"bbox":[80,94,1440,76]}
+{"kind":"textbox","id":"sh/vyhwzits","slide":7,"name":"intro","text":"변경 목적과 반영 범위, 확인할 결과를 구분했습니다.","textPreview":"변경 목적과 반영 범위, 확인할 결과를 구분했습니다.","textChars":29,"textLines":1,"bbox":[80,182,1440,62]}
+{"kind":"textbox","id":"sh/8vqd43a1","slide":7,"name":"item-0-label","text":"개발","textPreview":"개발","textChars":2,"textLines":1,"bbox":[80,300,245,62]}
+{"kind":"textbox","id":"sh/9wzex8bm","slide":7,"name":"item-0-body","text":"노드·NPC·대사키·보상·포털·스폰의 구현 기준","textPreview":"노드·NPC·대사키·보상·포털·스폰의 구현 기준","textChars":26,"textLines":1,"bbox":[370,300,1150,92]}
+{"kind":"textbox","id":"sh/nuhwvytw","slide":7,"name":"item-1-label","text":"아트","textPreview":"아트","textChars":2,"textLines":1,"bbox":[80,435,245,62]}
+{"kind":"textbox","id":"sh/076d03u5","slide":7,"name":"item-1-body","text":"지형·건물·오브젝트·이펙트의 변경 목적과 범위","textPreview":"지형·건물·오브젝트·이펙트의 변경 목적과 범위","textChars":25,"textLines":1,"bbox":[370,435,1150,92]}
+{"kind":"textbox","id":"sh/5gzyt0zm","slide":7,"name":"item-2-label","text":"사운드","textPreview":"사운드","textChars":3,"textLines":1,"bbox":[80,570,245,62]}
+{"kind":"textbox","id":"sh/kfqx0vi1","slide":7,"name":"item-2-body","text":"공간·상호작용 상황에 필요한 요소 연동","textPreview":"공간·상호작용 상황에 필요한 요소 연동","textChars":21,"textLines":1,"bbox":[370,570,1150,92]}
+{"kind":"textbox","id":"sh/juhgrqhg","slide":7,"name":"takeaway","text":"반영 이후에는 빌드에서 진입·진행·완료를 다시 점검했습니다.","textPreview":"반영 이후에는 빌드에서 진입·진행·완료를 다시 점검했습니다.","textChars":33,"textLines":1,"bbox":[80,753,1440,63]}
+{"kind":"textbox","id":"sh/xszyp0zq","slide":7,"name":"footer","text":"안성찬  /  채용요약형","textPreview":"안성찬  /  채용요약형","textChars":13,"textLines":1,"bbox":[80,856,1150,28]}
+{"kind":"textbox","id":"sh/wrqxwvi5","slide":7,"name":"page","text":"07 / 08","textPreview":"07 / 08","textChars":7,"textLines":1,"bbox":[1400,854,120,30]}
+{"kind":"slide","id":"sl/q9pwvh","slide":8,"title":"CONTENT PLANNER","textShapes":12}
+{"kind":"textbox","id":"sh/pwvqlona","slide":8,"name":"eyebrow","text":"CONTENT PLANNER","textPreview":"CONTENT PLANNER","textChars":15,"textLines":1,"bbox":[80,54,1440,30]}
+{"kind":"textbox","id":"sh/itkrat4j","slide":8,"name":"title","text":"설계 의도를 구현 기준으로,\n플레이에서 다시 확인합니다.","textPreview":"설계 의도를 구현 기준으로, | 플레이에서 다시 확인합니다.","textChars":31,"textLines":2,"bbox":[80,140,1440,172]}
+{"kind":"textbox","id":"sh/3ut8jy54","slide":8,"name":"item-0-label","text":"공간","textPreview":"공간","textChars":2,"textLines":1,"bbox":[80,377,245,62]}
+{"kind":"textbox","id":"sh/gr2p8jmt","slide":8,"name":"item-0-body","text":"공간과 콘텐츠 구조를 연결하는 기획","textPreview":"공간과 콘텐츠 구조를 연결하는 기획","textChars":19,"textLines":1,"bbox":[370,377,1150,92]}
+{"kind":"textbox","id":"sh/upk7694n","slide":8,"name":"item-1-label","text":"데이터","textPreview":"데이터","textChars":3,"textLines":1,"bbox":[80,477,245,62]}
+{"kind":"textbox","id":"sh/vqt8fe58","slide":8,"name":"item-1-body","text":"데이터와 실제 동선의 일치 확인","textPreview":"데이터와 실제 동선의 일치 확인","textChars":17,"textLines":1,"bbox":[370,477,1150,92]}
+{"kind":"textbox","id":"sh/1ofqt8ni","slide":8,"name":"item-2-label","text":"검수","textPreview":"검수","textChars":2,"textLines":1,"bbox":[80,577,245,62]}
+{"kind":"textbox","id":"sh/pove5o7u","slide":8,"name":"item-2-body","text":"직군별 반영 기준과 구현 결과 점검","textPreview":"직군별 반영 기준과 구현 결과 점검","textChars":19,"textLines":1,"bbox":[370,577,1150,92]}
+{"kind":"textbox","id":"sh/onmxw3q9","slide":8,"name":"name","text":"안성찬  |  레벨·콘텐츠 기획","textPreview":"안성찬  |  레벨·콘텐츠 기획","textChars":17,"textLines":1,"bbox":[80,721,1440,43]}
+{"kind":"textbox","id":"sh/nmdw3y9o","slide":8,"name":"contact-note","text":"상세 경력과 연락처는 함께 제출하는 이력서에 기재","textPreview":"상세 경력과 연락처는 함께 제출하는 이력서에 기재","textChars":27,"textLines":1,"bbox":[80,775,1440,36]}
+{"kind":"textbox","id":"sh/1kve1ori","slide":8,"name":"footer","text":"안성찬  /  채용요약형","textPreview":"안성찬  /  채용요약형","textChars":13,"textLines":1,"bbox":[80,856,1150,28]}
+{"kind":"textbox","id":"sh/0jmxsjqx","slide":8,"name":"page","text":"08 / 08","textPreview":"08 / 08","textChars":7,"textLines":1,"bbox":[1400,854,120,30]}
