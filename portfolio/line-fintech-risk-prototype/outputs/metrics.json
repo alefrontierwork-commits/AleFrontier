@@ -1,0 +1,234 @@
+{
+  "development_validation": {
+    "logistic_regression": {
+      "rows": 66896,
+      "fraud_rate": 0.00898409471418321,
+      "pr_auc": 0.5841357055061884,
+      "brier_score": 0.06527278383232146,
+      "precision_at_0_5": 0.14881146206447413,
+      "recall_at_0_5": 0.7603993344425957,
+      "review_budget": {
+        "review_budget_per_day": 100,
+        "reviewed_transactions": 700,
+        "frauds_in_review_queue": 407,
+        "precision_at_100": 0.5814285714285714,
+        "recall_at_100": 0.6772046589018302
+      },
+      "calibration": [
+        {
+          "mean_predicted_probability": 0.044521182308530936,
+          "observed_fraud_rate": 0.0025411061285500747
+        },
+        {
+          "mean_predicted_probability": 0.09229886903764453,
+          "observed_fraud_rate": 0.002242152466367713
+        },
+        {
+          "mean_predicted_probability": 0.1285666937398483,
+          "observed_fraud_rate": 0.0016444909552997457
+        },
+        {
+          "mean_predicted_probability": 0.1599595539068336,
+          "observed_fraud_rate": 0.0020926756352765323
+        },
+        {
+          "mean_predicted_probability": 0.1873098902037445,
+          "observed_fraud_rate": 0.0016444909552997457
+        },
+        {
+          "mean_predicted_probability": 0.2118781613354681,
+          "observed_fraud_rate": 0.0010463378176382662
+        },
+        {
+          "mean_predicted_probability": 0.2367826703435809,
+          "observed_fraud_rate": 0.0016444909552997457
+        },
+        {
+          "mean_predicted_probability": 0.26742807251839057,
+          "observed_fraud_rate": 0.0025411061285500747
+        },
+        {
+          "mean_predicted_probability": 0.32517260799326453,
+          "observed_fraud_rate": 0.0031394827328449695
+        },
+        {
+          "mean_predicted_probability": 0.5516210452369035,
+          "observed_fraud_rate": 0.07130044843049327
+        }
+      ]
+    },
+    "hist_gradient_boosting": {
+      "rows": 66896,
+      "fraud_rate": 0.00898409471418321,
+      "pr_auc": 0.749064207673042,
+      "brier_score": 0.034011730644044426,
+      "precision_at_0_5": 0.36912225705329155,
+      "recall_at_0_5": 0.78369384359401,
+      "review_budget": {
+        "review_budget_per_day": 100,
+        "reviewed_transactions": 700,
+        "frauds_in_review_queue": 446,
+        "precision_at_100": 0.6371428571428571,
+        "recall_at_100": 0.7420965058236273
+      },
+      "calibration": [
+        {
+          "mean_predicted_probability": 0.06936011176593049,
+          "observed_fraud_rate": 0.002540346682606097
+        },
+        {
+          "mean_predicted_probability": 0.10349076036172862,
+          "observed_fraud_rate": 0.0020933014354066986
+        },
+        {
+          "mean_predicted_probability": 0.11960545965162185,
+          "observed_fraud_rate": 0.0020929884885633127
+        },
+        {
+          "mean_predicted_probability": 0.13199019073028811,
+          "observed_fraud_rate": 0.0020926756352765323
+        },
+        {
+          "mean_predicted_probability": 0.1428124843236982,
+          "observed_fraud_rate": 0.0014949917775452235
+        },
+        {
+          "mean_predicted_probability": 0.15349441335202985,
+          "observed_fraud_rate": 0.0016442451420029896
+        },
+        {
+          "mean_predicted_probability": 0.16499618845125247,
+          "observed_fraud_rate": 0.0019434893108087904
+        },
+        {
+          "mean_predicted_probability": 0.1791981190862677,
+          "observed_fraud_rate": 0.0010463378176382662
+        },
+        {
+          "mean_predicted_probability": 0.20220464159338336,
+          "observed_fraud_rate": 0.0019434893108087904
+        },
+        {
+          "mean_predicted_probability": 0.3865699946537284,
+          "observed_fraud_rate": 0.07294469357249626
+        }
+      ]
+    }
+  },
+  "final_out_of_time_test": {
+    "logistic_regression": {
+      "rows": 66741,
+      "fraud_rate": 0.009199742287349605,
+      "pr_auc": 0.5552741043727113,
+      "brier_score": 0.06597523720417461,
+      "precision_at_0_5": 0.15369458128078817,
+      "recall_at_0_5": 0.762214983713355,
+      "review_budget": {
+        "review_budget_per_day": 100,
+        "reviewed_transactions": 700,
+        "frauds_in_review_queue": 386,
+        "precision_at_100": 0.5514285714285714,
+        "recall_at_100": 0.6286644951140065
+      },
+      "calibration": [
+        {
+          "mean_predicted_probability": 0.04766439781421022,
+          "observed_fraud_rate": 0.00149812734082397
+        },
+        {
+          "mean_predicted_probability": 0.09637424108406042,
+          "observed_fraud_rate": 0.0022475277195085405
+        },
+        {
+          "mean_predicted_probability": 0.1334291559742862,
+          "observed_fraud_rate": 0.0014983518130056938
+        },
+        {
+          "mean_predicted_probability": 0.16521381787061742,
+          "observed_fraud_rate": 0.001947857356907402
+        },
+        {
+          "mean_predicted_probability": 0.1919837151976767,
+          "observed_fraud_rate": 0.001947857356907402
+        },
+        {
+          "mean_predicted_probability": 0.2161836695954244,
+          "observed_fraud_rate": 0.0010488462691039856
+        },
+        {
+          "mean_predicted_probability": 0.23964416188129795,
+          "observed_fraud_rate": 0.003146538807311957
+        },
+        {
+          "mean_predicted_probability": 0.2683840258273839,
+          "observed_fraud_rate": 0.00239736290080911
+        },
+        {
+          "mean_predicted_probability": 0.32245527135599295,
+          "observed_fraud_rate": 0.003146538807311957
+        },
+        {
+          "mean_predicted_probability": 0.5496998698975197,
+          "observed_fraud_rate": 0.07311956847467785
+        }
+      ]
+    },
+    "hist_gradient_boosting": {
+      "rows": 66741,
+      "fraud_rate": 0.009199742287349605,
+      "pr_auc": 0.7319913377147259,
+      "brier_score": 0.035509918857923185,
+      "precision_at_0_5": 0.353204172876304,
+      "recall_at_0_5": 0.7719869706840391,
+      "review_budget": {
+        "review_budget_per_day": 100,
+        "reviewed_transactions": 700,
+        "frauds_in_review_queue": 446,
+        "precision_at_100": 0.6371428571428571,
+        "recall_at_100": 0.7263843648208469
+      },
+      "calibration": [
+        {
+          "mean_predicted_probability": 0.07728360595632629,
+          "observed_fraud_rate": 0.001348314606741573
+        },
+        {
+          "mean_predicted_probability": 0.11712550485580055,
+          "observed_fraud_rate": 0.00239736290080911
+        },
+        {
+          "mean_predicted_probability": 0.13095325961080573,
+          "observed_fraud_rate": 0.0013485166317051243
+        },
+        {
+          "mean_predicted_probability": 0.140701770575419,
+          "observed_fraud_rate": 0.001648186994306263
+        },
+        {
+          "mean_predicted_probability": 0.14927375197421794,
+          "observed_fraud_rate": 0.002097692538207971
+        },
+        {
+          "mean_predicted_probability": 0.15795804149868994,
+          "observed_fraud_rate": 0.0014983518130056938
+        },
+        {
+          "mean_predicted_probability": 0.16661921033392654,
+          "observed_fraud_rate": 0.001947857356907402
+        },
+        {
+          "mean_predicted_probability": 0.17799945162686687,
+          "observed_fraud_rate": 0.00239736290080911
+        },
+        {
+          "mean_predicted_probability": 0.19926224280383842,
+          "observed_fraud_rate": 0.0025471980821096794
+        },
+        {
+          "mean_predicted_probability": 0.3891263857115423,
+          "observed_fraud_rate": 0.07476775546898412
+        }
+      ]
+    }
+  }
+}

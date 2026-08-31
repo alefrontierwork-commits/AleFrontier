@@ -1,0 +1,71 @@
+{
+  "rows": 1754155,
+  "columns": 23,
+  "date_range": {
+    "start": "2018-04-01T00:00:31",
+    "end": "2018-09-30T23:59:57"
+  },
+  "grain": "One row is one simulated payment-card transaction.",
+  "null_counts": {
+    "TRANSACTION_ID": 0,
+    "TX_DATETIME": 0,
+    "CUSTOMER_ID": 0,
+    "TERMINAL_ID": 0,
+    "TX_AMOUNT": 0,
+    "TX_TIME_SECONDS": 0,
+    "TX_TIME_DAYS": 0,
+    "TX_FRAUD": 0,
+    "TX_FRAUD_SCENARIO": 0,
+    "TX_DURING_WEEKEND": 0,
+    "TX_DURING_NIGHT": 0,
+    "CUSTOMER_ID_NB_TX_1DAY_WINDOW": 0,
+    "CUSTOMER_ID_AVG_AMOUNT_1DAY_WINDOW": 0,
+    "CUSTOMER_ID_NB_TX_7DAY_WINDOW": 0,
+    "CUSTOMER_ID_AVG_AMOUNT_7DAY_WINDOW": 0,
+    "CUSTOMER_ID_NB_TX_30DAY_WINDOW": 0,
+    "CUSTOMER_ID_AVG_AMOUNT_30DAY_WINDOW": 0,
+    "TERMINAL_ID_NB_TX_1DAY_WINDOW": 0,
+    "TERMINAL_ID_RISK_1DAY_WINDOW": 0,
+    "TERMINAL_ID_NB_TX_7DAY_WINDOW": 0,
+    "TERMINAL_ID_RISK_7DAY_WINDOW": 0,
+    "TERMINAL_ID_NB_TX_30DAY_WINDOW": 0,
+    "TERMINAL_ID_RISK_30DAY_WINDOW": 0
+  },
+  "full_row_duplicates": 0,
+  "transaction_id_duplicates": 0,
+  "fraud_rate": 0.008369271814634397,
+  "amount_summary": {
+    "min": 0.0,
+    "p50": 44.64,
+    "p95": 130.94,
+    "max": 2628.0,
+    "skew": 2.443890972713582
+  },
+  "strong_feature_correlations": [
+    {
+      "left": "TX_AMOUNT",
+      "right": "CUSTOMER_ID_AVG_AMOUNT_1DAY_WINDOW",
+      "absolute_correlation": 0.8275051723695808
+    },
+    {
+      "left": "CUSTOMER_ID_AVG_AMOUNT_1DAY_WINDOW",
+      "right": "CUSTOMER_ID_AVG_AMOUNT_7DAY_WINDOW",
+      "absolute_correlation": 0.8683540847069355
+    },
+    {
+      "left": "CUSTOMER_ID_AVG_AMOUNT_1DAY_WINDOW",
+      "right": "CUSTOMER_ID_AVG_AMOUNT_30DAY_WINDOW",
+      "absolute_correlation": 0.8321882646651843
+    },
+    {
+      "left": "CUSTOMER_ID_NB_TX_7DAY_WINDOW",
+      "right": "CUSTOMER_ID_NB_TX_30DAY_WINDOW",
+      "absolute_correlation": 0.801354104031666
+    },
+    {
+      "left": "CUSTOMER_ID_AVG_AMOUNT_7DAY_WINDOW",
+      "right": "CUSTOMER_ID_AVG_AMOUNT_30DAY_WINDOW",
+      "absolute_correlation": 0.9604684588474074
+    }
+  ]
+}

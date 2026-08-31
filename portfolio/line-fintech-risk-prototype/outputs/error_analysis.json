@@ -1,0 +1,91 @@
+{
+  "definition": "Missed fraud means a simulated fraud that was outside the portfolio-only top-100-per-day review queue.",
+  "segments": {
+    "week_part": [
+      {
+        "segment": "weekday",
+        "transactions": 47543,
+        "frauds": 449,
+        "fraud_rate": 0.009444082199272237,
+        "reviewed": 500,
+        "frauds_found": 325,
+        "frauds_missed": 124,
+        "recall_in_segment": 0.7238307349665924
+      },
+      {
+        "segment": "weekend",
+        "transactions": 19198,
+        "frauds": 165,
+        "fraud_rate": 0.008594645275549536,
+        "reviewed": 200,
+        "frauds_found": 121,
+        "frauds_missed": 44,
+        "recall_in_segment": 0.7333333333333333
+      }
+    ],
+    "time_part": [
+      {
+        "segment": "daytime",
+        "transactions": 55113,
+        "frauds": 527,
+        "fraud_rate": 0.009562172264257072,
+        "reviewed": 586,
+        "frauds_found": 380,
+        "frauds_missed": 147,
+        "recall_in_segment": 0.7210626185958254
+      },
+      {
+        "segment": "night",
+        "transactions": 11628,
+        "frauds": 87,
+        "fraud_rate": 0.007481940144478844,
+        "reviewed": 114,
+        "frauds_found": 66,
+        "frauds_missed": 21,
+        "recall_in_segment": 0.7586206896551724
+      }
+    ],
+    "amount_band": [
+      {
+        "segment": "under_20",
+        "transactions": 15882,
+        "frauds": 78,
+        "fraud_rate": 0.004911220249338874,
+        "reviewed": 87,
+        "frauds_found": 52,
+        "frauds_missed": 26,
+        "recall_in_segment": 0.6666666666666666
+      },
+      {
+        "segment": "20_to_49",
+        "transactions": 20799,
+        "frauds": 139,
+        "fraud_rate": 0.006683013606423386,
+        "reviewed": 154,
+        "frauds_found": 95,
+        "frauds_missed": 44,
+        "recall_in_segment": 0.6834532374100719
+      },
+      {
+        "segment": "50_to_99",
+        "transactions": 21045,
+        "frauds": 160,
+        "fraud_rate": 0.007602755999049656,
+        "reviewed": 163,
+        "frauds_found": 94,
+        "frauds_missed": 66,
+        "recall_in_segment": 0.5875
+      },
+      {
+        "segment": "100_plus",
+        "transactions": 9015,
+        "frauds": 237,
+        "fraud_rate": 0.026289517470881863,
+        "reviewed": 296,
+        "frauds_found": 205,
+        "frauds_missed": 32,
+        "recall_in_segment": 0.8649789029535865
+      }
+    ]
+  }
+}
