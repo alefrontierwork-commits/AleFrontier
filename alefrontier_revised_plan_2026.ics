@@ -1159,9 +1159,9 @@ END:VEVENT
 BEGIN:VEVENT
 UID:alefrontier-revised-sales-2@local
 DTSTAMP:20260827T000000Z
-DTSTART;VALUE=DATE:20260901
-DTEND;VALUE=DATE:20260902
-RRULE:FREQ=DAILY;UNTIL=20260919T235959Z;BYDAY=MO,TU,WE,TH,FR,SA
+DTSTART;VALUE=DATE:20261001
+DTEND;VALUE=DATE:20261002
+RRULE:FREQ=DAILY;UNTIL=20261019T235959Z;BYDAY=MO,TU,WE,TH,FR,SA
 SUMMARY:프로젝트 B-1
 DESCRIPTION:프로젝트명: 13개 판매 채널 계정·KYC·정산 준비\n프로젝트 코드: B-1\n할 일: 해외 Gig 10개와 크몽·Gumroad·오투잡의 계정\, KYC\, 정산 수단\, 세금 정보\, 판매자 대시보드의 실제 등록 한도를 확인한다. 결제·신분증 제출은 사람이 직접 승인한다.\n산출물: 13개 채널 상태표: 가입/본인인증/정산/세금/실제 한도/막힘 사유\n당일 완료 조건: 오늘 변경한 파일과 검증 결과를 기록하고 다음 작업의 시작점을 남긴다.\n전체 완료 조건: 정의된 산출물 전부가 검수되고 채널 상태표에 반영된다.\n운영 원칙: 일요일은 작업하지 않으며 외부 공개·결제·KYC는 사람 승인 후 진행한다.
 END:VEVENT

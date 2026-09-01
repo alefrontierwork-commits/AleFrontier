@@ -72,3 +72,22 @@ publishing, accepting payment, completing KYC, or receiving customer data.
 - Next start point: obtain explicit human approval before any account, KYC,
   payment, or publication action; then validate the planned EC and AU product
   deliverables before creating channel-specific listing drafts.
+
+## 2026-09-01 closure re-verification
+
+- Files changed today: this task record only. The catalog, duplication review,
+  and channel publication mapping remain in `docs/offer-catalog.md`; no
+  marketplace, KYC, payment, or customer-data action was taken.
+- Verification: `powershell -ExecutionPolicy Bypass -File
+  .\\scripts\\harness_check.ps1` passed (10 required artifacts and policy
+  links). The first sandboxed pytest attempt failed when pytest re-read its
+  own temporary directory during session cleanup (`WinError 5`), so the
+  standard repository command was rerun with local filesystem authority:
+  `powershell -ExecutionPolicy Bypass -File .\\scripts\\verify.ps1` passed
+  with **170 passed, 1 skipped** in 22.92 seconds.
+- Next start point: the account, KYC, payout, tax, and actual-listing-limit
+  evidence is scheduled as Project B-1 for 2026-10-01 through 2026-10-19,
+  excluding Sundays. The human must approve before any identity, payment, or
+  tax submission; once dashboard evidence exists, update
+  `docs/channel-account-status.md` and allocate catalog offers to actual
+  channel capacity.
