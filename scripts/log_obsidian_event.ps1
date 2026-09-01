@@ -49,10 +49,10 @@ if (-not (Test-Path -LiteralPath $targetDirectory -PathType Container)) {
     throw "Obsidian target directory does not exist: $targetDirectory"
 }
 
-$targetFile = Join-Path $targetDirectory '작업 이벤트 로그.md'
+$targetFile = Join-Path $targetDirectory 'WORK_EVENT_LOG.md'
 $now = [TimeZoneInfo]::ConvertTimeBySystemTimeZoneId([DateTimeOffset]::UtcNow, 'Korea Standard Time')
 $dateHeading = "## $($now.ToString('yyyy-MM-dd'))"
-$timeLabel = $now.ToString('HH:mm KST')
+$timeLabel = $now.ToString("HH:mm 'KST'")
 $safeTask = ConvertTo-SingleLine $Task
 $safeSummary = ConvertTo-SingleLine $Summary
 $safeEvidence = ConvertTo-SingleLine $Evidence
@@ -61,16 +61,16 @@ $artifactLines = @($Artifact | ForEach-Object { ConvertTo-SingleLine $_ } | Wher
 
 $entry = [System.Collections.Generic.List[string]]::new()
 $entry.Add("### $timeLabel — $Event")
-$entry.Add("- 작업: $safeTask")
-$entry.Add("- 내용: $safeSummary")
+$entry.Add("- Task: $safeTask")
+$entry.Add("- Summary: $safeSummary")
 if ($artifactLines.Count -gt 0) {
-    $entry.Add("- 산출물: $($artifactLines -join '; ')")
+    $entry.Add("- Artifacts: $($artifactLines -join '; ')")
 }
 if ($safeEvidence) {
-    $entry.Add("- 근거: $safeEvidence")
+    $entry.Add("- Evidence: $safeEvidence")
 }
 if ($safeNextAction) {
-    $entry.Add("- 다음 행동: $safeNextAction")
+    $entry.Add("- Next action: $safeNextAction")
 }
 $entryText = ($entry -join [Environment]::NewLine) + [Environment]::NewLine
 
@@ -84,6 +84,9 @@ for ($attempt = 1; $attempt -le 5; $attempt++) {
         if ($attempt -eq 5) { throw }
         Start-Sleep -Milliseconds (100 * $attempt)
     }
+    catch {
+        throw "Unable to open Obsidian event log <$targetFile>: $($_.Exception.Message)"
+    }
 }
 
 try {
@@ -92,7 +95,7 @@ try {
     $reader.Dispose()
 
     if ([string]::IsNullOrWhiteSpace($existing)) {
-        $existing = "# 작업 이벤트 로그`r`n`r`n작업 완료 판정이 아니라 수정·업로드·검증의 관측 가능한 결과를 기록한다.`r`n`r`n$dateHeading`r`n`r`n"
+        $existing = "# Work Event Log`r`n`r`nThis log records observable modification, upload, and verification outcomes; it does not declare a task complete.`r`n`r`n$dateHeading`r`n`r`n"
     }
     elseif ($existing -notmatch [regex]::Escape($dateHeading)) {
         $existing = $existing.TrimEnd() + "`r`n`r`n$dateHeading`r`n`r`n"

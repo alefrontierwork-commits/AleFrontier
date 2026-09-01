@@ -28,6 +28,7 @@
 - The updated record and its task specification were reopened after writing; the official links, submitted-versus-pending distinction, channel list, decisions, and next action are present.
 - `powershell -ExecutionPolicy Bypass -File .\scripts\harness_check.ps1` passed: `10 required artifacts and policy links verified`.
 - `powershell -ExecutionPolicy Bypass -File .\scripts\verify.ps1` did **not** complete successfully. It reached 100% of the discovered 39 test files, then pytest exited with code 1 while cleaning its temporary directory: `PermissionError: [WinError 5] Access is denied` for `C:\AleFrontier\.test-tmp\pytest-ac16f776c8de478d87a437918d5c8f30\pytest`. Read-only inspection found the same access-denied condition on multiple pre-existing `.test-tmp` subdirectories. This is recorded as an environment/temporary-directory blocker, not a test pass.
+- **Resolved verification (2026-09-01):** after explicit approval, the current Windows user received explicit Full Control on only the pytest temporary-folder trees `C:\Users\ahnse\AppData\Local\Temp\pytest-alefrontier` and `C:\AleFrontier\.test-tmp`. The normal-environment run then passed: `scripts/verify.ps1` → **170 passed, 1 skipped in 18.93s**. The filesystem sandbox may still deny pytest cleanup, but the standard local verification gate is passed.
 
 ## Official evidence
 

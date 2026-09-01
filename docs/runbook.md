@@ -14,7 +14,7 @@
 ## Obsidian event logging
 
 Use `scripts/log_obsidian_event.ps1` immediately after each observable event.
-It appends to `docs/obsidian-updates/작업 이벤트 로그.md`, which Obsidian refreshes
+It appends to `docs/obsidian-updates/WORK_EVENT_LOG.md`, which Obsidian refreshes
 when that folder is part of the active vault. This log records work state; it
 does not decide that a task is complete.
 

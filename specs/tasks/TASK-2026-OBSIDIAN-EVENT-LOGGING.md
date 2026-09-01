@@ -12,7 +12,7 @@ Add an evidence-bound Obsidian event log so saved modifications, external upload
 ## Inputs and evidence
 
 - Event logger: `scripts/log_obsidian_event.ps1`.
-- Default target: `docs/obsidian-updates/작업 이벤트 로그.md`.
+- Default target: `docs/obsidian-updates/WORK_EVENT_LOG.md`.
 - Workflow rules: `AGENTS.md`, `docs/runbook.md`.
 
 ## Acceptance criteria
@@ -21,8 +21,8 @@ Add an evidence-bound Obsidian event log so saved modifications, external upload
 - [x] Successful upload and verification events require evidence.
 - [x] The logger writes a readable, date-grouped Markdown entry.
 - [x] Logger behaviour is exercised in an isolated directory.
-- [ ] `scripts/harness_check.ps1` passes.
-- [ ] `scripts/verify.ps1` passes.
+- [x] `scripts/harness_check.ps1` passes.
+- [x] `scripts/verify.ps1` passes.
 
 ## Risk and authority
 
@@ -32,8 +32,8 @@ Add an evidence-bound Obsidian event log so saved modifications, external upload
 
 ## Completion record
 
-- Files changed: `scripts/log_obsidian_event.ps1`, `AGENTS.md`, `docs/runbook.md`, this task file, and `docs/obsidian-updates/작업 이벤트 로그.md`.
-- Verification command and result: isolated logger test passed: a `MODIFIED` entry was written to a temporary vault and `UPLOADED` without evidence was rejected. Repository verification pending.
-- Evidence produced: two `MODIFIED` entries in `docs/obsidian-updates/작업 이벤트 로그.md` record this setup's saved changes.
-- Remaining risks: a folder must be part of the user's active Obsidian vault to appear in Obsidian immediately.
-- Confidence: HIGH for the logger's isolated write and evidence gate; repository-wide verification pending.
+- Files changed: `scripts/log_obsidian_event.ps1`, `AGENTS.md`, `docs/runbook.md`, this task file, and `docs/obsidian-updates/WORK_EVENT_LOG.md`.
+- Verification command and result: isolated logger test passed: a `MODIFIED` entry was written to a temporary vault and `UPLOADED` without evidence was rejected. The Windows PowerShell compatibility test wrote a `VERIFIED` entry with a correct `KST` timestamp. `powershell -NoProfile -ExecutionPolicy Bypass -File .\scripts\harness_check.ps1` passed (`10 required artifacts and policy links verified`). After the approved pytest temporary-folder ACL repair, `powershell -NoProfile -ExecutionPolicy Bypass -File .\scripts\verify.ps1` passed outside the filesystem sandbox: 170 passed, 1 skipped in 18.93s.
+- Evidence produced: `MODIFIED` entries in `docs/obsidian-updates/WORK_EVENT_LOG.md` record this setup's saved changes.
+- Remaining risks: a folder must be part of the user's active Obsidian vault to appear in Obsidian immediately. The filesystem sandbox may still prevent pytest temporary-directory cleanup; use the normal user environment for the standard suite if it recurs.
+- Confidence: HIGH for logger behaviour, workflow guidance, and the normal-environment verification gate.
