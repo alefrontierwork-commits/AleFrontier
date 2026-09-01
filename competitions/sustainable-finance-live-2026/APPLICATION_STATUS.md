@@ -3,6 +3,32 @@
 **Checked:** 2026-08-31 (Asia/Seoul)
 **Status:** SUBMITTED — organiser status update pending.
 
+## 2026-09-01 status, official-channel, and bootcamp check
+
+**Checked:** 2026-09-01 (Asia/Seoul) by reopening the public organiser pages.  This check does not access the applicant mailbox, enter personal data, or register for another event.
+
+| Item | Official source and observed result | Status |
+| --- | --- | --- |
+| Hackathon participation | [Official hackathon page](https://www.sustainablefinance.live/hackathon) still states that applications are open, the programme runs 1 September–28 October 2026, and online completion is supported. The previous individual application receipt remains the only submission evidence; no organiser acceptance or rejection has been received in repository evidence. | SUBMITTED — organiser decision pending |
+| Official updates | [Official hackathon key-dates page](https://www.sustainablefinance.live/hackathon-agenda) directs participants to the [Sustainable Finance Live LinkedIn page](https://www.linkedin.com/showcase/sustainable-finance-live/posts/?feedView=all) for updates. The official page also provides `events@finextra.com` for information and instructs individual entrants to contact the team with `SF Live Hackathon` in the subject when needed. | CONFIRMED |
+| Kick-off webinar | [Official Finextra webinar page](https://www.finextra.com/event-info/622/investing-in-thriving-communities---preparing-for-the-sustainable-finance-live-hackathon) lists an online webinar on 1 September 2026 at 15:00 BST / 16:00 CEST / 10:00 EDT. Its registration form requires personal and work details; registration was not performed. | AVAILABLE — registration requires human approval |
+| Hackathon bootcamp | The official key-dates page lists 16 October as the Hackathon Bootcamp. It does not publish a time, joining link, or detailed briefing. The public challenge page says the actor briefing will be shared at the bootcamp. | CONFIRMED date; joining details pending |
+| Later milestones | The same official key-dates page lists 16–27 October for the hackathon, 20 October for the hybrid conference, 27 October 14:00–15:00 for submissions, and 28 October for pitches (10:00–12:00), judging (13:00–14:00), and awards (15:00–16:00). The page does not label the timezone for these milestones, so no Korea-time conversion is recorded. | CONFIRMED as published |
+
+### Decisions and next action (2026-09-01)
+
+- Keep the participation record as **SUBMITTED**, not accepted: an application receipt is not an organiser decision.
+- Treat the public website, linked Finextra webinar page, LinkedIn page, and `events@finextra.com` as official channels. Do not treat search results, reposts, or third-party calendars as authoritative.
+- Do not register for the webinar, send an individual-participant email, or add a calendar event without the applicant's explicit approval because each action transmits personal information or communicates externally.
+- Use only public, synthetic, or organiser-provided authorised datasets during preparation; actual customer data remains out of scope.
+- **Next action:** check the applicant-controlled mailbox and the official LinkedIn/agenda page for an acceptance message, bootcamp joining link, timezone, and actor briefing. If none is available by 2026-10-09, request organiser clarification only with explicit approval.
+
+### Record re-open and verification result (2026-09-01)
+
+- The updated record and its task specification were reopened after writing; the official links, submitted-versus-pending distinction, channel list, decisions, and next action are present.
+- `powershell -ExecutionPolicy Bypass -File .\scripts\harness_check.ps1` passed: `10 required artifacts and policy links verified`.
+- `powershell -ExecutionPolicy Bypass -File .\scripts\verify.ps1` did **not** complete successfully. It reached 100% of the discovered 39 test files, then pytest exited with code 1 while cleaning its temporary directory: `PermissionError: [WinError 5] Access is denied` for `C:\AleFrontier\.test-tmp\pytest-ac16f776c8de478d87a437918d5c8f30\pytest`. Read-only inspection found the same access-denied condition on multiple pre-existing `.test-tmp` subdirectories. This is recorded as an environment/temporary-directory blocker, not a test pass.
+
 ## Official evidence
 
 - [Hackathon page](https://www.sustainablefinance.live/hackathon) opened on 2026-08-31. It states that applications are open, the event runs from **1 September to 28 October 2026**, and it is available live in London and online.

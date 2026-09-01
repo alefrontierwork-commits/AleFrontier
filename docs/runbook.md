@@ -11,6 +11,34 @@
    task result section.
 6. Obtain explicit human approval before any external or high-risk action.
 
+## Obsidian event logging
+
+Use `scripts/log_obsidian_event.ps1` immediately after each observable event.
+It appends to `docs/obsidian-updates/작업 이벤트 로그.md`, which Obsidian refreshes
+when that folder is part of the active vault. This log records work state; it
+does not decide that a task is complete.
+
+```powershell
+# Saved modification
+powershell -ExecutionPolicy Bypass -File .\scripts\log_obsidian_event.ps1 `
+  -Event MODIFIED -Task 'Task name' -Summary 'What changed' `
+  -Artifact 'relative/path/to/file'
+
+# External publication: only after a receipt or URL exists
+powershell -ExecutionPolicy Bypass -File .\scripts\log_obsidian_event.ps1 `
+  -Event UPLOADED -Task 'Task name' -Summary 'What was uploaded' `
+  -Artifact 'relative/path/to/artifact' -Evidence 'Receipt ID or published URL'
+
+# Command outcome, including a failed verification
+powershell -ExecutionPolicy Bypass -File .\scripts\log_obsidian_event.ps1 `
+  -Event VERIFIED -Task 'Task name' -Summary 'Verification completed' `
+  -Evidence 'scripts/verify.ps1: 166 passed, 1 skipped'
+```
+
+`UPLOADED`, `VERIFIED`, and `VERIFY_FAILED` require `-Evidence`; `MODIFIED`
+requires at least one `-Artifact`. Use `UPLOAD_ATTEMPTED` for a submitted but
+unconfirmed external action.
+
 ## Verification
 
 `scripts/harness_check.ps1` verifies the agent-facing repository contract

@@ -1,4 +1,5 @@
 """Verify the locally deliverable Data Cleaning Toolkit v1 artifact contract."""
+import csv
 from pathlib import Path
 
 from openpyxl import load_workbook
@@ -20,6 +21,8 @@ REQUIRED_FILES = (
     "date_parity_runner.mjs",
     "preview_input.png",
     "preview_read_me.png",
+    "synthetic_sample_orders.csv",
+    "SYNTHETIC_SAMPLE_RECORD.md",
 )
 EXPECTED_SHEETS = ("Read Me", "Input", "Cleaned", "Change Log", "Settings")
 QA_MAX_DATA_ROWS = 1000
@@ -50,6 +53,17 @@ def main() -> None:
         if input_sheet.cell(row=row, column=1).value not in (None, "")
     )
     require(sample_rows == 33, "expected 33 synthetic sample rows")
+    with (ROOT / "synthetic_sample_orders.csv").open(encoding="utf-8", newline="") as handle:
+        csv_rows = list(csv.reader(handle))
+    require(tuple(csv_rows[0]) == EXPECTED_HEADERS[:-1], "synthetic CSV headers do not match Input")
+    require(len(csv_rows) == 34, "synthetic CSV must contain 33 data rows")
+    require(
+        tuple(map(tuple, csv_rows[1:])) == tuple(
+            tuple(str(input_sheet.cell(row=row, column=column).value or "") for column in range(1, 11))
+            for row in range(2, 35)
+        ),
+        "synthetic CSV must match workbook sample rows",
+    )
     formula_count = sum(
         1 for row in input_sheet.iter_rows() for cell in row if cell.data_type == "f"
     )
@@ -90,10 +104,15 @@ def main() -> None:
     require("synthetic test values" in scope, "scope must state synthetic-data boundary")
     require("authoritative package list" in scope, "scope must distinguish buyer and internal files")
 
+    synthetic_record = (ROOT / "SYNTHETIC_SAMPLE_RECORD.md").read_text(encoding="utf-8")
+    require("Status: **COMPLETE" in synthetic_record, "synthetic sample record must state completion")
+    require("not\nincluded in `dist/data-cleaning-toolkit-v1.zip`" in synthetic_record,
+            "synthetic sample record must preserve the buyer-ZIP boundary")
+
     listing = (ROOT / "LISTING.md").read_text(encoding="utf-8")
     require("WHAT YOU GET" in listing, "listing is missing delivered-file copy")
     require("33행의 합성 샘플 데이터" in listing, "listing must state the 33-row synthetic sample count")
-    print("Product verification passed: 11 artifacts, 5 workbook tabs, 33 synthetic sample rows, 27,000 formulas for 1,000-row QA coverage, Settings date convention, and Date Note output.")
+    print("Product verification passed: 12 artifacts, 5 workbook tabs, matching 33-row synthetic CSV and workbook samples, 27,000 formulas for 1,000-row QA coverage, Settings date convention, and Date Note output.")
 
 
 if __name__ == "__main__":

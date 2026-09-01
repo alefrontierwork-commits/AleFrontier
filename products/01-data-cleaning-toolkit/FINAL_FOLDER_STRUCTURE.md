@@ -17,6 +17,8 @@ layout.
 ```text
 products/01-data-cleaning-toolkit/
 ├── data_cleaning_toolkit.xlsx              buyer workbook
+├── synthetic_sample_orders.csv             internal 33-row synthetic input fixture
+├── SYNTHETIC_SAMPLE_RECORD.md              internal data provenance and verification record
 ├── cleaning_script.gs                      optional buyer Google Apps Script
 ├── QUICK_START.md                          buyer setup and limits
 ├── dist/                                   generated locally; ignored by Git
@@ -44,8 +46,8 @@ they are not release assets and are intentionally omitted from the layout.
 | Group | Files | Handling |
 | --- | --- | --- |
 | Buyer delivery | `data_cleaning_toolkit.xlsx`, `cleaning_script.gs`, `QUICK_START.md` | Must be the only members of `dist/data-cleaning-toolkit-v1.zip`. The Apps Script is optional for the buyer. |
-| Build and verification | `build_workbook.py`, `qa_date_formula.py`, `build_delivery_package.py`, `verify_product.py`, `test_cleaning_script.mjs`, `test_formula_parity.py`, `date_parity_runner.mjs` | Internal only. Retain in the repository so the released workbook and ZIP can be reproduced and checked. |
-| Product and release control | `PRODUCT_SCOPE.md`, `DELIVERY_PACKAGE.md`, `FINAL_FOLDER_STRUCTURE.md` | Internal only. Define product limits, ZIP membership, and this inventory. |
+| Build and verification | `build_workbook.py`, `qa_date_formula.py`, `build_delivery_package.py`, `verify_product.py`, `test_cleaning_script.mjs`, `test_formula_parity.py`, `date_parity_runner.mjs`, `synthetic_sample_orders.csv` | Internal only. Retain in the repository so the released workbook and ZIP can be reproduced and checked. The CSV has the same 33 synthetic Input rows as the workbook and is never part of the buyer ZIP. |
+| Product and release control | `PRODUCT_SCOPE.md`, `DELIVERY_PACKAGE.md`, `FINAL_FOLDER_STRUCTURE.md`, `SYNTHETIC_SAMPLE_RECORD.md` | Internal only. Define product limits, ZIP membership, this inventory, and the synthetic-data boundary and verification record. |
 | Listing review | `LISTING.md`, `preview_input.png`, `preview_read_me.png` | Internal only. Use only after explicit human approval for external posting. |
 
 ## Release sequence

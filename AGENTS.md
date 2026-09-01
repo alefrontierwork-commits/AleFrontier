@@ -18,6 +18,16 @@ For any code or operational change, use the smallest safe change, run
 verification is never a completed task. Do not treat a model response as
 evidence. High-risk or external actions always require explicit human approval.
 
+## Obsidian event record
+
+Record observable work events with `scripts/log_obsidian_event.ps1`; this is
+not a task-completion declaration. After each saved modification, log
+`MODIFIED` with its artifact path. After an external upload attempt, log
+`UPLOAD_ATTEMPTED`; log `UPLOADED` only after recording a receipt, URL, or
+other success evidence. After every verification command, log `VERIFIED` or
+`VERIFY_FAILED` with the actual result. Do not enter customer data,
+credentials, or private contact details in an event record.
+
 ## 사업 맥락
 
 1인 사업. 11월은 Fiverr 등 10개 채널에 **제품형 Gig**(한 번 만들어 반복 판매하는 다운로드
