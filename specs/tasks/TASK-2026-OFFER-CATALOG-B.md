@@ -108,3 +108,25 @@ publishing, accepting payment, completing KYC, or receiving customer data.
   evidence to update `docs/channel-account-status.md`; then allocate the 20
   catalog offers only to the measured channel capacity. Identity, payment,
   tax, and publication actions each require explicit human approval.
+
+## 2026-09-03 final verification record
+
+- Deliverables confirmed: `docs/offer-catalog.md` retains all required
+  deliverables: 16 individually scoped offers, 4 purpose-based bundles, the
+  duplication review, and the conservative channel-publication map. Catalog
+  structure check confirmed 20 unique IDs with no duplicate ID.
+- Files changed today: this task record and
+  `docs/obsidian-updates/WORK_EVENT_LOG.md`. No marketplace account, KYC,
+  payment, listing, or customer-data action was taken.
+- Verification: `powershell -ExecutionPolicy Bypass -File
+  .\\scripts\\harness_check.ps1` passed (10 required artifacts and policy
+  links). The first sandboxed `scripts/verify.ps1` run ended during pytest
+  temporary-folder cleanup with `WinError 5`; the same standard command was
+  rerun with local filesystem authority and passed with **170 passed, 1
+  skipped** in 11.19 seconds. Both outcomes are recorded in the Obsidian event
+  log.
+- Next start point: beginning 2026-10-12, use only human-provided seller
+  dashboard or official support evidence to replace channel-account `UNKNOWN`
+  values. Allocate offers to measured channel capacity after that evidence;
+  seek explicit human approval before any identity, tax, payout, payment, or
+  publication step.
