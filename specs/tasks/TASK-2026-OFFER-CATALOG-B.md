@@ -86,8 +86,25 @@ publishing, accepting payment, completing KYC, or receiving customer data.
   `powershell -ExecutionPolicy Bypass -File .\\scripts\\verify.ps1` passed
   with **170 passed, 1 skipped** in 22.92 seconds.
 - Next start point: the account, KYC, payout, tax, and actual-listing-limit
-  evidence is scheduled as Project B-1 for 2026-10-01 through 2026-10-19,
+  evidence is scheduled as Project B-1 for 2026-10-12 through 2026-10-19,
   excluding Sundays. The human must approve before any identity, payment, or
   tax submission; once dashboard evidence exists, update
   `docs/channel-account-status.md` and allocate catalog offers to actual
   channel capacity.
+
+## 2026-09-03 completion check
+
+- Files changed today: this task record and
+  `docs/obsidian-updates/WORK_EVENT_LOG.md`. The catalog, duplication review,
+  and conservative channel mapping remain in `docs/offer-catalog.md`; no
+  listing, account, KYC, payment, or customer-data action was taken.
+- Verification: catalog arithmetic remains 16 individual offers + 4 bundles =
+  20. `powershell -ExecutionPolicy Bypass -File
+  .\\scripts\\harness_check.ps1` passed (10 required artifacts and policy
+  links). The sandboxed `scripts/verify.ps1` run stopped at pytest temporary
+  directory cleanup with `WinError 5`; the required local-authority rerun
+  passed with **170 passed, 1 skipped** in 11.92 seconds.
+- Next start point: from 2026-10-12, use human-provided seller-dashboard
+  evidence to update `docs/channel-account-status.md`; then allocate the 20
+  catalog offers only to the measured channel capacity. Identity, payment,
+  tax, and publication actions each require explicit human approval.

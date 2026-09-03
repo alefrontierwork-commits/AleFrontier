@@ -23,6 +23,7 @@ REQUIRED_FILES = (
     "preview_read_me.png",
     "synthetic_sample_orders.csv",
     "SYNTHETIC_SAMPLE_RECORD.md",
+    "USAGE_GUIDE_DRAFT.md",
 )
 EXPECTED_SHEETS = ("Read Me", "Input", "Cleaned", "Change Log", "Settings")
 QA_MAX_DATA_ROWS = 1000
@@ -109,10 +110,19 @@ def main() -> None:
     require("not\nincluded in `dist/data-cleaning-toolkit-v1.zip`" in synthetic_record,
             "synthetic sample record must preserve the buyer-ZIP boundary")
 
+    usage_guide = (ROOT / "USAGE_GUIDE_DRAFT.md").read_text(encoding="utf-8")
+    for heading in ("## Excel QA workflow", "## Optional Google Sheets cleaning workflow",
+                    "## How dates are handled", "## Limits and escalation"):
+        require(heading in usage_guide, f"usage guide is missing {heading}")
+    require(all(convention in usage_guide for convention in ("`REVIEW`", "`MM/DD`", "`DD/MM`")),
+            "usage guide must describe each date convention")
+    require("intentionally not part of the v1 buyer ZIP" in usage_guide,
+            "usage guide must preserve the existing buyer-ZIP boundary")
+
     listing = (ROOT / "LISTING.md").read_text(encoding="utf-8")
     require("WHAT YOU GET" in listing, "listing is missing delivered-file copy")
     require("33행의 합성 샘플 데이터" in listing, "listing must state the 33-row synthetic sample count")
-    print("Product verification passed: 12 artifacts, 5 workbook tabs, matching 33-row synthetic CSV and workbook samples, 27,000 formulas for 1,000-row QA coverage, Settings date convention, and Date Note output.")
+    print("Product verification passed: 13 artifacts, 5 workbook tabs, matching 33-row synthetic CSV and workbook samples, 27,000 formulas for 1,000-row QA coverage, Settings date convention, Date Note output, and usage-guide contract.")
 
 
 if __name__ == "__main__":

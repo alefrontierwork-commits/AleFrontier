@@ -86,3 +86,218 @@ This log records observable modification, upload, and verification outcomes; it 
 - Summary: Notion 표 블록과 4개 대회 행을 확인
 - Evidence: Notion fetch at 2026-09-01T11:36:31.015Z returned a table element with four event rows
 - Next action: 미공개 세부 요건 재확인
+
+## 2026-09-03
+
+### 17:46 KST ??MODIFIED
+- Task: Product 01 workbook walkthrough
+- Summary: Created the synthetic-input workbook walkthrough task record and decision boundary.
+- Artifacts: specs/tasks/TASK-2026-PRODUCT-01-WORKBOOK-WALKTHROUGH.md
+### 17:46 KST ??VERIFIED
+- Task: Product 01 workbook walkthrough
+- Summary: Product artifact and optional Apps Script tests passed.
+- Evidence: verify_product.py passed: 12 artifacts, 5 tabs, matching 33-row fixture, 27,000 formulas; test_cleaning_script.mjs: 30 passed, 0 failed.
+### 17:47 KST ??VERIFIED
+- Task: Product 01 workbook walkthrough
+- Summary: Harness contract check passed.
+- Evidence: scripts/harness_check.ps1: 10 required Harness artifacts and policy links verified.
+### 17:47 KST ??VERIFY_FAILED
+- Task: Product 01 workbook walkthrough
+- Summary: Sandboxed repository verification produced pytest collection errors before a final summary.
+- Evidence: scripts/verify.ps1 sandboxed run: pytest output was E at collection/execution; no passing summary produced.
+### 17:48 KST ??MODIFIED
+- Task: Product 01 workbook walkthrough
+- Summary: Recorded verified workbook input, cleanup-result, and change-log walkthrough evidence with status and next input.
+- Artifacts: specs/tasks/TASK-2026-PRODUCT-01-WORKBOOK-WALKTHROUGH.md
+### 17:48 KST ??VERIFIED
+- Task: Product 01 workbook walkthrough
+- Summary: Standard repository verification passed after the local test-directory permission retry.
+- Evidence: scripts/verify.ps1: 170 passed, 1 skipped in 16.10s.
+### 18:00 KST ??MODIFIED
+- Task: B-1 13개 판매 채널 계정·KYC·정산 준비
+- Summary: 공개 정책 근거 재검토와 사람 승인·대시보드 실측 분리를 상태표에 기록
+- Artifacts: docs/channel-account-status.md
+### 18:00 KST ??VERIFIED
+- Task: B-1 13개 판매 채널 계정·KYC·정산 준비
+- Summary: Harness contract verification completed
+- Evidence: scripts/harness_check.ps1: passed (10 required artifacts and policy links verified)
+### 18:01 KST ??VERIFY_FAILED
+- Task: B-1 13개 판매 채널 계정·KYC·정산 준비
+- Summary: Repository verification failed during pytest temporary-directory cleanup
+- Evidence: scripts/verify.ps1: failed, WinError 5 access denied at .test-tmp\\pytest-432328eca4734f5fb27f21c2c488412d\\pytest
+### 18:02 KST ??MODIFIED
+- Task: B-1 13개 판매 채널 계정·KYC·정산 준비
+- Summary: 당일 검증 결과와 전체 저장소 검증 미통과 상태를 상태표에 기록
+- Artifacts: docs/channel-account-status.md
+### 18:02 KST ??VERIFIED
+- Task: B-1 13개 판매 채널 계정·KYC·정산 준비
+- Summary: Harness contract verification completed after final status-record update
+- Evidence: scripts/harness_check.ps1: passed (10 required artifacts and policy links verified)
+### 18:12 KST ??MODIFIED
+- Task: B-1 13개 판매 채널 계정·KYC·정산 준비
+- Summary: 재실행한 검증의 반복 권한 오류와 전체 검증 미통과 상태를 상태표에 명시
+- Artifacts: docs/channel-account-status.md
+### 18:12 KST ??VERIFIED
+- Task: B-1 13개 판매 채널 계정·KYC·정산 준비
+- Summary: Harness contract verification completed after status update
+- Evidence: scripts/harness_check.ps1: passed, 10 required artifacts and policy links verified
+### 18:13 KST ??VERIFY_FAILED
+- Task: B-1 13개 판매 채널 계정·KYC·정산 준비
+- Summary: Repository verification repeated the pytest temporary-directory permission failure; no completion claim
+- Evidence: scripts/verify.ps1: failed with WinError 5 while pytest cleaned .test-tmp\\pytest-0ba6b6027da64edfafc28a6ed1ef8686\\pytest
+### 18:19 KST ??MODIFIED
+- Task: B-1 13개 판매 채널 계정·KYC·정산 준비
+- Summary: 2026-09-03 체크리스트에 완료된 승인 분리와 상태표·다음 시작점 저장만 표시
+- Artifacts: docs/channel-account-status.md
+### 18:19 KST ??VERIFIED
+- Task: B-1 13개 판매 채널 계정·KYC·정산 준비
+- Summary: Harness contract verification completed after checklist update
+- Evidence: scripts/harness_check.ps1: passed, 10 required artifacts and policy links verified
+### 18:19 KST ??VERIFY_FAILED
+- Task: B-1 13개 판매 채널 계정·KYC·정산 준비
+- Summary: Repository verification remains unpassed; repeat execution stopped after three evidence-backed WinError 5 failures
+- Evidence: scripts/verify.ps1: prior three runs failed during pytest .test-tmp cleanup with WinError 5; retry limit reached
+### 18:27 KST ??MODIFIED
+- Task: B-1 13개 판매 채널 계정·KYC·정산 준비
+- Summary: B-1 계정 실측 기간을 2026-10-12~10-19로 재조정하고, 10월 20~24일을 보완 버퍼로 기록
+- Artifacts: scripts/build_revised_calendar.ps1
+### 18:27 KST ??MODIFIED
+- Task: B-1 13개 판매 채널 계정·KYC·정산 준비
+- Summary: B-1 계정 실측 기간을 2026-10-12~10-19로 재조정하고, 10월 20~24일을 보완 버퍼로 기록
+- Artifacts: alefrontier_revised_plan_2026.ics
+### 18:27 KST ??MODIFIED
+- Task: B-1 13개 판매 채널 계정·KYC·정산 준비
+- Summary: B-1 계정 실측 기간을 2026-10-12~10-19로 재조정하고, 10월 20~24일을 보완 버퍼로 기록
+- Artifacts: docs/channel-account-status.md
+### 18:27 KST ??MODIFIED
+- Task: B-1 13개 판매 채널 계정·KYC·정산 준비
+- Summary: B-1 계정 실측 기간을 2026-10-12~10-19로 재조정하고, 10월 20~24일을 보완 버퍼로 기록
+- Artifacts: docs/obsidian-updates/0. Gig 판매 전략.md
+### 18:27 KST ??MODIFIED
+- Task: B-1 13개 판매 채널 계정·KYC·정산 준비
+- Summary: B-1 계정 실측 기간을 2026-10-12~10-19로 재조정하고, 10월 20~24일을 보완 버퍼로 기록
+- Artifacts: specs/tasks/TASK-2026-OFFER-CATALOG-B.md
+### 18:27 KST ??MODIFIED
+- Task: B-1 13개 판매 채널 계정·KYC·정산 준비
+- Summary: B-1 계정 실측 기간을 2026-10-12~10-19로 재조정하고, 10월 20~24일을 보완 버퍼로 기록
+- Artifacts: specs/tasks/TASK-2026-CALENDAR-OBSIDIAN-ALIGNMENT.md
+### 18:27 KST ??VERIFIED
+- Task: B-1 13개 판매 채널 계정·KYC·정산 준비
+- Summary: Harness contract verification completed after B-1 reschedule
+- Evidence: scripts/harness_check.ps1: passed, 10 required artifacts and policy links verified
+### 18:27 KST ??VERIFY_FAILED
+- Task: B-1 13개 판매 채널 계정·KYC·정산 준비
+- Summary: Repository verification remains unpassed; retry was not repeated after three evidence-backed temporary-directory permission failures
+- Evidence: scripts/verify.ps1: three prior runs failed during pytest .test-tmp cleanup with WinError 5; retry limit reached
+### 19:18 KST ??MODIFIED
+- Task: B-1 13개 판매 채널 계정·KYC·정산 준비
+- Summary: 2026-09-03 Notion B-1 페이지에 완료·보류 체크와 일정 조정·다음 시작점을 반영
+- Artifacts: https://app.notion.com/p/3caae9408624813a9294d590c6d7323b
+### 19:18 KST ??VERIFIED
+- Task: B-1 13개 판매 채널 계정·KYC·정산 준비
+- Summary: Notion B-1 page content was fetched after update and shows the revised checklist and schedule
+- Evidence: Notion fetch at 2026-09-03T10:18:06.836Z returned the 2026-09-03 B-1 checklist with two completed items and the 2026-10-12–19 schedule
+### 19:19 KST ??MODIFIED
+- Task: B-1 13개 판매 채널 계정·KYC·정산 준비
+- Summary: Notion 2026-09-03 B-1 체크리스트를 현재 완료·보류 상태로 재반영
+- Artifacts: https://app.notion.com/p/3caae9408624813a9294d590c6d7323b
+### 19:19 KST ??VERIFIED
+- Task: B-1 13개 판매 채널 계정·KYC·정산 준비
+- Summary: Notion B-1 checklist was fetched after reapplying the current state
+- Evidence: Notion fetch returned two checked items, three remaining unchecked items, and the 2026-10-12–19 schedule
+### 19:30 KST ??MODIFIED
+- Task: B-1 13개 판매 채널 계정·KYC·정산 준비
+- Summary: 오늘자 B-1을 일정 이관 사유와 함께 완료 처리하고, 2026-10-12~19 실행 체크리스트 7건을 Notion 일정 DB에 추가
+- Artifacts: https://app.notion.com/p/3caae9408624813a9294d590c6d7323b
+### 19:30 KST ??VERIFIED
+- Task: B-1 13개 판매 채널 계정·KYC·정산 준비
+- Summary: Notion B-1 today page and seven future execution checklist pages were read after update
+- Evidence: Notion create returned 7 pages dated 2026-10-12, 13, 14, 15, 16, 17, and 19; fetched pages contain B-1 checklist content
+### 19:32 KST ??VERIFIED
+- Task: 20개 고유 판매 오퍼 카탈로그 설계
+- Summary: Catalog structure and Harness contract verification completed.
+- Evidence: Catalog: 16 individual offers + 4 bundles = 20; scripts/harness_check.ps1: 10 required artifacts and policy links verified.
+### 19:32 KST ??VERIFY_FAILED
+- Task: 20개 고유 판매 오퍼 카탈로그 설계
+- Summary: Sandboxed repository verification did not complete during pytest temporary-directory cleanup.
+- Evidence: scripts/verify.ps1: pytest exit code 1; WinError 5 access denied at .test-tmp\pytest-48cea2cd2cfe4a57829bcc2939ff260d\pytest.
+- Next action: Rerun the standard verification with local filesystem authority to separate the known sandbox ACL issue from test results.
+### 19:34 KST — MODIFIED
+- Task: 20개 고유 판매 오퍼 카탈로그 설계
+- Summary: Recorded today's catalog completion check, verification evidence, and next start point.
+- Artifacts: specs/tasks/TASK-2026-OFFER-CATALOG-B.md
+- Next action: Use human-provided seller-dashboard evidence from 2026-10-12 to allocate offers to measured channel capacity.
+### 19:34 KST — VERIFIED
+- Task: 20개 고유 판매 오퍼 카탈로그 설계
+- Summary: Full repository verification completed after the sandbox-only pytest cleanup issue was isolated.
+- Evidence: scripts/verify.ps1: 170 passed, 1 skipped in 11.92s; scripts/harness_check.ps1: 10 required artifacts and policy links verified.
+- Next action: Await human-approved dashboard evidence before any channel allocation or publication.
+
+### 19:38 KST ??MODIFIED
+- Task: Toolkit usage guide draft
+- Summary: Added detailed Data Cleaning Toolkit v1 usage-guide draft with safe Excel and Google Sheets workflows.
+- Artifacts: products/01-data-cleaning-toolkit/USAGE_GUIDE_DRAFT.md
+### 19:38 KST ??MODIFIED
+- Task: Toolkit usage guide draft
+- Summary: Added task scope, delivery boundary, and completion-record template for the usage-guide draft.
+- Artifacts: specs/tasks/TASK-2026-PRODUCT-01-USAGE-GUIDE-DRAFT.md
+### 19:38 KST ??MODIFIED
+- Task: Toolkit usage guide draft
+- Summary: Extended product verification with the usage-guide structural and package-boundary contract.
+- Artifacts: products/01-data-cleaning-toolkit/verify_product.py
+### 19:38 KST ??MODIFIED
+- Task: Toolkit usage guide draft
+- Summary: Recorded the internal detailed-guide draft in the authoritative product folder inventory.
+- Artifacts: products/01-data-cleaning-toolkit/FINAL_FOLDER_STRUCTURE.md
+### 19:39 KST ??VERIFY_FAILED
+- Task: Toolkit usage guide draft
+- Summary: Product verifier failed on an overly exact date-convention text assertion; product files were otherwise readable.
+- Evidence: python products/01-data-cleaning-toolkit/verify_product.py: AssertionError usage guide must describe each date convention
+### 19:39 KST ??MODIFIED
+- Task: Toolkit usage guide draft
+- Summary: Adjusted the guide verifier to test each documented date convention without depending on prose punctuation.
+- Artifacts: products/01-data-cleaning-toolkit/verify_product.py
+### 19:39 KST ??VERIFIED
+- Task: Toolkit usage guide draft
+- Summary: Product artifact and usage-guide contract verification passed.
+- Evidence: python products/01-data-cleaning-toolkit/verify_product.py: 13 artifacts, five workbook tabs, matching 33-row synthetic input, 27,000 formulas, and usage-guide contract passed
+### 19:39 KST ??VERIFIED
+- Task: Toolkit usage guide draft
+- Summary: Harness repository-contract verification passed.
+- Evidence: scripts/harness_check.ps1: 10 required artifacts and policy links verified
+### 19:40 KST ??VERIFY_FAILED
+- Task: Toolkit usage guide draft
+- Summary: Sandboxed repository verification could not clean its isolated pytest directory.
+- Evidence: scripts/verify.ps1: WinError 5 accessing C:\AleFrontier\.test-tmp\pytest-3a03d4fada2a4d658eabf4675c7ef637\pytest during pytest teardown
+### 19:40 KST ??VERIFIED
+- Task: Toolkit usage guide draft
+- Summary: Standard full repository verification passed after rerun with local pytest temp-directory permission.
+- Evidence: scripts/verify.ps1: 170 passed, 1 skipped in 11.18s
+### 19:41 KST ??MODIFIED
+- Task: Toolkit usage guide draft
+- Summary: Recorded completion status, verification evidence, retained decision, and next release-review input.
+- Artifacts: specs/tasks/TASK-2026-PRODUCT-01-USAGE-GUIDE-DRAFT.md
+### 19:41 KST ??VERIFIED
+- Task: Toolkit usage guide draft
+- Summary: Reopened the saved guide and completion record; Git whitespace check reported no patch errors.
+- Evidence: Get-Content reopened USAGE_GUIDE_DRAFT.md and task record; git diff --check exit 0
+### 19:46 KST ??VERIFY_FAILED
+- Task: 워크북 입력·정리·결과 시트 제작
+- Summary: Sandboxed full repository verification could not complete during pytest isolated temporary-directory cleanup.
+- Evidence: scripts/verify.ps1: pytest teardown WinError 5 accessing .test-tmp pytest directory; product verifier, Apps Script tests, and Harness check passed.
+### 19:47 KST ??MODIFIED
+- Task: 워크북 입력·정리·결과 시트 제작
+- Summary: Added fresh reopening and verification evidence to the synthetic-workbook walkthrough record.
+- Artifacts: specs/tasks/TASK-2026-PRODUCT-01-WORKBOOK-WALKTHROUGH.md
+### 19:47 KST ??VERIFIED
+- Task: 워크북 입력·정리·결과 시트 제작
+- Summary: Product workbook structure and synthetic input/output contract verified.
+- Evidence: python products/01-data-cleaning-toolkit/verify_product.py: 13 artifacts, 5 tabs, matching 33-row synthetic fixture, 27,000 formulas passed.
+### 19:47 KST ??VERIFIED
+- Task: 워크북 입력·정리·결과 시트 제작
+- Summary: Optional Google Sheets cleanup logic regression suite verified.
+- Evidence: node --test --test-isolation=none products/01-data-cleaning-toolkit/test_cleaning_script.mjs: 30 passed, 0 failed.
+### 19:47 KST ??VERIFIED
+- Task: 워크북 입력·정리·결과 시트 제작
+- Summary: Harness and full repository verification completed; buyer archive reopened.
+- Evidence: harness_check.ps1 passed; verify.ps1: 170 passed, 1 skipped in 11.28s; buyer ZIP reopened with 5 tabs, Settings!B3=REVIEW, Input!K1001 formula, Cleaned!K1=Date Note.
