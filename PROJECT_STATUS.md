@@ -62,6 +62,17 @@ AleFrontier는 검증된 디지털 데이터 업무 도구를 반복 제작·판
 
 ## 현재 완료
 
+- 1번 상품 Data Cleaning Toolkit 전체 기능 테스트 완료 (2026-09-04): 기존 합성
+  샘플 데이터(`synthetic_sample_orders.csv`, 워크북 내 33행 샘플, 실제 고객 데이터
+  아님)로 제품·저장소 검증을 재실행해 전부 통과를 확인했다. `verify_product.py`
+  (13개 산출물·5개 탭·33행 CSV-워크북 일치·27,000개 수식), `test_cleaning_script.mjs`
+  (Apps Script 단위 테스트 30/30), `test_formula_parity.py`(워크북 수식 ↔ Apps Script
+  132/132 일치, `phi-worker/.venv`의 `formulas` 패키지로 실행 — 리포지토리 기본
+  Python에는 미설치), `scripts/harness_check.ps1`(통과), `scripts/verify.ps1`
+  (170 passed, 1 skipped, 17.95초)까지 새로운 실패나 회귀 없음. 이벤트 기록:
+  `docs/obsidian-updates/WORK_EVENT_LOG.md` VERIFIED. 외부 게시·판매·결제는
+  수행하지 않았고, 다음 행동은 11월 가격 최종 검토 전까지 없음(막힘 없음).
+
 - 판매용 스프레드시트 Extreme QA 게이트 구축 완료 (2026-08-30): Data Cleaning Toolkit,
   Budget Tracker, Ecommerce Dashboard에 대해 빈 행·모호/비정상 날짜·중복 ID·제어값
   우회·비정상 수치·용량 끝 행을 합성 시나리오로 정의했다. Budget Tracker는 붙여넣기로
