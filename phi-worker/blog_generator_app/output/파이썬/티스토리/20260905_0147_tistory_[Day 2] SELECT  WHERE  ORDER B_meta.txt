@@ -1,0 +1,5 @@
+[SEO 메타 디스크립션]
+Python SQL SELECT, WHERE, ORDER BY, LIMIT으로 고액·지연 이상 주문 20건을 추출하는 실무 쿼리 작성법과 결과 검증 방법을 알아보세요.
+
+[해시태그]
+#파이썬 #Python #SQL #SQL쿼리 #데이터분석 #SELECT #WHERE #ORDERBY #LIMIT #데이터베이스

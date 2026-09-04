@@ -1,0 +1,5 @@
+[SEO 메타 디스크립션]
+PostgreSQL 설치부터 샘플 DB 적재, psql 접속 확인까지 단계별로 정리합니다. 서버·DB·Role 권한을 이해하고 재현 가능한 로컬 개발 환경을 구축하세요.
+
+[해시태그]
+#파이썬 #Python #PostgreSQL #데이터베이스 #SQL #psql #PostgreSQL설치 #샘플DB #데이터베이스설치 #로컬개발

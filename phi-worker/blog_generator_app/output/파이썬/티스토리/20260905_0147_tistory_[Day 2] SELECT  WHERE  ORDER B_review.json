@@ -1,0 +1,87 @@
+{
+  "timestamp": "2026-09-05T01:47:21.174309",
+  "category": "파이썬",
+  "topic": "[Day 2] SELECT / WHERE / ORDER BY / LIMIT — 쿼리 20개",
+  "platform": "티스토리",
+  "language": "한국어",
+  "content_level": "중급",
+  "rule_check": {
+    "passed": true,
+    "score": 100,
+    "checks": [
+      {
+        "name": "글자 수",
+        "passed": true,
+        "critical": true,
+        "detail": "6,389자 (기준 1,500자)"
+      },
+      {
+        "name": "Q&A 개수",
+        "passed": true,
+        "critical": true,
+        "detail": "3개 (기준 3개)"
+      },
+      {
+        "name": "금지 표현",
+        "passed": true,
+        "critical": false,
+        "detail": "없음"
+      },
+      {
+        "name": "연도 일관성",
+        "passed": true,
+        "critical": false,
+        "detail": "2026년 기준 통일"
+      },
+      {
+        "name": "소제목 구조",
+        "passed": true,
+        "critical": false,
+        "detail": "H2/H3 소제목 18개"
+      },
+      {
+        "name": "UI 경로 표기",
+        "passed": true,
+        "critical": false,
+        "detail": "경로형 표기 있음"
+      },
+      {
+        "name": "번호 단계",
+        "passed": true,
+        "critical": false,
+        "detail": "번호 클릭 단계 있음"
+      }
+    ],
+    "issues": []
+  },
+  "llm_score": 35,
+  "llm_scores": {
+    "topic_fit": 7,
+    "beginner": 7,
+    "naturalness": 6,
+    "examples": 9,
+    "platform_fit": 6
+  },
+  "llm_comments": {
+    "topic_fit": "SELECT·WHERE·ORDER BY·LIMIT 조합에는 충실하지만, 제목의 '쿼리 20개'와 달리 실질적인 핵심 쿼리는 1개입니다.",
+    "beginner": "보안·인덱스·실행 계획·재현성까지 다뤄 중급 기준에는 맞지만 VS Code 클릭 안내와 비유가 다소 초급적입니다.",
+    "naturalness": "문장은 대체로 자연스럽지만 반복되는 화면 경로 안내와 정형화된 비유가 글의 밀도를 낮춥니다.",
+    "examples": "고액·지연 주문이라는 실무 문제에 입력, 구현, 출력, 검증, 실패 수정법과 재사용 가능한 코드가 모두 갖춰져 있습니다.",
+    "platform_fit": "티스토리에서 읽기 좋은 제목·소제목·표·코드 구성은 좋지만, 불필요하게 긴 단계 안내를 줄이고 검색 의도에 맞춘 20개 쿼리 구성이 필요합니다."
+  },
+  "weak_sections": [
+    "본론1: 개념 설명",
+    "본론2: 구현 방법",
+    "FAQ"
+  ],
+  "verdict": "재작성 필요",
+  "platform_validation": {
+    "platform": "티스토리",
+    "verdict": "PASS",
+    "score": 100,
+    "errors": 0,
+    "warnings": 0,
+    "issues": []
+  },
+  "pass": true
+}

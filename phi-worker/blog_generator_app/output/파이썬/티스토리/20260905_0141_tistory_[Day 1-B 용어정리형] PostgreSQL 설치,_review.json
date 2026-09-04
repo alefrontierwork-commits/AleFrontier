@@ -1,0 +1,88 @@
+{
+  "timestamp": "2026-09-05T01:41:10.947270",
+  "category": "파이썬",
+  "topic": "[Day 1-B 용어정리형] PostgreSQL 설치, 샘플 DB 적재, psql 접속 확인",
+  "platform": "티스토리",
+  "language": "한국어",
+  "content_level": "중급",
+  "rule_check": {
+    "passed": true,
+    "score": 100,
+    "checks": [
+      {
+        "name": "글자 수",
+        "passed": true,
+        "critical": true,
+        "detail": "7,055자 (기준 1,500자)"
+      },
+      {
+        "name": "Q&A 개수",
+        "passed": true,
+        "critical": true,
+        "detail": "3개 (기준 3개)"
+      },
+      {
+        "name": "금지 표현",
+        "passed": true,
+        "critical": false,
+        "detail": "없음"
+      },
+      {
+        "name": "연도 일관성",
+        "passed": true,
+        "critical": false,
+        "detail": "2026년 기준 통일"
+      },
+      {
+        "name": "소제목 구조",
+        "passed": true,
+        "critical": false,
+        "detail": "H2/H3 소제목 18개"
+      },
+      {
+        "name": "UI 경로 표기",
+        "passed": true,
+        "critical": false,
+        "detail": "경로형 표기 있음"
+      },
+      {
+        "name": "번호 단계",
+        "passed": true,
+        "critical": false,
+        "detail": "번호 클릭 단계 있음"
+      }
+    ],
+    "issues": []
+  },
+  "llm_score": 38,
+  "llm_scores": {
+    "topic_fit": 9,
+    "beginner": 7,
+    "naturalness": 7,
+    "examples": 9,
+    "platform_fit": 6
+  },
+  "llm_comments": {
+    "topic_fit": "설치·샘플 DB 적재·psql 검증이라는 주제 흐름이 일관되지만 Python 카테고리와의 직접 연결은 결론에서만 짧게 다룹니다.",
+    "beginner": "권한 분리와 재현성 검증은 중급 수준에 맞지만 설치 화면 클릭 안내와 용어 비유의 비중이 다소 큽니다.",
+    "naturalness": "전반적으로 읽기 쉽지만 반복되는 문장 구조와 과도하게 세분화된 화면 조작 순서가 기계적으로 느껴질 수 있습니다.",
+    "examples": "입력·기대 출력·검증 SQL·권한 테스트·실패 수정법·재사용 SQL 파일이 모두 있어 실무형 예제 완성도가 높습니다.",
+    "platform_fit": "티스토리에서 읽기 좋은 제목·소제목·코드 블록은 갖췄지만 목차, 핵심 요약 박스, 검색용 설명과 태그 같은 플랫폼 최적화 요소는 부족합니다."
+  },
+  "weak_sections": [
+    "본론1: 개념 설명",
+    "설치와 초기화 SQL을 준비하는 법",
+    "생성부터 접속 검증까지 하는 법",
+    "FAQ"
+  ],
+  "verdict": "재작성 필요",
+  "platform_validation": {
+    "platform": "티스토리",
+    "verdict": "PASS",
+    "score": 100,
+    "errors": 0,
+    "warnings": 0,
+    "issues": []
+  },
+  "pass": true
+}

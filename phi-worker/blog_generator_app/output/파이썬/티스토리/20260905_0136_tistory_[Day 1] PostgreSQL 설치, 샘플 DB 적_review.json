@@ -1,0 +1,87 @@
+{
+  "timestamp": "2026-09-05T01:36:32.556540",
+  "category": "파이썬",
+  "topic": "[Day 1] PostgreSQL 설치, 샘플 DB 적재, psql 접속 확인",
+  "platform": "티스토리",
+  "language": "한국어",
+  "content_level": "중급",
+  "rule_check": {
+    "passed": true,
+    "score": 100,
+    "checks": [
+      {
+        "name": "글자 수",
+        "passed": true,
+        "critical": true,
+        "detail": "6,398자 (기준 1,500자)"
+      },
+      {
+        "name": "Q&A 개수",
+        "passed": true,
+        "critical": true,
+        "detail": "3개 (기준 3개)"
+      },
+      {
+        "name": "금지 표현",
+        "passed": true,
+        "critical": false,
+        "detail": "없음"
+      },
+      {
+        "name": "연도 일관성",
+        "passed": true,
+        "critical": false,
+        "detail": "2026년 기준 통일"
+      },
+      {
+        "name": "소제목 구조",
+        "passed": true,
+        "critical": false,
+        "detail": "H2/H3 소제목 16개"
+      },
+      {
+        "name": "UI 경로 표기",
+        "passed": true,
+        "critical": false,
+        "detail": "경로형 표기 있음"
+      },
+      {
+        "name": "번호 단계",
+        "passed": true,
+        "critical": false,
+        "detail": "번호 클릭 단계 있음"
+      }
+    ],
+    "issues": []
+  },
+  "llm_score": 41,
+  "llm_scores": {
+    "topic_fit": 10,
+    "beginner": 6,
+    "naturalness": 7,
+    "examples": 9,
+    "platform_fit": 9
+  },
+  "llm_comments": {
+    "topic_fit": "설치·샘플 DB 적재·psql 접속 및 권한 검증이라는 주제 범위를 일관되게 유지합니다.",
+    "beginner": "권한 분리와 검증은 중급 수준이지만 설치 화면·PowerShell 실행 안내 같은 초보 설명의 비중이 다소 큽니다.",
+    "naturalness": "전반적으로 명확하지만 반복되는 화면 클릭 안내와 정형화된 문장이 사람의 실무 글보다 다소 기계적으로 느껴집니다.",
+    "examples": "입력 SQL, 기대 행 수와 조인 결과, 최소 권한 검증, 대표 오류별 수정법까지 갖춰 재사용성이 높습니다.",
+    "platform_fit": "티스토리에 적합한 제목·소제목·코드 블록·표·FAQ 구조를 갖췄고, 외부 공식 문서 링크도 적절합니다."
+  },
+  "weak_sections": [
+    "2. 본론1: 개념 설명",
+    "샘플 주문 DB를 만드는 방법",
+    "FAQ"
+  ],
+  "verdict": "재작성 필요",
+  "platform_validation": {
+    "platform": "티스토리",
+    "verdict": "PASS",
+    "score": 100,
+    "errors": 0,
+    "warnings": 0,
+    "issues": []
+  },
+  "pass": true
+}
