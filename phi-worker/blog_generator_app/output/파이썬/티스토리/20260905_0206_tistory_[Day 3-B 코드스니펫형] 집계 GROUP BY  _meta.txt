@@ -1,0 +1,5 @@
+[SEO 메타 디스크립션]
+SQL GROUP BY와 HAVING으로 월별·카테고리별 매출과 취소율 이상 징후를 찾는 실무 쿼리 15개, WHERE 구분과 파이썬 검증 기준을 알아봅니다.
+
+[해시태그]
+#파이썬 #SQL #데이터분석 #Python #데이터베이스 #GROUPBY #HAVING #SQL쿼리 #매출분석 #코딩

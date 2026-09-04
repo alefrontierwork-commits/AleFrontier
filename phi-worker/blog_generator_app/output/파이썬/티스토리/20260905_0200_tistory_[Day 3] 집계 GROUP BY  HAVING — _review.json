@@ -1,0 +1,87 @@
+{
+  "timestamp": "2026-09-05T02:00:23.179693",
+  "category": "파이썬",
+  "topic": "[Day 3] 집계 GROUP BY / HAVING — 쿼리 15개",
+  "platform": "티스토리",
+  "language": "한국어",
+  "content_level": "중급",
+  "rule_check": {
+    "passed": true,
+    "score": 100,
+    "checks": [
+      {
+        "name": "글자 수",
+        "passed": true,
+        "critical": true,
+        "detail": "9,266자 (기준 1,500자)"
+      },
+      {
+        "name": "Q&A 개수",
+        "passed": true,
+        "critical": true,
+        "detail": "3개 (기준 3개)"
+      },
+      {
+        "name": "금지 표현",
+        "passed": true,
+        "critical": false,
+        "detail": "없음"
+      },
+      {
+        "name": "연도 일관성",
+        "passed": true,
+        "critical": false,
+        "detail": "2026년 기준 통일"
+      },
+      {
+        "name": "소제목 구조",
+        "passed": true,
+        "critical": false,
+        "detail": "H2/H3 소제목 17개"
+      },
+      {
+        "name": "UI 경로 표기",
+        "passed": true,
+        "critical": false,
+        "detail": "경로형 표기 있음"
+      },
+      {
+        "name": "번호 단계",
+        "passed": true,
+        "critical": false,
+        "detail": "번호 클릭 단계 있음"
+      }
+    ],
+    "issues": []
+  },
+  "llm_score": 38,
+  "llm_scores": {
+    "topic_fit": 9,
+    "beginner": 7,
+    "naturalness": 7,
+    "examples": 9,
+    "platform_fit": 6
+  },
+  "llm_comments": {
+    "topic_fit": "GROUP BY·HAVING의 핵심 패턴 15개와 실무 집계 문제에 일관되게 집중되어 있습니다.",
+    "beginner": "실무 검증·성능·조인 중복까지 다루지만 DBeaver 화면 조작과 기초 비유 설명 비중은 중급 글에 다소 과합니다.",
+    "naturalness": "전반적으로 자연스럽지만 반복되는 UI 안내와 일부 정형화된 문장이 글의 밀도를 낮춥니다.",
+    "examples": "입력·기대 출력·재사용 SQL·검증 쿼리·조인 중복 및 날짜 범위 실패 수정법이 모두 갖춰져 매우 좋습니다.",
+    "platform_fit": "티스토리용 제목·소제목·표·코드 구성은 좋지만, 티스토리 독자에게 불필요한 도구별 클릭 경로가 반복되어 가독성이 떨어집니다."
+  },
+  "weak_sections": [
+    "본론1: GROUP BY와 집계 함수 완전 정복",
+    "본론2: 재사용 SQL 구현 방법",
+    "FAQ"
+  ],
+  "verdict": "재작성 필요",
+  "platform_validation": {
+    "platform": "티스토리",
+    "verdict": "PASS",
+    "score": 100,
+    "errors": 0,
+    "warnings": 0,
+    "issues": []
+  },
+  "pass": true
+}

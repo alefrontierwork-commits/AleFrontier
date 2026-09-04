@@ -1,0 +1,87 @@
+{
+  "timestamp": "2026-09-05T02:05:55.814619",
+  "category": "파이썬",
+  "topic": "[Day 3-B 코드스니펫형] 집계 GROUP BY / HAVING — 쿼리 15개",
+  "platform": "티스토리",
+  "language": "한국어",
+  "content_level": "중급",
+  "rule_check": {
+    "passed": true,
+    "score": 100,
+    "checks": [
+      {
+        "name": "글자 수",
+        "passed": true,
+        "critical": true,
+        "detail": "10,730자 (기준 1,500자)"
+      },
+      {
+        "name": "Q&A 개수",
+        "passed": true,
+        "critical": true,
+        "detail": "3개 (기준 3개)"
+      },
+      {
+        "name": "금지 표현",
+        "passed": true,
+        "critical": false,
+        "detail": "없음"
+      },
+      {
+        "name": "연도 일관성",
+        "passed": true,
+        "critical": false,
+        "detail": "2026년 기준 통일"
+      },
+      {
+        "name": "소제목 구조",
+        "passed": true,
+        "critical": false,
+        "detail": "H2/H3 소제목 20개"
+      },
+      {
+        "name": "UI 경로 표기",
+        "passed": true,
+        "critical": false,
+        "detail": "경로형 표기 있음"
+      },
+      {
+        "name": "번호 단계",
+        "passed": true,
+        "critical": false,
+        "detail": "번호 클릭 단계 있음"
+      }
+    ],
+    "issues": []
+  },
+  "llm_score": 36,
+  "llm_scores": {
+    "topic_fit": 9,
+    "beginner": 6,
+    "naturalness": 6,
+    "examples": 8,
+    "platform_fit": 7
+  },
+  "llm_comments": {
+    "topic_fit": "GROUP BY·HAVING과 15개 쿼리, 이상 징후 탐지라는 중심 주제가 전반적으로 일관됩니다.",
+    "beginner": "중급 분석 요소는 충분하지만 VS Code 조작 안내와 기초 용어 풀이가 길어 중급 독자용 밀도가 떨어집니다.",
+    "naturalness": "전반적으로 읽기 쉽지만 반복되는 초보자 안내와 대화체 표현이 기술 글의 자연스러운 흐름을 끊습니다.",
+    "examples": "입력 스키마, 결과 예시, SQL·파이썬 검증, 실패 수정법을 갖췄지만 주문 상세 테이블에서 매출 중복을 막는 집계 단위 정의를 더 엄밀히 해야 합니다.",
+    "platform_fit": "제목 구조, 코드 블록, 표, FAQ는 티스토리 가독성에 적합하지만 불필요한 IDE 화면 클릭 안내는 플랫폼 독자 경험에 맞지 않습니다."
+  },
+  "weak_sections": [
+    "본론1: 개념 설명",
+    "실습 단계: 분석용 쿼리 파일 만들기",
+    "재사용 가능한 GROUP BY / HAVING 쿼리 15개"
+  ],
+  "verdict": "재작성 필요",
+  "platform_validation": {
+    "platform": "티스토리",
+    "verdict": "PASS",
+    "score": 100,
+    "errors": 0,
+    "warnings": 0,
+    "issues": []
+  },
+  "pass": true
+}

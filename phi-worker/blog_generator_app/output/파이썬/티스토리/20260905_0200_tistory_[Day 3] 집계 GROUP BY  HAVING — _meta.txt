@@ -1,0 +1,5 @@
+[SEO 메타 디스크립션]
+SQL GROUP BY와 HAVING 실무 쿼리 15개로 주문·카테고리·고객 데이터를 정확히 집계하고, WHERE와 HAVING 차이까지 익혀 파이썬 분석 전처리 비용을 줄여보세요.
+
+[해시태그]
+#SQL #파이썬 #데이터분석 #SQL쿼리 #GROUPBY #HAVING #데이터베이스 #Python #판다스 #SQL실무
