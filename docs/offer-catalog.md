@@ -81,6 +81,15 @@ current policy check before any listing is created. Blog-linked service channels
 are deliberately not inferred because their channel list and listing formats
 have not yet been evidenced.
 
+### Product-readiness gate
+
+An offer may be mapped to a channel before it is production-ready, but it may
+not be drafted for publication, submitted, or published until its Master
+Product has a verified buyer delivery package. As of 2026-08-31, DC, BG, and EC
+have implemented product deliverables; AU is planned and every AU candidate is
+therefore `Hold` regardless of channel compatibility. This gate does not
+authorize any marketplace, KYC, payment, or customer-data activity.
+
 | Channel | Catalog-compatible offer types | Initial candidate IDs | Status / constraint | Evidence |
 | --- | --- | --- | --- | --- |
 | Fiverr | All four types and bundles | DC-01, BG-01, EC-01, AU-01 | Hold: new seller allowance is four active Gigs; packages support three tiers | [Fiverr Gig creation](https://help.fiverr.com/hc/en-us/articles/360010451397-Creating-a-Gig) |

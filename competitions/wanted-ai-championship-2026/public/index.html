@@ -1,0 +1,55 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>SchemaLens AI | Order export review</title>
+    <link rel="stylesheet" href="styles.css">
+  </head>
+  <body>
+    <main>
+      <header>
+        <p class="eyebrow">SCHEMALENS AI</p>
+        <h1>Review an order export before it changes an operating KPI.</h1>
+        <p>CSV profiling stays in this browser. Only aggregate diagnostics are eligible for a future AI request.</p>
+      </header>
+
+      <section class="card" aria-labelledby="upload-title">
+        <h2 id="upload-title">1. Profile locally</h2>
+        <label for="purpose">Intended use</label>
+        <select id="purpose">
+          <option value="sales_dashboard">Sales dashboard</option>
+          <option value="inventory">Inventory workflow</option>
+          <option value="settlement_review">Settlement review</option>
+        </select>
+        <label for="csv-file">Order CSV</label>
+        <input id="csv-file" type="file" accept=".csv,text/csv">
+        <p class="hint">Expected columns: OrderID, OrderDate, Status, Quantity, UnitPrice</p>
+        <button id="profile" type="button">Profile CSV locally</button>
+      </section>
+
+      <section id="diagnostic-panel" class="card hidden" aria-live="polite">
+        <h2>2. Aggregate diagnostic</h2>
+        <p id="decision"></p>
+        <pre id="diagnostic"></pre>
+        <p class="privacy">No source rows, identifiers, names, emails, or values are sent from this page.</p>
+        <button id="questions" type="button">Prepare policy questions</button>
+        <button id="download-diagnostic" type="button">Download diagnostic</button>
+      </section>
+
+      <section id="policy-panel" class="card hidden">
+        <h2>3. Confirm policy decisions</h2>
+        <p>These questions make the remaining business assumptions visible; this prototype does not correct your CSV.</p>
+        <form id="policy-form"></form>
+        <button id="contract" type="button">Create local data contract</button>
+      </section>
+
+      <section id="contract-panel" class="card hidden" aria-live="polite">
+        <h2>4. Reviewable import contract</h2>
+        <pre id="contract-output"></pre>
+        <button id="download-contract" type="button">Download data contract</button>
+      </section>
+    </main>
+    <script type="module" src="app.js"></script>
+  </body>
+</html>

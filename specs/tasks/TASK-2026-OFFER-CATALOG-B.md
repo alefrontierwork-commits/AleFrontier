@@ -61,14 +61,15 @@ publishing, accepting payment, completing KYC, or receiving customer data.
 
 ## 2026-08-31 completion re-verification
 
-- Files changed today: this task record only. The catalog, duplication review,
-  and channel mapping remain in `docs/offer-catalog.md`; no marketplace,
-  KYC, payment, or customer-data action was taken.
+- Files changed today: `docs/offer-catalog.md`, the Obsidian Gig strategy
+  note, and this task record. The catalog, duplication review, and channel
+  mapping remain internal; no marketplace, KYC, payment, or customer-data
+  action was taken.
 - Verification: catalog structure check passed (16 individual offers + 4
   bundles = 20 unique IDs). `powershell -ExecutionPolicy Bypass -File
   .\\scripts\\harness_check.ps1` passed (10 required artifacts and policy
   links). `powershell -ExecutionPolicy Bypass -File .\\scripts\\verify.ps1`
-  passed with exit code 0 after discovering and running 38 test files.
+  passed with exit code 0 after discovering and running 39 test files.
 - Next start point: obtain explicit human approval before any account, KYC,
   payment, or publication action; then validate the planned EC and AU product
   deliverables before creating channel-specific listing drafts.

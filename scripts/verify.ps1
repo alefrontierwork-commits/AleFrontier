@@ -5,6 +5,7 @@ $ErrorActionPreference = 'Stop'
 $workspace = Split-Path -Parent $PSScriptRoot
 $worker = Join-Path $workspace 'phi-worker'
 $competition = Join-Path $workspace 'competitions\opencv-ai-competition-2026'
+$wantedCompetition = Join-Path $workspace 'competitions\wanted-ai-championship-2026'
 $python = Join-Path $worker '.venv\Scripts\python.exe'
 
 & (Join-Path $PSScriptRoot 'harness_check.ps1')
@@ -19,6 +20,7 @@ if (-not (Test-Path -LiteralPath $python)) {
 $tests = @(
     Get-ChildItem -LiteralPath $worker -Filter 'test_*.py' -File | ForEach-Object FullName
     Get-ChildItem -LiteralPath $competition -Filter 'test_*.py' -File | ForEach-Object FullName
+    Get-ChildItem -LiteralPath $wantedCompetition -Filter 'test_*.py' -File | ForEach-Object FullName
 )
 if ($tests.Count -eq 0) {
     throw 'No verification test files were found.'
