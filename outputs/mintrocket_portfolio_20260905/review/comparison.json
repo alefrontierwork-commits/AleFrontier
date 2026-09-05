@@ -1,0 +1,110 @@
+[
+  {
+    "slide": 1,
+    "original_text_runs": 12,
+    "download_text_runs": 9,
+    "missing_text": [],
+    "original_images": 2,
+    "download_images": 0,
+    "hyperlinks": []
+  },
+  {
+    "slide": 2,
+    "original_text_runs": 21,
+    "download_text_runs": 12,
+    "missing_text": [],
+    "original_images": 0,
+    "download_images": 0,
+    "hyperlinks": []
+  },
+  {
+    "slide": 3,
+    "original_text_runs": 14,
+    "download_text_runs": 9,
+    "missing_text": [],
+    "original_images": 1,
+    "download_images": 0,
+    "hyperlinks": []
+  },
+  {
+    "slide": 4,
+    "original_text_runs": 12,
+    "download_text_runs": 9,
+    "missing_text": [],
+    "original_images": 1,
+    "download_images": 0,
+    "hyperlinks": []
+  },
+  {
+    "slide": 5,
+    "original_text_runs": 13,
+    "download_text_runs": 10,
+    "missing_text": [],
+    "original_images": 1,
+    "download_images": 0,
+    "hyperlinks": []
+  },
+  {
+    "slide": 6,
+    "original_text_runs": 12,
+    "download_text_runs": 8,
+    "missing_text": [],
+    "original_images": 1,
+    "download_images": 0,
+    "hyperlinks": []
+  },
+  {
+    "slide": 7,
+    "original_text_runs": 17,
+    "download_text_runs": 10,
+    "missing_text": [],
+    "original_images": 0,
+    "download_images": 0,
+    "hyperlinks": []
+  },
+  {
+    "slide": 8,
+    "original_text_runs": 13,
+    "download_text_runs": 9,
+    "missing_text": [],
+    "original_images": 1,
+    "download_images": 0,
+    "hyperlinks": []
+  },
+  {
+    "slide": 9,
+    "original_text_runs": 16,
+    "download_text_runs": 13,
+    "missing_text": [],
+    "original_images": 0,
+    "download_images": 0,
+    "hyperlinks": []
+  },
+  {
+    "slide": 10,
+    "original_text_runs": 15,
+    "download_text_runs": 11,
+    "missing_text": [],
+    "original_images": 1,
+    "download_images": 0,
+    "hyperlinks": []
+  },
+  {
+    "slide": 11,
+    "original_text_runs": 14,
+    "download_text_runs": 13,
+    "missing_text": [],
+    "original_images": 0,
+    "download_images": 0,
+    "hyperlinks": []
+  },
+  {
+    "slide": 12,
+    "original_text_runs": 11,
+    "download_text_runs": 11,
+    "missing_text": [],
+    "original_images": 0,
+    "download_images": 0,
+    "hyperlinks": []
+  }
+]
