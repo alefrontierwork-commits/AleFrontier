@@ -44,7 +44,7 @@ HOW IT WORKS
 WHAT YOU GET
 - Google Sheets-ready Excel workbook (.xlsx)
 - Formula-driven dashboard with category and monthly summaries
-- 1,000 prepared transaction rows with formulas and validated dropdowns
+- 999 prepared transaction rows (7:1005) with formulas and validated dropdowns
 - Visible Entry QA flags for pasted invalid dates, types, categories, or amounts
 - Optional Google Apps Script for quick transaction entry
 - Synthetic demo data so you can see the workflow immediately

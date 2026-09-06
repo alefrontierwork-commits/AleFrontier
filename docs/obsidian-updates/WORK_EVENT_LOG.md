@@ -602,3 +602,195 @@ This log records observable modification, upload, and verification outcomes; it 
 - Summary: Replaced nested Git repository references with tracked file snapshots so the complete portfolio contents are available from AleFrontier.
 - Artifacts: Git_portfolio/data-portfolio; Git_portfolio/wanted-application-check
 - Next action: Commit and push the corrected portfolio snapshot.
+### 19:32 KST — VERIFIED
+- Task: Product sale readiness audit
+- Summary: Existing test suites passed; this does not certify release readiness.
+- Evidence: harness_check.ps1 passed; verify.ps1 177 passed 1 skipped; Node product tests 39 passed; product 01 and 03 verifiers passed; date parity 132 cases passed.
+### 19:32 KST — VERIFY_FAILED
+- Task: Product sale readiness audit
+- Summary: Adversarial probes exposed cleaning output omissions and workflow schema validation failure.
+- Evidence: Actual runCleaning source in mocked Sheets: two nonempty rows produced zero kept rows (blank ID/name and constructor ID). workflow_checker.validate accepted source_facts=1, then checklist raised TypeError. Saved workbook inspection confirmed fixed monthly periods and five-row inventory watchlist.
+### 19:38 KST — MODIFIED
+- Task: Priority product fixes
+- Summary: Added behavior regression tests for cleaning rows, budget entry, moving periods and missing order IDs.
+- Artifacts: products/test_priority_fixes.mjs
+### 19:40 KST — VERIFY_FAILED
+- Task: priority-product-fixes
+- Summary: Expected red baseline: four priority defects reproduced
+- Evidence: node --test .test-tmp/priority-fixes/test_priority_fixes.mjs: 7 tests, 1 passed, 6 failed
+### 19:41 KST — MODIFIED
+- Task: priority-product-fixes
+- Summary: Preserve partial cleaning rows and safe IDs; bound transaction entry to first empty prepared row
+- Artifacts: products/01-data-cleaning-toolkit/cleaning_script.gs; products/02-budget-tracker/budget_tracker_script.gs
+### 19:42 KST — MODIFIED
+- Task: priority-product-fixes
+- Summary: Rolling 12-month reports, selectable end month, and exclusion of all flagged ecommerce rows
+- Artifacts: products/02-budget-tracker/build_workbook.mjs; products/03-ecommerce-dashboard/build_workbook.mjs; products/03-ecommerce-dashboard/verify_product.py
+### 19:43 KST — VERIFY_FAILED
+- Task: priority-product-fixes
+- Summary: Regression iteration: 6 of 7 passed; dashboard QA count not recalculating correctly; workbook render processes exited 1
+- Evidence: priority regression 6 pass/1 fail; budget_build and ecommerce_build exit 1 after export
+### 19:44 KST — MODIFIED
+- Task: priority-product-fixes
+- Summary: Use numeric eligible units for counts and SUMPRODUCT for QA warning compatibility; preserve absolute range ends
+- Artifacts: products/02-budget-tracker/build_workbook.mjs; products/03-ecommerce-dashboard/build_workbook.mjs
+### 19:47 KST — MODIFIED
+- Task: priority-product-fixes
+- Summary: Update buyer instructions, persistent regression runner and task acceptance record
+- Artifacts: products/01-data-cleaning-toolkit/QUICK_START.md; products/02-budget-tracker/QUICK_START.md; products/02-budget-tracker/build_workbook.mjs; products/03-ecommerce-dashboard/QUICK_START.md; products/03-ecommerce-dashboard/PRODUCT_SCOPE.md; products/test_priority_fixes.mjs; products/run_priority_qa.ps1; specs/tasks/TASK-product-priority-fixes.md
+### 19:48 KST — VERIFIED
+- Task: priority-product-fixes
+- Summary: Harness passed
+- Evidence: scripts/harness_check.ps1: 10 required artifacts and policy links verified
+### 19:48 KST — VERIFY_FAILED
+- Task: priority-product-fixes
+- Summary: Expanded tests found artifact import returns date objects for numeric SUMIFS range values; saved XLSX caches verified numeric independently
+- Evidence: priority QA 7 passed 1 failed; openpyxl confirms B16:D18 numeric 139/3/4,244/3/11,84/1/3
+### 19:48 KST — MODIFIED
+- Task: priority-product-fixes
+- Summary: Assert reconciliation through spreadsheet SUM rather than JS date coercion
+- Artifacts: products/test_priority_fixes.mjs
+### 19:48 KST — MODIFIED
+- Task: priority-product-fixes
+- Summary: Regenerated customer workbooks, previews and buyer delivery ZIPs
+- Artifacts: products/02-budget-tracker/budget_expense_tracker.xlsx; products/03-ecommerce-dashboard/ecommerce_order_inventory_dashboard.xlsx; products/02-budget-tracker/preview_Dashboard.png; products/02-budget-tracker/preview_Transactions.png; products/02-budget-tracker/preview_Categories.png; products/02-budget-tracker/preview_Monthly_Summary.png; products/02-budget-tracker/preview_Instructions.png; products/03-ecommerce-dashboard/preview_Dashboard.png; products/03-ecommerce-dashboard/preview_Orders.png; products/03-ecommerce-dashboard/preview_Inventory.png; products/03-ecommerce-dashboard/preview_Monthly_Summary.png; products/03-ecommerce-dashboard/preview_Instructions.png; products/01-data-cleaning-toolkit/dist/data-cleaning-toolkit-v1.zip; products/03-ecommerce-dashboard/dist/ecommerce-order-inventory-dashboard-v1.zip
+### 19:48 KST — VERIFIED
+- Task: priority-product-fixes
+- Summary: Product regressions passed; full repository suite completed with one skipped test
+- Evidence: priority QA 8/8; existing Node 39/39; date parity 132/132; product01/03 verifiers pass; scripts/verify.ps1 177 passed,1 skipped in17.39s
+### 19:50 KST — VERIFY_FAILED
+- Task: priority-product-fixes
+- Summary: Integrity check could not import Pillow from project venv; switched to bundled artifact runtime
+- Evidence: phi-worker Python integrity.py: ModuleNotFoundError PIL
+### 19:50 KST — VERIFIED
+- Task: priority-product-fixes
+- Summary: Workbook preservation, PNG validity, delivery contents and final diff checked
+- Evidence: bundled Python integrity.py exit0: two workbooks preserved; ten PNGs valid; two ZIPs byte-identical to sources; git diff --check exit0
+### 19:50 KST — MODIFIED
+- Task: priority-product-fixes
+- Summary: Record exact verification outcomes, capacity correction and release HOLD limitations
+- Artifacts: products/02-budget-tracker/WORKBOOK_COMPLETION_RECORD.md; specs/tasks/TASK-product-priority-fixes.md
+### 19:50 KST — MODIFIED
+- Task: priority-product-fixes
+- Summary: Align listing capacity with prepared transaction range
+- Artifacts: products/02-budget-tracker/LISTING.md
+### 19:51 KST — VERIFIED
+- Task: priority-product-fixes
+- Summary: Final required repository gates rerun after documentation updates
+- Evidence: scripts/harness_check.ps1 passed 10 artifacts; scripts/verify.ps1 exit0,177 passed,1 optional Qwen smoke skipped in17.25s
+### 19:51 KST — VERIFY_FAILED
+- Task: priority-product-fixes
+- Summary: Render command exit status remains unresolved despite valid generated images; release verification held
+- Evidence: isolated render.mjs printed render passed, beforeExit0 and exit0; command tool reported exit1. PNG integrity and visual checks passed separately.
+### 20:07 KST — MODIFIED
+- Task: customer-experience-audit
+- Summary: Added isolated in-memory buyer-scenario probe; no delivered product files edited
+- Artifacts: .test-tmp/priority-fixes/customer_audit.mjs
+### 20:07 KST — VERIFY_FAILED
+- Task: customer-experience-audit
+- Summary: Customer acceptance scenarios revealed silent omissions, legitimate order exclusion and incomplete watchlist
+- Evidence: In-memory saved-workbook probe: budget missing-date QA blank/expense0; category mismatch QA blank/expense100/categorysum0; ecommerce same-ID different-SKU sales0 vs150; sixth low-stock SKU absent; row507 sales0 and no flags banner; cleaning missing-ID valid row QA OK
+### 20:07 KST — VERIFY_FAILED
+- Task: customer-experience-audit
+- Summary: Starter pack validation and documented first-run path fail
+- Evidence: workflow_checker validate(source_facts=123) returned[] then checklist TypeError; documented workflow.json command FileNotFoundError, exit1
+### 20:28 KST — MODIFIED
+- Task: public-pattern-ecommerce-qa
+- Summary: Create aggregate-only profiler and bounded acceptance contract
+- Artifacts: products/03-ecommerce-dashboard/qa/profile_public_retail.py; specs/tasks/TASK-public-pattern-ecommerce-qa.md
+### 20:30 KST — VERIFIED
+- Task: public-pattern-ecommerce-qa
+- Summary: Profiled preserved UCI workbook aggregates
+- Evidence: profile_public_retail.py exit0:541909 rows,135080 missing CustomerID,25900 invoices,20006 multi-product invoices,5268 duplicate excess
+### 20:30 KST — MODIFIED
+- Task: public-pattern-ecommerce-qa
+- Summary: 16 synthetic scenarios with frozen totals, Decimal oracle and saved-workbook comparison
+- Artifacts: products/03-ecommerce-dashboard/qa/synthetic_cases.json; products/03-ecommerce-dashboard/qa/reference_orders.py; products/03-ecommerce-dashboard/qa/test_public_patterns.mjs
+### 20:32 KST — VERIFY_FAILED
+- Task: public-pattern-ecommerce-qa
+- Summary: Red baseline:16 scenarios,8 passed/8 failed; empty-string cell representation also requires null mapping
+- Evidence: node --test qa/test_public_patterns.mjs exit1: multiline,channel collision,missing SKU/channel,unsorted periods,empty and overflow failed
+### 20:32 KST — MODIFIED
+- Task: public-pattern-ecommerce-qa
+- Summary: Repair order vs line identity; unique order count helper; overflow blocks sales outputs; align blank fixture representation
+- Artifacts: products/03-ecommerce-dashboard/build_workbook.mjs; products/03-ecommerce-dashboard/qa/test_public_patterns.mjs
+### 20:34 KST — MODIFIED
+- Task: public-pattern-ecommerce-qa
+- Summary: Align buyer instructions, old regression contracts, aggregate report and absolute order-count ranges
+- Artifacts: products/03-ecommerce-dashboard/build_workbook.mjs; products/03-ecommerce-dashboard/QUICK_START.md; products/03-ecommerce-dashboard/PRODUCT_SCOPE.md; products/03-ecommerce-dashboard/verify_product.py; products/03-ecommerce-dashboard/qa/VALIDATION_RECORD.md; products/test_priority_fixes.mjs; phi-worker/test_product_extreme_qa.py
+### 20:34 KST — VERIFY_FAILED
+- Task: public-pattern-ecommerce-qa
+- Summary: First edited workbook found monthly order-count range drift; fixed absolute reference in builder
+- Evidence: builder formula scan showed Monthly Summary C8:C18 #VALUE; SUMIFS endpoint L506 was relative while other endpoints were absolute
+### 20:38 KST — VERIFY_FAILED
+- Task: public-pattern-ecommerce-qa
+- Summary: Intermediate recalculation exposed monthly absolute-reference drift; corrected afterward.
+- Evidence: Intermediate run: 9 passed, 7 failed. Next partial run interrupted. Latest build formula scan: 0 matches, but process exit 1 persists; build not declared successful.
+### 20:38 KST — MODIFIED
+- Task: public-pattern-ecommerce-qa
+- Summary: Corrected monthly absolute references and regenerated candidate workbook/previews; release on hold.
+- Artifacts: products/03-ecommerce-dashboard/build_workbook.mjs; products/03-ecommerce-dashboard/ecommerce_order_inventory_dashboard.xlsx; products/03-ecommerce-dashboard/preview_Orders.png; products/03-ecommerce-dashboard/preview_Dashboard.png; products/03-ecommerce-dashboard/preview_Monthly_Summary.png; products/03-ecommerce-dashboard/preview_Instructions.png; products/03-ecommerce-dashboard/preview_Inventory.png
+### 20:39 KST — MODIFIED
+- Task: public-pattern-ecommerce-qa
+- Summary: Added offline oracle and saved-range regression gates.
+- Artifacts: phi-worker/test_public_pattern_contract.py
+### 20:39 KST — VERIFIED
+- Task: public-pattern-ecommerce-qa
+- Summary: Existing priority regressions and product structural verifier passed; source unchanged.
+- Evidence: run_priority_qa.ps1: 8 passed, 0 failed, exit 0. verify_product.py: exit 0. Raw SHA256 remains 43465a06f2ccf7c8b5bd2892bc7defb52f97487934fe93b16ae4c3936424676d.
+### 20:39 KST — VERIFIED
+- Task: public-pattern-ecommerce-qa
+- Summary: Harness contract passed.
+- Evidence: scripts/harness_check.ps1 exit 0; 10 required artifacts and policy links verified.
+### 20:41 KST — VERIFIED
+- Task: public-pattern-ecommerce-qa
+- Summary: Saved workbook scenarios passed; repository gate has one skip.
+- Evidence: test_public_patterns.mjs: 16 passed, 0 failed, exit 0, 124.20s. scripts/verify.ps1 (includes harness): exit 0; 179 passed, 1 skipped in 29.21s.
+### 20:41 KST — MODIFIED
+- Task: public-pattern-ecommerce-qa
+- Summary: Recorded observed results and release HOLD for native validation, unresolved build exit and stale buyer ZIP.
+- Artifacts: products/03-ecommerce-dashboard/qa/VALIDATION_RECORD.md; specs/tasks/TASK-public-pattern-ecommerce-qa.md
+### 20:41 KST — VERIFIED
+- Task: public-pattern-ecommerce-qa
+- Summary: Final documentation harness check passed.
+- Evidence: scripts/harness_check.ps1 exit 0; 10 required artifacts and policy links verified.
+### 20:41 KST — VERIFIED
+- Task: public-pattern-ecommerce-qa
+- Summary: Final repository verification passed with optional local Qwen smoke skipped; release remains HOLD.
+- Evidence: scripts/verify.ps1 exit 0; 179 passed, 1 skipped in 18.05s. Skip condition: ALEFRONTIER_RUN_PC_QWEN_SMOKE is not 1.
+### 20:45 KST — MODIFIED
+- Task: sync-qa-and-push
+- Summary: Prepared evidence-linked QA synchronization note with explicit release HOLD.
+- Artifacts: docs/obsidian-updates/2026-09-06 상품 QA 작업 동기화.md
+### 20:45 KST — UPLOAD_ATTEMPTED
+- Task: sync-qa-and-push
+- Summary: Submitted QA work update to existing Notion project page; readback pending.
+- Artifacts: docs/obsidian-updates/2026-09-06 상품 QA 작업 동기화.md
+### 20:45 KST — MODIFIED
+- Task: sync-qa-and-push
+- Summary: Preserved historical completion labels; documented conflict and portable absolute evidence link in new sync note.
+- Artifacts: docs/obsidian-updates/2026-09-06 상품 QA 작업 동기화.md
+### 20:46 KST — MODIFIED
+- Task: sync-qa-and-push
+- Summary: Copied new QA note into actual Obsidian vault without replacing existing notes.
+- Artifacts: C:/Users/ahnse/OneDrive/문서/Obsidian Vault/AleFrontier/2026-09-06 상품 QA 작업 동기화.md
+### 20:46 KST — VERIFIED
+- Task: sync-qa-and-push
+- Summary: Obsidian source and vault copy match.
+- Evidence: Copy operation exit 0; source/destination SHA256 equality verified.
+### 20:46 KST — UPLOADED
+- Task: sync-qa-and-push
+- Summary: Notion update confirmed by page readback: latest QA section, HOLD and 16/16 present.
+- Evidence: https://www.notion.so/3caae9408624815aa8d2c1a8b60cef6a
+### 20:46 KST — VERIFIED
+- Task: sync-qa-and-push
+- Summary: Precommit harness passed.
+- Evidence: scripts/harness_check.ps1 exit 0; required artifacts verified.
+### 20:47 KST — VERIFIED
+- Task: sync-qa-and-push
+- Summary: Precommit verification passed with optional Qwen skip; changed/new text scanned for common credential patterns.
+- Evidence: scripts/verify.ps1 exit 0: 179 passed, 1 skipped, 17.76s. git diff --check exit 0. All untracked paths rescanned with core.quotepath=false after quoted-path read error. No common credential patterns found; not a comprehensive secret audit.
+### 20:47 KST — UPLOAD_ATTEMPTED
+- Task: sync-qa-and-push
+- Summary: Preparing authorized current-work snapshot push to origin/main; success receipt will be recorded in the actual Obsidian vault after confirmation.
+- Evidence: Target https://github.com/alefrontierwork-commits/AleFrontier.git; origin/main and HEAD equal before commit.

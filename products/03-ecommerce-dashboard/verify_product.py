@@ -26,7 +26,7 @@ def main() -> None:
     require(tuple(workbook.sheetnames) == ("Dashboard", "Orders", "Inventory", "Monthly Summary", "Instructions"), "unexpected workbook tabs")
     require(
         tuple(cell.value for cell in workbook["Orders"][6]) == (
-            "OrderID", "OrderDate", "Channel", "SKU", "Product", "Status", "Quantity", "UnitPrice", "Eligible Sales", "Eligible Units", "Order QA",
+            "OrderID", "OrderDate", "Channel", "SKU", "Product", "Status", "Quantity", "UnitPrice", "Eligible Sales", "Eligible Units", "Order QA", "Order Count",
         ),
         "Orders headers do not match the input contract",
     )
@@ -36,9 +36,12 @@ def main() -> None:
     require(all(isinstance(dashboard[cell].value, str) and dashboard[cell].value.startswith("=") for cell in ("A6", "C6", "E6", "G6", "I6")), "dashboard KPIs must be formulas")
     orders = workbook["Orders"]
     order_qa = orders["K17"].value
-    require(order_qa.startswith("=IF(A17"), "order QA formula missing")
+    require(order_qa.startswith("=IF(COUNTA(A17:H17)"), "order QA formula missing")
     for required_message in (
-        "REVIEW: duplicate OrderID",
+        "REVIEW: identical order lines",
+        "REVIEW: missing Channel",
+        "REVIEW: missing SKU",
+        "REVIEW: missing OrderID",
         "REVIEW: invalid status",
         "REVIEW: invalid OrderDate",
         "REVIEW: invalid quantity",
@@ -46,6 +49,8 @@ def main() -> None:
     ):
         require(required_message in order_qa, f"order QA does not detect {required_message}")
     require(order_qa == orders["K18"].value.replace("18", "17"), "order QA formula is not filled consistently")
+    require(orders['L506'].data_type == 'f', 'unique order count helper missing')
+    require('capacity exceeded' in dashboard['A8'].value, 'overflow warning missing')
     require(workbook["Inventory"]["F7"].value.startswith("=IF(A7"), "stock-risk formula missing")
     for sheet in workbook.worksheets:
         for row in sheet.iter_rows():

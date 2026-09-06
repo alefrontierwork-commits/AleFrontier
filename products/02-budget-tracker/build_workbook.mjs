@@ -22,7 +22,6 @@ const palette = {
   white: '#FFFFFF',
 };
 
-function monthEnd(year, monthIndex) { return new Date(year, monthIndex + 1, 0); }
 function dateAt(year, monthIndex, day) { return new Date(year, monthIndex, day); }
 
 function title(sheet, range, text, color = palette.navy) {
@@ -186,24 +185,31 @@ monthly.getRange('A3:F3').format = { fill: palette.cream, font: { color: palette
 monthly.getRange('A3:F3').format.rowHeight = 30;
 monthly.getRange('A6:F6').values = [['Month', 'Income', 'Expenses', 'Net Cash Flow', 'Expense Budget', 'Budget Variance']];
 header(monthly, 'A6:F6');
-for (let i = 0; i < 8; i++) monthly.getRange(`A${7 + i}`).values = [[monthEnd(2026, i)]];
-monthly.getRange('A7:A14').format.numberFormat = 'mmm yyyy';
+monthly.getRange('A4').values = [['End month (optional)']];
+monthly.getRange('B4').format = { fill: palette.cream, numberFormat: 'mmm yyyy' };
+monthly.mergeCells('C4:F4');
+monthly.getRange('C4').values = [['Blank = latest date; shows 12 months ending in the selected month.']];
+monthly.getRange('C4:F4').format = { wrapText: true, font: { color: palette.muted } };
+monthly.getRange('A4:F4').format.rowHeight = 32;
+for (let i = 0; i < 12; i++) monthly.getRange(`A${7 + i}`).formulas = [[`=IF(AND($B$4="",COUNT('Transactions'!$A$7:$A$${transactionLastRow})=0),"",EOMONTH(IF($B$4="",MAX('Transactions'!$A$7:$A$${transactionLastRow}),$B$4),${i - 11}))`]];
+monthly.getRange('A7:A18').format.numberFormat = 'mmm yyyy';
 monthly.getRange('B7').formulas = [[`=SUMIFS('Transactions'!$F$7:$F$${transactionLastRow},'Transactions'!$C$7:$C$${transactionLastRow},"Income",'Transactions'!$G$7:$G$${transactionLastRow},A7)`, `=SUMIFS('Transactions'!$F$7:$F$${transactionLastRow},'Transactions'!$C$7:$C$${transactionLastRow},"Expense",'Transactions'!$G$7:$G$${transactionLastRow},A7)`, '=B7-C7', "=SUMIFS('Categories'!$B$7:$B$18,'Categories'!$C$7:$C$18,\"Expense\")", '=E7-C7']];
-monthly.getRange('B7:F14').fillDown();
-monthly.getRange('B7:F14').format.numberFormat = '$#,##0';
-monthly.getRange('A7:F14').format.borders = { preset: 'insideHorizontal', style: 'thin', color: palette.line };
-monthly.getRange('A7:F14').format.rowHeight = 22;
-monthly.getRange('A1:A14').format.columnWidth = 15;
-monthly.getRange('B1:F14').format.columnWidth = 17;
-monthly.getRange('F7:F14').conditionalFormats.add('cellIs', { operator: 'lessThan', formula: 0, format: { fill: palette.redSoft, font: { color: palette.red } } });
+monthly.getRange('B7:F7').formulas = [monthly.getRange('B7:F7').formulas[0].map(f => `=IF(A7="","",${f.slice(1)})`)];
+monthly.getRange('B7:F18').fillDown();
+monthly.getRange('B7:F18').format.numberFormat = '$#,##0';
+monthly.getRange('A7:F18').format.borders = { preset: 'insideHorizontal', style: 'thin', color: palette.line };
+monthly.getRange('A7:F18').format.rowHeight = 22;
+monthly.getRange('A1:A18').format.columnWidth = 15;
+monthly.getRange('B1:F18').format.columnWidth = 17;
+monthly.getRange('F7:F18').conditionalFormats.add('cellIs', { operator: 'lessThan', formula: 0, format: { fill: palette.redSoft, font: { color: palette.red } } });
 // Text month labels prevent spreadsheet viewers from rendering chart x-axes as serial dates.
 monthly.getRange('H6:J6').values = [['Month Label', 'Income', 'Expenses']];
 header(monthly, 'H6:J6');
-monthly.getRange('H7').formulas = [['=TEXT(A7,"mmm yyyy")', '=B7', '=C7']];
-monthly.getRange('H7:J14').fillDown();
-monthly.getRange('I7:J14').format.numberFormat = '$#,##0';
-monthly.getRange('H1:H14').format.columnWidth = 15;
-monthly.getRange('I1:J14').format.columnWidth = 14;
+monthly.getRange('H7').formulas = [['=IF(A7="","",TEXT(A7,"mmm yyyy"))', '=IF(A7="","",B7)', '=IF(A7="","",C7)']];
+monthly.getRange('H7:J18').fillDown();
+monthly.getRange('I7:J18').format.numberFormat = '$#,##0';
+monthly.getRange('H1:H18').format.columnWidth = 15;
+monthly.getRange('I1:J18').format.columnWidth = 14;
 monthly.freezePanes.freezeRows(6);
 
 // Dashboard: top-level KPIs, category budget comparison, and two formula-backed charts.
@@ -251,7 +257,7 @@ const mixSeries = mixChart.series.add('Actual Spending');
 mixSeries.categoryFormula = "'Dashboard'!$A$12:$A$21";
 mixSeries.formula = "'Dashboard'!$C$12:$C$21";
 mixChart.setPosition('G10', 'N24');
-const trendChart = dashboard.charts.add('line', monthly.getRange('H6:J14'));
+const trendChart = dashboard.charts.add('line', monthly.getRange('H6:J18'));
 trendChart.title = 'Monthly Income vs. Expenses';
 trendChart.hasLegend = true;
 trendChart.xAxis = { axisType: 'textAxis' };
@@ -270,7 +276,7 @@ instructions.getRange('A7:B12').values = [
   [1, 'Open Categories and edit the monthly budget amounts in column B. Keep category names consistent.'],
   [2, 'Add one transaction per row in Transactions. Use positive amounts, select Income or Expense, and resolve every Entry QA REVIEW flag.'],
   [3, 'Open Dashboard to see income, expenses, cash flow, category variance, and charts update automatically.'],
-  [4, 'To view a past month, replace the formula in Dashboard!B3 with the final date of the desired month.'],
+  [4, 'Dashboard!B3 selects its KPI month. Monthly Summary!B4 independently selects the end of the 12-month chart window; leave B4 blank for the latest date.'],
   [5, 'Optional: paste budget_tracker_script.gs into Extensions > Apps Script, save, and reload to enable quick transaction entry.'],
   [6, 'The sample rows are synthetic. Clear or replace them before entering your own information.'],
 ];
@@ -292,7 +298,7 @@ const check = await workbook.inspect({ kind: 'table', range: 'Dashboard!A1:E21',
 const errors = await workbook.inspect({ kind: 'match', searchTerm: '#REF!|#DIV/0!|#VALUE!|#NAME\\?|#N/A', options: { useRegex: true, maxResults: 100 }, summary: 'formula error scan' });
 console.log(check.ndjson);
 console.log(errors.ndjson);
-for (const [sheetName, range] of [['Dashboard', 'A1:N39'], ['Transactions', 'A1:H28'], ['Categories', 'A1:D18'], ['Monthly Summary', 'A1:F14'], ['Instructions', 'A1:F15']]) {
+for (const [sheetName, range] of [['Dashboard', 'A1:N39'], ['Transactions', 'A1:I28'], ['Categories', 'A1:D18'], ['Monthly Summary', 'A1:F18'], ['Instructions', 'A1:F15']]) {
   const preview = await workbook.render({ sheetName, range, scale: 1, format: 'png' });
   await fs.writeFile(`${outDir}/preview_${sheetName.replace(/ /g, '_')}.png`, new Uint8Array(await preview.arrayBuffer()));
 }

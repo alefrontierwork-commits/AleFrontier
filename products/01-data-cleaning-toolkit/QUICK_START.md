@@ -44,6 +44,11 @@ receive the workbook's formula QA flag.
 
 ## Privacy and limits
 
+The Apps Script skips only entirely empty rows. Rows missing an OrderID or
+customer name are kept for review when any other input is present. Duplicate
+nonblank IDs retain the first occurrence. In Change Log, Rows processed equals
+Rows kept + Duplicate IDs removed + Blank rows skipped.
+
 The workbook and Apps Script run in your own workbook. They do not upload data
 to AleFrontier. The toolkit is not a managed cleaning service and does not
 perform custom mapping, fuzzy matching, SKU matching, external validation, or

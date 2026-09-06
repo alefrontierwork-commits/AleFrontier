@@ -39,7 +39,7 @@ def test_ecommerce_dashboard_rejects_suspicious_orders_at_capacity() -> None:
     workbook = load_workbook(ROOT / "products" / "03-ecommerce-dashboard" / "ecommerce_order_inventory_dashboard.xlsx", data_only=False)
     orders = workbook["Orders"]
     formula = _formula(workbook, "Orders", "K506")
-    for message in ("REVIEW: duplicate OrderID", "REVIEW: invalid status", "REVIEW: invalid OrderDate", "REVIEW: invalid quantity", "REVIEW: invalid UnitPrice"):
+    for message in ("REVIEW: identical order lines", "REVIEW: missing SKU", "REVIEW: missing Channel", "REVIEW: invalid status", "REVIEW: invalid OrderDate", "REVIEW: invalid quantity", "REVIEW: invalid UnitPrice"):
         assert message in formula
     assert orders["K507"].value is None
     assert len(orders.data_validations.dataValidation) >= 1

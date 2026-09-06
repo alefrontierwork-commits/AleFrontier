@@ -66,7 +66,17 @@ function addTransaction() {
   var notesResponse = ui.prompt('Notes (optional)', '', ui.ButtonSet.OK_CANCEL);
   if (notesResponse.getSelectedButton() !== ui.Button.OK) return;
 
-  var row = Math.max(transactions.getRange('A:A').getLastRow() + 1, 7);
+  var entries = transactions.getRange(7, 1, 999, 8).getValues();
+  var emptyIndex = entries.findIndex(function (entry) {
+    return entry.every(function (value, index) {
+      return index === 6 || value === '' || value === null;
+    });
+  });
+  if (emptyIndex === -1) {
+    ui.alert('Transaction capacity is full (999 entries, rows 7–1005). Archive entries in a backup copy before clearing space. No transaction was added.');
+    return;
+  }
+  var row = emptyIndex + 7;
   transactions.getRange(row, 1, 1, 8).setValues([[
     dateValue, description, type, category, paymentMethod, amount,
     '=IF(A' + row + '="","",EOMONTH(A' + row + ',0))', notesResponse.getResponseText().trim()

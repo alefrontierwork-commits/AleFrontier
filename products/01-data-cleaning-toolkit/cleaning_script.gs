@@ -24,7 +24,8 @@ function runCleaning() {
   }
   var data = input.getRange(2, 1, lastRow - 1, 10).getValues();
 
-  var seenIds = {};
+  var seenIds = new Set();
+  var blankRows = 0;
   var duplicates = 0, missingIds = 0, missingContact = 0, negQtyFlagged = 0, badDates = 0, ambiguousDates = 0;
   var out = [];
 
@@ -33,16 +34,19 @@ function runCleaning() {
         phone = row[4], product = row[5], qty = row[6], price = row[7],
         currency = row[8], status = row[9];
 
-    if (id === '' && name === '') return; // skip fully blank rows
+    if (row.every(function (value) { return value === '' || value === null; })) {
+      blankRows++;
+      return;
+    }
 
     var idKey = String(id).trim();
     if (idKey === '') {
       missingIds++;
-    } else if (seenIds[idKey]) {
+    } else if (seenIds.has(idKey)) {
       duplicates++;
       return;
     } else {
-      seenIds[idKey] = true;
+      seenIds.add(idKey);
     }
 
     name = titleCaseName(name);
@@ -74,6 +78,7 @@ function runCleaning() {
   var summary = [
     ['Rows processed', data.length],
     ['Rows kept', out.length],
+    ['Blank rows skipped', blankRows],
     ['Duplicate IDs removed', duplicates],
     ['Rows with a missing OrderID (kept for review)', missingIds],
     ['Missing name/email', missingContact],

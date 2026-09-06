@@ -13,7 +13,7 @@ transactions are synthetic; no customer or personal data was used.
 | Item | Location or decision |
 | --- | --- |
 | Workbook | `products/02-budget-tracker/budget_expense_tracker.xlsx` |
-| Input and validation | `Transactions`: 99 synthetic sample rows, 1,000 prepared input rows, data-validation lists, and `Entry QA` formula coverage through row 1,005 |
+| Input and validation | `Transactions`: 99 synthetic sample rows, 999 prepared input rows (7:1005), data-validation lists, and `Entry QA` formula coverage through row 1,005 |
 | Configuration | `Categories`: editable expense budgets and the permitted category names |
 | Results | `Monthly Summary`: formula-driven monthly totals; `Dashboard`: latest-month income, expense, net cash flow, savings rate, category variance, and two charts |
 | Usage guide | `Instructions` and `LISTING.md` |
