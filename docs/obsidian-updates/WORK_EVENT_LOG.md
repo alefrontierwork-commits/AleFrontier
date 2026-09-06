@@ -591,3 +591,14 @@ This log records observable modification, upload, and verification outcomes; it 
 - Summary: Final repository verification completed with the relocated portfolio contents staged for commit.
 - Evidence: scripts/harness_check.ps1: passed; scripts/verify.ps1: 177 passed, 1 skipped.
 - Next action: Commit and push the verified portfolio collection.
+### 09:24 KST — UPLOADED
+- Task: Git portfolio consolidation
+- Summary: Uploaded the first consolidated AleFrontier portfolio commit to origin/main.
+- Artifacts: Git_portfolio
+- Evidence: origin/main accepted commit 952a3ea.
+- Next action: Replace the remaining wanted-application-check submodule reference with its file snapshot.
+### 09:26 KST — MODIFIED
+- Task: Git portfolio consolidation
+- Summary: Replaced nested Git repository references with tracked file snapshots so the complete portfolio contents are available from AleFrontier.
+- Artifacts: Git_portfolio/data-portfolio; Git_portfolio/wanted-application-check
+- Next action: Commit and push the corrected portfolio snapshot.
