@@ -1,0 +1,9 @@
+{
+  "name": "fraud-risk-scoring-prototype",
+  "private": true,
+  "version": "0.1.0",
+  "description": "Reproducible synthetic fraud-risk ranking portfolio project",
+  "scripts": {
+    "analyze": "node src/generate_analysis.js"
+  }
+}

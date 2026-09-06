@@ -1,0 +1,143 @@
+{
+  "scope_notice": "Synthetic portfolio scenario only. Rejection rates and recovery outcomes are not production performance or evidence of a product defect.",
+  "scenario_parameters": {
+    "order_intents": 5000,
+    "submit_rate": 0.86,
+    "retry_rates": {
+      "insufficient_balance": 0.54,
+      "market_closed": 0.43,
+      "price_limit": 0.49,
+      "instrument_unavailable": 0.28
+    },
+    "fill_rate_after_acceptance": 0.91
+  },
+  "funnel": [
+    {
+      "stage": "order_entry",
+      "label": "주문 진입",
+      "orders": 5000
+    },
+    {
+      "stage": "order_submit",
+      "label": "주문 제출",
+      "orders": 4298,
+      "rate_after_entry_pct": 86
+    },
+    {
+      "stage": "initial_accept",
+      "label": "최초 주문 접수",
+      "orders": 3400,
+      "rate_after_submit_pct": 79.1
+    },
+    {
+      "stage": "eventual_fill",
+      "label": "최종 체결",
+      "orders": 3471,
+      "rate_after_submit_pct": 80.8
+    }
+  ],
+  "rejection_analysis": [
+    {
+      "rejection_reason": "insufficient_balance",
+      "rejected_orders": 312,
+      "retry_orders": 187,
+      "retry_rate_pct": 59.9,
+      "eventual_fill_orders": 172,
+      "recovery_rate_pct": 55.1
+    },
+    {
+      "rejection_reason": "market_closed",
+      "rejected_orders": 296,
+      "retry_orders": 114,
+      "retry_rate_pct": 38.5,
+      "eventual_fill_orders": 94,
+      "recovery_rate_pct": 31.8
+    },
+    {
+      "rejection_reason": "price_limit",
+      "rejected_orders": 182,
+      "retry_orders": 90,
+      "retry_rate_pct": 49.5,
+      "eventual_fill_orders": 77,
+      "recovery_rate_pct": 42.3
+    },
+    {
+      "rejection_reason": "instrument_unavailable",
+      "rejected_orders": 108,
+      "retry_orders": 35,
+      "retry_rate_pct": 32.4,
+      "eventual_fill_orders": 31,
+      "recovery_rate_pct": 28.7
+    }
+  ],
+  "segment_analysis": [
+    {
+      "segment": "market",
+      "value": "domestic",
+      "order_entries": 2823,
+      "submit_rate_pct": 85.5,
+      "initial_rejection_rate_pct": 18.2,
+      "eventual_fill_rate_pct": 82.7
+    },
+    {
+      "segment": "market",
+      "value": "overseas",
+      "order_entries": 2177,
+      "submit_rate_pct": 86.6,
+      "initial_rejection_rate_pct": 24.4,
+      "eventual_fill_rate_pct": 78.3
+    },
+    {
+      "segment": "sessionType",
+      "value": "after_hours",
+      "order_entries": 1580,
+      "submit_rate_pct": 87,
+      "initial_rejection_rate_pct": 34.4,
+      "eventual_fill_rate_pct": 66.7
+    },
+    {
+      "segment": "sessionType",
+      "value": "market_hours",
+      "order_entries": 3420,
+      "submit_rate_pct": 85.5,
+      "initial_rejection_rate_pct": 14.5,
+      "eventual_fill_rate_pct": 87.3
+    },
+    {
+      "segment": "experience",
+      "value": "experienced_investor",
+      "order_entries": 2253,
+      "submit_rate_pct": 85.7,
+      "initial_rejection_rate_pct": 21,
+      "eventual_fill_rate_pct": 79.9
+    },
+    {
+      "segment": "experience",
+      "value": "new_investor",
+      "order_entries": 2747,
+      "submit_rate_pct": 86.2,
+      "initial_rejection_rate_pct": 20.8,
+      "eventual_fill_rate_pct": 81.5
+    },
+    {
+      "segment": "cashStatus",
+      "value": "available",
+      "order_entries": 3946,
+      "submit_rate_pct": 86.2,
+      "initial_rejection_rate_pct": 15.1,
+      "eventual_fill_rate_pct": 82.6
+    },
+    {
+      "segment": "cashStatus",
+      "value": "insufficient_balance",
+      "order_entries": 1054,
+      "submit_rate_pct": 85.1,
+      "initial_rejection_rate_pct": 42.9,
+      "eventual_fill_rate_pct": 73.7
+    }
+  ],
+  "interpretation": {
+    "largest_rejection_reason": "insufficient_balance",
+    "recommendation": "Validate event definitions and order-state transitions first; then test reason-specific guidance, pre-submit balance checks, market-session messaging, and retry UX with customer-protection guardrails."
+  }
+}

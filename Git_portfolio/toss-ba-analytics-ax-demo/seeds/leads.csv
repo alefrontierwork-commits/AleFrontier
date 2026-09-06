@@ -1,0 +1,5 @@
+lead_id,customer_id,created_at,channel,campaign,owner,status,company_size,industry
+L001,C001,2026-08-01 09:00:00,paid_search,q3_payment_growth,mina,mql,enterprise,retail
+L002,C002,2026-08-02 10:00:00,webinar,finance_ops_webinar,jun,sql,mid_market,saas
+L003,C003,2026-08-03 11:00:00,organic,seo_checkout_guide,mina,new,smb,retail
+L004,C004,2026-08-04 14:00:00,partner,partner_referral,jun,opportunity,enterprise,marketplace

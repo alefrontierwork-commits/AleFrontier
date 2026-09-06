@@ -1,0 +1,47 @@
+{
+  "source": "UCI Clickstream Data for Online Shopping (CC BY 4.0)",
+  "scope_notice": "Actual public clickstream data. No purchase, revenue, authentication, experiment, or long-term user identifier is available.",
+  "events": 165474,
+  "sessions": 24026,
+  "mean_clicks_per_session": 6.89,
+  "exploration_depth_distribution": [
+    {
+      "label": "1 click",
+      "sessions": 5042
+    },
+    {
+      "label": "2–3 clicks",
+      "sessions": 5940
+    },
+    {
+      "label": "4–6 clicks",
+      "sessions": 5032
+    },
+    {
+      "label": "7+ clicks",
+      "sessions": 8012
+    }
+  ],
+  "category_comparison": [
+    {
+      "category": "Trousers",
+      "sessions": 9247,
+      "avg_clicks": 7.91
+    },
+    {
+      "category": "Sale",
+      "sessions": 3862,
+      "avg_clicks": 7.21
+    },
+    {
+      "category": "Blouses",
+      "sessions": 4445,
+      "avg_clicks": 5.99
+    },
+    {
+      "category": "Skirts",
+      "sessions": 6472,
+      "avg_clicks": 5.85
+    }
+  ]
+}

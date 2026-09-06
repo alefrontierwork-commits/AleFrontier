@@ -1,0 +1,19 @@
+Communication job
+By the end, a CJ Olive Young hiring reviewer should understand that the applicant can structure commerce data, define metrics, implement data-quality controls, and document evidence honestly, while recognizing that the project is a local synthetic-data prototype rather than production experience.
+
+Narrative arc
+Role evidence map -> commerce metric problem -> layered data model -> model grain -> three failure scenarios -> reproducibility evidence -> career bridge -> scope boundary.
+
+Primary sources
+1. User-supplied role posting: https://career.oliveyoung.com/ko/o/211262
+2. Portfolio repository: https://github.com/RaphaelAhn/data-portfolio
+3. Commerce Analytics Engineering Lab: https://github.com/RaphaelAhn/data-portfolio/tree/main/projects/commerce-analytics-engineering-lab
+4. Technical Guide: https://github.com/RaphaelAhn/data-portfolio/blob/main/projects/commerce-analytics-engineering-lab/docs/TECHNICAL_GUIDE.md
+5. Verification script: https://github.com/RaphaelAhn/data-portfolio/blob/main/projects/commerce-analytics-engineering-lab/scripts/verify_idempotency.py
+6. Existing local resume materials supplied by the user in the shared workspace.
+
+Evidence boundaries
+- No CJ Olive Young data or system was used.
+- No production, cloud-scale, streaming, CDC, Kafka, or Flink operation is claimed.
+- No measured business or revenue impact is claimed.
+- Unknown company, education completion, and project-period details are not invented.

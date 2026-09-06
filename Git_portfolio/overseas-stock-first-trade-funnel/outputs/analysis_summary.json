@@ -1,0 +1,169 @@
+{
+  "scope_notice": "Synthetic portfolio scenario only. It is not customer data, production trading behavior, investment advice, or business performance.",
+  "scenario_parameters": {
+    "population": 6000,
+    "overseas_home_visit_rate": 0.72,
+    "exchange_info_view_rate": 0.76,
+    "exchange_complete_rate": 0.64,
+    "order_submit_rate": 0.78,
+    "order_fill_rate": 0.86,
+    "new_investor_exchange_lift": 0.08,
+    "market_hours_fill_lift": 0.07
+  },
+  "funnel": [
+    {
+      "stage": "sign_up",
+      "label": "가입",
+      "users": 6000,
+      "rate_from_previous_pct": 100,
+      "rate_from_signup_pct": 100
+    },
+    {
+      "stage": "overseas_home_view",
+      "label": "해외주식 화면 진입",
+      "users": 4304,
+      "rate_from_previous_pct": 71.7,
+      "rate_from_signup_pct": 71.7
+    },
+    {
+      "stage": "exchange_info_view",
+      "label": "환전 안내 확인",
+      "users": 3369,
+      "rate_from_previous_pct": 78.3,
+      "rate_from_signup_pct": 56.1
+    },
+    {
+      "stage": "exchange_complete",
+      "label": "환전 완료",
+      "users": 2554,
+      "rate_from_previous_pct": 75.8,
+      "rate_from_signup_pct": 42.6
+    },
+    {
+      "stage": "order_submit",
+      "label": "주문 제출",
+      "users": 2052,
+      "rate_from_previous_pct": 80.3,
+      "rate_from_signup_pct": 34.2
+    },
+    {
+      "stage": "order_filled",
+      "label": "첫 해외주식 체결",
+      "users": 1801,
+      "rate_from_previous_pct": 87.8,
+      "rate_from_signup_pct": 30
+    }
+  ],
+  "segment_conversion": [
+    {
+      "segment": "experience",
+      "value": "experienced_investor",
+      "users": 2446,
+      "exchange_complete_pct": 40.9,
+      "order_submit_pct": 33.9,
+      "order_fill_after_submit_pct": 86.7,
+      "first_fill_pct": 29.4
+    },
+    {
+      "segment": "experience",
+      "value": "new_investor",
+      "users": 3554,
+      "exchange_complete_pct": 43.7,
+      "order_submit_pct": 34.4,
+      "order_fill_after_submit_pct": 88.5,
+      "first_fill_pct": 30.4
+    },
+    {
+      "segment": "cashStatus",
+      "value": "cash_available",
+      "users": 3705,
+      "exchange_complete_pct": 43.6,
+      "order_submit_pct": 35.2,
+      "order_fill_after_submit_pct": 87.7,
+      "first_fill_pct": 30.9
+    },
+    {
+      "segment": "cashStatus",
+      "value": "exchange_required",
+      "users": 2295,
+      "exchange_complete_pct": 41,
+      "order_submit_pct": 32.6,
+      "order_fill_after_submit_pct": 87.9,
+      "first_fill_pct": 28.7
+    },
+    {
+      "segment": "sessionType",
+      "value": "after_hours",
+      "users": 1988,
+      "exchange_complete_pct": 42.5,
+      "order_submit_pct": 34.2,
+      "order_fill_after_submit_pct": 78.6,
+      "first_fill_pct": 26.9
+    },
+    {
+      "segment": "sessionType",
+      "value": "market_hours",
+      "users": 4012,
+      "exchange_complete_pct": 42.6,
+      "order_submit_pct": 34.2,
+      "order_fill_after_submit_pct": 92.3,
+      "first_fill_pct": 31.6
+    }
+  ],
+  "cohorts": [
+    {
+      "signup_week": "2026-01-05",
+      "first_fill_users": 176,
+      "day7_return_after_fill_pct": 46.6
+    },
+    {
+      "signup_week": "2026-01-12",
+      "first_fill_users": 200,
+      "day7_return_after_fill_pct": 51.5
+    },
+    {
+      "signup_week": "2026-01-19",
+      "first_fill_users": 198,
+      "day7_return_after_fill_pct": 44.9
+    },
+    {
+      "signup_week": "2026-01-26",
+      "first_fill_users": 176,
+      "day7_return_after_fill_pct": 46.6
+    },
+    {
+      "signup_week": "2026-02-02",
+      "first_fill_users": 181,
+      "day7_return_after_fill_pct": 50.8
+    },
+    {
+      "signup_week": "2026-02-09",
+      "first_fill_users": 162,
+      "day7_return_after_fill_pct": 50
+    },
+    {
+      "signup_week": "2026-02-16",
+      "first_fill_users": 178,
+      "day7_return_after_fill_pct": 50
+    },
+    {
+      "signup_week": "2026-02-23",
+      "first_fill_users": 184,
+      "day7_return_after_fill_pct": 45.1
+    },
+    {
+      "signup_week": "2026-03-02",
+      "first_fill_users": 180,
+      "day7_return_after_fill_pct": 42.2
+    },
+    {
+      "signup_week": "2026-03-09",
+      "first_fill_users": 166,
+      "day7_return_after_fill_pct": 51.8
+    }
+  ],
+  "interpretation": {
+    "largest_drop": "해외주식 화면 진입: 71.7% from the preceding stage",
+    "next_step": "In production, validate exchange eligibility, price/FX availability, order rejection reasons, market session, and customer-impact guardrails before changing the flow."
+  }
+}

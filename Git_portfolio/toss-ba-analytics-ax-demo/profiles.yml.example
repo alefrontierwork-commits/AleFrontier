@@ -1,0 +1,7 @@
+sales_marketing_ax_demo:
+  target: dev
+  outputs:
+    dev:
+      type: duckdb
+      path: sales_marketing_ax_demo.duckdb
+      threads: 4

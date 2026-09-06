@@ -1,0 +1,6 @@
+Source and claim notes
+
+- Deck purpose: application portfolio for the Toss Business Analyst role discussed in this conversation.
+- All example data, score thresholds, system designs, and screen-like visuals are synthetic portfolio demonstrations.
+- No company systems, customer data, revenue, operational outcomes, or predictive-model performance are claimed.
+- No external visual assets or external factual claims are used in the deck.

@@ -1,0 +1,45 @@
+version: 2
+
+models:
+  - name: stg_leads
+    columns:
+      - name: lead_id
+        tests: [not_null, unique]
+      - name: status
+        tests:
+          - accepted_values:
+              values: ['new', 'mql', 'sql', 'opportunity']
+  - name: stg_touchpoints
+    columns:
+      - name: touchpoint_id
+        tests: [not_null, unique]
+      - name: lead_id
+        tests:
+          - relationships:
+              to: ref('stg_leads')
+              field: lead_id
+  - name: stg_opportunities
+    columns:
+      - name: opportunity_id
+        tests: [not_null, unique]
+      - name: lead_id
+        tests:
+          - relationships:
+              to: ref('stg_leads')
+              field: lead_id
+  - name: mart_lead_priority
+    columns:
+      - name: lead_id
+        tests: [not_null, unique]
+      - name: priority_score
+        tests: [not_null]
+      - name: priority_tier
+        tests:
+          - accepted_values:
+              values: ['P0', 'P1', 'P2']
+      - name: recommended_next_action
+        tests: [not_null]
+  - name: mart_daily_growth
+    columns:
+      - name: metric_date
+        tests: [not_null]

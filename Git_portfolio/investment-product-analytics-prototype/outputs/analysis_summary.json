@@ -1,0 +1,122 @@
+{
+  "scope_notice": "Synthetic portfolio data only. Not real customer, transaction, experiment, or business performance.",
+  "population": 6000,
+  "funnel": [
+    {
+      "stage": "sign_up",
+      "label": "가입",
+      "users": 6000,
+      "rate_from_previous_pct": 100,
+      "rate_from_signup_pct": 100
+    },
+    {
+      "stage": "kyc_start",
+      "label": "본인확인 시작",
+      "users": 4959,
+      "rate_from_previous_pct": 82.7,
+      "rate_from_signup_pct": 82.7
+    },
+    {
+      "stage": "kyc_complete",
+      "label": "본인확인 완료",
+      "users": 3153,
+      "rate_from_previous_pct": 63.6,
+      "rate_from_signup_pct": 52.5
+    },
+    {
+      "stage": "first_deposit",
+      "label": "첫 입금",
+      "users": 2396,
+      "rate_from_previous_pct": 76,
+      "rate_from_signup_pct": 39.9
+    },
+    {
+      "stage": "first_trade",
+      "label": "첫 매수",
+      "users": 1808,
+      "rate_from_previous_pct": 75.5,
+      "rate_from_signup_pct": 30.1
+    }
+  ],
+  "variant_comparison": [
+    {
+      "variant": "control",
+      "users": 3011,
+      "kyc_completion_after_start_pct": 59.8,
+      "first_trade_conversion_pct": 27
+    },
+    {
+      "variant": "guided",
+      "users": 2989,
+      "kyc_completion_after_start_pct": 67.3,
+      "first_trade_conversion_pct": 33.3
+    }
+  ],
+  "cohorts": [
+    {
+      "signup_week": "2026-01-05",
+      "first_trade_users": 149,
+      "day7_return_rate_pct": 53.7
+    },
+    {
+      "signup_week": "2026-01-12",
+      "first_trade_users": 148,
+      "day7_return_rate_pct": 39.9
+    },
+    {
+      "signup_week": "2026-01-19",
+      "first_trade_users": 151,
+      "day7_return_rate_pct": 46.4
+    },
+    {
+      "signup_week": "2026-01-26",
+      "first_trade_users": 141,
+      "day7_return_rate_pct": 47.5
+    },
+    {
+      "signup_week": "2026-02-02",
+      "first_trade_users": 159,
+      "day7_return_rate_pct": 47.8
+    },
+    {
+      "signup_week": "2026-02-09",
+      "first_trade_users": 165,
+      "day7_return_rate_pct": 36.4
+    },
+    {
+      "signup_week": "2026-02-16",
+      "first_trade_users": 162,
+      "day7_return_rate_pct": 41.4
+    },
+    {
+      "signup_week": "2026-02-23",
+      "first_trade_users": 156,
+      "day7_return_rate_pct": 45.5
+    },
+    {
+      "signup_week": "2026-03-02",
+      "first_trade_users": 140,
+      "day7_return_rate_pct": 50.7
+    },
+    {
+      "signup_week": "2026-03-09",
+      "first_trade_users": 147,
+      "day7_return_rate_pct": 46.9
+    },
+    {
+      "signup_week": "2026-03-16",
+      "first_trade_users": 147,
+      "day7_return_rate_pct": 41.5
+    },
+    {
+      "signup_week": "2026-03-23",
+      "first_trade_users": 143,
+      "day7_return_rate_pct": 46.9
+    }
+  ],
+  "interpretation": {
+    "largest_funnel_drop": "본인확인 완료: 63.6% conversion from the preceding stage",
+    "guided_first_trade_lift_pp": 6.3,
+    "recommendation": "In a real product, validate the identity-verification handoff with event-quality checks and a pre-registered experiment before rolling out any change."
+  }
+}

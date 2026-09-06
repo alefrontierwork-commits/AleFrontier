@@ -1,0 +1,50 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Lead Priority Desk · Demo</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <main class="shell">
+      <p class="eyebrow">SYNTHETIC DATA · PORTFOLIO DEMO</p>
+      <header>
+        <div>
+          <h1>Which leads should the sales team contact first today?</h1>
+          <p class="lede">Prioritize the next sales action using lead signals, customer fit, and expected contract value.</p>
+        </div>
+        <div class="refresh">Data as of<br /><strong>2026-08-07 09:00</strong></div>
+      </header>
+
+      <section class="metrics" aria-label="Key metrics">
+        <article><span>Leads to review</span><strong id="lead-count">–</strong></article>
+        <article><span>P0: contact today</span><strong id="p0-count">–</strong></article>
+        <article><span>Expected pipeline</span><strong id="pipeline">–</strong></article>
+      </section>
+
+      <section class="workbench">
+        <div class="section-heading">
+          <div><p class="eyebrow">ACTION QUEUE</p><h2>Sales representative action queue</h2></div>
+          <label>Owner <select id="owner-filter"><option value="all">All</option></select></label>
+        </div>
+        <div class="table-wrap">
+          <table>
+            <thead><tr><th>Priority</th><th>Lead</th><th>Owner</th><th>Score rationale</th><th>Recommended next action</th></tr></thead>
+            <tbody id="lead-table"></tbody>
+          </table>
+        </div>
+      </section>
+
+      <section class="copilot" aria-label="AI Copilot design principles">
+        <div><p class="eyebrow">COPILOT BOUNDARY</p><h2>AI recommends; a person verifies before acting.</h2></div>
+        <ul>
+          <li>Use approved data-mart values as the only factual source.</li>
+          <li>Show evidence, uncertainty, and the data freshness timestamp.</li>
+          <li>Create CRM tasks or send messages only after explicit human confirmation.</li>
+        </ul>
+      </section>
+    </main>
+    <script src="app.js"></script>
+  </body>
+</html>

@@ -1,0 +1,6 @@
+touchpoint_id,lead_id,event_at,event_name,event_weight
+T001,L001,2026-08-05 10:00:00,pricing_page_view,8
+T002,L001,2026-08-05 10:05:00,demo_request,20
+T003,L002,2026-08-06 15:00:00,webinar_attended,12
+T004,L003,2026-08-06 16:00:00,case_study_view,4
+T005,L004,2026-08-07 09:00:00,proposal_opened,16

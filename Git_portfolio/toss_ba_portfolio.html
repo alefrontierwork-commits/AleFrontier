@@ -1,0 +1,118 @@
+<!doctype html>
+<html lang="ko">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Business Analytics & AX Portfolio</title>
+  <style>
+    :root { --ink:#191f28; --sub:#6b7684; --line:#e5e8eb; --blue:#3182f6; --pale:#f2f7ff; --mint:#e8faf3; --paper:#fff; }
+    * { box-sizing:border-box; }
+    body { margin:0; background:#f6f7f9; color:var(--ink); font-family:Inter,"Pretendard","Noto Sans KR",Arial,sans-serif; line-height:1.65; }
+    main { max-width:1100px; margin:0 auto; background:var(--paper); }
+    section { padding:80px 9%; border-bottom:1px solid var(--line); }
+    .hero { min-height:650px; display:flex; flex-direction:column; justify-content:center; background:linear-gradient(135deg,#fff 0%,#edf5ff 100%); }
+    .eyebrow { color:var(--blue); font-size:13px; font-weight:800; letter-spacing:.08em; text-transform:uppercase; }
+    h1 { font-size:clamp(40px,6vw,72px); letter-spacing:-.065em; line-height:1.13; margin:18px 0 28px; }
+    h2 { font-size:32px; letter-spacing:-.045em; margin:0 0 12px; }
+    h3 { font-size:19px; margin:0 0 8px; letter-spacing:-.025em; }
+    p { margin:0 0 16px; color:#333d4b; }
+    .lede { max-width:670px; color:var(--sub); font-size:19px; }
+    .notice { display:inline-block; width:max-content; margin-bottom:26px; padding:6px 12px; border:1px solid #b9d6ff; border-radius:99px; color:#2875df; background:#fff; font-size:12px; font-weight:700; }
+    .meta, .grid { display:grid; gap:16px; }
+    .meta { grid-template-columns:repeat(3,1fr); margin-top:55px; max-width:760px; }
+    .meta div { padding-top:13px; border-top:2px solid var(--ink); font-size:14px; color:var(--sub); }
+    .meta strong { display:block; color:var(--ink); font-size:16px; }
+    .section-intro { max-width:690px; margin-bottom:36px; color:var(--sub); }
+    .grid { grid-template-columns:repeat(3,1fr); }
+    .card { padding:23px; border:1px solid var(--line); border-radius:16px; background:#fff; }
+    .card p { color:var(--sub); font-size:14px; margin:0; }
+    .num { color:var(--blue); font-weight:800; font-size:13px; }
+    .case { padding:54px 9%; }
+    .case.one { background:var(--pale); }
+    .case.two { background:var(--mint); }
+    .case-header { display:flex; justify-content:space-between; align-items:flex-start; gap:25px; margin-bottom:42px; }
+    .tag { display:inline-block; background:#fff; border:1px solid var(--line); border-radius:99px; padding:5px 11px; font-size:12px; font-weight:700; color:var(--sub); }
+    .case h2 { margin-top:12px; }
+    .flow { display:flex; gap:8px; align-items:stretch; margin:28px 0; overflow:auto; }
+    .flow div { min-width:132px; padding:16px; border-radius:12px; background:#fff; border:1px solid var(--line); font-size:13px; font-weight:700; text-align:center; }
+    .flow b { color:var(--blue); font-size:18px; font-weight:500; align-self:center; }
+    .two .flow b { color:#17a673; }
+    .split { display:grid; grid-template-columns:1fr 1fr; gap:36px; }
+    ul { margin:0; padding-left:20px; color:#4e5968; }
+    li { margin:8px 0; }
+    table { border-collapse:collapse; width:100%; font-size:14px; }
+    th, td { padding:13px 10px; border-bottom:1px solid var(--line); text-align:left; }
+    th { color:var(--sub); font-weight:600; }
+    .metric { font-size:28px; font-weight:800; letter-spacing:-.05em; display:block; color:var(--ink); }
+    .assumption { margin-top:22px; padding:15px 18px; border-left:3px solid var(--blue); background:#ffffffb8; color:var(--sub); font-size:13px; }
+    .quote { padding:28px; border-radius:16px; background:var(--ink); color:#fff; font-size:20px; letter-spacing:-.03em; }
+    .quote span { display:block; margin-top:12px; font-size:13px; color:#aeb7c1; }
+    footer { padding:42px 9%; color:var(--sub); font-size:13px; }
+    @media (max-width:700px) { section,.case { padding:54px 7%; } .meta,.grid,.split { grid-template-columns:1fr; } .case-header { display:block; } .tag { margin-top:15px; } h2 { font-size:27px; } }
+    @media print { body { background:#fff; } main { max-width:none; } section,.case { break-inside:avoid; } }
+  </style>
+</head>
+<body>
+<main>
+  <section class="hero">
+    <span class="notice">FICTIONAL CASE STUDIES · 가상 케이스 스터디</span>
+    <div class="eyebrow">Business Analyst · Revenue Operations · AX</div>
+    <h1>데이터를<br>의사결정과 실행으로<br>바꾸는 사람</h1>
+    <p class="lede">Sales·Marketing 조직이 스스로 데이터로 판단하고 더 빠르게 행동하도록, 데이터 마트·대시보드·AI 업무 도구를 설계한 가상 포트폴리오입니다.</p>
+    <div class="meta">
+      <div><strong>02 Case Studies</strong>Data Mart · AI Copilot</div>
+      <div><strong>End-to-end</strong>문제 정의부터 도입·측정까지</div>
+      <div><strong>Business first</strong>분석을 다음 행동으로 연결</div>
+    </div>
+  </section>
+
+  <section>
+    <div class="eyebrow">Portfolio thesis</div>
+    <h2>좋은 분석은 화면에서 끝나지 않습니다.</h2>
+    <p class="section-intro">현업의 병목을 정의하고, 신뢰할 수 있는 데이터를 만들고, 사용자가 매일의 업무에서 활용할 수 있는 형태로 제공한 뒤, 실제 성과로 검증합니다.</p>
+    <div class="grid">
+      <div class="card"><div class="num">01</div><h3>Business problem</h3><p>매출·전환·생산성에 영향을 주는 구체적인 질문부터 시작합니다.</p></div>
+      <div class="card"><div class="num">02</div><h3>Reliable data</h3><p>지표 정의, 데이터 품질, 권한을 갖춘 분석 환경을 설계합니다.</p></div>
+      <div class="card"><div class="num">03</div><h3>Adopted action</h3><p>대시보드·알림·AI 도구를 실제 업무 흐름과 연결합니다.</p></div>
+    </div>
+  </section>
+
+  <section class="case one">
+    <div class="case-header"><div><div class="eyebrow">Case study 01</div><h2>Sales & Marketing<br>데이터 마트 + 의사결정 대시보드</h2></div><span class="tag">SQL · Data Mart · Dashboard</span></div>
+    <div class="split"><div><h3>문제</h3><p>CRM, 광고, 웹 이벤트, 계약·매출 데이터가 분리되어 있어 채널별 리드 수는 보이지만, 어떤 고객·캠페인에 자원을 우선 배분해야 하는지 판단하기 어려웠습니다.</p></div><div><h3>핵심 질문</h3><p>“어느 채널·캠페인·고객군에 영업과 마케팅 자원을 우선 배분해야 하는가?”</p></div></div>
+    <div class="flow"><div>광고·웹·CRM·매출</div><b>→</b><div>정제·고객 매핑</div><b>→</b><div>Sales & Marketing Mart</div><b>→</b><div>대시보드·리드 큐</div><b>→</b><div>예산·영업 액션</div></div>
+    <div class="split"><div><h3>설계한 데이터 모델</h3><ul><li>고객·리드·접점·영업기회·매출 Fact/Dimension 구조</li><li>고객 공통 키, 최초 유입 채널, 순매출 정의 통일</li><li>중복·미매핑 캠페인을 드러내는 품질 규칙</li></ul></div><div><h3>현업이 보는 화면</h3><ul><li>Growth Command Center: 목표 대비, CAC, 파이프라인</li><li>Funnel & Response SLA: 단계별 전환·미응답 리드</li><li>Channel-to-Revenue: 채널별 계약·순매출 기여</li></ul></div></div>
+    <div class="grid" style="margin-top:32px"><div class="card"><span class="metric">12h → 2h</span><p>주간 성과 리포트 작성 시간</p></div><div class="card"><span class="metric">20h → 5h</span><p>고가치 리드 최초 응답 시간</p></div><div class="card"><span class="metric">18% → 23%</span><p>MQL→SQL 전환율</p></div></div>
+    <div class="assumption">위 성과 수치는 가상 프로젝트의 검증 계획을 보여 주는 시뮬레이션 값입니다. 실제 적용 시에는 도입 전후 비교, 채널 믹스와 계절성 통제, 사용자별 사용률을 함께 검토합니다.</div>
+  </section>
+
+  <section class="case two">
+    <div class="case-header"><div><div class="eyebrow">Case study 02</div><h2>AI Sales Copilot<br>우선순위와 다음 행동을 제안하는 에이전트</h2></div><span class="tag">LLM · Slack · CRM · Governance</span></div>
+    <div class="split"><div><h3>문제</h3><p>영업 담당자는 CRM, 대시보드, 미팅 노트를 오가며 리드를 조사하고 다음 행동을 정합니다. 팀별 판단 기준도 달라 고가치 리드에 제때 대응하기 어렵습니다.</p></div><div><h3>해결</h3><p>신뢰 가능한 데이터 마트에서 담당 리드·최근 활동·기회 정보를 조회하고, 데이터 근거와 함께 오늘의 우선 리드와 다음 행동 초안을 Slack으로 제공합니다.</p></div></div>
+    <div class="flow"><div>요청·정기 실행</div><b>→</b><div>권한 확인</div><b>→</b><div>Mart 조회·점수 계산</div><b>→</b><div>근거 포함 브리프</div><b>→</b><div>확인 후 CRM 반영</div></div>
+    <div class="split"><div><h3>에이전트 설계 원칙</h3><ul><li>점수는 설명 가능한 규칙 기반 로직으로 계산</li><li>LLM은 근거 요약과 다음 행동 초안에 한정</li><li>출처·갱신 시각·미확인 정보를 함께 표시</li><li>CRM 변경과 메시지 발송은 사용자 확인 후 실행</li></ul></div><div><h3>평가 지표</h3><ul><li>추천 행동 채택률과 주간 활성 사용자</li><li>고가치 리드 최초 응답 시간</li><li>SQL 전환율과 리서치 시간</li><li>근거 충실도·사실 정확도·권한 위반</li></ul></div></div>
+    <div class="quote">“AI는 답을 대신 내리는 장치가 아니라, 영업팀이 더 빨리 검증하고 행동하도록 돕는 업무 도구다.”<span>설계 기준: 설명 가능성 · 권한 통제 · 측정 가능한 현업 가치</span></div>
+  </section>
+
+  <section>
+    <div class="eyebrow">Role fit</div>
+    <h2>Business Analyst 역량 연결</h2>
+    <table><thead><tr><th>직무 역량</th><th>포트폴리오에서 보여 준 방식</th></tr></thead><tbody>
+      <tr><td>복잡한 데이터 분석</td><td>분산된 영업·마케팅 데이터를 고객 단위로 결합하고, 퍼널·매출 기준 지표로 전환</td></tr>
+      <tr><td>데이터 마트·파이프라인</td><td>현업 질문을 기준으로 Fact/Dimension 모델과 데이터 품질 규칙 설계</td></tr>
+      <tr><td>현업 협업</td><td>Sales Ops·Sales·Marketing의 서로 다른 질문을 하나의 액션 흐름으로 연결</td></tr>
+      <tr><td>AI·업무 자동화</td><td>권한·근거·감사 로그를 갖춘 현업용 AI Copilot의 출시·평가 체계 설계</td></tr>
+      <tr><td>문제 해결의 완결성</td><td>문제 정의 → 구축 → 도입 → 성과 검증 → 반복 개선의 전체 루프 제시</td></tr>
+    </tbody></table>
+  </section>
+
+  <section>
+    <div class="eyebrow">Next step</div>
+    <h2>확장 방향</h2>
+    <p class="section-intro">두 사례는 하나의 운영 체계로 이어집니다. 데이터 마트가 신뢰 가능한 공통 기반을 만들고, 대시보드가 의사결정을 돕고, Copilot이 그 결정을 일상 업무의 다음 행동으로 바꿉니다.</p>
+    <div class="grid"><div class="card"><div class="num">01</div><h3>Data foundation</h3><p>모든 팀이 같은 고객·퍼널·매출 정의로 대화합니다.</p></div><div class="card"><div class="num">02</div><h3>Self-service insight</h3><p>현업이 스스로 성과를 확인하고 원인을 탐색합니다.</p></div><div class="card"><div class="num">03</div><h3>Action at scale</h3><p>AI가 우선순위와 정보를 정리해 실행 속도를 높입니다.</p></div></div>
+  </section>
+  <footer>Business Analytics & AX Portfolio · Fictional case studies for career demonstration only</footer>
+</main>
+</body>
+</html>

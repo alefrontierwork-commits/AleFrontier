@@ -1,0 +1,9 @@
+{
+  "name": "investment-product-analytics-prototype",
+  "private": true,
+  "version": "0.1.0",
+  "description": "Synthetic investment-app product analytics portfolio project",
+  "scripts": {
+    "analyze": "node src/generate_analysis.js"
+  }
+}

@@ -1,0 +1,6 @@
+{
+  "name": "order-rejection-analysis",
+  "private": true,
+  "version": "0.1.0",
+  "scripts": { "analyze": "node src/generate_analysis.js" }
+}

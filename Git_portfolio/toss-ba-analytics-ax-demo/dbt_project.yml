@@ -1,0 +1,20 @@
+name: sales_marketing_ax_demo
+version: "1.0.0"
+config-version: 2
+
+profile: sales_marketing_ax_demo
+
+model-paths: ["models"]
+seed-paths: ["seeds"]
+test-paths: ["tests"]
+
+models:
+  sales_marketing_ax_demo:
+    staging:
+      +materialized: view
+    marts:
+      +materialized: table
+
+seeds:
+  sales_marketing_ax_demo:
+    +quote_columns: false
