@@ -1,0 +1,11 @@
+{
+  "version": "0.0.1",
+  "configurations": [
+    {
+      "name": "schemalens-static",
+      "runtimeExecutable": "python",
+      "runtimeArgs": ["-m", "http.server", "4173", "--directory", "competitions/wanted-ai-championship-2026/public"],
+      "port": 4173
+    }
+  ]
+}

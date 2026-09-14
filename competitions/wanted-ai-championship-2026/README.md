@@ -31,8 +31,15 @@ collects policy answers, and downloads JSON diagnostic and contract artifacts.
 It makes no network request and performs no CSV correction. See
 `DEPLOYMENT.md` for the explicit approval gates before any Vercel release.
 For the free static submission path and paste-ready disclosure, see
-`SUBMISSION_NOTES.md`.
+`SUBMISSION_NOTES.md`. The visible AI-use disclosure and its precise runtime
+boundary are recorded in `AI_USE_RECORD.md`.
+
+The profiling logic itself lives in `public/lib.js` (pure functions, no DOM
+access) and is imported by `public/app.js`, which only wires it to the page.
+This lets the exact code that ships in the browser be covered by a Node test
+suite instead of only by the separate Python reimplementation below.
 
 ```powershell
 & .\phi-worker\.venv\Scripts\python.exe .\competitions\wanted-ai-championship-2026\order_data_experiments.py --output .\.test-tmp\wanted-a2\matrix.json
+node --test .\competitions\wanted-ai-championship-2026\public\lib.test.mjs
 ```

@@ -60,7 +60,141 @@ AleFrontier는 검증된 디지털 데이터 업무 도구를 반복 제작·판
   크래시(Failed to load Python DLL)가 났음 — 삭제하고 `pythonw` 폴백 경로로 복귀. `dist/`는
   원래 `.gitignore` 대상이니 exe를 다시 커밋하려면 `_internal` 폴더까지 통째로 포함해야 함.
 
+## Wanted AI Championship 2026 — SchemaLens 예외 상태 3개 구현 + 버그 2건 수정 (2026-09-14)
+
+`competitions/wanted-ai-championship-2026`(SchemaLens AI for Order Exports) 전체
+검수를 진행해 실제 배포되는 브라우저 코드(`public/app.js`)에서 근거 기반 버그 2건을
+발견하고 그날 바로 수정·재검증했다.
+
+1. **CSV 파서가 따옴표 하나만으로 전체 업로드를 거부하는 버그**: `12" cable`처럼
+   따옴표가 필드 중간에 하나만 있어도 "CSV has an unclosed quoted value"로 정상
+   파일 전체를 거부했다. Node로 직접 재현해 확인 후, 따옴표가 셀의 첫 글자일 때만
+   quote를 여는 방식으로 수정하고 재현 스크립트로 수정 확인.
+2. **재프로파일링 시 이전 CSV의 정책 질문이 초기화되지 않는 버그**: CSV A를 프로파일링해
+   정책 질문 패널을 연 뒤 CSV B로 다시 프로파일링해도 정책 패널이 그대로 남아, A의
+   답변과 B의 판정이 섞인 계약서가 만들어질 수 있었다. `resetDownstream()`을 추가해
+   재프로파일링 시 정책·계약 패널과 상태를 초기화하도록 수정.
+
+이어서 오늘(D14) 노션 과제인 "빈 입력·처리 실패·결과 없음 예외 상태 3개 + 다음 행동
+안내"를 실제로 구현했다. `ProfileError` 클래스로 오류를 분류하고, 상태별 안내 문구가
+있는 상태 패널(`#status-panel`)을 추가해 `window.alert()` 하나로 뭉뚱그리던 기존 방식을
+대체했다. 브라우저를 직접 띄워 세 상태(파일 미선택/헤더만 있는 CSV/필수 컬럼 누락)와
+재프로파일링 초기화를 모두 실제로 클릭해 검증했다(스크린샷 대신 `get_page_text`로 렌더된
+텍스트를 직접 확인).
+
+또한 검수에서 발견한 세 번째 문제 — "테스트로 검증됨"이라는 문서 주장이 실제로는 Python
+재구현만 검증하고 배포되는 JS 코드(`app.js`)는 테스트가 전혀 없었던 문제 — 도 근본적으로
+해결했다. `app.js`의 순수 로직을 `public/lib.js`로 분리하고 `public/lib.test.mjs`
+(Node 내장 테스트러너, 10/10 pass)를 새로 작성해 실제 배포 코드에 대한 진짜 테스트
+커버리지를 만들었다. `AI_USE_RECORD.md`·`README.md`의 검증 근거 서술도 실제 상태에
+맞게 갱신했다. 기존 Python 테스트(`test_order_data_experiments.py`, 7/7 pass)도 회귀
+없음을 재확인했다.
+
+노션 D14 페이지(`해커톤 D14 · Wanted · 예외 상태 3개`)에 실제 산출물·검증 결과를 기록하고
+완료 표시했다. **아직 하지 않은 것**: 이 로컬 변경은 git 커밋도, Vercel 재배포도 하지
+않았다(사용자 승인 필요 — GitHub push 전 저장소 확인 원칙과 동일하게, 실제 커밋·배포
+전에 먼저 확인받기로 함). 제출 폼에 필요한 대표 이미지·스크린샷(최대 5개, 16:9)·500자
+AI 활용 요약·제목도 아직 준비되지 않았다. 마감은 9월 20일 23:59:59.
+
+## 1년 통합 콘텐츠 로드맵 GitHub 대상 저장소 확정 대기 (2026-09-14)
+
+사용자가 "GitHub에 올릴 주소는 내가 정해줄게, AleFrontier가 아니라 다른 저장소에
+올릴 예정"이라고 알려왔다. `docs/annual-content-roadmap.md`와 Notion 마스터
+페이지에 "이 AleFrontier 저장소가 아닌 별도 저장소에 올리며, 주소는 사용자가
+추후 지정한다"고 기록했다. 저장소 주소가 확정되기 전까지는 52주 계획의 어떤
+주차 프로젝트도 실제 GitHub push를 하지 않는다.
+
+## 1년 통합 콘텐츠 로드맵 발행 빈도 개정 — 주 1회 → 매일 (2026-09-14)
+
+v2(주 1프로젝트 52주 체제, 아래 절 참고) 수립 직후 사용자가 "블로그 글은 매일
+올리는 걸로 하자"고 요청했다. 확인 결과: 한 주짜리 프로젝트를 7일치 일일 글로
+쪼개서 하루에 하나씩 Blogspot에 올리고(원래 commerce-analytics-engineering-lab
+1~7일차 방식과 동일), GitHub도 블로그와 함께 매일 커밋하기로 했다.
+
+`docs/annual-content-roadmap.md`에 "표준 7일 실행 템플릿"(Day1 스펙확정→Day2-3
+구현→Day4 테스트→Day5 문서화→Day6 마무리→Day7 회고, 매일 블로그+GitHub 세트)을
+추가했다. 49개(W4~W52) 신규 프로젝트는 아직 세부 기술 스펙이 없으므로 날짜별로
+가짜 기술 내용을 미리 만들지 않고, 이 표준 템플릿만 적용해 실제 스펙은 해당 주
+시작 전에 확정하기로 했다(v1부터 유지된 "다음 실행 단계" 절차와 동일). Notion의
+W4~W52 각 페이지와 마스터 "전체 계획" 페이지에도 이 개정 내용을 추가했다.
+W1~W3은 이미 실제 일자별 상세 페이지(1~7일차)가 있어 별도 추가 없이 유지한다.
+
+## 1년 통합 콘텐츠 로드맵 v2 — 주 1프로젝트 · 52주 체제로 전면 재설계 (2026-09-14)
+
+사용자가 "블로그스팟 영문 블로그에 프로젝트 글을 올릴 때마다 GitHub에도 포트폴리오를
+반영하고, 1년 주기이지만 주 1개씩 프로젝트를 완주하는 걸로 보고 난이도별로 일정을
+다시 짜 달라"고 요청했다. 정렬 기준은 "난이도"가 아니라 **포트폴리오 임팩트(채용
+담당자가 짧게 훑어도 성과가 보이는 것 먼저)**로 확인받았다.
+
+`docs/annual-content-roadmap.md`를 v2로 전면 재작성했다: 52주 전체를 1주=1개 독립
+미니 프로젝트 단위로 다시 짰다. W1~W3(9/14~10/4)는 이미 문서 4종을 완성해 둔 기존
+3개 프로젝트(commerce-analytics-engineering-lab/cs-operations-intelligence/
+delivery-data-platform)를 마무리·발행하는 데 쓰고, W4~W13(10/11~12/13)은 EDA·
+대시보드·API 등 빠른 완성형, W14~W26(12/20~2027-03-14)은 dbt/Airflow/장애복구/CI
+등 데이터 엔지니어링 심화, W27~W39(2027-03-21~06-13)는 회귀/분류/추천/NLP/CV 등
+분석·머신러닝, W40~W52(2027-06-20~09-12)는 3개 프로젝트 통합 대시보드·엔드투엔드
+캡스톤·GitHub 프로필 리뉴얼·연간 회고로 마무리한다.
+
+Notion "통합 일정 · 블로그 관리" DB에도 반영했다: 마스터 "전체 계획" 페이지를 v2
+요약으로 교체하고, `유형=주간 포트폴리오 프로젝트`로 W1~W52 52개 항목을 전부
+등록했다(W1~W3은 기존 상세 페이지를 "원본 캘린더" 링크로 참조하는 인덱스 항목,
+W4~W52는 신규 프로젝트 설명 포함). 기존에 만들어 둔 4개 분기 체크포인트
+(2026-12-13/2027-03-13/2027-06-13/2027-09-13)는 각각 W13/W26/W39/W52와 거의
+같은 날짜라 그대로 유지하고 같은 주로 합쳐 진행하기로 했다.
+
+원칙은 v1과 동일하게 유지: 실제로 동작 확인한 것만 완료 표시, 발행·GitHub 공개
+커밋은 매번 사람 승인 후, 기존 블로그 튜토리얼 트랙(`blog-portfolio-inventory.md`
+`blog-keyword-bridge.md`)과는 완전히 분리된 별도 트랙. 실제 발행이나 GitHub 커밋은
+아직 하지 않았다.
+
+## 1년 통합 콘텐츠 로드맵 수립 + 데이터포트폴리오 3종 7일 시리즈 재배치 (2026-09-14)
+
+Notion "통합 일정 · 블로그 관리" DB의 데이터포트폴리오 3종 7일 시리즈(`유형=데이터포트폴리오
+3종`)가 2026-09-10~09-16으로 기록돼 있었는데, 실제 진행이 늦어져 오늘(09-14)을 1일차로
+다시 맞춰야 했다. 7개 페이지 날짜를 전부 +4일씩 재배치해 09-14~09-20로 옮겼다(내용은
+그대로 유지, 이미 "완료"로 기록된 1~4일차 내용도 날짜만 이동).
+
+이어서 기존에 흩어져 있던 콘텐츠 관련 문서 4개(`docs/blog-portfolio-inventory.md`,
+`docs/blog-keyword-bridge.md`, `docs/90-day-data-engineering-roadmap.md`, 노션 발행
+캘린더)를 대체하지 않고 연결하는 `docs/annual-content-roadmap.md`를 새로 작성했다. 블로그
+발행(스트림 A) + 데이터 포트폴리오 케이스 스터디(스트림 B) + 구직 활동 기록(스트림 C)을
+분기별(Q1~Q4, 2026-09-14~2027-09-13)로 나눴고, "근거 없는 신규 주제 생성 금지·발행은
+사람 승인 후에만·AleFrontier 제품 마케팅과 트래픽용 튜토리얼 콘텐츠 분리 유지"라는 기존
+원칙(`docs/decisions.md`)을 그대로 이어받았다. 아직 사람 승인이 필요한 다음 단계 3가지를
+문서 하단에 남겨뒀고, 실제 CTA 삽입·신규 발행은 하지 않았다.
+
 ## 현재 완료
+
+- 데이터 엔지니어 취업 포트폴리오 3종(commerce-analytics-engineering-lab, cs-operations-intelligence,
+  delivery-data-platform)에 4종 문서(기획서/기술서/코드리뷰/설명서) 완비 완료 (2026-09-10):
+  기존에 커밋만 되고 `Git_portfolio/data-portfolio/README.md`·`projects/README.md` 인덱스에
+  빠져 있던 commerce-analytics-engineering-lab과 cs-operations-intelligence를 인덱스에
+  추가했다. 세 프로젝트 모두 `docs/PLAN.md`(기획서)·`docs/GUIDE.md`(설명서)를 신규 작성했고,
+  기존에 없던 기술서·코드리뷰는 cs-operations-intelligence(`TECHNICAL_GUIDE.md`,
+  `CODE_REVIEW.md` 신규)와 delivery-data-platform(`CODE_REVIEW.md` 신규, 기존
+  `docs/data-model.md`를 기술서로 재사용)에 실제 소스 코드를 전부 읽고 근거 기반으로
+  작성했다. cs-operations-intelligence에서 "SLA 위험" 신호가 실제로는 티켓 생성 시각의
+  경과 시간이 아니라 생성 시각의 시(hour)만 보는 로직임을 실측으로 확인해 Medium 이슈로
+  기록했고, `retrieve_policy()`가 해당 정책이 없을 때 예외로 죽는 잠재 결함도 발견했다.
+  delivery-data-platform에서는 동일 `order_id`의 중복 `OrderCreated`가 조용히 마지막
+  값으로 덮여 탐지되지 않는 문제와, 배송완료가 배차보다 먼저 온 경우를 못 잡는 순서 검증
+  공백을 발견해 기록했다.
+
+  commerce-analytics-engineering-lab에는 FK 무결성을 지키는 벤치마크용 합성 데이터
+  제너레이터(`scripts/generate_benchmark_seeds.py`, `scripts/run_benchmark.py`)를 새로
+  작성해 100K/500K/1M 주문 규모로 실제 `dbt build`를 실행했다 — 각각 58.98초/166.77초/
+  314.69초, 세 규모 모두 `PASS=71, WARN=0, ERROR=0, SKIP=0`(`docs/benchmarks.md`). 이
+  과정에서 `dbt.exe` 콘솔 스크립트가 이 venv에서 원인 불명으로 조용히 실패(exit 1, 출력
+  없음)하는 버그를 발견해 `scripts/verify_idempotency.py`를 `python -c`로 dbt CLI를 직접
+  호출하는 방식으로 수정하고 재검증까지 통과 확인(`docs/CODE_REVIEW.md`에 Fixed로 기록).
+  원본 `seeds/`는 매 실행 후 `git checkout -- seeds/`로 복원해 깨끗한 상태를 유지했다.
+
+  **막힘(해결 대기)**: Docker Desktop이 이 환경에 설치되어 있지 않아(`docker --version` →
+  command not found) commerce-analytics-engineering-lab의 Docker Compose 컨테이너화·
+  Airflow DAG·장애 주입(DB 강제 종료→재시도) 테스트는 진행하지 못했다. 사용자가 Docker
+  Desktop 설치를 요청해 대기 중이며, 설치 확인 후 이어서 진행 예정. 모든 작업 내용은
+  노션 "통합 일정 · 블로그 관리" DB(`유형=데이터포트폴리오 3종`)의 1~7일차 페이지에도
+  기록했다. 커밋은 아직 하지 않았다(사용자 명시적 요청 시에만 커밋).
 
 - 1번 상품 Data Cleaning Toolkit 전체 기능 테스트 완료 (2026-09-04): 기존 합성
   샘플 데이터(`synthetic_sample_orders.csv`, 워크북 내 33행 샘플, 실제 고객 데이터

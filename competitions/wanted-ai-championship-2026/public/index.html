@@ -28,6 +28,12 @@
         <button id="profile" type="button">Profile CSV locally</button>
       </section>
 
+      <section id="status-panel" class="card hidden" role="alert" aria-live="assertive">
+        <p id="status-heading" class="status-heading"></p>
+        <p id="status-message"></p>
+        <p id="status-action" class="hint"></p>
+      </section>
+
       <section id="diagnostic-panel" class="card hidden" aria-live="polite">
         <h2>2. Aggregate diagnostic</h2>
         <p id="decision"></p>
@@ -48,6 +54,13 @@
         <h2>4. Reviewable import contract</h2>
         <pre id="contract-output"></pre>
         <button id="download-contract" type="button">Download data contract</button>
+      </section>
+
+      <section class="card" aria-labelledby="ai-use-title">
+        <h2 id="ai-use-title">AI use record</h2>
+        <p>Codex was used during development to help implement and test this prototype. The browser applies deterministic checks to the selected CSV; it does not make a runtime AI request.</p>
+        <p class="privacy">Source rows remain in this browser. No CSV content, identifiers, names, emails, or values are transmitted by this page.</p>
+        <p class="hint">Repository record: <code>AI_USE_RECORD.md</code></p>
       </section>
     </main>
     <script type="module" src="app.js"></script>
