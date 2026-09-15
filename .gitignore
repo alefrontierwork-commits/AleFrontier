@@ -6,6 +6,8 @@ node_modules/
 *.pem
 __pycache__/
 .test-tmp/
+.studio/
+.orchestration/
 .test-tmp*/
 *.bak
 *.log
@@ -42,3 +44,9 @@ phi-worker/revalidation-*/
 Project_AX/
 products/03-ecommerce-dashboard/node_modules/
 portfolio/line-fintech-risk-prototype/sources/
+
+# Unity build cache — regenerated on open, exceeds GitHub file size limits
+outputs/nextorial_20260905/NexonPortfolio/Library/
+outputs/nextorial_20260905/NexonPortfolio/Temp/
+outputs/nextorial_20260905/NexonPortfolio/obj/
+outputs/nextorial_20260905/original-backup/Library/

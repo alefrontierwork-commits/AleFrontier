@@ -57,6 +57,22 @@ def test_sanitization_preserves_iso_timestamps_while_redacting_phone_numbers():
     assert sanitize(value) == "processed at 2026-08-14T12:23:21.878535+00:00; call [PHONE]"
 
 
+def test_sanitization_preserves_sha256_evidence_digest():
+    digest = "1e9f91c3a94a9252cfba28ae8d9710ad4a60d27048496dc7d6a3f3c1f8ef9ab12"
+    assert sanitize(digest) == digest
+
+
+def test_sanitization_preserves_opaque_hex_path_segment_while_redacting_phone():
+    run_id = "319f86f31cb448249901eb68d67fd003"
+    value = f"C:/evidence/{run_id}/build.log; call 010-1234-5678"
+    assert sanitize(value) == f"C:/evidence/{run_id}/build.log; call [PHONE]"
+
+
+def test_sanitization_preserves_iso_date_in_product_filename_while_redacting_phone():
+    value = "products/ISSUE_AUDIT_2026-09-05.log; call 010-1234-5678"
+    assert sanitize(value) == "products/ISSUE_AUDIT_2026-09-05.log; call [PHONE]"
+
+
 def test_codex_review_requires_explicit_gateway(monkeypatch):
     monkeypatch.delenv("CODEX_REVIEW_URL", raising=False)
     case = ReviewCase("case-5", {}, {"summary": "draft"})

@@ -209,7 +209,8 @@ class BlogApp(tk.Frame):
         tk.Label(platform_row, text="플랫폼:",
                  font=("Malgun Gothic", 9), bg=BG2, fg=FG2).pack(side="left", padx=(0, 8))
 
-        platform_colors = {"네이버": "#03c75a", "티스토리": "#ff6600", "블로그스팟": "#4285f4"}
+        platform_colors = {"네이버": "#03c75a", "티스토리": "#ff6600", "블로그스팟": "#4285f4",
+                           "워드프레스": "#21759b"}
         for p in PLATFORMS:
             color = platform_colors.get(p, ACCENT)
             rb = tk.Radiobutton(
@@ -230,6 +231,7 @@ class BlogApp(tk.Frame):
             "네이버": "구어체·해시태그·공감 유도",
             "티스토리": "구글 SEO·H2/H3 구조·기술적 정확성",
             "블로그스팟": "AdSense 친화·영문 키워드 병기·FAQ 구조",
+            "워드프레스": "소유 자산·시리즈 내부 링크·구독 유도",
         }
         self.platform_desc_var = tk.StringVar(value=platform_desc.get("티스토리", ""))
         self.platform_var.trace_add("write", lambda *_: self.platform_desc_var.set(

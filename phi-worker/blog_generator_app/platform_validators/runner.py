@@ -1,4 +1,4 @@
-"""Deterministic pre-publish checks for Naver, Tistory, and Blogger.
+"""Deterministic pre-publish checks for Naver, Tistory, Blogger, and WordPress.
 
 These checks are heuristics, not ranking guarantees. They deliberately avoid
 claiming that a post will rank or be approved for ads.
@@ -10,7 +10,7 @@ import re
 from typing import Callable
 
 
-SUPPORTED_PLATFORMS = ("네이버", "티스토리", "블로그스팟")
+SUPPORTED_PLATFORMS = ("네이버", "티스토리", "블로그스팟", "워드프레스")
 
 
 @dataclass(frozen=True)
@@ -117,10 +117,26 @@ def _blogspot(content: str, meta: str, tags: str, language: str = "한국어") -
     return issues
 
 
+def _wordpress(content: str, meta: str, tags: str, language: str = "한국어") -> list[Issue]:
+    issues = _common(content, meta, tags, language)
+    if not re.search(r"## .+\n[\s\S]+### ", content):
+        issues.append(_issue("WP_HEADING_HIERARCHY", "warning", "H2 아래 H3 계층이 부족합니다.", "body"))
+    if len(meta) < 80:
+        issues.append(_issue("WP_META", "warning", "메타 설명은 80~160자를 권장합니다.", "meta"))
+    if not re.search(r"\[[^\]]+\]\([^)]+\)", content):
+        issues.append(_issue("WP_LINKS", "warning", "내부·참고 링크가 없습니다.", "body"))
+    if not re.search(r"다음 글|다음 편|관련 글", content):
+        issues.append(_issue("WP_SERIES_LINK", "info", "다음 글·관련 글 회유 문구가 없습니다.", "ending"))
+    if not re.search(r"구독|뉴스레터|메일로 받", content):
+        issues.append(_issue("WP_SUBSCRIBE", "info", "이메일 구독 유도 문구가 없습니다.", "ending"))
+    return issues
+
+
 _CHECKERS: dict[str, Callable[[str, str, str], list[Issue]]] = {
     "네이버": _naver,
     "티스토리": _tistory,
     "블로그스팟": _blogspot,
+    "워드프레스": _wordpress,
 }
 
 

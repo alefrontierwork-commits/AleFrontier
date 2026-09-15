@@ -2,6 +2,7 @@
 
 | Decision | Status | Source of truth |
 |---|---|---|
+| User-authorized three-hour Git snapshot runs pull, then commit when dirty, then push; conflicts stop further steps | Active | `phi-worker/SAFE_GIT_SYNC.md`, `specs/tasks/TASK-2026-SCHEDULED-PULL-COMMIT-PUSH.md` |
 | PC is the only AI processing host; laptop is request/review/approval only | Active | `PROJECT_STATUS.md` |
 | Codex performs primary implementation; Qwen is draft and bulk-work support | Active | `PROJECT_STATUS.md`, `AGENTS.md` |
 | Claude is limited to final quality verification | Active | `PROJECT_STATUS.md` |

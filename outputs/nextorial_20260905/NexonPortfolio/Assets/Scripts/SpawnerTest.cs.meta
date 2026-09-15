@@ -1,0 +1,12 @@
+fileFormatVersion: 2
+guid: 6331da27821933244af3e70354a7a20c
+MonoImporter:
+  externalObjects: {}
+  serializedVersion: 2
+  defaultReferences:
+  - monsterPrefab: {fileID: 502068640868268488, guid: a5e52bb237fafc245b513a075017ddab, type: 3}
+  executionOrder: 0
+  icon: {instanceID: 0}
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

@@ -1,0 +1,13 @@
+Unity Play Mode verification
+PASS Main scene required components
+PASS Configured spawner remains enabled
+PASS Movement boundary clamps position
+PASS Physics trigger collects and removes item
+PASS Collected item appears in TMP UI
+PASS Coroutine increases monster count in Play Mode
+PASS Spawn position within configured range
+PASS Monster contact reduces player HP once on entry
+PASS Attack method finds nearby monster and reduces HP
+PASS Second attack destroys 30 HP monster
+PASS Inventory stacks duplicates and rejects blank names
+LIMIT: keyboard input and visual playback require manual verification.

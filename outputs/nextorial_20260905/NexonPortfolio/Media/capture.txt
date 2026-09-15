@@ -1,0 +1,2 @@
+Automated Unity Play Mode camera capture. 120 frames, 720x405, nominal 10 fps. Movement is scripted and Attack is called through reflection; this is not keyboard-input verification.
+Captured all 120 frames.

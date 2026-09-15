@@ -497,7 +497,8 @@ def save_files(
 
     today = datetime.datetime.now().strftime("%Y%m%d_%H%M")
     safe_topic = re.sub(r'[\\/*?:"<>|]', "", topic)[:30]
-    pt = {"네이버": "naver", "티스토리": "tistory", "블로그스팟": "blogspot"}.get(platform, "common")
+    pt = {"네이버": "naver", "티스토리": "tistory", "블로그스팟": "blogspot",
+          "워드프레스": "wordpress"}.get(platform, "common")
     if language == "English":
         pt += "_en"
     filename = f"{today}_{pt}_{safe_topic}"
@@ -917,7 +918,7 @@ if __name__ == "__main__":
                         help="작성 언어 (기본: 한국어, en/English 지정 시 영어 글 생성)")
 
     parser.add_argument("-p", "--platform", type=str, default="티스토리",
-                        choices=["네이버", "티스토리", "블로그스팟"],
+                        choices=["네이버", "티스토리", "블로그스팟", "워드프레스"],
                         help="게시 플랫폼 (기본: 티스토리)")
 
     parser.add_argument("--auto", action="store_true",

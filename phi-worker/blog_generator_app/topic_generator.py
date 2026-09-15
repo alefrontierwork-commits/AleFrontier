@@ -25,7 +25,7 @@ from content_strategy import LEVEL_NAMES
 from duplicate_checker import is_duplicate
 
 POOL_PATH = Path(__file__).resolve().parent / "topic_pool.json"
-PLATFORMS = ["네이버", "티스토리", "블로그스팟"]
+PLATFORMS = ["네이버", "티스토리", "블로그스팟", "워드프레스"]
 LEVELS = LEVEL_NAMES  # ["초보", "중급", "고급", "초고급"]
 
 LEVEL_TOPIC_RULES = {
@@ -115,6 +115,22 @@ PLATFORM_TOPIC_RULES = {
 
 스타일: 영어 용어 그대로 사용 (한국어 번역 금지), 비교·개념·원리 중심
 절대 금지: 한국어 구어체, 쉼표 2파트, 단순 사용법, 오류 해결형""",
+
+    "워드프레스": """[워드프레스 특화 주제 규칙]
+목표: 한 주제를 여러 편으로 잇는 시리즈 자산, 내부 링크로 묶이는 실습형 튜토리얼
+
+필수 제목 형식: "[Day N] 실습 대상 — 산출물" 또는 "~ 실습으로 ~ 만들기"
+올바른 예시:
+- "[Day 1] PostgreSQL 설치, 샘플 DB 적재, psql 접속 확인"
+- "[Day 4] JOIN (inner/left) 개념 + 쿼리 15개"
+- "파이썬 pandas로 월별 매출 리포트 자동화하기"
+- "노션 API로 발행 캘린더를 자동 갱신하는 방법"
+
+추가 허용 패턴:
+- "~ 단계별 실습, 검증까지"
+- "~를 재현 가능한 환경으로 만드는 방법"
+
+절대 금지: 시리즈로 이어지지 않는 단독 주제, 단발성 사용법 나열""",
 }
 
 

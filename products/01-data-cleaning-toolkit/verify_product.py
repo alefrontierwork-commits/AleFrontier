@@ -1,5 +1,6 @@
 """Verify the locally deliverable Data Cleaning Toolkit v1 artifact contract."""
 import csv
+from zipfile import ZipFile
 from pathlib import Path
 
 from openpyxl import load_workbook
@@ -25,6 +26,12 @@ REQUIRED_FILES = (
     "SYNTHETIC_SAMPLE_RECORD.md",
     "USAGE_GUIDE_DRAFT.md",
 )
+BUYER_FILES = (
+    "data_cleaning_toolkit.xlsx",
+    "cleaning_script.gs",
+    "QUICK_START.md",
+)
+DELIVERY_ZIP = ROOT / "dist" / "data-cleaning-toolkit-v1.zip"
 EXPECTED_SHEETS = ("Read Me", "Input", "Cleaned", "Change Log", "Settings")
 QA_MAX_DATA_ROWS = 1000
 QA_LAST_ROW = QA_MAX_DATA_ROWS + 1
@@ -41,8 +48,17 @@ def require(condition: bool, message: str) -> None:
 
 
 def main() -> None:
+    require(not any("[PHONE]" in path.name for path in ROOT.iterdir()),
+            "product folder contains an unresolved [PHONE] filename placeholder")
     for name in REQUIRED_FILES:
         require((ROOT / name).is_file(), f"missing product artifact: {name}")
+    require(DELIVERY_ZIP.is_file(), "missing buyer delivery ZIP")
+    with ZipFile(DELIVERY_ZIP) as archive:
+        require(tuple(archive.namelist()) == BUYER_FILES,
+                "delivery ZIP contents do not match the buyer-file contract")
+        for name in BUYER_FILES:
+            require(archive.read(name) == (ROOT / name).read_bytes(),
+                    f"delivery ZIP contains a stale copy of {name}")
 
     workbook = load_workbook(ROOT / "data_cleaning_toolkit.xlsx", data_only=False)
     require(tuple(workbook.sheetnames) == EXPECTED_SHEETS, "unexpected workbook tabs")
@@ -122,7 +138,7 @@ def main() -> None:
     listing = (ROOT / "LISTING.md").read_text(encoding="utf-8")
     require("WHAT YOU GET" in listing, "listing is missing delivered-file copy")
     require("33행의 합성 샘플 데이터" in listing, "listing must state the 33-row synthetic sample count")
-    print("Product verification passed: 13 artifacts, 5 workbook tabs, matching 33-row synthetic CSV and workbook samples, 27,000 formulas for 1,000-row QA coverage, Settings date convention, Date Note output, and usage-guide contract.")
+    print("Product verification passed: 13 source artifacts and a current three-file buyer ZIP, 5 workbook tabs, matching 33-row synthetic CSV and workbook samples, 27,000 formulas for 1,000-row QA coverage, Settings date convention, Date Note output, and usage-guide contract.")
 
 
 if __name__ == "__main__":

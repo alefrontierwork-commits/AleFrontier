@@ -5,8 +5,8 @@
 
 const { validateAgentInput, validateExplanationText, MAX_EXPLANATION_LENGTH } = require("./_validate");
 
-const MODEL = "gemini-3.6-flash";
-const MAX_OUTPUT_TOKENS = 600;
+const MODEL = "gemini-2.0-flash";
+const MAX_OUTPUT_TOKENS = 220;
 
 function buildPrompt(agentInput) {
   const { diagnostic, purpose, columns, instruction } = agentInput;
@@ -48,7 +48,7 @@ module.exports = async function handler(request, response) {
         headers: { "content-type": "application/json" },
         body: JSON.stringify({
           contents: [{ parts: [{ text: buildPrompt(agentInput) }] }],
-          generationConfig: { maxOutputTokens: MAX_OUTPUT_TOKENS, temperature: 0.2, thinkingConfig: { thinkingBudget: 0 } },
+          generationConfig: { maxOutputTokens: MAX_OUTPUT_TOKENS, temperature: 0.2 },
         }),
       },
     );

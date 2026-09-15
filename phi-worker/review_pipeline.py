@@ -123,15 +123,50 @@ def sanitize(value):
             r"(?:\.\d+)?(?:[Zz]|[+-]\d{2}:?\d{2})?\b"
         )
         timestamps = []
+        dates = []
+        hashes = []
+        opaque_hex_segments = []
 
         def preserve_timestamp(match):
             timestamps.append(match.group(0))
             return f"__TIMESTAMP_{len(timestamps) - 1}__"
 
         value = timestamp_pattern.sub(preserve_timestamp, value)
-        value = re.sub(r"(?<!\d)(?:\+?\d[\d ()-]{7,}\d)(?!\d)", "[PHONE]", value)
+        # Product evidence can legitimately contain an ISO date in a filename,
+        # for example ISSUE_AUDIT_2026-09-05.log.  Protect it before the phone
+        # pattern, which would otherwise treat the numeric date as a number.
+        def preserve_date(match):
+            dates.append(match.group(0))
+            return f"__DATE_{len(dates) - 1}__"
+
+        value = re.sub(r"(?<!\d)\d{4}-\d{2}-\d{2}(?!\d)", preserve_date, value)
+        # Evidence digests are identifiers, not phone numbers. Preserve them so
+        # an independent reviewer can compare the exact recorded input hashes.
+        def preserve_hash(match):
+            hashes.append(match.group(0))
+            return f"__SHA256_{len(hashes) - 1}__"
+
+        value = re.sub(r"\b[a-fA-F0-9]{64}\b", preserve_hash, value)
+        # Evidence paths include opaque hexadecimal run identifiers.  A run such
+        # as ``319f86f31cb448249901eb68d67fd003`` can contain a nine-digit
+        # sequence that resembles a phone number, even though it is part of the
+        # identifier.  Preserve complete hexadecimal path components before
+        # applying phone-number masking so review packets remain traceable.
+        def preserve_opaque_hex_segment(match):
+            opaque_hex_segments.append(match.group(0))
+            return f"__HEXSEGMENT_{len(opaque_hex_segments) - 1}__"
+
+        value = re.sub(r"(?<![A-Za-z0-9])[a-fA-F0-9]{8,}(?![A-Za-z0-9])",
+                       preserve_opaque_hex_segment, value)
+        value = re.sub(r"(?<![A-Za-z0-9])(?:\+?\d[\d ()-]{7,}\d)(?![A-Za-z0-9])", "[PHONE]", value)
         for index, timestamp in enumerate(timestamps):
             value = value.replace(f"__TIMESTAMP_{index}__", timestamp)
+        for index, date in enumerate(dates):
+            value = value.replace(f"__DATE_{index}__", date)
+        for index, digest in enumerate(hashes):
+            value = value.replace(f"__SHA256_{index}__", digest)
+        for index, segment in enumerate(opaque_hex_segments):
+            value = value.replace(f"__HEXSEGMENT_{index}__", segment)
         return value
     return value
 

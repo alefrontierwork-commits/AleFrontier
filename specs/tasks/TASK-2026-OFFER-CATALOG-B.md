@@ -6,6 +6,40 @@ Define 20 distinct sale-ready offers for the four active Master Products and
 map their planned eligibility across the approved Gig channels without
 publishing, accepting payment, completing KYC, or receiving customer data.
 
+## 2026-09-05 design completion and evidence
+
+- Internal catalog design is complete; marketplace sale readiness remains on
+  hold. Existing 16 individual IDs and 4 bundle IDs are preserved.
+- Changed `docs/offer-catalog.md`: specified all 16 Basic/Standard/Premium
+  scopes, input limits, delivery estimates and correction rounds. Separated
+  existing-template setup from new summary formulas/code; fixed bundle tiers
+  to Basic and documented overlapping component delivery without double billing.
+- Changed `docs/channel-account-status.md`: linked the current 13-channel
+  allocation overlay. Account/KYC/payout states were not inferred or changed.
+- Added `scripts/verify_offer_catalog.py`: checks unique IDs, required fields,
+  increasing tier prices, valid bundle references, Basic bundle arithmetic,
+  complete tier definitions and exact channel-name coverage against the status
+  table. Executed with `phi-worker/.venv/Scripts/python.exe`: PASS, 20 offers,
+  16 tier definitions, 4 bundles, 13 channels. Discounts: 12.5%, 6.7%, 11.6%, 7.7%.
+- `powershell -ExecutionPolicy Bypass -File scripts/harness_check.ps1`: PASS,
+  10 required artifacts and policy links (also rerun after adding the verifier).
+- `powershell -ExecutionPolicy Bypass -File scripts/verify.ps1`, with
+  `ALEFRONTIER_RUN_PC_QWEN_SMOKE=1`: first sandbox run failed with pytest
+  temporary-directory WinError 5. Approved execution outside the sandbox
+  passed: **171 passed, 0 skipped, 44.22 seconds**, 39 test files, exit 0.
+- Every saved change and verification outcome was recorded through
+  `scripts/log_obsidian_event.ps1` in `docs/obsidian-updates/WORK_EVENT_LOG.md`.
+- Official Fiverr and PeoplePerHour policy pages were read on 2026-09-05;
+  exact sources and limits are in the catalog. Other channel candidates are
+  internal scope-fit proposals, not confirmed platform eligibility.
+- Next start point: separate product repair task for DC TK-001/002, then
+  tier-package QA and AU prototype release verification. From 2026-10-12,
+  B-1 records actual account capacity and assigns eligible offers. Prices stay
+  non-binding pending November pre-sale review. No external publication,
+  account operation, customer-data intake or Notion status edit occurred.
+- Confidence: HIGH in structural consistency; commercial demand, channel
+  eligibility and product release readiness remain unverified by these tests.
+
 ## Scope
 
 - In scope: Offer names, buyer, fixed scope, exclusions, price tiers, delivery

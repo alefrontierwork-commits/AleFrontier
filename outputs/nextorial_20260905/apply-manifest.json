@@ -1,0 +1,52 @@
+[
+  {
+    "Path": "Assets/Scripts/MonsterSpawner.cs",
+    "OriginalHash": "7B50C956D7D8656AB455280576A9DA5A38A96C8A8227594ACA8456C2840BDBE0",
+    "PreparedHash": "2FF9AE75147945C54F490D295F29BC4B983E8F6DEDECF8E9D0A955745EDD2563"
+  },
+  {
+    "Path": "Assets/Scripts/PlayerController.cs",
+    "OriginalHash": "D396A7979379C047E48DC7DC15635C009B7309DF8A4037BB849CE2685E73B8D8",
+    "PreparedHash": "FC58A9F6CEDFCFA14AD6559EE5DCCD62BD5A82CA73C84D0193D1354D15B86DC1"
+  },
+  {
+    "Path": "Assets/Scenes/Main.unity",
+    "OriginalHash": "D968DFCF2C7BDEDDBEB5082D722D3CAC043001CC5BCEE285511E59FFBCD6EC76",
+    "PreparedHash": "11A070F20B57C781C196C137B5E1D4F69195E6467335E28C8081D56B02635822"
+  },
+  {
+    "Path": "README.md",
+    "OriginalHash": null,
+    "PreparedHash": "F67D78B3FA12AFF384F7A62AA43F8B9F8A1857DBA7543CAA92113A4B9522496D"
+  },
+  {
+    "Path": "Assets/Editor/PortfolioVerification.cs",
+    "OriginalHash": null,
+    "PreparedHash": "08354DF3C5F207FB84A051F5B8B399CC47B58B684442306983A0718A8C866B87"
+  },
+  {
+    "Path": "Assets/Editor/PortfolioDemo.cs",
+    "OriginalHash": null,
+    "PreparedHash": "2B81C5D2F93BD3FFAB1084FAE7B7419115D026371DE725CB618D26646082D3BF"
+  },
+  {
+    "Path": "Media/automated-demo.gif",
+    "OriginalHash": null,
+    "PreparedHash": "F87BE3127031FC9BD7EB652EACE53F3597061A4A3DD0199C85ABF4873BF160A1"
+  },
+  {
+    "Path": "Media/screenshot.png",
+    "OriginalHash": null,
+    "PreparedHash": "E3F3293FD940B48D09F0A347954E53ED549799BF651AAFE8638E32964B8B69F7"
+  },
+  {
+    "Path": "Media/capture.txt",
+    "OriginalHash": null,
+    "PreparedHash": "78C6A78E657D0BE370631C27133A302CDA0F2BDC236981CC3C1F00DD86542C31"
+  },
+  {
+    "Path": "Verification/results.txt",
+    "OriginalHash": null,
+    "PreparedHash": "400E3AD82735A8C804B9AC27C939F189081DE3BD3D2E25B5A2D417A610D736B4"
+  }
+]

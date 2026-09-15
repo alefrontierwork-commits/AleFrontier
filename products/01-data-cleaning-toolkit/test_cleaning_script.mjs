@@ -234,6 +234,29 @@ test('blank OrderIDs are kept rather than treated as duplicate records', () => {
   assert.equal(JSON.stringify(result.log.find((row) => row[0] === 'Rows with a missing OrderID (kept for review)')), JSON.stringify(['Rows with a missing OrderID (kept for review)', 2]));
 });
 
+test('nonblank row with missing OrderID and customer name is retained for review', () => {
+  const rows = [
+    ['', '2026-01-01', '', 'buyer@example.com', '', 'Item A', 1, 10, 'USD', 'Completed'],
+    ['', '', '', '', '', '', '', '', '', ''],
+  ];
+  const result = runCleaningWithMockSheets(rows);
+  const summary = Object.fromEntries(result.log);
+  assert.equal(result.cleaned.length, 1);
+  assert.equal(result.cleaned[0][3], 'buyer@example.com');
+  assert.equal(summary['Rows with a missing OrderID (kept for review)'], 1);
+  assert.equal(summary['Blank rows skipped'], 1);
+});
+
+test('prototype-like OrderIDs remain distinct records instead of inherited object keys', () => {
+  const rows = ['constructor', 'toString', '__proto__'].map((id) => [
+    id, '2026-01-01', 'Buyer', 'buyer@example.com', '', 'Item', 1, 10, 'USD', 'Completed',
+  ]);
+  const result = runCleaningWithMockSheets(rows);
+  const summary = Object.fromEntries(result.log);
+  assert.equal(result.cleaned.length, 3);
+  assert.equal(summary['Duplicate IDs removed'], 0);
+});
+
 test('runCleaning end-to-end: normalizes rows and tallies the Change Log correctly', () => {
   const rows = [
     ['ORD-1', '13.01.2026', 'david o\'neil', '  John@Example.COM ', '010-1', 'Widget', 1, 10, 'USD', 'Completed'],

@@ -19,6 +19,8 @@ from control_center_services import analysis_to_work_draft, analyze_gmail_export
 from monitor_status import build_status
 from review_pipeline import ReviewCase, Status, load_review_case, request_claude_review, request_claude_verification, request_codex_review, sanitize, save_phi_learning_case, save_review_case
 from pc_sync import queue_paths
+from orchestration import TEAMS
+from orchestration_dashboard import dashboard_snapshot, register_contract
 
 
 상태명 = {
@@ -69,6 +71,7 @@ from pc_sync import queue_paths
 카드강조색 = ("#FF8FAB", "#8CC9B5", "#F3B56B", "#9B8BD7")
 카드아이콘 = ("♡", "♧", "₩", "✦")
 페이지정보 = {
+    "통합 도구": ("AleFrontier Studio", "데이터 정제, 연속 작업, 블로그 검토와 작업 이력을 관리합니다.", ""),
     "홈": ("나의 작업 공간", "오늘 할 일을 가볍게 둘러보세요.", "⌂"),
     "분석함": ("분석함", "외주 일감과 메일 문의를 차분히 살펴봐요.", "◇"),
     "검수": ("검수 정원", "결과를 한 단계씩 안전하게 다듬어요.", "✓"),
@@ -78,6 +81,7 @@ from pc_sync import queue_paths
     "시스템": ("안전 설정", "자동화 상태와 자료 보관을 관리해요.", "⚙"),
     "블로그": ("블로그 생성", "블로그 원고를 자동으로 만들어요.", "✎"),
     "Harness": ("Harness 관제", "AI 작업 규칙과 검증 결과를 한 화면에서 확인해요.", "◈"),
+    "팀 자동화": ("팀 자동화", "PC의 일곱 팀 작업 장부를 확인하고 승인된 내부 계약을 등록합니다.", "◉"),
 }
 
 
@@ -280,6 +284,41 @@ class 수금입력창(입력창):
             messagebox.showwarning("입력 확인", str(exc), parent=self)
 
 
+class 자동화작업입력창(입력창):
+    """Collect a contract reference only; execution stays outside this dialog."""
+    def __init__(self, parent):
+        super().__init__(parent, "내부 작업 계약 등록", height=390)
+        self.key = tk.StringVar()
+        self.workflow = tk.StringVar(value="rnd")
+        self.source = tk.StringVar()
+        self.authority = tk.StringVar()
+        self.priority = tk.StringVar(value="50")
+        first = self.field(0, "작업 ID", self.key)
+        self.field(1, "담당 workflow", self.workflow, sorted(workflow for team in TEAMS.values() for workflow in team["workflows"]))
+        self.field(2, "입력 근거 경로", self.source)
+        self.field(3, "승인 근거 경로", self.authority)
+        self.field(4, "우선순위 (0~100)", self.priority)
+        tk.Label(self.body, text="등록 후에도 작업은 PENDING입니다. 실행·외부 전달은 시작하지 않습니다.", bg=배경색, fg=보조색, font=("맑은 고딕", 8), anchor="w", justify="left", wraplength=420).grid(row=5, column=0, columnspan=2, sticky="w", pady=(8, 0))
+        self.buttons(6, self.save)
+        first.focus_set()
+
+    def save(self):
+        try:
+            priority = int(self.priority.get().strip())
+            if not self.key.get().strip() or not self.source.get().strip() or not self.authority.get().strip():
+                raise ValueError("작업 ID, 입력 근거와 승인 근거를 모두 입력하세요.")
+            if not 0 <= priority <= 100:
+                raise ValueError("우선순위는 0~100 사이여야 합니다.")
+            self.result = {
+                "key": self.key.get().strip(), "workflow": self.workflow.get(),
+                "source": self.source.get().strip(), "authority": self.authority.get().strip(),
+                "priority": priority,
+            }
+            self.destroy()
+        except ValueError as exc:
+            messagebox.showwarning("입력 확인", str(exc), parent=self)
+
+
 class 관제실(tk.Tk):
     def __init__(self, repository=None):
         super().__init__()
@@ -308,6 +347,8 @@ class 관제실(tk.Tk):
         self.protocol("WM_DELETE_WINDOW", self._on_close)
 
     def _on_close(self):
+        if hasattr(self, "studio") and not self.studio.can_close():
+            return
         if self._sync_job:
             self.after_cancel(self._sync_job)
             self._sync_job = None
@@ -353,7 +394,7 @@ class 관제실(tk.Tk):
         tk.Label(brand_text, text="AleFrontier", bg=사이드색, fg="white", font=("맑은 고딕", 16, "bold"), anchor="w").pack(fill="x")
         tk.Label(brand_text, text="나만의 작은 관제실  ✦", bg=사이드색, fg="#E1D9F4", font=("맑은 고딕", 8), anchor="w").pack(fill="x")
         tk.Label(sidebar, text="  둘러보기", bg=사이드색, fg="#D9D0EF", font=("맑은 고딕", 9, "bold"), anchor="w").pack(fill="x", padx=18, pady=(0, 8))
-        for name, icon in (("홈", "⌂"), ("Harness", "◈"), ("분석함", "◇"), ("검수", "✓"), ("업무", "▤"), ("고객", "♧"), ("수금", "₩"), ("블로그", "✎"), ("시스템", "⚙")):
+        for name, icon in (("홈", "⌂"), ("통합 도구", ""), ("Harness", "◈"), ("팀 자동화", "◉"), ("분석함", "◇"), ("검수", "✓"), ("업무", "▤"), ("고객", "♧"), ("수금", "₩"), ("블로그", "✎"), ("시스템", "⚙")):
             button = tk.Button(sidebar, text=f"  {icon}    {name}", command=lambda n=name: self.show_page(n), bg=사이드색, fg="#FFFFFF", activebackground=사이드선택색, activeforeground="#FFFFFF", bd=0, anchor="w", font=("맑은 고딕", 10, "bold"), padx=18, pady=10, cursor="hand2", relief="flat")
             button.pack(fill="x", padx=11, pady=3)
             button.bind("<Enter>", lambda _event, b=button, n=name: b.configure(bg=사이드호버색) if self.current_page != n else None)
@@ -485,8 +526,11 @@ class 관제실(tk.Tk):
         for key, button in self.nav_buttons.items():
             button.configure(bg=사이드선택색 if key == name else 사이드색)
         for child in self.content.winfo_children():
+            if child is getattr(self, "studio", None):
+                child.pack_forget()
+                continue
             child.destroy()
-        {"홈": self.home, "Harness": self.harness, "분석함": self.analysis_box, "검수": self.review, "업무": self.works, "고객": self.customers, "수금": self.payments, "블로그": self.blog_page, "시스템": self.system}[name]()
+        {"홈": self.home, "통합 도구": self.studio_page, "Harness": self.harness, "팀 자동화": self.team_automation, "분석함": self.analysis_box, "검수": self.review, "업무": self.works, "고객": self.customers, "수금": self.payments, "블로그": self.blog_page, "시스템": self.system}[name]()
 
     def refresh(self):
         self.show_page(self.current_page)
@@ -613,6 +657,70 @@ class 관제실(tk.Tk):
         text = tk.Text(dialog, wrap="word", relief="flat", font=("맑은 고딕", 10), bg="#FFFCFD", fg=본문색, padx=20, pady=16)
         text.pack(fill="both", expand=True)
         text.insert("1.0", content)
+        text.configure(state="disabled")
+
+    def team_automation(self):
+        ledger_root = harness_workspace_root() / ".orchestration"
+        snapshot = dashboard_snapshot(ledger_root)
+        hero = tk.Frame(self.content, bg=연한보라색, highlightthickness=1, highlightbackground="#DDD1FA")
+        hero.pack(fill="x", pady=(0, 16))
+        tk.Label(hero, text="◉  PC 공통 작업 장부", bg=연한보라색, fg=사이드색, font=("맑은 고딕", 15, "bold"), anchor="w").pack(fill="x", padx=22, pady=(18, 3))
+        tk.Label(hero, text="PC에서 실행되는 같은 장부를 확인합니다. 계약 등록은 PENDING 상태만 만들며 실행·외부 전달을 시작하지 않습니다.", bg=연한보라색, fg=보조색, font=("맑은 고딕", 9), anchor="w", justify="left", wraplength=820).pack(fill="x", padx=22, pady=(0, 8))
+        tk.Label(hero, text=f"장부 위치: {snapshot['root']}", bg=연한보라색, fg=보조색, font=("맑은 고딕", 8), anchor="w").pack(fill="x", padx=22, pady=(0, 14))
+
+        actions = tk.Frame(self.content, bg=카드색, highlightthickness=1, highlightbackground=테두리색)
+        actions.pack(fill="x", pady=(0, 16))
+        ttk.Button(actions, text="새로고침", command=self.refresh).pack(side="left", padx=(16, 4), pady=14)
+        ttk.Button(actions, text="내부 작업 계약 등록", style="강조.TButton", command=self.register_team_contract).pack(side="left", padx=4, pady=14)
+        tk.Label(actions, text="실행은 기존 Kill Switch와 담당 단계의 별도 점유를 통과해야 합니다.", bg=카드색, fg=보조색, font=("맑은 고딕", 8), anchor="w").pack(side="left", padx=10)
+
+        teams = tk.Frame(self.content, bg=배경색)
+        teams.pack(fill="x")
+        for column in range(4):
+            teams.columnconfigure(column, weight=1)
+        for index, team in enumerate(snapshot["teams"]):
+            row, column = divmod(index, 4)
+            card = tk.Frame(teams, bg=카드색, highlightthickness=1, highlightbackground=테두리색)
+            card.grid(row=row, column=column, sticky="nsew", padx=(0 if column == 0 else 8, 0), pady=(0, 8))
+            state_text = " · ".join(f"{상태명.get(state, state)} {count}" for state, count in sorted(team["states"].items())) or "등록된 단계 없음"
+            tk.Label(card, text=team["name"], bg=카드색, fg=본문색, font=("맑은 고딕", 10, "bold"), anchor="w").pack(fill="x", padx=14, pady=(11, 1))
+            tk.Label(card, text=", ".join(team["workflows"]), bg=카드색, fg=보조색, font=("맑은 고딕", 8), anchor="w").pack(fill="x", padx=14)
+            tk.Label(card, text=f"단계 {team['steps']} · {state_text}", bg=카드색, fg=보조색, font=("맑은 고딕", 8), anchor="w", wraplength=210, justify="left").pack(fill="x", padx=14, pady=(2, 11))
+
+        detail = tk.Frame(self.content, bg=카드색, highlightthickness=1, highlightbackground=테두리색)
+        detail.pack(fill="both", expand=True, pady=(8, 0))
+        tk.Label(detail, text="작업 단계", bg=카드색, fg=본문색, font=("맑은 고딕", 13, "bold"), anchor="w").pack(fill="x", padx=20, pady=(16, 6))
+        table = self._tree(detail, (("team", "팀", 115), ("run", "작업 ID", 230), ("kind", "단계", 110), ("state", "상태", 110), ("attempts", "시도", 70)))
+        self.team_step_details = {}
+        for step in snapshot["steps"]:
+            item_id = table.insert("", "end", values=(TEAMS[step["team"]]["name"], step["run"], step["kind"], 상태명.get(step["state"], step["state"]), step["attempts"]))
+            self.team_step_details[item_id] = step
+        table.bind("<Double-1>", lambda event: self.show_team_step_detail(table))
+        if not snapshot["steps"]:
+            table.insert("", "end", values=("-", "아직 등록된 계약이 없습니다.", "-", "-", "-"))
+
+    def register_team_contract(self):
+        dialog = 자동화작업입력창(self)
+        self.wait_window(dialog)
+        if not dialog.result:
+            return
+        try:
+            register_contract(harness_workspace_root() / ".orchestration", **dialog.result)
+        except Exception as exc:
+            return self.error(exc, "작업 계약 등록 실패")
+        self.status_text.set(f"{dialog.result['key']} 계약을 PENDING으로 등록했습니다.")
+        self.show_page("팀 자동화")
+
+    def show_team_step_detail(self, table):
+        selected = table.selection()
+        if not selected or selected[0] not in self.team_step_details:
+            return
+        step = self.team_step_details[selected[0]]
+        dialog = 입력창(self, "작업 단계 상세", width=760, height=540)
+        dialog.body.destroy()
+        text = tk.Text(dialog, wrap="word", relief="flat", font=("맑은 고딕", 10), bg="#FFFCFD", fg=본문색, padx=20, pady=16)
+        text.pack(fill="both", expand=True)
+        text.insert("1.0", json.dumps(한글결과(step), ensure_ascii=False, indent=2))
         text.configure(state="disabled")
 
     def _tree(self, parent, columns):
@@ -1045,6 +1153,13 @@ class 관제실(tk.Tk):
                 self.status_text.set("수금 내역을 추가했습니다.")
             except Exception as exc:
                 self.error(exc)
+
+    def studio_page(self):
+        from studio_app import StudioFrame
+        self.minsize(1180, 840)
+        if not hasattr(self, "studio"):
+            self.studio = StudioFrame(self.content)
+        self.studio.pack(fill="both", expand=True)
 
     def blog_page(self):
         app_dir = blog_generator_app_dir()

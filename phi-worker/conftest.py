@@ -1,20 +1,57 @@
 """운영 자료와 테스트 자료를 분리하는 공통 pytest 설정."""
 
 import tempfile
+import uuid
 from pathlib import Path
 
 import pytest
+import _pytest.tmpdir
+import _pytest.pathlib
+
+
+def _windows_accessible_mkdtemp(suffix=None, prefix=None, dir=None):
+    """Test-only mkdtemp variant that avoids Windows' broken 0700 ACL."""
+    prefix, suffix, directory, output_type = tempfile._sanitize_params(prefix, suffix, dir)
+    names = tempfile._get_candidate_names()
+    if output_type is bytes:
+        names = map(tempfile._os.fsencode, names)
+    for _ in range(tempfile.TMP_MAX):
+        path = tempfile._os.path.join(directory, prefix + next(names) + suffix)
+        try:
+            tempfile._os.mkdir(path, 0o777)
+        except FileExistsError:
+            continue
+        return tempfile._os.path.abspath(path)
+    raise FileExistsError("unable to create a unique accessible temporary directory")
 
 
 def pytest_configure(config):
-    """기본 pytest 임시 폴더(pytest-of-<user>)의 ACL이 깨진 경우를 우회한다.
+    """Use Windows-accessible temporary directories for pytest fixtures.
 
-    이 폴더는 원인 미상으로 권한이 손상되어(관리자 icacls/takeown도 실패)
-    tmp_path 픽스처가 전체 테스트에서 PermissionError로 죽는 사례가 있었다
-    (2026-08-21). --basetemp를 명시하지 않았다면 별도 폴더로 우회한다.
+    On this host, Python's Windows implementation can make a directory with
+    mode 0o700 that the creating process cannot enumerate. pytest normally
+    uses that mode for its base directory and every tmp_path directory.
+    These paths contain test-only state, so use the normal inherited Windows
+    ACL instead while retaining pytest's per-test directory isolation.
     """
-    if config.option.basetemp is None:
-        config.option.basetemp = Path(tempfile.gettempdir()) / "pytest-alefrontier"
+    def get_windows_accessible_basetemp(factory):
+        if factory._basetemp is None:
+            base = Path(tempfile.gettempdir()) / f"pytest-alefrontier-{uuid.uuid4().hex}"
+            base.mkdir(parents=True)
+            factory._basetemp = base.resolve()
+        return factory._basetemp
+
+    _pytest.tmpdir.TempPathFactory.getbasetemp = get_windows_accessible_basetemp
+    original_make_numbered_dir = _pytest.pathlib.make_numbered_dir
+
+    def make_windows_accessible_dir(root, prefix, mode=0o700):
+        return original_make_numbered_dir(root, prefix, mode=0o777)
+
+    _pytest.pathlib.make_numbered_dir = make_windows_accessible_dir
+    _pytest.tmpdir.make_numbered_dir = make_windows_accessible_dir
+    tempfile.mkdtemp = _windows_accessible_mkdtemp
+    # This is housekeeping only; tmp_path remains isolated per test.
+    _pytest.tmpdir.cleanup_dead_symlinks = lambda _root: None
 
 
 @pytest.fixture(autouse=True)

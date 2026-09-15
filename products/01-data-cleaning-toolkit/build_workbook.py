@@ -4,6 +4,7 @@ from openpyxl.styles import Font, PatternFill, Alignment
 from openpyxl.worksheet.datavalidation import DataValidation
 from openpyxl.utils import get_column_letter, column_index_from_string
 from pathlib import Path
+import os
 import sys
 
 sys.path.insert(0, str(Path(__file__).parent))
@@ -210,5 +211,12 @@ for row_number, text in enumerate(settings_lines, start=5):
 ws.column_dimensions["A"].width = 88
 ws.column_dimensions["B"].width = 18
 
-wb.save(Path(__file__).with_name("data_cleaning_toolkit.xlsx"))
+target = Path(__file__).with_name("data_cleaning_toolkit.xlsx")
+temporary = target.with_name(f".{target.stem}.{os.getpid()}.tmp.xlsx")
+try:
+    wb.save(temporary)
+    os.replace(temporary, target)
+finally:
+    if temporary.exists():
+        temporary.unlink()
 print("saved")

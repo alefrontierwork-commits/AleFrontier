@@ -1,0 +1,17 @@
+{
+  "pages": 3,
+  "bytes": 119494,
+  "link_count": 8,
+  "links": [
+    "https://github.com/RaphaelAhn/NexonPortfolio",
+    "https://github.com/RaphaelAhn/NexonPortfolio/blob/7dbe53104ca9bbd7b4233d743f3d63f0a5797f93/Assets/Scripts/Inventory.cs",
+    "https://github.com/RaphaelAhn/NexonPortfolio/blob/7dbe53104ca9bbd7b4233d743f3d63f0a5797f93/Assets/Scripts/MonsterSpawner.cs",
+    "https://github.com/RaphaelAhn/NexonPortfolio/blob/7dbe53104ca9bbd7b4233d743f3d63f0a5797f93/Assets/Scripts/Entity.cs",
+    "https://github.com/RaphaelAhn/NexonPortfolio/blob/7dbe53104ca9bbd7b4233d743f3d63f0a5797f93/Assets/Scripts/Player.cs",
+    "https://github.com/RaphaelAhn/NexonPortfolio/blob/7dbe53104ca9bbd7b4233d743f3d63f0a5797f93/Verification/results.txt",
+    "https://github.com/RaphaelAhn/NexonPortfolio",
+    "https://github.com/RaphaelAhn/NexonPortfolio/blob/7dbe53104ca9bbd7b4233d743f3d63f0a5797f93/Media/automated-demo.gif"
+  ],
+  "text_extraction": "PASS",
+  "layout_render_review": "PASS: all 3 Poppler-rendered pages visually inspected; no clipped text, overlap or missing Korean glyphs"
+}

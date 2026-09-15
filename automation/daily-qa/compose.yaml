@@ -1,0 +1,26 @@
+services:
+  daily-qa:
+    build:
+      context: ../..
+      dockerfile: automation/daily-qa/Dockerfile
+    image: alefrontier-daily-qa:local
+    read_only: true
+    network_mode: none
+    cap_drop:
+      - ALL
+    security_opt:
+      - no-new-privileges:true
+    tmpfs:
+      - /tmp
+    volumes:
+      - ../..:/workspace:ro
+      - ./reports:/reports
+    command:
+      - --repo
+      - /workspace
+      - --date
+      - ${RUN_DATE:-2026-09-10}
+      - --profile
+      - ${QA_PROFILE:-schedule}
+      - --output-dir
+      - /reports

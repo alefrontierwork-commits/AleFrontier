@@ -26,7 +26,7 @@ key, database, or paid infrastructure.
 `api/explain.js` is a same-origin Vercel serverless function. It accepts only
 the object produced by `build_agent_input` (mirrored and re-validated in
 `api/_validate.js`), rejects any extra field or raw CSV row, and calls the
-**Google Gemini free tier** (`gemini-3.6-flash`) for a short risk explanation
+**Google Gemini free tier** (`gemini-2.0-flash`) for a short risk explanation
 only. It never sends source order rows. Run its self-check with
 `node api/_validate.test.js`.
 
@@ -40,7 +40,7 @@ this project for any reason.
 
 1. Approve the Vercel account/project, public URL, and region.
 2. ~~Select an AI provider and model, then approve its budget and spend
-   limits.~~ Done: Gemini free tier, `gemini-3.6-flash`, no-billing-account
+   limits.~~ Done: Gemini free tier, `gemini-2.0-flash`, no-billing-account
    constraint (2026-09-15).
 3. Issue the Gemini API key (Google AI Studio, no card required) and store it
    only as the Vercel project's `GEMINI_API_KEY` environment variable.

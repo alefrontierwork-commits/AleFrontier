@@ -96,45 +96,6 @@ AleFrontier는 검증된 디지털 데이터 업무 도구를 반복 제작·판
 전에 먼저 확인받기로 함). 제출 폼에 필요한 대표 이미지·스크린샷(최대 5개, 16:9)·500자
 AI 활용 요약·제목도 아직 준비되지 않았다. 마감은 9월 20일 23:59:59.
 
-## Wanted SchemaLens — 핵심 AI 흐름(Gemini 무료 티어 어댑터) 구현·배포·검증 완료 (2026-09-15)
-
-노션 "프로젝트 A" 일정("Wanted 핵심 AI 흐름 구현·SustainableFinance 주간 작업")을 계기로
-`docs/wanted-a2-schemalens-decision.md`의 4단계("서버리스 AI 어댑터는 provider·키 저장·
-예산·rate limiting에 대한 사람 승인 후에만 추가") 게이트를 통과시켰다.
-
-**예산 결정(사용자 명시)**: "예산은 절대 들어가지 않는 방향으로" — Anthropic API(카드 등록
-위험) 대신 **Google Gemini 무료 티어**를 채택했다. 사용자가 이미 발급받은 키가 연결된
-Google Cloud 프로젝트에 **결제 계정이 연결되어 있지 않음**을 스크린샷으로 직접 확인했다
-("결제 계정이 없는 프로젝트" 화면). 이 구조에서는 무료 한도를 넘으면 요청이 거부될 뿐 과금
-자체가 불가능하다.
-
-**구현**: `api/explain.js`(Vercel 서버리스 함수)가 `build_agent_input`이 만드는 aggregate
-계약(원본 CSV 행 절대 미포함)만 받아 JS로 재검증(`api/_validate.js`)한 뒤 Gemini에 위험
-설명만 요청한다. `public/app.js`에 "Explain risk (AI)" 버튼을 추가해 연결했다. 자체 검증:
-`node api/_validate.test.js` 통과.
-
-**배포 중 발견·수정한 문제 2건** (라이브 스모크 테스트로 실측):
-1. 처음 선택한 `gemini-2.0-flash`가 서비스 종료됨(구글 404 응답이 `gemini-3.6-flash`로
-   안내) — 모델명 교체로 해결.
-2. 모델 교체 후에도 응답이 `"**Constraints:**"` 한 줄뿐이었음 — `gemini-3.6-flash`가
-   220 토큰 한도 안에서 내부 reasoning(thinking)만 쓰고 실제 답변까지 못 감. `generationConfig`에
-   `thinkingConfig.thinkingBudget: 0`을 추가하고 한도를 600으로 올려 해결.
-
-로컬 main이 오래된 대용량 Unity 빌드 파일(`outputs/nextorial_20260905/...` 100MB 초과,
-`.gitignore`에 추가함) 때문에 직접 push가 막혀 있어, 이번 세션의 모든 변경은 `origin/main`
-기준 임시 브랜치 → PR → merge 방식으로 우회 배포했다(PR #1~#4, 전부 merge 완료). 로컬
-`main`의 대용량 파일 히스토리 정리(git-lfs 전환 또는 filter-repo)는 **별도 결정 필요 사항으로
-남겨둠** — 이번 세션 범위 밖.
-
-**최종 검증**: 사용자가 실제 CSV 파일을 브라우저에 업로드해 "Profile CSV locally" →
-"Explain risk (AI)"까지 직접 클릭해 확인. Gemini가 생성한 설명 문장이 집계 수치("1
-cancelled order", `REVIEW` 상태)만 언급하고 원본 주문 ID·금액을 노출하지 않음을 스크린샷으로
-확인했다. `AI_USE_RECORD.md`·`DEPLOYMENT.md`의 공개 문구도 실제 배포 상태에 맞게 갱신했다.
-
-**남은 것**: SustainableFinance는 부트캠프(10/16) 전까지 조직 측 액션 대기 상태라 이번
-세션에서는 추가 작업 없음(`competitions/sustainable-finance-live-2026/APPLICATION_STATUS.md`
-참조). 노션 "프로젝트 A" 체크리스트 완료 표시는 사용자가 직접 하기로 함.
-
 ## 1년 통합 콘텐츠 로드맵 GitHub 대상 저장소 확정 대기 (2026-09-14)
 
 사용자가 "GitHub에 올릴 주소는 내가 정해줄게, AleFrontier가 아니라 다른 저장소에
@@ -203,6 +164,44 @@ Notion "통합 일정 · 블로그 관리" DB의 데이터포트폴리오 3종 7
 문서 하단에 남겨뒀고, 실제 CTA 삽입·신규 발행은 하지 않았다.
 
 ## 현재 완료
+
+- 자동 Git 스냅샷은 기존 3시간 주기를 유지하고 `pull → commit → push`로 변경했다. 충돌 시 후속 커밋·푸시를 중단하고 로컬 변경을 보존한다. 전용 Git 테스트 5개와 Harness는 통과했으나 전체 검증은 기존 Studio Tcl 초기화 오류로 203 passed, 1 failed여서 **완료 판정 HOLD**다. 세 차례 재현·수정 시도 후 GUI 변경은 되돌렸으며, 상세 근거와 검토 사항은 `specs/tasks/TASK-2026-SCHEDULED-PULL-COMMIT-PUSH.md`를 따른다.
+
+- AleFrontier Studio 로컬 통합 앱 첫 버전 구현·검증 (2026-09-07): 기존 관제실의
+  `통합 도구` 메뉴와 루트 `run_studio.vbs`로 실행한다. CSV/TSV/XLSX의 선택형 공백·빈 행·
+  동일 행 중복 정제, 집계 품질 보고서, 전달용 ZIP, 집계 기반 블로그 초안, 기존 플랫폼
+  원고 검사, SQLite 작업 이력·저장 위치 설정을 연결했다. 원본 파일을 보존하고 실제 발행이나
+  네트워크 호출은 하지 않는다. 신규 테스트 19 passed; Harness 통과 후 로컬 Qwen 포함 전체
+  `scripts/verify.ps1` **199 passed, 0 skipped (62.45초)**. 실행 바로가기로 실제 앱 창도 확인했다.
+  WordPress 연결·발행, 무인 예약 실행, 고객용 설치 프로그램은 후속 범위다. 사용법은
+  `docs/integrated-studio.md`, 검증 근거는 `specs/tasks/TASK-2026-INTEGRATED-STUDIO.md` 참조.
+
+- 블로그 발행 플랫폼을 티스토리 → 워드프레스로 전환 (2026-09-07): 데이터 엔지니어링 168일
+  커리큘럼(24개 주제 × A/B 2편)을 자체 도메인 자산으로 운영하기로 결정했다. 생성기에 워드프레스
+  플랫폼을 추가했고(`tone_guide.py` 작성 규칙·목차/해시태그 힌트, `platform_validators/runner.py`의
+  `_wordpress()` 검증기, `blog_generator.py` 슬러그·CLI, `topic_generator.py` 주제 규칙,
+  `blog_app.py` GUI), 워드프레스 규칙은 티스토리와 달리 내부 링크 자리·영문 슬러그 제안·구독
+  유도·다음 편 예고를 요구한다. 노션 `블로그 발행 캘린더`의 `플랫폼` 셀렉트에 워드프레스 옵션을
+  추가하고 Day 시리즈 336건(2026-09-07~2027-02-21)을 전부 이관했다. 네이버 11건·블로그스팟 8건·
+  애드센스 8건·기타 티스토리 6건(노션 웹클리퍼 시리즈 등)은 의도적으로 유지했다.
+  검증: 일괄 변경 330건 성공 0실패, 이관 후 집계 재확인. Day 1~3에 해당하는 6편은 티스토리 규칙으로
+  이미 생성된 본문을 그대로 이관했고 워드프레스 검증기에서 BLOCK 없음(Day 1·1-B PASS 100,
+  Day 2·2-B·3·3-B FIX 95 — 참고·내부 링크 없음 경고). 재생성하지 않았으므로 **발행 시 구독 문구·
+  영문 슬러그·참고 링크를 손으로 보완해야 한다.**
+  인프라는 국내 공유호스팅 + 주제 기반 자체 도메인으로 방향만 정했고 **도메인·호스팅 구매와
+  워드프레스 설치는 아직 하지 않았다.** 다음 행동은 도메인·호스팅 확보 후 WP REST API 기반
+  자동 발행 파이프라인 연결이다(336편을 수동 발행할 수 없음). 일괄 변경 스크립트는 세션 임시
+  폴더에 있고 `--from 워드프레스 --to 티스토리 --apply`로 되돌릴 수 있다. 이 작업을 위해
+  노션 `SC_one` 통합에 발행 캘린더 DB 연결 권한이 추가됐다.
+
+- 프로젝트 B 오퍼 카탈로그 보완·검증 완료 (2026-09-05): 기존 20개 ID를 유지하면서
+  16개 개별 오퍼의 가격 단계별 제공 한도·납기·수정 횟수, 4개 번들의 Basic 구성과
+  중복 납품 경계, 최신 13개 채널 후보표를 구체화하고 채널 상태표에 연결했다.
+  `scripts/verify_offer_catalog.py` 통과, Harness 통과, 로컬 Qwen 스모크를 포함한
+  `scripts/verify.ps1`은 승인된 재실행에서 **171 passed, 0 skipped (44.22초)**.
+  내부 설계 완료이며 출시 완료는 아니다. DC는 별도 점검표의 TK-001/002 수정,
+  AU는 프로토타입 배포 검증, 모든 가격은 판매 전 검토가 남았다. 상세 근거는
+  `specs/tasks/TASK-2026-OFFER-CATALOG-B.md` 참조.
 
 - 데이터 엔지니어 취업 포트폴리오 3종(commerce-analytics-engineering-lab, cs-operations-intelligence,
   delivery-data-platform)에 4종 문서(기획서/기술서/코드리뷰/설명서) 완비 완료 (2026-09-10):
