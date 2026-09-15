@@ -39,6 +39,8 @@
         <p id="decision"></p>
         <pre id="diagnostic"></pre>
         <p class="privacy">No source rows, identifiers, names, emails, or values are sent from this page.</p>
+        <button id="explain" type="button">Explain risk (AI)</button>
+        <p id="explanation" class="hint"></p>
         <button id="questions" type="button">Prepare policy questions</button>
         <button id="download-diagnostic" type="button">Download diagnostic</button>
       </section>
@@ -58,8 +60,8 @@
 
       <section class="card" aria-labelledby="ai-use-title">
         <h2 id="ai-use-title">AI use record</h2>
-        <p>Codex was used during development to help implement and test this prototype. The browser applies deterministic checks to the selected CSV; it does not make a runtime AI request.</p>
-        <p class="privacy">Source rows remain in this browser. No CSV content, identifiers, names, emails, or values are transmitted by this page.</p>
+        <p>Codex was used during development to help implement and test this prototype. The browser applies deterministic checks to the selected CSV locally. The "Explain risk (AI)" button makes one runtime request to a same-origin serverless endpoint, which forwards only the aggregate diagnostic (never raw CSV rows) to the Google Gemini free tier for a short risk explanation.</p>
+        <p class="privacy">Source rows remain in this browser. No CSV content, identifiers, names, emails, or values are transmitted by this page. Only aggregate counts and flags are sent for the AI explanation.</p>
         <p class="hint">Repository record: <code>AI_USE_RECORD.md</code></p>
       </section>
     </main>

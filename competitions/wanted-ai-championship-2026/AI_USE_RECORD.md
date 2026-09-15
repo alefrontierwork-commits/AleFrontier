@@ -17,12 +17,20 @@ runtime model response.
 
 ## Runtime AI boundary
 
-This version sends no network request for CSV processing and contains no AI
-provider SDK, model key, serverless AI endpoint, telemetry, or upload path.
-Any future runtime model integration may receive only the validated aggregate
-diagnostic; raw rows and identifying values are excluded. Provider selection,
-key storage, spend limits, rate limiting, and a release check require explicit
-human approval before implementation.
+CSV parsing and profiling still happen entirely in the browser with no network
+request. A separate, user-initiated "Explain risk (AI)" action makes one
+same-origin request to `api/explain.js`, a Vercel serverless function. That
+function accepts only the validated aggregate `agent_input` contract (schema
+version, purpose, column names, and the diagnostic counts/flags/decision) —
+raw rows and identifying values are rejected before any provider call. It
+forwards that payload to the Google Gemini free tier (`gemini-2.0-flash`) and
+returns a length-capped explanation string after re-validating the response.
+
+Provider selection (2026-09-15, explicit human approval): Google Gemini free
+tier only, on a Google Cloud project with no Cloud Billing account attached,
+so the adapter cannot incur spend — requests are rejected past the free quota
+rather than billed. The key is stored only as the Vercel project's
+`GEMINI_API_KEY` environment variable.
 
 ## Verification evidence
 

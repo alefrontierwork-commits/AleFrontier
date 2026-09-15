@@ -50,6 +50,17 @@ document.getElementById("profile").addEventListener("click", async () => {
   }
   catch (error) { showStatus(error.kind ?? "processing_failure", error.message); }
 });
+document.getElementById("explain").addEventListener("click", async () => {
+  const explanation = document.getElementById("explanation");
+  explanation.textContent = "Asking the AI adapter…";
+  try {
+    const agentInput = { schema_version: 1, purpose: document.getElementById("purpose").value, columns: required, diagnostic, instruction: "Ask only policy questions required by risk_flags; do not invent corrections." };
+    const response = await fetch("/api/explain", { method: "POST", headers: { "content-type": "application/json" }, body: JSON.stringify(agentInput) });
+    const body = await response.json();
+    if (!response.ok) throw new Error(body.error || "AI adapter request failed");
+    explanation.textContent = body.explanation;
+  } catch (error) { explanation.textContent = `AI explanation unavailable: ${error.message}`; }
+});
 document.getElementById("questions").addEventListener("click", () => { policyQuestions = diagnostic.risk_flags.filter((flag) => questionsByFlag[flag]).map((flag) => ({ id: questionsByFlag[flag][0], prompt: questionsByFlag[flag][1], risk_flag: flag })); const form = document.getElementById("policy-form"); form.replaceChildren(); for (const question of policyQuestions) { const label = document.createElement("label"); label.htmlFor = question.id; label.textContent = question.prompt; const input = document.createElement("input"); input.id = question.id; input.value = "UNKNOWN"; form.append(label, input); } show("policy-panel"); });
 document.getElementById("contract").addEventListener("click", () => { const answers = Object.fromEntries(policyQuestions.map((question) => [question.id, document.getElementById(question.id).value.trim() || "UNKNOWN"])); const unknown = policyQuestions.filter((question) => answers[question.id] === "UNKNOWN").map((question) => question.risk_flag); dataContract = { schema_version: 1, purpose: document.getElementById("purpose").value, decision: unknown.length ? "REVIEW" : diagnostic.decision, required_fields: required, policy_answers: answers, unknown_risk_flags: unknown, evidence: { diagnostic_decision: diagnostic.decision, raw_rows_transmitted: false } }; document.getElementById("contract-output").textContent = JSON.stringify(dataContract, null, 2); show("contract-panel"); });
 document.getElementById("download-diagnostic").addEventListener("click", () => download("schemalens-diagnostic.json", diagnostic));
