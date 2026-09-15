@@ -96,6 +96,45 @@ AleFrontier는 검증된 디지털 데이터 업무 도구를 반복 제작·판
 전에 먼저 확인받기로 함). 제출 폼에 필요한 대표 이미지·스크린샷(최대 5개, 16:9)·500자
 AI 활용 요약·제목도 아직 준비되지 않았다. 마감은 9월 20일 23:59:59.
 
+## Wanted SchemaLens — 핵심 AI 흐름(Gemini 무료 티어 어댑터) 구현·배포·검증 완료 (2026-09-15)
+
+노션 "프로젝트 A" 일정("Wanted 핵심 AI 흐름 구현·SustainableFinance 주간 작업")을 계기로
+`docs/wanted-a2-schemalens-decision.md`의 4단계("서버리스 AI 어댑터는 provider·키 저장·
+예산·rate limiting에 대한 사람 승인 후에만 추가") 게이트를 통과시켰다.
+
+**예산 결정(사용자 명시)**: "예산은 절대 들어가지 않는 방향으로" — Anthropic API(카드 등록
+위험) 대신 **Google Gemini 무료 티어**를 채택했다. 사용자가 이미 발급받은 키가 연결된
+Google Cloud 프로젝트에 **결제 계정이 연결되어 있지 않음**을 스크린샷으로 직접 확인했다
+("결제 계정이 없는 프로젝트" 화면). 이 구조에서는 무료 한도를 넘으면 요청이 거부될 뿐 과금
+자체가 불가능하다.
+
+**구현**: `api/explain.js`(Vercel 서버리스 함수)가 `build_agent_input`이 만드는 aggregate
+계약(원본 CSV 행 절대 미포함)만 받아 JS로 재검증(`api/_validate.js`)한 뒤 Gemini에 위험
+설명만 요청한다. `public/app.js`에 "Explain risk (AI)" 버튼을 추가해 연결했다. 자체 검증:
+`node api/_validate.test.js` 통과.
+
+**배포 중 발견·수정한 문제 2건** (라이브 스모크 테스트로 실측):
+1. 처음 선택한 `gemini-2.0-flash`가 서비스 종료됨(구글 404 응답이 `gemini-3.6-flash`로
+   안내) — 모델명 교체로 해결.
+2. 모델 교체 후에도 응답이 `"**Constraints:**"` 한 줄뿐이었음 — `gemini-3.6-flash`가
+   220 토큰 한도 안에서 내부 reasoning(thinking)만 쓰고 실제 답변까지 못 감. `generationConfig`에
+   `thinkingConfig.thinkingBudget: 0`을 추가하고 한도를 600으로 올려 해결.
+
+로컬 main이 오래된 대용량 Unity 빌드 파일(`outputs/nextorial_20260905/...` 100MB 초과,
+`.gitignore`에 추가함) 때문에 직접 push가 막혀 있어, 이번 세션의 모든 변경은 `origin/main`
+기준 임시 브랜치 → PR → merge 방식으로 우회 배포했다(PR #1~#4, 전부 merge 완료). 로컬
+`main`의 대용량 파일 히스토리 정리(git-lfs 전환 또는 filter-repo)는 **별도 결정 필요 사항으로
+남겨둠** — 이번 세션 범위 밖.
+
+**최종 검증**: 사용자가 실제 CSV 파일을 브라우저에 업로드해 "Profile CSV locally" →
+"Explain risk (AI)"까지 직접 클릭해 확인. Gemini가 생성한 설명 문장이 집계 수치("1
+cancelled order", `REVIEW` 상태)만 언급하고 원본 주문 ID·금액을 노출하지 않음을 스크린샷으로
+확인했다. `AI_USE_RECORD.md`·`DEPLOYMENT.md`의 공개 문구도 실제 배포 상태에 맞게 갱신했다.
+
+**남은 것**: SustainableFinance는 부트캠프(10/16) 전까지 조직 측 액션 대기 상태라 이번
+세션에서는 추가 작업 없음(`competitions/sustainable-finance-live-2026/APPLICATION_STATUS.md`
+참조). 노션 "프로젝트 A" 체크리스트 완료 표시는 사용자가 직접 하기로 함.
+
 ## 1년 통합 콘텐츠 로드맵 GitHub 대상 저장소 확정 대기 (2026-09-14)
 
 사용자가 "GitHub에 올릴 주소는 내가 정해줄게, AleFrontier가 아니라 다른 저장소에
