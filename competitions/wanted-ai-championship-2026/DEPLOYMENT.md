@@ -21,24 +21,36 @@ The project uses Framework Preset `Other`, no build command, and `public` as
 the output directory. This app does not require an AI-provider account, API
 key, database, or paid infrastructure.
 
-## Intended Vercel release shape
+## AI adapter (added 2026-09-15)
 
-Configure this folder's `public/` directory as the static output. A future
-same-origin serverless endpoint must accept only the object produced by
-`build_agent_input` in `order_data_experiments.py`, validate it with
-`contracts.validate_agent_input`, and validate every provider response before
-the browser receives it. It must reject raw CSV uploads and fields outside the
-aggregate contract.
+`api/explain.js` is a same-origin Vercel serverless function. It accepts only
+the object produced by `build_agent_input` (mirrored and re-validated in
+`api/_validate.js`), rejects any extra field or raw CSV row, and calls the
+**Google Gemini free tier** (`gemini-2.0-flash`) for a short risk explanation
+only. It never sends source order rows. Run its self-check with
+`node api/_validate.test.js`.
+
+**Budget decision (2026-09-15, explicit):** this project must never incur
+spend. The Gemini API key must come from a Google AI Studio / Cloud project
+that has **no Cloud Billing account attached** — free-tier requests are
+rejected once the daily quota is hit, not billed. Do not attach billing to
+this project for any reason.
 
 ## Human approval gates before any public release
 
 1. Approve the Vercel account/project, public URL, and region.
-2. Select an AI provider and model, then approve its budget and spend limits.
-3. Store the provider key only as a platform-managed environment variable.
+2. ~~Select an AI provider and model, then approve its budget and spend
+   limits.~~ Done: Gemini free tier, `gemini-2.0-flash`, no-billing-account
+   constraint (2026-09-15).
+3. Issue the Gemini API key (Google AI Studio, no card required) and store it
+   only as the Vercel project's `GEMINI_API_KEY` environment variable.
 4. Configure and evidence request-size limits, output-token limits, rate
-   limiting, and WAF controls.
+   limiting, and WAF controls. (`api/explain.js` already caps output tokens
+   and rejects any payload outside the aggregate contract; Vercel/WAF-level
+   controls are still open.)
 5. Run a clean-browser smoke test and record the public URL, endpoint health,
    release commit, and deliverable SHA-256 checksums.
 
-Until all five items are approved and evidenced, this is a local, un-deployed
-implementation. No planned configuration is evidence of a public service.
+Until items 1, 3, 4 (platform-level), and 5 are approved and evidenced, this
+is a local, un-deployed implementation. No planned configuration is evidence
+of a public service.
