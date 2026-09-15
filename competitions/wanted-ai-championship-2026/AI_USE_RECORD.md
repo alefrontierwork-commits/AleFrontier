@@ -23,7 +23,7 @@ same-origin request to `api/explain.js`, a Vercel serverless function. That
 function accepts only the validated aggregate `agent_input` contract (schema
 version, purpose, column names, and the diagnostic counts/flags/decision) —
 raw rows and identifying values are rejected before any provider call. It
-forwards that payload to the Google Gemini free tier (`gemini-2.0-flash`) and
+forwards that payload to the Google Gemini free tier (`gemini-3.6-flash`) and
 returns a length-capped explanation string after re-validating the response.
 
 Provider selection (2026-09-15, explicit human approval): Google Gemini free

@@ -5,7 +5,7 @@
 
 const { validateAgentInput, validateExplanationText, MAX_EXPLANATION_LENGTH } = require("./_validate");
 
-const MODEL = "gemini-2.0-flash";
+const MODEL = "gemini-3.6-flash";
 const MAX_OUTPUT_TOKENS = 220;
 
 function buildPrompt(agentInput) {
