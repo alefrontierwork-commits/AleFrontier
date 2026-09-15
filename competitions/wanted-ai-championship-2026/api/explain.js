@@ -52,16 +52,17 @@ module.exports = async function handler(request, response) {
         }),
       },
     );
+    const rawBody = await upstream.text();
     if (!upstream.ok) {
-      response.status(502).json({ error: "AI provider request failed" });
+      response.status(502).json({ error: "AI provider request failed", upstream_status: upstream.status, upstream_body: rawBody.slice(0, 500) });
       return;
     }
-    const payload = await upstream.json();
+    const payload = JSON.parse(rawBody);
     const text = payload?.candidates?.[0]?.content?.parts?.[0]?.text;
     const explanation = validateExplanationText(text);
     response.status(200).json({ schema_version: 1, explanation });
   } catch (error) {
-    response.status(502).json({ error: "AI provider response was invalid" });
+    response.status(502).json({ error: "AI provider response was invalid", detail: error.message });
   }
 };
 
