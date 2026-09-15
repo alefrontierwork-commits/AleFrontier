@@ -6,7 +6,7 @@
 const { validateAgentInput, validateExplanationText, MAX_EXPLANATION_LENGTH } = require("./_validate");
 
 const MODEL = "gemini-3.6-flash";
-const MAX_OUTPUT_TOKENS = 220;
+const MAX_OUTPUT_TOKENS = 600;
 
 function buildPrompt(agentInput) {
   const { diagnostic, purpose, columns, instruction } = agentInput;
@@ -48,21 +48,20 @@ module.exports = async function handler(request, response) {
         headers: { "content-type": "application/json" },
         body: JSON.stringify({
           contents: [{ parts: [{ text: buildPrompt(agentInput) }] }],
-          generationConfig: { maxOutputTokens: MAX_OUTPUT_TOKENS, temperature: 0.2 },
+          generationConfig: { maxOutputTokens: MAX_OUTPUT_TOKENS, temperature: 0.2, thinkingConfig: { thinkingBudget: 0 } },
         }),
       },
     );
-    const rawBody = await upstream.text();
     if (!upstream.ok) {
-      response.status(502).json({ error: "AI provider request failed", upstream_status: upstream.status, upstream_body: rawBody.slice(0, 500) });
+      response.status(502).json({ error: "AI provider request failed" });
       return;
     }
-    const payload = JSON.parse(rawBody);
+    const payload = await upstream.json();
     const text = payload?.candidates?.[0]?.content?.parts?.[0]?.text;
     const explanation = validateExplanationText(text);
     response.status(200).json({ schema_version: 1, explanation });
   } catch (error) {
-    response.status(502).json({ error: "AI provider response was invalid", detail: error.message });
+    response.status(502).json({ error: "AI provider response was invalid" });
   }
 };
 
