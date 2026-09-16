@@ -42,7 +42,7 @@ foreach ($document in @('docs/architecture.md', 'docs/security.md', 'docs/decisi
 }
 
 Require-Text 'AI_WORKFORCE_ARCHITECTURE.md' 'archived reference only'
-Require-Text 'docs/architecture.md' 'PC is the only processing host'
+Require-Text 'docs/architecture.md' 'laptop can run approved local Ollama models'
 Require-Text 'docs/security.md' 'External messages, customer-data changes, payments, deployments'
 foreach ($section in @('## Goal', '## Acceptance criteria', '## Risk and authority', '## Completion record')) {
     Require-Text 'specs/tasks/TASK-TEMPLATE.md' $section

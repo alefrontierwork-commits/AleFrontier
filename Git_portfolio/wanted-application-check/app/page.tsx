@@ -2,26 +2,177 @@
 
 import { useState } from 'react';
 
-const steps = ['시작', '입력', '결과'];
+const steps = ['입력', '결과'];
+
+function getKeyword(text: string) {
+  const normalized = text.trim().replace(/\s+/g, ' ');
+  return normalized.split(/[,.·:;\n]/)[0] || '입력한 지원 맥락';
+}
 
 export default function Home() {
   const [step, setStep] = useState(0);
-  const [role, setRole] = useState('데이터 엔지니어');
-  const [job, setJob] = useState('SQL과 데이터 파이프라인 경험, 이해관계자와의 협업 역량');
-  const [experience, setExperience] = useState('이벤트 계약과 데이터 품질 검증을 중심으로 한 로컬 데이터 플랫폼 프로젝트를 구현했습니다.');
-  const next = () => setStep((value) => Math.min(value + 1, 2));
-  const back = () => setStep((value) => Math.max(value - 1, 0));
+  const [context, setContext] = useState(
+    '데이터 엔지니어 직무에 지원하며 SQL, 데이터 품질 검증, 협업 경험을 강조하고 싶습니다.',
+  );
+  const [submittedContext, setSubmittedContext] = useState(context);
+
+  function showResult() {
+    const value = context.trim();
+    if (!value) return;
+    setSubmittedContext(value);
+    setStep(1);
+  }
 
   return (
     <main className="min-h-screen bg-[#f6f8fc] text-slate-950">
-      <div className="mx-auto flex min-h-screen max-w-6xl flex-col px-5 py-7 sm:px-10">
-        <header className="flex items-center justify-between"><div className="flex items-center gap-3"><span className="grid h-10 w-10 place-items-center rounded-2xl bg-[#3563e9] text-lg font-black text-white">W</span><div><p className="text-sm font-bold">지원서 진단</p><p className="text-xs text-slate-500">3분 안에 정리하는 지원 준비</p></div></div><span className="rounded-full bg-white px-3 py-1.5 text-xs font-medium text-slate-500 shadow-sm">프로토타입</span></header>
-        <section className="mx-auto flex w-full max-w-4xl flex-1 flex-col justify-center py-12">
-          <nav aria-label="진행 단계" className="mb-10 flex items-center justify-center gap-2">{steps.map((label, index) => <div key={label} className="flex items-center gap-2"><button onClick={() => setStep(index)} className={`grid h-8 w-8 place-items-center rounded-full text-xs font-bold ${index <= step ? 'bg-[#3563e9] text-white' : 'bg-slate-200 text-slate-500'}`}>{index + 1}</button><span className={`text-sm font-medium ${index === step ? 'text-slate-950' : 'text-slate-400'}`}>{label}</span>{index < 2 && <span className="mx-2 h-px w-8 bg-slate-200 sm:w-16" />}</div>)}</nav>
-          {step === 0 && <div className="grid gap-8 rounded-[2rem] bg-white p-8 shadow-[0_24px_60px_rgba(36,60,120,0.1)] sm:grid-cols-[1.15fr_0.85fr] sm:p-14"><div><p className="mb-4 text-sm font-bold text-[#3563e9]">START</p><h1 className="text-4xl font-black leading-tight sm:text-5xl">공고와 경험을<br />한 장으로 정리하세요.</h1><p className="mt-6 max-w-md text-base leading-7 text-slate-600">공고의 핵심 요구사항과 내 경험을 입력하면, 지원서에서 먼저 보완할 메시지를 간단히 정리해 드립니다.</p><button onClick={next} className="mt-9 rounded-2xl bg-[#3563e9] px-6 py-4 text-sm font-bold text-white shadow-lg shadow-blue-200">지원서 진단 시작하기 →</button></div><div className="rounded-3xl bg-[#e9efff] p-6"><p className="text-sm font-bold text-[#3563e9]">이 흐름에서 하는 일</p><div className="mt-6 space-y-4">{['지원 직무와 공고 핵심어 정리', '내 경험의 근거를 짧게 입력', '지원서에서 강조할 포인트 확인'].map((item, index) => <div key={item} className="flex gap-3 rounded-2xl bg-white/80 p-4 text-sm font-medium text-slate-700"><span className="grid h-6 w-6 shrink-0 place-items-center rounded-full bg-[#3563e9] text-xs text-white">{index + 1}</span>{item}</div>)}</div></div></div>}
-          {step === 1 && <div className="rounded-[2rem] bg-white p-8 shadow-[0_24px_60px_rgba(36,60,120,0.1)] sm:p-12"><p className="text-sm font-bold text-[#3563e9]">INPUT</p><h1 className="mt-3 text-3xl font-black">지원 정보를 입력해 주세요.</h1><p className="mt-3 text-sm text-slate-500">긴 문장보다, 실제로 설명할 수 있는 사실을 적는 것이 좋습니다.</p><div className="mt-9 grid gap-6"><label className="grid gap-2 text-sm font-bold">지원 직무<input value={role} onChange={(e) => setRole(e.target.value)} className="rounded-xl border border-slate-200 px-4 py-3 font-normal outline-none focus:border-[#3563e9]" /></label><label className="grid gap-2 text-sm font-bold">공고의 핵심 요구사항<textarea value={job} onChange={(e) => setJob(e.target.value)} className="min-h-28 rounded-xl border border-slate-200 px-4 py-3 font-normal outline-none focus:border-[#3563e9]" /></label><label className="grid gap-2 text-sm font-bold">관련 경험 또는 프로젝트<textarea value={experience} onChange={(e) => setExperience(e.target.value)} className="min-h-32 rounded-xl border border-slate-200 px-4 py-3 font-normal outline-none focus:border-[#3563e9]" /></label></div><div className="mt-8 flex justify-between"><button onClick={back} className="px-4 py-3 text-sm font-bold text-slate-500">← 이전</button><button onClick={next} className="rounded-xl bg-[#3563e9] px-6 py-3 text-sm font-bold text-white">진단 결과 보기</button></div></div>}
-          {step === 2 && <div className="rounded-[2rem] bg-white p-8 shadow-[0_24px_60px_rgba(36,60,120,0.1)] sm:p-12"><p className="text-sm font-bold text-[#3563e9]">RESULT</p><h1 className="mt-3 text-3xl font-black">{role} 지원서의 시작점</h1><div className="mt-8 grid gap-4 sm:grid-cols-3"><article className="rounded-2xl border border-blue-100 bg-blue-50 p-5"><p className="text-xs font-bold text-[#3563e9]">01. 공고 연결</p><p className="mt-3 text-sm leading-6 text-slate-700">공고의 “{job.split(/[,.]/)[0] || '핵심 요구사항'}”과 경험을 같은 문단에서 연결하세요.</p></article><article className="rounded-2xl border border-emerald-100 bg-emerald-50 p-5"><p className="text-xs font-bold text-emerald-700">02. 경험 근거</p><p className="mt-3 text-sm leading-6 text-slate-700">프로젝트에서 맡은 역할, 구현한 규칙, 검증 결과를 구체적으로 적으세요.</p></article><article className="rounded-2xl border border-amber-100 bg-amber-50 p-5"><p className="text-xs font-bold text-amber-700">03. 보완 질문</p><p className="mt-3 text-sm leading-6 text-slate-700">“내가 직접 한 일은 무엇인가?”에 한 문장으로 답할 수 있는지 점검하세요.</p></article></div><div className="mt-7 rounded-2xl bg-slate-950 p-6 text-white"><p className="text-xs font-bold text-blue-300">입력한 경험 요약</p><p className="mt-3 text-sm leading-6 text-slate-200">{experience}</p></div><div className="mt-8 flex justify-between"><button onClick={() => setStep(1)} className="px-4 py-3 text-sm font-bold text-slate-500">← 입력 수정</button><button onClick={() => setStep(0)} className="rounded-xl bg-[#3563e9] px-6 py-3 text-sm font-bold text-white">처음으로</button></div></div>}
-        </section><footer className="text-center text-xs text-slate-400">개인 지원 준비용 프로토타입 · 입력 내용은 브라우저 밖으로 전송되지 않습니다.</footer>
+      <div className="mx-auto flex min-h-screen max-w-5xl flex-col px-5 py-7 sm:px-10">
+        <header className="flex items-center justify-between">
+          <div className="flex items-center gap-3">
+            <span
+              aria-hidden="true"
+              className="grid h-10 w-10 place-items-center rounded-2xl bg-[#3563e9] text-lg font-black text-white"
+            >
+              W
+            </span>
+            <div>
+              <p className="text-sm font-bold">지원서 진단</p>
+              <p className="text-xs text-slate-500">
+                한 문장으로 정리하는 지원 준비
+              </p>
+            </div>
+          </div>
+          <span className="rounded-full bg-white px-3 py-1.5 text-xs font-medium text-slate-500 shadow-sm">
+            프로토타입
+          </span>
+        </header>
+        <section className="mx-auto flex w-full max-w-3xl flex-1 flex-col justify-center py-12">
+          <nav
+            aria-label="진행 단계"
+            className="mb-10 flex items-center justify-center gap-2"
+          >
+            {steps.map((label, index) => (
+              <div key={label} className="flex items-center gap-2">
+                <button
+                  type="button"
+                  onClick={() => index === 0 && setStep(0)}
+                  aria-current={index === step ? 'step' : undefined}
+                  className={`grid h-8 w-8 place-items-center rounded-full text-xs font-bold ${index <= step ? 'bg-[#3563e9] text-white' : 'bg-slate-200 text-slate-500'}`}
+                >
+                  {index + 1}
+                </button>
+                <span
+                  className={`text-sm font-medium ${index === step ? 'text-slate-950' : 'text-slate-400'}`}
+                >
+                  {label}
+                </span>
+                {index < steps.length - 1 && (
+                  <span className="mx-2 h-px w-12 bg-slate-200 sm:w-20" />
+                )}
+              </div>
+            ))}
+          </nav>
+          {step === 0 ? (
+            <form
+              onSubmit={(event) => {
+                event.preventDefault();
+                showResult();
+              }}
+              className="rounded-[2rem] bg-white p-8 shadow-[0_24px_60px_rgba(36,60,120,0.1)] sm:p-12"
+            >
+              <p className="text-sm font-bold text-[#3563e9]">ONE INPUT</p>
+              <h1 className="mt-3 text-3xl font-black leading-tight sm:text-4xl">
+                지원 맥락을 한 문장으로
+                <br />
+                입력해 주세요.
+              </h1>
+              <p className="mt-4 max-w-xl text-base leading-7 text-slate-600">
+                지원 직무, 공고에서 보이는 요구사항, 본인의 경험 중 연결하고
+                싶은 내용을 자유롭게 적으세요.
+              </p>
+              <label
+                className="mt-8 grid gap-2 text-sm font-bold"
+                htmlFor="application-context"
+              >
+                지원 맥락
+                <textarea
+                  id="application-context"
+                  value={context}
+                  onChange={(event) => setContext(event.target.value)}
+                  required
+                  placeholder="예: 데이터 분석 직무에 지원하며 SQL과 고객 데이터 분석 프로젝트 경험을 강조하고 싶습니다."
+                  className="min-h-40 rounded-2xl border border-slate-200 px-4 py-4 text-base font-normal leading-7 outline-none transition focus:border-[#3563e9] focus:ring-4 focus:ring-blue-100"
+                />
+              </label>
+              <button
+                type="submit"
+                className="mt-7 rounded-2xl bg-[#3563e9] px-6 py-4 text-sm font-bold text-white shadow-lg shadow-blue-200 transition hover:bg-[#274fc5] focus-visible:outline-4 focus-visible:outline-offset-2 focus-visible:outline-blue-300"
+              >
+                진단 결과 보기 →
+              </button>
+            </form>
+          ) : (
+            <section
+              aria-live="polite"
+              className="rounded-[2rem] bg-white p-8 shadow-[0_24px_60px_rgba(36,60,120,0.1)] sm:p-12"
+            >
+              <p className="text-sm font-bold text-[#3563e9]">RESULT</p>
+              <h1 className="mt-3 text-3xl font-black leading-tight">
+                지원서의 시작점
+              </h1>
+              <p className="mt-3 text-base leading-7 text-slate-600">
+                입력한 내용에서 바로 쓸 수 있는 정리 순서입니다.
+              </p>
+              <div className="mt-8 grid gap-4 sm:grid-cols-3">
+                <article className="rounded-2xl border border-blue-100 bg-blue-50 p-5">
+                  <p className="text-xs font-bold text-[#3563e9]">
+                    01. 공고 연결
+                  </p>
+                  <p className="mt-3 text-sm leading-6 text-slate-700">
+                    “{getKeyword(submittedContext)}”을 지원 동기와 경험이 만나는
+                    첫 문장에 두세요.
+                  </p>
+                </article>
+                <article className="rounded-2xl border border-emerald-100 bg-emerald-50 p-5">
+                  <p className="text-xs font-bold text-emerald-700">
+                    02. 경험 근거
+                  </p>
+                  <p className="mt-3 text-sm leading-6 text-slate-700">
+                    직접 맡은 역할, 사용한 방법, 확인한 결과를 한 사례로 이어서
+                    적으세요.
+                  </p>
+                </article>
+                <article className="rounded-2xl border border-amber-100 bg-amber-50 p-5">
+                  <p className="text-xs font-bold text-amber-700">
+                    03. 보완 질문
+                  </p>
+                  <p className="mt-3 text-sm leading-6 text-slate-700">
+                    “그래서 이 직무에서 무엇을 할 수 있는가?”에 한 문장으로 답해
+                    보세요.
+                  </p>
+                </article>
+              </div>
+              <div className="mt-7 rounded-2xl bg-slate-950 p-6 text-white">
+                <p className="text-xs font-bold text-blue-300">
+                  입력한 지원 맥락
+                </p>
+                <p className="mt-3 text-base leading-7 text-slate-200">
+                  {submittedContext}
+                </p>
+              </div>
+              <button
+                type="button"
+                onClick={() => setStep(0)}
+                className="mt-8 rounded-xl px-4 py-3 text-sm font-bold text-slate-600 transition hover:bg-slate-100"
+              >
+                ← 입력 수정
+              </button>
+            </section>
+          )}
+        </section>
+        <footer className="text-center text-xs text-slate-400">
+          개인 지원 준비용 프로토타입 · 입력 내용은 브라우저 밖으로 전송되지
+          않습니다.
+        </footer>
       </div>
     </main>
   );

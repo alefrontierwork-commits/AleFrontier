@@ -1,0 +1,7 @@
+﻿{
+    "model":  "gemma4:12b",
+    "download_ok":  true,
+    "firewall_restored":  true,
+    "error":  null,
+    "finished_at":  "2026-09-16T16:22:58.1813357+09:00"
+}

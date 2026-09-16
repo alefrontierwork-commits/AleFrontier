@@ -30,6 +30,48 @@ class CsvIntakeTests(unittest.TestCase):
             },
         )
 
+    def test_reordered_required_columns_are_accepted(self):
+        self.assertEqual(
+            validate_csv(SAMPLES / "d03_reordered_columns.csv"),
+            {"status": "ACCEPTED", "accepted_rows": 1, "issues": []},
+        )
+
+    def test_missing_required_column_stops_for_review(self):
+        self.assertEqual(
+            validate_csv(SAMPLES / "d03_missing_column.csv"),
+            {"status": "REVIEW", "accepted_rows": 0, "issues": ["missing_columns:event_date"]},
+        )
+
+    def test_duplicate_column_stops_for_review_before_row_parsing(self):
+        self.assertEqual(
+            validate_csv(SAMPLES / "d03_duplicate_column.csv"),
+            {"status": "REVIEW", "accepted_rows": 0, "issues": ["duplicate_columns:record_id"]},
+        )
+
+    def test_unexpected_column_stops_for_review_before_row_parsing(self):
+        self.assertEqual(
+            validate_csv(SAMPLES / "d03_unexpected_column.csv"),
+            {"status": "REVIEW", "accepted_rows": 0, "issues": ["unexpected_columns:source_system"]},
+        )
+
+    def test_invalid_record_id_stops_for_review(self):
+        self.assertEqual(
+            validate_csv(SAMPLES / "d04_invalid_record_id.csv"),
+            {"status": "REVIEW", "accepted_rows": 0, "issues": ["line_2:invalid_record_id"]},
+        )
+
+    def test_duplicate_record_id_stops_for_review_on_second_occurrence(self):
+        self.assertEqual(
+            validate_csv(SAMPLES / "d04_duplicate_record_id.csv"),
+            {"status": "REVIEW", "accepted_rows": 0, "issues": ["line_3:duplicate_record_id"]},
+        )
+
+    def test_record_id_length_boundary_accepts_64_and_rejects_65_characters(self):
+        self.assertEqual(
+            validate_csv(SAMPLES / "d04_record_id_length_boundary.csv"),
+            {"status": "REVIEW", "accepted_rows": 0, "issues": ["line_3:invalid_record_id"]},
+        )
+
 
 if __name__ == "__main__":
     unittest.main()

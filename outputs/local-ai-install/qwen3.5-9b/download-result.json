@@ -1,0 +1,7 @@
+﻿{
+    "model":  "qwen3.5:9b",
+    "download_ok":  true,
+    "firewall_restored":  true,
+    "error":  null,
+    "finished_at":  "2026-09-16T16:33:29.4430730+09:00"
+}

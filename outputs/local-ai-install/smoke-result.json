@@ -1,0 +1,29 @@
+{
+  "model": "alefrontier-local",
+  "results": [
+    {
+      "case": "extract_explicit_values",
+      "passed": true,
+      "response": "{\"file_count\": 3, \"budget_krw\": 120000, \"deadline\": null}",
+      "tokens_per_second": 11.33,
+      "done_reason": "stop",
+      "seconds": 39.16
+    },
+    {
+      "case": "do_not_invent_missing_values",
+      "passed": true,
+      "response": "{\"budget_krw\": null, \"deadline\": null}",
+      "tokens_per_second": 13.31,
+      "done_reason": "stop",
+      "seconds": 4.27
+    },
+    {
+      "case": "korean_data_quality_explanation",
+      "passed": true,
+      "response": "전체 1000행 중 CustomerID가 250행에서 누락된 것으로 확인되었습니다. 해당 데이터의 누락 원인에 대한 추가 정보가 필요합니다.",
+      "tokens_per_second": 12.91,
+      "done_reason": "stop",
+      "seconds": 6.62
+    }
+  ]
+}

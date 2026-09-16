@@ -1,0 +1,224 @@
+/* Paste this entire file immediately before ]]></b:skin>. */
+:root {
+  --af-mint: #14b8a6;
+  --af-mint-dark: #0f8f82;
+  --af-mint-pale: #ecfdf5;
+  --af-ink: #12263a;
+  --af-muted: #64748b;
+  --af-line: #dce8e6;
+}
+
+body,
+.page_body {
+  background: #f8fbfb !important;
+  color: var(--af-ink) !important;
+  font-family: Arial, "Noto Sans KR", sans-serif;
+}
+
+.centered-top-container,
+.centered-top-placeholder {
+  background: rgba(255, 255, 255, 0.97) !important;
+  border-bottom: 1px solid var(--af-line) !important;
+}
+
+.centered-top-container.sticky {
+  box-shadow: 0 8px 24px rgba(18, 38, 58, 0.08) !important;
+}
+
+.centered-top-container .blog-name,
+.centered-top-container .blog-name a,
+.centered-top-container .Header h1,
+.centered-top-container .Header h1 a {
+  color: var(--af-ink) !important;
+  font-size: clamp(1.35rem, 2vw, 1.8rem) !important;
+  font-weight: 800 !important;
+  letter-spacing: -0.04em;
+}
+
+.centered-top-container .blog-name a::after {
+  color: var(--af-mint);
+  content: " \\2022";
+}
+
+.centered-top-container .PageList a,
+.centered-top-container .LinkList a {
+  color: var(--af-ink) !important;
+  font-weight: 700;
+}
+
+.centered-top-container .PageList a:hover,
+.centered-top-container .LinkList a:hover {
+  color: var(--af-mint-dark) !important;
+}
+
+/* Featured post */
+#page_body .FeaturedPost {
+  background: linear-gradient(135deg, var(--af-mint-pale), #ffffff) !important;
+  border: 1px solid #c7f1e6 !important;
+  border-radius: 16px !important;
+  box-shadow: 0 14px 36px rgba(18, 38, 58, 0.06) !important;
+  box-sizing: border-box;
+  margin: 2rem auto !important;
+  max-width: 1180px !important;
+  overflow: hidden;
+  padding: clamp(1.25rem, 4vw, 2.5rem) !important;
+}
+
+#page_body .FeaturedPost .post-title,
+#page_body .FeaturedPost .post-title a {
+  color: var(--af-ink) !important;
+  float: none !important;
+  font-size: clamp(1.55rem, 3.2vw, 2.4rem) !important;
+  font-weight: 800 !important;
+  letter-spacing: -0.045em;
+  line-height: 1.3 !important;
+  max-width: none !important;
+}
+
+#page_body .FeaturedPost .snippet-thumbnail {
+  clear: both !important;
+  float: none !important;
+  margin: 1.25rem 0 0 !important;
+  width: 100% !important;
+}
+
+#page_body .FeaturedPost .snippet-thumbnail img {
+  border-radius: 10px !important;
+  display: block !important;
+  height: auto !important;
+  max-height: none !important;
+  width: 100% !important;
+}
+
+/* Home post cards */
+#page_body .widget.Blog .blog-posts {
+  display: grid !important;
+  gap: 1.25rem !important;
+  grid-template-columns: repeat(3, minmax(0, 1fr)) !important;
+  margin: 0 auto 2.5rem !important;
+  max-width: 1180px !important;
+  padding: 0 1rem !important;
+}
+
+#page_body .widget.Blog .blog-posts .post-outer-container {
+  background: #ffffff !important;
+  border: 1px solid var(--af-line) !important;
+  border-radius: 12px !important;
+  box-shadow: 0 6px 18px rgba(18, 38, 58, 0.04) !important;
+  box-sizing: border-box !important;
+  display: block !important;
+  margin: 0 !important;
+  min-width: 0 !important;
+  overflow: hidden !important;
+  padding: 0 !important;
+  width: auto !important;
+}
+
+#page_body .widget.Blog .blog-posts .post-outer {
+  box-sizing: border-box !important;
+  min-height: 100% !important;
+  padding: 1.25rem !important;
+}
+
+#page_body .widget.Blog .blog-posts .post-title,
+#page_body .widget.Blog .blog-posts .post-title a {
+  color: var(--af-ink) !important;
+  float: none !important;
+  font-size: 1.05rem !important;
+  font-weight: 800 !important;
+  letter-spacing: -0.025em;
+  line-height: 1.45 !important;
+  max-width: calc(100% - 2.5rem) !important;
+}
+
+#page_body .widget.Blog .blog-posts .byline,
+#page_body .widget.Blog .blog-posts .post-footer {
+  color: var(--af-muted) !important;
+  font-size: 0.8rem !important;
+}
+
+/* Essential floats the thumbnail and snippet. Disable both on home cards. */
+#page_body .widget.Blog .blog-posts .post-body .snippet-thumbnail {
+  clear: both !important;
+  display: block !important;
+  float: none !important;
+  margin: 1rem 0 !important;
+  width: 100% !important;
+}
+
+#page_body .widget.Blog .blog-posts .post-body .snippet-thumbnail img {
+  border-radius: 8px !important;
+  display: block !important;
+  height: auto !important;
+  max-height: none !important;
+  max-width: 100% !important;
+  object-fit: cover !important;
+  width: 100% !important;
+}
+
+#page_body .widget.Blog .blog-posts .post-body .post-snippet {
+  display: none !important;
+}
+
+#page_body .widget.Blog .blog-posts .jump-link.flat-button,
+#page_body .widget.Blog .blog-posts .jump-link.flat-button a {
+  background: var(--af-mint) !important;
+  border: 0 !important;
+  border-radius: 8px !important;
+  color: #ffffff !important;
+  font-weight: 800 !important;
+}
+
+#page_body .widget.Blog .blog-posts .jump-link.flat-button {
+  display: inline-block !important;
+  margin-top: 0.5rem !important;
+  padding: 0.65rem 0.85rem !important;
+}
+
+#page_body .widget.Blog .blog-posts .jump-link.flat-button:hover,
+#page_body .widget.Blog .blog-posts .jump-link.flat-button:hover a {
+  background: var(--af-mint-dark) !important;
+}
+
+/* Article pages */
+body.item-view .post-outer-container {
+  background: #ffffff !important;
+  border: 1px solid var(--af-line) !important;
+  border-radius: 12px !important;
+  box-shadow: 0 6px 18px rgba(18, 38, 58, 0.04) !important;
+  margin: 2rem auto !important;
+  max-width: 860px !important;
+  padding: clamp(1.25rem, 4vw, 3rem) !important;
+}
+
+body.item-view .post-title,
+body.item-view .post-title a {
+  color: var(--af-ink) !important;
+  float: none !important;
+  font-size: clamp(1.6rem, 4vw, 2.6rem) !important;
+  line-height: 1.3 !important;
+}
+
+body.item-view .post-body a {
+  color: var(--af-mint-dark) !important;
+  font-weight: 700;
+}
+
+@media screen and (max-width: 960px) {
+  #page_body .widget.Blog .blog-posts {
+    grid-template-columns: repeat(2, minmax(0, 1fr)) !important;
+  }
+}
+
+@media screen and (max-width: 600px) {
+  #page_body .widget.Blog .blog-posts {
+    grid-template-columns: 1fr !important;
+  }
+
+  #page_body .FeaturedPost,
+  body.item-view .post-outer-container {
+    border-left: 0 !important;
+    border-radius: 0 !important;
+    border-right: 0 !important;
+  }
+}

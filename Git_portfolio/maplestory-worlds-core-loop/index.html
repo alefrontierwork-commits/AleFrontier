@@ -1,0 +1,53 @@
+<!doctype html>
+<html lang="ko">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Guardian Tower — One Button Defense Prototype</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main class="app-shell">
+    <header>
+      <p class="eyebrow">ONE-BUTTON AUTO DEFENSE</p>
+      <h1>Guardian Tower</h1>
+      <p id="status" aria-live="polite">핵심 스킬 계열을 고르고 방어를 시작하세요.</p>
+    </header>
+
+    <section class="setup" aria-label="방어 시작 설정">
+      <div class="family-picker" role="group" aria-label="핵심 스킬 계열">
+        <button class="family selected" data-family="blade">검술<br><small>광역 참격</small></button>
+        <button class="family" data-family="guard">수호<br><small>보호막</small></button>
+        <button class="family" data-family="engineer">기공<br><small>포탑 과충전</small></button>
+      </div>
+      <button id="start-button" class="secondary">방어 시작</button>
+    </section>
+
+    <section class="battlefield" aria-label="자동 방어 전장">
+      <canvas id="game" width="900" height="480" aria-label="세 진입로를 방어하는 수호탑 전장"></canvas>
+      <div class="hud" aria-live="polite">
+        <span id="wave-label">웨이브 1</span>
+        <span id="timer-label">60</span>
+        <span id="tower-label">탑 100%</span>
+        <span id="shard-label">정령 조각 0</span>
+      </div>
+    </section>
+
+    <section class="controls" aria-label="전투 조작">
+      <button id="intervene-button" disabled>개입: 광역 참격</button>
+      <p id="cooldown-label">자동 방어를 관전하세요. 위기 때 한 번만 누르세요.</p>
+    </section>
+
+    <section id="reward-panel" class="reward-panel hidden" aria-live="polite">
+      <h2>5웨이브 보상 선택</h2>
+      <p>세 보상 중 하나만 선택할 수 있습니다.</p>
+      <div id="reward-options"></div>
+    </section>
+
+    <section class="legend" aria-label="원형 설명">
+      <p>모험가와 포탑은 자동으로 가장 위험한 길을 방어합니다. 전투 중 조작은 <strong>개입 버튼 하나</strong>뿐입니다.</p>
+    </section>
+  </main>
+  <script src="game.js"></script>
+</body>
+</html>

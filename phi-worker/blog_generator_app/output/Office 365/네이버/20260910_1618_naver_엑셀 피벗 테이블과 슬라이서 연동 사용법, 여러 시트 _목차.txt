@@ -1,0 +1,22 @@
+# 엑셀 피벗 테이블 + 슬라이서 연동 목차 / Excel PivotTable + Slicer Outline
+
+**서론 / Introduction**
+- (KR) 매달 여러 시트(지점별/월별)로 흩어진 데이터를 하나씩 필터링하느라 시간 낭비했던 경험을 공유하며, 슬라이서 하나로 여러 피벗 테이블·시트를 동시에 제어하는 실무 해법을 예고한다.
+- (EN) Open with the pain point of manually filtering data scattered across multiple sheets (by branch/month) one by one, and preview how a single slicer can control multiple PivotTables and sheets at once.
+
+**본론1: 개념 설명 / Main Part 1: Concept explanation**
+- (KR) 피벗 테이블·슬라이서의 기본 원리는 간단히 짚고(전체 분량의 20% 이내), "슬라이서 보고서 연결(Report Connections)"로 여러 피벗 테이블을 하나의 필터로 묶는 원리, 그리고 이게 왜 실무에서 유용한지(반복 필터링 제거, 보고서 일관성 확보)를 중심으로 설명한다.
+- (EN) Briefly cover PivotTable/Slicer basics (kept under 20% of the article), then focus on how "Slicer Report Connections" link multiple PivotTables to one filter, and why this matters in practice — eliminating repetitive filtering and keeping reports consistent.
+
+**본론2 실습: 실제 연습 1개 / Main Part 2 Exercise: exactly ONE practical exercise**
+- (KR) 실무 문제: 3개 지점 시트에 각각 피벗 테이블이 있고, 매번 지점/월을 따로 필터링하다 보고서가 서로 어긋나는 상황. 구현 방법: 슬라이서 삽입 → 보고서 연결에서 3개 피벗 모두 체크 → 시트 간 슬라이서 복사/연동. 결과 예시: 슬라이서에서 "2026년 8월" 클릭 시 3개 시트 피벗이 동시에 갱신되는 화면. 검증 기준: 각 시트 합계가 원본 데이터 SUM과 일치하는지 체크, 슬라이서 선택값과 피벗 필터 상태 일치 확인. 실패 시 수정법: 피벗 원본 데이터가 표(Table) 형식이 아니거나 데이터 범위가 다를 때 발생하는 연동 오류 해결법(데이터 원본 통일, 피벗 새로고침, 슬라이서 재연결).
+- (EN) Real-world problem: three branch sheets each have their own PivotTable, and filtering them separately causes reports to fall out of sync. Implementation: insert a slicer → check all three PivotTables in Report Connections → link/copy the slicer across sheets. Expected output: clicking "August 2026" on the slicer updates all three sheet PivotTables simultaneously. Validation criteria: confirm each sheet's totals match the source data SUM, and that the slicer selection matches each PivotTable's filter state. Fix when it fails: troubleshooting connection errors caused by inconsistent source data ranges/table formats — unify the data source, refresh the PivotTables, and reconnect the slicer.
+
+**Q&A (정확히 3개 / exactly 3 questions)**
+1. (KR) Q1. 시트가 다른 피벗 테이블끼리도 슬라이서 하나로 연동할 수 있나요? / (EN) Q1. Can one slicer connect PivotTables on different sheets?
+2. (KR) Q2. 슬라이서로 필터링해도 일부 피벗 테이블만 안 바뀌는 이유는 무엇인가요? / (EN) Q2. Why does one PivotTable fail to update while others respond to the slicer?
+3. (KR) Q3. 원본 데이터가 자주 추가되는데, 슬라이서 연동이 깨지지 않게 하려면 어떻게 해야 하나요? / (EN) Q3. Source data grows frequently — how do I keep the slicer connection from breaking?
+
+**결론 / Conclusion**
+- (KR) 슬라이서 보고서 연결은 단순 편의 기능이 아니라 여러 시트·보고서의 데이터 일관성을 보장하는 검증 도구임을 강조하고, 독자가 바로 적용할 수 있는 "연동 체크리스트"로 마무리한다.
+- (EN) Close by emphasizing that slicer report connections aren't just a convenience feature but a validation tool for ensuring data consistency across multiple sheets/reports, and end with a ready-to-use "connection checklist" readers can apply immediately.

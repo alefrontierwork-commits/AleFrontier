@@ -14,7 +14,7 @@ from safe_audit import record
 
 
 OLLAMA_URL = os.getenv("OLLAMA_URL", "http://127.0.0.1:11434/api/generate")
-QWEN_MODEL = os.getenv("QWEN_MODEL", "qwen3:8b")
+QWEN_MODEL = os.getenv("QWEN_MODEL", "alefrontier-qwen:latest")
 WORKER_TOKEN = "QWEN_GATEWAY_TOKEN"
 ROUTER_URL = os.getenv("ROUTER_WORKER_RESULT_URL", "http://127.0.0.1:8080/worker-result")
 ROUTER_TOKEN = "ROUTER_API_TOKEN"

@@ -19,6 +19,13 @@ SQL 기반 운영 KPI 모니터링과 정책 근거형 AI 상담 지원 자동�
   → 위험도 기반 상담사 검수/전문팀 라우팅 → 리포트·평가 피드백
 ```
 
+## Documentation
+
+- [Project plan (기획서)](docs/PLAN.md)
+- [Technical guide (기술서)](docs/TECHNICAL_GUIDE.md)
+- [Evidence-based code review (코드 리뷰)](docs/CODE_REVIEW.md)
+- [Step-by-step guide for non-engineers (설명서)](docs/GUIDE.md)
+
 ## 실행
 
 Python 3.10 이상과 외부 패키지 없이 실행됩니다.

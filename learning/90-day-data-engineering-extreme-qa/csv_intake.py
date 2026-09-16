@@ -4,12 +4,14 @@ from __future__ import annotations
 
 import csv
 import json
+import re
 from datetime import date
 from decimal import Decimal, InvalidOperation
 from pathlib import Path
 from typing import Any
 
 REQUIRED_COLUMNS = ("record_id", "amount", "event_date")
+RECORD_ID_PATTERN = re.compile(r"^[A-Za-z0-9][A-Za-z0-9_-]{0,63}$")
 
 
 def validate_csv(path: Path) -> dict[str, Any]:
@@ -19,6 +21,14 @@ def validate_csv(path: Path) -> dict[str, Any]:
         if reader.fieldnames is None:
             return {"status": "REVIEW", "accepted_rows": 0, "issues": ["missing_header"]}
 
+        duplicate_columns = _duplicates(reader.fieldnames)
+        if duplicate_columns:
+            return {
+                "status": "REVIEW",
+                "accepted_rows": 0,
+                "issues": [f"duplicate_columns:{','.join(duplicate_columns)}"],
+            }
+
         missing_columns = [column for column in REQUIRED_COLUMNS if column not in reader.fieldnames]
         if missing_columns:
             return {
@@ -27,10 +37,19 @@ def validate_csv(path: Path) -> dict[str, Any]:
                 "issues": [f"missing_columns:{','.join(missing_columns)}"],
             }
 
+        unexpected_columns = [column for column in reader.fieldnames if column not in REQUIRED_COLUMNS]
+        if unexpected_columns:
+            return {
+                "status": "REVIEW",
+                "accepted_rows": 0,
+                "issues": [f"unexpected_columns:{','.join(unexpected_columns)}"],
+            }
+
         issues: list[str] = []
         accepted_rows = 0
+        seen_record_ids: set[str] = set()
         for line_number, row in enumerate(reader, start=2):
-            row_issues = _validate_row(row)
+            row_issues = _validate_row(row, seen_record_ids)
             if row_issues:
                 issues.extend(f"line_{line_number}:{issue}" for issue in row_issues)
             else:
@@ -43,10 +62,28 @@ def validate_csv(path: Path) -> dict[str, Any]:
     }
 
 
-def _validate_row(row: dict[str, str | None]) -> list[str]:
+def _duplicates(columns: list[str]) -> list[str]:
+    """Return duplicate column names once, preserving first duplicate order."""
+    seen: set[str] = set()
+    duplicates: list[str] = []
+    for column in columns:
+        if column in seen and column not in duplicates:
+            duplicates.append(column)
+        seen.add(column)
+    return duplicates
+
+
+def _validate_row(row: dict[str, str | None], seen_record_ids: set[str]) -> list[str]:
     issues: list[str] = []
-    if not row["record_id"] or not row["record_id"].strip():
+    record_id = row["record_id"]
+    if not record_id or not record_id.strip():
         issues.append("blank_record_id")
+    elif not RECORD_ID_PATTERN.fullmatch(record_id):
+        issues.append("invalid_record_id")
+    elif record_id in seen_record_ids:
+        issues.append("duplicate_record_id")
+    else:
+        seen_record_ids.add(record_id)
 
     try:
         amount = Decimal(row["amount"] or "")

@@ -1,0 +1,3 @@
+PASS: 137 unique schedule rows; 101 checked, 36 unchecked; 128 prior-date rows with 100 checked.
+PASS: 137/137 Notion URLs appear once in the ledger; all dates are within scope.
+PASS: 32 local link occurrences exist; no signed attachment/calendar URLs in report or ledger.

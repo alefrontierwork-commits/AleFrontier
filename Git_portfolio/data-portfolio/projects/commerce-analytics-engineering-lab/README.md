@@ -104,8 +104,11 @@ This evidence proves deterministic behavior for the current small fixtures. It d
 
 ## Documentation
 
-- [Beginner-friendly technical guide](docs/TECHNICAL_GUIDE.md)
-- [Evidence-based code review](docs/CODE_REVIEW.md)
+- [Project plan (기획서)](docs/PLAN.md)
+- [Beginner-friendly technical guide (기술서)](docs/TECHNICAL_GUIDE.md)
+- [Evidence-based code review (코드 리뷰)](docs/CODE_REVIEW.md)
+- [Step-by-step guide for non-engineers (설명서)](docs/GUIDE.md)
+- [Benchmarks (100K/500K/1M orders, real measured times)](docs/benchmarks.md)
 
 ## Run locally
 

@@ -1,0 +1,44 @@
+:root {
+  color-scheme: dark;
+  font-family: "Segoe UI", system-ui, sans-serif;
+  background: #0b1220;
+  color: #eef4ff;
+}
+
+* { box-sizing: border-box; }
+body { margin: 0; min-width: 320px; }
+button { font: inherit; cursor: pointer; }
+
+.app-shell { max-width: 960px; margin: 0 auto; padding: 28px 20px 44px; }
+header { display: flex; align-items: baseline; gap: 14px; flex-wrap: wrap; }
+h1 { margin: 0; font-size: clamp(1.8rem, 5vw, 2.8rem); }
+.eyebrow { margin: 0; color: #7bdff2; font-weight: 700; letter-spacing: .08em; font-size: .75rem; }
+#status { margin: 0; color: #b8c7df; }
+
+.setup, .controls, .reward-panel { margin-top: 18px; }
+.setup { display: flex; gap: 12px; align-items: center; justify-content: space-between; flex-wrap: wrap; }
+.family-picker { display: flex; gap: 8px; flex-wrap: wrap; }
+.family, .secondary, #intervene-button, .reward-option { border: 1px solid #344866; border-radius: 10px; background: #162237; color: #eef4ff; padding: 10px 14px; }
+.family.selected { border-color: #7bdff2; background: #153b4a; }
+.family small { color: #a7b9d4; }
+.secondary { background: #263d68; }
+
+.battlefield { position: relative; margin-top: 18px; border: 1px solid #344866; border-radius: 14px; overflow: hidden; background: #111d2d; }
+canvas { display: block; width: 100%; height: auto; }
+.hud { position: absolute; inset: 12px 14px auto; display: flex; gap: 12px; flex-wrap: wrap; font-weight: 700; text-shadow: 0 1px 3px #000; }
+.hud span { background: #09111ed9; border-radius: 99px; padding: 6px 10px; }
+
+.controls { text-align: center; }
+#intervene-button { min-width: min(100%, 330px); padding: 16px 22px; background: #26706d; border-color: #7bdff2; font-size: 1.08rem; font-weight: 800; }
+#intervene-button:disabled { opacity: .45; cursor: not-allowed; }
+#cooldown-label { color: #b8c7df; margin: 8px 0 0; }
+
+.reward-panel { border: 1px solid #d6a84a; border-radius: 14px; padding: 16px; background: #2b2415; }
+.reward-panel h2 { margin: 0; }
+.reward-panel p { color: #ead7a2; }
+#reward-options { display: grid; gap: 9px; grid-template-columns: repeat(3, minmax(0, 1fr)); }
+.reward-option { background: #493a1c; border-color: #d6a84a; min-height: 72px; }
+.hidden { display: none; }
+.legend { color: #b8c7df; margin-top: 22px; font-size: .92rem; }
+
+@media (max-width: 560px) { #reward-options { grid-template-columns: 1fr; } }

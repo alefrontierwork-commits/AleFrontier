@@ -1,0 +1,98 @@
+{
+  "timestamp": "2026-09-16T17:34:20.498967",
+  "category": "AI",
+  "topic": "LLM(거대언어모델)이란 무엇인가 — 등장 배경과 GPT·Claude·Gemini의 차이",
+  "platform": "티스토리",
+  "language": "한국어",
+  "content_level": "중급",
+  "rule_check": {
+    "passed": true,
+    "score": 100,
+    "checks": [
+      {
+        "name": "글자 수",
+        "passed": true,
+        "critical": true,
+        "detail": "5,179자 (기준 1,500자)"
+      },
+      {
+        "name": "Q&A 개수",
+        "passed": true,
+        "critical": true,
+        "detail": "3개 (기준 3개)"
+      },
+      {
+        "name": "금지 표현",
+        "passed": true,
+        "critical": false,
+        "detail": "없음"
+      },
+      {
+        "name": "연도 일관성",
+        "passed": true,
+        "critical": false,
+        "detail": "2026년 기준 통일"
+      },
+      {
+        "name": "소제목 구조",
+        "passed": true,
+        "critical": false,
+        "detail": "H2/H3 소제목 9개"
+      },
+      {
+        "name": "UI 경로 표기",
+        "passed": true,
+        "critical": false,
+        "detail": "경로형 표기 있음"
+      },
+      {
+        "name": "번호 단계",
+        "passed": true,
+        "critical": false,
+        "detail": "번호 클릭 단계 있음"
+      }
+    ],
+    "issues": []
+  },
+  "llm_score": 39,
+  "llm_scores": {
+    "topic_fit": 8,
+    "beginner": 6,
+    "naturalness": 9,
+    "examples": 8,
+    "platform_fit": 8
+  },
+  "llm_comments": {
+    "topic_fit": "GPT·Claude·Gemini 비교라는 핵심 주제에는 집중했지만 'LLM 등장 배경'은 트랜스포머 언급 한 줄에 그쳐 다소 약하다.",
+    "beginner": "트랜스포머·사전학습·토큰 설명이 전체의 3분의 1 이상을 차지하고 톤도 초급에 가까워 중급 실무자에게는 이미 아는 내용일 가능성이 크다.",
+    "naturalness": "구어체와 개인 경험담('저도 처음엔', '뒤늦게 발견한 적이 있거든요')이 자연스럽게 녹아 있어 AI 티가 거의 나지 않는다.",
+    "examples": "실무 문제→STEP별 구현→결과표→치명적 오류 탈락 기준→실패 시 프롬프트 재조정→재사용 템플릿까지 요구 흐름을 충실히 갖췄으나, 결과표가 실제 실행이 아닌 '가상 데이터'라 재현성은 다소 약하다.",
+    "platform_fit": "표·코드블록·FAQ·북마크 유도 CTA 등 티스토리에서 흔한 포맷 관례를 잘 따랐다."
+  },
+  "weak_sections": [
+    "LLM이 뭐길래 다들 이야기할까요? (핵심 개념)"
+  ],
+  "verdict": "재작성 필요",
+  "platform_validation": {
+    "platform": "티스토리",
+    "verdict": "BLOCK",
+    "score": 70,
+    "errors": 1,
+    "warnings": 1,
+    "issues": [
+      {
+        "rule": "COMMON_TITLE_LENGTH",
+        "severity": "warning",
+        "message": "제목이 80자를 초과합니다.",
+        "location": "title"
+      },
+      {
+        "rule": "COMMON_QA_COUNT",
+        "severity": "error",
+        "message": "Q&A는 정확히 3개여야 합니다.",
+        "location": "qa"
+      }
+    ]
+  },
+  "pass": false
+}

@@ -1,0 +1,17 @@
+{
+  "message_id": "1a0a82df6c33a1ff",
+  "thread_id": "1a0a82df6c33a1ff",
+  "labels": [
+    "UNREAD",
+    "SENT",
+    "INBOX"
+  ],
+  "attachments": [
+    {
+      "filename": "AleFrontier_Work_Report_20260831_20260916.pdf",
+      "size": 317440
+    }
+  ],
+  "verified_sent": true,
+  "verified_inbox": true
+}

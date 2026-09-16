@@ -1,0 +1,100 @@
+# 엑셀 피벗 테이블 슬라이서 연동, 여러 시트 한번에 필터링하는 법 (2026년 기준)
+
+## 서론 / Introduction
+
+(KR) 혹시 지점별로 나뉜 시트마다 피벗 테이블 필터를 하나하나 바꿔본 적 있으세요? 저도 예전에 3개 지점 보고서를 매달 따로 필터링하다가 숫자가 안 맞아서 밤새 헤맨 적이 있어요. 엑셀은 **Office 365(오피스 365)**에 포함된 프로그램인데, 여기엔 이 문제를 한 번에 해결해주는 **슬라이서** 기능이 있거든요. **피벗 테이블**과 **슬라이서**를 연동해서 여러 시트를 동시에 필터링하는 실무 방법을 2026년 기준으로 공유해볼게요. 개념은 이미 아신다는 전제로, 실무에서 바로 쓸 수 있는 부분 위주로 갈게요.
+
+(EN) Have you ever had to change PivotTable filters one by one across branch sheets? I once spent a whole night confused because three branch reports didn't match after filtering each separately. Excel is part of Microsoft 365 (Office 365), and it has a feature called a Slicer that solves this exact problem in one shot. As of 2026, I'll share a practical way to link PivotTables and Slicers so multiple sheets get filtered at the same time — assuming you already know the basics.
+
+## 본론1: 개념 설명 / Main Part 1: Concept explanation
+
+(KR) **피벗 테이블(PivotTable)** — 원본 데이터를 요약·집계해서 보여주는 표예요. 상단 메뉴 → [삽입] → [피벗 테이블]에서 만들 수 있어요. 다들 아실 테니 짧게만 짚고 넘어갈게요.
+
+**슬라이서(Slicer)** — 피벗 테이블 필터를 버튼 클릭 한 번으로 바꿔주는 UI예요. 피벗 테이블 선택 후 상단 메뉴 → [피벗 테이블 분석] → [슬라이서 삽입]에서 넣을 수 있어요. 드롭다운 필터보다 클릭 한 번으로 끝나서 훨씬 빨라요.
+
+**보고서 연결(Report Connections)** — 오늘의 핵심이에요. 슬라이서를 오른쪽 클릭 → [보고서 연결]을 누르면, 같은 원본 데이터를 쓰는 여러 피벗 테이블을 체크박스로 한꺼번에 묶을 수 있어요. 리모컨 하나로 TV 여러 대를 동시에 켜는 것과 비슷해요. 지점별 시트를 돌아다니며 필터를 따로 바꾸면 실수로 한 곳을 빼먹기 쉬운데, 보고서 연결로 묶어두면 슬라이서 하나만 클릭해도 연결된 모든 피벗이 동시에 갱신돼서 보고서 간 숫자가 어긋날 일이 없어져요.
+
+(EN) **PivotTable** — a table that summarizes source data. Create one via top menu → [Insert] → [PivotTable]. Since you likely know this, I'll keep it brief.
+
+**Slicer** — a UI that changes a PivotTable's filter with one click. Select a PivotTable, then go to top menu → [PivotTable Analyze] → [Insert Slicer]. Much faster than a dropdown filter.
+
+**Report Connections** — today's core concept. Right-click a slicer → [Report Connections], and you can check boxes to link multiple PivotTables sharing the same source data. It's like one remote turning on several TVs at once. Manually switching filters across branch sheets makes it easy to miss one; linking via Report Connections means one click updates every connected PivotTable simultaneously, so reports never fall out of sync.
+
+## 본론2: 실제 연습 1개 / Main Part 2: exactly ONE practical exercise
+
+(KR) **실무 문제**: 서울/부산/대구 지점 시트에 각각 피벗 테이블이 있어요. 매달 지점/월을 따로 필터링하다 보니 서울은 8월인데 부산은 7월로 남는 식으로 보고서가 어긋나요.
+
+슬라이서를 넣었는데 다른 시트 피벗이 목록에 아예 안 뜨는 경우가 있어요. 저도 처음엔 여기서 막혔거든요. 원인은 원본 데이터가 정식 표(Table) 형식이 아니거나, 시트마다 데이터 범위가 다르기 때문이에요.
+
+**해결 STEP**
+① 서울 지점 피벗 테이블 클릭 (화면 왼쪽 시트 영역) → ② 상단 메뉴 → [피벗 테이블 분석] → [슬라이서 삽입] → [월] 선택 → [확인] 클릭
+③ 삽입된 슬라이서 위에서 오른쪽 클릭 → [보고서 연결] 선택
+④ 팝업창에서 서울·부산·대구 피벗 테이블 3개 모두 체크박스 선택 → [확인] 클릭
+⑤ 슬라이서 복사(Ctrl+C) → 부산·대구 시트에 각각 붙여넣기(Ctrl+V)해서 어느 시트에서든 조작 가능하게 만들기
+⑥ 슬라이서에서 [2026년 8월] 클릭 → 3개 시트 피벗이 동시에 8월로 갱신되는지 확인
+
+**결과 예시**: 슬라이서에서 [2026년 8월] 클릭 시, 서울·부산·대구 시트의 피벗 합계가 전부 8월 데이터로 동시에 바뀌어요.
+
+**검증 기준**: 각 시트 피벗 합계를 원본 데이터에서 SUMIFS 함수로 계산한 값과 대조해서 일치하는지 확인하세요. 슬라이서 선택값과 각 피벗의 필터 표시줄이 같은 조건인지도 같이 봐야 해요.
+
+**실패 시 수정법**: 특정 피벗만 목록에 안 뜨면, 원본 데이터를 상단 메뉴 → [삽입] → [표]로 정식 표(Table)로 바꾸고, 피벗 위에서 오른쪽 클릭 → [새로 고침]을 누른 뒤 슬라이서에서 [보고서 연결]을 다시 열어 체크하세요.
+
+(EN) **Real-world problem**: Seoul, Busan, and Daegu branch sheets each have their own PivotTable. Filtering branch/month separately every month causes mismatches — Seoul on August while Busan is still on July.
+
+Sometimes when you insert a slicer, other sheets' PivotTables don't appear in the connection list at all. I got stuck here myself. The cause is usually that source data isn't formatted as a proper Table, or ranges differ across sheets.
+
+**Fix STEPs**
+① Click the Seoul branch PivotTable (left side of screen) → ② top menu → [PivotTable Analyze] → [Insert Slicer] → select [Month] → [OK]
+③ Right-click the slicer → [Report Connections]
+④ In the popup, check all three PivotTables (Seoul, Busan, Daegu) → [OK]
+⑤ Copy the slicer (Ctrl+C) → paste (Ctrl+V) into the Busan and Daegu sheets
+⑥ Click [August 2026] on the slicer → verify all three sheets update simultaneously
+
+**Expected output**: Clicking [August 2026] updates all three sheets' totals to August data at once.
+
+**Validation criteria**: Compare each sheet's total against a SUMIFS calculation from source data — confirm they match, and that the slicer selection matches each PivotTable's filter bar.
+
+**Fix when it fails**: Convert the source data into a Table via top menu → [Insert] → [Table], right-click the PivotTable → [Refresh], then reopen [Report Connections] and check it again.
+
+## FAQ
+
+**Q1.** (KR) 시트가 다른 피벗 테이블끼리도 슬라이서 하나로 연동할 수 있나요?
+네, 가능해요. 슬라이서를 오른쪽 클릭 → [보고서 연결]을 열면 같은 원본 데이터를 쓰는 피벗 테이블이 시트에 상관없이 목록에 뜨고, 체크박스로 원하는 만큼 연결할 수 있어요. 단, 원본 데이터가 서로 다른 범위거나 별개의 표라면 목록에 안 나타나요. 그래서 여러 시트를 묶으려면 처음부터 하나의 데이터 원본(정식 표)에서 피벗을 만드는 게 안전해요. 연결 후엔 슬라이서를 각 시트에 복사해두면 어디서든 조작할 수 있어요.
+
+(EN) Yes. Right-click the slicer → [Report Connections], and every PivotTable built from the same source data appears in the list regardless of sheet. If the source data comes from different ranges, it won't appear. Build all PivotTables from one properly formatted Table, then copy the slicer onto each sheet.
+
+**Q2.** (KR) 슬라이서로 필터링해도 일부 피벗 테이블만 안 바뀌는 이유는 무엇인가요?
+가장 흔한 원인은 그 피벗이 [보고서 연결] 체크박스에서 빠져있는 경우예요. 슬라이서 오른쪽 클릭 → [보고서 연결]을 열어 확인하세요. 두 번째 원인은 원본 데이터 범위 불일치인데, 이땐 [새로 고침]으로도 안 풀리는 경우가 많아요. 원본 데이터를 표(Table)로 바꾸고 상단 메뉴 → [피벗 테이블 분석] → [데이터 원본 변경]에서 표 이름을 다시 선택하세요.
+
+(EN) The most common cause is that PivotTable isn't checked in [Report Connections]. The second cause is mismatched source ranges, which [Refresh] alone often won't fix — convert to a Table and reassign via [PivotTable Analyze] → [Change Data Source].
+
+**Q3.** (KR) 원본 데이터가 자주 추가되는데, 슬라이서 연동이 깨지지 않게 하려면 어떻게 해야 하나요?
+원본 데이터를 상단 메뉴 → [삽입] → [표]로 정식 표(Table)로 만들어두는 게 핵심이에요. 표로 만들면 행이 추가돼도 범위가 자동으로 늘어나서 새로고침만 하면 연동이 깨지지 않아요. 일반 범위로 두면 데이터가 늘어날 때마다 원본 범위를 수동으로 다시 지정해야 해서 연동이 자주 끊겨요. 새 데이터 추가 후엔 피벗 오른쪽 클릭 → [새로 고침]을 눌러 슬라이서에 새 월이 잘 뜨는지 확인하세요.
+
+(EN) Convert source data into a proper Table from the start — its range auto-expands as rows are added, so a simple refresh keeps the connection intact. A plain range requires manual re-specification every time, breaking the link often.
+
+## 결론 / Conclusion
+
+(KR) 오늘 핵심은 세 가지예요. 첫째, 슬라이서 **보고서 연결**은 여러 시트 피벗을 하나의 필터로 묶어줘요. 둘째, 연동이 깨지는 대부분의 원인은 원본 데이터가 표(Table) 형식이 아니기 때문이에요. 셋째, SUMIFS 값과 피벗 합계를 대조하는 검증 습관이 보고서 신뢰도를 지켜줘요. 슬라이서 연결은 편의 기능이 아니라 여러 보고서의 일관성을 지켜주는 검증 도구라는 점, 꼭 기억해두세요.
+
+**연동 체크리스트**
+- 원본 데이터가 표(Table) 형식인가
+- 슬라이서 [보고서 연결]에 모든 피벗이 체크되어 있는가
+- 슬라이서 선택값과 각 피벗 필터 표시줄이 일치하는가
+- SUMIFS 결과와 피벗 합계가 일치하는가
+- 데이터 추가 후 새로 고침을 했는가
+
+막히는 부분 있으면 댓글로 남겨주시면 같이 해결해봐요! 도움이 됐다면 공감 눌러주세요. 궁금한 거 있으면 댓글로 남겨주세요!
+
+(EN) Three takeaways: Report Connections link PivotTables across sheets to a single filter; most breakages happen because source data isn't a Table; and cross-checking SUMIFS against PivotTable totals protects report reliability. Slicer connections aren't a convenience feature — they're a validation tool.
+
+**Connection checklist**
+- Is source data a Table?
+- Are all PivotTables checked in Report Connections?
+- Does the slicer selection match each PivotTable's filter bar?
+- Do SUMIFS results match totals?
+- Did you refresh after adding data?
+
+If you get stuck, drop a comment and let's figure it out together!
+
+#Office365 #엑셀피벗테이블 #슬라이서연동 #오피스365사용법 #엑셀실무팁 #피벗테이블필터 #엑셀보고서

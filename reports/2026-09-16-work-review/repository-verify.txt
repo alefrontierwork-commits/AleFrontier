@@ -1,0 +1,7 @@
+Harness check passed: 10 required artifacts and policy links verified.
+AleFrontier verification: 41 test files
+........................................................................ [ 40%]
+.............s.......................................................... [ 80%]
+....................................                                     [100%]
+179 passed, 1 skipped in 45.36s
+AleFrontier verification passed.

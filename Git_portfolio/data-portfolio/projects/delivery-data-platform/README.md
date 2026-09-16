@@ -82,6 +82,10 @@ python src/validate_events.py --input data/demo/delivery_events.jsonl
 
 ## 운영 설계
 
+- [Project plan (기획서)](docs/PLAN.md)
+- [Data model and event contract (기술서)](docs/data-model.md)
+- [Evidence-based code review (코드 리뷰)](docs/CODE_REVIEW.md)
+- [Step-by-step guide for non-engineers (설명서)](docs/GUIDE.md)
 - [운영 및 데이터 품질 Runbook](docs/operations-runbook.md): 품질 검사, 지연 이벤트, 백필, 모니터링 및 장애 대응 원칙
 - [실험 데이터 설계](docs/experiment-design.md): 노출·배정·결과 이벤트와 분석 안전장치
 - [샘플 데이터 마트 SQL](sql/mart_delivery_daily.sql): Trino 호환 SQL을 목표로 작성한 마트 쿼리 예시

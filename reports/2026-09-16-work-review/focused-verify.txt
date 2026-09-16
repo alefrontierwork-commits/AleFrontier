@@ -1,0 +1,36 @@
+COMMAND: Learning CSV contract EXIT: 0
+test_duplicate_column_stops_for_review_before_row_parsing (test_csv_intake.CsvIntakeTests.test_duplicate_column_stops_for_review_before_row_parsing) ... ok
+test_duplicate_record_id_stops_for_review_on_second_occurrence (test_csv_intake.CsvIntakeTests.test_duplicate_record_id_stops_for_review_on_second_occurrence) ... ok
+test_invalid_record_id_stops_for_review (test_csv_intake.CsvIntakeTests.test_invalid_record_id_stops_for_review) ... ok
+test_invalid_synthetic_input_stops_for_review (test_csv_intake.CsvIntakeTests.test_invalid_synthetic_input_stops_for_review) ... ok
+test_missing_required_column_stops_for_review (test_csv_intake.CsvIntakeTests.test_missing_required_column_stops_for_review) ... ok
+test_record_id_length_boundary_accepts_64_and_rejects_65_characters (test_csv_intake.CsvIntakeTests.test_record_id_length_boundary_accepts_64_and_rejects_65_characters) ... ok
+test_reordered_required_columns_are_accepted (test_csv_intake.CsvIntakeTests.test_reordered_required_columns_are_accepted) ... ok
+test_unexpected_column_stops_for_review_before_row_parsing (test_csv_intake.CsvIntakeTests.test_unexpected_column_stops_for_review_before_row_parsing) ... ok
+test_valid_synthetic_input_is_accepted (test_csv_intake.CsvIntakeTests.test_valid_synthetic_input_is_accepted) ... ok
+
+----------------------------------------------------------------------
+Ran 9 tests in 0.015s
+
+OK
+COMMAND: Wanted browser logic EXIT: 0
+✔ profile flags cancelled orders as REVIEW (3.3742ms)
+✔ profile flags a clean order as READY with no risk flags (0.1738ms)
+✔ profile flags duplicate OrderIDs as BLOCK (0.101ms)
+✔ profile rejects a header-only CSV as no_results (0.2918ms)
+✔ profile rejects an empty file as no_results (0.4022ms)
+✔ profile rejects missing required columns as processing_failure (0.1322ms)
+✔ csvRows preserves a stray double-quote inside an unquoted field (0.1041ms)
+✔ csvRows still parses a properly quoted field containing a comma (0.0867ms)
+✔ csvRows rejects a genuinely unclosed quoted value (0.1042ms)
+✔ dateKind classifies ISO, slash, and invalid formats (0.1801ms)
+ℹ tests 10
+ℹ suites 0
+ℹ pass 10
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 54.4356
+COMMAND: Wanted aggregate payload EXIT: 0
+_validate.test.js: all assertions passed

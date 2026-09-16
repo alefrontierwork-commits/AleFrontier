@@ -2,10 +2,8 @@
 
 | Decision | Status | Source of truth |
 |---|---|---|
-| User-authorized three-hour Git snapshot runs pull, then commit when dirty, then push; conflicts stop further steps | Active | `phi-worker/SAFE_GIT_SYNC.md`, `specs/tasks/TASK-2026-SCHEDULED-PULL-COMMIT-PUSH.md` |
-| PC is the only AI processing host; laptop is request/review/approval only | Active | `PROJECT_STATUS.md` |
-| Codex performs primary implementation; Qwen is draft and bulk-work support | Active | `PROJECT_STATUS.md`, `AGENTS.md` |
-| Claude is limited to final quality verification | Active | `PROJECT_STATUS.md` |
+| Laptop Ollama runs the local Gemma4 draft and Qwen3.5 completeness-review stages; the PC remains optional for task-specific services | Active | `PROJECT_STATUS.md`, `docs/ai-workflow.md` |
+| Gemma4 drafts, Qwen3.5 performs first-pass completeness review, Claude reviews only approved sanitized packets, Codex Sol implements and verifies, and Codex Astra independently reviews evidence | Active | `PROJECT_STATUS.md`, `docs/ai-workflow.md` |
 | All external actions require human approval | Active | `AGENTS.md`, `docs/security.md` |
 | Approved, sanitized examples are used before any fine-tuning | Active | `PROJECT_STATUS.md` |
 | Product 01 supports 1,000 Excel QA rows and uses a table-wide `REVIEW` / `MM/DD` / `DD/MM` date setting | Active | `specs/tasks/TASK-2026-PRODUCT-01-SPREADSHEET-HARDENING.md` |

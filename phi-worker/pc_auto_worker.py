@@ -14,7 +14,7 @@ from safe_audit import record
 
 
 OLLAMA_URL = os.getenv("PC_QWEN_URL", "http://127.0.0.1:11434/api/generate")
-QWEN_MODEL = os.getenv("PC_QWEN_MODEL", "qwen3:8b")
+QWEN_MODEL = os.getenv("PC_QWEN_MODEL", "alefrontier-qwen:latest")
 
 
 def _record(event, **fields):
@@ -26,7 +26,14 @@ def _record(event, **fields):
 
 
 def _model_json(prompt):
-    payload = json.dumps({"model": QWEN_MODEL, "prompt": prompt, "stream": False, "format": "json"}).encode("utf-8")
+    payload = json.dumps({
+        "model": QWEN_MODEL,
+        "prompt": prompt,
+        "stream": False,
+        "format": "json",
+        "think": False,
+        "options": {"temperature": 0},
+    }).encode("utf-8")
     request = Request(OLLAMA_URL, data=payload, headers={"Content-Type": "application/json"}, method="POST")
     with urlopen(request, timeout=120) as response:
         return json.loads(json.loads(response.read().decode("utf-8"))["response"])

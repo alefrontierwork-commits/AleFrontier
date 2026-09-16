@@ -1,0 +1,110 @@
+{
+  "timestamp": "2026-09-10T16:17:47.731041",
+  "category": "Office 365",
+  "topic": "엑셀 피벗 테이블과 슬라이서 연동 사용법, 여러 시트 데이터를 한 번에 필터링하는 방법 (2026)",
+  "platform": "네이버",
+  "language": "한글+English 병렬",
+  "content_level": "중급",
+  "rule_check": {
+    "passed": true,
+    "score": 100,
+    "checks": [
+      {
+        "name": "글자 수",
+        "passed": true,
+        "critical": true,
+        "detail": "4,441자 (기준 1,500자)"
+      },
+      {
+        "name": "Q&A 개수",
+        "passed": true,
+        "critical": true,
+        "detail": "3개 (기준 3개)"
+      },
+      {
+        "name": "금지 표현",
+        "passed": true,
+        "critical": false,
+        "detail": "없음"
+      },
+      {
+        "name": "연도 일관성",
+        "passed": true,
+        "critical": false,
+        "detail": "2026년 기준 통일"
+      },
+      {
+        "name": "소제목 구조",
+        "passed": true,
+        "critical": false,
+        "detail": "H2/H3 소제목 5개"
+      },
+      {
+        "name": "UI 경로 표기",
+        "passed": true,
+        "critical": false,
+        "detail": "경로형 표기 있음"
+      },
+      {
+        "name": "번호 단계",
+        "passed": true,
+        "critical": false,
+        "detail": "번호 클릭 단계 있음"
+      }
+    ],
+    "issues": []
+  },
+  "llm_score": 39,
+  "llm_scores": {
+    "topic_fit": 9,
+    "beginner": 6,
+    "naturalness": 8,
+    "examples": 8,
+    "platform_fit": 8
+  },
+  "llm_comments": {
+    "topic_fit": "피벗-슬라이서 연동과 다중 시트 필터링이라는 주제에서 벗어나지 않고 전체 글이 집중되어 있음",
+    "beginner": "실패 사례·디버깅은 있으나 성능/파일 용량/보고서 연결 시 트레이드오프 논의가 없어 중급 기준에 다소 못 미침",
+    "naturalness": "개인 경험담과 비유(리모컨 예시)가 자연스럽고 한/영 병렬 문체가 매끄러움",
+    "examples": "실무 문제 1개→절차→결과→SUMIFS 검증→실패 시 수정법 흐름과 체크리스트까지 재사용 가능한 산출물을 갖춤",
+    "platform_fit": "공감/댓글 유도 문구와 해시태그 등 네이버 블로그 관행을 잘 반영함"
+  },
+  "weak_sections": [
+    "본론1: 개념 설명"
+  ],
+  "verdict": "통과",
+  "platform_validation": {
+    "platform": "네이버",
+    "verdict": "BLOCK",
+    "score": 20,
+    "errors": 3,
+    "warnings": 1,
+    "issues": [
+      {
+        "rule": "COMMON_QA_COUNT",
+        "severity": "error",
+        "message": "Q&A는 정확히 3개여야 합니다.",
+        "location": "qa"
+      },
+      {
+        "rule": "BILINGUAL_STRUCTURE",
+        "severity": "error",
+        "message": "필수 구성 누락: 본문1, 본문2",
+        "location": "structure"
+      },
+      {
+        "rule": "PRACTICE_COUNT",
+        "severity": "error",
+        "message": "실제 연습은 정확히 1개여야 합니다.",
+        "location": "practice"
+      },
+      {
+        "rule": "NAVER_TAGS",
+        "severity": "warning",
+        "message": "태그를 5개 이상 권장합니다.",
+        "location": "tags"
+      }
+    ]
+  },
+  "pass": false
+}
