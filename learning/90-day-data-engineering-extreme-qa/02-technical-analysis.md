@@ -10,7 +10,8 @@
 - 행 단위 검사: `record_id` 공백/빈값 → `blank_record_id`, 1~64자 ASCII 식별자 계약
   위반 → `invalid_record_id`, 같은 파일 안의 두 번째 유효 ID → `duplicate_record_id`,
   `amount`가 `Decimal` 변환 불가 → `invalid_amount`, 0 이하 → `non_positive_amount`,
-  `event_date`가 ISO-8601이 아니면 → `invalid_event_date`
+  `event_date`가 확장형 ISO 날짜(`YYYY-MM-DD`)가 아니거나 달력상 존재하지 않으면
+  → `invalid_event_date` (윤년의 2월 29일은 허용)
 - 파일 판정: 이슈가 하나도 없으면 `ACCEPTED`(전체 행 수 반환), 하나라도 있으면
   `REVIEW`이고 `accepted_rows`는 0 (부분 승인 없음 — FR-03 전제와 일치)
 - 헤더 자체가 없으면 `missing_header`, 필수 열이 하나라도 빠지면

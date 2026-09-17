@@ -72,6 +72,34 @@ class CsvIntakeTests(unittest.TestCase):
             {"status": "REVIEW", "accepted_rows": 0, "issues": ["line_3:invalid_record_id"]},
         )
 
+    def test_leap_day_is_accepted_in_a_leap_year(self):
+        self.assertEqual(
+            validate_csv(SAMPLES / "d08_valid_leap_day.csv"),
+            {"status": "ACCEPTED", "accepted_rows": 1, "issues": []},
+        )
+
+    def test_non_leap_year_february_29_is_rejected(self):
+        self.assertEqual(
+            validate_csv(SAMPLES / "d08_non_leap_year_february_29.csv"),
+            {"status": "REVIEW", "accepted_rows": 0, "issues": ["line_2:invalid_event_date"]},
+        )
+
+    def test_impossible_calendar_dates_are_rejected(self):
+        self.assertEqual(
+            validate_csv(SAMPLES / "d08_impossible_calendar_dates.csv"),
+            {
+                "status": "REVIEW",
+                "accepted_rows": 0,
+                "issues": ["line_2:invalid_event_date", "line_3:invalid_event_date"],
+            },
+        )
+
+    def test_event_date_must_use_extended_iso_date_format(self):
+        self.assertEqual(
+            validate_csv(SAMPLES / "d08_compact_iso_date.csv"),
+            {"status": "REVIEW", "accepted_rows": 0, "issues": ["line_2:invalid_event_date"]},
+        )
+
 
 if __name__ == "__main__":
     unittest.main()

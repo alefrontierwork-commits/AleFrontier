@@ -1,0 +1,14 @@
+.git
+.env*
+.vercel
+.next
+node_modules
+.openai
+.wrangler
+.vinext
+dist
+outputs
+work
+vite.config.ts
+*.md
+lib/*.test.mjs

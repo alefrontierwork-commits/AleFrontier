@@ -2416,3 +2416,741 @@ This log records observable modification, upload, and verification outcomes; it 
 - Summary: Verified current-work snapshot pushed to origin/main
 - Artifacts: https://github.com/alefrontierwork-commits/AleFrontier
 - Evidence: git push origin main accepted commit 6f5efa0dd466510a225553bbf8969e24339451bb.
+
+## 2026-09-17
+
+### 09:07 KST ??MODIFIED
+- Task: WordPress bilingual weekly drafts
+- Summary: Created task specification for 14 bilingual review drafts.
+- Artifacts: specs/tasks/TASK-2026-WORDPRESS-BILINGUAL-WEEKLY-DRAFTS.md
+### 09:12 KST ??UPLOADED
+- Task: WordPress bilingual weekly drafts
+- Summary: Created and fetched the 14-post bilingual Notion review-draft page.
+- Artifacts: Notion: 워드프레스 한·영 병렬 원고 — 7일 × 하루 2편 (검토용)
+- Evidence: https://app.notion.com/p/3deae940862481febc62c09398bb84e3?pvs=204
+### 09:12 KST ??VERIFIED
+- Task: WordPress bilingual weekly drafts
+- Summary: Harness contract verification passed.
+- Evidence: scripts/harness_check.ps1 exit 0: 10 required artifacts and policy links verified.
+### 09:13 KST ??VERIFY_FAILED
+- Task: WordPress bilingual weekly drafts
+- Summary: Repository verification reached 236 passed then failed in unrelated Studio GUI test because Python Tcl/Tk init.tcl was unavailable.
+- Evidence: scripts/verify.ps1 exit 1; phi-worker/test_studio.py::test_control_center_navigation_keeps_studio_editor: _tkinter.TclError missing C:\Users\ahnse\AppData\Local\Python\pythoncore-3.12-64\tcl\tcl8.6\init.tcl.
+### 09:14 KST ??MODIFIED
+- Task: WordPress bilingual weekly drafts
+- Summary: Recorded workflow stages, evidence, and the shared Tcl/Tk verification blocker in the task record.
+- Artifacts: specs/tasks/TASK-2026-WORDPRESS-BILINGUAL-WEEKLY-DRAFTS.md
+### 09:16 KST ??MODIFIED
+- Task: WordPress Day 1 detail expansion
+- Summary: Created task specification for detailed bilingual Day 1 drafts.
+- Artifacts: specs/tasks/TASK-2026-WORDPRESS-DAY1-DETAIL-EXPANSION.md
+### 09:19 KST ??UPLOADED
+- Task: WordPress Day 1 detail expansion
+- Summary: Expanded two bilingual Day 1 Notion drafts and fetched the saved page.
+- Artifacts: Notion: 워드프레스(판매용 포트폴리오) Day 1
+- Evidence: https://app.notion.com/p/3dbae940862481ccaeaad5b320eb47f9?pvs=204
+### 09:20 KST ??VERIFIED
+- Task: WordPress Day 1 detail expansion
+- Summary: Harness contract verification passed.
+- Evidence: scripts/harness_check.ps1 exit 0: 10 required artifacts and policy links verified.
+### 09:21 KST ??VERIFY_FAILED
+- Task: WordPress Day 1 detail expansion
+- Summary: Repository verification reached 236 passed then failed in unrelated Studio GUI test because Python Tcl/Tk init.tcl was unavailable.
+- Evidence: scripts/verify.ps1 exit 1; phi-worker/test_studio.py::test_control_center_navigation_keeps_studio_editor: _tkinter.TclError missing C:\Users\ahnse\AppData\Local\Python\pythoncore-3.12-64\tcl\tcl8.6\init.tcl.
+### 09:22 KST ??MODIFIED
+- Task: WordPress Day 1 detail expansion
+- Summary: Recorded workflow stages, evidence, and the shared Tcl/Tk verification blocker in the task record.
+- Artifacts: specs/tasks/TASK-2026-WORDPRESS-DAY1-DETAIL-EXPANSION.md
+### 09:31 KST — VERIFIED
+- Task: EvidenceFit current-state review
+- Summary: Harness contract check passed during read-only submission readiness review.
+- Artifacts: Git_portfolio/wanted-application-check
+- Evidence: scripts/harness_check.ps1 exit 0
+- Next action: Run EvidenceFit production build and inspect rendered states.
+### 09:31 KST — VERIFY_FAILED
+- Task: EvidenceFit current-state review
+- Summary: EvidenceFit production build did not start because Vite could not create a temporary bundled config file.
+- Artifacts: Git_portfolio/wanted-application-check
+- Evidence: npm run build exit 1: EPERM opening node_modules/.vite-temp/vite.config.ts.timestamp-1789605079260-dd935a574cf0c.mjs
+- Next action: Retry in an environment that permits Vite temporary config-file creation, then inspect the production build.
+### 09:31 KST — VERIFIED
+- Task: EvidenceFit current-state review
+- Summary: EvidenceFit production build completed successfully.
+- Artifacts: Git_portfolio/wanted-application-check
+- Evidence: npm run build exit 0; Vinext completed all 5 build stages.
+- Next action: Verify the deployed public URL and compare submission claims with live behavior.
+### 09:33 KST — VERIFY_FAILED
+- Task: EvidenceFit current-state review
+- Summary: Full workspace verification failed in an unrelated Studio GUI test after the non-Studio suite passed.
+- Artifacts: Git_portfolio/wanted-application-check
+- Evidence: scripts/verify.ps1 exit 1; 236 tests passed, then phi-worker/test_studio.py::test_control_center_navigation_keeps_studio_editor failed because Tcl/Tk init.tcl was unavailable.
+- Next action: Repair or configure the local Tcl/Tk test environment separately; it does not exercise EvidenceFit.
+### 09:44 KST — MODIFIED
+- Task: EvidenceFit input review
+- Summary: Separated inputs and added source-validated manual review foundation.
+- Artifacts: Git_portfolio/wanted-application-check/app/page.tsx; Git_portfolio/wanted-application-check/app/layout.tsx; Git_portfolio/wanted-application-check/lib/evidence.ts; Git_portfolio/wanted-application-check/lib/evidence.test.mjs; specs/tasks/TASK-EVIDENCEFIT-INPUT-REVIEW.md
+### 09:45 KST — VERIFIED
+- Task: EvidenceFit input review
+- Summary: Behavior tests and harness passed.
+- Evidence: node --experimental-strip-types --test lib/evidence.test.mjs: 4 passed; scripts/harness_check.ps1 exit 0
+### 09:45 KST — VERIFY_FAILED
+- Task: EvidenceFit input review
+- Summary: Sites build helper failed to resolve npm installation.
+- Evidence: build-site.mjs exit 1 MODULE_NOT_FOUND npm-cli.js
+### 09:46 KST — VERIFY_FAILED
+- Task: EvidenceFit input review
+- Summary: Sandbox build blocked by temporary file permissions; retry requested.
+- Evidence: npm run build exit 1 EPERM node_modules/.vite-temp
+### 09:47 KST — VERIFIED
+- Task: EvidenceFit input review
+- Summary: Production build passed.
+- Evidence: npm run build exit 0 all five stages passed
+### 09:47 KST — VERIFY_FAILED
+- Task: EvidenceFit input review
+- Summary: Workspace verification blocked by existing Studio Tcl/Tk environment failure.
+- Evidence: scripts/verify.ps1 exit 1: 236 non-Studio and 17 Studio tests passed; 1 failed init.tcl missing; final isolated phase not reached
+### 09:48 KST — MODIFIED
+- Task: EvidenceFit input review
+- Summary: Recorded validation outcomes and remaining AI/publication scope.
+- Artifacts: specs/tasks/TASK-EVIDENCEFIT-INPUT-REVIEW.md
+### 09:49 KST — VERIFIED
+- Task: EvidenceFit input review
+- Summary: Local browser flow verified; missing source quotes cannot be confirmed as evidence.
+- Evidence: HTTP 200; empty-input errors and focus; 2 requirement rows; exact quote confirmed; fabricated quote remained pending with error. git diff --check exit 0.
+### 09:49 KST — MODIFIED
+- Task: EvidenceFit input review
+- Summary: Recorded browser verification evidence.
+- Artifacts: specs/tasks/TASK-EVIDENCEFIT-INPUT-REVIEW.md
+### 10:02 KST — MODIFIED
+- Task: EvidenceFit analysis contract
+- Summary: Defined versioned source-grounded AI response contract and validation tests.
+- Artifacts: Git_portfolio/wanted-application-check/lib/analysis-contract.ts; Git_portfolio/wanted-application-check/lib/analysis-contract.test.mjs; Git_portfolio/wanted-application-check/ANALYSIS_CONTRACT.md; specs/tasks/TASK-EVIDENCEFIT-ANALYSIS-CONTRACT.md
+### 10:03 KST — VERIFIED
+- Task: EvidenceFit analysis contract
+- Summary: Focused regression tests and harness checks passed.
+- Evidence: node --experimental-strip-types --test lib/evidence.test.mjs lib/analysis-contract.test.mjs: 12 passed; scripts/harness_check.ps1 exit 0
+### 10:03 KST — VERIFIED
+- Task: EvidenceFit analysis contract
+- Summary: New analysis contract passed strict TypeScript checking.
+- Evidence: node node_modules/typescript/bin/tsc --noEmit --skipLibCheck --strict --target es2022 --module esnext --moduleResolution bundler lib/analysis-contract.ts exit 0
+### 10:04 KST — VERIFY_FAILED
+- Task: EvidenceFit analysis contract
+- Summary: Full workspace validation hit the existing Studio Tcl/Tk failure.
+- Evidence: scripts/verify.ps1 exit 1: 236 non-Studio and 17 Studio passed; test_control_center_navigation_keeps_studio_editor failed init.tcl unavailable; isolated final phase not run
+### 10:04 KST — VERIFIED
+- Task: EvidenceFit analysis contract
+- Summary: Diff whitespace check passed.
+- Evidence: git diff --check exit 0
+### 10:04 KST — MODIFIED
+- Task: EvidenceFit analysis contract
+- Summary: Recorded contract tests and workspace verification limitations.
+- Artifacts: specs/tasks/TASK-EVIDENCEFIT-ANALYSIS-CONTRACT.md
+### 10:08 KST — MODIFIED
+- Task: EvidenceFit AI workflow
+- Summary: Implemented server Gemini adapter, source validation, cancellation and confirmed-evidence draft state.
+- Artifacts: Git_portfolio/wanted-application-check/tsconfig.json; Git_portfolio/wanted-application-check/lib/ai-service.ts; Git_portfolio/wanted-application-check/app/api/analyze/route.ts; Git_portfolio/wanted-application-check/lib/review-state.ts
+### 10:11 KST — MODIFIED
+- Task: EvidenceFit AI workflow
+- Summary: Connected analysis API, editable AI suggestions, explicit confirmation, source-only drafts and cancellation UI.
+- Artifacts: Git_portfolio/wanted-application-check/app/page.tsx
+### 10:16 KST — MODIFIED
+- Task: EvidenceFit AI workflow
+- Summary: Added API and draft regression tests, setup documentation and implementation task record.
+- Artifacts: Git_portfolio/wanted-application-check/lib/ai-service.ts; Git_portfolio/wanted-application-check/lib/ai-service.test.mjs; Git_portfolio/wanted-application-check/AI_SETUP.md; Git_portfolio/wanted-application-check/DECISIONS.md; specs/tasks/TASK-EVIDENCEFIT-AI-WORKFLOW.md
+### 10:17 KST — VERIFIED
+- Task: EvidenceFit AI workflow
+- Summary: 22 regression tests and harness passed.
+- Evidence: node --experimental-strip-types --test lib/analysis-contract.test.mjs lib/evidence.test.mjs lib/ai-service.test.mjs: 22 passed; scripts/harness_check.ps1 exit 0
+### 10:17 KST — VERIFY_FAILED
+- Task: EvidenceFit AI workflow
+- Summary: Type checking identified missing error payload narrowing.
+- Evidence: tsc exit 1 TS18046 app/page.tsx:43
+### 10:17 KST — MODIFIED
+- Task: EvidenceFit AI workflow
+- Summary: Narrowed unknown API error response before reading message.
+- Artifacts: Git_portfolio/wanted-application-check/app/page.tsx
+### 10:20 KST — VERIFIED
+- Task: EvidenceFit AI workflow
+- Summary: Production build and full TypeScript check passed.
+- Evidence: npm run build exit 0 includes /api/analyze; tsc --noEmit --incremental false exit 0
+### 10:20 KST — VERIFY_FAILED
+- Task: EvidenceFit AI workflow
+- Summary: Sandbox workspace verification could not initialize Tcl despite installed init.tcl.
+- Evidence: scripts/verify.ps1 exit 1; 236 non-Studio +17 Studio passed; Tk initialization failed; init.tcl exists
+### 10:21 KST — VERIFIED
+- Task: EvidenceFit AI workflow
+- Summary: Browser validated empty fields, consent gate, pending state and missing-key recovery.
+- Evidence: localhost:3000: form errors and focus; missing consent blocked; configured-key absence returned user-facing 503 and restored controls; screenshot inspected
+### 10:22 KST — VERIFIED
+- Task: EvidenceFit AI workflow
+- Summary: All workspace checks passed outside sandbox; prior Tcl failure was environment access related.
+- Evidence: scripts/verify.ps1 exit 0: 236 + 18 + 1 = 255 passed; git diff --check exit 0
+### 10:22 KST — MODIFIED
+- Task: EvidenceFit AI workflow
+- Summary: Recorded implementation and validation evidence, including live credential blocker.
+- Artifacts: specs/tasks/TASK-EVIDENCEFIT-AI-WORKFLOW.md; Git_portfolio/wanted-application-check/ANALYSIS_CONTRACT.md
+### 10:32 KST — MODIFIED
+- Task: EvidenceFit Vercel
+- Summary: Prepare separate Next.js deployment; preserve SchemaLens and legacy hosting files
+- Artifacts: Git_portfolio/wanted-application-check/package.json; Git_portfolio/wanted-application-check/app/api/analyze/route.ts; Git_portfolio/wanted-application-check/tsconfig.json; Git_portfolio/wanted-application-check/postcss.config.mjs; Git_portfolio/wanted-application-check/vercel.json; Git_portfolio/wanted-application-check/.vercelignore; specs/tasks/TASK-EVIDENCEFIT-VERCEL.md
+### 10:35 KST — MODIFIED
+- Task: EvidenceFit Vercel
+- Summary: Document separate hosting decision and secret boundaries
+- Artifacts: Git_portfolio/wanted-application-check/AI_SETUP.md; Git_portfolio/wanted-application-check/DECISIONS.md
+### 10:36 KST — VERIFIED
+- Task: EvidenceFit Vercel
+- Summary: Analysis and source-grounding regression tests pass
+- Evidence: node --experimental-strip-types --test: 22 passed
+### 10:36 KST — VERIFIED
+- Task: EvidenceFit Vercel
+- Summary: Harness check
+- Evidence: scripts/harness_check.ps1 exit=0
+### 10:37 KST — VERIFIED
+- Task: EvidenceFit Vercel
+- Summary: Repository verification
+- Evidence: scripts/verify.ps1 exit=0
+### 10:43 KST — MODIFIED
+- Task: EvidenceFit Vercel
+- Summary: Install Next.js 16.3.5 and update dependency lockfile
+- Artifacts: Git_portfolio/wanted-application-check/package-lock.json
+### 10:45 KST — MODIFIED
+- Task: EvidenceFit Vercel
+- Summary: Remove unused legacy runtime dependencies; Next generated type settings
+- Artifacts: Git_portfolio/wanted-application-check/package.json; Git_portfolio/wanted-application-check/DECISIONS.md; Git_portfolio/wanted-application-check/tsconfig.json; Git_portfolio/wanted-application-check/next-env.d.ts
+### 10:45 KST — VERIFIED
+- Task: EvidenceFit Vercel
+- Summary: Next.js build and types pass
+- Evidence: npm run build: homepage and /api/analyze generated successfully
+### 10:45 KST — VERIFY_FAILED
+- Task: EvidenceFit Vercel
+- Summary: Initial audit flags unused legacy dependencies
+- Evidence: npm audit --omit=dev: 6 vulnerabilities, including 5 high; removal in progress
+### 10:46 KST — MODIFIED
+- Task: EvidenceFit Vercel
+- Summary: Prune obsolete runtime dependencies after stopping previous dev server
+- Artifacts: Git_portfolio/wanted-application-check/package-lock.json
+### 10:46 KST — VERIFY_FAILED
+- Task: EvidenceFit Vercel
+- Summary: Audit isolated remaining transitive undici vulnerability
+- Evidence: npm audit --omit=dev: 1 high; npm explain identifies shadcn dotenvx dependency
+### 10:47 KST — MODIFIED
+- Task: EvidenceFit Vercel
+- Summary: Update compatible undici patch in lockfile
+- Artifacts: Git_portfolio/wanted-application-check/package-lock.json
+### 10:47 KST — VERIFIED
+- Task: EvidenceFit Vercel
+- Summary: Dependency audit clean
+- Evidence: npm install audit and npm audit --omit=dev: 0 vulnerabilities
+### 10:47 KST — VERIFIED
+- Task: EvidenceFit Vercel
+- Summary: Final harness check
+- Evidence: scripts/harness_check.ps1 exit=0
+### 10:49 KST — VERIFIED
+- Task: EvidenceFit Vercel
+- Summary: Final repository verification
+- Evidence: scripts/verify.ps1 exit=0
+### 10:49 KST — VERIFY_FAILED
+- Task: EvidenceFit Vercel
+- Summary: Local production HTTP smoke found origin mismatch
+- Evidence: Homepage 200; same-origin POST on 127.0.0.1:3001 returned 403 instead of missing-key 503. Next request URL uses internal host.
+### 10:50 KST — MODIFIED
+- Task: EvidenceFit Vercel
+- Summary: Fix Next internal-host mismatch while retaining protocol and foreign-origin rejection
+- Artifacts: Git_portfolio/wanted-application-check/lib/ai-service.ts; Git_portfolio/wanted-application-check/lib/ai-service.test.mjs
+### 10:50 KST — VERIFY_FAILED
+- Task: EvidenceFit Vercel
+- Summary: Regression reproduces Next origin failure before repair
+- Evidence: lib/ai-service.test.mjs: 10 passed, 1 failed, expected 503 got 403
+### 10:51 KST — VERIFIED
+- Task: EvidenceFit Vercel
+- Summary: Final source tests and production build pass
+- Evidence: 23 tests passed; npm run build passed
+### 10:51 KST — VERIFIED
+- Task: EvidenceFit Vercel
+- Summary: Harness after origin correction
+- Evidence: scripts/harness_check.ps1 exit=0
+### 10:51 KST — MODIFIED
+- Task: EvidenceFit Vercel
+- Summary: Record local verification and explicit deployment authentication blocker
+- Artifacts: specs/tasks/TASK-EVIDENCEFIT-VERCEL.md
+### 10:51 KST — VERIFIED
+- Task: EvidenceFit Vercel
+- Summary: Local Next production HTTP acceptance
+- Evidence: GET / 200 EvidenceFit; POST missing key 503; no consent 400; foreign origin 403
+### 10:51 KST — VERIFIED
+- Task: EvidenceFit Vercel
+- Summary: Final whitespace and patch validation
+- Evidence: git diff --check exit 0; only CRLF normalization warnings
+### 10:52 KST — VERIFIED
+- Task: EvidenceFit Vercel
+- Summary: Repository verification after origin correction
+- Evidence: scripts/verify.ps1 exit=0
+### 10:52 KST — MODIFIED
+- Task: EvidenceFit Vercel
+- Summary: Record final repository verification: 255 passed; external deployment still pending login
+- Artifacts: specs/tasks/TASK-EVIDENCEFIT-VERCEL.md
+### 11:00 KST — UPLOAD_ATTEMPTED
+- Task: EvidenceFit Vercel
+- Summary: Create dedicated evidencefit project in alefrontier; existing SchemaLens excluded
+### 11:02 KST — MODIFIED
+- Task: EvidenceFit Vercel
+- Summary: Link separate project; explicitly exclude local credentials and build artifacts from upload
+- Artifacts: Git_portfolio/wanted-application-check/.vercel/project.json; Git_portfolio/wanted-application-check/.env.local; Git_portfolio/wanted-application-check/.gitignore; Git_portfolio/wanted-application-check/.vercelignore
+### 11:02 KST — UPLOADED
+- Task: EvidenceFit Vercel
+- Summary: Separate Vercel project created and linked
+- Evidence: Vercel CLI: Success Project evidencefit added (alefrontier); linked alefrontier/evidencefit
+### 11:02 KST — UPLOAD_ATTEMPTED
+- Task: EvidenceFit Vercel
+- Summary: Upload EvidenceFit source to its dedicated preview deployment
+### 11:02 KST — VERIFIED
+- Task: EvidenceFit Vercel
+- Summary: Deployment configuration harness check
+- Evidence: harness_check.ps1 exit=0
+### 11:04 KST — UPLOADED
+- Task: EvidenceFit Vercel
+- Summary: Dedicated EvidenceFit deployment READY; first deployment auto-assigned production, no Gemini key
+- Evidence: dpl_EiKaQgKk9F8tVKL4Mt96TRyvKUky READY; https://evidencefit.vercel.app
+### 11:04 KST — VERIFIED
+- Task: EvidenceFit Vercel
+- Summary: Vercel cloud build and environment listing
+- Evidence: Next.js cloud build passed; evidencefit env ls: no environment variables
+### 11:04 KST — VERIFY_FAILED
+- Task: EvidenceFit Vercel
+- Summary: Unrelated worker heartbeat timing test failed during full suite
+- Evidence: verify.ps1: 235 passed, 1 failed; test_worker_refreshes_heartbeat_during_a_long_running_model_call
+### 11:04 KST — VERIFIED
+- Task: EvidenceFit Vercel
+- Summary: Live dedicated deployment HTTP verification
+- Evidence: evidencefit.vercel.app GET 200 EvidenceFit true SchemaLens false; POST no key 503; no consent 400; foreign origin 403
+### 11:05 KST — MODIFIED
+- Task: EvidenceFit Vercel
+- Summary: Record deployment receipt, live HTTP checks, and remaining Gemini configuration
+- Artifacts: specs/tasks/TASK-EVIDENCEFIT-VERCEL.md
+### 11:05 KST — VERIFIED
+- Task: EvidenceFit Vercel
+- Summary: Full regression rerun passed; independent projects confirmed
+- Evidence: verify.ps1: 236+18+1=255 passed; previous heartbeat timing failure did not recur; Vercel project ls lists both evidencefit and unchanged wanted-ai-championship-2026
+### 11:12 KST — UPLOAD_ATTEMPTED
+- Task: EvidenceFit Vercel
+- Summary: Deploy protected preview with user-configured Gemini secret; no credential extraction
+### 11:13 KST — VERIFIED
+- Task: EvidenceFit Gemini
+- Summary: Harness check
+- Evidence: harness_check.ps1 passed
+### 11:15 KST — MODIFIED
+- Task: EvidenceFit Gemini
+- Summary: Add static sanitized provider error categories; never expose upstream body or key
+- Artifacts: Git_portfolio/wanted-application-check/lib/ai-service.ts; Git_portfolio/wanted-application-check/lib/ai-service.test.mjs
+### 11:15 KST — UPLOADED
+- Task: EvidenceFit Gemini
+- Summary: Secret-enabled preview build ready
+- Evidence: dpl_5dH17P6UxCgRHXQRc2r71qNyW5im READY
+### 11:15 KST — VERIFY_FAILED
+- Task: EvidenceFit Gemini
+- Summary: Live synthetic analysis rejected by provider; production promotion withheld
+- Evidence: Preview /api/analyze returned sanitized AI connection error
+### 11:15 KST — UPLOAD_ATTEMPTED
+- Task: EvidenceFit Gemini
+- Summary: Preview deployment for safe upstream status classification
+### 11:15 KST — VERIFIED
+- Task: EvidenceFit Gemini
+- Summary: Provider error regression tests
+- Evidence: 23 Node tests passed
+### 11:17 KST — MODIFIED
+- Task: EvidenceFit Gemini
+- Summary: Distinguish allowlisted invalid/expired key reason without provider body disclosure
+- Artifacts: Git_portfolio/wanted-application-check/lib/ai-service.ts; Git_portfolio/wanted-application-check/lib/ai-service.test.mjs
+### 11:17 KST — UPLOADED
+- Task: EvidenceFit Gemini
+- Summary: Status-classifying preview READY
+- Evidence: dpl_41AiytpYDusvcThBoXvLcXS12jq7
+### 11:17 KST — VERIFY_FAILED
+- Task: EvidenceFit Gemini
+- Summary: Provider rejects synthetic request with HTTP 400
+- Evidence: Preview /api/analyze static message: supplier HTTP 400
+### 11:17 KST — UPLOAD_ATTEMPTED
+- Task: EvidenceFit Gemini
+- Summary: Deploy final bounded invalid-key diagnostic preview
+### 11:17 KST — VERIFIED
+- Task: EvidenceFit Gemini
+- Summary: Final diagnosis regression and harness checks
+- Evidence: 24 Node tests passed; harness_check.ps1 passed
+### 11:21 KST — MODIFIED
+- Task: EvidenceFit Gemini
+- Summary: Record provider rejection and stop after three bounded unsuccessful live checks
+- Artifacts: specs/tasks/TASK-EVIDENCEFIT-VERCEL.md
+### 11:21 KST — UPLOADED
+- Task: EvidenceFit Gemini
+- Summary: Latest protected diagnostic preview ready; production not promoted
+- Evidence: dpl_3aizryBmbhAhPndRADX8nwDRWn5s READY
+### 11:21 KST — VERIFY_FAILED
+- Task: EvidenceFit Gemini
+- Summary: Gemini live inference blocked; no invalid-key proof
+- Evidence: Third synthetic request: upstream HTTP 400; invalid/expired key reason not matched
+### 11:21 KST — VERIFIED
+- Task: EvidenceFit Gemini
+- Summary: Earlier full regression and cloud builds
+- Evidence: verify.ps1 prior two runs 255 passed each; latest Vercel Next build and types passed
+### 11:21 KST — VERIFIED
+- Task: EvidenceFit Gemini
+- Summary: Final full regression passed
+- Evidence: verify.ps1: 236+18+1=255 passed; no live Gemini success claimed
+### 11:26 KST — MODIFIED
+- Task: EvidenceFit Gemini diagnosis
+- Summary: Preview-only finite error classification without raw provider text
+- Artifacts: Git_portfolio/wanted-application-check/lib/ai-service.ts
+### 11:26 KST — UPLOAD_ATTEMPTED
+- Task: EvidenceFit Gemini diagnosis
+- Summary: Deploy bounded diagnostic preview
+### 11:32 KST — MODIFIED
+- Task: EvidenceFit Gemini diagnosis
+- Summary: Extend preview diagnostic with fixed vocabulary only; no arbitrary response words
+- Artifacts: Git_portfolio/wanted-application-check/lib/ai-service.ts
+### 11:32 KST — UPLOADED
+- Task: EvidenceFit Gemini diagnosis
+- Summary: Previous diagnostic preview ready
+- Evidence: dpl_Ck4PkEn9sPkadzxz7xd4NQr1h8qx
+### 11:32 KST — UPLOAD_ATTEMPTED
+- Task: EvidenceFit Gemini diagnosis
+- Summary: Deploy standard-error-vocabulary probe
+### 11:36 KST — MODIFIED
+- Task: EvidenceFit Gemini diagnosis
+- Summary: Temporary one-variable probe: omit provider JSON schema; retain local strict validation
+- Artifacts: Git_portfolio/wanted-application-check/lib/ai-service.ts
+### 11:36 KST — UPLOADED
+- Task: EvidenceFit Gemini diagnosis
+- Summary: Vocabulary preview ready
+- Evidence: dpl_Fx6HzMiEc4XYqy6HnTfbG7pgfSDR
+### 11:36 KST — VERIFY_FAILED
+- Task: EvidenceFit Gemini diagnosis
+- Summary: Google reports generic INVALID_ARGUMENT only
+- Evidence: Synthetic call HTTP 400; allowlisted terms invalid_argument,error,message,invalid,argument,request
+### 11:36 KST — UPLOAD_ATTEMPTED
+- Task: EvidenceFit Gemini diagnosis
+- Summary: Deploy schema-omission comparison preview only
+### 11:40 KST — MODIFIED
+- Task: EvidenceFit Gemini diagnosis
+- Summary: Remove rejected provider schema and temporary diagnostic output; retain strict local contract and regression assertion
+- Artifacts: Git_portfolio/wanted-application-check/lib/ai-service.ts; Git_portfolio/wanted-application-check/lib/ai-service.test.mjs; Git_portfolio/wanted-application-check/AI_SETUP.md
+### 11:40 KST — VERIFIED
+- Task: EvidenceFit Gemini diagnosis
+- Summary: Controlled live comparison succeeds without responseJsonSchema
+- Evidence: Same key/model/job/experience; schema present HTTP400 INVALID_ARGUMENT, schema absent valid schemaVersion1.0 collaboration result
+### 11:40 KST — UPLOADED
+- Task: EvidenceFit Gemini diagnosis
+- Summary: Schema-omission preview ready
+- Evidence: dpl_C4gHHpvrcvjopTYt9k81Kpve38y6
+### 11:40 KST — VERIFIED
+- Task: EvidenceFit Gemini diagnosis
+- Summary: Harness and analysis regressions
+- Evidence: harness_check.ps1 passed; Node tests 24 passed
+### 11:40 KST — UPLOAD_ATTEMPTED
+- Task: EvidenceFit Gemini diagnosis
+- Summary: Deploy cleaned Preview with JSON mode and strict local validation
+### 11:41 KST — MODIFIED
+- Task: EvidenceFit Gemini diagnosis
+- Summary: Document controlled comparison and local-contract enforcement tradeoff
+- Artifacts: Git_portfolio/wanted-application-check/DECISIONS.md
+### 11:42 KST — MODIFIED
+- Task: EvidenceFit Gemini diagnosis
+- Summary: Record controlled root-cause evidence and remaining production boundary
+- Artifacts: specs/tasks/TASK-EVIDENCEFIT-VERCEL.md
+### 11:42 KST — UPLOADED
+- Task: EvidenceFit Gemini diagnosis
+- Summary: Clean Preview READY with JSON mode and strict local validation
+- Evidence: dpl_7bLktkwNkdRZ48NyTfgFVXkr4N9k
+### 11:42 KST — VERIFIED
+- Task: EvidenceFit Gemini diagnosis
+- Summary: Live negative cases and final regressions passed
+- Evidence: Negative collaboration/presentation both 확인 필요 with exact source quotes; Node 24 passed; cloud build passed; verify.ps1 255 passed; git diff --check passed
+### 11:45 KST — UPLOAD_ATTEMPTED
+- Task: EvidenceFit production acceptance
+- Summary: User approved sequential production deployment and acceptance checks; only evidencefit target
+### 11:50 KST — UPLOADED
+- Task: EvidenceFit production acceptance
+- Summary: Corrected EvidenceFit deployed to production; SchemaLens untouched.
+- Evidence: Vercel READY dpl_CW4UcyrMCKHEVrEk7mPo4vrTDq9r; alias https://evidencefit.vercel.app
+### 11:50 KST — VERIFIED
+- Task: EvidenceFit production acceptance
+- Summary: Harness and full repository verification passed.
+- Evidence: harness_check.ps1 PASS; verify.ps1 exit 0: 236 + 18 + 1 = 255 passed.
+### 11:54 KST — MODIFIED
+- Task: EvidenceFit production acceptance
+- Summary: Recorded production receipt, browser acceptance evidence and unresolved submission gates.
+- Artifacts: specs/tasks/TASK-EVIDENCEFIT-VERCEL.md
+### 11:54 KST — VERIFY_FAILED
+- Task: EvidenceFit production acceptance
+- Summary: Initial browser inference failed; manual identical-input retry succeeded, upstream cause unconfirmed.
+- Evidence: Production UI displayed generic provider connection failure on first two-requirement run. No provider status or raw body collected.
+### 11:54 KST — VERIFIED
+- Task: EvidenceFit production acceptance
+- Summary: Observed source review, draft flow, negative inputs, cancel/reset, mobile layout and public API guards.
+- Evidence: Anonymous analysis HTTP 200; no consent 400; wrong Origin 403; homepage 200; seven JS resources no Google key pattern; browser review and source-only draft observed. Clipboard payload and global quota not verified.
+### 11:55 KST — VERIFIED
+- Task: EvidenceFit production acceptance
+- Summary: EvidenceFit analysis, source-contract and draft regression tests passed.
+- Evidence: node --experimental-strip-types --test lib/ai-service.test.mjs lib/analysis-contract.test.mjs lib/evidence.test.mjs: 24 passed, 0 failed.
+### 11:55 KST — VERIFIED
+- Task: EvidenceFit production acceptance
+- Summary: Final harness check passed after acceptance record update.
+- Evidence: scripts/harness_check.ps1: 10 required artifacts and policy links verified.
+### 11:56 KST — VERIFIED
+- Task: EvidenceFit production acceptance
+- Summary: Final full repository verification passed after production acceptance documentation.
+- Evidence: scripts/verify.ps1 exit 0: 236 passed in 75.14s; 18 passed; isolated GUI 1 passed. Total 255.
+### 12:05 KST — MODIFIED
+- Task: EvidenceFit zero-cost safeguards
+- Summary: Added fail-closed remote AI regression before implementation.
+- Artifacts: Git_portfolio/wanted-application-check/lib/ai-service.test.mjs
+### 12:05 KST — VERIFY_FAILED
+- Task: EvidenceFit zero-cost safeguards
+- Summary: Regression reproduced missing server-side opt-in gate using mock provider only.
+- Evidence: ai-service.test.mjs: 12 passed, new gate test failed Missing expected rejection; no real API calls.
+### 12:07 KST — MODIFIED
+- Task: EvidenceFit zero-cost safeguards
+- Summary: Remote AI defaults off at provider boundary; server opt-in and matching UI pause notice. No billing claim or secret exposed.
+- Artifacts: Git_portfolio/wanted-application-check/lib/ai-service.ts; Git_portfolio/wanted-application-check/app/api/analyze/route.ts; Git_portfolio/wanted-application-check/app/page.tsx; Git_portfolio/wanted-application-check/app/evidencefit.tsx
+### 12:08 KST — VERIFIED
+- Task: EvidenceFit zero-cost safeguards
+- Summary: Default-off provider gate and existing analysis tests passed with mocks only.
+- Evidence: 25 Node tests passed, 0 failed; disabled or malformed opt-in produced zero provider calls.
+### 12:08 KST — VERIFY_FAILED
+- Task: EvidenceFit zero-cost safeguards
+- Summary: Local build could not open .next/trace; no code compilation result from this attempt.
+- Evidence: npm run build: EPERM open .next/trace; retrying with explicit permission.
+### 12:19 KST — MODIFIED
+- Task: EvidenceFit zero-cost safeguards
+- Summary: Documented default-off gate, reactivation prerequisites and old-deployment residual risk.
+- Artifacts: Git_portfolio/wanted-application-check/AI_SETUP.md; Git_portfolio/wanted-application-check/DECISIONS.md
+### 12:19 KST — VERIFIED
+- Task: EvidenceFit zero-cost safeguards
+- Summary: Local production build and TypeScript passed after permission retry.
+- Evidence: npm run build exit 0; Next build compiled, typechecked and generated pages. harness_check.ps1 passed.
+### 12:21 KST — VERIFIED
+- Task: EvidenceFit zero-cost safeguards
+- Summary: Pre-deploy mandatory full verification passed; linked team and exact project checked.
+- Evidence: harness_check.ps1 passed; verify.ps1 exit 0: 236 + 18 + 1 = 255 passed; git diff --check exit 0; Vercel team alefrontier, project evidencefit.
+### 12:21 KST — UPLOAD_ATTEMPTED
+- Task: EvidenceFit zero-cost safeguards
+- Summary: User-approved production AI pause deployment; explicit false runtime/build opt-in, no paid services activated.
+- Artifacts: Git_portfolio/wanted-application-check/app/api/analyze/route.ts
+### 12:22 KST — UPLOADED
+- Task: EvidenceFit zero-cost safeguards
+- Summary: User-approved pause deployed to EvidenceFit production. SchemaLens unchanged.
+- Evidence: READY dpl_7MwuqJeREj9kCLVvxwNrfHyVsrAk; https://evidencefit-7fjqpud4d-alefrontier.vercel.app; alias https://evidencefit.vercel.app; build and runtime EVIDENCEFIT_AI_ENABLED=false.
+### 12:23 KST — MODIFIED
+- Task: EvidenceFit zero-cost safeguards
+- Summary: Recorded pause deployment receipt, passing verification and remaining billing/old-deployment boundaries.
+- Artifacts: specs/tasks/TASK-EVIDENCEFIT-VERCEL.md
+### 12:23 KST — VERIFIED
+- Task: EvidenceFit zero-cost safeguards
+- Summary: Production homepage and server gate confirmed; no live inference test.
+- Evidence: HTTPS homepage 200 and pause marker true; subsequent /api/analyze 503 with expected paused message. Cloud build/typecheck passed.
+### 12:26 KST — VERIFIED
+- Task: EvidenceFit free-tier reactivation
+- Summary: AI service and source/draft tests passed before reactivation.
+- Evidence: 25 Node tests passed with mock provider; harness_check.ps1 passed. No live request yet.
+### 12:26 KST — MODIFIED
+- Task: EvidenceFit free-tier reactivation
+- Summary: Recorded user-provided free-tier screenshot, explicit reactivation authorization and remaining billing evidence boundary.
+- Artifacts: specs/tasks/TASK-EVIDENCEFIT-VERCEL.md
+### 12:27 KST — VERIFIED
+- Task: EvidenceFit free-tier reactivation
+- Summary: Mandatory pre-deployment full verification passed.
+- Evidence: harness_check.ps1 passed; verify.ps1 exit 0 with 236 + 18 + 1 = 255 passed.
+### 12:27 KST — UPLOAD_ATTEMPTED
+- Task: EvidenceFit free-tier reactivation
+- Summary: User-authorized AI reactivation deployment, unchanged key/model/billing, explicit build/runtime opt-in true.
+- Artifacts: Git_portfolio/wanted-application-check/app/api/analyze/route.ts
+### 12:29 KST — UPLOADED
+- Task: EvidenceFit free-tier reactivation
+- Summary: AI opt-in restored on user-authorized production deployment; no billing changes.
+- Evidence: READY dpl_4YEkKMfb45sVt61w4Vx2Goqrgtko; https://evidencefit-3qjvootsh-alefrontier.vercel.app ; alias https://evidencefit.vercel.app. Cloud build/typecheck passed.
+### 12:29 KST — MODIFIED
+- Task: EvidenceFit free-tier reactivation
+- Summary: Recorded successful reactivation and two live synthetic acceptance cases.
+- Artifacts: specs/tasks/TASK-EVIDENCEFIT-VERCEL.md
+### 12:29 KST — VERIFIED
+- Task: EvidenceFit free-tier reactivation
+- Summary: Production homepage and both real inference checks passed without retry.
+- Evidence: Homepage 200 and enabled button; positive API 200 with exact source 근거 있음; negative API 200 with exact source 확인 필요 and questions; assertion script exit 0.
+### 12:46 KST — MODIFIED
+- Task: EvidenceFit career fit and preparation
+- Summary: Added source-grounded role-fit contract, deterministic preparation actions and non-presupposing questions with regression tests.
+- Artifacts: Git_portfolio/wanted-application-check/lib/career-guidance.ts; Git_portfolio/wanted-application-check/lib/career-guidance.test.mjs
+### 12:48 KST — MODIFIED
+- Task: EvidenceFit career fit and preparation
+- Summary: Integrated preferences into one-call AI analysis and added two-axis summary, preparation list, consent copy and preserved review/draft flow.
+- Artifacts: Git_portfolio/wanted-application-check/lib/ai-service.ts; Git_portfolio/wanted-application-check/app/evidencefit.tsx
+### 12:49 KST — MODIFIED
+- Task: EvidenceFit career fit and preparation
+- Summary: Added single-call API preference, invalid input and response contract tests; removed unused client import.
+- Artifacts: Git_portfolio/wanted-application-check/lib/ai-service.test.mjs; Git_portfolio/wanted-application-check/app/evidencefit.tsx
+### 12:54 KST — MODIFIED
+- Task: EvidenceFit career fit and preparation
+- Summary: Recorded scoped plan, compatibility and source-grounding limitations in task and contracts.
+- Artifacts: specs/tasks/TASK-EVIDENCEFIT-CAREER-GUIDANCE.md; Git_portfolio/wanted-application-check/ANALYSIS_CONTRACT.md; Git_portfolio/wanted-application-check/DECISIONS.md
+### 12:54 KST — VERIFIED
+- Task: EvidenceFit career fit and preparation
+- Summary: Focused regression tests and local production build passed.
+- Evidence: 35 Node tests passed; npm run build exit 0 with TypeScript and page generation passed.
+### 12:56 KST — VERIFIED
+- Task: EvidenceFit career fit and preparation
+- Summary: Mandatory full verification and diff whitespace check passed; exact production project checked.
+- Evidence: harness_check.ps1 PASS; verify.ps1 236+18+1=255 passed; git diff --check exit 0; evidencefit prj_YQDO8CflqlLNYVX1vTShh9t3YLpv.
+### 12:56 KST — UPLOAD_ATTEMPTED
+- Task: EvidenceFit career fit and preparation
+- Summary: User-approved tested release to EvidenceFit only; preserve enabled flag and existing billing/key/model.
+- Artifacts: Git_portfolio/wanted-application-check/app/evidencefit.tsx
+### 12:57 KST — UPLOADED
+- Task: EvidenceFit career fit and preparation
+- Summary: Updated EvidenceFit UI and API deployed; existing enabled state preserved.
+- Evidence: READY dpl_A9PSgrSi4LiKjNZz9Ehatx5kjXrF; https://evidencefit-o134ir7gs-alefrontier.vercel.app ; https://evidencefit.vercel.app; cloud build/typecheck passed.
+### 12:59 KST — MODIFIED
+- Task: EvidenceFit career fit and preparation
+- Summary: Recorded production receipt, two actual browser inference cases and precise remaining limitations.
+- Artifacts: specs/tasks/TASK-EVIDENCEFIT-CAREER-GUIDANCE.md
+### 12:59 KST — VERIFIED
+- Task: EvidenceFit career fit and preparation
+- Summary: New intake, two-axis summary, preparation actions and retained evidence/draft flow verified in production.
+- Evidence: Two actual browser analyses: matching data analyst -> 부합/강조할 경험; mismatched UX role and explicitly absent experience -> 불일치/새로 준비할 경험/non-presupposing questions. Fake quote blocked; draft confirmation gate passed; mobile input no horizontal overflow.
+### 13:01 KST — MODIFIED
+- Task: 티스토리 AI 입문 원고 개정
+- Summary: 검수 사항을 반영한 발행용 원고를 Notion에 저장함.
+- Artifacts: https://app.notion.com/p/3deae940862480dcabe0d0f41f6eaea4
+- Evidence: Notion page update receipt: 3deae940-8624-80dc-abe0-d0f41f6eaea4
+- Next action: 티스토리 발행 전 최종 사람 승인
+### 13:02 KST — VERIFIED
+- Task: 티스토리 AI 입문 원고 개정
+- Summary: 저장 후 Notion 페이지를 재조회하여 수정 원고와 기존 이미지를 확인함.
+- Artifacts: https://app.notion.com/p/3deae940862480dcabe0d0f41f6eaea4
+- Evidence: Notion fetch timestamp 2026-09-17T04:01:42.666Z; updated H1, chatgpt.com URL, revised token explanation, no internal review memo.
+- Next action: 티스토리 발행 전 최종 사람 승인
+### 13:07 KST — MODIFIED
+- Task: 티스토리 AI 입문 원고 메타데이터 추가
+- Summary: 발행용 메타 설명, 검색 키워드, 태그, URL 슬러그를 Notion 원고에 추가함.
+- Artifacts: https://app.notion.com/p/3deae940862480dcabe0d0f41f6eaea4
+- Evidence: Notion page update receipt: 3deae940-8624-80dc-abe0-d0f41f6eaea4
+- Next action: 티스토리 발행 화면에 메타 설명과 태그 입력
+### 13:07 KST — VERIFIED
+- Task: 티스토리 AI 입문 원고 메타데이터 추가
+- Summary: 저장 후 Notion 페이지를 재조회하여 메타데이터 섹션을 확인함.
+- Artifacts: https://app.notion.com/p/3deae940862480dcabe0d0f41f6eaea4
+- Evidence: Notion fetch timestamp 2026-09-17T04:07:10.153Z; metadata heading and description present.
+- Next action: 티스토리 발행 화면에 메타 설명과 태그 입력
+### 13:30 KST — MODIFIED
+- Task: Tistory AI Day2-1 Notion draft revision
+- Summary: Replaced the draft with the reviewed, Tistory-structured article.
+- Artifacts: https://app.notion.com/p/AI-1-Day-1-B-2026-09-14-3deae940862480c2a0a8c17668e8ed0c
+- Evidence: Notion editor displayed the updated H2/H3 structure, comparison table, practice, FAQ, meta description, and tags.
+- Next action: Replace the two internal-link placeholders with published URLs, then run the pre-publish pipeline and obtain human approval.
+### 13:30 KST — VERIFIED
+- Task: Tistory AI Day2-1 Notion draft revision
+- Summary: Harness integrity check passed after the Notion draft update.
+- Artifacts: scripts/harness_check.ps1
+- Evidence: Harness check passed: 10 required artifacts and policy links verified.
+- Next action: Run the repository verification suite.
+### 13:33 KST — VERIFY_FAILED
+- Task: Tistory AI Day2-1 Notion draft revision
+- Summary: Repository verification suite did not complete because a Studio GUI test could not locate Tcl/Tk.
+- Artifacts: scripts/verify.ps1
+- Evidence: 236 passed; Studio test failed: _tkinter.TclError: Can't find a usable init.tcl under C:\Users\ahnse\AppData\Local\Python\pythoncore-3.12-64\tcl\tcl8.6.
+- Next action: Repair or configure the local Tcl/Tk runtime, then rerun scripts/verify.ps1.
+### 13:53 KST ??UPLOAD_ATTEMPTED
+- Task: Unity Hub Blogger draft revision
+- Summary: Replacing the Notion draft with corrected, Blogger-ready copy.
+- Artifacts: https://app.notion.com/p/Unity-Unreal-1-Day-1-A-2026-09-14-3deae94086248074beccf4f35ab19eb0
+### 13:56 KST ??UPLOADED
+- Task: Unity Hub Blogger draft revision
+- Summary: Updated Notion draft with current Unity 6.3 LTS guidance and Blogger-ready copy.
+- Artifacts: https://app.notion.com/p/Unity-Unreal-1-Day-1-A-2026-09-14-3deae94086248074beccf4f35ab19eb0
+- Evidence: Notion page displayed revised title, updated body, and official reference URLs after save.
+### 13:59 KST ??VERIFY_FAILED
+- Task: Unity Hub Blogger draft revision
+- Summary: Repository verification run after Notion update.
+- Evidence: harness_check passed; verify.ps1: 236 passed, then 1 studio test failed because Tcl init.tcl is unavailable in the local Python installation.
+- Next action: Repair or configure the local Tcl/Tk runtime before rerunning verify.ps1.
+### 14:07 KST ??UPLOADED
+- Task: Unity Hub Blogger metadata addition
+- Summary: Added Blogger search description, labels, and custom permalink to the Notion draft.
+- Artifacts: https://app.notion.com/p/Unity-Hub-Universal-3D-Unity-6-3deae94086248074beccf4f35ab19eb0
+- Evidence: Notion page displayed the Blogger 발행 정보 block with all three fields after save.
+### 14:34 KST — MODIFIED
+- Task: DE-QA D08 date and leap-year validation
+- Summary: Added strict date-only validation and synthetic D08 boundary evidence.
+- Artifacts: learning/90-day-data-engineering-extreme-qa/csv_intake.py
+### 14:34 KST — MODIFIED
+- Task: DE-QA D08 date and leap-year validation
+- Summary: Added strict date-only validation and synthetic D08 boundary evidence.
+- Artifacts: learning/90-day-data-engineering-extreme-qa/test_csv_intake.py
+### 14:34 KST — MODIFIED
+- Task: DE-QA D08 date and leap-year validation
+- Summary: Added strict date-only validation and synthetic D08 boundary evidence.
+- Artifacts: learning/90-day-data-engineering-extreme-qa/README.md
+### 14:34 KST — MODIFIED
+- Task: DE-QA D08 date and leap-year validation
+- Summary: Added strict date-only validation and synthetic D08 boundary evidence.
+- Artifacts: learning/90-day-data-engineering-extreme-qa/02-technical-analysis.md
+### 14:34 KST — MODIFIED
+- Task: DE-QA D08 date and leap-year validation
+- Summary: Added strict date-only validation and synthetic D08 boundary evidence.
+- Artifacts: learning/90-day-data-engineering-extreme-qa/03-implementation-plan.md
+### 14:34 KST — MODIFIED
+- Task: DE-QA D08 date and leap-year validation
+- Summary: Added strict date-only validation and synthetic D08 boundary evidence.
+- Artifacts: learning/90-day-data-engineering-extreme-qa/samples/d08_valid_leap_day.csv
+### 14:34 KST — MODIFIED
+- Task: DE-QA D08 date and leap-year validation
+- Summary: Added strict date-only validation and synthetic D08 boundary evidence.
+- Artifacts: learning/90-day-data-engineering-extreme-qa/samples/d08_non_leap_year_february_29.csv
+### 14:34 KST — MODIFIED
+- Task: DE-QA D08 date and leap-year validation
+- Summary: Added strict date-only validation and synthetic D08 boundary evidence.
+- Artifacts: learning/90-day-data-engineering-extreme-qa/samples/d08_impossible_calendar_dates.csv
+### 14:34 KST — MODIFIED
+- Task: DE-QA D08 date and leap-year validation
+- Summary: Added strict date-only validation and synthetic D08 boundary evidence.
+- Artifacts: learning/90-day-data-engineering-extreme-qa/samples/d08_compact_iso_date.csv
+### 14:34 KST — MODIFIED
+- Task: DE-QA D08 date and leap-year validation
+- Summary: Added strict date-only validation and synthetic D08 boundary evidence.
+- Artifacts: learning/90-day-data-engineering-extreme-qa/evidence/day-08.md
+### 14:34 KST — VERIFIED
+- Task: DE-QA D08 date and leap-year validation
+- Summary: Focused CSV intake date validation tests passed.
+- Evidence: python -m unittest learning/90-day-data-engineering-extreme-qa/test_csv_intake.py -v: 13 passed, exit 0
+### 14:34 KST — VERIFIED
+- Task: DE-QA D08 date and leap-year validation
+- Summary: Harness contract check passed.
+- Evidence: scripts/harness_check.ps1: exit 0; 10 required artifacts and policy links verified
+### 14:37 KST — VERIFY_FAILED
+- Task: DE-QA D08 date and leap-year validation
+- Summary: Repository verification failed in unrelated PC worker heartbeat timing test.
+- Evidence: scripts/verify.ps1: exit 1; 235 passed, 1 failed (phi-worker/test_pc_auto_worker.py::test_worker_refreshes_heartbeat_during_a_long_running_model_call)
+### 14:38 KST — VERIFIED
+- Task: DE-QA D08 date and leap-year validation
+- Summary: Previously failed heartbeat test passed in isolation, indicating timing-sensitive unrelated failure.
+- Evidence: python -m pytest phi-worker/test_pc_auto_worker.py::test_worker_refreshes_heartbeat_during_a_long_running_model_call -q: 1 passed, exit 0
+### 14:40 KST — VERIFY_FAILED
+- Task: DE-QA D08 date and leap-year validation
+- Summary: Second repository verification reached 236 passing non-Studio tests but Studio GUI test could not initialize Tcl/Tk.
+- Evidence: scripts/verify.ps1: exit 1; 236 passed; phi-worker/test_studio.py::test_control_center_navigation_keeps_studio_editor failed with TclError: missing usable init.tcl
+### 14:40 KST — MODIFIED
+- Task: DE-QA D08 date and leap-year validation
+- Summary: Recorded actual standard-verification failures and held repository-level completion.
+- Artifacts: learning/90-day-data-engineering-extreme-qa/03-implementation-plan.md
+### 14:40 KST — MODIFIED
+- Task: DE-QA D08 date and leap-year validation
+- Summary: Recorded actual standard-verification failures and held repository-level completion.
+- Artifacts: learning/90-day-data-engineering-extreme-qa/evidence/day-08.md
+### 16:18 KST ??VERIFIED
+- Task: Repository commit and push
+- Summary: Harness check completed before commit.
+- Evidence: scripts/harness_check.ps1 exited 0: Harness check passed: 10 required artifacts and policy links verified.
+- Next action: Commit staged repository changes.
+### 16:18 KST ??VERIFY_FAILED
+- Task: Repository commit and push
+- Summary: Full verification stopped at Studio GUI test because the local Python Tcl/Tk runtime lacks init.tcl.
+- Evidence: scripts/verify.ps1 exited 1: 236 tests passed; phi-worker/test_studio.py::test_control_center_navigation_keeps_studio_editor failed with TclError: usable init.tcl not found.
+- Next action: Commit and push requested changes; repair local Tcl/Tk runtime separately.

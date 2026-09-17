@@ -6,6 +6,7 @@ $workspace = Split-Path -Parent $PSScriptRoot
 $worker = Join-Path $workspace 'phi-worker'
 $competition = Join-Path $workspace 'competitions\opencv-ai-competition-2026'
 $wantedCompetition = Join-Path $workspace 'competitions\wanted-ai-championship-2026'
+$toolkit = Join-Path $workspace 'products\01-data-cleaning-toolkit'
 $python = Join-Path $worker '.venv\Scripts\python.exe'
 
 & (Join-Path $PSScriptRoot 'harness_check.ps1')
@@ -16,6 +17,25 @@ if ($LASTEXITCODE -ne 0) {
 if (-not (Test-Path -LiteralPath $python)) {
     throw "Python virtual environment not found: $python. Run phi-worker/setup_pc_environment.ps1 first."
 }
+
+# Data Cleaning Toolkit product gate (TK-005): these are the three commands
+# ISSUES_AND_IMPROVEMENTS.md records as release-acceptance evidence.
+# audit_known_issues.mjs is intentionally excluded — it is a diagnostic
+# script, not an acceptance test (see its own header comment).
+Write-Host 'Data Cleaning Toolkit product gate: 3 verification commands'
+node (Join-Path $toolkit 'test_cleaning_script.mjs')
+if ($LASTEXITCODE -ne 0) {
+    throw 'Data Cleaning Toolkit regression tests failed.'
+}
+& $python (Join-Path $toolkit 'verify_product.py')
+if ($LASTEXITCODE -ne 0) {
+    throw 'Data Cleaning Toolkit product artifact verification failed.'
+}
+& $python (Join-Path $toolkit 'test_formula_parity.py')
+if ($LASTEXITCODE -ne 0) {
+    throw 'Data Cleaning Toolkit formula parity check failed.'
+}
+Write-Host 'Data Cleaning Toolkit product gate passed.'
 
 $tests = @(
     Get-ChildItem -LiteralPath $worker -Filter 'test_*.py' -File | ForEach-Object FullName

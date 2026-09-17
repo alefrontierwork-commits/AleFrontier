@@ -50,3 +50,8 @@ Day 4 defined `record_id` as a 1~64 character identifier that starts with an
 ASCII letter or digit and then uses only letters, digits, hyphens, or underscores.
 An invalid ID or a second occurrence of a valid ID causes the entire file to
 return `REVIEW`. The boundary and duplicate evidence is in [evidence/day-04.md](evidence/day-04.md).
+
+Day 8 fixed the date-only form of the `event_date` contract as `YYYY-MM-DD`.
+Calendar-invalid dates, including February 29 in a non-leap year, return
+`invalid_event_date`; February 29 in a leap year is accepted. The synthetic
+boundary cases and verification record are in [evidence/day-08.md](evidence/day-08.md).

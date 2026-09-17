@@ -2,8 +2,8 @@ import type { Metadata } from 'next';
 import './globals.css';
 
 export const metadata: Metadata = {
-  title: '지원서 진단',
-  description: '공고와 경험을 입력해 지원서 보완 포인트를 확인하는 프로토타입',
+  title: '에비던스핏 | EvidenceFit',
+  description: '채용공고의 요구사항과 실제 경험 원문을 연결하는 근거 검토 도구',
 };
 
 export default function RootLayout({ children }: Readonly<{ children: React.ReactNode }>) {

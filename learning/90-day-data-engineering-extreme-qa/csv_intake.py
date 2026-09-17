@@ -12,6 +12,7 @@ from typing import Any
 
 REQUIRED_COLUMNS = ("record_id", "amount", "event_date")
 RECORD_ID_PATTERN = re.compile(r"^[A-Za-z0-9][A-Za-z0-9_-]{0,63}$")
+EVENT_DATE_PATTERN = re.compile(r"^\d{4}-\d{2}-\d{2}$")
 
 
 def validate_csv(path: Path) -> dict[str, Any]:
@@ -92,9 +93,14 @@ def _validate_row(row: dict[str, str | None], seen_record_ids: set[str]) -> list
     except InvalidOperation:
         issues.append("invalid_amount")
 
+    event_date = row["event_date"] or ""
     try:
-        date.fromisoformat(row["event_date"] or "")
+        is_valid_event_date = bool(EVENT_DATE_PATTERN.fullmatch(event_date))
+        if is_valid_event_date:
+            date.fromisoformat(event_date)
     except ValueError:
+        is_valid_event_date = False
+    if not is_valid_event_date:
         issues.append("invalid_event_date")
     return issues
 
