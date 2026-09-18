@@ -3168,6 +3168,220 @@ This log records observable modification, upload, and verification outcomes; it 
 
 ## 2026-09-18
 
+### 16:38 KST ??MODIFIED
+- Task: WordPress Data Cleaning Toolkit review draft
+- Summary: Rewrote the bilingual draft to match the shipped QA rules, Apps Script behavior, and product limits.
+- Artifacts: docs/wordpress-posts/day1-data-cleaning-review-and-scope.md
+- Next action: Update the corresponding Notion review draft and verify the saved content.
+### 16:39 KST ??MODIFIED
+- Task: WordPress Data Cleaning Toolkit review draft
+- Summary: Applied the reviewed Day 1 bilingual draft to the existing Notion review page and re-fetched the saved content.
+- Artifacts: https://app.notion.com/p/3deae940862481febc62c09398bb84e3
+- Evidence: Notion fetch at 2026-09-18T07:39:32Z returned the revised Day 1 content.
+- Next action: Run a local content-scope check.
+### 16:40 KST ??VERIFIED
+- Task: WordPress Data Cleaning Toolkit review draft
+- Summary: Confirmed revised local copy contains product-accurate QA and scope statements and omits the retired claims.
+- Artifacts: docs/wordpress-posts/day1-data-cleaning-review-and-scope.md
+- Evidence: Content scope check passed: 6 required statements present; 3 retired claims absent.
+- Next action: Await human approval before any WordPress publication.
+### 17:20 KST — MODIFIED
+- Task: PostgreSQL Basics Day 1-B thumbnail
+- Summary: Saved generated white-background thumbnail with PostgreSQL logo and exact English topic. Visually checked title and composition.
+- Artifacts: C:\AleFrontier\output\imagegen\postgresql-basics-day-1b-20260918.png
+### 17:23 KST — MODIFIED
+- Task: PostgreSQL Basics Day 1-B thumbnail alternate
+- Summary: Saved v2 generated thumbnail: white background, PostgreSQL logo left, exact topic right. Visually checked background, text and layout.
+- Artifacts: C:\AleFrontier\output\imagegen\postgresql-basics-day-1b-20260918-v2.png
+### 17:25 KST — UPLOAD_ATTEMPTED
+- Task: PostgreSQL Day 1-B publishing metadata
+- Summary: Updating hidden publishing details to visible meta description, recommended keywords and labels.
+- Artifacts: https://app.notion.com/p/3deae9408624801da863ee69f6e9c1e3
+### 17:25 KST — MODIFIED
+- Task: PostgreSQL Day 1-B publishing metadata
+- Summary: Replaced only publishing metadata with visible bilingual description, keywords and labels; preserved article body.
+- Artifacts: https://app.notion.com/p/3deae9408624801da863ee69f6e9c1e3
+### 17:25 KST — UPLOADED
+- Task: PostgreSQL Day 1-B publishing metadata
+- Summary: Notion metadata update confirmed by fresh fetch.
+- Artifacts: https://app.notion.com/p/3deae9408624801da863ee69f6e9c1e3
+- Evidence: Update receipt page_id 3deae940-8624-801d-a863-ee69f6e9c1e3; readback confirms visible description, keywords and labels; English description 142 characters; article prefix unchanged.
+### 17:25 KST — VERIFIED
+- Task: PostgreSQL Day 1-B publishing metadata
+- Summary: Visible metadata and unchanged article confirmed by Notion readback; harness contract passed.
+- Evidence: Notion readback: description present, keywords present, headings visible, old toggle absent, article unchanged; harness_check.ps1 exit 0, 10 required artifacts and policy links verified.
+### 17:27 KST — VERIFY_FAILED
+- Task: PostgreSQL Day 1-B publishing metadata
+- Summary: Notion content readback passed, but repository-wide verification failed at existing Studio Tcl/Tk initialization boundary.
+- Artifacts: https://app.notion.com/p/3deae9408624801da863ee69f6e9c1e3
+- Evidence: scripts/verify.ps1 exit 1: product gate 32 tests and 132 parity cases passed; non-Studio 236 passed; Studio 17 passed, 1 failed, 1 deselected; test_control_center_navigation_keeps_studio_editor raised TclError: usable init.tcl not found.
+- Next action: Metadata is saved; repository-wide verification requires separate Tcl/Tk environment investigation.
+### 17:31 KST — MODIFIED
+- Task: PostgreSQL thumbnail without day label
+- Summary: Saved v3 using built-in image generation: remove Day 1-B, retain white background, PostgreSQL logo and topic. Visually confirmed no day label.
+- Artifacts: C:\AleFrontier\output\imagegen\postgresql-basics-no-day-v3.png
+### 17:50 KST — UPLOAD_ATTEMPTED
+- Task: PostgreSQL walkthrough environment correction
+- Summary: Correcting Notion exercise to observed commerce/public.orders; separating terminal and psql execution; fresh practice role and measured row counts.
+- Artifacts: https://app.notion.com/p/3deae9408624801da863ee69f6e9c1e3
+### 17:51 KST — MODIFIED
+- Task: PostgreSQL walkthrough environment correction
+- Summary: Updated exercise database and table names to commerce/public.orders and fresh practice role to analystreader.
+- Artifacts: https://app.notion.com/p/3deae9408624801da863ee69f6e9c1e3
+### 17:51 KST — MODIFIED
+- Task: PostgreSQL walkthrough environment correction
+- Summary: Clarified shell versus psql steps; removed assumed three-row result; simplified counts; preserved bilingual article and publishing metadata.
+- Artifacts: https://app.notion.com/p/3deae9408624801da863ee69f6e9c1e3
+### 17:51 KST — UPLOADED
+- Task: PostgreSQL walkthrough environment correction
+- Summary: Corrected walkthrough saved to Notion and re-fetched.
+- Artifacts: https://app.notion.com/p/3deae9408624801da863ee69f6e9c1e3
+- Evidence: Notion update receipt 3deae940-8624-801d-a863-ee69f6e9c1e3. Fresh fetch confirms commerce/public.orders, fresh role analystreader, all five steps, and unchanged publishing metadata.
+### 17:51 KST — VERIFIED
+- Task: PostgreSQL walkthrough environment correction
+- Summary: Nine readback checks passed for document consistency. SQL exercise execution remains pending with user.
+- Evidence: 9/9 JavaScript assertions passed against fetched Notion content: old names absent, connection commands correct, three COUNT(1) statements, shell guidance, no fixed three-row assumption, metadata preserved, five steps present.
+### 18:23 KST — MODIFIED
+- Task: Notion pivot slicer review
+- Summary: Saved beginner walkthrough with source corrections, exact sample totals and SUMIFS explanations
+- Artifacts: outputs/notion-pivot-slicer-review-20260918/article.md
+### 18:24 KST — VERIFIED
+- Task: Notion pivot slicer review
+- Summary: Independent source aggregation and article structure checks passed
+- Evidence: Python exit 0: 90 rows, 15 SUMIFS cached results reconciled, July/August/full-period totals, 10 steps and 3 FAQs checked; no native Excel interaction test
+### 18:24 KST — VERIFIED
+- Task: Notion pivot slicer review
+- Summary: Harness contract check passed
+- Evidence: scripts/harness_check.ps1 exit 0: 10 required artifacts and policy links verified
+### 18:25 KST — UPLOAD_ATTEMPTED
+- Task: Notion pivot slicer review
+- Summary: Updating the requested Notion article with reviewed beginner walkthrough
+- Artifacts: https://app.notion.com/p/3d4ae94086248163a7f1d5b1ef09906b
+### 18:25 KST — MODIFIED
+- Task: Notion pivot slicer review
+- Summary: Saved corrected article and expanded ten-step practice section to Notion
+- Artifacts: https://app.notion.com/p/3d4ae94086248163a7f1d5b1ef09906b
+- Evidence: Notion update_content returned page_id 3d4ae940-8624-8163-a7f1-d5b1ef09906b
+### 18:25 KST — MODIFIED
+- Task: Notion pivot slicer review
+- Summary: Corrected Notion formula code-block language to plain text for copyable Excel formulas
+- Artifacts: https://app.notion.com/p/3d4ae94086248163a7f1d5b1ef09906b
+- Evidence: Notion update_content returned requested page ID
+### 18:26 KST — UPLOADED
+- Task: Notion pivot slicer review
+- Summary: Notion article update confirmed by readback
+- Artifacts: https://app.notion.com/p/3d4ae94086248163a7f1d5b1ef09906b
+- Evidence: Notion fetch confirmed 10 steps, 3 FAQs, all SUMIFS formulas, five Microsoft source links and unchanged attachment
+### 18:26 KST — VERIFIED
+- Task: Notion pivot slicer review
+- Summary: Post-edit Notion content and preservation checks passed
+- Evidence: All 10 readback assertions passed: steps, FAQs, formulas, code-block format, attachment, image, nesting, unknown blocks, sources and database properties
+### 18:26 KST — VERIFY_FAILED
+- Task: Notion pivot slicer review
+- Summary: Repository-wide verification failed in an unrelated Tkinter GUI startup test
+- Evidence: scripts/verify.ps1 exit 1: 236 core tests passed; Studio 17 passed and 1 failed; TclError cannot find usable init.tcl
+### 19:31 KST — VERIFIED
+- Task: WordPress article factual review
+- Summary: Read-only inspection confirmed workbook QA formula references and row boundary; identified discrepancies in article claims.
+- Artifacts: products/01-data-cleaning-toolkit/data_cleaning_toolkit.xlsx
+- Evidence: PowerShell ZipFile/XML inspection exited 0: K2 and K1001 check CustomerName/Email, quantity/status and date-review helper; K1002 has no formula. This was formula inspection, not recalculation or an Excel/Sheets runtime test.
+### 19:34 KST — VERIFIED
+- Task: WordPress portfolio article revision
+- Summary: Existing Apps Script regression suite passed.
+- Artifacts: products/01-data-cleaning-toolkit/test_cleaning_script.mjs
+- Evidence: node products/01-data-cleaning-toolkit/test_cleaning_script.mjs: exit 0, 32 passed, 0 failed, 0 skipped. Google services are mocked; this is not a live Sheets execution.
+### 19:36 KST — UPLOAD_ATTEMPTED
+- Task: WordPress portfolio article revision
+- Summary: Submitted the revised portfolio article to the user-designated Notion page.
+- Artifacts: https://app.notion.com/p/3deae9408624800fac97c9c231c784f1
+- Evidence: Notion update_content called with the fetched original body and revised article.
+### 19:36 KST — MODIFIED
+- Task: WordPress portfolio article revision
+- Summary: Updated article body to explain problem cases, design choices, implemented behavior and bounded test evidence.
+- Artifacts: https://app.notion.com/p/3deae9408624800fac97c9c231c784f1
+- Evidence: Notion update_content returned page_id 3deae940-8624-800f-ac97-c9c231c784f1 with isError false.
+### 19:36 KST — UPLOADED
+- Task: WordPress portfolio article revision
+- Summary: Notion acknowledged the article body update.
+- Artifacts: https://app.notion.com/p/3deae9408624800fac97c9c231c784f1
+- Evidence: Notion success receipt: page_id 3deae940-8624-800f-ac97-c9c231c784f1, isError false.
+### 19:36 KST — VERIFIED
+- Task: WordPress portfolio article revision
+- Summary: Read back the saved Notion page and verified the revised article body and heading structure.
+- Artifacts: https://app.notion.com/p/3deae9408624800fac97c9c231c784f1
+- Evidence: Notion fetch last_edited_at 2026-09-18T10:35:53.298Z; body matches submitted text after blank-line and tilde-escape normalization; eight headings present. Schedule properties remain unchanged.
+### 19:40 KST — UPLOAD_ATTEMPTED
+- Task: Bilingual WordPress portfolio article review
+- Summary: Submitted reviewed Korean-English paired article to the designated Notion page.
+- Artifacts: https://app.notion.com/p/3deae9408624800fac97c9c231c784f1
+- Evidence: Notion update_content submitted against the freshly fetched article body.
+### 19:40 KST — MODIFIED
+- Task: Bilingual WordPress portfolio article review
+- Summary: Revised date interpretation conditions, ID normalization and output replacement wording; added English directly below Korean throughout.
+- Artifacts: https://app.notion.com/p/3deae9408624800fac97c9c231c784f1
+- Evidence: Notion acknowledged page_id 3deae940-8624-800f-ac97-c9c231c784f1 with isError false.
+### 19:40 KST — UPLOADED
+- Task: Bilingual WordPress portfolio article review
+- Summary: Notion acknowledged the bilingual article update.
+- Artifacts: https://app.notion.com/p/3deae9408624800fac97c9c231c784f1
+- Evidence: Successful update_content receipt: page_id 3deae940-8624-800f-ac97-c9c231c784f1, isError false.
+### 19:40 KST — VERIFIED
+- Task: Bilingual WordPress portfolio article review
+- Summary: Verified saved Korean-English article against the submitted text and paired language structure.
+- Artifacts: https://app.notion.com/p/3deae9408624800fac97c9c231c784f1
+- Evidence: Notion fetch last_edited_at 2026-09-18T10:40:13.839Z; body matches after blank-line normalization; all 46 Korean-English pairs and eight headings present, with one shared field-name list. Existing 32-test result is retained as prior evidence, not a newly executed test.
+### 20:01 KST — UPLOAD_ATTEMPTED
+- Task: Tistory LLM article revision
+- Summary: Submitted nine section edits to the user-authorized Notion page.
+- Artifacts: https://app.notion.com/p/3deae940862480e786a3e9f026d22d1f
+### 20:01 KST — MODIFIED
+- Task: Tistory LLM article revision
+- Summary: Notion update_content returned success for article and editorial record.
+- Artifacts: https://app.notion.com/p/3deae940862480e786a3e9f026d22d1f
+- Evidence: Notion update response page_id: 3deae940-8624-80e7-86a3-e9f026d22d1f; isError false
+### 20:01 KST — MODIFIED
+- Task: Tistory LLM article revision
+- Summary: Moved prompt before numbered steps so Notion preserves step order 1 through 5.
+- Artifacts: https://app.notion.com/p/3deae940862480e786a3e9f026d22d1f
+- Evidence: Notion update_content returned success.
+### 20:01 KST — UPLOADED
+- Task: Tistory LLM article revision
+- Summary: Saved revised article, official sources, and separate editorial notes to Notion.
+- Artifacts: https://app.notion.com/p/3deae940862480e786a3e9f026d22d1f
+- Evidence: Notion fetch last_edited_at 2026-09-18T11:01:30.245Z; normalized full text matched requested revision; numbered steps 1-5 present.
+### 20:01 KST — VERIFIED
+- Task: Tistory LLM article revision
+- Summary: Read back the Notion page and compared all revised content.
+- Artifacts: https://app.notion.com/p/3deae940862480e786a3e9f026d22d1f
+- Evidence: Full normalized text equality true; outdated all-services-no-login claim removed; editorial record separated. Editorial change only; no code or operational configuration changed.
+### 20:05 KST — MODIFIED
+- Task: LLM blog thumbnail
+- Summary: Saved white-background title and three-logo thumbnail generated using built-in image generation.
+- Artifacts: C:\AleFrontier\output\imagegen\llm-chatgpt-claude-gemini-thumbnail-20260918.png
+### 20:05 KST — VERIFIED
+- Task: LLM blog thumbnail
+- Summary: Checked generated thumbnail text, logo placement, and white background.
+- Artifacts: C:\AleFrontier\output\imagegen\llm-chatgpt-claude-gemini-thumbnail-20260918.png
+- Evidence: Image opened successfully; Korean title and three logos inspected; final image is 1672x941 with opaque white background.
+### 20:07 KST — UPLOAD_ATTEMPTED
+- Task: LLM article metadata
+- Summary: Submitted missing meta description and keywords to the authorized Notion page.
+- Artifacts: https://app.notion.com/p/3deae940862480e786a3e9f026d22d1f
+### 20:07 KST — MODIFIED
+- Task: LLM article metadata
+- Summary: Added separate publication metadata within editorial notes.
+- Artifacts: https://app.notion.com/p/3deae940862480e786a3e9f026d22d1f
+- Evidence: Notion update_content returned page_id 3deae940-8624-80e7-86a3-e9f026d22d1f with isError false.
+### 20:07 KST — UPLOADED
+- Task: LLM article metadata
+- Summary: Notion saved the meta description and keywords.
+- Artifacts: https://app.notion.com/p/3deae940862480e786a3e9f026d22d1f
+- Evidence: Notion readback last_edited_at 2026-09-18T11:07:37.276Z; exact content equality true.
+### 20:07 KST — VERIFIED
+- Task: LLM article metadata
+- Summary: Verified exact metadata insertion and preservation of existing content.
+- Artifacts: https://app.notion.com/p/3deae940862480e786a3e9f026d22d1f
+- Evidence: Fetched content exactly matched original with only the requested metadata section inserted.
 ### 20:11 KST — MODIFIED
 - Task: STATUS-SOURCE-SYNC
 - Summary: 원본 통일 명세와 승인 범위별 동기화 절차 작성
@@ -3752,10 +3966,34 @@ This log records observable modification, upload, and verification outcomes; it 
 - Task: STATUS-SOURCE-SYNC
 - Summary: Tcl 파일 접근 제한 여부를 확인하는 표준 검증 재실행
 - Evidence: scripts/verify.ps1 exit=0; reports/2026-09-18-status-sync/verify-unrestricted.txt
+### 20:26 KST ??MODIFIED
+- Task: N1-N5 알람 반영
+- Summary: N1~N5 각 프로젝트의 다음 사람 행동 알람(scheduled task) 정보를 PROJECT_STATUS.md 활성 작업 표에 추가
+- Artifacts: PROJECT_STATUS.md
+- Next action: 각 알람 실행 시 사람 행동 완료 여부 확인 후 다음 단계 진행
 ### 20:27 KST — MODIFIED
 - Task: STATUS-SOURCE-SYNC
 - Summary: D08 실제 통과·실패 로그와 PAUSED 분리, Vault 연결 확인, Notion URI 보존 규칙 반영
 - Artifacts: PROJECT_STATUS.md; learning/90-day-data-engineering-extreme-qa/evidence/day-08.md; docs/status-sync-contract.md
+### 20:27 KST — UPLOAD_ATTEMPTED
+- Task: Notion Tistory AI article revision
+- Summary: Submitted nine approved section edits through Notion update_content.
+- Artifacts: https://app.notion.com/p/3deae9408624800f9a68d2c55379e2a8
+### 20:27 KST — MODIFIED
+- Task: Notion Tistory AI article revision
+- Summary: Updated article concepts, exercises, editorial copy and source links.
+- Artifacts: https://app.notion.com/p/3deae9408624800f9a68d2c55379e2a8
+- Evidence: Notion update_content returned page_id 3deae940-8624-800f-9a68-d2c55379e2a8 without error.
+### 20:27 KST — UPLOADED
+- Task: Notion Tistory AI article revision
+- Summary: Notion content update confirmed by read-back.
+- Artifacts: https://app.notion.com/p/3deae9408624800f9a68d2c55379e2a8
+- Evidence: Notion fetch last edited 2026-09-18T11:27:05.974Z; exact body match with submitted revision.
+### 20:27 KST — VERIFIED
+- Task: Notion Tistory AI article revision
+- Summary: Read-back comparison passed: article text, heading structure and five source links.
+- Artifacts: https://app.notion.com/p/3deae9408624800f9a68d2c55379e2a8
+- Evidence: Exact body match; H1=1, H2=9, H3=3; five source links; internal publication notes removed; schedule and completion properties preserved.
 ### 20:27 KST — UPLOAD_ATTEMPTED
 - Task: STATUS-SOURCE-SYNC
 - Summary: Notion D05D06 현재 상태와 원본 URI 정확 보존
@@ -3913,3 +4151,53 @@ This log records observable modification, upload, and verification outcomes; it 
 - Task: STATUS-SOURCE-SYNC
 - Summary: Git 보존 영수증과 최종 완료 기록 저장
 - Artifacts: C:\AleFrontier\reports\2026-09-18-status-sync\GIT_RECEIPT.md
+### 20:38 KST ??MODIFIED
+- Task: Blog review requirements
+- Summary: Require an explicit meta description and keyword list in every blog review; supply them when missing.
+- Artifacts: AGENTS.md
+### 20:38 KST ??MODIFIED
+- Task: Blog review requirements
+- Summary: Saved task scope and acceptance criteria.
+- Artifacts: specs/tasks/TASK-blog-review-metadata-20260918.md
+### 20:38 KST ??VERIFY_FAILED
+- Task: Blog review requirements
+- Summary: Guidance validator could not start using the WindowsApps Python alias.
+- Evidence: python validate --file AGENTS.md: process startup failed; no validation ran.
+### 20:38 KST ??VERIFIED
+- Task: Blog review requirements
+- Summary: Harness contract check passed.
+- Evidence: scripts/harness_check.ps1: 10 required artifacts and policy links verified.
+### 20:39 KST ??VERIFIED
+- Task: Blog review requirements
+- Summary: Guidance validator passed using the project Python environment.
+- Evidence: seed_project_guidance.py validate --file AGENTS.md: valid true, errors empty.
+### 20:39 KST ??VERIFIED
+- Task: Blog review requirements
+- Summary: Changed guidance has no whitespace errors.
+- Evidence: git diff --check -- AGENTS.md specs/tasks/TASK-blog-review-metadata-20260918.md: exit 0.
+### 20:40 KST ??VERIFY_FAILED
+- Task: Blog review requirements
+- Summary: Full verification reached an unrelated Studio GUI environment failure.
+- Evidence: scripts/verify.ps1: product gate passed; main suite 236 passed; Studio 17 passed, 1 failed, 1 deselected. Tkinter could not find usable init.tcl.
+### 20:40 KST ??MODIFIED
+- Task: Blog review requirements
+- Summary: Recorded passing guidance checks and the full verification environment failure.
+- Artifacts: specs/tasks/TASK-blog-review-metadata-20260918.md
+### 20:42 KST — UPLOAD_ATTEMPTED
+- Task: Notion article metadata
+- Summary: Submitted meta description and keywords to existing article.
+- Artifacts: https://app.notion.com/p/3deae9408624800f9a68d2c55379e2a8
+### 20:42 KST — MODIFIED
+- Task: Notion article metadata
+- Summary: Appended meta description, core and related keywords, and ten Tistory tags.
+- Artifacts: https://app.notion.com/p/3deae9408624800f9a68d2c55379e2a8
+- Evidence: Notion insert_content returned the target page ID without error.
+### 20:42 KST — UPLOADED
+- Task: Notion article metadata
+- Summary: Metadata addition confirmed by Notion read-back.
+- Artifacts: https://app.notion.com/p/3deae9408624800f9a68d2c55379e2a8
+- Evidence: Notion fetch confirms the exact appended metadata section.
+### 20:42 KST — VERIFIED
+- Task: Notion article metadata
+- Summary: Read-back comparison confirmed metadata and preserved existing article.
+- Evidence: previousBodyPreserved=true; metadataSaved=true; ten comma-separated Tistory tags.
