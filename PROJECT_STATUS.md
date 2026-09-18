@@ -51,6 +51,7 @@
 - 현재 판정: 원고 작성·검수 기록과 실제 발행 상태를 분리. 이번에 대조한 원고의 실제 발행 근거는 미확인.
 - 보류 조건: 게시 URL과 발행 확인 근거가 없으면 발행 완료 확정 보류. 원고 페이지의 완료 체크는 발행 증빙이 아님.
 - 다음 행동: 원고별 작성 상태·검수 상태·발행 상태·게시 URL·확인일을 기록. 기존 발행 일정과 원고 본문은 보존.
+- 2026-09-18 추가: 블로그 검수 시 메타 설명·키워드 목록 포함을 사용자 요청으로 AGENTS.md에 상시 규칙화([specs/tasks/TASK-blog-review-metadata-20260918.md](specs/tasks/TASK-blog-review-metadata-20260918.md)). Data Cleaning Toolkit 1편 검수 초안([docs/wordpress-posts/day1-data-cleaning-review-and-scope.md](docs/wordpress-posts/day1-data-cleaning-review-and-scope.md)) 작성 완료, 게시 미승인 상태.
 - 근거: [docs/blog-publication-status.md](docs/blog-publication-status.md)
 
 <!-- /current:BLOG -->
@@ -65,11 +66,11 @@
 
 | 작업 | 현재 상태·다음 행동 | 유지할 일정·경계 |
 |---|---|---|
-| N1 Monad Metropolis | D01 트랙·문제 확정 완료. 가입·지갑·테스트넷 준비 후 D02. 알람 9/22 09:00(`n1-monad-testnet-signup-reminder`) | D02 9/23, 마감 10/13. 시작 전체 완료 아님 |
-| N2 Hack Apertus | D01·D02 완료. HF 토큰 발급·스모크·실험 보류. 알람 9/30 09:00(`n2-hackapertus-hftoken-reminder`) | 사용자 토큰 발급 의사 확인 후 재개. 마감 10/16 12:00 CEST |
+| N1 Monad Metropolis | 트랙(04 신뢰·정체성·AI 인프라)·문제 정의·ERC-8004 SDK 매핑 설계 완료(2026-09-18). 지갑·테스트넷·Pinata 준비는 사람 몫, 준비 확인 후 스모크 테스트(에이전트 등록+피드백 1건) 착수. 알람 9/22 09:00(`n1-monad-testnet-signup-reminder`) | 마감 10/13. 메인넷 배포·실제 MON 매수는 범위 밖 |
+| N2 Hack Apertus | 모델 접근 방식(HF Inference Providers publicai 경로) 확정, 스모크 테스트 스크립트(`scripts/apertus_smoke_test.py`) 작성 완료. `HF_TOKEN` 발급(사람) 전까지 실행 검증 불가. 알람 9/30 09:00(`n2-hackapertus-hftoken-reminder`) | 사용자 토큰 발급 의사 확인 후 재개. 마감 10/16 12:00 CEST |
 | N3 Amazon Developer | 무료 환경·D01 완료, 계정 준비 후 스킬 구조·시뮬레이터. 알람 10/2 09:00(`n3-amazon-developer-signup-reminder`) | 내부 스프린트 10/2~10/15 |
 | N4 Nebius × NVIDIA | 카드·예산 게이트 차단. 승인된 압축 일정 유지. 알람 10/22 09:00(`n4-nebius-card-registration-reminder`) | 10/23~27 제작, 마감 10/30 10:00 PT |
-| N5 NASA Space Apps | 정보 확인 단계 시작 완료, 제작 미착수. 알람 10/27 09:00(`n5-nasa-spaceapps-dataset-reminder`) | 데이터 공개 및 D01 10/28, 행사 11/14~15 |
+| N5 NASA Space Apps | 트랙 확정(Harmonization of MODIS and VIIRS Hot Spots, 2026-09-18). 문제 정의(대상 사용자·성공 지표·범위 밖)는 미작성 — 데이터 전체 공개(10/28) 이후 작성 예정. Notion D01(10/25)과 실제 데이터 공개일(10/28) 불일치 확인, 조정은 사람 결정 대기. 알람 10/27 09:00(`n5-nasa-spaceapps-dataset-reminder`) | 데이터 공개 및 D01 10/28, 행사 11/14~15 |
 | DE·QA D09~D12 | 미착수, 전체 PAUSED 유지 | D13~D90은 개별 대조 전. 10/15 미완수 목록 점검 |
 | SustainableFinance | Sarafu 솔루션 가설 기록, 실제 파이프라인 검증 전 | 10/4 공식 일정 확인, 10/16 부트캠프 전 조직 측 안내 대기 |
 | OpenProof·제품 02~04 | 제작·검수 기록 보존. 외부 게시 완료로 확대하지 않음 | 작업별 검증·승인 기준 적용 |
