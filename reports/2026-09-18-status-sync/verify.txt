@@ -1,0 +1,255 @@
+Harness check passed: 10 required artifacts and policy links verified.
+Data Cleaning Toolkit product gate: 3 verification commands
+✔ dot separator parses as DD.MM.YYYY (European) and does not roll over the year (4.4553ms)
+✔ REVIEW accepts the only calendar-valid slash interpretation (0.215ms)
+✔ REVIEW accepts DD/MM when MM/DD is calendar-invalid (0.0992ms)
+✔ REVIEW accepts MM/DD when DD/MM is calendar-invalid (0.1082ms)
+✔ ISO YYYY-MM-DD passes through unchanged (0.1049ms)
+✔ D-Mon-YY text format still parses via the native fallback (0.1ms)
+✔ two-digit year normalizes into the 2000s (0.0739ms)
+✔ impossible day-of-month (Feb 31) is rejected instead of rolling into March (0.0932ms)
+✔ Feb 29 on a non-leap year is rejected instead of rolling into March 1 (1.3146ms)
+✔ Feb 29 on a leap year is accepted (0.4546ms)
+✔ invalid ISO month is rejected instead of rolling into the next year (0.1883ms)
+✔ unparseable text returns null (0.0988ms)
+✔ a real Date object is formatted directly (0.5147ms)
+✔ genuinely ambiguous slash date is rejected rather than assigned a default (0.1294ms)
+✔ MM/DD resolves an ambiguous slash date consistently (0.1077ms)
+✔ DD/MM resolves an ambiguous slash date consistently (0.2146ms)
+✔ an invalid convention falls back to REVIEW (0.0915ms)
+✔ unambiguous slash date (day > 12) is not flagged even though it was swapped (0.0838ms)
+✔ dot-separated DD.MM.YYYY is not flagged (fixed convention, not a guess) (0.0721ms)
+✔ same day and month number is not ambiguous (0.0874ms)
+✔ ISO dates are never flagged as ambiguous (0.1104ms)
+✔ unparseable dates are not flagged as ambiguous (0.0698ms)
+✔ titleCaseName capitalizes after an apostrophe (surname prefix) (0.2419ms)
+✔ titleCaseName capitalizes after a hyphen (0.134ms)
+✔ titleCaseName normalizes all-caps input (0.0894ms)
+✔ titleCaseName collapses repeated internal whitespace (0.0853ms)
+✔ blank OrderIDs are kept rather than treated as duplicate records (1.5338ms)
+✔ nonblank row with missing OrderID and customer name is retained for review (0.5895ms)
+✔ prototype-like OrderIDs remain distinct records instead of inherited object keys (0.7562ms)
+✔ runCleaning end-to-end: normalizes rows and tallies the Change Log correctly (0.6853ms)
+✔ runCleaning expands a small Cleaned tab before writing a larger result (0.7744ms)
+✔ runCleaning applies the Settings date convention to every row (0.6269ms)
+ℹ tests 32
+ℹ suites 0
+ℹ pass 32
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 23.4168
+Product verification passed: 13 source artifacts and a current three-file buyer ZIP, 5 workbook tabs, matching 33-row synthetic CSV and workbook samples, 27,000 formulas for 1,000-row QA coverage, Settings date convention, Date Note output, and usage-guide contract.
+Formula parity passed: 132 workbook/App Script cases.
+Data Cleaning Toolkit product gate passed.
+AleFrontier verification: 48 test files
+........................................................................ [ 30%]
+........................................................................ [ 61%]
+........................................................................ [ 91%]
+....................                                                     [100%]
+============================== warnings summary ===============================
+phi-worker/test_team_pilot.py::test_real_commands_stop_at_quality_and_do_not_repeat
+  C:\AleFrontier\phi-worker\.venv\Lib\site-packages\_pytest\threadexception.py:58: PytestUnhandledThreadExceptionWarning: Exception in thread Thread-289 (_readerthread)
+  
+  Traceback (most recent call last):
+    File "C:\Users\ahnse\AppData\Local\Python\pythoncore-3.12-64\Lib\threading.py", line 1075, in _bootstrap_inner
+      self.run()
+    File "C:\Users\ahnse\AppData\Local\Python\pythoncore-3.12-64\Lib\threading.py", line 1012, in run
+      self._target(*self._args, **self._kwargs)
+    File "C:\Users\ahnse\AppData\Local\Python\pythoncore-3.12-64\Lib\subprocess.py", line 1599, in _readerthread
+      buffer.append(fh.read())
+                    ^^^^^^^^^
+  UnicodeDecodeError: 'cp949' codec can't decode byte 0xec in position 425: illegal multibyte sequence
+  
+  Enable tracemalloc to get traceback where the object was allocated.
+  See https://docs.pytest.org/en/stable/how-to/capture-warnings.html#resource-warnings for more info.
+    warnings.warn(pytest.PytestUnhandledThreadExceptionWarning(msg))
+
+phi-worker/test_team_pilot.py::test_real_commands_stop_at_quality_and_do_not_repeat
+  C:\AleFrontier\phi-worker\.venv\Lib\site-packages\_pytest\threadexception.py:58: PytestUnhandledThreadExceptionWarning: Exception in thread Thread-283 (_readerthread)
+  
+  Traceback (most recent call last):
+    File "C:\Users\ahnse\AppData\Local\Python\pythoncore-3.12-64\Lib\threading.py", line 1075, in _bootstrap_inner
+      self.run()
+    File "C:\Users\ahnse\AppData\Local\Python\pythoncore-3.12-64\Lib\threading.py", line 1012, in run
+      self._target(*self._args, **self._kwargs)
+    File "C:\Users\ahnse\AppData\Local\Python\pythoncore-3.12-64\Lib\subprocess.py", line 1599, in _readerthread
+      buffer.append(fh.read())
+                    ^^^^^^^^^
+  UnicodeDecodeError: 'cp949' codec can't decode byte 0xec in position 425: illegal multibyte sequence
+  
+  Enable tracemalloc to get traceback where the object was allocated.
+  See https://docs.pytest.org/en/stable/how-to/capture-warnings.html#resource-warnings for more info.
+    warnings.warn(pytest.PytestUnhandledThreadExceptionWarning(msg))
+
+phi-worker/test_team_pilot.py::test_failure_or_skip_blocks_and_no_automatic_retry[raise SystemExit(7)]
+  C:\AleFrontier\phi-worker\.venv\Lib\site-packages\_pytest\threadexception.py:58: PytestUnhandledThreadExceptionWarning: Exception in thread Thread-301 (_readerthread)
+  
+  Traceback (most recent call last):
+    File "C:\Users\ahnse\AppData\Local\Python\pythoncore-3.12-64\Lib\threading.py", line 1075, in _bootstrap_inner
+      self.run()
+    File "C:\Users\ahnse\AppData\Local\Python\pythoncore-3.12-64\Lib\threading.py", line 1012, in run
+      self._target(*self._args, **self._kwargs)
+    File "C:\Users\ahnse\AppData\Local\Python\pythoncore-3.12-64\Lib\subprocess.py", line 1599, in _readerthread
+      buffer.append(fh.read())
+                    ^^^^^^^^^
+  UnicodeDecodeError: 'cp949' codec can't decode byte 0xec in position 425: illegal multibyte sequence
+  
+  Enable tracemalloc to get traceback where the object was allocated.
+  See https://docs.pytest.org/en/stable/how-to/capture-warnings.html#resource-warnings for more info.
+    warnings.warn(pytest.PytestUnhandledThreadExceptionWarning(msg))
+
+phi-worker/test_team_pilot.py::test_failure_or_skip_blocks_and_no_automatic_retry[raise SystemExit(7)]
+  C:\AleFrontier\phi-worker\.venv\Lib\site-packages\_pytest\threadexception.py:58: PytestUnhandledThreadExceptionWarning: Exception in thread Thread-295 (_readerthread)
+  
+  Traceback (most recent call last):
+    File "C:\Users\ahnse\AppData\Local\Python\pythoncore-3.12-64\Lib\threading.py", line 1075, in _bootstrap_inner
+      self.run()
+    File "C:\Users\ahnse\AppData\Local\Python\pythoncore-3.12-64\Lib\threading.py", line 1012, in run
+      self._target(*self._args, **self._kwargs)
+    File "C:\Users\ahnse\AppData\Local\Python\pythoncore-3.12-64\Lib\subprocess.py", line 1599, in _readerthread
+      buffer.append(fh.read())
+                    ^^^^^^^^^
+  UnicodeDecodeError: 'cp949' codec can't decode byte 0xec in position 425: illegal multibyte sequence
+  
+  Enable tracemalloc to get traceback where the object was allocated.
+  See https://docs.pytest.org/en/stable/how-to/capture-warnings.html#resource-warnings for more info.
+    warnings.warn(pytest.PytestUnhandledThreadExceptionWarning(msg))
+
+phi-worker/test_team_pilot.py::test_failure_or_skip_blocks_and_no_automatic_retry[print('1 passed, 1 skipped')]
+  C:\AleFrontier\phi-worker\.venv\Lib\site-packages\_pytest\threadexception.py:58: PytestUnhandledThreadExceptionWarning: Exception in thread Thread-313 (_readerthread)
+  
+  Traceback (most recent call last):
+    File "C:\Users\ahnse\AppData\Local\Python\pythoncore-3.12-64\Lib\threading.py", line 1075, in _bootstrap_inner
+      self.run()
+    File "C:\Users\ahnse\AppData\Local\Python\pythoncore-3.12-64\Lib\threading.py", line 1012, in run
+      self._target(*self._args, **self._kwargs)
+    File "C:\Users\ahnse\AppData\Local\Python\pythoncore-3.12-64\Lib\subprocess.py", line 1599, in _readerthread
+      buffer.append(fh.read())
+                    ^^^^^^^^^
+  UnicodeDecodeError: 'cp949' codec can't decode byte 0xec in position 425: illegal multibyte sequence
+  
+  Enable tracemalloc to get traceback where the object was allocated.
+  See https://docs.pytest.org/en/stable/how-to/capture-warnings.html#resource-warnings for more info.
+    warnings.warn(pytest.PytestUnhandledThreadExceptionWarning(msg))
+
+phi-worker/test_team_pilot.py::test_failure_or_skip_blocks_and_no_automatic_retry[print('1 passed, 1 skipped')]
+  C:\AleFrontier\phi-worker\.venv\Lib\site-packages\_pytest\threadexception.py:58: PytestUnhandledThreadExceptionWarning: Exception in thread Thread-307 (_readerthread)
+  
+  Traceback (most recent call last):
+    File "C:\Users\ahnse\AppData\Local\Python\pythoncore-3.12-64\Lib\threading.py", line 1075, in _bootstrap_inner
+      self.run()
+    File "C:\Users\ahnse\AppData\Local\Python\pythoncore-3.12-64\Lib\threading.py", line 1012, in run
+      self._target(*self._args, **self._kwargs)
+    File "C:\Users\ahnse\AppData\Local\Python\pythoncore-3.12-64\Lib\subprocess.py", line 1599, in _readerthread
+      buffer.append(fh.read())
+                    ^^^^^^^^^
+  UnicodeDecodeError: 'cp949' codec can't decode byte 0xec in position 425: illegal multibyte sequence
+  
+  Enable tracemalloc to get traceback where the object was allocated.
+  See https://docs.pytest.org/en/stable/how-to/capture-warnings.html#resource-warnings for more info.
+    warnings.warn(pytest.PytestUnhandledThreadExceptionWarning(msg))
+
+phi-worker/test_team_pilot.py::test_pilot_never_claims_another_contract
+  C:\AleFrontier\phi-worker\.venv\Lib\site-packages\_pytest\threadexception.py:58: PytestUnhandledThreadExceptionWarning: Exception in thread Thread-319 (_readerthread)
+  
+  Traceback (most recent call last):
+    File "C:\Users\ahnse\AppData\Local\Python\pythoncore-3.12-64\Lib\threading.py", line 1075, in _bootstrap_inner
+      self.run()
+    File "C:\Users\ahnse\AppData\Local\Python\pythoncore-3.12-64\Lib\threading.py", line 1012, in run
+      self._target(*self._args, **self._kwargs)
+    File "C:\Users\ahnse\AppData\Local\Python\pythoncore-3.12-64\Lib\subprocess.py", line 1599, in _readerthread
+      buffer.append(fh.read())
+                    ^^^^^^^^^
+  UnicodeDecodeError: 'cp949' codec can't decode byte 0xec in position 425: illegal multibyte sequence
+  
+  Enable tracemalloc to get traceback where the object was allocated.
+  See https://docs.pytest.org/en/stable/how-to/capture-warnings.html#resource-warnings for more info.
+    warnings.warn(pytest.PytestUnhandledThreadExceptionWarning(msg))
+
+phi-worker/test_team_pilot.py::test_kill_switch_preserves_pending_and_reports
+  C:\AleFrontier\phi-worker\.venv\Lib\site-packages\_pytest\threadexception.py:58: PytestUnhandledThreadExceptionWarning: Exception in thread Thread-325 (_readerthread)
+  
+  Traceback (most recent call last):
+    File "C:\Users\ahnse\AppData\Local\Python\pythoncore-3.12-64\Lib\threading.py", line 1075, in _bootstrap_inner
+      self.run()
+    File "C:\Users\ahnse\AppData\Local\Python\pythoncore-3.12-64\Lib\threading.py", line 1012, in run
+      self._target(*self._args, **self._kwargs)
+    File "C:\Users\ahnse\AppData\Local\Python\pythoncore-3.12-64\Lib\subprocess.py", line 1599, in _readerthread
+      buffer.append(fh.read())
+                    ^^^^^^^^^
+  UnicodeDecodeError: 'cp949' codec can't decode byte 0xec in position 425: illegal multibyte sequence
+  
+  Enable tracemalloc to get traceback where the object was allocated.
+  See https://docs.pytest.org/en/stable/how-to/capture-warnings.html#resource-warnings for more info.
+    warnings.warn(pytest.PytestUnhandledThreadExceptionWarning(msg))
+
+-- Docs: https://docs.pytest.org/en/stable/how-to/capture-warnings.html
+236 passed, 8 warnings in 74.25s (0:01:14)
+.................F                                                       [100%]
+================================== FAILURES ===================================
+_____________ test_control_center_navigation_keeps_studio_editor ______________
+
+tmp_path = WindowsPath('C:/AleFrontier/.test-tmp/pytest-7ed2929fc05f4c4b803db8c792b6a3c8/temp/pytest-alefrontier-1d78737696c343d4a3ce887f9d299361/test_control_center_navigation0')
+monkeypatch = <_pytest.monkeypatch.MonkeyPatch object at 0x000001C4E865B410>
+
+    def test_control_center_navigation_keeps_studio_editor(tmp_path, monkeypatch):
+        import studio_app
+        from control_center_core import ControlCenterRepository
+        from control_center_gui import ������
+        monkeypatch.setattr(studio_app, "WORKSPACE", tmp_path)
+        monkeypatch.setattr(������, "_start_auto_sync", lambda self: None)
+        monkeypatch.setattr(������, "_start_queue_watch", lambda self: None)
+>       app = ������(ControlCenterRepository(tmp_path / "control"))
+              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+
+phi-worker\test_studio.py:207: 
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _
+phi-worker\control_center_gui.py:324: in __init__
+    super().__init__()
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _
+
+self = <control_center_gui.������ object .>, screenName = None
+baseName = '__main__', className = 'Tk', useTk = True, sync = False, use = None
+
+    def __init__(self, screenName=None, baseName=None, className='Tk',
+                 useTk=True, sync=False, use=None):
+        """Return a new top level widget on screen SCREENNAME. A new Tcl interpreter will
+        be created. BASENAME will be used for the identification of the profile file (see
+        readprofile).
+        It is constructed from sys.argv[0] without extensions if None is given. CLASSNAME
+        is the name of the widget class."""
+        self.master = None
+        self.children = {}
+        self._tkloaded = False
+        # to avoid recursions in the getattr code in case of failure, we
+        # ensure that self.tk is always _something_.
+        self.tk = None
+        if baseName is None:
+            import os
+            baseName = os.path.basename(sys.argv[0])
+            baseName, ext = os.path.splitext(baseName)
+            if ext not in ('.py', '.pyc'):
+                baseName = baseName + ext
+        interactive = False
+>       self.tk = _tkinter.create(screenName, baseName, className, interactive, wantobjects, useTk, sync, use)
+                  ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+E       _tkinter.TclError: Can't find a usable init.tcl in the following directories: 
+E           {C:\Users\ahnse\AppData\Local\Python\pythoncore-3.12-64\tcl\tcl8.6}
+E       
+E       
+E       
+E       This probably means that Tcl wasn't installed properly.
+
+C:\Users\ahnse\AppData\Local\Python\pythoncore-3.12-64\Lib\tkinter\__init__.py:2346: TclError
+=========================== short test summary info ===========================
+FAILED phi-worker/test_studio.py::test_control_center_navigation_keeps_studio_editor
+1 failed, 17 passed, 1 deselected in 1.02s
+Studio verification failed with pytest exit code 1.
+At C:\AleFrontier\scripts\verify.ps1:78 char:9
++         throw "Studio verification failed with pytest exit code $LAST ...
++         ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : OperationStopped: (Studio verifica...st exit code 1.:String) [], RuntimeException
+    + FullyQualifiedErrorId : Studio verification failed with pytest exit code 1.
+ 

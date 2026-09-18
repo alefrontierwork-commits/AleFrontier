@@ -3165,3 +3165,743 @@ This log records observable modification, upload, and verification outcomes; it 
 - Artifacts: docs/obsidian-updates/WORK_EVENT_LOG.md
 - Evidence: git push origin main succeeded: 49105a3..c657252 main -> main.
 - Next action: Confirm clean working tree and upstream alignment.
+
+## 2026-09-18
+
+### 20:11 KST — MODIFIED
+- Task: STATUS-SOURCE-SYNC
+- Summary: 원본 통일 명세와 승인 범위별 동기화 절차 작성
+- Artifacts: specs/tasks/TASK-STATUS-SOURCE-SYNC.md; docs/status-sync-contract.md
+### 20:12 KST — MODIFIED
+- Task: STATUS-SOURCE-SYNC
+- Summary: Vault 원문 해시 대조·보존 스크립트 및 개인 이력 Git 제외 설정
+- Artifacts: .gitignore; scripts/prepare_status_source_sync.py
+### 20:12 KST ??MODIFIED
+- Task: STATUS-SOURCE-SYNC
+- Summary: 원문 또는 대조 기록 보존; 현재 사실로 자동 승격하지 않음
+- Artifacts: C:\AleFrontier\reports\2026-09-18-status-sync\local\work-event-log-before.md
+### 20:12 KST ??MODIFIED
+- Task: STATUS-SOURCE-SYNC
+- Summary: 원문 또는 대조 기록 보존; 현재 사실로 자동 승격하지 않음
+- Artifacts: C:\AleFrontier\PROJECT_HISTORY_2026-09-18.md
+### 20:12 KST ??MODIFIED
+- Task: STATUS-SOURCE-SYNC
+- Summary: 원문 또는 대조 기록 보존; 현재 사실로 자동 승격하지 않음
+- Artifacts: C:\AleFrontier\docs\obsidian-archive\2026-09-18\AleFrontier\0. AleFrontier\AleFrontier.md
+### 20:12 KST ??MODIFIED
+- Task: STATUS-SOURCE-SYNC
+- Summary: 원문 또는 대조 기록 보존; 현재 사실로 자동 승격하지 않음
+- Artifacts: C:\AleFrontier\docs\obsidian-archive\2026-09-18\AleFrontier\1. AleFrontier 개요\AleFrontier 개요.md
+### 20:12 KST ??MODIFIED
+- Task: STATUS-SOURCE-SYNC
+- Summary: 원문 또는 대조 기록 보존; 현재 사실로 자동 승격하지 않음
+- Artifacts: C:\AleFrontier\docs\obsidian-archive\2026-09-18\AleFrontier\2. AleFrontier 사업\4. 블로그 운영\0. 네이버 블로그\1. 성과와 조치.md
+### 20:12 KST ??MODIFIED
+- Task: STATUS-SOURCE-SYNC
+- Summary: 원문 또는 대조 기록 보존; 현재 사실로 자동 승격하지 않음
+- Artifacts: C:\AleFrontier\docs\obsidian-archive\2026-09-18\AleFrontier\2. AleFrontier 사업\4. 블로그 운영\0. 운영 수칙.md
+### 20:12 KST ??MODIFIED
+- Task: STATUS-SOURCE-SYNC
+- Summary: 원문 또는 대조 기록 보존; 현재 사실로 자동 승격하지 않음
+- Artifacts: C:\AleFrontier\docs\obsidian-archive\2026-09-18\AleFrontier\2. AleFrontier 사업\4. 블로그 운영\1. 통합 운영 현황.md
+### 20:12 KST ??MODIFIED
+- Task: STATUS-SOURCE-SYNC
+- Summary: 원문 또는 대조 기록 보존; 현재 사실로 자동 승격하지 않음
+- Artifacts: C:\AleFrontier\docs\obsidian-archive\2026-09-18\AleFrontier\2. AleFrontier 사업\4. 블로그 운영\1. 티스토리 블로그\1. 성과와 조치.md
+### 20:12 KST ??MODIFIED
+- Task: STATUS-SOURCE-SYNC
+- Summary: 원문 또는 대조 기록 보존; 현재 사실로 자동 승격하지 않음
+- Artifacts: C:\AleFrontier\docs\obsidian-archive\2026-09-18\AleFrontier\2. AleFrontier 사업\4. 블로그 운영\2. 블로그 스팟(한글)\1. 성과와 조치.md
+### 20:12 KST ??MODIFIED
+- Task: STATUS-SOURCE-SYNC
+- Summary: 원문 또는 대조 기록 보존; 현재 사실로 자동 승격하지 않음
+- Artifacts: C:\AleFrontier\docs\obsidian-archive\2026-09-18\AleFrontier\2. AleFrontier 사업\4. 블로그 운영\2. 플랫폼 판매 전략.md
+### 20:12 KST ??MODIFIED
+- Task: STATUS-SOURCE-SYNC
+- Summary: 원문 또는 대조 기록 보존; 현재 사실로 자동 승격하지 않음
+- Artifacts: C:\AleFrontier\docs\obsidian-archive\2026-09-18\AleFrontier\2. AleFrontier 사업\4. 블로그 운영\3. 블로그 스팟(영문)\1. 성과와 조치.md
+### 20:12 KST ??MODIFIED
+- Task: STATUS-SOURCE-SYNC
+- Summary: 원문 또는 대조 기록 보존; 현재 사실로 자동 승격하지 않음
+- Artifacts: C:\AleFrontier\docs\obsidian-archive\2026-09-18\AleFrontier\2. AleFrontier 사업\A. 외주 진행\0. 외주 진행\0. 외주 진행 규칙.md
+### 20:12 KST ??MODIFIED
+- Task: STATUS-SOURCE-SYNC
+- Summary: 원문 또는 대조 기록 보존; 현재 사실로 자동 승격하지 않음
+- Artifacts: C:\AleFrontier\docs\obsidian-archive\2026-09-18\AleFrontier\2. AleFrontier 사업\A. 외주 진행\1. A 티어\외주 진행 (Freelancer.com).md
+### 20:12 KST ??MODIFIED
+- Task: STATUS-SOURCE-SYNC
+- Summary: 원문 또는 대조 기록 보존; 현재 사실로 자동 승격하지 않음
+- Artifacts: C:\AleFrontier\docs\obsidian-archive\2026-09-18\AleFrontier\2. AleFrontier 사업\A. 외주 진행\1. A 티어\외주 진행 (Guru).md
+### 20:12 KST ??MODIFIED
+- Task: STATUS-SOURCE-SYNC
+- Summary: 원문 또는 대조 기록 보존; 현재 사실로 자동 승격하지 않음
+- Artifacts: C:\AleFrontier\docs\obsidian-archive\2026-09-18\AleFrontier\2. AleFrontier 사업\A. 외주 진행\1. A 티어\외주 진행 (PeoplePerHour).md
+### 20:12 KST ??MODIFIED
+- Task: STATUS-SOURCE-SYNC
+- Summary: 원문 또는 대조 기록 보존; 현재 사실로 자동 승격하지 않음
+- Artifacts: C:\AleFrontier\docs\obsidian-archive\2026-09-18\AleFrontier\2. AleFrontier 사업\A. 외주 진행\1. A 티어\외주 진행 (Upwork).md
+### 20:12 KST ??MODIFIED
+- Task: STATUS-SOURCE-SYNC
+- Summary: 원문 또는 대조 기록 보존; 현재 사실로 자동 승격하지 않음
+- Artifacts: C:\AleFrontier\docs\obsidian-archive\2026-09-18\AleFrontier\2. AleFrontier 사업\A. 외주 진행\2. B 티어\외주 진행 (Arc).md
+### 20:12 KST ??MODIFIED
+- Task: STATUS-SOURCE-SYNC
+- Summary: 원문 또는 대조 기록 보존; 현재 사실로 자동 승격하지 않음
+- Artifacts: C:\AleFrontier\docs\obsidian-archive\2026-09-18\AleFrontier\2. AleFrontier 사업\A. 외주 진행\2. B 티어\외주 진행 (Braintrust).md
+### 20:12 KST ??MODIFIED
+- Task: STATUS-SOURCE-SYNC
+- Summary: 원문 또는 대조 기록 보존; 현재 사실로 자동 승격하지 않음
+- Artifacts: C:\AleFrontier\docs\obsidian-archive\2026-09-18\AleFrontier\2. AleFrontier 사업\A. 외주 진행\2. B 티어\외주 진행 (freelancermap).md
+### 20:12 KST ??MODIFIED
+- Task: STATUS-SOURCE-SYNC
+- Summary: 원문 또는 대조 기록 보존; 현재 사실로 자동 승격하지 않음
+- Artifacts: C:\AleFrontier\docs\obsidian-archive\2026-09-18\AleFrontier\2. AleFrontier 사업\A. 외주 진행\2. B 티어\외주 진행 (Workana).md
+### 20:12 KST ??MODIFIED
+- Task: STATUS-SOURCE-SYNC
+- Summary: 원문 또는 대조 기록 보존; 현재 사실로 자동 승격하지 않음
+- Artifacts: C:\AleFrontier\docs\obsidian-archive\2026-09-18\AleFrontier\2. AleFrontier 사업\A. 외주 진행\3. C 티어\외주 진행 (Gun.io).md
+### 20:12 KST ??MODIFIED
+- Task: STATUS-SOURCE-SYNC
+- Summary: 원문 또는 대조 기록 보존; 현재 사실로 자동 승격하지 않음
+- Artifacts: C:\AleFrontier\docs\obsidian-archive\2026-09-18\AleFrontier\2. AleFrontier 사업\A. 외주 진행\3. C 티어\외주 진행 (Toptal).md
+### 20:12 KST ??MODIFIED
+- Task: STATUS-SOURCE-SYNC
+- Summary: 원문 또는 대조 기록 보존; 현재 사실로 자동 승격하지 않음
+- Artifacts: C:\AleFrontier\docs\obsidian-archive\2026-09-18\AleFrontier\2. AleFrontier 사업\B. Gig 판매\1. Gig 판매\0. Gig 판매 전략.md
+### 20:12 KST ??MODIFIED
+- Task: STATUS-SOURCE-SYNC
+- Summary: 원문 또는 대조 기록 보존; 현재 사실로 자동 승격하지 않음
+- Artifacts: C:\AleFrontier\docs\obsidian-archive\2026-09-18\AleFrontier\2. AleFrontier 사업\B. Gig 판매\2. A 티어\Gig 판매 (Contra Services).md
+### 20:12 KST ??MODIFIED
+- Task: STATUS-SOURCE-SYNC
+- Summary: 원문 또는 대조 기록 보존; 현재 사실로 자동 승격하지 않음
+- Artifacts: C:\AleFrontier\docs\obsidian-archive\2026-09-18\AleFrontier\2. AleFrontier 사업\B. Gig 판매\2. A 티어\Gig 판매 (Fiverr).md
+### 20:12 KST ??MODIFIED
+- Task: STATUS-SOURCE-SYNC
+- Summary: 원문 또는 대조 기록 보존; 현재 사실로 자동 승격하지 않음
+- Artifacts: C:\AleFrontier\docs\obsidian-archive\2026-09-18\AleFrontier\2. AleFrontier 사업\B. Gig 판매\2. A 티어\Gig 판매 (Freelancer Services).md
+### 20:12 KST ??MODIFIED
+- Task: STATUS-SOURCE-SYNC
+- Summary: 원문 또는 대조 기록 보존; 현재 사실로 자동 승격하지 않음
+- Artifacts: C:\AleFrontier\docs\obsidian-archive\2026-09-18\AleFrontier\2. AleFrontier 사업\B. Gig 판매\2. A 티어\Gig 판매 (Upwork Project Catalog).md
+### 20:12 KST ??MODIFIED
+- Task: STATUS-SOURCE-SYNC
+- Summary: 원문 또는 대조 기록 보존; 현재 사실로 자동 승격하지 않음
+- Artifacts: C:\AleFrontier\docs\obsidian-archive\2026-09-18\AleFrontier\2. AleFrontier 사업\B. Gig 판매\3. B 티어\Gig 판매 (Kwork).md
+### 20:12 KST ??MODIFIED
+- Task: STATUS-SOURCE-SYNC
+- Summary: 원문 또는 대조 기록 보존; 현재 사실로 자동 승격하지 않음
+- Artifacts: C:\AleFrontier\docs\obsidian-archive\2026-09-18\AleFrontier\2. AleFrontier 사업\B. Gig 판매\3. B 티어\Gig 판매 (Legiit).md
+### 20:12 KST ??MODIFIED
+- Task: STATUS-SOURCE-SYNC
+- Summary: 원문 또는 대조 기록 보존; 현재 사실로 자동 승격하지 않음
+- Artifacts: C:\AleFrontier\docs\obsidian-archive\2026-09-18\AleFrontier\2. AleFrontier 사업\B. Gig 판매\3. B 티어\Gig 판매 (PeoplePerHour Offers).md
+### 20:12 KST ??MODIFIED
+- Task: STATUS-SOURCE-SYNC
+- Summary: 원문 또는 대조 기록 보존; 현재 사실로 자동 승격하지 않음
+- Artifacts: C:\AleFrontier\docs\obsidian-archive\2026-09-18\AleFrontier\2. AleFrontier 사업\B. Gig 판매\4. C 티어\Gig 판매 (ComeUp).md
+### 20:12 KST ??MODIFIED
+- Task: STATUS-SOURCE-SYNC
+- Summary: 원문 또는 대조 기록 보존; 현재 사실로 자동 승격하지 않음
+- Artifacts: C:\AleFrontier\docs\obsidian-archive\2026-09-18\AleFrontier\2. AleFrontier 사업\B. Gig 판매\4. C 티어\Gig 판매 (Truelancer Services).md
+### 20:12 KST ??MODIFIED
+- Task: STATUS-SOURCE-SYNC
+- Summary: 원문 또는 대조 기록 보존; 현재 사실로 자동 승격하지 않음
+- Artifacts: C:\AleFrontier\docs\obsidian-archive\2026-09-18\AleFrontier\2. AleFrontier 사업\B. Gig 판매\4. C 티어\Gig 판매 (Zinn Hub).md
+### 20:12 KST ??MODIFIED
+- Task: STATUS-SOURCE-SYNC
+- Summary: 원문 또는 대조 기록 보존; 현재 사실로 자동 승격하지 않음
+- Artifacts: C:\AleFrontier\docs\obsidian-archive\2026-09-18\AleFrontier\2. AleFrontier 사업\C. AleFrontier 사업\AleFrontier 사업.md
+### 20:12 KST ??MODIFIED
+- Task: STATUS-SOURCE-SYNC
+- Summary: 원문 또는 대조 기록 보존; 현재 사실로 자동 승격하지 않음
+- Artifacts: C:\AleFrontier\docs\obsidian-archive\2026-09-18\AleFrontier\2. AleFrontier 사업\블로그 연계 서비스\00. 운영 인덱스.md
+### 20:12 KST ??MODIFIED
+- Task: STATUS-SOURCE-SYNC
+- Summary: 원문 또는 대조 기록 보존; 현재 사실로 자동 승격하지 않음
+- Artifacts: C:\AleFrontier\docs\obsidian-archive\2026-09-18\AleFrontier\2. AleFrontier 사업\블로그 연계 서비스\01. 크몽.md
+### 20:12 KST ??MODIFIED
+- Task: STATUS-SOURCE-SYNC
+- Summary: 원문 또는 대조 기록 보존; 현재 사실로 자동 승격하지 않음
+- Artifacts: C:\AleFrontier\docs\obsidian-archive\2026-09-18\AleFrontier\2. AleFrontier 사업\블로그 연계 서비스\02. 오투잡.md
+### 20:12 KST ??MODIFIED
+- Task: STATUS-SOURCE-SYNC
+- Summary: 원문 또는 대조 기록 보존; 현재 사실로 자동 승격하지 않음
+- Artifacts: C:\AleFrontier\docs\obsidian-archive\2026-09-18\AleFrontier\2. AleFrontier 사업\블로그 연계 서비스\03. Gumroad.md
+### 20:12 KST ??MODIFIED
+- Task: STATUS-SOURCE-SYNC
+- Summary: 원문 또는 대조 기록 보존; 현재 사실로 자동 승격하지 않음
+- Artifacts: C:\AleFrontier\docs\obsidian-archive\2026-09-18\AleFrontier\2. AleFrontier 사업\블로그 연계 서비스\04. Etsy.md
+### 20:12 KST ??MODIFIED
+- Task: STATUS-SOURCE-SYNC
+- Summary: 원문 또는 대조 기록 보존; 현재 사실로 자동 승격하지 않음
+- Artifacts: C:\AleFrontier\docs\obsidian-archive\2026-09-18\AleFrontier\2. AleFrontier 사업\블로그 연계 서비스\05. Notion Marketplace.md
+### 20:12 KST ??MODIFIED
+- Task: STATUS-SOURCE-SYNC
+- Summary: 원문 또는 대조 기록 보존; 현재 사실로 자동 승격하지 않음
+- Artifacts: C:\AleFrontier\docs\obsidian-archive\2026-09-18\AleFrontier\2. AleFrontier 사업\블로그 연계 서비스\06. 텀블벅.md
+### 20:12 KST ??MODIFIED
+- Task: STATUS-SOURCE-SYNC
+- Summary: 원문 또는 대조 기록 보존; 현재 사실로 자동 승격하지 않음
+- Artifacts: C:\AleFrontier\docs\obsidian-archive\2026-09-18\AleFrontier\2. AleFrontier 사업\블로그 연계 서비스\07. 와디즈.md
+### 20:12 KST ??MODIFIED
+- Task: STATUS-SOURCE-SYNC
+- Summary: 원문 또는 대조 기록 보존; 현재 사실로 자동 승격하지 않음
+- Artifacts: C:\AleFrontier\docs\obsidian-archive\2026-09-18\AleFrontier\2. AleFrontier 사업\블로그 연계 서비스\08. Fiverr.md
+### 20:12 KST ??MODIFIED
+- Task: STATUS-SOURCE-SYNC
+- Summary: 원문 또는 대조 기록 보존; 현재 사실로 자동 승격하지 않음
+- Artifacts: C:\AleFrontier\docs\obsidian-archive\2026-09-18\AleFrontier\2. AleFrontier 사업\블로그 연계 서비스\정책.md
+### 20:12 KST ??MODIFIED
+- Task: STATUS-SOURCE-SYNC
+- Summary: 원문 또는 대조 기록 보존; 현재 사실로 자동 승격하지 않음
+- Artifacts: C:\AleFrontier\docs\obsidian-archive\2026-09-18\AleFrontier\2026-09-06 상품 QA 작업 동기화.md
+### 20:12 KST ??MODIFIED
+- Task: STATUS-SOURCE-SYNC
+- Summary: 원문 또는 대조 기록 보존; 현재 사실로 자동 승격하지 않음
+- Artifacts: C:\AleFrontier\docs\obsidian-archive\2026-09-18\AleFrontier\3. AleFrontier 기술\0. AleFrontier 기술.md
+### 20:12 KST ??MODIFIED
+- Task: STATUS-SOURCE-SYNC
+- Summary: 원문 또는 대조 기록 보존; 현재 사실로 자동 승격하지 않음
+- Artifacts: C:\AleFrontier\docs\obsidian-archive\2026-09-18\AleFrontier\3. AleFrontier 기술\1. 데이터 엔지니어 취업\0. 데이터 엔지니어 취업.md
+### 20:12 KST ??MODIFIED
+- Task: STATUS-SOURCE-SYNC
+- Summary: 원문 또는 대조 기록 보존; 현재 사실로 자동 승격하지 않음
+- Artifacts: C:\AleFrontier\docs\obsidian-archive\2026-09-18\AleFrontier\3. AleFrontier 기술\1. 데이터 엔지니어 취업\1. 에이블리코퍼레이션 - 데이터 엔지니어 1\기술 문제 정의\0. 에이블리코퍼레이션 기술 포트폴리오.md
+### 20:12 KST ??MODIFIED
+- Task: STATUS-SOURCE-SYNC
+- Summary: 원문 또는 대조 기록 보존; 현재 사실로 자동 승격하지 않음
+- Artifacts: C:\AleFrontier\docs\obsidian-archive\2026-09-18\AleFrontier\3. AleFrontier 기술\1. 데이터 엔지니어 취업\1. 에이블리코퍼레이션 - 데이터 엔지니어 1\사업 문제 정의\0. 에이블리코퍼레이션 사업 포트폴리오.md
+### 20:12 KST ??MODIFIED
+- Task: STATUS-SOURCE-SYNC
+- Summary: 원문 또는 대조 기록 보존; 현재 사실로 자동 승격하지 않음
+- Artifacts: C:\AleFrontier\docs\obsidian-archive\2026-09-18\AleFrontier\3. AleFrontier 기술\1. 데이터 엔지니어 취업\1. 에이블리코퍼레이션 - 데이터 엔지니어 1\사업 문제 정의\1. 비즈니스 문제 정의.md
+### 20:12 KST ??MODIFIED
+- Task: STATUS-SOURCE-SYNC
+- Summary: 원문 또는 대조 기록 보존; 현재 사실로 자동 승격하지 않음
+- Artifacts: C:\AleFrontier\docs\obsidian-archive\2026-09-18\AleFrontier\3. AleFrontier 기술\1. 데이터 엔지니어 취업\1. 에이블리코퍼레이션 - 데이터 엔지니어 1\사업 문제 정의\2. 포트폴리오 설계 및 데이터 전략.md
+### 20:12 KST ??MODIFIED
+- Task: STATUS-SOURCE-SYNC
+- Summary: 원문 또는 대조 기록 보존; 현재 사실로 자동 승격하지 않음
+- Artifacts: C:\AleFrontier\docs\obsidian-archive\2026-09-18\AleFrontier\3. AleFrontier 기술\1. 데이터 엔지니어 취업\1. 포트폴리오 설계 및 데이터 전략.md
+### 20:12 KST ??MODIFIED
+- Task: STATUS-SOURCE-SYNC
+- Summary: 원문 또는 대조 기록 보존; 현재 사실로 자동 승격하지 않음
+- Artifacts: C:\AleFrontier\docs\obsidian-archive\2026-09-18\AleFrontier\3. AleFrontier 기술\1. 데이터 엔지니어 취업\2. 데이터 신뢰성 구현.md
+### 20:12 KST ??MODIFIED
+- Task: STATUS-SOURCE-SYNC
+- Summary: 원문 또는 대조 기록 보존; 현재 사실로 자동 승격하지 않음
+- Artifacts: C:\AleFrontier\docs\obsidian-archive\2026-09-18\AleFrontier\3. AleFrontier 기술\1. 데이터 엔지니어 취업\2026-09-01 이번 주 데이터 직무 지원 우선순위.md
+### 20:12 KST ??MODIFIED
+- Task: STATUS-SOURCE-SYNC
+- Summary: 원문 또는 대조 기록 보존; 현재 사실로 자동 승격하지 않음
+- Artifacts: C:\AleFrontier\docs\obsidian-archive\2026-09-18\AleFrontier\3. AleFrontier 기술\1. 데이터 엔지니어 취업\2026-09-09 데이터 직무 정규직 11개 공고와 5일 지원 계획.md
+### 20:12 KST ??MODIFIED
+- Task: STATUS-SOURCE-SYNC
+- Summary: 원문 또는 대조 기록 보존; 현재 사실로 자동 승격하지 않음
+- Artifacts: C:\AleFrontier\docs\obsidian-archive\2026-09-18\AleFrontier\3. AleFrontier 기술\1. 데이터 엔지니어 취업\3. 데이터 계약.md
+### 20:12 KST ??MODIFIED
+- Task: STATUS-SOURCE-SYNC
+- Summary: 원문 또는 대조 기록 보존; 현재 사실로 자동 승격하지 않음
+- Artifacts: C:\AleFrontier\docs\obsidian-archive\2026-09-18\AleFrontier\3. AleFrontier 기술\1. 데이터 엔지니어 취업\4. 90일 데이터 엔지니어링·Extreme QA 실행 계획.md
+### 20:12 KST ??MODIFIED
+- Task: STATUS-SOURCE-SYNC
+- Summary: 원문 또는 대조 기록 보존; 현재 사실로 자동 승격하지 않음
+- Artifacts: C:\AleFrontier\docs\obsidian-archive\2026-09-18\AleFrontier\3. AleFrontier 기술\1. 데이터 엔지니어 취업\LINE Fintech Data Scientist Engineer 지원 방향.md
+### 20:12 KST ??MODIFIED
+- Task: STATUS-SOURCE-SYNC
+- Summary: 원문 또는 대조 기록 보존; 현재 사실로 자동 승격하지 않음
+- Artifacts: C:\AleFrontier\docs\obsidian-archive\2026-09-18\AleFrontier\3. AleFrontier 기술\1. 데이터 엔지니어 취업\작업 완료 로그.md
+### 20:12 KST ??MODIFIED
+- Task: STATUS-SOURCE-SYNC
+- Summary: 원문 또는 대조 기록 보존; 현재 사실로 자동 승격하지 않음
+- Artifacts: C:\AleFrontier\docs\obsidian-archive\2026-09-18\AleFrontier\3. AleFrontier 기술\2. 게임 기획 취업\넥토리얼\넥토리얼 지원 준비.md
+### 20:12 KST ??MODIFIED
+- Task: STATUS-SOURCE-SYNC
+- Summary: 원문 또는 대조 기록 보존; 현재 사실로 자동 승격하지 않음
+- Artifacts: C:\AleFrontier\docs\obsidian-archive\2026-09-18\AleFrontier\3. AleFrontier 기술\2. 게임 기획 취업\넥토리얼\무제.md
+### 20:12 KST ??MODIFIED
+- Task: STATUS-SOURCE-SYNC
+- Summary: 원문 또는 대조 기록 보존; 현재 사실로 자동 승격하지 않음
+- Artifacts: C:\AleFrontier\docs\obsidian-archive\2026-09-18\AleFrontier\3. AleFrontier 기술\2. 게임 기획 취업\대기업 공채 현황 (2026 하반기).md
+### 20:12 KST ??MODIFIED
+- Task: STATUS-SOURCE-SYNC
+- Summary: 원문 또는 대조 기록 보존; 현재 사실로 자동 승격하지 않음
+- Artifacts: C:\AleFrontier\docs\obsidian-archive\2026-09-18\AleFrontier\3. AleFrontier 기술\2. 게임 기획 취업\스킬 및 지침 정리.md
+### 20:12 KST ??MODIFIED
+- Task: STATUS-SOURCE-SYNC
+- Summary: 원문 또는 대조 기록 보존; 현재 사실로 자동 승격하지 않음
+- Artifacts: C:\AleFrontier\docs\obsidian-archive\2026-09-18\AleFrontier\3. AleFrontier 기술\2. 게임 기획 취업\지원 - 네오플.md
+### 20:12 KST ??MODIFIED
+- Task: STATUS-SOURCE-SYNC
+- Summary: 원문 또는 대조 기록 보존; 현재 사실로 자동 승격하지 않음
+- Artifacts: C:\AleFrontier\docs\obsidian-archive\2026-09-18\AleFrontier\3. AleFrontier 기술\2. 게임 기획 취업\지원 - 넥슨.md
+### 20:12 KST ??MODIFIED
+- Task: STATUS-SOURCE-SYNC
+- Summary: 원문 또는 대조 기록 보존; 현재 사실로 자동 승격하지 않음
+- Artifacts: C:\AleFrontier\docs\obsidian-archive\2026-09-18\AleFrontier\3. AleFrontier 기술\2. 게임 기획 취업\지원 - 라이온하트 스튜디오.md
+### 20:12 KST ??MODIFIED
+- Task: STATUS-SOURCE-SYNC
+- Summary: 원문 또는 대조 기록 보존; 현재 사실로 자동 승격하지 않음
+- Artifacts: C:\AleFrontier\docs\obsidian-archive\2026-09-18\AleFrontier\3. AleFrontier 기술\2. 게임 기획 취업\지원 - 매드엔진.md
+### 20:12 KST ??MODIFIED
+- Task: STATUS-SOURCE-SYNC
+- Summary: 원문 또는 대조 기록 보존; 현재 사실로 자동 승격하지 않음
+- Artifacts: C:\AleFrontier\docs\obsidian-archive\2026-09-18\AleFrontier\3. AleFrontier 기술\2. 게임 기획 취업\지원 - 민트로켓.md
+### 20:12 KST ??MODIFIED
+- Task: STATUS-SOURCE-SYNC
+- Summary: 원문 또는 대조 기록 보존; 현재 사실로 자동 승격하지 않음
+- Artifacts: C:\AleFrontier\docs\obsidian-archive\2026-09-18\AleFrontier\3. AleFrontier 기술\2. 게임 기획 취업\지원 - 버거몬스터.md
+### 20:12 KST ??MODIFIED
+- Task: STATUS-SOURCE-SYNC
+- Summary: 원문 또는 대조 기록 보존; 현재 사실로 자동 승격하지 않음
+- Artifacts: C:\AleFrontier\docs\obsidian-archive\2026-09-18\AleFrontier\3. AleFrontier 기술\2. 게임 기획 취업\지원 - 슈퍼캣.md
+### 20:12 KST ??MODIFIED
+- Task: STATUS-SOURCE-SYNC
+- Summary: 원문 또는 대조 기록 보존; 현재 사실로 자동 승격하지 않음
+- Artifacts: C:\AleFrontier\docs\obsidian-archive\2026-09-18\AleFrontier\3. AleFrontier 기술\2. 게임 기획 취업\지원 - 시프트업.md
+### 20:12 KST ??MODIFIED
+- Task: STATUS-SOURCE-SYNC
+- Summary: 원문 또는 대조 기록 보존; 현재 사실로 자동 승격하지 않음
+- Artifacts: C:\AleFrontier\docs\obsidian-archive\2026-09-18\AleFrontier\3. AleFrontier 기술\2. 게임 기획 취업\지원 - 이스트게임즈.md
+### 20:12 KST ??MODIFIED
+- Task: STATUS-SOURCE-SYNC
+- Summary: 원문 또는 대조 기록 보존; 현재 사실로 자동 승격하지 않음
+- Artifacts: C:\AleFrontier\docs\obsidian-archive\2026-09-18\AleFrontier\3. AleFrontier 기술\2. 게임 기획 취업\지원 회사별 기록.md
+### 20:12 KST ??MODIFIED
+- Task: STATUS-SOURCE-SYNC
+- Summary: 원문 또는 대조 기록 보존; 현재 사실로 자동 승격하지 않음
+- Artifacts: C:\AleFrontier\docs\obsidian-archive\2026-09-18\AleFrontier\3. AleFrontier 기술\2. 게임 기획 취업\취업 준비 통합 타임라인.md
+### 20:12 KST ??MODIFIED
+- Task: STATUS-SOURCE-SYNC
+- Summary: 원문 또는 대조 기록 보존; 현재 사실로 자동 승격하지 않음
+- Artifacts: C:\AleFrontier\docs\obsidian-archive\2026-09-18\AleFrontier\3. AleFrontier 기술\3. GithubStar\GithubStart 업로드 및 제작.md
+### 20:12 KST ??MODIFIED
+- Task: STATUS-SOURCE-SYNC
+- Summary: 원문 또는 대조 기록 보존; 현재 사실로 자동 승격하지 않음
+- Artifacts: C:\AleFrontier\docs\obsidian-archive\2026-09-18\AleFrontier\3. AleFrontier 기술\4. 해커톤\0. 해커톤 지원 계획.md
+### 20:12 KST ??MODIFIED
+- Task: STATUS-SOURCE-SYNC
+- Summary: 원문 또는 대조 기록 보존; 현재 사실로 자동 승격하지 않음
+- Artifacts: C:\AleFrontier\docs\obsidian-archive\2026-09-18\AleFrontier\3. AleFrontier 기술\4. 해커톤\1. GatewayHacks 2026.md
+### 20:12 KST ??MODIFIED
+- Task: STATUS-SOURCE-SYNC
+- Summary: 원문 또는 대조 기록 보존; 현재 사실로 자동 승격하지 않음
+- Artifacts: C:\AleFrontier\docs\obsidian-archive\2026-09-18\AleFrontier\3. AleFrontier 기술\4. 해커톤\2. OpenCV AI Competition 2026 (AWS).md
+### 20:12 KST ??MODIFIED
+- Task: STATUS-SOURCE-SYNC
+- Summary: 원문 또는 대조 기록 보존; 현재 사실로 자동 승격하지 않음
+- Artifacts: C:\AleFrontier\docs\obsidian-archive\2026-09-18\AleFrontier\3. AleFrontier 기술\4. 해커톤\3. OneAquaHealth IEEE Global Hackathon.md
+### 20:12 KST ??MODIFIED
+- Task: STATUS-SOURCE-SYNC
+- Summary: 원문 또는 대조 기록 보존; 현재 사실로 자동 승격하지 않음
+- Artifacts: C:\AleFrontier\docs\obsidian-archive\2026-09-18\AleFrontier\3. AleFrontier 기술\4. 해커톤\4. Hack Apertus.md
+### 20:12 KST ??MODIFIED
+- Task: STATUS-SOURCE-SYNC
+- Summary: 원문 또는 대조 기록 보존; 현재 사실로 자동 승격하지 않음
+- Artifacts: C:\AleFrontier\docs\obsidian-archive\2026-09-18\AleFrontier\3. AleFrontier 기술\4. 해커톤\5. IEEE ClimateChain Global Hackathon.md
+### 20:12 KST ??MODIFIED
+- Task: STATUS-SOURCE-SYNC
+- Summary: 원문 또는 대조 기록 보존; 현재 사실로 자동 승격하지 않음
+- Artifacts: C:\AleFrontier\docs\obsidian-archive\2026-09-18\AleFrontier\3. AleFrontier 기술\4. 해커톤\6. 메이플스토리 글로벌 개발 콘테스트.md
+### 20:12 KST ??MODIFIED
+- Task: STATUS-SOURCE-SYNC
+- Summary: 원문 또는 대조 기록 보존; 현재 사실로 자동 승격하지 않음
+- Artifacts: C:\AleFrontier\docs\obsidian-archive\2026-09-18\AleFrontier\3. AleFrontier 기술\4. 해커톤\7. 원티드 AI Championship 2026.md
+### 20:12 KST ??MODIFIED
+- Task: STATUS-SOURCE-SYNC
+- Summary: 원문 또는 대조 기록 보존; 현재 사실로 자동 승격하지 않음
+- Artifacts: C:\AleFrontier\docs\obsidian-archive\2026-09-18\AleFrontier\3. AleFrontier 기술\4. 해커톤\8. OpenAI Game Builders Seoul\project\ASSET_PROMPTS.md
+### 20:12 KST ??MODIFIED
+- Task: STATUS-SOURCE-SYNC
+- Summary: 원문 또는 대조 기록 보존; 현재 사실로 자동 승격하지 않음
+- Artifacts: C:\AleFrontier\docs\obsidian-archive\2026-09-18\AleFrontier\3. AleFrontier 기술\4. 해커톤\8. OpenAI Game Builders Seoul\project\BOBS_STEAK_HOUSE_GDD.md
+### 20:12 KST ??MODIFIED
+- Task: STATUS-SOURCE-SYNC
+- Summary: 원문 또는 대조 기록 보존; 현재 사실로 자동 승격하지 않음
+- Artifacts: C:\AleFrontier\docs\obsidian-archive\2026-09-18\AleFrontier\3. AleFrontier 기술\4. 해커톤\8. OpenAI Game Builders Seoul\project\EXPLORATION_SPEC.md
+### 20:12 KST ??MODIFIED
+- Task: STATUS-SOURCE-SYNC
+- Summary: 원문 또는 대조 기록 보존; 현재 사실로 자동 승격하지 않음
+- Artifacts: C:\AleFrontier\docs\obsidian-archive\2026-09-18\AleFrontier\3. AleFrontier 기술\4. 해커톤\8. OpenAI Game Builders Seoul\project\IMAGE_ASSET_LIST.md
+### 20:12 KST ??MODIFIED
+- Task: STATUS-SOURCE-SYNC
+- Summary: 원문 또는 대조 기록 보존; 현재 사실로 자동 승격하지 않음
+- Artifacts: C:\AleFrontier\docs\obsidian-archive\2026-09-18\AleFrontier\3. AleFrontier 기술\4. 해커톤\8. OpenAI Game Builders Seoul\project\IMAGE_WORK_PLAN.md
+### 20:12 KST ??MODIFIED
+- Task: STATUS-SOURCE-SYNC
+- Summary: 원문 또는 대조 기록 보존; 현재 사실로 자동 승격하지 않음
+- Artifacts: C:\AleFrontier\docs\obsidian-archive\2026-09-18\AleFrontier\3. AleFrontier 기술\4. 해커톤\8. OpenAI Game Builders Seoul\project\PROJECT_OVERVIEW.md
+### 20:12 KST ??MODIFIED
+- Task: STATUS-SOURCE-SYNC
+- Summary: 원문 또는 대조 기록 보존; 현재 사실로 자동 승격하지 않음
+- Artifacts: C:\AleFrontier\docs\obsidian-archive\2026-09-18\AleFrontier\3. AleFrontier 기술\4. 해커톤\8. OpenAI Game Builders Seoul\project\README.md
+### 20:12 KST ??MODIFIED
+- Task: STATUS-SOURCE-SYNC
+- Summary: 원문 또는 대조 기록 보존; 현재 사실로 자동 승격하지 않음
+- Artifacts: C:\AleFrontier\docs\obsidian-archive\2026-09-18\AleFrontier\3. AleFrontier 기술\4. 해커톤\8. OpenAI Game Builders Seoul\project\RECIPE_DESIGN.md
+### 20:12 KST ??MODIFIED
+- Task: STATUS-SOURCE-SYNC
+- Summary: 원문 또는 대조 기록 보존; 현재 사실로 자동 승격하지 않음
+- Artifacts: C:\AleFrontier\docs\obsidian-archive\2026-09-18\AleFrontier\3. AleFrontier 기술\4. 해커톤\8. OpenAI Game Builders Seoul.md
+### 20:12 KST ??MODIFIED
+- Task: STATUS-SOURCE-SYNC
+- Summary: 원문 또는 대조 기록 보존; 현재 사실로 자동 승격하지 않음
+- Artifacts: C:\AleFrontier\docs\obsidian-archive\2026-09-18\AleFrontier\AGENTS.md
+### 20:12 KST ??MODIFIED
+- Task: STATUS-SOURCE-SYNC
+- Summary: 원문 또는 대조 기록 보존; 현재 사실로 자동 승격하지 않음
+- Artifacts: C:\AleFrontier\docs\obsidian-archive\2026-09-18\AleFrontier\WORK_EVENT_LOG.md
+### 20:12 KST ??MODIFIED
+- Task: STATUS-SOURCE-SYNC
+- Summary: 원문 또는 대조 기록 보존; 현재 사실로 자동 승격하지 않음
+- Artifacts: C:\AleFrontier\docs\obsidian-archive\2026-09-18\AleFrontier\자동 커밋 기록\2026-08-29\be0879b1bc7d044c74126e72faa3f635ced5b9b7.md
+### 20:13 KST ??MODIFIED
+- Task: STATUS-SOURCE-SYNC
+- Summary: 원문 또는 대조 기록 보존; 현재 사실로 자동 승격하지 않음
+- Artifacts: C:\AleFrontier\docs\obsidian-archive\2026-09-18\AleFrontier\자동 커밋 기록\2026-08-29\fb48a34fe2a029cd7b91e806b2178843809d03b8.md
+### 20:13 KST ??MODIFIED
+- Task: STATUS-SOURCE-SYNC
+- Summary: 원문 또는 대조 기록 보존; 현재 사실로 자동 승격하지 않음
+- Artifacts: C:\AleFrontier\docs\obsidian-archive\2026-09-18\AleFrontier\자동 커밋 기록\2026-09-03\4065457592c3322da3229234b42c5748dfb6cf0d.md
+### 20:13 KST ??MODIFIED
+- Task: STATUS-SOURCE-SYNC
+- Summary: 원문 또는 대조 기록 보존; 현재 사실로 자동 승격하지 않음
+- Artifacts: C:\AleFrontier\docs\obsidian-archive\2026-09-18\AleFrontier\자동 커밋 기록\2026-09-03\82ee7c5c5cf0c59db888e948b0d4f2643503cc24.md
+### 20:13 KST ??MODIFIED
+- Task: STATUS-SOURCE-SYNC
+- Summary: 원문 또는 대조 기록 보존; 현재 사실로 자동 승격하지 않음
+- Artifacts: C:\AleFrontier\docs\obsidian-archive\2026-09-18\AleFrontier\자동 커밋 기록\2026-09-04\2c2c901d665b1764151592d6333846a88ee42788.md
+### 20:13 KST ??MODIFIED
+- Task: STATUS-SOURCE-SYNC
+- Summary: 원문 또는 대조 기록 보존; 현재 사실로 자동 승격하지 않음
+- Artifacts: C:\AleFrontier\docs\obsidian-archive\2026-09-18\AleFrontier\자동 커밋 기록\2026-09-04\a23355f6cf6a77c41928b1090d2760ad62ae1429.md
+### 20:13 KST ??MODIFIED
+- Task: STATUS-SOURCE-SYNC
+- Summary: 원문 또는 대조 기록 보존; 현재 사실로 자동 승격하지 않음
+- Artifacts: C:\AleFrontier\docs\obsidian-archive\2026-09-18\AleFrontier\자동 커밋 기록\2026-09-04\a446c3b9383c2ab5134d9a9778733afd2ad52395.md
+### 20:13 KST ??MODIFIED
+- Task: STATUS-SOURCE-SYNC
+- Summary: 원문 또는 대조 기록 보존; 현재 사실로 자동 승격하지 않음
+- Artifacts: C:\AleFrontier\docs\obsidian-archive\2026-09-18\AleFrontier\자동 커밋 기록\2026-09-04\b4d8bc8746afdb5dad6a53fc690778e9b680a7b8.md
+### 20:13 KST ??MODIFIED
+- Task: STATUS-SOURCE-SYNC
+- Summary: 원문 또는 대조 기록 보존; 현재 사실로 자동 승격하지 않음
+- Artifacts: C:\AleFrontier\docs\obsidian-archive\2026-09-18\AleFrontier\자동 커밋 기록\2026-09-05\352a7c37b3b11a278ae483769044cf03d416ea91.md
+### 20:13 KST ??MODIFIED
+- Task: STATUS-SOURCE-SYNC
+- Summary: 원문 또는 대조 기록 보존; 현재 사실로 자동 승격하지 않음
+- Artifacts: C:\AleFrontier\docs\obsidian-archive\2026-09-18\AleFrontier\자동 커밋 기록\2026-09-05\5aa3804e58d64acba61682b92517abbfd458be1d.md
+### 20:13 KST ??MODIFIED
+- Task: STATUS-SOURCE-SYNC
+- Summary: 원문 또는 대조 기록 보존; 현재 사실로 자동 승격하지 않음
+- Artifacts: C:\AleFrontier\docs\obsidian-archive\2026-09-18\AleFrontier\자동 커밋 기록\2026-09-05\892aa4b956ffd23460bf3caaa9b150a4871f30bd.md
+### 20:13 KST ??MODIFIED
+- Task: STATUS-SOURCE-SYNC
+- Summary: 원문 또는 대조 기록 보존; 현재 사실로 자동 승격하지 않음
+- Artifacts: C:\AleFrontier\docs\obsidian-archive\2026-09-18\AleFrontier\자동 커밋 기록\2026-09-05\a3d55ec6adaa4c17c5ebfe3a82f65d890065a226.md
+### 20:13 KST ??MODIFIED
+- Task: STATUS-SOURCE-SYNC
+- Summary: 원문 또는 대조 기록 보존; 현재 사실로 자동 승격하지 않음
+- Artifacts: C:\AleFrontier\docs\obsidian-archive\2026-09-18\AleFrontier\자동 커밋 기록\2026-09-05\b7229455dd2f97c7783a62489f61d8289ee30c65.md
+### 20:13 KST ??MODIFIED
+- Task: STATUS-SOURCE-SYNC
+- Summary: 원문 또는 대조 기록 보존; 현재 사실로 자동 승격하지 않음
+- Artifacts: C:\AleFrontier\docs\obsidian-archive\2026-09-18\AleFrontier\자동 커밋 기록\2026-09-05\c276b7041634797eb59805703aa2c9fdd3298da0.md
+### 20:13 KST ??MODIFIED
+- Task: STATUS-SOURCE-SYNC
+- Summary: 원문 또는 대조 기록 보존; 현재 사실로 자동 승격하지 않음
+- Artifacts: C:\AleFrontier\docs\obsidian-archive\2026-09-18\AleFrontier\자동 커밋 기록\2026-09-06\5a563addfa1e2a99f23c84750d099e50b6a38960.md
+### 20:13 KST ??MODIFIED
+- Task: STATUS-SOURCE-SYNC
+- Summary: 원문 또는 대조 기록 보존; 현재 사실로 자동 승격하지 않음
+- Artifacts: C:\AleFrontier\docs\obsidian-archive\2026-09-18\AleFrontier\자동 커밋 기록\2026-09-06\6293b7458a6b394948410657d2e1ac2eb45bd45f.md
+### 20:13 KST ??MODIFIED
+- Task: STATUS-SOURCE-SYNC
+- Summary: 원문 또는 대조 기록 보존; 현재 사실로 자동 승격하지 않음
+- Artifacts: C:\AleFrontier\docs\obsidian-archive\2026-09-18\AleFrontier\자동 커밋 기록\2026-09-07\83f59b0500b26aba86a62ac820a0fdea492e18fd.md
+### 20:13 KST ??MODIFIED
+- Task: STATUS-SOURCE-SYNC
+- Summary: 원문 또는 대조 기록 보존; 현재 사실로 자동 승격하지 않음
+- Artifacts: C:\AleFrontier\docs\obsidian-archive\2026-09-18\AleFrontier\자동 커밋 기록\2026-09-07\e5b38fb11ac9ab75f45b56615a538f028f65f0e0.md
+### 20:13 KST ??MODIFIED
+- Task: STATUS-SOURCE-SYNC
+- Summary: 원문 또는 대조 기록 보존; 현재 사실로 자동 승격하지 않음
+- Artifacts: C:\AleFrontier\reports\2026-09-18-status-sync\local\vault-manifest.json
+### 20:13 KST ??MODIFIED
+- Task: STATUS-SOURCE-SYNC
+- Summary: 원문 또는 대조 기록 보존; 현재 사실로 자동 승격하지 않음
+- Artifacts: C:\AleFrontier\reports\2026-09-18-status-sync\VAULT_RECONCILIATION.md
+### 20:14 KST — MODIFIED
+- Task: STATUS-SOURCE-SYNC
+- Summary: 기존 Vault 등록·노트 보존을 검사하는 원본 Vault 연결 스크립트 준비
+- Artifacts: scripts/connect_project_obsidian.py
+### 20:16 KST — MODIFIED
+- Task: STATUS-SOURCE-SYNC
+- Summary: 기존 현황 전문을 이력으로 보존한 뒤 현재 판정·보류일·다음 행동만 정리
+- Artifacts: PROJECT_STATUS.md
+### 20:16 KST — MODIFIED
+- Task: STATUS-SOURCE-SYNC
+- Summary: 원고별 발행 근거 관리표와 상태 불일치 대조 기록 작성
+- Artifacts: docs/blog-publication-status.md; reports/2026-09-18-status-sync/README.md
+### 20:16 KST — MODIFIED
+- Task: STATUS-SOURCE-SYNC
+- Summary: 운영 허브에 PROJECT_STATUS 원본 삽입; 기존 현황표는 날짜가 있는 과거 기록으로 보존
+- Artifacts: docs/obsidian-updates/00 AleFrontier 운영 허브.md
+### 20:16 KST — MODIFIED
+- Task: STATUS-SOURCE-SYNC
+- Summary: harness 실제 실행 출력 저장
+- Artifacts: reports/2026-09-18-status-sync/harness.txt
+### 20:16 KST — VERIFIED
+- Task: STATUS-SOURCE-SYNC
+- Summary: harness 통과
+- Evidence: scripts/harness_check.ps1 exit=0; reports/2026-09-18-status-sync/harness.txt
+### 20:18 KST — MODIFIED
+- Task: STATUS-SOURCE-SYNC
+- Summary: 전체 검증 실제 실행 출력 저장
+- Artifacts: reports/2026-09-18-status-sync/verify.txt
+### 20:18 KST — VERIFY_FAILED
+- Task: STATUS-SOURCE-SYNC
+- Summary: 저장소 전체 표준 검증
+- Evidence: scripts/verify.ps1 exit=1; reports/2026-09-18-status-sync/verify.txt
+### 20:22 KST ??MODIFIED
+- Task: STATUS-SOURCE-SYNC
+- Summary: 원본 Vault 연결 및 기존 진입 노트 이력 보존
+- Artifacts: C:\AleFrontier\reports\2026-09-18-status-sync\local\obsidian-registration-before.json
+### 20:22 KST ??MODIFIED
+- Task: STATUS-SOURCE-SYNC
+- Summary: 원본 Vault 연결 및 기존 진입 노트 이력 보존
+- Artifacts: C:\Users\ahnse\AppData\Roaming\obsidian\obsidian.json
+### 20:22 KST ??MODIFIED
+- Task: STATUS-SOURCE-SYNC
+- Summary: 원본 Vault 연결 및 기존 진입 노트 이력 보존
+- Artifacts: C:\AleFrontier\reports\2026-09-18-status-sync\local\old-vault-hub-before.md
+### 20:22 KST ??MODIFIED
+- Task: STATUS-SOURCE-SYNC
+- Summary: 원본 Vault 연결 및 기존 진입 노트 이력 보존
+- Artifacts: C:\Users\ahnse\OneDrive\문서\Obsidian Vault\AleFrontier\0. AleFrontier\AleFrontier.md
+### 20:22 KST ??MODIFIED
+- Task: STATUS-SOURCE-SYNC
+- Summary: 원본 Vault 연결 및 기존 진입 노트 이력 보존
+- Artifacts: C:\AleFrontier\reports\2026-09-18-status-sync\OBSIDIAN_RECEIPT.json
+### 20:23 KST — MODIFIED
+- Task: STATUS-SOURCE-SYNC
+- Summary: D08 전용 테스트 실제 출력 저장
+- Artifacts: reports/2026-09-18-status-sync/d08-tests.txt
+### 20:23 KST — VERIFIED
+- Task: STATUS-SOURCE-SYNC
+- Summary: D08 전용 테스트
+- Evidence: python -m unittest learning/90-day-data-engineering-extreme-qa/test_csv_intake.py -v; exit=0; reports/2026-09-18-status-sync/d08-tests.txt
+### 20:24 KST — MODIFIED
+- Task: STATUS-SOURCE-SYNC
+- Summary: 권한 경계 밖 harness 출력 저장
+- Artifacts: reports/2026-09-18-status-sync/harness-unrestricted.txt
+### 20:24 KST — VERIFIED
+- Task: STATUS-SOURCE-SYNC
+- Summary: harness 재검증
+- Evidence: scripts/harness_check.ps1 exit=0; reports/2026-09-18-status-sync/harness-unrestricted.txt
+### 20:24 KST — UPLOAD_ATTEMPTED
+- Task: STATUS-SOURCE-SYNC
+- Summary: Notion B2 현재 상태 영역 반영 시도; 기존 날짜와 본문 보존
+- Artifacts: https://app.notion.com/p/3caae9408624818ab35bf2eb8758088e
+### 20:24 KST — UPLOAD_ATTEMPTED
+- Task: STATUS-SOURCE-SYNC
+- Summary: Notion D05D06 현재 상태 영역 반영 시도; 기존 날짜와 본문 보존
+- Artifacts: https://app.notion.com/p/3d5ae940862481d4a4e8d79400b553de
+### 20:24 KST — UPLOAD_ATTEMPTED
+- Task: STATUS-SOURCE-SYNC
+- Summary: Notion D05D06 현재 상태 영역 반영 시도; 기존 날짜와 본문 보존
+- Artifacts: https://app.notion.com/p/3d5ae9408624817eb213c1eee9a03441
+### 20:24 KST — UPLOAD_ATTEMPTED
+- Task: STATUS-SOURCE-SYNC
+- Summary: Notion D05D06 현재 상태 영역 반영 시도; 기존 날짜와 본문 보존
+- Artifacts: https://app.notion.com/p/3dfae94086248133a499e951029c20a8
+### 20:24 KST — UPLOAD_ATTEMPTED
+- Task: STATUS-SOURCE-SYNC
+- Summary: Notion WANTED 현재 상태 영역 반영 시도; 기존 날짜와 본문 보존
+- Artifacts: https://app.notion.com/p/3d6ae9408624812dbd16dc6cd390b46b
+### 20:24 KST — UPLOAD_ATTEMPTED
+- Task: STATUS-SOURCE-SYNC
+- Summary: Notion BLOG 현재 상태 영역 반영 시도; 기존 날짜와 본문 보존
+- Artifacts: https://app.notion.com/p/3deae940862481febc62c09398bb84e3
+### 20:24 KST — UPLOAD_ATTEMPTED
+- Task: STATUS-SOURCE-SYNC
+- Summary: Notion BLOG 현재 상태 영역 반영 시도; 기존 날짜와 본문 보존
+- Artifacts: https://app.notion.com/p/3deae940862480dcabe0d0f41f6eaea4
+### 20:25 KST — UPLOAD_ATTEMPTED
+- Task: STATUS-SOURCE-SYNC
+- Summary: Notion BLOG 현재 상태 영역 반영 시도; 기존 날짜와 본문 보존
+- Artifacts: https://app.notion.com/p/3deae940862480c2a0a8c17668e8ed0c
+### 20:25 KST — UPLOAD_ATTEMPTED
+- Task: STATUS-SOURCE-SYNC
+- Summary: Notion BLOG 현재 상태 영역 반영 시도; 기존 날짜와 본문 보존
+- Artifacts: https://app.notion.com/p/3deae940862480e786a3e9f026d22d1f
+### 20:25 KST — UPLOAD_ATTEMPTED
+- Task: STATUS-SOURCE-SYNC
+- Summary: Notion BLOG 현재 상태 영역 반영 시도; 기존 날짜와 본문 보존
+- Artifacts: https://app.notion.com/p/3deae94086248074beccf4f35ab19eb0
+### 20:25 KST — UPLOAD_ATTEMPTED
+- Task: STATUS-SOURCE-SYNC
+- Summary: Notion BLOG 현재 상태 영역 반영 시도; 기존 날짜와 본문 보존
+- Artifacts: https://app.notion.com/p/3deae9408624801da863ee69f6e9c1e3
+### 20:25 KST — MODIFIED
+- Task: STATUS-SOURCE-SYNC
+- Summary: 권한 경계 밖 전체 검증 출력 저장
+- Artifacts: reports/2026-09-18-status-sync/verify-unrestricted.txt
+### 20:25 KST — VERIFIED
+- Task: STATUS-SOURCE-SYNC
+- Summary: Tcl 파일 접근 제한 여부를 확인하는 표준 검증 재실행
+- Evidence: scripts/verify.ps1 exit=0; reports/2026-09-18-status-sync/verify-unrestricted.txt
+### 20:27 KST — MODIFIED
+- Task: STATUS-SOURCE-SYNC
+- Summary: D08 실제 통과·실패 로그와 PAUSED 분리, Vault 연결 확인, Notion URI 보존 규칙 반영
+- Artifacts: PROJECT_STATUS.md; learning/90-day-data-engineering-extreme-qa/evidence/day-08.md; docs/status-sync-contract.md
+### 20:27 KST — UPLOAD_ATTEMPTED
+- Task: STATUS-SOURCE-SYNC
+- Summary: Notion D05D06 현재 상태와 원본 URI 정확 보존
+- Artifacts: https://app.notion.com/p/3d5ae940862481d4a4e8d79400b553de
+### 20:27 KST — UPLOAD_ATTEMPTED
+- Task: STATUS-SOURCE-SYNC
+- Summary: Notion D05D06 현재 상태와 원본 URI 정확 보존
+- Artifacts: https://app.notion.com/p/3d5ae9408624817eb213c1eee9a03441
+### 20:27 KST — UPLOAD_ATTEMPTED
+- Task: STATUS-SOURCE-SYNC
+- Summary: Notion D05D06 현재 상태와 원본 URI 정확 보존
+- Artifacts: https://app.notion.com/p/3dfae94086248133a499e951029c20a8
+### 20:27 KST — UPLOAD_ATTEMPTED
+- Task: STATUS-SOURCE-SYNC
+- Summary: Notion D08 현재 상태와 원본 URI 정확 보존
+- Artifacts: https://app.notion.com/p/3d5ae94086248158a4c2c0f8395de92d
+### 20:27 KST — UPLOAD_ATTEMPTED
+- Task: STATUS-SOURCE-SYNC
+- Summary: Notion D08 현재 상태와 원본 URI 정확 보존
+- Artifacts: https://app.notion.com/p/3dfae9408624819dbe1ef928b35f513a
+### 20:28 KST — UPLOAD_ATTEMPTED
+- Task: STATUS-SOURCE-SYNC
+- Summary: Notion WANTED 현재 상태와 원본 URI 정확 보존
+- Artifacts: https://app.notion.com/p/3d6ae9408624812dbd16dc6cd390b46b
+### 20:28 KST — UPLOAD_ATTEMPTED
+- Task: STATUS-SOURCE-SYNC
+- Summary: Notion BLOG 현재 상태와 원본 URI 정확 보존
+- Artifacts: https://app.notion.com/p/3deae940862481febc62c09398bb84e3
+### 20:28 KST — UPLOAD_ATTEMPTED
+- Task: STATUS-SOURCE-SYNC
+- Summary: Notion BLOG 현재 상태와 원본 URI 정확 보존
+- Artifacts: https://app.notion.com/p/3deae940862480dcabe0d0f41f6eaea4
+### 20:28 KST — UPLOAD_ATTEMPTED
+- Task: STATUS-SOURCE-SYNC
+- Summary: Notion BLOG 현재 상태와 원본 URI 정확 보존
+- Artifacts: https://app.notion.com/p/3deae940862480c2a0a8c17668e8ed0c
+### 20:28 KST — UPLOAD_ATTEMPTED
+- Task: STATUS-SOURCE-SYNC
+- Summary: Notion BLOG 현재 상태와 원본 URI 정확 보존
+- Artifacts: https://app.notion.com/p/3deae940862480e786a3e9f026d22d1f
+### 20:28 KST — UPLOAD_ATTEMPTED
+- Task: STATUS-SOURCE-SYNC
+- Summary: Notion BLOG 현재 상태와 원본 URI 정확 보존
+- Artifacts: https://app.notion.com/p/3deae94086248074beccf4f35ab19eb0
+### 20:28 KST — UPLOAD_ATTEMPTED
+- Task: STATUS-SOURCE-SYNC
+- Summary: Notion BLOG 현재 상태와 원본 URI 정확 보존
+- Artifacts: https://app.notion.com/p/3deae9408624801da863ee69f6e9c1e3
+### 20:28 KST — MODIFIED
+- Task: STATUS-SOURCE-SYNC
+- Summary: Notion 13페이지 현재 영역·일정·기존 본문 보존 재조회 영수증 저장
+- Artifacts: reports/2026-09-18-status-sync/NOTION_RECEIPTS.json
+### 20:28 KST — UPLOADED
+- Task: STATUS-SOURCE-SYNC
+- Summary: Notion B2 현재 판정·보류일·원본 URI 재조회 일치; 과거 본문과 비대상 속성 보존
+- Artifacts: https://app.notion.com/p/3caae9408624818ab35bf2eb8758088e
+- Evidence: reports/2026-09-18-status-sync/NOTION_RECEIPTS.json; page 3caae9408624818ab35bf2eb8758088e; all checks true
+### 20:28 KST — UPLOADED
+- Task: STATUS-SOURCE-SYNC
+- Summary: Notion D08 현재 판정·보류일·원본 URI 재조회 일치; 과거 본문과 비대상 속성 보존
+- Artifacts: https://app.notion.com/p/3d5ae94086248158a4c2c0f8395de92d
+- Evidence: reports/2026-09-18-status-sync/NOTION_RECEIPTS.json; page 3d5ae94086248158a4c2c0f8395de92d; all checks true
+### 20:28 KST — UPLOADED
+- Task: STATUS-SOURCE-SYNC
+- Summary: Notion D05D06 현재 판정·보류일·원본 URI 재조회 일치; 과거 본문과 비대상 속성 보존
+- Artifacts: https://app.notion.com/p/3d5ae9408624817eb213c1eee9a03441
+- Evidence: reports/2026-09-18-status-sync/NOTION_RECEIPTS.json; page 3d5ae9408624817eb213c1eee9a03441; all checks true
+### 20:28 KST — UPLOADED
+- Task: STATUS-SOURCE-SYNC
+- Summary: Notion D05D06 현재 판정·보류일·원본 URI 재조회 일치; 과거 본문과 비대상 속성 보존
+- Artifacts: https://app.notion.com/p/3d5ae940862481d4a4e8d79400b553de
+- Evidence: reports/2026-09-18-status-sync/NOTION_RECEIPTS.json; page 3d5ae940862481d4a4e8d79400b553de; all checks true
+### 20:28 KST — UPLOADED
+- Task: STATUS-SOURCE-SYNC
+- Summary: Notion WANTED 현재 판정·보류일·원본 URI 재조회 일치; 과거 본문과 비대상 속성 보존
+- Artifacts: https://app.notion.com/p/3d6ae9408624812dbd16dc6cd390b46b
+- Evidence: reports/2026-09-18-status-sync/NOTION_RECEIPTS.json; page 3d6ae9408624812dbd16dc6cd390b46b; all checks true
+### 20:28 KST — UPLOADED
+- Task: STATUS-SOURCE-SYNC
+- Summary: Notion BLOG 현재 판정·보류일·원본 URI 재조회 일치; 과거 본문과 비대상 속성 보존
+- Artifacts: https://app.notion.com/p/3deae9408624801da863ee69f6e9c1e3
+- Evidence: reports/2026-09-18-status-sync/NOTION_RECEIPTS.json; page 3deae9408624801da863ee69f6e9c1e3; all checks true
+### 20:29 KST — UPLOADED
+- Task: STATUS-SOURCE-SYNC
+- Summary: Notion BLOG 현재 판정·보류일·원본 URI 재조회 일치; 과거 본문과 비대상 속성 보존
+- Artifacts: https://app.notion.com/p/3deae94086248074beccf4f35ab19eb0
+- Evidence: reports/2026-09-18-status-sync/NOTION_RECEIPTS.json; page 3deae94086248074beccf4f35ab19eb0; all checks true
+### 20:29 KST — UPLOADED
+- Task: STATUS-SOURCE-SYNC
+- Summary: Notion BLOG 현재 판정·보류일·원본 URI 재조회 일치; 과거 본문과 비대상 속성 보존
+- Artifacts: https://app.notion.com/p/3deae940862480c2a0a8c17668e8ed0c
+- Evidence: reports/2026-09-18-status-sync/NOTION_RECEIPTS.json; page 3deae940862480c2a0a8c17668e8ed0c; all checks true
+### 20:29 KST — UPLOADED
+- Task: STATUS-SOURCE-SYNC
+- Summary: Notion BLOG 현재 판정·보류일·원본 URI 재조회 일치; 과거 본문과 비대상 속성 보존
+- Artifacts: https://app.notion.com/p/3deae940862480dcabe0d0f41f6eaea4
+- Evidence: reports/2026-09-18-status-sync/NOTION_RECEIPTS.json; page 3deae940862480dcabe0d0f41f6eaea4; all checks true
+### 20:29 KST — UPLOADED
+- Task: STATUS-SOURCE-SYNC
+- Summary: Notion BLOG 현재 판정·보류일·원본 URI 재조회 일치; 과거 본문과 비대상 속성 보존
+- Artifacts: https://app.notion.com/p/3deae940862480e786a3e9f026d22d1f
+- Evidence: reports/2026-09-18-status-sync/NOTION_RECEIPTS.json; page 3deae940862480e786a3e9f026d22d1f; all checks true
+### 20:29 KST — UPLOADED
+- Task: STATUS-SOURCE-SYNC
+- Summary: Notion BLOG 현재 판정·보류일·원본 URI 재조회 일치; 과거 본문과 비대상 속성 보존
+- Artifacts: https://app.notion.com/p/3deae940862481febc62c09398bb84e3
+- Evidence: reports/2026-09-18-status-sync/NOTION_RECEIPTS.json; page 3deae940862481febc62c09398bb84e3; all checks true
+### 20:29 KST — UPLOADED
+- Task: STATUS-SOURCE-SYNC
+- Summary: Notion D05D06 현재 판정·보류일·원본 URI 재조회 일치; 과거 본문과 비대상 속성 보존
+- Artifacts: https://app.notion.com/p/3dfae94086248133a499e951029c20a8
+- Evidence: reports/2026-09-18-status-sync/NOTION_RECEIPTS.json; page 3dfae94086248133a499e951029c20a8; all checks true
+### 20:29 KST — UPLOADED
+- Task: STATUS-SOURCE-SYNC
+- Summary: Notion D08 현재 판정·보류일·원본 URI 재조회 일치; 과거 본문과 비대상 속성 보존
+- Artifacts: https://app.notion.com/p/3dfae9408624819dbe1ef928b35f513a
+- Evidence: reports/2026-09-18-status-sync/NOTION_RECEIPTS.json; page 3dfae9408624819dbe1ef928b35f513a; all checks true
+### 20:30 KST — MODIFIED
+- Task: STATUS-SOURCE-SYNC
+- Summary: 보존 해시·현재 상태·Notion 영수증·동일 파일 Vault 검사 작성
+- Artifacts: scripts/check_status_source_sync.py
+### 20:30 KST — MODIFIED
+- Task: STATUS-SOURCE-SYNC
+- Summary: 원본 대조 검사 출력 저장
+- Artifacts: reports/2026-09-18-status-sync/source-sync-check.txt
+### 20:30 KST — VERIFIED
+- Task: STATUS-SOURCE-SYNC
+- Summary: 이력 해시·Notion 13페이지·보류 일정·원본 Vault 대조
+- Evidence: scripts/check_status_source_sync.py exit=0; reports/2026-09-18-status-sync/source-sync-check.txt
+### 20:31 KST — MODIFIED
+- Task: STATUS-SOURCE-SYNC
+- Summary: 검증 결과·Notion 13페이지 재조회·Vault 연결 및 URI 제한을 완료 기록에 반영
+- Artifacts: reports/2026-09-18-status-sync/README.md; specs/tasks/TASK-STATUS-SOURCE-SYNC.md
+### 20:32 KST — MODIFIED
+- Task: STATUS-SOURCE-SYNC
+- Summary: 다른 작업의 로그 변경을 제외하는 범위별 Git 스테이징 준비
+- Artifacts: reports/2026-09-18-status-sync/local/stage_scoped.py
+### 20:36 KST — VERIFIED
+- Task: STATUS-SOURCE-SYNC
+- Summary: 최종 문서 반영 후 원문·상태·일정·Vault 경로 재대조
+- Evidence: scripts/check_status_source_sync.py exit=0
+### 20:37 KST — VERIFIED
+- Task: STATUS-SOURCE-SYNC
+- Summary: 신규·수정 원본과 스크립트의 staged whitespace 검사 통과; 원문 보존 이력은 바이트 변경 없이 유지
+- Evidence: git diff --cached --check -- .gitignore PROJECT_STATUS.md docs/status-sync-contract.md docs/blog-publication-status.md scripts/prepare_status_source_sync.py scripts/connect_project_obsidian.py scripts/check_status_source_sync.py specs/tasks/TASK-STATUS-SOURCE-SYNC.md; exit=0
+### 20:37 KST — MODIFIED
+- Task: STATUS-SOURCE-SYNC
+- Summary: 검토한 스테이징 범위만 커밋하고 성공 후 완료 영수증을 기록하는 절차 준비
+- Artifacts: reports/2026-09-18-status-sync/local/finalize_git.py
