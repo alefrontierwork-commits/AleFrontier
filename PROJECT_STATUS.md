@@ -70,7 +70,7 @@
 |---|---|---|
 | N1 Monad Metropolis | 트랙(04 신뢰·정체성·AI 인프라)·문제 정의·ERC-8004 SDK 매핑 설계 완료(2026-09-18). 지갑·테스트넷·Pinata 준비는 사람 몫, 준비 확인 후 스모크 테스트(에이전트 등록+피드백 1건) 착수. 알람 9/22 09:00(`n1-monad-testnet-signup-reminder`) | 마감 10/13. 메인넷 배포·실제 MON 매수는 범위 밖 |
 | N2 Hack Apertus | **정본 코드 확정(2026-09-18): N2.** 기존 A-3 중복 관리 해소 — Notion A-3 항목 5개(9/16·10/2·10/8·10/9·10/15)는 참조용으로만 남기고 갱신하지 않음. 모델 접근 방식(HF Inference Providers publicai 경로) 확정, 스모크 테스트 스크립트(`scripts/apertus_smoke_test.py`) 작성 완료. `HF_TOKEN` 발급(사람) 전까지 실행 검증 불가. **후속 일정 확정(2026-09-18 사용자 승인)**: 1차 알람 9/23 09:00(`n2-hackapertus-hftoken-reminder-0923`, 토큰 발급 — World Bank 신청과 같은 날 묶음), 9/24~25 스모크 테스트·1차 실험, 2차 알람 9/30 09:00(`n2-hackapertus-hftoken-reminder`)은 **참가 유지·포기 결정 게이트**로 역할 변경. 근거: [competitions/hack-apertus-2026/DECISION_RECORD.md](competitions/hack-apertus-2026/DECISION_RECORD.md) **2026-09-18 일정 재편성(MapleStory 포기 반영)**: 비게 된 9/29·10/5·10/6·10/7을 N2로 전환. 10/3(넥토리얼 시험)·10/4(World Bank)는 완전히 비우고, 그 자리 작업을 9/29와 10/5~10/7로 분산. 10/13(N1 마감)은 부하 최소화, **제출 권장일 10/15**. 전제: 9/23 토큰 발급·9/24~25 스모크 테스트 통과 | 공식 제작 시작 10/1, 마감 10/16 12:00 CEST(한국시간 10/16 19:00). 재편성 후에도 N3 스프린트(10/2~15)와는 계속 겹침 |
-| N3 Amazon Developer | 무료 환경·D01 완료, 계정 준비 후 스킬 구조·시뮬레이터. 알람 10/2 09:00(`n3-amazon-developer-signup-reminder`) | 내부 스프린트 10/2~10/15 |
+| N3 Amazon Developer | 무료 환경·D01 완료, 계정 준비 후 스킬 구조·시뮬레이터. **2026-09-18 일정 보류·압축**: 제작 D02~D14(10/3~10/15) 13일이 넥토리얼 시험·World Bank·N2 제작·N1 마감과 전부 겹쳐 **전면 보류**하고 N2 제출(10/16) 이후로 이동. N3만 외부 마감이 없는 자체 일정이라 양보. 재개 시 **14일 → 5일로 압축**(성공 기준 5개 항목, 계정 생성·AWS·배포 모두 범위 밖). 알람 10/2 09:00(`n3-amazon-developer-signup-reminder`)은 계정 준비용이라 유지. 근거: [competitions/amazon-developer-n3-schedule-2026-09-18.md](competitions/amazon-developer-n3-schedule-2026-09-18.md) | **자체 마감 10/15는 지키지 않음.** 재개 시점 미정 — (A) 10/17~10/21 권장, (B) 11/16 이후. 사람 결정 대기 |
 | N4 Nebius × NVIDIA | 카드·예산 게이트 차단. 승인된 압축 일정 유지. 알람 10/22 09:00(`n4-nebius-card-registration-reminder`) | 10/23~27 제작, 마감 10/30 10:00 PT |
 | N5 NASA Space Apps | 트랙 확정(Harmonization of MODIS and VIIRS Hot Spots, 2026-09-18). 문제 정의(대상 사용자·성공 지표·범위 밖)는 미작성 — 데이터 전체 공개(10/28) 이후 작성 예정. Notion D01(10/25)과 실제 데이터 공개일(10/28) 불일치 확인, 조정은 사람 결정 대기. 알람 10/27 09:00(`n5-nasa-spaceapps-dataset-reminder`) | 데이터 공개 및 D01 10/28, 행사 11/14~15 |
 | World Bank Small AI Hackathon | 비용 게이트 통과(Hack-Nation 무료, 카드 등록 없음). **사용자 결정: 다음 주(9/21~26) 신청 예정**(2026-09-18). 신청 전 연령 18~35세 충족 여부 확인 필요. 알람 9/23 09:00(`worldbank-smallai-application-reminder`). 근거: [competitions/worldbank-small-ai-hackathon-2026/DECISION_RECORD.md](competitions/worldbank-small-ai-hackathon-2026/DECISION_RECORD.md) | 신청 마감 9/26(토), 해커톤 10/3~10/4(온라인). 실제 신청은 사람 몫. 10/3은 넥토리얼 시험과 충돌 |
@@ -123,6 +123,22 @@ SustainableFinance·Hack Apertus에 분산돼 있다. 미완료 12건(9/21~10/22
 5. **남은 사람 몫:** A 계열은 Google 캘린더 동기화 일정이라 Notion 본문에 제외를 적어도 캘린더 일정·알림은 남는다. 아래 날짜의 캘린더 항목을 직접 지워야 한다 — 9/26(A-4·A-5), 9/29·10/5·10/6·10/7(메이플), 9/19(원티드).
 
 이로써 A 체계에서 진행 중인 항목은 **A-6 SustainableFinance 하나만** 남는다. 나머지는 종료·포기·제외·N2 이관으로 모두 정리됐다.
+
+## 일정 총량 경고 (2026-09-18)
+
+N3 충돌을 정리하며 10/17~11/13의 28일을 대조한 결과, **하루 미완료 항목이 4건 미만인 날이
+사흘뿐**이었다. 하루 9~16건인 날이 이어진다.
+
+| 구간 | 하루 평균 | 주요 점유 |
+|---|---|---|
+| 10/17~10/22 | 8건 | SustainableFinance 해커톤, Galuxium Nexus V2 |
+| 10/23~10/27 | 12건 | N4 Nebius 제작 |
+| 10/28~11/10 | 9건 | N5 NASA 제작 |
+| 11/11~11/13 | 4건 | 대회 제작 없음 (N5 행사 11/14~15) |
+
+이건 일정 재배치로 풀 수 있는 문제가 아니라 **계획 총량이 감당 가능한 양을 넘는지**의
+문제다. 메이플 포기처럼 무엇을 더 덜어낼지 정해야 할 수 있다. 이 절은 사실만 기록하고
+판단은 사람에게 남긴다.
 
 ## 해소된 항목
 
