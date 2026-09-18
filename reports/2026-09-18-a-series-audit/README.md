@@ -140,7 +140,39 @@ SustainableFinance 기록이 사라진다.
 | A에만 있고 진행 중 | **A-4(MapleStory, 마감 10/7)**, A-6(SustainableFinance) |
 | 실체 미확인 | A-5(AI Solution Makers) |
 
-## 사람이 정해야 할 것
+## 처리 결과 (2026-09-18 사용자 결정, 같은 날 전부 결정됨)
+
+아래 "사람이 정해야 할 것" 5개는 모두 결정됐다.
+
+| 항목 | 결정 | 기록 |
+|---|---|---|
+| A-4 MapleStory | **참가 포기.** 초안만 있고 실 제작 착수 전 — 마감까지 19일 중 실질 가용 12일로 완주 불가 판단. 원형·설계 자산은 보존 | [competitions/maplestory-worlds-2026/DECISION_RECORD.md](../../competitions/maplestory-worlds-2026/DECISION_RECORD.md) |
+| A-5 AI Solution Makers | **일정 제외.** 실체 끝내 미확인, `BLOCKED` 해제 조건 미충족 | [competitions/ai-solution-makers-2026/APPLICATION_PACKAGE.md](../../competitions/ai-solution-makers-2026/APPLICATION_PACKAGE.md) 4절 |
+| A-2 Wanted 잔여 4건 | **일정 제외.** 9/17 제출로 이미 소화된 항목 | Notion 4개 항목에 기록 |
+| N 코드 부여 | **하지 않음.** 메이플 포기로 A-4는 불필요, A-6은 이미 이름으로 관리 중 | — |
+| 캘린더 정리 | **사람 몫으로 남음** (아래 참고) | — |
+
+Notion 항목 11개에 제외 기록을 넣었다: A-4 2건(9/26·10/6), `프로젝트 A` 중 MapleStory 작업
+4건(9/21·9/29·10/5·10/7), A-5 1건(9/26), A-2 4건(9/17·9/18·9/19×2). 9/21 항목은
+SustainableFinance 작업이 함께 적혀 있어 **MapleStory 부분만 제외**로 기록했다.
+
+**A 체계에서 진행 중인 항목은 A-6 SustainableFinance 하나만 남는다.**
+
+### 캘린더 정리 (사람 몫)
+
+A 계열은 Google 캘린더 동기화 일정이라 Notion 본문에 제외를 적어도 캘린더 일정과 알림은
+그대로 남는다. 아래 날짜를 캘린더에서 직접 지워야 알림이 뜨지 않는다.
+
+| 날짜 | 항목 |
+|---|---|
+| 9/19 | 원티드 관련 2건 |
+| 9/26 | A-4 MapleStory, A-5 AI Solution Makers |
+| 9/29 · 10/5 · 10/7 | `프로젝트 A` 중 MapleStory 작업 |
+| 10/6 | A-4 MapleStory |
+
+9/21의 `프로젝트 A`는 SustainableFinance 작업이 함께 있으므로 **지우지 말 것.**
+
+## (참고) 결정 전 정리했던 항목
 
 1. **A-4 MapleStory를 현황 문서에 정식 항목으로 올릴지, 그리고 실제 월드 제작 상태가
    어떤지.** 마감까지 19일 남았고 지금 현황 문서에 없다. 가장 먼저 정할 것.
