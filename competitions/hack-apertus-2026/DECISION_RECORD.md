@@ -61,13 +61,16 @@ AleFrontier의 "검증된 데이터 업무 도구" 생산 방향과 직접 연�
   로컬 실행은 비현실적.
 - **HF Inference API(Serverless) 직접 호출은 불가**: Apertus는 HF 표준 서버리스 추론
   API를 지원하지 않음.
-- **채택: HF Inference Providers의 Public AI 경로** — Public AI Inference Utility(공공
+- **채택 후보: HF Inference Providers의 Public AI 경로** — Public AI Inference Utility(공공
   AI 인프라를 지원하는 비영리 프로젝트, Swiss AI Initiative 등 참여)를 Hugging Face
-  Inference Providers를 통해 호출하면 **현재 무료**(카드 등록 불필요, HF 무료 계정의
-  Read 토큰만 필요). "예산은 절대 들어가지 않는 방향으로" 원칙(Wanted SchemaLens에서
-  Gemini 무료 티어를 선택한 것과 같은 기준)에 부합한다. `huggingface_hub`
+  Inference Providers를 통해 호출한다. 2026-09-23 확인한 공식 모델 목록은
+  `Apertus-8B-Instruct-2509`에 입력 $0.10/백만 토큰, 출력 $0.20/백만 토큰의
+  사용량 기반 가격을 표시한다. 과거의 무료 제공 안내만으로 0원이라고 판단하지 않는다.
+  Hugging Face 무료 계정의 월별 크레딧은 $0.10(변경 가능)이며, 호출 전 잔여 크레딧과
+  추가 결제 설정을 확인해야 한다. 필요한 토큰은 단순 Read 토큰이 아닌
+  `Make calls to Inference Providers` 권한이 있는 fine-grained 토큰이다. `huggingface_hub`
   `InferenceClient(provider="publicai", ...)`로 호출하며 `swiss-ai/Apertus-8B-Instruct-2509`
-  모델을 1차로 사용(70B보다 응답이 빠르고 무료 한도 내에서 반복 실험에 유리; 필요 시
+  모델을 1차로 사용(70B보다 응답이 빠르고 잔여 무료 크레딧 안에서 소규모 실험에 유리; 필요 시
   70B로 교체 검토).
 - 이 기기에 `huggingface_hub`(v1.32.0, 요구 버전 0.34.6+ 충족) 설치 완료.
 - 최소 호출 테스트 스크립트 작성 완료: `scripts/apertus_smoke_test.py` (아래 "막힌 항목"
@@ -76,16 +79,18 @@ AleFrontier의 "검증된 데이터 업무 도구" 생산 방향과 직접 연�
 ## 막힌 항목 / 남은 위험 (2026-09-18 갱신)
 
 - **`HF_TOKEN` 발급 대기 (사람이 직접 해야 함)**: Hugging Face 계정 생성·로그인이
-  필요한 작업이라 Claude가 대신 할 수 없다. 사람이 https://huggingface.co/join 에서
-  무료 계정을 만들고 https://huggingface.co/settings/tokens 에서 Read 토큰을 발급해
+  필요한 작업이다. 사람이 https://huggingface.co/join 에서
+  계정을 만들고 https://huggingface.co/settings/tokens 에서 Inference Providers 호출 권한만
+  있는 fine-grained 토큰을 발급해
   환경변수 `HF_TOKEN`으로 설정해야 `scripts/apertus_smoke_test.py`를 실제로 실행할 수
-  있다. 이 단계 전까지는 Apertus 실제 호출 검증이 불가능하다.
+  있다. Devpost 참가 계정과는 용도가 다르다. 이 단계 전까지는 Apertus 실제 호출 검증이
+  불가능하다. 현재 가격과 크레딧도 실행 전에 다시 확인한다.
 - **심사 기준 미공개:** 대회 측이 "곧 공개"라고만 밝혀, 산출물 형식(리포트/데모 영상 등)을
   아직 확정할 수 없다. 공개되면 이 기록에 반영한다.
 - **2A 과제 목록 미확인:** 2B로 확정했지만, 혹시 2A 과제 목록이 공개돼 더 적합한 과제가
   나오면 이 결정을 재검토할 조건으로 남겨둔다.
-- **Public AI 무료 한도 미검증**: 자체 API 키 기준 "분당 20개 요청" 제한이 문서화돼
-  있으나, HF Inference Providers 경유 시의 정확한 한도는 실제 호출 전까지 확인 못함.
+- **계정별 잔여 크레딧·추가 결제 설정 미확인**: 현재 공식 목록에는 사용량 기반 가격이
+  표시된다. 실제 호출 전 계정 화면에서 잔여 크레딧과 결제 설정을 확인해야 한다.
 
 ## 다음 행동
 
