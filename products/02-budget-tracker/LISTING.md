@@ -33,7 +33,7 @@ complicated formulas required.
 WHAT IT TRACKS
 - Income and expense transactions in one simple log
 - Spending by category, with budget vs. actual variance
-- Monthly income, expenses, net cash flow, and savings rate
+- Monthly income, expenses, net cash flow, and the share of income left after recorded outflows
 - Automatic dashboard charts for spending mix and month-to-month trends
 
 HOW IT WORKS

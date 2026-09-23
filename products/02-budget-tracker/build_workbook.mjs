@@ -224,7 +224,7 @@ dashboard.getRange('D3:H3').format = { font: { color: palette.muted, italic: tru
 card(dashboard, 'A5:B5', 'A6:B7', 'INCOME', `=SUMIFS('Transactions'!$F$7:$F$${transactionLastRow},'Transactions'!$C$7:$C$${transactionLastRow},"Income",'Transactions'!$G$7:$G$${transactionLastRow},$B$3)`, palette.mint);
 card(dashboard, 'C5:D5', 'C6:D7', 'EXPENSES', `=SUMIFS('Transactions'!$F$7:$F$${transactionLastRow},'Transactions'!$C$7:$C$${transactionLastRow},"Expense",'Transactions'!$G$7:$G$${transactionLastRow},$B$3)`, palette.redSoft);
 card(dashboard, 'E5:F5', 'E6:F7', 'NET CASH FLOW', '=A6-C6', palette.sky);
-card(dashboard, 'G5:H5', 'G6:H7', 'SAVINGS RATE', '=IFERROR(E6/A6,0)', palette.cream);
+card(dashboard, 'G5:H5', 'G6:H7', 'INCOME LEFT', '=IFERROR(E6/A6,0)', palette.cream);
 dashboard.getRange('G6:H7').format.numberFormat = '0.0%';
 section(dashboard, 'A10:E10', 'Budget vs. Actual Spending');
 dashboard.getRange('A11:E11').values = [['Category', 'Monthly Budget', 'Actual Spending', 'Variance', 'Used']];
