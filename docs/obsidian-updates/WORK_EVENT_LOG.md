@@ -5982,3 +5982,19 @@ This log records observable modification, upload, and verification outcomes; it 
 - Task: AI-D004-1 티스토리 원고 재작성
 - Summary: 전체 검증 권한 확장 환경에서 통과
 - Evidence: scripts/verify.ps1 exit 0: product gate passed; main 236 passed; Studio 18 passed plus isolated GUI 1 passed
+### 15:45 KST ??MODIFIED
+- Task: AI-D004-2 티스토리 원고 수정
+- Summary: 노션 원고의 소제목, 실습 예시, 마무리, 키워드와 태그를 수정함
+- Artifacts: https://app.notion.com/p/3e1ae940862481108be2d776ec7328cb
+### 15:45 KST ??VERIFIED
+- Task: AI-D004-2 티스토리 원고 수정
+- Summary: harness_check.ps1 통과
+- Evidence: Harness check passed: 10 required artifacts and policy links verified.
+### 15:47 KST ??VERIFY_FAILED
+- Task: AI-D004-2 티스토리 원고 수정
+- Summary: verify.ps1 전체 검증 실패
+- Evidence: 236 passed; studio 17 passed, 1 failed: tkinter TclError, init.tcl not found in Python 3.12 installation
+### 15:49 KST ??VERIFIED
+- Task: AI-D004-2 티스토리 원고 수정
+- Summary: 노션 반영 확인 및 전체 검증 통과
+- Evidence: Notion re-fetch confirmed edits; harness_check.ps1 passed; verify.ps1 passed: 236 + 18 + 1 tests
