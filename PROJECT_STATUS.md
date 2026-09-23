@@ -4,6 +4,8 @@
 
 [동기화 절차](docs/status-sync-contract.md) · [작업 이벤트](docs/obsidian-updates/WORK_EVENT_LOG.md) · [이번 대조 근거](reports/2026-09-18-status-sync/README.md)
 
+> 2026-09-23 저장소 동기화: 로컬에 쌓여 있던 변경(이전 세션 커밋 14개 포함)을 모두 커밋해 `origin/main`에 push했다(`e3d6596`까지). 이 시점 작업 폴더의 미커밋 변경은 0개였다.
+
 <!-- current:B2 -->
 ## B-2 상품 검수
 
@@ -66,6 +68,7 @@
 - 일정: 2026-09-30(수) 시작, 10/16(금) 제출 확정(2026-09-23 사용자 결정). 9/30~10/2는 다음(Daum) 마무리와 병행. 날짜별 할 일·통과 기준은 [Notion 통합 일정](https://app.notion.com/p/129b80dd9d00470687ac961c7e7d4ad3)의 "맥킨지 지원 · D01~D17" 항목(유형 `채용 지원 · 맥킨지`). 별도 실행 계획 페이지는 사용자 요청으로 폐기.
 - 다음 행동: KAN-55 필수 자격(학위·한·영 유창성·출장) 점검 결과로 지원 우선순위 재결정. KAN-62 제출일 10/16 확정(2026-09-23 사용자 결정: B-2·DE·QA 재개 점검과 겹쳐도 그대로 유지).
 - 원칙: 새 저장소를 만들지 않고 `delivery-event-pipeline`에 RAG 데이터 파이프라인·청크 품질 검사·BigQuery 대상을 추가해 재사용.
+- 2026-09-23 기록: 공고 분석·준비 일정은 Notion [일일 보고서 9/23](https://app.notion.com/p/3e4ae940862481f494cdc2ecd05aeeef) 8번 섹션에 정리했다(막힌 점: KAN-10이 Feature라 하위 작업 불가 → 라벨·댓글 목록으로 대체, Notion 도구로 페이지 삭제 불가 → 사용자가 직접 삭제).
 - 근거: [KAN-10](https://raphaelahn777.atlassian.net/browse/KAN-10) 댓글의 작업 목록
 
 <!-- /current:MCKINSEY -->
@@ -104,6 +107,7 @@
 - 2026-09-23 품질 수정: 대시보드의 `Savings Rate`를 실제 계산 의미인 `Income Left`로 고치고 상품 설명·포트폴리오 화면을 맞췄다. 저축 이체는 지출에 포함되므로 전체 저축률 주장에는 사용하지 않는다.
 - 2026-09-23 후속 검증: [출시 준비 기록](docs/d2-budget-tracker-release-readiness.md)에 Google Sheets 변환, 실시간 재계산·복원, 공개 후보 사전검사·새 환경 실행 결과를 남겼다. Apps Script 실제 실행과 외부 게시 승인은 남아 있다.
 - 외부 게시·홍보: 별도 사람 승인 후 진행한다. 기존 판매용 워크북과 Apps Script는 공개 포트폴리오에 포함하지 않는다.
+- 2026-09-23 저장소 반영: 위 문서 3개와 `products/02-budget-tracker/` 변경(`Income Left` 수정, `verify_portfolio_source.py`)을 커밋·push했다(`e9b60ee`, `282374c`). push 직전 `verify_portfolio_source.py`와 `recalculate.py --check` 재실행 모두 PASS. 저장소가 비공개라 출시 준비 기록의 비공개 Google Sheets·Apps Script 주소는 그대로 두었으며, 저장소를 공개로 바꾸기 전에는 제거해야 한다.
 
 ## 보류 사유 미기록 항목 (2026-09-18 전체 일정 점검)
 
