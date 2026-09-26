@@ -1,11 +1,21 @@
 ---
 title: AleFrontier 운영 허브
-updated: 2026-09-04
+updated: 2026-09-18
 type: project-dashboard
 status: active
 ---
 
 # AleFrontier 운영 허브
+
+## 현재 상태 — 프로젝트 원본
+
+![[PROJECT_STATUS]]
+
+[현재 상태 직접 열기](../../PROJECT_STATUS.md) · [수정 및 동기화 절차](../status-sync-contract.md) · [기존 Vault 대조](../../reports/2026-09-18-status-sync/VAULT_RECONCILIATION.md)
+
+## 아래 내용은 2026-09-04 당시의 보존 기록
+
+아래 표의 완료·미착수 표시는 당시 기록이다. 현재 판정은 위 원본만 따른다. 이후 이 노트에 상태를 따로 복사하지 않는다.
 
 > 이 노트는 현재 프로젝트의 작업 결과, 근거 문서, 보류 항목을 한곳에서 찾기 위한 옵시디언 진입점이다. 완료는 실행 가능한 검증 근거가 있는 경우에만 표시하며, 외부 게시·결제·KYC·고객 데이터 처리는 사람 승인이 있어야 한다.
 
@@ -21,7 +31,7 @@ AleFrontier는 검증된 디지털 데이터 업무 도구를 반복 제작·판
 
 원본: [PROJECT_STATUS](../../PROJECT_STATUS.md), [프로젝트 개요](../../PROJECT_OVERVIEW.md), [활성 결정](../decisions.md)
 
-## 지금의 상태
+## 2026-09-04 당시 상태
 
 | 영역 | 상태 | 핵심 결과 | 다음 행동 |
 | --- | --- | --- | --- |

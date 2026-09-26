@@ -48,3 +48,15 @@ marketplace listing and pricing. For a buyer-specific setup, collect only the
 approved category names, one currency, and monthly budget targets; do not request
 or import customer transaction history until the buyer has explicitly authorized
 that handling.
+
+## Metric label correction — 2026-09-23
+
+The 2026-09-03 table above records the original label. The dashboard now calls
+the 41.1% KPI **Income Left**. Its formula remains `(income - recorded outflows) /
+income`. The `Savings & Goals` category includes a $600 synthetic savings
+transfer classified as an expense, so the KPI measures income left after that
+transfer and must not be presented as total savings rate. The workbook generator,
+listing draft, portfolio example, and dashboard screenshot use the corrected
+term. The saved workbook was compared against its predecessor: only
+`Dashboard!G5` changed, with formulas, styles, charts, validation, and layout
+preserved.

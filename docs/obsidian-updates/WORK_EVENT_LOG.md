@@ -26224,3 +26224,2993 @@ This log records observable modification, upload, and verification outcomes; it 
 - Task: DEQA-2026-09-26
 - Summary: Full email delivered; Notion report and root D19 result confirmed by fetch
 - Evidence: Gmail 1a0dc14b9c5e1a26; Notion 3e7ae940-8624-8127-9198-c6a098a2449e; readback 2026-09-26T05:00:14Z
+
+## 2026-09-18
+
+### 16:38 KST ??MODIFIED
+- Task: WordPress Data Cleaning Toolkit review draft
+- Summary: Rewrote the bilingual draft to match the shipped QA rules, Apps Script behavior, and product limits.
+- Artifacts: docs/wordpress-posts/day1-data-cleaning-review-and-scope.md
+- Next action: Update the corresponding Notion review draft and verify the saved content.
+### 16:39 KST ??MODIFIED
+- Task: WordPress Data Cleaning Toolkit review draft
+- Summary: Applied the reviewed Day 1 bilingual draft to the existing Notion review page and re-fetched the saved content.
+- Artifacts: https://app.notion.com/p/3deae940862481febc62c09398bb84e3
+- Evidence: Notion fetch at 2026-09-18T07:39:32Z returned the revised Day 1 content.
+- Next action: Run a local content-scope check.
+### 16:40 KST ??VERIFIED
+- Task: WordPress Data Cleaning Toolkit review draft
+- Summary: Confirmed revised local copy contains product-accurate QA and scope statements and omits the retired claims.
+- Artifacts: docs/wordpress-posts/day1-data-cleaning-review-and-scope.md
+- Evidence: Content scope check passed: 6 required statements present; 3 retired claims absent.
+- Next action: Await human approval before any WordPress publication.
+### 17:20 KST — MODIFIED
+- Task: PostgreSQL Basics Day 1-B thumbnail
+- Summary: Saved generated white-background thumbnail with PostgreSQL logo and exact English topic. Visually checked title and composition.
+- Artifacts: C:\AleFrontier\output\imagegen\postgresql-basics-day-1b-20260918.png
+### 17:23 KST — MODIFIED
+- Task: PostgreSQL Basics Day 1-B thumbnail alternate
+- Summary: Saved v2 generated thumbnail: white background, PostgreSQL logo left, exact topic right. Visually checked background, text and layout.
+- Artifacts: C:\AleFrontier\output\imagegen\postgresql-basics-day-1b-20260918-v2.png
+### 17:25 KST — UPLOAD_ATTEMPTED
+- Task: PostgreSQL Day 1-B publishing metadata
+- Summary: Updating hidden publishing details to visible meta description, recommended keywords and labels.
+- Artifacts: https://app.notion.com/p/3deae9408624801da863ee69f6e9c1e3
+### 17:25 KST — MODIFIED
+- Task: PostgreSQL Day 1-B publishing metadata
+- Summary: Replaced only publishing metadata with visible bilingual description, keywords and labels; preserved article body.
+- Artifacts: https://app.notion.com/p/3deae9408624801da863ee69f6e9c1e3
+### 17:25 KST — UPLOADED
+- Task: PostgreSQL Day 1-B publishing metadata
+- Summary: Notion metadata update confirmed by fresh fetch.
+- Artifacts: https://app.notion.com/p/3deae9408624801da863ee69f6e9c1e3
+- Evidence: Update receipt page_id 3deae940-8624-801d-a863-ee69f6e9c1e3; readback confirms visible description, keywords and labels; English description 142 characters; article prefix unchanged.
+### 17:25 KST — VERIFIED
+- Task: PostgreSQL Day 1-B publishing metadata
+- Summary: Visible metadata and unchanged article confirmed by Notion readback; harness contract passed.
+- Evidence: Notion readback: description present, keywords present, headings visible, old toggle absent, article unchanged; harness_check.ps1 exit 0, 10 required artifacts and policy links verified.
+### 17:27 KST — VERIFY_FAILED
+- Task: PostgreSQL Day 1-B publishing metadata
+- Summary: Notion content readback passed, but repository-wide verification failed at existing Studio Tcl/Tk initialization boundary.
+- Artifacts: https://app.notion.com/p/3deae9408624801da863ee69f6e9c1e3
+- Evidence: scripts/verify.ps1 exit 1: product gate 32 tests and 132 parity cases passed; non-Studio 236 passed; Studio 17 passed, 1 failed, 1 deselected; test_control_center_navigation_keeps_studio_editor raised TclError: usable init.tcl not found.
+- Next action: Metadata is saved; repository-wide verification requires separate Tcl/Tk environment investigation.
+### 17:31 KST — MODIFIED
+- Task: PostgreSQL thumbnail without day label
+- Summary: Saved v3 using built-in image generation: remove Day 1-B, retain white background, PostgreSQL logo and topic. Visually confirmed no day label.
+- Artifacts: C:\AleFrontier\output\imagegen\postgresql-basics-no-day-v3.png
+### 17:50 KST — UPLOAD_ATTEMPTED
+- Task: PostgreSQL walkthrough environment correction
+- Summary: Correcting Notion exercise to observed commerce/public.orders; separating terminal and psql execution; fresh practice role and measured row counts.
+- Artifacts: https://app.notion.com/p/3deae9408624801da863ee69f6e9c1e3
+### 17:51 KST — MODIFIED
+- Task: PostgreSQL walkthrough environment correction
+- Summary: Updated exercise database and table names to commerce/public.orders and fresh practice role to analystreader.
+- Artifacts: https://app.notion.com/p/3deae9408624801da863ee69f6e9c1e3
+### 17:51 KST — MODIFIED
+- Task: PostgreSQL walkthrough environment correction
+- Summary: Clarified shell versus psql steps; removed assumed three-row result; simplified counts; preserved bilingual article and publishing metadata.
+- Artifacts: https://app.notion.com/p/3deae9408624801da863ee69f6e9c1e3
+### 17:51 KST — UPLOADED
+- Task: PostgreSQL walkthrough environment correction
+- Summary: Corrected walkthrough saved to Notion and re-fetched.
+- Artifacts: https://app.notion.com/p/3deae9408624801da863ee69f6e9c1e3
+- Evidence: Notion update receipt 3deae940-8624-801d-a863-ee69f6e9c1e3. Fresh fetch confirms commerce/public.orders, fresh role analystreader, all five steps, and unchanged publishing metadata.
+### 17:51 KST — VERIFIED
+- Task: PostgreSQL walkthrough environment correction
+- Summary: Nine readback checks passed for document consistency. SQL exercise execution remains pending with user.
+- Evidence: 9/9 JavaScript assertions passed against fetched Notion content: old names absent, connection commands correct, three COUNT(1) statements, shell guidance, no fixed three-row assumption, metadata preserved, five steps present.
+### 18:23 KST — MODIFIED
+- Task: Notion pivot slicer review
+- Summary: Saved beginner walkthrough with source corrections, exact sample totals and SUMIFS explanations
+- Artifacts: outputs/notion-pivot-slicer-review-20260918/article.md
+### 18:24 KST — VERIFIED
+- Task: Notion pivot slicer review
+- Summary: Independent source aggregation and article structure checks passed
+- Evidence: Python exit 0: 90 rows, 15 SUMIFS cached results reconciled, July/August/full-period totals, 10 steps and 3 FAQs checked; no native Excel interaction test
+### 18:24 KST — VERIFIED
+- Task: Notion pivot slicer review
+- Summary: Harness contract check passed
+- Evidence: scripts/harness_check.ps1 exit 0: 10 required artifacts and policy links verified
+### 18:25 KST — UPLOAD_ATTEMPTED
+- Task: Notion pivot slicer review
+- Summary: Updating the requested Notion article with reviewed beginner walkthrough
+- Artifacts: https://app.notion.com/p/3d4ae94086248163a7f1d5b1ef09906b
+### 18:25 KST — MODIFIED
+- Task: Notion pivot slicer review
+- Summary: Saved corrected article and expanded ten-step practice section to Notion
+- Artifacts: https://app.notion.com/p/3d4ae94086248163a7f1d5b1ef09906b
+- Evidence: Notion update_content returned page_id 3d4ae940-8624-8163-a7f1-d5b1ef09906b
+### 18:25 KST — MODIFIED
+- Task: Notion pivot slicer review
+- Summary: Corrected Notion formula code-block language to plain text for copyable Excel formulas
+- Artifacts: https://app.notion.com/p/3d4ae94086248163a7f1d5b1ef09906b
+- Evidence: Notion update_content returned requested page ID
+### 18:26 KST — UPLOADED
+- Task: Notion pivot slicer review
+- Summary: Notion article update confirmed by readback
+- Artifacts: https://app.notion.com/p/3d4ae94086248163a7f1d5b1ef09906b
+- Evidence: Notion fetch confirmed 10 steps, 3 FAQs, all SUMIFS formulas, five Microsoft source links and unchanged attachment
+### 18:26 KST — VERIFIED
+- Task: Notion pivot slicer review
+- Summary: Post-edit Notion content and preservation checks passed
+- Evidence: All 10 readback assertions passed: steps, FAQs, formulas, code-block format, attachment, image, nesting, unknown blocks, sources and database properties
+### 18:26 KST — VERIFY_FAILED
+- Task: Notion pivot slicer review
+- Summary: Repository-wide verification failed in an unrelated Tkinter GUI startup test
+- Evidence: scripts/verify.ps1 exit 1: 236 core tests passed; Studio 17 passed and 1 failed; TclError cannot find usable init.tcl
+### 19:31 KST — VERIFIED
+- Task: WordPress article factual review
+- Summary: Read-only inspection confirmed workbook QA formula references and row boundary; identified discrepancies in article claims.
+- Artifacts: products/01-data-cleaning-toolkit/data_cleaning_toolkit.xlsx
+- Evidence: PowerShell ZipFile/XML inspection exited 0: K2 and K1001 check CustomerName/Email, quantity/status and date-review helper; K1002 has no formula. This was formula inspection, not recalculation or an Excel/Sheets runtime test.
+### 19:34 KST — VERIFIED
+- Task: WordPress portfolio article revision
+- Summary: Existing Apps Script regression suite passed.
+- Artifacts: products/01-data-cleaning-toolkit/test_cleaning_script.mjs
+- Evidence: node products/01-data-cleaning-toolkit/test_cleaning_script.mjs: exit 0, 32 passed, 0 failed, 0 skipped. Google services are mocked; this is not a live Sheets execution.
+### 19:36 KST — UPLOAD_ATTEMPTED
+- Task: WordPress portfolio article revision
+- Summary: Submitted the revised portfolio article to the user-designated Notion page.
+- Artifacts: https://app.notion.com/p/3deae9408624800fac97c9c231c784f1
+- Evidence: Notion update_content called with the fetched original body and revised article.
+### 19:36 KST — MODIFIED
+- Task: WordPress portfolio article revision
+- Summary: Updated article body to explain problem cases, design choices, implemented behavior and bounded test evidence.
+- Artifacts: https://app.notion.com/p/3deae9408624800fac97c9c231c784f1
+- Evidence: Notion update_content returned page_id 3deae940-8624-800f-ac97-c9c231c784f1 with isError false.
+### 19:36 KST — UPLOADED
+- Task: WordPress portfolio article revision
+- Summary: Notion acknowledged the article body update.
+- Artifacts: https://app.notion.com/p/3deae9408624800fac97c9c231c784f1
+- Evidence: Notion success receipt: page_id 3deae940-8624-800f-ac97-c9c231c784f1, isError false.
+### 19:36 KST — VERIFIED
+- Task: WordPress portfolio article revision
+- Summary: Read back the saved Notion page and verified the revised article body and heading structure.
+- Artifacts: https://app.notion.com/p/3deae9408624800fac97c9c231c784f1
+- Evidence: Notion fetch last_edited_at 2026-09-18T10:35:53.298Z; body matches submitted text after blank-line and tilde-escape normalization; eight headings present. Schedule properties remain unchanged.
+### 19:40 KST — UPLOAD_ATTEMPTED
+- Task: Bilingual WordPress portfolio article review
+- Summary: Submitted reviewed Korean-English paired article to the designated Notion page.
+- Artifacts: https://app.notion.com/p/3deae9408624800fac97c9c231c784f1
+- Evidence: Notion update_content submitted against the freshly fetched article body.
+### 19:40 KST — MODIFIED
+- Task: Bilingual WordPress portfolio article review
+- Summary: Revised date interpretation conditions, ID normalization and output replacement wording; added English directly below Korean throughout.
+- Artifacts: https://app.notion.com/p/3deae9408624800fac97c9c231c784f1
+- Evidence: Notion acknowledged page_id 3deae940-8624-800f-ac97-c9c231c784f1 with isError false.
+### 19:40 KST — UPLOADED
+- Task: Bilingual WordPress portfolio article review
+- Summary: Notion acknowledged the bilingual article update.
+- Artifacts: https://app.notion.com/p/3deae9408624800fac97c9c231c784f1
+- Evidence: Successful update_content receipt: page_id 3deae940-8624-800f-ac97-c9c231c784f1, isError false.
+### 19:40 KST — VERIFIED
+- Task: Bilingual WordPress portfolio article review
+- Summary: Verified saved Korean-English article against the submitted text and paired language structure.
+- Artifacts: https://app.notion.com/p/3deae9408624800fac97c9c231c784f1
+- Evidence: Notion fetch last_edited_at 2026-09-18T10:40:13.839Z; body matches after blank-line normalization; all 46 Korean-English pairs and eight headings present, with one shared field-name list. Existing 32-test result is retained as prior evidence, not a newly executed test.
+### 20:01 KST — UPLOAD_ATTEMPTED
+- Task: Tistory LLM article revision
+- Summary: Submitted nine section edits to the user-authorized Notion page.
+- Artifacts: https://app.notion.com/p/3deae940862480e786a3e9f026d22d1f
+### 20:01 KST — MODIFIED
+- Task: Tistory LLM article revision
+- Summary: Notion update_content returned success for article and editorial record.
+- Artifacts: https://app.notion.com/p/3deae940862480e786a3e9f026d22d1f
+- Evidence: Notion update response page_id: 3deae940-8624-80e7-86a3-e9f026d22d1f; isError false
+### 20:01 KST — MODIFIED
+- Task: Tistory LLM article revision
+- Summary: Moved prompt before numbered steps so Notion preserves step order 1 through 5.
+- Artifacts: https://app.notion.com/p/3deae940862480e786a3e9f026d22d1f
+- Evidence: Notion update_content returned success.
+### 20:01 KST — UPLOADED
+- Task: Tistory LLM article revision
+- Summary: Saved revised article, official sources, and separate editorial notes to Notion.
+- Artifacts: https://app.notion.com/p/3deae940862480e786a3e9f026d22d1f
+- Evidence: Notion fetch last_edited_at 2026-09-18T11:01:30.245Z; normalized full text matched requested revision; numbered steps 1-5 present.
+### 20:01 KST — VERIFIED
+- Task: Tistory LLM article revision
+- Summary: Read back the Notion page and compared all revised content.
+- Artifacts: https://app.notion.com/p/3deae940862480e786a3e9f026d22d1f
+- Evidence: Full normalized text equality true; outdated all-services-no-login claim removed; editorial record separated. Editorial change only; no code or operational configuration changed.
+### 20:05 KST — MODIFIED
+- Task: LLM blog thumbnail
+- Summary: Saved white-background title and three-logo thumbnail generated using built-in image generation.
+- Artifacts: C:\AleFrontier\output\imagegen\llm-chatgpt-claude-gemini-thumbnail-20260918.png
+### 20:05 KST — VERIFIED
+- Task: LLM blog thumbnail
+- Summary: Checked generated thumbnail text, logo placement, and white background.
+- Artifacts: C:\AleFrontier\output\imagegen\llm-chatgpt-claude-gemini-thumbnail-20260918.png
+- Evidence: Image opened successfully; Korean title and three logos inspected; final image is 1672x941 with opaque white background.
+### 20:07 KST — UPLOAD_ATTEMPTED
+- Task: LLM article metadata
+- Summary: Submitted missing meta description and keywords to the authorized Notion page.
+- Artifacts: https://app.notion.com/p/3deae940862480e786a3e9f026d22d1f
+### 20:07 KST — MODIFIED
+- Task: LLM article metadata
+- Summary: Added separate publication metadata within editorial notes.
+- Artifacts: https://app.notion.com/p/3deae940862480e786a3e9f026d22d1f
+- Evidence: Notion update_content returned page_id 3deae940-8624-80e7-86a3-e9f026d22d1f with isError false.
+### 20:07 KST — UPLOADED
+- Task: LLM article metadata
+- Summary: Notion saved the meta description and keywords.
+- Artifacts: https://app.notion.com/p/3deae940862480e786a3e9f026d22d1f
+- Evidence: Notion readback last_edited_at 2026-09-18T11:07:37.276Z; exact content equality true.
+### 20:07 KST — VERIFIED
+- Task: LLM article metadata
+- Summary: Verified exact metadata insertion and preservation of existing content.
+- Artifacts: https://app.notion.com/p/3deae940862480e786a3e9f026d22d1f
+- Evidence: Fetched content exactly matched original with only the requested metadata section inserted.
+### 20:11 KST — MODIFIED
+- Task: STATUS-SOURCE-SYNC
+- Summary: 원본 통일 명세와 승인 범위별 동기화 절차 작성
+- Artifacts: specs/tasks/TASK-STATUS-SOURCE-SYNC.md; docs/status-sync-contract.md
+### 20:12 KST — MODIFIED
+- Task: STATUS-SOURCE-SYNC
+- Summary: Vault 원문 해시 대조·보존 스크립트 및 개인 이력 Git 제외 설정
+- Artifacts: .gitignore; scripts/prepare_status_source_sync.py
+### 20:12 KST ??MODIFIED
+- Task: STATUS-SOURCE-SYNC
+- Summary: 원문 또는 대조 기록 보존; 현재 사실로 자동 승격하지 않음
+- Artifacts: C:\AleFrontier\reports\2026-09-18-status-sync\local\work-event-log-before.md
+### 20:12 KST ??MODIFIED
+- Task: STATUS-SOURCE-SYNC
+- Summary: 원문 또는 대조 기록 보존; 현재 사실로 자동 승격하지 않음
+- Artifacts: C:\AleFrontier\PROJECT_HISTORY_2026-09-18.md
+### 20:12 KST ??MODIFIED
+- Task: STATUS-SOURCE-SYNC
+- Summary: 원문 또는 대조 기록 보존; 현재 사실로 자동 승격하지 않음
+- Artifacts: C:\AleFrontier\docs\obsidian-archive\2026-09-18\AleFrontier\0. AleFrontier\AleFrontier.md
+### 20:12 KST ??MODIFIED
+- Task: STATUS-SOURCE-SYNC
+- Summary: 원문 또는 대조 기록 보존; 현재 사실로 자동 승격하지 않음
+- Artifacts: C:\AleFrontier\docs\obsidian-archive\2026-09-18\AleFrontier\1. AleFrontier 개요\AleFrontier 개요.md
+### 20:12 KST ??MODIFIED
+- Task: STATUS-SOURCE-SYNC
+- Summary: 원문 또는 대조 기록 보존; 현재 사실로 자동 승격하지 않음
+- Artifacts: C:\AleFrontier\docs\obsidian-archive\2026-09-18\AleFrontier\2. AleFrontier 사업\4. 블로그 운영\0. 네이버 블로그\1. 성과와 조치.md
+### 20:12 KST ??MODIFIED
+- Task: STATUS-SOURCE-SYNC
+- Summary: 원문 또는 대조 기록 보존; 현재 사실로 자동 승격하지 않음
+- Artifacts: C:\AleFrontier\docs\obsidian-archive\2026-09-18\AleFrontier\2. AleFrontier 사업\4. 블로그 운영\0. 운영 수칙.md
+### 20:12 KST ??MODIFIED
+- Task: STATUS-SOURCE-SYNC
+- Summary: 원문 또는 대조 기록 보존; 현재 사실로 자동 승격하지 않음
+- Artifacts: C:\AleFrontier\docs\obsidian-archive\2026-09-18\AleFrontier\2. AleFrontier 사업\4. 블로그 운영\1. 통합 운영 현황.md
+### 20:12 KST ??MODIFIED
+- Task: STATUS-SOURCE-SYNC
+- Summary: 원문 또는 대조 기록 보존; 현재 사실로 자동 승격하지 않음
+- Artifacts: C:\AleFrontier\docs\obsidian-archive\2026-09-18\AleFrontier\2. AleFrontier 사업\4. 블로그 운영\1. 티스토리 블로그\1. 성과와 조치.md
+### 20:12 KST ??MODIFIED
+- Task: STATUS-SOURCE-SYNC
+- Summary: 원문 또는 대조 기록 보존; 현재 사실로 자동 승격하지 않음
+- Artifacts: C:\AleFrontier\docs\obsidian-archive\2026-09-18\AleFrontier\2. AleFrontier 사업\4. 블로그 운영\2. 블로그 스팟(한글)\1. 성과와 조치.md
+### 20:12 KST ??MODIFIED
+- Task: STATUS-SOURCE-SYNC
+- Summary: 원문 또는 대조 기록 보존; 현재 사실로 자동 승격하지 않음
+- Artifacts: C:\AleFrontier\docs\obsidian-archive\2026-09-18\AleFrontier\2. AleFrontier 사업\4. 블로그 운영\2. 플랫폼 판매 전략.md
+### 20:12 KST ??MODIFIED
+- Task: STATUS-SOURCE-SYNC
+- Summary: 원문 또는 대조 기록 보존; 현재 사실로 자동 승격하지 않음
+- Artifacts: C:\AleFrontier\docs\obsidian-archive\2026-09-18\AleFrontier\2. AleFrontier 사업\4. 블로그 운영\3. 블로그 스팟(영문)\1. 성과와 조치.md
+### 20:12 KST ??MODIFIED
+- Task: STATUS-SOURCE-SYNC
+- Summary: 원문 또는 대조 기록 보존; 현재 사실로 자동 승격하지 않음
+- Artifacts: C:\AleFrontier\docs\obsidian-archive\2026-09-18\AleFrontier\2. AleFrontier 사업\A. 외주 진행\0. 외주 진행\0. 외주 진행 규칙.md
+### 20:12 KST ??MODIFIED
+- Task: STATUS-SOURCE-SYNC
+- Summary: 원문 또는 대조 기록 보존; 현재 사실로 자동 승격하지 않음
+- Artifacts: C:\AleFrontier\docs\obsidian-archive\2026-09-18\AleFrontier\2. AleFrontier 사업\A. 외주 진행\1. A 티어\외주 진행 (Freelancer.com).md
+### 20:12 KST ??MODIFIED
+- Task: STATUS-SOURCE-SYNC
+- Summary: 원문 또는 대조 기록 보존; 현재 사실로 자동 승격하지 않음
+- Artifacts: C:\AleFrontier\docs\obsidian-archive\2026-09-18\AleFrontier\2. AleFrontier 사업\A. 외주 진행\1. A 티어\외주 진행 (Guru).md
+### 20:12 KST ??MODIFIED
+- Task: STATUS-SOURCE-SYNC
+- Summary: 원문 또는 대조 기록 보존; 현재 사실로 자동 승격하지 않음
+- Artifacts: C:\AleFrontier\docs\obsidian-archive\2026-09-18\AleFrontier\2. AleFrontier 사업\A. 외주 진행\1. A 티어\외주 진행 (PeoplePerHour).md
+### 20:12 KST ??MODIFIED
+- Task: STATUS-SOURCE-SYNC
+- Summary: 원문 또는 대조 기록 보존; 현재 사실로 자동 승격하지 않음
+- Artifacts: C:\AleFrontier\docs\obsidian-archive\2026-09-18\AleFrontier\2. AleFrontier 사업\A. 외주 진행\1. A 티어\외주 진행 (Upwork).md
+### 20:12 KST ??MODIFIED
+- Task: STATUS-SOURCE-SYNC
+- Summary: 원문 또는 대조 기록 보존; 현재 사실로 자동 승격하지 않음
+- Artifacts: C:\AleFrontier\docs\obsidian-archive\2026-09-18\AleFrontier\2. AleFrontier 사업\A. 외주 진행\2. B 티어\외주 진행 (Arc).md
+### 20:12 KST ??MODIFIED
+- Task: STATUS-SOURCE-SYNC
+- Summary: 원문 또는 대조 기록 보존; 현재 사실로 자동 승격하지 않음
+- Artifacts: C:\AleFrontier\docs\obsidian-archive\2026-09-18\AleFrontier\2. AleFrontier 사업\A. 외주 진행\2. B 티어\외주 진행 (Braintrust).md
+### 20:12 KST ??MODIFIED
+- Task: STATUS-SOURCE-SYNC
+- Summary: 원문 또는 대조 기록 보존; 현재 사실로 자동 승격하지 않음
+- Artifacts: C:\AleFrontier\docs\obsidian-archive\2026-09-18\AleFrontier\2. AleFrontier 사업\A. 외주 진행\2. B 티어\외주 진행 (freelancermap).md
+### 20:12 KST ??MODIFIED
+- Task: STATUS-SOURCE-SYNC
+- Summary: 원문 또는 대조 기록 보존; 현재 사실로 자동 승격하지 않음
+- Artifacts: C:\AleFrontier\docs\obsidian-archive\2026-09-18\AleFrontier\2. AleFrontier 사업\A. 외주 진행\2. B 티어\외주 진행 (Workana).md
+### 20:12 KST ??MODIFIED
+- Task: STATUS-SOURCE-SYNC
+- Summary: 원문 또는 대조 기록 보존; 현재 사실로 자동 승격하지 않음
+- Artifacts: C:\AleFrontier\docs\obsidian-archive\2026-09-18\AleFrontier\2. AleFrontier 사업\A. 외주 진행\3. C 티어\외주 진행 (Gun.io).md
+### 20:12 KST ??MODIFIED
+- Task: STATUS-SOURCE-SYNC
+- Summary: 원문 또는 대조 기록 보존; 현재 사실로 자동 승격하지 않음
+- Artifacts: C:\AleFrontier\docs\obsidian-archive\2026-09-18\AleFrontier\2. AleFrontier 사업\A. 외주 진행\3. C 티어\외주 진행 (Toptal).md
+### 20:12 KST ??MODIFIED
+- Task: STATUS-SOURCE-SYNC
+- Summary: 원문 또는 대조 기록 보존; 현재 사실로 자동 승격하지 않음
+- Artifacts: C:\AleFrontier\docs\obsidian-archive\2026-09-18\AleFrontier\2. AleFrontier 사업\B. Gig 판매\1. Gig 판매\0. Gig 판매 전략.md
+### 20:12 KST ??MODIFIED
+- Task: STATUS-SOURCE-SYNC
+- Summary: 원문 또는 대조 기록 보존; 현재 사실로 자동 승격하지 않음
+- Artifacts: C:\AleFrontier\docs\obsidian-archive\2026-09-18\AleFrontier\2. AleFrontier 사업\B. Gig 판매\2. A 티어\Gig 판매 (Contra Services).md
+### 20:12 KST ??MODIFIED
+- Task: STATUS-SOURCE-SYNC
+- Summary: 원문 또는 대조 기록 보존; 현재 사실로 자동 승격하지 않음
+- Artifacts: C:\AleFrontier\docs\obsidian-archive\2026-09-18\AleFrontier\2. AleFrontier 사업\B. Gig 판매\2. A 티어\Gig 판매 (Fiverr).md
+### 20:12 KST ??MODIFIED
+- Task: STATUS-SOURCE-SYNC
+- Summary: 원문 또는 대조 기록 보존; 현재 사실로 자동 승격하지 않음
+- Artifacts: C:\AleFrontier\docs\obsidian-archive\2026-09-18\AleFrontier\2. AleFrontier 사업\B. Gig 판매\2. A 티어\Gig 판매 (Freelancer Services).md
+### 20:12 KST ??MODIFIED
+- Task: STATUS-SOURCE-SYNC
+- Summary: 원문 또는 대조 기록 보존; 현재 사실로 자동 승격하지 않음
+- Artifacts: C:\AleFrontier\docs\obsidian-archive\2026-09-18\AleFrontier\2. AleFrontier 사업\B. Gig 판매\2. A 티어\Gig 판매 (Upwork Project Catalog).md
+### 20:12 KST ??MODIFIED
+- Task: STATUS-SOURCE-SYNC
+- Summary: 원문 또는 대조 기록 보존; 현재 사실로 자동 승격하지 않음
+- Artifacts: C:\AleFrontier\docs\obsidian-archive\2026-09-18\AleFrontier\2. AleFrontier 사업\B. Gig 판매\3. B 티어\Gig 판매 (Kwork).md
+### 20:12 KST ??MODIFIED
+- Task: STATUS-SOURCE-SYNC
+- Summary: 원문 또는 대조 기록 보존; 현재 사실로 자동 승격하지 않음
+- Artifacts: C:\AleFrontier\docs\obsidian-archive\2026-09-18\AleFrontier\2. AleFrontier 사업\B. Gig 판매\3. B 티어\Gig 판매 (Legiit).md
+### 20:12 KST ??MODIFIED
+- Task: STATUS-SOURCE-SYNC
+- Summary: 원문 또는 대조 기록 보존; 현재 사실로 자동 승격하지 않음
+- Artifacts: C:\AleFrontier\docs\obsidian-archive\2026-09-18\AleFrontier\2. AleFrontier 사업\B. Gig 판매\3. B 티어\Gig 판매 (PeoplePerHour Offers).md
+### 20:12 KST ??MODIFIED
+- Task: STATUS-SOURCE-SYNC
+- Summary: 원문 또는 대조 기록 보존; 현재 사실로 자동 승격하지 않음
+- Artifacts: C:\AleFrontier\docs\obsidian-archive\2026-09-18\AleFrontier\2. AleFrontier 사업\B. Gig 판매\4. C 티어\Gig 판매 (ComeUp).md
+### 20:12 KST ??MODIFIED
+- Task: STATUS-SOURCE-SYNC
+- Summary: 원문 또는 대조 기록 보존; 현재 사실로 자동 승격하지 않음
+- Artifacts: C:\AleFrontier\docs\obsidian-archive\2026-09-18\AleFrontier\2. AleFrontier 사업\B. Gig 판매\4. C 티어\Gig 판매 (Truelancer Services).md
+### 20:12 KST ??MODIFIED
+- Task: STATUS-SOURCE-SYNC
+- Summary: 원문 또는 대조 기록 보존; 현재 사실로 자동 승격하지 않음
+- Artifacts: C:\AleFrontier\docs\obsidian-archive\2026-09-18\AleFrontier\2. AleFrontier 사업\B. Gig 판매\4. C 티어\Gig 판매 (Zinn Hub).md
+### 20:12 KST ??MODIFIED
+- Task: STATUS-SOURCE-SYNC
+- Summary: 원문 또는 대조 기록 보존; 현재 사실로 자동 승격하지 않음
+- Artifacts: C:\AleFrontier\docs\obsidian-archive\2026-09-18\AleFrontier\2. AleFrontier 사업\C. AleFrontier 사업\AleFrontier 사업.md
+### 20:12 KST ??MODIFIED
+- Task: STATUS-SOURCE-SYNC
+- Summary: 원문 또는 대조 기록 보존; 현재 사실로 자동 승격하지 않음
+- Artifacts: C:\AleFrontier\docs\obsidian-archive\2026-09-18\AleFrontier\2. AleFrontier 사업\블로그 연계 서비스\00. 운영 인덱스.md
+### 20:12 KST ??MODIFIED
+- Task: STATUS-SOURCE-SYNC
+- Summary: 원문 또는 대조 기록 보존; 현재 사실로 자동 승격하지 않음
+- Artifacts: C:\AleFrontier\docs\obsidian-archive\2026-09-18\AleFrontier\2. AleFrontier 사업\블로그 연계 서비스\01. 크몽.md
+### 20:12 KST ??MODIFIED
+- Task: STATUS-SOURCE-SYNC
+- Summary: 원문 또는 대조 기록 보존; 현재 사실로 자동 승격하지 않음
+- Artifacts: C:\AleFrontier\docs\obsidian-archive\2026-09-18\AleFrontier\2. AleFrontier 사업\블로그 연계 서비스\02. 오투잡.md
+### 20:12 KST ??MODIFIED
+- Task: STATUS-SOURCE-SYNC
+- Summary: 원문 또는 대조 기록 보존; 현재 사실로 자동 승격하지 않음
+- Artifacts: C:\AleFrontier\docs\obsidian-archive\2026-09-18\AleFrontier\2. AleFrontier 사업\블로그 연계 서비스\03. Gumroad.md
+### 20:12 KST ??MODIFIED
+- Task: STATUS-SOURCE-SYNC
+- Summary: 원문 또는 대조 기록 보존; 현재 사실로 자동 승격하지 않음
+- Artifacts: C:\AleFrontier\docs\obsidian-archive\2026-09-18\AleFrontier\2. AleFrontier 사업\블로그 연계 서비스\04. Etsy.md
+### 20:12 KST ??MODIFIED
+- Task: STATUS-SOURCE-SYNC
+- Summary: 원문 또는 대조 기록 보존; 현재 사실로 자동 승격하지 않음
+- Artifacts: C:\AleFrontier\docs\obsidian-archive\2026-09-18\AleFrontier\2. AleFrontier 사업\블로그 연계 서비스\05. Notion Marketplace.md
+### 20:12 KST ??MODIFIED
+- Task: STATUS-SOURCE-SYNC
+- Summary: 원문 또는 대조 기록 보존; 현재 사실로 자동 승격하지 않음
+- Artifacts: C:\AleFrontier\docs\obsidian-archive\2026-09-18\AleFrontier\2. AleFrontier 사업\블로그 연계 서비스\06. 텀블벅.md
+### 20:12 KST ??MODIFIED
+- Task: STATUS-SOURCE-SYNC
+- Summary: 원문 또는 대조 기록 보존; 현재 사실로 자동 승격하지 않음
+- Artifacts: C:\AleFrontier\docs\obsidian-archive\2026-09-18\AleFrontier\2. AleFrontier 사업\블로그 연계 서비스\07. 와디즈.md
+### 20:12 KST ??MODIFIED
+- Task: STATUS-SOURCE-SYNC
+- Summary: 원문 또는 대조 기록 보존; 현재 사실로 자동 승격하지 않음
+- Artifacts: C:\AleFrontier\docs\obsidian-archive\2026-09-18\AleFrontier\2. AleFrontier 사업\블로그 연계 서비스\08. Fiverr.md
+### 20:12 KST ??MODIFIED
+- Task: STATUS-SOURCE-SYNC
+- Summary: 원문 또는 대조 기록 보존; 현재 사실로 자동 승격하지 않음
+- Artifacts: C:\AleFrontier\docs\obsidian-archive\2026-09-18\AleFrontier\2. AleFrontier 사업\블로그 연계 서비스\정책.md
+### 20:12 KST ??MODIFIED
+- Task: STATUS-SOURCE-SYNC
+- Summary: 원문 또는 대조 기록 보존; 현재 사실로 자동 승격하지 않음
+- Artifacts: C:\AleFrontier\docs\obsidian-archive\2026-09-18\AleFrontier\2026-09-06 상품 QA 작업 동기화.md
+### 20:12 KST ??MODIFIED
+- Task: STATUS-SOURCE-SYNC
+- Summary: 원문 또는 대조 기록 보존; 현재 사실로 자동 승격하지 않음
+- Artifacts: C:\AleFrontier\docs\obsidian-archive\2026-09-18\AleFrontier\3. AleFrontier 기술\0. AleFrontier 기술.md
+### 20:12 KST ??MODIFIED
+- Task: STATUS-SOURCE-SYNC
+- Summary: 원문 또는 대조 기록 보존; 현재 사실로 자동 승격하지 않음
+- Artifacts: C:\AleFrontier\docs\obsidian-archive\2026-09-18\AleFrontier\3. AleFrontier 기술\1. 데이터 엔지니어 취업\0. 데이터 엔지니어 취업.md
+### 20:12 KST ??MODIFIED
+- Task: STATUS-SOURCE-SYNC
+- Summary: 원문 또는 대조 기록 보존; 현재 사실로 자동 승격하지 않음
+- Artifacts: C:\AleFrontier\docs\obsidian-archive\2026-09-18\AleFrontier\3. AleFrontier 기술\1. 데이터 엔지니어 취업\1. 에이블리코퍼레이션 - 데이터 엔지니어 1\기술 문제 정의\0. 에이블리코퍼레이션 기술 포트폴리오.md
+### 20:12 KST ??MODIFIED
+- Task: STATUS-SOURCE-SYNC
+- Summary: 원문 또는 대조 기록 보존; 현재 사실로 자동 승격하지 않음
+- Artifacts: C:\AleFrontier\docs\obsidian-archive\2026-09-18\AleFrontier\3. AleFrontier 기술\1. 데이터 엔지니어 취업\1. 에이블리코퍼레이션 - 데이터 엔지니어 1\사업 문제 정의\0. 에이블리코퍼레이션 사업 포트폴리오.md
+### 20:12 KST ??MODIFIED
+- Task: STATUS-SOURCE-SYNC
+- Summary: 원문 또는 대조 기록 보존; 현재 사실로 자동 승격하지 않음
+- Artifacts: C:\AleFrontier\docs\obsidian-archive\2026-09-18\AleFrontier\3. AleFrontier 기술\1. 데이터 엔지니어 취업\1. 에이블리코퍼레이션 - 데이터 엔지니어 1\사업 문제 정의\1. 비즈니스 문제 정의.md
+### 20:12 KST ??MODIFIED
+- Task: STATUS-SOURCE-SYNC
+- Summary: 원문 또는 대조 기록 보존; 현재 사실로 자동 승격하지 않음
+- Artifacts: C:\AleFrontier\docs\obsidian-archive\2026-09-18\AleFrontier\3. AleFrontier 기술\1. 데이터 엔지니어 취업\1. 에이블리코퍼레이션 - 데이터 엔지니어 1\사업 문제 정의\2. 포트폴리오 설계 및 데이터 전략.md
+### 20:12 KST ??MODIFIED
+- Task: STATUS-SOURCE-SYNC
+- Summary: 원문 또는 대조 기록 보존; 현재 사실로 자동 승격하지 않음
+- Artifacts: C:\AleFrontier\docs\obsidian-archive\2026-09-18\AleFrontier\3. AleFrontier 기술\1. 데이터 엔지니어 취업\1. 포트폴리오 설계 및 데이터 전략.md
+### 20:12 KST ??MODIFIED
+- Task: STATUS-SOURCE-SYNC
+- Summary: 원문 또는 대조 기록 보존; 현재 사실로 자동 승격하지 않음
+- Artifacts: C:\AleFrontier\docs\obsidian-archive\2026-09-18\AleFrontier\3. AleFrontier 기술\1. 데이터 엔지니어 취업\2. 데이터 신뢰성 구현.md
+### 20:12 KST ??MODIFIED
+- Task: STATUS-SOURCE-SYNC
+- Summary: 원문 또는 대조 기록 보존; 현재 사실로 자동 승격하지 않음
+- Artifacts: C:\AleFrontier\docs\obsidian-archive\2026-09-18\AleFrontier\3. AleFrontier 기술\1. 데이터 엔지니어 취업\2026-09-01 이번 주 데이터 직무 지원 우선순위.md
+### 20:12 KST ??MODIFIED
+- Task: STATUS-SOURCE-SYNC
+- Summary: 원문 또는 대조 기록 보존; 현재 사실로 자동 승격하지 않음
+- Artifacts: C:\AleFrontier\docs\obsidian-archive\2026-09-18\AleFrontier\3. AleFrontier 기술\1. 데이터 엔지니어 취업\2026-09-09 데이터 직무 정규직 11개 공고와 5일 지원 계획.md
+### 20:12 KST ??MODIFIED
+- Task: STATUS-SOURCE-SYNC
+- Summary: 원문 또는 대조 기록 보존; 현재 사실로 자동 승격하지 않음
+- Artifacts: C:\AleFrontier\docs\obsidian-archive\2026-09-18\AleFrontier\3. AleFrontier 기술\1. 데이터 엔지니어 취업\3. 데이터 계약.md
+### 20:12 KST ??MODIFIED
+- Task: STATUS-SOURCE-SYNC
+- Summary: 원문 또는 대조 기록 보존; 현재 사실로 자동 승격하지 않음
+- Artifacts: C:\AleFrontier\docs\obsidian-archive\2026-09-18\AleFrontier\3. AleFrontier 기술\1. 데이터 엔지니어 취업\4. 90일 데이터 엔지니어링·Extreme QA 실행 계획.md
+### 20:12 KST ??MODIFIED
+- Task: STATUS-SOURCE-SYNC
+- Summary: 원문 또는 대조 기록 보존; 현재 사실로 자동 승격하지 않음
+- Artifacts: C:\AleFrontier\docs\obsidian-archive\2026-09-18\AleFrontier\3. AleFrontier 기술\1. 데이터 엔지니어 취업\LINE Fintech Data Scientist Engineer 지원 방향.md
+### 20:12 KST ??MODIFIED
+- Task: STATUS-SOURCE-SYNC
+- Summary: 원문 또는 대조 기록 보존; 현재 사실로 자동 승격하지 않음
+- Artifacts: C:\AleFrontier\docs\obsidian-archive\2026-09-18\AleFrontier\3. AleFrontier 기술\1. 데이터 엔지니어 취업\작업 완료 로그.md
+### 20:12 KST ??MODIFIED
+- Task: STATUS-SOURCE-SYNC
+- Summary: 원문 또는 대조 기록 보존; 현재 사실로 자동 승격하지 않음
+- Artifacts: C:\AleFrontier\docs\obsidian-archive\2026-09-18\AleFrontier\3. AleFrontier 기술\2. 게임 기획 취업\넥토리얼\넥토리얼 지원 준비.md
+### 20:12 KST ??MODIFIED
+- Task: STATUS-SOURCE-SYNC
+- Summary: 원문 또는 대조 기록 보존; 현재 사실로 자동 승격하지 않음
+- Artifacts: C:\AleFrontier\docs\obsidian-archive\2026-09-18\AleFrontier\3. AleFrontier 기술\2. 게임 기획 취업\넥토리얼\무제.md
+### 20:12 KST ??MODIFIED
+- Task: STATUS-SOURCE-SYNC
+- Summary: 원문 또는 대조 기록 보존; 현재 사실로 자동 승격하지 않음
+- Artifacts: C:\AleFrontier\docs\obsidian-archive\2026-09-18\AleFrontier\3. AleFrontier 기술\2. 게임 기획 취업\대기업 공채 현황 (2026 하반기).md
+### 20:12 KST ??MODIFIED
+- Task: STATUS-SOURCE-SYNC
+- Summary: 원문 또는 대조 기록 보존; 현재 사실로 자동 승격하지 않음
+- Artifacts: C:\AleFrontier\docs\obsidian-archive\2026-09-18\AleFrontier\3. AleFrontier 기술\2. 게임 기획 취업\스킬 및 지침 정리.md
+### 20:12 KST ??MODIFIED
+- Task: STATUS-SOURCE-SYNC
+- Summary: 원문 또는 대조 기록 보존; 현재 사실로 자동 승격하지 않음
+- Artifacts: C:\AleFrontier\docs\obsidian-archive\2026-09-18\AleFrontier\3. AleFrontier 기술\2. 게임 기획 취업\지원 - 네오플.md
+### 20:12 KST ??MODIFIED
+- Task: STATUS-SOURCE-SYNC
+- Summary: 원문 또는 대조 기록 보존; 현재 사실로 자동 승격하지 않음
+- Artifacts: C:\AleFrontier\docs\obsidian-archive\2026-09-18\AleFrontier\3. AleFrontier 기술\2. 게임 기획 취업\지원 - 넥슨.md
+### 20:12 KST ??MODIFIED
+- Task: STATUS-SOURCE-SYNC
+- Summary: 원문 또는 대조 기록 보존; 현재 사실로 자동 승격하지 않음
+- Artifacts: C:\AleFrontier\docs\obsidian-archive\2026-09-18\AleFrontier\3. AleFrontier 기술\2. 게임 기획 취업\지원 - 라이온하트 스튜디오.md
+### 20:12 KST ??MODIFIED
+- Task: STATUS-SOURCE-SYNC
+- Summary: 원문 또는 대조 기록 보존; 현재 사실로 자동 승격하지 않음
+- Artifacts: C:\AleFrontier\docs\obsidian-archive\2026-09-18\AleFrontier\3. AleFrontier 기술\2. 게임 기획 취업\지원 - 매드엔진.md
+### 20:12 KST ??MODIFIED
+- Task: STATUS-SOURCE-SYNC
+- Summary: 원문 또는 대조 기록 보존; 현재 사실로 자동 승격하지 않음
+- Artifacts: C:\AleFrontier\docs\obsidian-archive\2026-09-18\AleFrontier\3. AleFrontier 기술\2. 게임 기획 취업\지원 - 민트로켓.md
+### 20:12 KST ??MODIFIED
+- Task: STATUS-SOURCE-SYNC
+- Summary: 원문 또는 대조 기록 보존; 현재 사실로 자동 승격하지 않음
+- Artifacts: C:\AleFrontier\docs\obsidian-archive\2026-09-18\AleFrontier\3. AleFrontier 기술\2. 게임 기획 취업\지원 - 버거몬스터.md
+### 20:12 KST ??MODIFIED
+- Task: STATUS-SOURCE-SYNC
+- Summary: 원문 또는 대조 기록 보존; 현재 사실로 자동 승격하지 않음
+- Artifacts: C:\AleFrontier\docs\obsidian-archive\2026-09-18\AleFrontier\3. AleFrontier 기술\2. 게임 기획 취업\지원 - 슈퍼캣.md
+### 20:12 KST ??MODIFIED
+- Task: STATUS-SOURCE-SYNC
+- Summary: 원문 또는 대조 기록 보존; 현재 사실로 자동 승격하지 않음
+- Artifacts: C:\AleFrontier\docs\obsidian-archive\2026-09-18\AleFrontier\3. AleFrontier 기술\2. 게임 기획 취업\지원 - 시프트업.md
+### 20:12 KST ??MODIFIED
+- Task: STATUS-SOURCE-SYNC
+- Summary: 원문 또는 대조 기록 보존; 현재 사실로 자동 승격하지 않음
+- Artifacts: C:\AleFrontier\docs\obsidian-archive\2026-09-18\AleFrontier\3. AleFrontier 기술\2. 게임 기획 취업\지원 - 이스트게임즈.md
+### 20:12 KST ??MODIFIED
+- Task: STATUS-SOURCE-SYNC
+- Summary: 원문 또는 대조 기록 보존; 현재 사실로 자동 승격하지 않음
+- Artifacts: C:\AleFrontier\docs\obsidian-archive\2026-09-18\AleFrontier\3. AleFrontier 기술\2. 게임 기획 취업\지원 회사별 기록.md
+### 20:12 KST ??MODIFIED
+- Task: STATUS-SOURCE-SYNC
+- Summary: 원문 또는 대조 기록 보존; 현재 사실로 자동 승격하지 않음
+- Artifacts: C:\AleFrontier\docs\obsidian-archive\2026-09-18\AleFrontier\3. AleFrontier 기술\2. 게임 기획 취업\취업 준비 통합 타임라인.md
+### 20:12 KST ??MODIFIED
+- Task: STATUS-SOURCE-SYNC
+- Summary: 원문 또는 대조 기록 보존; 현재 사실로 자동 승격하지 않음
+- Artifacts: C:\AleFrontier\docs\obsidian-archive\2026-09-18\AleFrontier\3. AleFrontier 기술\3. GithubStar\GithubStart 업로드 및 제작.md
+### 20:12 KST ??MODIFIED
+- Task: STATUS-SOURCE-SYNC
+- Summary: 원문 또는 대조 기록 보존; 현재 사실로 자동 승격하지 않음
+- Artifacts: C:\AleFrontier\docs\obsidian-archive\2026-09-18\AleFrontier\3. AleFrontier 기술\4. 해커톤\0. 해커톤 지원 계획.md
+### 20:12 KST ??MODIFIED
+- Task: STATUS-SOURCE-SYNC
+- Summary: 원문 또는 대조 기록 보존; 현재 사실로 자동 승격하지 않음
+- Artifacts: C:\AleFrontier\docs\obsidian-archive\2026-09-18\AleFrontier\3. AleFrontier 기술\4. 해커톤\1. GatewayHacks 2026.md
+### 20:12 KST ??MODIFIED
+- Task: STATUS-SOURCE-SYNC
+- Summary: 원문 또는 대조 기록 보존; 현재 사실로 자동 승격하지 않음
+- Artifacts: C:\AleFrontier\docs\obsidian-archive\2026-09-18\AleFrontier\3. AleFrontier 기술\4. 해커톤\2. OpenCV AI Competition 2026 (AWS).md
+### 20:12 KST ??MODIFIED
+- Task: STATUS-SOURCE-SYNC
+- Summary: 원문 또는 대조 기록 보존; 현재 사실로 자동 승격하지 않음
+- Artifacts: C:\AleFrontier\docs\obsidian-archive\2026-09-18\AleFrontier\3. AleFrontier 기술\4. 해커톤\3. OneAquaHealth IEEE Global Hackathon.md
+### 20:12 KST ??MODIFIED
+- Task: STATUS-SOURCE-SYNC
+- Summary: 원문 또는 대조 기록 보존; 현재 사실로 자동 승격하지 않음
+- Artifacts: C:\AleFrontier\docs\obsidian-archive\2026-09-18\AleFrontier\3. AleFrontier 기술\4. 해커톤\4. Hack Apertus.md
+### 20:12 KST ??MODIFIED
+- Task: STATUS-SOURCE-SYNC
+- Summary: 원문 또는 대조 기록 보존; 현재 사실로 자동 승격하지 않음
+- Artifacts: C:\AleFrontier\docs\obsidian-archive\2026-09-18\AleFrontier\3. AleFrontier 기술\4. 해커톤\5. IEEE ClimateChain Global Hackathon.md
+### 20:12 KST ??MODIFIED
+- Task: STATUS-SOURCE-SYNC
+- Summary: 원문 또는 대조 기록 보존; 현재 사실로 자동 승격하지 않음
+- Artifacts: C:\AleFrontier\docs\obsidian-archive\2026-09-18\AleFrontier\3. AleFrontier 기술\4. 해커톤\6. 메이플스토리 글로벌 개발 콘테스트.md
+### 20:12 KST ??MODIFIED
+- Task: STATUS-SOURCE-SYNC
+- Summary: 원문 또는 대조 기록 보존; 현재 사실로 자동 승격하지 않음
+- Artifacts: C:\AleFrontier\docs\obsidian-archive\2026-09-18\AleFrontier\3. AleFrontier 기술\4. 해커톤\7. 원티드 AI Championship 2026.md
+### 20:12 KST ??MODIFIED
+- Task: STATUS-SOURCE-SYNC
+- Summary: 원문 또는 대조 기록 보존; 현재 사실로 자동 승격하지 않음
+- Artifacts: C:\AleFrontier\docs\obsidian-archive\2026-09-18\AleFrontier\3. AleFrontier 기술\4. 해커톤\8. OpenAI Game Builders Seoul\project\ASSET_PROMPTS.md
+### 20:12 KST ??MODIFIED
+- Task: STATUS-SOURCE-SYNC
+- Summary: 원문 또는 대조 기록 보존; 현재 사실로 자동 승격하지 않음
+- Artifacts: C:\AleFrontier\docs\obsidian-archive\2026-09-18\AleFrontier\3. AleFrontier 기술\4. 해커톤\8. OpenAI Game Builders Seoul\project\BOBS_STEAK_HOUSE_GDD.md
+### 20:12 KST ??MODIFIED
+- Task: STATUS-SOURCE-SYNC
+- Summary: 원문 또는 대조 기록 보존; 현재 사실로 자동 승격하지 않음
+- Artifacts: C:\AleFrontier\docs\obsidian-archive\2026-09-18\AleFrontier\3. AleFrontier 기술\4. 해커톤\8. OpenAI Game Builders Seoul\project\EXPLORATION_SPEC.md
+### 20:12 KST ??MODIFIED
+- Task: STATUS-SOURCE-SYNC
+- Summary: 원문 또는 대조 기록 보존; 현재 사실로 자동 승격하지 않음
+- Artifacts: C:\AleFrontier\docs\obsidian-archive\2026-09-18\AleFrontier\3. AleFrontier 기술\4. 해커톤\8. OpenAI Game Builders Seoul\project\IMAGE_ASSET_LIST.md
+### 20:12 KST ??MODIFIED
+- Task: STATUS-SOURCE-SYNC
+- Summary: 원문 또는 대조 기록 보존; 현재 사실로 자동 승격하지 않음
+- Artifacts: C:\AleFrontier\docs\obsidian-archive\2026-09-18\AleFrontier\3. AleFrontier 기술\4. 해커톤\8. OpenAI Game Builders Seoul\project\IMAGE_WORK_PLAN.md
+### 20:12 KST ??MODIFIED
+- Task: STATUS-SOURCE-SYNC
+- Summary: 원문 또는 대조 기록 보존; 현재 사실로 자동 승격하지 않음
+- Artifacts: C:\AleFrontier\docs\obsidian-archive\2026-09-18\AleFrontier\3. AleFrontier 기술\4. 해커톤\8. OpenAI Game Builders Seoul\project\PROJECT_OVERVIEW.md
+### 20:12 KST ??MODIFIED
+- Task: STATUS-SOURCE-SYNC
+- Summary: 원문 또는 대조 기록 보존; 현재 사실로 자동 승격하지 않음
+- Artifacts: C:\AleFrontier\docs\obsidian-archive\2026-09-18\AleFrontier\3. AleFrontier 기술\4. 해커톤\8. OpenAI Game Builders Seoul\project\README.md
+### 20:12 KST ??MODIFIED
+- Task: STATUS-SOURCE-SYNC
+- Summary: 원문 또는 대조 기록 보존; 현재 사실로 자동 승격하지 않음
+- Artifacts: C:\AleFrontier\docs\obsidian-archive\2026-09-18\AleFrontier\3. AleFrontier 기술\4. 해커톤\8. OpenAI Game Builders Seoul\project\RECIPE_DESIGN.md
+### 20:12 KST ??MODIFIED
+- Task: STATUS-SOURCE-SYNC
+- Summary: 원문 또는 대조 기록 보존; 현재 사실로 자동 승격하지 않음
+- Artifacts: C:\AleFrontier\docs\obsidian-archive\2026-09-18\AleFrontier\3. AleFrontier 기술\4. 해커톤\8. OpenAI Game Builders Seoul.md
+### 20:12 KST ??MODIFIED
+- Task: STATUS-SOURCE-SYNC
+- Summary: 원문 또는 대조 기록 보존; 현재 사실로 자동 승격하지 않음
+- Artifacts: C:\AleFrontier\docs\obsidian-archive\2026-09-18\AleFrontier\AGENTS.md
+### 20:12 KST ??MODIFIED
+- Task: STATUS-SOURCE-SYNC
+- Summary: 원문 또는 대조 기록 보존; 현재 사실로 자동 승격하지 않음
+- Artifacts: C:\AleFrontier\docs\obsidian-archive\2026-09-18\AleFrontier\WORK_EVENT_LOG.md
+### 20:12 KST ??MODIFIED
+- Task: STATUS-SOURCE-SYNC
+- Summary: 원문 또는 대조 기록 보존; 현재 사실로 자동 승격하지 않음
+- Artifacts: C:\AleFrontier\docs\obsidian-archive\2026-09-18\AleFrontier\자동 커밋 기록\2026-08-29\be0879b1bc7d044c74126e72faa3f635ced5b9b7.md
+### 20:13 KST ??MODIFIED
+- Task: STATUS-SOURCE-SYNC
+- Summary: 원문 또는 대조 기록 보존; 현재 사실로 자동 승격하지 않음
+- Artifacts: C:\AleFrontier\docs\obsidian-archive\2026-09-18\AleFrontier\자동 커밋 기록\2026-08-29\fb48a34fe2a029cd7b91e806b2178843809d03b8.md
+### 20:13 KST ??MODIFIED
+- Task: STATUS-SOURCE-SYNC
+- Summary: 원문 또는 대조 기록 보존; 현재 사실로 자동 승격하지 않음
+- Artifacts: C:\AleFrontier\docs\obsidian-archive\2026-09-18\AleFrontier\자동 커밋 기록\2026-09-03\4065457592c3322da3229234b42c5748dfb6cf0d.md
+### 20:13 KST ??MODIFIED
+- Task: STATUS-SOURCE-SYNC
+- Summary: 원문 또는 대조 기록 보존; 현재 사실로 자동 승격하지 않음
+- Artifacts: C:\AleFrontier\docs\obsidian-archive\2026-09-18\AleFrontier\자동 커밋 기록\2026-09-03\82ee7c5c5cf0c59db888e948b0d4f2643503cc24.md
+### 20:13 KST ??MODIFIED
+- Task: STATUS-SOURCE-SYNC
+- Summary: 원문 또는 대조 기록 보존; 현재 사실로 자동 승격하지 않음
+- Artifacts: C:\AleFrontier\docs\obsidian-archive\2026-09-18\AleFrontier\자동 커밋 기록\2026-09-04\2c2c901d665b1764151592d6333846a88ee42788.md
+### 20:13 KST ??MODIFIED
+- Task: STATUS-SOURCE-SYNC
+- Summary: 원문 또는 대조 기록 보존; 현재 사실로 자동 승격하지 않음
+- Artifacts: C:\AleFrontier\docs\obsidian-archive\2026-09-18\AleFrontier\자동 커밋 기록\2026-09-04\a23355f6cf6a77c41928b1090d2760ad62ae1429.md
+### 20:13 KST ??MODIFIED
+- Task: STATUS-SOURCE-SYNC
+- Summary: 원문 또는 대조 기록 보존; 현재 사실로 자동 승격하지 않음
+- Artifacts: C:\AleFrontier\docs\obsidian-archive\2026-09-18\AleFrontier\자동 커밋 기록\2026-09-04\a446c3b9383c2ab5134d9a9778733afd2ad52395.md
+### 20:13 KST ??MODIFIED
+- Task: STATUS-SOURCE-SYNC
+- Summary: 원문 또는 대조 기록 보존; 현재 사실로 자동 승격하지 않음
+- Artifacts: C:\AleFrontier\docs\obsidian-archive\2026-09-18\AleFrontier\자동 커밋 기록\2026-09-04\b4d8bc8746afdb5dad6a53fc690778e9b680a7b8.md
+### 20:13 KST ??MODIFIED
+- Task: STATUS-SOURCE-SYNC
+- Summary: 원문 또는 대조 기록 보존; 현재 사실로 자동 승격하지 않음
+- Artifacts: C:\AleFrontier\docs\obsidian-archive\2026-09-18\AleFrontier\자동 커밋 기록\2026-09-05\352a7c37b3b11a278ae483769044cf03d416ea91.md
+### 20:13 KST ??MODIFIED
+- Task: STATUS-SOURCE-SYNC
+- Summary: 원문 또는 대조 기록 보존; 현재 사실로 자동 승격하지 않음
+- Artifacts: C:\AleFrontier\docs\obsidian-archive\2026-09-18\AleFrontier\자동 커밋 기록\2026-09-05\5aa3804e58d64acba61682b92517abbfd458be1d.md
+### 20:13 KST ??MODIFIED
+- Task: STATUS-SOURCE-SYNC
+- Summary: 원문 또는 대조 기록 보존; 현재 사실로 자동 승격하지 않음
+- Artifacts: C:\AleFrontier\docs\obsidian-archive\2026-09-18\AleFrontier\자동 커밋 기록\2026-09-05\892aa4b956ffd23460bf3caaa9b150a4871f30bd.md
+### 20:13 KST ??MODIFIED
+- Task: STATUS-SOURCE-SYNC
+- Summary: 원문 또는 대조 기록 보존; 현재 사실로 자동 승격하지 않음
+- Artifacts: C:\AleFrontier\docs\obsidian-archive\2026-09-18\AleFrontier\자동 커밋 기록\2026-09-05\a3d55ec6adaa4c17c5ebfe3a82f65d890065a226.md
+### 20:13 KST ??MODIFIED
+- Task: STATUS-SOURCE-SYNC
+- Summary: 원문 또는 대조 기록 보존; 현재 사실로 자동 승격하지 않음
+- Artifacts: C:\AleFrontier\docs\obsidian-archive\2026-09-18\AleFrontier\자동 커밋 기록\2026-09-05\b7229455dd2f97c7783a62489f61d8289ee30c65.md
+### 20:13 KST ??MODIFIED
+- Task: STATUS-SOURCE-SYNC
+- Summary: 원문 또는 대조 기록 보존; 현재 사실로 자동 승격하지 않음
+- Artifacts: C:\AleFrontier\docs\obsidian-archive\2026-09-18\AleFrontier\자동 커밋 기록\2026-09-05\c276b7041634797eb59805703aa2c9fdd3298da0.md
+### 20:13 KST ??MODIFIED
+- Task: STATUS-SOURCE-SYNC
+- Summary: 원문 또는 대조 기록 보존; 현재 사실로 자동 승격하지 않음
+- Artifacts: C:\AleFrontier\docs\obsidian-archive\2026-09-18\AleFrontier\자동 커밋 기록\2026-09-06\5a563addfa1e2a99f23c84750d099e50b6a38960.md
+### 20:13 KST ??MODIFIED
+- Task: STATUS-SOURCE-SYNC
+- Summary: 원문 또는 대조 기록 보존; 현재 사실로 자동 승격하지 않음
+- Artifacts: C:\AleFrontier\docs\obsidian-archive\2026-09-18\AleFrontier\자동 커밋 기록\2026-09-06\6293b7458a6b394948410657d2e1ac2eb45bd45f.md
+### 20:13 KST ??MODIFIED
+- Task: STATUS-SOURCE-SYNC
+- Summary: 원문 또는 대조 기록 보존; 현재 사실로 자동 승격하지 않음
+- Artifacts: C:\AleFrontier\docs\obsidian-archive\2026-09-18\AleFrontier\자동 커밋 기록\2026-09-07\83f59b0500b26aba86a62ac820a0fdea492e18fd.md
+### 20:13 KST ??MODIFIED
+- Task: STATUS-SOURCE-SYNC
+- Summary: 원문 또는 대조 기록 보존; 현재 사실로 자동 승격하지 않음
+- Artifacts: C:\AleFrontier\docs\obsidian-archive\2026-09-18\AleFrontier\자동 커밋 기록\2026-09-07\e5b38fb11ac9ab75f45b56615a538f028f65f0e0.md
+### 20:13 KST ??MODIFIED
+- Task: STATUS-SOURCE-SYNC
+- Summary: 원문 또는 대조 기록 보존; 현재 사실로 자동 승격하지 않음
+- Artifacts: C:\AleFrontier\reports\2026-09-18-status-sync\local\vault-manifest.json
+### 20:13 KST ??MODIFIED
+- Task: STATUS-SOURCE-SYNC
+- Summary: 원문 또는 대조 기록 보존; 현재 사실로 자동 승격하지 않음
+- Artifacts: C:\AleFrontier\reports\2026-09-18-status-sync\VAULT_RECONCILIATION.md
+### 20:14 KST — MODIFIED
+- Task: STATUS-SOURCE-SYNC
+- Summary: 기존 Vault 등록·노트 보존을 검사하는 원본 Vault 연결 스크립트 준비
+- Artifacts: scripts/connect_project_obsidian.py
+### 20:16 KST — MODIFIED
+- Task: STATUS-SOURCE-SYNC
+- Summary: 기존 현황 전문을 이력으로 보존한 뒤 현재 판정·보류일·다음 행동만 정리
+- Artifacts: PROJECT_STATUS.md
+### 20:16 KST — MODIFIED
+- Task: STATUS-SOURCE-SYNC
+- Summary: 원고별 발행 근거 관리표와 상태 불일치 대조 기록 작성
+- Artifacts: docs/blog-publication-status.md; reports/2026-09-18-status-sync/README.md
+### 20:16 KST — MODIFIED
+- Task: STATUS-SOURCE-SYNC
+- Summary: 운영 허브에 PROJECT_STATUS 원본 삽입; 기존 현황표는 날짜가 있는 과거 기록으로 보존
+- Artifacts: docs/obsidian-updates/00 AleFrontier 운영 허브.md
+### 20:16 KST — MODIFIED
+- Task: STATUS-SOURCE-SYNC
+- Summary: harness 실제 실행 출력 저장
+- Artifacts: reports/2026-09-18-status-sync/harness.txt
+### 20:16 KST — VERIFIED
+- Task: STATUS-SOURCE-SYNC
+- Summary: harness 통과
+- Evidence: scripts/harness_check.ps1 exit=0; reports/2026-09-18-status-sync/harness.txt
+### 20:18 KST — MODIFIED
+- Task: STATUS-SOURCE-SYNC
+- Summary: 전체 검증 실제 실행 출력 저장
+- Artifacts: reports/2026-09-18-status-sync/verify.txt
+### 20:18 KST — VERIFY_FAILED
+- Task: STATUS-SOURCE-SYNC
+- Summary: 저장소 전체 표준 검증
+- Evidence: scripts/verify.ps1 exit=1; reports/2026-09-18-status-sync/verify.txt
+### 20:22 KST ??MODIFIED
+- Task: STATUS-SOURCE-SYNC
+- Summary: 원본 Vault 연결 및 기존 진입 노트 이력 보존
+- Artifacts: C:\AleFrontier\reports\2026-09-18-status-sync\local\obsidian-registration-before.json
+### 20:22 KST ??MODIFIED
+- Task: STATUS-SOURCE-SYNC
+- Summary: 원본 Vault 연결 및 기존 진입 노트 이력 보존
+- Artifacts: C:\Users\ahnse\AppData\Roaming\obsidian\obsidian.json
+### 20:22 KST ??MODIFIED
+- Task: STATUS-SOURCE-SYNC
+- Summary: 원본 Vault 연결 및 기존 진입 노트 이력 보존
+- Artifacts: C:\AleFrontier\reports\2026-09-18-status-sync\local\old-vault-hub-before.md
+### 20:22 KST ??MODIFIED
+- Task: STATUS-SOURCE-SYNC
+- Summary: 원본 Vault 연결 및 기존 진입 노트 이력 보존
+- Artifacts: C:\Users\ahnse\OneDrive\문서\Obsidian Vault\AleFrontier\0. AleFrontier\AleFrontier.md
+### 20:22 KST ??MODIFIED
+- Task: STATUS-SOURCE-SYNC
+- Summary: 원본 Vault 연결 및 기존 진입 노트 이력 보존
+- Artifacts: C:\AleFrontier\reports\2026-09-18-status-sync\OBSIDIAN_RECEIPT.json
+### 20:23 KST — MODIFIED
+- Task: STATUS-SOURCE-SYNC
+- Summary: D08 전용 테스트 실제 출력 저장
+- Artifacts: reports/2026-09-18-status-sync/d08-tests.txt
+### 20:23 KST — VERIFIED
+- Task: STATUS-SOURCE-SYNC
+- Summary: D08 전용 테스트
+- Evidence: python -m unittest learning/90-day-data-engineering-extreme-qa/test_csv_intake.py -v; exit=0; reports/2026-09-18-status-sync/d08-tests.txt
+### 20:24 KST — MODIFIED
+- Task: STATUS-SOURCE-SYNC
+- Summary: 권한 경계 밖 harness 출력 저장
+- Artifacts: reports/2026-09-18-status-sync/harness-unrestricted.txt
+### 20:24 KST — VERIFIED
+- Task: STATUS-SOURCE-SYNC
+- Summary: harness 재검증
+- Evidence: scripts/harness_check.ps1 exit=0; reports/2026-09-18-status-sync/harness-unrestricted.txt
+### 20:24 KST — UPLOAD_ATTEMPTED
+- Task: STATUS-SOURCE-SYNC
+- Summary: Notion B2 현재 상태 영역 반영 시도; 기존 날짜와 본문 보존
+- Artifacts: https://app.notion.com/p/3caae9408624818ab35bf2eb8758088e
+### 20:24 KST — UPLOAD_ATTEMPTED
+- Task: STATUS-SOURCE-SYNC
+- Summary: Notion D05D06 현재 상태 영역 반영 시도; 기존 날짜와 본문 보존
+- Artifacts: https://app.notion.com/p/3d5ae940862481d4a4e8d79400b553de
+### 20:24 KST — UPLOAD_ATTEMPTED
+- Task: STATUS-SOURCE-SYNC
+- Summary: Notion D05D06 현재 상태 영역 반영 시도; 기존 날짜와 본문 보존
+- Artifacts: https://app.notion.com/p/3d5ae9408624817eb213c1eee9a03441
+### 20:24 KST — UPLOAD_ATTEMPTED
+- Task: STATUS-SOURCE-SYNC
+- Summary: Notion D05D06 현재 상태 영역 반영 시도; 기존 날짜와 본문 보존
+- Artifacts: https://app.notion.com/p/3dfae94086248133a499e951029c20a8
+### 20:24 KST — UPLOAD_ATTEMPTED
+- Task: STATUS-SOURCE-SYNC
+- Summary: Notion WANTED 현재 상태 영역 반영 시도; 기존 날짜와 본문 보존
+- Artifacts: https://app.notion.com/p/3d6ae9408624812dbd16dc6cd390b46b
+### 20:24 KST — UPLOAD_ATTEMPTED
+- Task: STATUS-SOURCE-SYNC
+- Summary: Notion BLOG 현재 상태 영역 반영 시도; 기존 날짜와 본문 보존
+- Artifacts: https://app.notion.com/p/3deae940862481febc62c09398bb84e3
+### 20:24 KST — UPLOAD_ATTEMPTED
+- Task: STATUS-SOURCE-SYNC
+- Summary: Notion BLOG 현재 상태 영역 반영 시도; 기존 날짜와 본문 보존
+- Artifacts: https://app.notion.com/p/3deae940862480dcabe0d0f41f6eaea4
+### 20:25 KST — UPLOAD_ATTEMPTED
+- Task: STATUS-SOURCE-SYNC
+- Summary: Notion BLOG 현재 상태 영역 반영 시도; 기존 날짜와 본문 보존
+- Artifacts: https://app.notion.com/p/3deae940862480c2a0a8c17668e8ed0c
+### 20:25 KST — UPLOAD_ATTEMPTED
+- Task: STATUS-SOURCE-SYNC
+- Summary: Notion BLOG 현재 상태 영역 반영 시도; 기존 날짜와 본문 보존
+- Artifacts: https://app.notion.com/p/3deae940862480e786a3e9f026d22d1f
+### 20:25 KST — UPLOAD_ATTEMPTED
+- Task: STATUS-SOURCE-SYNC
+- Summary: Notion BLOG 현재 상태 영역 반영 시도; 기존 날짜와 본문 보존
+- Artifacts: https://app.notion.com/p/3deae94086248074beccf4f35ab19eb0
+### 20:25 KST — UPLOAD_ATTEMPTED
+- Task: STATUS-SOURCE-SYNC
+- Summary: Notion BLOG 현재 상태 영역 반영 시도; 기존 날짜와 본문 보존
+- Artifacts: https://app.notion.com/p/3deae9408624801da863ee69f6e9c1e3
+### 20:25 KST — MODIFIED
+- Task: STATUS-SOURCE-SYNC
+- Summary: 권한 경계 밖 전체 검증 출력 저장
+- Artifacts: reports/2026-09-18-status-sync/verify-unrestricted.txt
+### 20:25 KST — VERIFIED
+- Task: STATUS-SOURCE-SYNC
+- Summary: Tcl 파일 접근 제한 여부를 확인하는 표준 검증 재실행
+- Evidence: scripts/verify.ps1 exit=0; reports/2026-09-18-status-sync/verify-unrestricted.txt
+### 20:26 KST ??MODIFIED
+- Task: N1-N5 알람 반영
+- Summary: N1~N5 각 프로젝트의 다음 사람 행동 알람(scheduled task) 정보를 PROJECT_STATUS.md 활성 작업 표에 추가
+- Artifacts: PROJECT_STATUS.md
+- Next action: 각 알람 실행 시 사람 행동 완료 여부 확인 후 다음 단계 진행
+### 20:27 KST — MODIFIED
+- Task: STATUS-SOURCE-SYNC
+- Summary: D08 실제 통과·실패 로그와 PAUSED 분리, Vault 연결 확인, Notion URI 보존 규칙 반영
+- Artifacts: PROJECT_STATUS.md; learning/90-day-data-engineering-extreme-qa/evidence/day-08.md; docs/status-sync-contract.md
+### 20:27 KST — UPLOAD_ATTEMPTED
+- Task: Notion Tistory AI article revision
+- Summary: Submitted nine approved section edits through Notion update_content.
+- Artifacts: https://app.notion.com/p/3deae9408624800f9a68d2c55379e2a8
+### 20:27 KST — MODIFIED
+- Task: Notion Tistory AI article revision
+- Summary: Updated article concepts, exercises, editorial copy and source links.
+- Artifacts: https://app.notion.com/p/3deae9408624800f9a68d2c55379e2a8
+- Evidence: Notion update_content returned page_id 3deae940-8624-800f-9a68-d2c55379e2a8 without error.
+### 20:27 KST — UPLOADED
+- Task: Notion Tistory AI article revision
+- Summary: Notion content update confirmed by read-back.
+- Artifacts: https://app.notion.com/p/3deae9408624800f9a68d2c55379e2a8
+- Evidence: Notion fetch last edited 2026-09-18T11:27:05.974Z; exact body match with submitted revision.
+### 20:27 KST — VERIFIED
+- Task: Notion Tistory AI article revision
+- Summary: Read-back comparison passed: article text, heading structure and five source links.
+- Artifacts: https://app.notion.com/p/3deae9408624800f9a68d2c55379e2a8
+- Evidence: Exact body match; H1=1, H2=9, H3=3; five source links; internal publication notes removed; schedule and completion properties preserved.
+### 20:27 KST — UPLOAD_ATTEMPTED
+- Task: STATUS-SOURCE-SYNC
+- Summary: Notion D05D06 현재 상태와 원본 URI 정확 보존
+- Artifacts: https://app.notion.com/p/3d5ae940862481d4a4e8d79400b553de
+### 20:27 KST — UPLOAD_ATTEMPTED
+- Task: STATUS-SOURCE-SYNC
+- Summary: Notion D05D06 현재 상태와 원본 URI 정확 보존
+- Artifacts: https://app.notion.com/p/3d5ae9408624817eb213c1eee9a03441
+### 20:27 KST — UPLOAD_ATTEMPTED
+- Task: STATUS-SOURCE-SYNC
+- Summary: Notion D05D06 현재 상태와 원본 URI 정확 보존
+- Artifacts: https://app.notion.com/p/3dfae94086248133a499e951029c20a8
+### 20:27 KST — UPLOAD_ATTEMPTED
+- Task: STATUS-SOURCE-SYNC
+- Summary: Notion D08 현재 상태와 원본 URI 정확 보존
+- Artifacts: https://app.notion.com/p/3d5ae94086248158a4c2c0f8395de92d
+### 20:27 KST — UPLOAD_ATTEMPTED
+- Task: STATUS-SOURCE-SYNC
+- Summary: Notion D08 현재 상태와 원본 URI 정확 보존
+- Artifacts: https://app.notion.com/p/3dfae9408624819dbe1ef928b35f513a
+### 20:28 KST — UPLOAD_ATTEMPTED
+- Task: STATUS-SOURCE-SYNC
+- Summary: Notion WANTED 현재 상태와 원본 URI 정확 보존
+- Artifacts: https://app.notion.com/p/3d6ae9408624812dbd16dc6cd390b46b
+### 20:28 KST — UPLOAD_ATTEMPTED
+- Task: STATUS-SOURCE-SYNC
+- Summary: Notion BLOG 현재 상태와 원본 URI 정확 보존
+- Artifacts: https://app.notion.com/p/3deae940862481febc62c09398bb84e3
+### 20:28 KST — UPLOAD_ATTEMPTED
+- Task: STATUS-SOURCE-SYNC
+- Summary: Notion BLOG 현재 상태와 원본 URI 정확 보존
+- Artifacts: https://app.notion.com/p/3deae940862480dcabe0d0f41f6eaea4
+### 20:28 KST — UPLOAD_ATTEMPTED
+- Task: STATUS-SOURCE-SYNC
+- Summary: Notion BLOG 현재 상태와 원본 URI 정확 보존
+- Artifacts: https://app.notion.com/p/3deae940862480c2a0a8c17668e8ed0c
+### 20:28 KST — UPLOAD_ATTEMPTED
+- Task: STATUS-SOURCE-SYNC
+- Summary: Notion BLOG 현재 상태와 원본 URI 정확 보존
+- Artifacts: https://app.notion.com/p/3deae940862480e786a3e9f026d22d1f
+### 20:28 KST — UPLOAD_ATTEMPTED
+- Task: STATUS-SOURCE-SYNC
+- Summary: Notion BLOG 현재 상태와 원본 URI 정확 보존
+- Artifacts: https://app.notion.com/p/3deae94086248074beccf4f35ab19eb0
+### 20:28 KST — UPLOAD_ATTEMPTED
+- Task: STATUS-SOURCE-SYNC
+- Summary: Notion BLOG 현재 상태와 원본 URI 정확 보존
+- Artifacts: https://app.notion.com/p/3deae9408624801da863ee69f6e9c1e3
+### 20:28 KST — MODIFIED
+- Task: STATUS-SOURCE-SYNC
+- Summary: Notion 13페이지 현재 영역·일정·기존 본문 보존 재조회 영수증 저장
+- Artifacts: reports/2026-09-18-status-sync/NOTION_RECEIPTS.json
+### 20:28 KST — UPLOADED
+- Task: STATUS-SOURCE-SYNC
+- Summary: Notion B2 현재 판정·보류일·원본 URI 재조회 일치; 과거 본문과 비대상 속성 보존
+- Artifacts: https://app.notion.com/p/3caae9408624818ab35bf2eb8758088e
+- Evidence: reports/2026-09-18-status-sync/NOTION_RECEIPTS.json; page 3caae9408624818ab35bf2eb8758088e; all checks true
+### 20:28 KST — UPLOADED
+- Task: STATUS-SOURCE-SYNC
+- Summary: Notion D08 현재 판정·보류일·원본 URI 재조회 일치; 과거 본문과 비대상 속성 보존
+- Artifacts: https://app.notion.com/p/3d5ae94086248158a4c2c0f8395de92d
+- Evidence: reports/2026-09-18-status-sync/NOTION_RECEIPTS.json; page 3d5ae94086248158a4c2c0f8395de92d; all checks true
+### 20:28 KST — UPLOADED
+- Task: STATUS-SOURCE-SYNC
+- Summary: Notion D05D06 현재 판정·보류일·원본 URI 재조회 일치; 과거 본문과 비대상 속성 보존
+- Artifacts: https://app.notion.com/p/3d5ae9408624817eb213c1eee9a03441
+- Evidence: reports/2026-09-18-status-sync/NOTION_RECEIPTS.json; page 3d5ae9408624817eb213c1eee9a03441; all checks true
+### 20:28 KST — UPLOADED
+- Task: STATUS-SOURCE-SYNC
+- Summary: Notion D05D06 현재 판정·보류일·원본 URI 재조회 일치; 과거 본문과 비대상 속성 보존
+- Artifacts: https://app.notion.com/p/3d5ae940862481d4a4e8d79400b553de
+- Evidence: reports/2026-09-18-status-sync/NOTION_RECEIPTS.json; page 3d5ae940862481d4a4e8d79400b553de; all checks true
+### 20:28 KST — UPLOADED
+- Task: STATUS-SOURCE-SYNC
+- Summary: Notion WANTED 현재 판정·보류일·원본 URI 재조회 일치; 과거 본문과 비대상 속성 보존
+- Artifacts: https://app.notion.com/p/3d6ae9408624812dbd16dc6cd390b46b
+- Evidence: reports/2026-09-18-status-sync/NOTION_RECEIPTS.json; page 3d6ae9408624812dbd16dc6cd390b46b; all checks true
+### 20:28 KST — UPLOADED
+- Task: STATUS-SOURCE-SYNC
+- Summary: Notion BLOG 현재 판정·보류일·원본 URI 재조회 일치; 과거 본문과 비대상 속성 보존
+- Artifacts: https://app.notion.com/p/3deae9408624801da863ee69f6e9c1e3
+- Evidence: reports/2026-09-18-status-sync/NOTION_RECEIPTS.json; page 3deae9408624801da863ee69f6e9c1e3; all checks true
+### 20:29 KST — UPLOADED
+- Task: STATUS-SOURCE-SYNC
+- Summary: Notion BLOG 현재 판정·보류일·원본 URI 재조회 일치; 과거 본문과 비대상 속성 보존
+- Artifacts: https://app.notion.com/p/3deae94086248074beccf4f35ab19eb0
+- Evidence: reports/2026-09-18-status-sync/NOTION_RECEIPTS.json; page 3deae94086248074beccf4f35ab19eb0; all checks true
+### 20:29 KST — UPLOADED
+- Task: STATUS-SOURCE-SYNC
+- Summary: Notion BLOG 현재 판정·보류일·원본 URI 재조회 일치; 과거 본문과 비대상 속성 보존
+- Artifacts: https://app.notion.com/p/3deae940862480c2a0a8c17668e8ed0c
+- Evidence: reports/2026-09-18-status-sync/NOTION_RECEIPTS.json; page 3deae940862480c2a0a8c17668e8ed0c; all checks true
+### 20:29 KST — UPLOADED
+- Task: STATUS-SOURCE-SYNC
+- Summary: Notion BLOG 현재 판정·보류일·원본 URI 재조회 일치; 과거 본문과 비대상 속성 보존
+- Artifacts: https://app.notion.com/p/3deae940862480dcabe0d0f41f6eaea4
+- Evidence: reports/2026-09-18-status-sync/NOTION_RECEIPTS.json; page 3deae940862480dcabe0d0f41f6eaea4; all checks true
+### 20:29 KST — UPLOADED
+- Task: STATUS-SOURCE-SYNC
+- Summary: Notion BLOG 현재 판정·보류일·원본 URI 재조회 일치; 과거 본문과 비대상 속성 보존
+- Artifacts: https://app.notion.com/p/3deae940862480e786a3e9f026d22d1f
+- Evidence: reports/2026-09-18-status-sync/NOTION_RECEIPTS.json; page 3deae940862480e786a3e9f026d22d1f; all checks true
+### 20:29 KST — UPLOADED
+- Task: STATUS-SOURCE-SYNC
+- Summary: Notion BLOG 현재 판정·보류일·원본 URI 재조회 일치; 과거 본문과 비대상 속성 보존
+- Artifacts: https://app.notion.com/p/3deae940862481febc62c09398bb84e3
+- Evidence: reports/2026-09-18-status-sync/NOTION_RECEIPTS.json; page 3deae940862481febc62c09398bb84e3; all checks true
+### 20:29 KST — UPLOADED
+- Task: STATUS-SOURCE-SYNC
+- Summary: Notion D05D06 현재 판정·보류일·원본 URI 재조회 일치; 과거 본문과 비대상 속성 보존
+- Artifacts: https://app.notion.com/p/3dfae94086248133a499e951029c20a8
+- Evidence: reports/2026-09-18-status-sync/NOTION_RECEIPTS.json; page 3dfae94086248133a499e951029c20a8; all checks true
+### 20:29 KST — UPLOADED
+- Task: STATUS-SOURCE-SYNC
+- Summary: Notion D08 현재 판정·보류일·원본 URI 재조회 일치; 과거 본문과 비대상 속성 보존
+- Artifacts: https://app.notion.com/p/3dfae9408624819dbe1ef928b35f513a
+- Evidence: reports/2026-09-18-status-sync/NOTION_RECEIPTS.json; page 3dfae9408624819dbe1ef928b35f513a; all checks true
+### 20:30 KST — MODIFIED
+- Task: STATUS-SOURCE-SYNC
+- Summary: 보존 해시·현재 상태·Notion 영수증·동일 파일 Vault 검사 작성
+- Artifacts: scripts/check_status_source_sync.py
+### 20:30 KST — MODIFIED
+- Task: STATUS-SOURCE-SYNC
+- Summary: 원본 대조 검사 출력 저장
+- Artifacts: reports/2026-09-18-status-sync/source-sync-check.txt
+### 20:30 KST — VERIFIED
+- Task: STATUS-SOURCE-SYNC
+- Summary: 이력 해시·Notion 13페이지·보류 일정·원본 Vault 대조
+- Evidence: scripts/check_status_source_sync.py exit=0; reports/2026-09-18-status-sync/source-sync-check.txt
+### 20:31 KST — MODIFIED
+- Task: STATUS-SOURCE-SYNC
+- Summary: 검증 결과·Notion 13페이지 재조회·Vault 연결 및 URI 제한을 완료 기록에 반영
+- Artifacts: reports/2026-09-18-status-sync/README.md; specs/tasks/TASK-STATUS-SOURCE-SYNC.md
+### 20:32 KST — MODIFIED
+- Task: STATUS-SOURCE-SYNC
+- Summary: 다른 작업의 로그 변경을 제외하는 범위별 Git 스테이징 준비
+- Artifacts: reports/2026-09-18-status-sync/local/stage_scoped.py
+### 20:36 KST — VERIFIED
+- Task: STATUS-SOURCE-SYNC
+- Summary: 최종 문서 반영 후 원문·상태·일정·Vault 경로 재대조
+- Evidence: scripts/check_status_source_sync.py exit=0
+### 20:37 KST — VERIFIED
+- Task: STATUS-SOURCE-SYNC
+- Summary: 신규·수정 원본과 스크립트의 staged whitespace 검사 통과; 원문 보존 이력은 바이트 변경 없이 유지
+- Evidence: git diff --cached --check -- .gitignore PROJECT_STATUS.md docs/status-sync-contract.md docs/blog-publication-status.md scripts/prepare_status_source_sync.py scripts/connect_project_obsidian.py scripts/check_status_source_sync.py specs/tasks/TASK-STATUS-SOURCE-SYNC.md; exit=0
+### 20:37 KST — MODIFIED
+- Task: STATUS-SOURCE-SYNC
+- Summary: 검토한 스테이징 범위만 커밋하고 성공 후 완료 영수증을 기록하는 절차 준비
+- Artifacts: reports/2026-09-18-status-sync/local/finalize_git.py
+### 20:38 KST ??MODIFIED
+- Task: STATUS-SOURCE-SYNC
+- Summary: Git 보존 영수증과 최종 완료 기록 저장
+- Artifacts: C:\AleFrontier\specs\tasks\TASK-STATUS-SOURCE-SYNC.md
+### 20:38 KST ??MODIFIED
+- Task: STATUS-SOURCE-SYNC
+- Summary: Git 보존 영수증과 최종 완료 기록 저장
+- Artifacts: C:\AleFrontier\reports\2026-09-18-status-sync\GIT_RECEIPT.md
+### 20:38 KST ??MODIFIED
+- Task: Blog review requirements
+- Summary: Require an explicit meta description and keyword list in every blog review; supply them when missing.
+- Artifacts: AGENTS.md
+### 20:38 KST ??MODIFIED
+- Task: Blog review requirements
+- Summary: Saved task scope and acceptance criteria.
+- Artifacts: specs/tasks/TASK-blog-review-metadata-20260918.md
+### 20:38 KST ??VERIFY_FAILED
+- Task: Blog review requirements
+- Summary: Guidance validator could not start using the WindowsApps Python alias.
+- Evidence: python validate --file AGENTS.md: process startup failed; no validation ran.
+### 20:38 KST ??VERIFIED
+- Task: Blog review requirements
+- Summary: Harness contract check passed.
+- Evidence: scripts/harness_check.ps1: 10 required artifacts and policy links verified.
+### 20:39 KST ??VERIFIED
+- Task: Blog review requirements
+- Summary: Guidance validator passed using the project Python environment.
+- Evidence: seed_project_guidance.py validate --file AGENTS.md: valid true, errors empty.
+### 20:39 KST ??VERIFIED
+- Task: Blog review requirements
+- Summary: Changed guidance has no whitespace errors.
+- Evidence: git diff --check -- AGENTS.md specs/tasks/TASK-blog-review-metadata-20260918.md: exit 0.
+### 20:40 KST ??VERIFY_FAILED
+- Task: Blog review requirements
+- Summary: Full verification reached an unrelated Studio GUI environment failure.
+- Evidence: scripts/verify.ps1: product gate passed; main suite 236 passed; Studio 17 passed, 1 failed, 1 deselected. Tkinter could not find usable init.tcl.
+### 20:40 KST ??MODIFIED
+- Task: Blog review requirements
+- Summary: Recorded passing guidance checks and the full verification environment failure.
+- Artifacts: specs/tasks/TASK-blog-review-metadata-20260918.md
+### 20:42 KST — UPLOAD_ATTEMPTED
+- Task: Notion article metadata
+- Summary: Submitted meta description and keywords to existing article.
+- Artifacts: https://app.notion.com/p/3deae9408624800f9a68d2c55379e2a8
+### 20:42 KST — MODIFIED
+- Task: Notion article metadata
+- Summary: Appended meta description, core and related keywords, and ten Tistory tags.
+- Artifacts: https://app.notion.com/p/3deae9408624800f9a68d2c55379e2a8
+- Evidence: Notion insert_content returned the target page ID without error.
+### 20:42 KST — UPLOADED
+- Task: Notion article metadata
+- Summary: Metadata addition confirmed by Notion read-back.
+- Artifacts: https://app.notion.com/p/3deae9408624800f9a68d2c55379e2a8
+- Evidence: Notion fetch confirms the exact appended metadata section.
+### 20:42 KST — VERIFIED
+- Task: Notion article metadata
+- Summary: Read-back comparison confirmed metadata and preserved existing article.
+- Evidence: previousBodyPreserved=true; metadataSaved=true; ten comma-separated Tistory tags.
+### 20:46 KST — MODIFIED
+- Task: AI blog thumbnail
+- Summary: Saved generated thumbnail with white background, Korean title and AI logo.
+- Artifacts: C:\AleFrontier\output\imagegen\everyday-ai-vs-generative-ai-20260918.png
+### 20:46 KST — VERIFIED
+- Task: AI blog thumbnail
+- Summary: Checked generated Korean title and logo visually and inspected final PNG dimensions and background.
+- Artifacts: output/imagegen/everyday-ai-vs-generative-ai-20260918.png
+- Evidence: Final image visually contains requested title, subtitle and AI logo on a white background; PNG loaded successfully with System.Drawing.
+
+## 2026-09-19
+
+### 00:29 KST — MODIFIED
+- Task: commerce-dbt-lab Git configuration
+- Summary: Saved the requested full Git config; preserved empty helper and corrected managers to manager.
+- Artifacts: C:\Git_portfolio\commerce-dbt-lab\.git\config
+### 00:30 KST — VERIFY_FAILED
+- Task: commerce-dbt-lab Git configuration
+- Summary: Initial remote check failed in the network sandbox.
+- Evidence: git ls-remote origin HEAD: exit 1; could not connect to github.com:443.
+### 00:30 KST — VERIFIED
+- Task: commerce-dbt-lab Git configuration
+- Summary: Remote HEAD check succeeded with approved network access.
+- Evidence: git ls-remote origin HEAD: exit 0; 5107773df22964a260b1f821d36cd98933e61ae9 HEAD.
+### 00:30 KST — VERIFIED
+- Task: commerce-dbt-lab Git configuration
+- Summary: Required workspace harness check passed.
+- Evidence: scripts/harness_check.ps1: exit 0; 10 required artifacts and policy links verified.
+### 00:31 KST — VERIFY_FAILED
+- Task: commerce-dbt-lab Git configuration
+- Summary: Additional AleFrontier verification failed in a Studio GUI test because Tcl init.tcl was unavailable; Git remote verification succeeded.
+- Evidence: scripts/verify.ps1: exit 1. Product gate passed; 236 main tests passed; Studio 17 passed and 1 failed: test_control_center_navigation_keeps_studio_editor, TclError cannot find usable init.tcl.
+
+## 2026-09-20
+
+### 16:39 KST ??MODIFIED
+- Task: AleFrontier 3-hour commit automation
+- Summary: Recorded automated run outcome in automation memory after branch safety gate.
+- Artifacts: C:\Users\ahnse\.codex\automations\alefrontier-3\memory.md
+- Next action: Run only after the required target branch is checked out.
+
+## 2026-09-22
+
+### 20:42 KST — UPLOAD_ATTEMPTED
+- Task: Notion annual security server cloud roadmap
+- Summary: Submitted first 20 planned article schedules to the requested Notion database
+- Artifacts: https://app.notion.com/p/129b80dd9d00470687ac961c7e7d4ad3
+### 20:42 KST — UPLOADED
+- Task: Notion annual roadmap
+- Summary: First 20 article schedules created
+- Artifacts: https://app.notion.com/p/129b80dd9d00470687ac961c7e7d4ad3
+- Evidence: Notion create-pages returned 20 IDs; first 3e3ae940-8624-810f-989a-f3eafe9d3bec
+### 20:42 KST — MODIFIED
+- Task: Notion annual roadmap
+- Summary: Added first 20 planned articles
+- Artifacts: https://app.notion.com/p/129b80dd9d00470687ac961c7e7d4ad3
+### 20:44 KST — UPLOAD_ATTEMPTED
+- Task: Notion annual roadmap
+- Summary: 100-page submission timed out; checking partial creation before further writes
+- Artifacts: https://app.notion.com/p/129b80dd9d00470687ac961c7e7d4ad3
+### 20:44 KST — UPLOADED
+- Task: Notion annual roadmap
+- Summary: Schedules 21-120 confirmed despite response timeout
+- Artifacts: https://app.notion.com/p/129b80dd9d00470687ac961c7e7d4ad3
+- Evidence: Notion SQL count 120; maximum title SSC-060-B
+### 20:44 KST — MODIFIED
+- Task: Notion annual roadmap
+- Summary: Added schedules 21-120 confirmed by database readback
+- Artifacts: https://app.notion.com/p/129b80dd9d00470687ac961c7e7d4ad3
+### 20:45 KST — UPLOAD_ATTEMPTED
+- Task: Notion annual roadmap
+- Summary: Submitted schedules 121-160
+- Artifacts: https://app.notion.com/p/129b80dd9d00470687ac961c7e7d4ad3
+### 20:45 KST — UPLOADED
+- Task: Notion annual roadmap
+- Summary: Created schedules 121-160
+- Artifacts: https://app.notion.com/p/129b80dd9d00470687ac961c7e7d4ad3
+- Evidence: Notion returned 40 page IDs; first 3e3ae940-8624-819f-92d9-c6363f274aae
+### 20:45 KST — MODIFIED
+- Task: Notion annual roadmap
+- Summary: Added schedules 121-160
+- Artifacts: https://app.notion.com/p/129b80dd9d00470687ac961c7e7d4ad3
+### 20:45 KST — UPLOAD_ATTEMPTED
+- Task: Notion annual roadmap
+- Summary: Submitted schedules 161-200
+- Artifacts: https://app.notion.com/p/129b80dd9d00470687ac961c7e7d4ad3
+### 20:45 KST — UPLOADED
+- Task: Notion annual roadmap
+- Summary: Created schedules 161-200
+- Artifacts: https://app.notion.com/p/129b80dd9d00470687ac961c7e7d4ad3
+- Evidence: Notion returned 40 page IDs; first 3e3ae940-8624-8108-a816-c0fc20de003b
+### 20:45 KST — MODIFIED
+- Task: Notion annual roadmap
+- Summary: Added schedules 161-200
+- Artifacts: https://app.notion.com/p/129b80dd9d00470687ac961c7e7d4ad3
+### 20:45 KST — UPLOAD_ATTEMPTED
+- Task: Notion annual roadmap
+- Summary: Submitted schedules 201-240
+- Artifacts: https://app.notion.com/p/129b80dd9d00470687ac961c7e7d4ad3
+### 20:45 KST — UPLOADED
+- Task: Notion annual roadmap
+- Summary: Created schedules 201-240
+- Artifacts: https://app.notion.com/p/129b80dd9d00470687ac961c7e7d4ad3
+- Evidence: Notion returned 40 page IDs; first 3e3ae940-8624-819b-b50c-dc8e9ad2c7ff
+### 20:45 KST — MODIFIED
+- Task: Notion annual roadmap
+- Summary: Added schedules 201-240
+- Artifacts: https://app.notion.com/p/129b80dd9d00470687ac961c7e7d4ad3
+### 20:46 KST — UPLOAD_ATTEMPTED
+- Task: Notion annual roadmap
+- Summary: Submitted schedules 241-280
+- Artifacts: https://app.notion.com/p/129b80dd9d00470687ac961c7e7d4ad3
+### 20:46 KST — UPLOADED
+- Task: Notion annual roadmap
+- Summary: Created schedules 241-280
+- Artifacts: https://app.notion.com/p/129b80dd9d00470687ac961c7e7d4ad3
+- Evidence: Notion returned 40 page IDs; first 3e3ae940-8624-8125-90a6-fdcbfd27788c
+### 20:46 KST — MODIFIED
+- Task: Notion annual roadmap
+- Summary: Added schedules 241-280
+- Artifacts: https://app.notion.com/p/129b80dd9d00470687ac961c7e7d4ad3
+### 20:46 KST — UPLOAD_ATTEMPTED
+- Task: Notion annual roadmap
+- Summary: Submitted schedules 281-320
+- Artifacts: https://app.notion.com/p/129b80dd9d00470687ac961c7e7d4ad3
+### 20:46 KST — UPLOADED
+- Task: Notion annual roadmap
+- Summary: Created schedules 281-320
+- Artifacts: https://app.notion.com/p/129b80dd9d00470687ac961c7e7d4ad3
+- Evidence: Notion returned 40 page IDs; first 3e3ae940-8624-81b6-85b5-ec0a85b8cf19
+### 20:46 KST — MODIFIED
+- Task: Notion annual roadmap
+- Summary: Added schedules 281-320
+- Artifacts: https://app.notion.com/p/129b80dd9d00470687ac961c7e7d4ad3
+### 20:46 KST — VERIFIED
+- Task: Notion annual roadmap
+- Summary: Required repository harness check passed
+- Evidence: powershell -ExecutionPolicy Bypass -File scripts/harness_check.ps1; exit 0; 10 required artifacts and policy links verified
+### 20:54 KST — UPLOAD_ATTEMPTED
+- Task: Correct Notion roadmap to 52 weeks
+- Summary: Submitted overview and draft archive pages
+- Artifacts: https://app.notion.com/p/3e3ae9408624815e938cecfe6e710033
+### 20:54 KST — UPLOADED
+- Task: Correct Notion roadmap to 52 weeks
+- Summary: Created overview and draft archive
+- Artifacts: https://app.notion.com/p/3e3ae9408624815e938cecfe6e710033
+- Evidence: Notion returned page IDs and URLs for overview and archive
+### 20:54 KST — MODIFIED
+- Task: Correct Notion roadmap to 52 weeks
+- Summary: Added annual overview and archive container
+- Artifacts: https://app.notion.com/p/3e3ae9408624815e938cecfe6e710033
+### 20:55 KST — UPLOAD_ATTEMPTED
+- Task: Correct Notion roadmap to 52 weeks
+- Summary: Submitted weekly schedule batch starting 1
+### 20:55 KST — UPLOADED
+- Task: Correct Notion roadmap to 52 weeks
+- Summary: Created 20 weekly schedules
+- Evidence: Notion returned 20 page IDs; first 3e3ae940-8624-8174-890c-cb046791665b
+### 20:55 KST — MODIFIED
+- Task: Correct Notion roadmap to 52 weeks
+- Summary: Added weekly schedules
+- Artifacts: https://app.notion.com/p/129b80dd9d00470687ac961c7e7d4ad3
+### 20:55 KST — UPLOAD_ATTEMPTED
+- Task: Correct Notion roadmap to 52 weeks
+- Summary: Submitted weekly schedule batch starting 21
+### 20:55 KST — UPLOADED
+- Task: Correct Notion roadmap to 52 weeks
+- Summary: Created 20 weekly schedules
+- Evidence: Notion returned 20 page IDs; first 3e3ae940-8624-81ea-a0f6-e65523fcfb27
+### 20:55 KST — MODIFIED
+- Task: Correct Notion roadmap to 52 weeks
+- Summary: Added weekly schedules
+- Artifacts: https://app.notion.com/p/129b80dd9d00470687ac961c7e7d4ad3
+### 20:56 KST — UPLOAD_ATTEMPTED
+- Task: Correct Notion roadmap to 52 weeks
+- Summary: Submitted weekly schedule batch starting 41
+### 20:56 KST — UPLOADED
+- Task: Correct Notion roadmap to 52 weeks
+- Summary: Created 12 weekly schedules
+- Evidence: Notion returned 12 page IDs; first 3e3ae940-8624-811a-a480-dd660d205ca4
+### 20:56 KST — MODIFIED
+- Task: Correct Notion roadmap to 52 weeks
+- Summary: Added weekly schedules
+- Artifacts: https://app.notion.com/p/129b80dd9d00470687ac961c7e7d4ad3
+### 20:56 KST — MODIFIED
+- Task: Correct Notion roadmap to 52 weeks
+- Summary: Moved old daily cards 1-100 out of calendar into archive
+- Artifacts: https://app.notion.com/p/3e3ae94086248184b4f5c7d5ba70d2fe
+### 20:56 KST — MODIFIED
+- Task: Correct Notion roadmap to 52 weeks
+- Summary: Moved old daily cards 101-200 out of calendar into archive
+- Artifacts: https://app.notion.com/p/3e3ae94086248184b4f5c7d5ba70d2fe
+### 20:56 KST — MODIFIED
+- Task: Correct Notion roadmap to 52 weeks
+- Summary: Moved old daily cards 201-300 out of calendar into archive
+- Artifacts: https://app.notion.com/p/3e3ae94086248184b4f5c7d5ba70d2fe
+### 20:56 KST — MODIFIED
+- Task: Correct Notion roadmap to 52 weeks
+- Summary: Moved old daily cards 301-360 out of calendar into archive
+- Artifacts: https://app.notion.com/p/3e3ae94086248184b4f5c7d5ba70d2fe
+### 20:56 KST — MODIFIED
+- Task: Correct Notion roadmap to 52 weeks
+- Summary: Added weekly calendar, timeline, and overview table views
+- Artifacts: https://app.notion.com/p/129b80dd9d00470687ac961c7e7d4ad3
+### 20:57 KST — VERIFIED
+- Task: Correct Notion roadmap to 52 weeks
+- Summary: Harness check passed
+- Evidence: scripts/harness_check.ps1 exit 0; 10 required artifacts and policy links verified
+### 20:57 KST — VERIFIED
+- Task: Correct Notion roadmap to 52 weeks
+- Summary: Verified 52 weekly schedules and removed all 360 old daily cards from calendar
+- Evidence: Notion readback: 52 unique planned titles and exact date ranges match; remaining_daily=0; first 2026-09-28 to 2026-10-04; final 2027-09-20 to 2027-09-27; overview and last-week content confirmed
+### 20:58 KST — VERIFY_FAILED
+- Task: Correct Notion roadmap to 52 weeks
+- Summary: Repository verification failed in unrelated Studio GUI initialization; Notion schedule readback passed
+- Evidence: scripts/verify.ps1 exit 1: product gate passed, 236 core tests passed, Studio 17 passed and 1 failed; test_control_center_navigation_keeps_studio_editor raised TclError: cannot find usable init.tcl
+### 21:02 KST — UPLOAD_ATTEMPTED
+- Task: Consolidate annual Notion roadmap
+- Summary: Submitted detail-plan and writing-status subpages
+### 21:02 KST — UPLOADED
+- Task: Consolidate annual Notion roadmap
+- Summary: Created two internal organization pages
+- Evidence: Notion create-pages returned two page IDs and URLs
+### 21:02 KST — MODIFIED
+- Task: Consolidate annual Notion roadmap
+- Summary: Added detailed-plan and writing-status subpages
+- Artifacts: https://app.notion.com/p/3e3ae9408624815e938cecfe6e710033
+### 21:02 KST — MODIFIED
+- Task: Consolidate annual Notion roadmap
+- Summary: Moved 52 weekly pages out of calendar into annual-roadmap detail subpage
+- Artifacts: https://app.notion.com/p/3e3ae940862481aaa7d7cf62282b79f4
+### 21:02 KST — MODIFIED
+- Task: Consolidate annual Notion roadmap
+- Summary: Moved 14 existing article plans into week 1
+- Artifacts: https://app.notion.com/p/3e3ae94086248174890ccb046791665b?pvs=204
+### 21:02 KST — MODIFIED
+- Task: Consolidate annual Notion roadmap
+- Summary: Moved 14 existing article plans into week 2
+- Artifacts: https://app.notion.com/p/3e3ae940862481e3bf43f88948773b76?pvs=204
+### 21:02 KST — MODIFIED
+- Task: Consolidate annual Notion roadmap
+- Summary: Moved 14 existing article plans into week 3
+- Artifacts: https://app.notion.com/p/3e3ae9408624812eb725fe0fac538ef2?pvs=204
+### 21:02 KST — MODIFIED
+- Task: Consolidate annual Notion roadmap
+- Summary: Moved 14 existing article plans into week 4
+- Artifacts: https://app.notion.com/p/3e3ae940862481728d90ec456a2e719d?pvs=204
+### 21:02 KST — MODIFIED
+- Task: Consolidate annual Notion roadmap
+- Summary: Moved 14 existing article plans into week 5
+- Artifacts: https://app.notion.com/p/3e3ae940862481068563d1aebf8e798a?pvs=204
+### 21:02 KST — MODIFIED
+- Task: Consolidate annual Notion roadmap
+- Summary: Moved 14 existing article plans into week 6
+- Artifacts: https://app.notion.com/p/3e3ae9408624818f9f6de64bdd43693d?pvs=204
+### 21:02 KST — MODIFIED
+- Task: Consolidate annual Notion roadmap
+- Summary: Moved 14 existing article plans into week 7
+- Artifacts: https://app.notion.com/p/3e3ae9408624816ab9b5f3f5e614f9f8?pvs=204
+### 21:02 KST — MODIFIED
+- Task: Consolidate annual Notion roadmap
+- Summary: Moved 14 existing article plans into week 8
+- Artifacts: https://app.notion.com/p/3e3ae9408624814a8c90c4201c50a5b4?pvs=204
+### 21:02 KST — MODIFIED
+- Task: Consolidate annual Notion roadmap
+- Summary: Moved 14 existing article plans into week 9
+- Artifacts: https://app.notion.com/p/3e3ae940862481b18e83f75c435ac5d5?pvs=204
+### 21:02 KST — MODIFIED
+- Task: Consolidate annual Notion roadmap
+- Summary: Moved 14 existing article plans into week 10
+- Artifacts: https://app.notion.com/p/3e3ae94086248192b2d5ee7724825bbd?pvs=204
+### 21:02 KST — MODIFIED
+- Task: Consolidate annual Notion roadmap
+- Summary: Moved 14 existing article plans into week 11
+- Artifacts: https://app.notion.com/p/3e3ae940862481dfb062cb6ec6dff834?pvs=204
+### 21:03 KST — MODIFIED
+- Task: Consolidate annual Notion roadmap
+- Summary: Moved 14 existing article plans into week 12
+- Artifacts: https://app.notion.com/p/3e3ae940862481aca282d2d62bd6600c?pvs=204
+### 21:03 KST — MODIFIED
+- Task: Consolidate annual Notion roadmap
+- Summary: Moved 14 existing article plans into week 13
+- Artifacts: https://app.notion.com/p/3e3ae940862481c082ccf8ef0b2b19b5?pvs=204
+### 21:03 KST — MODIFIED
+- Task: Consolidate annual Notion roadmap
+- Summary: Moved 14 existing article plans into week 14
+- Artifacts: https://app.notion.com/p/3e3ae940862481e8b980d082de4e6864?pvs=204
+### 21:03 KST — MODIFIED
+- Task: Consolidate annual Notion roadmap
+- Summary: Moved 14 existing article plans into week 15
+- Artifacts: https://app.notion.com/p/3e3ae9408624811dac7bd2865ae90b25?pvs=204
+### 21:03 KST — MODIFIED
+- Task: Consolidate annual Notion roadmap
+- Summary: Moved 14 existing article plans into week 16
+- Artifacts: https://app.notion.com/p/3e3ae9408624812db4d9fe8b343199d2?pvs=204
+### 21:03 KST — MODIFIED
+- Task: Consolidate annual Notion roadmap
+- Summary: Moved 14 existing article plans into week 17
+- Artifacts: https://app.notion.com/p/3e3ae94086248150985cfa99e376e0de?pvs=204
+### 21:03 KST — MODIFIED
+- Task: Consolidate annual Notion roadmap
+- Summary: Moved 14 existing article plans into week 18
+- Artifacts: https://app.notion.com/p/3e3ae94086248130b29deb369023d225?pvs=204
+### 21:03 KST — MODIFIED
+- Task: Consolidate annual Notion roadmap
+- Summary: Moved 14 existing article plans into week 19
+- Artifacts: https://app.notion.com/p/3e3ae940862481c29d46e49b838e343f?pvs=204
+### 21:03 KST — MODIFIED
+- Task: Consolidate annual Notion roadmap
+- Summary: Moved 14 existing article plans into week 20
+- Artifacts: https://app.notion.com/p/3e3ae940862481ffa778ebcba4738449?pvs=204
+### 21:03 KST — MODIFIED
+- Task: Consolidate annual Notion roadmap
+- Summary: Moved 14 existing article plans into week 21
+- Artifacts: https://app.notion.com/p/3e3ae940862481eaa0f6e65523fcfb27?pvs=204
+### 21:03 KST — MODIFIED
+- Task: Consolidate annual Notion roadmap
+- Summary: Moved 14 existing article plans into week 22
+- Artifacts: https://app.notion.com/p/3e3ae940862481fb818bd65c5f572a34?pvs=204
+### 21:03 KST — MODIFIED
+- Task: Consolidate annual Notion roadmap
+- Summary: Moved 14 existing article plans into week 23
+- Artifacts: https://app.notion.com/p/3e3ae94086248137b46ee66cfe80d14f?pvs=204
+### 21:03 KST — MODIFIED
+- Task: Consolidate annual Notion roadmap
+- Summary: Moved 14 existing article plans into week 24
+- Artifacts: https://app.notion.com/p/3e3ae9408624813989a0f0e54b1442dc?pvs=204
+### 21:03 KST — MODIFIED
+- Task: Consolidate annual Notion roadmap
+- Summary: Moved 14 existing article plans into week 25
+- Artifacts: https://app.notion.com/p/3e3ae94086248153af9ac274c4aa67c4?pvs=204
+### 21:03 KST — MODIFIED
+- Task: Consolidate annual Notion roadmap
+- Summary: Moved 10 existing article plans into week 26
+- Artifacts: https://app.notion.com/p/3e3ae940862481c3ba34c84dfe3ef153?pvs=204
+### 21:03 KST — MODIFIED
+- Task: Consolidate annual Notion roadmap
+- Summary: Moved superseded linked weekly database view into change-history archive
+- Artifacts: https://app.notion.com/p/3e3ae94086248184b4f5c7d5ba70d2fe
+### 21:05 KST — MODIFIED
+- Task: Consolidate annual Notion roadmap
+- Summary: Rebuilt annual hub with quarterly roadmap, 52-week tables, internal navigation, goals and honest writing status
+- Artifacts: https://app.notion.com/p/3e3ae9408624815e938cecfe6e710033
+### 21:05 KST — MODIFIED
+- Task: Consolidate annual Notion roadmap
+- Summary: Renamed annual calendar entry and classified it as overall plan
+- Artifacts: https://app.notion.com/p/3e3ae9408624815e938cecfe6e710033
+### 21:05 KST — MODIFIED
+- Task: Consolidate annual Notion roadmap
+- Summary: Updated change history and replaced obsolete weekly view filters with single annual entry
+- Artifacts: https://app.notion.com/p/3e3ae9408624815e938cecfe6e710033
+### 21:06 KST — VERIFIED
+- Task: Consolidate annual Notion roadmap
+- Summary: Harness check passed
+- Evidence: scripts/harness_check.ps1 exit 0; 10 required artifacts and policy links verified
+### 21:07 KST — VERIFIED
+- Task: Consolidate annual Notion roadmap
+- Summary: Verified single annual calendar entry and complete internal page nesting
+- Evidence: Notion readback: annual calendar view has 1 row for 2026-09-28 through 2027-09-27; root has 3 child pages and 52 week references; detail hub has 52 children; all 52 weekly fetches confirm total 360 expected article-plan child pages with no missing IDs or parent errors
+### 21:08 KST — VERIFY_FAILED
+- Task: Consolidate annual Notion roadmap
+- Summary: Repository verification still fails at Studio GUI Tcl initialization; Notion structure verification passed separately
+- Evidence: scripts/verify.ps1 exit 1: product gate passed; 236 core tests passed; Studio 17 passed, 1 failed, 1 deselected; TclError cannot find usable init.tcl in test_control_center_navigation_keeps_studio_editor
+### 21:51 KST — MODIFIED
+- Task: SSC-42-posts
+- Summary: Saved 42 manuscripts for Notion
+- Artifacts: docs/security-server-cloud-posts/first-3-weeks.json
+### 21:51 KST — MODIFIED
+- Task: SSC-42-posts
+- Summary: Added manuscript structure and Bash syntax validator
+- Artifacts: docs/security-server-cloud-posts/validate_posts.py
+### 21:51 KST — VERIFIED
+- Task: SSC-42-posts
+- Summary: Manuscript validation passed
+- Artifacts: docs/security-server-cloud-posts/first-3-weeks.json
+- Evidence: validate_posts.py exit 0; 42 structures/dates/length/FAQ/metadata passed; 39 Bash syntax checks passed; Ubuntu execution not performed
+### 21:51 KST — UPLOAD_ATTEMPTED
+- Task: SSC-42-posts
+- Summary: Updating 42 existing Notion article child pages
+- Artifacts: docs/security-server-cloud-posts/first-3-weeks.json
+### 21:52 KST — MODIFIED
+- Task: SSC-42-posts
+- Summary: Saved article 1 manuscript
+- Artifacts: https://app.notion.com/3e3ae9408624810f989af3eafe9d3bec
+### 21:52 KST — UPLOADED
+- Task: SSC-42-posts
+- Summary: Notion confirmed article 1
+- Artifacts: https://app.notion.com/3e3ae9408624810f989af3eafe9d3bec
+- Evidence: Synchronous Notion update returned page ID 3e3ae9408624810f989af3eafe9d3bec
+### 21:52 KST — MODIFIED
+- Task: SSC-42-posts
+- Summary: Saved article 2 manuscript
+- Artifacts: https://app.notion.com/3e3ae940862481b29279cebeeada56d8
+### 21:52 KST — UPLOADED
+- Task: SSC-42-posts
+- Summary: Notion confirmed article 2
+- Artifacts: https://app.notion.com/3e3ae940862481b29279cebeeada56d8
+- Evidence: Synchronous Notion update returned page ID 3e3ae940862481b29279cebeeada56d8
+### 21:52 KST — MODIFIED
+- Task: SSC-42-posts
+- Summary: Saved article 3 manuscript
+- Artifacts: https://app.notion.com/3e3ae940862481859d0ac2434184c602
+### 21:52 KST — UPLOADED
+- Task: SSC-42-posts
+- Summary: Notion confirmed article 3
+- Artifacts: https://app.notion.com/3e3ae940862481859d0ac2434184c602
+- Evidence: Synchronous Notion update returned page ID 3e3ae940862481859d0ac2434184c602
+### 21:52 KST — MODIFIED
+- Task: SSC-42-posts
+- Summary: Saved article 4 manuscript
+- Artifacts: https://app.notion.com/3e3ae9408624815b8c6ef4dca2649f39
+### 21:52 KST — UPLOADED
+- Task: SSC-42-posts
+- Summary: Notion confirmed article 4
+- Artifacts: https://app.notion.com/3e3ae9408624815b8c6ef4dca2649f39
+- Evidence: Synchronous Notion update returned page ID 3e3ae9408624815b8c6ef4dca2649f39
+### 21:52 KST — MODIFIED
+- Task: SSC-42-posts
+- Summary: Saved article 5 manuscript
+- Artifacts: https://app.notion.com/3e3ae94086248194a5fbd0eade0ee367
+### 21:52 KST — UPLOADED
+- Task: SSC-42-posts
+- Summary: Notion confirmed article 5
+- Artifacts: https://app.notion.com/3e3ae94086248194a5fbd0eade0ee367
+- Evidence: Synchronous Notion update returned page ID 3e3ae94086248194a5fbd0eade0ee367
+### 21:52 KST — MODIFIED
+- Task: SSC-42-posts
+- Summary: Saved article 6 manuscript
+- Artifacts: https://app.notion.com/3e3ae940862481438647e14719e95e0d
+### 21:52 KST — UPLOADED
+- Task: SSC-42-posts
+- Summary: Notion confirmed article 6
+- Artifacts: https://app.notion.com/3e3ae940862481438647e14719e95e0d
+- Evidence: Synchronous Notion update returned page ID 3e3ae940862481438647e14719e95e0d
+### 21:52 KST — MODIFIED
+- Task: SSC-42-posts
+- Summary: Saved article 7 manuscript
+- Artifacts: https://app.notion.com/3e3ae940862481869e37cb862b901f58
+### 21:52 KST — UPLOADED
+- Task: SSC-42-posts
+- Summary: Notion confirmed article 7
+- Artifacts: https://app.notion.com/3e3ae940862481869e37cb862b901f58
+- Evidence: Synchronous Notion update returned page ID 3e3ae940862481869e37cb862b901f58
+### 21:52 KST — MODIFIED
+- Task: SSC-42-posts
+- Summary: Saved article 8 manuscript
+- Artifacts: https://app.notion.com/3e3ae940862481b7bc05d1b6fe99843f
+### 21:52 KST — UPLOADED
+- Task: SSC-42-posts
+- Summary: Notion confirmed article 8
+- Artifacts: https://app.notion.com/3e3ae940862481b7bc05d1b6fe99843f
+- Evidence: Synchronous Notion update returned page ID 3e3ae940862481b7bc05d1b6fe99843f
+### 21:52 KST — MODIFIED
+- Task: SSC-42-posts
+- Summary: Saved article 9 manuscript
+- Artifacts: https://app.notion.com/3e3ae940862481a591e8f284e652b847
+### 21:52 KST — UPLOADED
+- Task: SSC-42-posts
+- Summary: Notion confirmed article 9
+- Artifacts: https://app.notion.com/3e3ae940862481a591e8f284e652b847
+- Evidence: Synchronous Notion update returned page ID 3e3ae940862481a591e8f284e652b847
+### 21:52 KST — MODIFIED
+- Task: SSC-42-posts
+- Summary: Saved article 10 manuscript
+- Artifacts: https://app.notion.com/3e3ae9408624819bb59af3a2e9393430
+### 21:52 KST — UPLOADED
+- Task: SSC-42-posts
+- Summary: Notion confirmed article 10
+- Artifacts: https://app.notion.com/3e3ae9408624819bb59af3a2e9393430
+- Evidence: Synchronous Notion update returned page ID 3e3ae9408624819bb59af3a2e9393430
+### 21:52 KST — UPLOAD_ATTEMPTED
+- Task: Jira application list
+- Summary: Attempted creation and description updates for 15 public job listing cards in the requested Jira board.
+- Artifacts: https://raphaelahn777.atlassian.net/jira/software/projects/KAN/boards/1
+### 21:52 KST — MODIFIED
+- Task: SSC-42-posts
+- Summary: Saved article 11 manuscript
+- Artifacts: https://app.notion.com/3e3ae94086248199b8d5ea67bb55414b
+### 21:52 KST — UPLOADED
+- Task: SSC-42-posts
+- Summary: Notion confirmed article 11
+- Artifacts: https://app.notion.com/3e3ae94086248199b8d5ea67bb55414b
+- Evidence: Synchronous Notion update returned page ID 3e3ae94086248199b8d5ea67bb55414b
+### 21:52 KST — UPLOADED
+- Task: Jira application list
+- Summary: Created 15 cards KAN-8 through KAN-22 in the application-list column; saved job links, qualifications, locations and deadlines; set three due dates.
+- Artifacts: https://raphaelahn777.atlassian.net/jira/software/projects/KAN/boards/1
+- Evidence: Browser UI showed 15 cards in the requested column. Each description was visibly verified. KAN-16 due 2026-09-30; KAN-17 due 2026-10-18; KAN-20 due 2026-10-19.
+### 21:52 KST — MODIFIED
+- Task: SSC-42-posts
+- Summary: Saved article 12 manuscript
+- Artifacts: https://app.notion.com/3e3ae940862481be9998f85d53c86ae6
+### 21:52 KST — UPLOADED
+- Task: SSC-42-posts
+- Summary: Notion confirmed article 12
+- Artifacts: https://app.notion.com/3e3ae940862481be9998f85d53c86ae6
+- Evidence: Synchronous Notion update returned page ID 3e3ae940862481be9998f85d53c86ae6
+### 21:52 KST — MODIFIED
+- Task: SSC-42-posts
+- Summary: Saved article 13 manuscript
+- Artifacts: https://app.notion.com/3e3ae94086248149ae7fe43b14905e86
+### 21:52 KST — UPLOADED
+- Task: SSC-42-posts
+- Summary: Notion confirmed article 13
+- Artifacts: https://app.notion.com/3e3ae94086248149ae7fe43b14905e86
+- Evidence: Synchronous Notion update returned page ID 3e3ae94086248149ae7fe43b14905e86
+### 21:52 KST — MODIFIED
+- Task: SSC-42-posts
+- Summary: Saved article 14 manuscript
+- Artifacts: https://app.notion.com/3e3ae940862481ab8108d2e9609c2705
+### 21:52 KST — UPLOADED
+- Task: SSC-42-posts
+- Summary: Notion confirmed article 14
+- Artifacts: https://app.notion.com/3e3ae940862481ab8108d2e9609c2705
+- Evidence: Synchronous Notion update returned page ID 3e3ae940862481ab8108d2e9609c2705
+### 21:53 KST — MODIFIED
+- Task: SSC-42-posts
+- Summary: Saved article 15 manuscript
+- Artifacts: https://app.notion.com/3e3ae94086248169bcbff5d34f463d63
+### 21:53 KST — UPLOADED
+- Task: SSC-42-posts
+- Summary: Notion confirmed article 15
+- Artifacts: https://app.notion.com/3e3ae94086248169bcbff5d34f463d63
+- Evidence: Synchronous update returned page ID 3e3ae94086248169bcbff5d34f463d63
+### 21:53 KST — MODIFIED
+- Task: SSC-42-posts
+- Summary: Saved article 16 manuscript
+- Artifacts: https://app.notion.com/3e3ae940862481949892de2c6c30d3f6
+### 21:53 KST — UPLOADED
+- Task: SSC-42-posts
+- Summary: Notion confirmed article 16
+- Artifacts: https://app.notion.com/3e3ae940862481949892de2c6c30d3f6
+- Evidence: Synchronous update returned page ID 3e3ae940862481949892de2c6c30d3f6
+### 21:53 KST — MODIFIED
+- Task: SSC-42-posts
+- Summary: Saved article 17 manuscript
+- Artifacts: https://app.notion.com/3e3ae94086248163af1add62c23a0d0d
+### 21:53 KST — UPLOADED
+- Task: SSC-42-posts
+- Summary: Notion confirmed article 17
+- Artifacts: https://app.notion.com/3e3ae94086248163af1add62c23a0d0d
+- Evidence: Synchronous update returned page ID 3e3ae94086248163af1add62c23a0d0d
+### 21:53 KST — MODIFIED
+- Task: SSC-42-posts
+- Summary: Saved article 18 manuscript
+- Artifacts: https://app.notion.com/3e3ae9408624818f9e32fda4c1b16ed9
+### 21:53 KST — UPLOADED
+- Task: SSC-42-posts
+- Summary: Notion confirmed article 18
+- Artifacts: https://app.notion.com/3e3ae9408624818f9e32fda4c1b16ed9
+- Evidence: Synchronous update returned page ID 3e3ae9408624818f9e32fda4c1b16ed9
+### 21:53 KST — MODIFIED
+- Task: SSC-42-posts
+- Summary: Saved article 19 manuscript
+- Artifacts: https://app.notion.com/3e3ae940862481c0ae7ed9b6884d776f
+### 21:53 KST — UPLOADED
+- Task: SSC-42-posts
+- Summary: Notion confirmed article 19
+- Artifacts: https://app.notion.com/3e3ae940862481c0ae7ed9b6884d776f
+- Evidence: Synchronous update returned page ID 3e3ae940862481c0ae7ed9b6884d776f
+### 21:53 KST — MODIFIED
+- Task: SSC-42-posts
+- Summary: Saved article 20 manuscript
+- Artifacts: https://app.notion.com/3e3ae94086248102ad06d71069fc5f95
+### 21:53 KST — UPLOADED
+- Task: SSC-42-posts
+- Summary: Notion confirmed article 20
+- Artifacts: https://app.notion.com/3e3ae94086248102ad06d71069fc5f95
+- Evidence: Synchronous update returned page ID 3e3ae94086248102ad06d71069fc5f95
+### 21:53 KST — MODIFIED
+- Task: SSC-42-posts
+- Summary: Saved article 21 manuscript
+- Artifacts: https://app.notion.com/3e3ae940862481eaa691f89c5888b2a5
+### 21:53 KST — UPLOADED
+- Task: SSC-42-posts
+- Summary: Notion confirmed article 21
+- Artifacts: https://app.notion.com/3e3ae940862481eaa691f89c5888b2a5
+- Evidence: Synchronous update returned page ID 3e3ae940862481eaa691f89c5888b2a5
+### 21:53 KST — MODIFIED
+- Task: SSC-42-posts
+- Summary: Saved article 22 manuscript
+- Artifacts: https://app.notion.com/3e3ae94086248176b4d1c0027fc26f9a
+### 21:53 KST — UPLOADED
+- Task: SSC-42-posts
+- Summary: Notion confirmed article 22
+- Artifacts: https://app.notion.com/3e3ae94086248176b4d1c0027fc26f9a
+- Evidence: Synchronous update returned page ID 3e3ae94086248176b4d1c0027fc26f9a
+### 21:53 KST — MODIFIED
+- Task: SSC-42-posts
+- Summary: Saved article 23 manuscript
+- Artifacts: https://app.notion.com/3e3ae940862481cfaf03cfeeffa279e2
+### 21:53 KST — UPLOADED
+- Task: SSC-42-posts
+- Summary: Notion confirmed article 23
+- Artifacts: https://app.notion.com/3e3ae940862481cfaf03cfeeffa279e2
+- Evidence: Synchronous update returned page ID 3e3ae940862481cfaf03cfeeffa279e2
+### 21:53 KST — MODIFIED
+- Task: SSC-42-posts
+- Summary: Saved article 24 manuscript
+- Artifacts: https://app.notion.com/3e3ae940862481b5b13bf2134bd389cc
+### 21:53 KST — UPLOADED
+- Task: SSC-42-posts
+- Summary: Notion confirmed article 24
+- Artifacts: https://app.notion.com/3e3ae940862481b5b13bf2134bd389cc
+- Evidence: Synchronous update returned page ID 3e3ae940862481b5b13bf2134bd389cc
+### 21:53 KST — MODIFIED
+- Task: SSC-42-posts
+- Summary: Saved article 25 manuscript
+- Artifacts: https://app.notion.com/3e3ae940862481c5b72fedd9e77e8ff3
+### 21:53 KST — UPLOADED
+- Task: SSC-42-posts
+- Summary: Notion confirmed article 25
+- Artifacts: https://app.notion.com/3e3ae940862481c5b72fedd9e77e8ff3
+- Evidence: Synchronous update returned page ID 3e3ae940862481c5b72fedd9e77e8ff3
+### 21:53 KST — MODIFIED
+- Task: SSC-42-posts
+- Summary: Saved article 26 manuscript
+- Artifacts: https://app.notion.com/3e3ae94086248183b651f1968a8b5ff5
+### 21:53 KST — UPLOADED
+- Task: SSC-42-posts
+- Summary: Notion confirmed article 26
+- Artifacts: https://app.notion.com/3e3ae94086248183b651f1968a8b5ff5
+- Evidence: Synchronous update returned page ID 3e3ae94086248183b651f1968a8b5ff5
+### 21:53 KST — MODIFIED
+- Task: SSC-42-posts
+- Summary: Saved article 27 manuscript
+- Artifacts: https://app.notion.com/3e3ae940862481a6bb69c4ecf426b933
+### 21:53 KST — UPLOADED
+- Task: SSC-42-posts
+- Summary: Notion confirmed article 27
+- Artifacts: https://app.notion.com/3e3ae940862481a6bb69c4ecf426b933
+- Evidence: Synchronous update returned page ID 3e3ae940862481a6bb69c4ecf426b933
+### 21:53 KST — MODIFIED
+- Task: SSC-42-posts
+- Summary: Saved article 28 manuscript
+- Artifacts: https://app.notion.com/3e3ae9408624812fa392db3abd5312c3
+### 21:53 KST — UPLOADED
+- Task: SSC-42-posts
+- Summary: Notion confirmed article 28
+- Artifacts: https://app.notion.com/3e3ae9408624812fa392db3abd5312c3
+- Evidence: Synchronous update returned page ID 3e3ae9408624812fa392db3abd5312c3
+### 21:53 KST — MODIFIED
+- Task: SSC-42-posts
+- Summary: Saved article 29 manuscript
+- Artifacts: https://app.notion.com/3e3ae94086248107a91ccbe73197d1bf
+### 21:53 KST — UPLOADED
+- Task: SSC-42-posts
+- Summary: Notion confirmed article 29
+- Artifacts: https://app.notion.com/3e3ae94086248107a91ccbe73197d1bf
+- Evidence: Synchronous update returned page ID 3e3ae94086248107a91ccbe73197d1bf
+### 21:54 KST — MODIFIED
+- Task: SSC-42-posts
+- Summary: Saved article 30 manuscript
+- Artifacts: https://app.notion.com/3e3ae9408624810dadabe422d70778d8
+### 21:54 KST — UPLOADED
+- Task: SSC-42-posts
+- Summary: Notion confirmed article 30
+- Artifacts: https://app.notion.com/3e3ae9408624810dadabe422d70778d8
+- Evidence: Synchronous update returned page ID 3e3ae9408624810dadabe422d70778d8
+### 21:54 KST — MODIFIED
+- Task: SSC-42-posts
+- Summary: Saved article 31 manuscript
+- Artifacts: https://app.notion.com/3e3ae940862481ceb527df98cd1c28f4
+### 21:54 KST — UPLOADED
+- Task: SSC-42-posts
+- Summary: Notion confirmed article 31
+- Artifacts: https://app.notion.com/3e3ae940862481ceb527df98cd1c28f4
+- Evidence: Synchronous update returned page ID 3e3ae940862481ceb527df98cd1c28f4
+### 21:54 KST — MODIFIED
+- Task: SSC-42-posts
+- Summary: Saved article 32 manuscript
+- Artifacts: https://app.notion.com/3e3ae940862481cf9493fe8262ead96f
+### 21:54 KST — UPLOADED
+- Task: SSC-42-posts
+- Summary: Notion confirmed article 32
+- Artifacts: https://app.notion.com/3e3ae940862481cf9493fe8262ead96f
+- Evidence: Synchronous update returned page ID 3e3ae940862481cf9493fe8262ead96f
+### 21:54 KST — MODIFIED
+- Task: SSC-42-posts
+- Summary: Saved article 33 manuscript
+- Artifacts: https://app.notion.com/3e3ae9408624815cb36fdd3287ce5f1f
+### 21:54 KST — UPLOADED
+- Task: SSC-42-posts
+- Summary: Notion confirmed article 33
+- Artifacts: https://app.notion.com/3e3ae9408624815cb36fdd3287ce5f1f
+- Evidence: Synchronous update returned page ID 3e3ae9408624815cb36fdd3287ce5f1f
+### 21:54 KST — MODIFIED
+- Task: SSC-42-posts
+- Summary: Saved article 34 manuscript
+- Artifacts: https://app.notion.com/3e3ae94086248151a9d2c268fa12366c
+### 21:54 KST — UPLOADED
+- Task: SSC-42-posts
+- Summary: Notion confirmed article 34
+- Artifacts: https://app.notion.com/3e3ae94086248151a9d2c268fa12366c
+- Evidence: Synchronous update returned page ID 3e3ae94086248151a9d2c268fa12366c
+### 21:54 KST — MODIFIED
+- Task: SSC-42-posts
+- Summary: Saved article 35 manuscript
+- Artifacts: https://app.notion.com/3e3ae9408624816d8b34c78963a06fb0
+### 21:54 KST — UPLOADED
+- Task: SSC-42-posts
+- Summary: Notion confirmed article 35
+- Artifacts: https://app.notion.com/3e3ae9408624816d8b34c78963a06fb0
+- Evidence: Synchronous update returned page ID 3e3ae9408624816d8b34c78963a06fb0
+### 21:54 KST — MODIFIED
+- Task: SSC-42-posts
+- Summary: Saved article 36 manuscript
+- Artifacts: https://app.notion.com/3e3ae940862481218d3ecc586e27d333
+### 21:54 KST — UPLOADED
+- Task: SSC-42-posts
+- Summary: Notion confirmed article 36
+- Artifacts: https://app.notion.com/3e3ae940862481218d3ecc586e27d333
+- Evidence: Synchronous update returned page ID 3e3ae940862481218d3ecc586e27d333
+### 21:54 KST — MODIFIED
+- Task: SSC-42-posts
+- Summary: Saved article 37 manuscript
+- Artifacts: https://app.notion.com/3e3ae94086248178bd04d76c03bdb174
+### 21:54 KST — UPLOADED
+- Task: SSC-42-posts
+- Summary: Notion confirmed article 37
+- Artifacts: https://app.notion.com/3e3ae94086248178bd04d76c03bdb174
+- Evidence: Synchronous update returned page ID 3e3ae94086248178bd04d76c03bdb174
+### 21:54 KST — MODIFIED
+- Task: SSC-42-posts
+- Summary: Saved article 38 manuscript
+- Artifacts: https://app.notion.com/3e3ae9408624815ca431e21acc86b5f8
+### 21:54 KST — UPLOADED
+- Task: SSC-42-posts
+- Summary: Notion confirmed article 38
+- Artifacts: https://app.notion.com/3e3ae9408624815ca431e21acc86b5f8
+- Evidence: Synchronous update returned page ID 3e3ae9408624815ca431e21acc86b5f8
+### 21:54 KST — MODIFIED
+- Task: SSC-42-posts
+- Summary: Saved article 39 manuscript
+- Artifacts: https://app.notion.com/3e3ae9408624812a834ff550657d69f0
+### 21:54 KST — UPLOADED
+- Task: SSC-42-posts
+- Summary: Notion confirmed article 39
+- Artifacts: https://app.notion.com/3e3ae9408624812a834ff550657d69f0
+- Evidence: Synchronous update returned page ID 3e3ae9408624812a834ff550657d69f0
+### 21:54 KST — MODIFIED
+- Task: SSC-42-posts
+- Summary: Saved article 40 manuscript
+- Artifacts: https://app.notion.com/3e3ae9408624817ea0c9dec74aa2a99f
+### 21:54 KST — UPLOADED
+- Task: SSC-42-posts
+- Summary: Notion confirmed article 40
+- Artifacts: https://app.notion.com/3e3ae9408624817ea0c9dec74aa2a99f
+- Evidence: Synchronous update returned page ID 3e3ae9408624817ea0c9dec74aa2a99f
+### 21:54 KST — MODIFIED
+- Task: SSC-42-posts
+- Summary: Saved article 41 manuscript
+- Artifacts: https://app.notion.com/3e3ae940862481a0b490fdf4e4f4af19
+### 21:54 KST — UPLOADED
+- Task: SSC-42-posts
+- Summary: Notion confirmed article 41
+- Artifacts: https://app.notion.com/3e3ae940862481a0b490fdf4e4f4af19
+- Evidence: Synchronous update returned page ID 3e3ae940862481a0b490fdf4e4f4af19
+### 21:54 KST — MODIFIED
+- Task: SSC-42-posts
+- Summary: Saved article 42 manuscript
+- Artifacts: https://app.notion.com/3e3ae94086248195b532df91b5df798a
+### 21:54 KST — UPLOADED
+- Task: SSC-42-posts
+- Summary: Notion confirmed article 42
+- Artifacts: https://app.notion.com/3e3ae94086248195b532df91b5df798a
+- Evidence: Synchronous update returned page ID 3e3ae94086248195b532df91b5df798a
+### 21:54 KST — VERIFIED
+- Task: SSC-42-posts
+- Summary: Harness check passed
+- Evidence: scripts/harness_check.ps1 exit 0
+### 21:56 KST — UPLOAD_ATTEMPTED
+- Task: SSC-42-posts
+- Summary: Updating manuscript status page
+- Artifacts: https://app.notion.com/3e3ae940-8624-815a-9d16-c5637d76f04d
+### 21:56 KST — MODIFIED
+- Task: SSC-42-posts
+- Summary: Updated manuscript status
+- Artifacts: https://app.notion.com/3e3ae940-8624-815a-9d16-c5637d76f04d
+### 21:56 KST — UPLOADED
+- Task: SSC-42-posts
+- Summary: Notion status update confirmed
+- Artifacts: https://app.notion.com/3e3ae940-8624-815a-9d16-c5637d76f04d
+- Evidence: Synchronous response returned page ID 3e3ae940-8624-815a-9d16-c5637d76f04d
+### 21:56 KST — UPLOAD_ATTEMPTED
+- Task: SSC-42-posts
+- Summary: Updating manuscript status page
+- Artifacts: https://app.notion.com/3e3ae940-8624-815e-938c-ecfe6e710033
+### 21:56 KST — MODIFIED
+- Task: SSC-42-posts
+- Summary: Updated manuscript status
+- Artifacts: https://app.notion.com/3e3ae940-8624-815e-938c-ecfe6e710033
+### 21:56 KST — UPLOADED
+- Task: SSC-42-posts
+- Summary: Notion status update confirmed
+- Artifacts: https://app.notion.com/3e3ae940-8624-815e-938c-ecfe6e710033
+- Evidence: Synchronous response returned page ID 3e3ae940-8624-815e-938c-ecfe6e710033
+### 21:56 KST — UPLOAD_ATTEMPTED
+- Task: SSC-42-posts
+- Summary: Updating manuscript status page
+- Artifacts: https://app.notion.com/3e3ae940-8624-8174-890c-cb046791665b
+### 21:56 KST — MODIFIED
+- Task: SSC-42-posts
+- Summary: Updated manuscript status
+- Artifacts: https://app.notion.com/3e3ae940-8624-8174-890c-cb046791665b
+### 21:56 KST — UPLOADED
+- Task: SSC-42-posts
+- Summary: Notion status update confirmed
+- Artifacts: https://app.notion.com/3e3ae940-8624-8174-890c-cb046791665b
+- Evidence: Synchronous response returned page ID 3e3ae940-8624-8174-890c-cb046791665b
+### 21:56 KST — UPLOAD_ATTEMPTED
+- Task: SSC-42-posts
+- Summary: Updating manuscript status page
+- Artifacts: https://app.notion.com/3e3ae940-8624-81e3-bf43-f88948773b76
+### 21:56 KST — MODIFIED
+- Task: SSC-42-posts
+- Summary: Updated manuscript status
+- Artifacts: https://app.notion.com/3e3ae940-8624-81e3-bf43-f88948773b76
+### 21:56 KST — UPLOADED
+- Task: SSC-42-posts
+- Summary: Notion status update confirmed
+- Artifacts: https://app.notion.com/3e3ae940-8624-81e3-bf43-f88948773b76
+- Evidence: Synchronous response returned page ID 3e3ae940-8624-81e3-bf43-f88948773b76
+### 21:56 KST — UPLOAD_ATTEMPTED
+- Task: SSC-42-posts
+- Summary: Updating manuscript status page
+- Artifacts: https://app.notion.com/3e3ae940-8624-812e-b725-fe0fac538ef2
+### 21:56 KST — MODIFIED
+- Task: SSC-42-posts
+- Summary: Updated manuscript status
+- Artifacts: https://app.notion.com/3e3ae940-8624-812e-b725-fe0fac538ef2
+### 21:56 KST — UPLOADED
+- Task: SSC-42-posts
+- Summary: Notion status update confirmed
+- Artifacts: https://app.notion.com/3e3ae940-8624-812e-b725-fe0fac538ef2
+- Evidence: Synchronous response returned page ID 3e3ae940-8624-812e-b725-fe0fac538ef2
+### 21:56 KST — VERIFIED
+- Task: SSC-42-posts
+- Summary: Read back all Notion manuscripts and status structure
+- Artifacts: https://app.notion.com/p/3e3ae9408624815a9d16c5637d76f04d
+- Evidence: 42 of 42 original article pages contain manuscript headings, metadata, dates and Q&A; 14 pages remain under each of three weekly parents
+### 21:56 KST — VERIFY_FAILED
+- Task: SSC-42-posts
+- Summary: Repository verification blocked by existing Tk environment error
+- Artifacts: scripts/verify.ps1
+- Evidence: verify.ps1 exit 1; core 236 passed; studio 17 passed, 1 failed, 1 deselected; test_control_center_navigation_keeps_studio_editor: TclError missing usable init.tcl
+### 21:57 KST — UPLOAD_ATTEMPTED
+- Task: Jira game job cards
+- Summary: Attempted to add the 10 visible game job listings from the user-provided image to the requested application-list column.
+- Artifacts: https://raphaelahn777.atlassian.net/jira/software/projects/KAN/boards/1
+### 21:57 KST — UPLOADED
+- Task: Jira game job cards
+- Summary: Created KAN-23 through KAN-32 with screenshot-derived titles, companies, experience and deadlines. Marked conflicting experience and missing source URLs. Set two due dates.
+- Artifacts: https://raphaelahn777.atlassian.net/jira/software/projects/KAN/boards/1
+- Evidence: Browser confirmed all ten new cards, saved descriptions, due dates 2026-09-30 and 2026-11-30, and 25 total cards in the application-list column.
+### 22:13 KST — MODIFIED
+- Task: Notion W1 completed-writing display
+- Summary: Updated the W1 manuscript page heading and status text to identify linked manuscripts as writing-complete while retaining the distinction from Tistory publication.
+- Artifacts: https://app.notion.com/p/W1-Day1-7-14-3e1ae9408624814a9c14c0036d42f7d7
+- Evidence: Visible Notion page state confirmed the updated heading and status sentence.
+- Next action: Use a separate publication status only after confirming a Tistory URL.
+
+## 2026-09-23
+
+### 12:02 KST — UPLOAD_ATTEMPTED
+- Task: N2 Hack Apertus Jira 업무 등록
+- Summary: Notion A-3 업무를 N2 정본 기준으로 Jira KAN 프로젝트에 등록 시도
+- Artifacts: https://raphaelahn777.atlassian.net/browse/KAN-44
+### 12:03 KST — UPLOADED
+- Task: N2 Hack Apertus Jira 업무 등록
+- Summary: 작업 KAN-44 생성 및 제목, 설명, 기한 확인
+- Artifacts: https://raphaelahn777.atlassian.net/browse/KAN-44
+- Evidence: Jira 업무 화면에서 KAN-44, 설명, 기한 2026-09-30 확인
+### 12:03 KST — VERIFIED
+- Task: N2 Hack Apertus Jira 업무 등록
+- Summary: Harness 정책 및 필수 산출물 검사 통과
+- Evidence: scripts/harness_check.ps1: Harness check passed: 10 required artifacts and policy links verified.
+### 12:05 KST — VERIFY_FAILED
+- Task: N2 Hack Apertus Jira 업무 등록
+- Summary: 저장소 전체 검증 중 Studio GUI 테스트 1건 실패
+- Evidence: scripts/verify.ps1: 236 passed, 이후 phi-worker/test_studio.py 1 failed, 17 passed; _tkinter.TclError: init.tcl 없음
+- Next action: Tcl/Tk 런타임 경로 확인 후 검증 재실행
+### 12:07 KST — VERIFIED
+- Task: N2 Hack Apertus Jira 업무 등록
+- Summary: 저장소 전체 검증 재실행 통과
+- Evidence: scripts/verify.ps1 (샌드박스 밖): 236 passed; Studio 18 passed, 1 deselected; isolated Studio 1 passed; exit 0
+### 12:14 KST — MODIFIED
+- Task: N2 Apertus 사전 검토
+- Summary: 모델 호출 토큰 권한과 가격 안내를 현재 공식 문서에 맞게 정정
+- Artifacts: scripts/apertus_smoke_test.py
+### 12:14 KST — MODIFIED
+- Task: N2 Apertus 사전 검토
+- Summary: 모델 경로의 과금 가능성과 토큰 권한을 결정 기록에 반영
+- Artifacts: competitions/hack-apertus-2026/DECISION_RECORD.md
+### 12:14 KST — MODIFIED
+- Task: N2 Apertus 사전 검토
+- Summary: 합성 CSV 프로필, 개인정보 필드 제외 원칙, 미실행 상태를 실험 준비 기록에 저장
+- Artifacts: competitions/hack-apertus-2026/EXPERIMENT_01.md
+### 12:14 KST — UPLOAD_ATTEMPTED
+- Task: N2 Apertus 사전 검토
+- Summary: KAN-44 설명의 Read 토큰 및 무료 경로 단정 수정 시도
+- Artifacts: https://raphaelahn777.atlassian.net/browse/KAN-44
+### 12:14 KST — UPLOADED
+- Task: N2 Apertus 사전 검토
+- Summary: KAN-44 설명에 정확한 토큰 권한, 비용 확인, 비식별 실험 범위 반영
+- Artifacts: https://raphaelahn777.atlassian.net/browse/KAN-44
+- Evidence: Jira KAN-44 화면에 수정된 설명과 미실행 상태 표시
+### 12:15 KST — MODIFIED
+- Task: N2 Apertus 사전 검토
+- Summary: 세 사례의 로컬 사전 검사 결과를 실험 기록에 추가
+- Artifacts: competitions/hack-apertus-2026/EXPERIMENT_01.md
+### 12:15 KST — VERIFIED
+- Task: N2 Apertus 사전 검토
+- Summary: 합성 CSV의 행·열·결측·중복·연락처 형태를 로컬에서 집계
+- Evidence: 33 rows, 10 columns; 1 duplicate row; 29 example.com emails; 33 phone-formatted values; 3 negative Completed quantities
+### 12:15 KST — VERIFY_FAILED
+- Task: N2 Apertus 사전 검토
+- Summary: 첫 로컬 사례 검사는 명령문 인용 오류로 실행되지 않음
+- Evidence: python -c 사전 검사 SyntaxError (PowerShell 문자열 인용)
+### 12:15 KST — VERIFIED
+- Task: N2 Apertus 사전 검토
+- Summary: PowerShell Import-Csv로 세 익명 사례를 각각 정확히 한 행씩 확인
+- Evidence: Quantity=-2 Status=Completed; Quantity=-1 Status=Returned; Quantity=2 Status=Completed
+### 12:15 KST — VERIFIED
+- Task: N2 Apertus 사전 검토
+- Summary: 스모크 테스트 스크립트 구문 검사 통과
+- Evidence: ast.parse scripts/apertus_smoke_test.py: syntax OK
+### 12:15 KST — VERIFIED
+- Task: N2 Apertus 사전 검토
+- Summary: Harness 정책 검사 통과
+- Evidence: scripts/harness_check.ps1: 10 required artifacts and policy links verified
+### 12:17 KST — VERIFIED
+- Task: N2 Apertus 사전 검토
+- Summary: 전체 저장소 검증 통과
+- Evidence: scripts/verify.ps1: product gate passed; 236 passed; Studio 18 passed + isolated 1 passed; exit 0
+### 12:18 KST — UPLOAD_ATTEMPTED
+- Task: N2 Apertus 사전 검토
+- Summary: N2 Notion 정본 2곳의 토큰 권한·비용·비식별 입력 안내 정정 시도
+- Artifacts: https://app.notion.com/p/3dfae9408624814dbb5bf044d748420a; https://app.notion.com/p/3ddae94086248155af24e35103c1e0be
+### 12:18 KST — UPLOADED
+- Task: N2 Apertus 사전 검토
+- Summary: N2 Notion 정본 2곳의 안내를 현재 공식 정보와 실험 상태에 맞게 정정
+- Artifacts: https://app.notion.com/p/3dfae9408624814dbb5bf044d748420a; https://app.notion.com/p/3ddae94086248155af24e35103c1e0be
+- Evidence: Notion fetch에서 두 페이지의 사용량 기반 가격 안내와 2026-09-23 수정 시각 확인
+### 12:20 KST — MODIFIED
+- Task: N2 Apertus 사전 검토
+- Summary: 스모크 테스트 미설정 오류의 토큰 권한 안내를 정정
+- Artifacts: scripts/apertus_smoke_test.py
+### 12:20 KST — MODIFIED
+- Task: N2 Apertus 사전 검토
+- Summary: 무료 한도 표현을 현재 크레딧·가격 상태로 정정
+- Artifacts: competitions/hack-apertus-2026/DECISION_RECORD.md
+### 12:20 KST — MODIFIED
+- Task: N2 Apertus 사전 검토
+- Summary: 실제 Python 패키지 설치 환경을 실험 준비 기록에 추가
+- Artifacts: competitions/hack-apertus-2026/EXPERIMENT_01.md
+### 12:20 KST — VERIFIED
+- Task: N2 Apertus 사전 검토
+- Summary: 설치된 Python 환경의 huggingface_hub 존재 여부 확인
+- Evidence: Python 3.14: huggingface_hub 1.32.0; Python 3.12 and phi-worker venv: not installed
+### 12:20 KST — VERIFIED
+- Task: N2 Apertus 사전 검토
+- Summary: 최종 Harness 정책 검사 통과
+- Evidence: scripts/harness_check.ps1: 10 required artifacts and policy links verified
+### 12:22 KST — VERIFIED
+- Task: N2 Apertus 사전 검토
+- Summary: 최종 전체 검증 통과
+- Evidence: scripts/verify.ps1: product gate passed; 236 passed; Studio 18 passed plus isolated 1 passed; exit 0
+### 12:27 KST ??UPLOAD_ATTEMPTED
+- Task: AleFrontier structure guide
+- Summary: Notion page update attempted
+- Artifacts: https://app.notion.com/p/3e4ae94086248018924bf7c3d94b6bd8
+### 12:27 KST ??UPLOADED
+- Task: AleFrontier structure guide
+- Summary: Notion structure guide saved and fetched
+- Artifacts: https://app.notion.com/p/3e4ae94086248018924bf7c3d94b6bd8
+- Evidence: Notion fetch confirmed title, opening section, closing section, and no malformed file links
+### 12:27 KST ??VERIFIED
+- Task: AleFrontier structure guide
+- Summary: Harness contract check passed
+- Evidence: scripts/harness_check.ps1: exit 0, 10 required artifacts and policy links verified
+### 12:29 KST ??VERIFY_FAILED
+- Task: AleFrontier structure guide
+- Summary: Full verification failed in studio GUI test
+- Evidence: scripts/verify.ps1: 236 passed; studio group 1 failed, 17 passed, 1 deselected; tkinter TclError init.tcl missing at Python 3.12 path
+### 12:31 KST ??VERIFIED
+- Task: AleFrontier structure guide
+- Summary: Full repository verification passed on Windows host
+- Evidence: scripts/verify.ps1: exit 0; product gate passed; 236 passed, Studio 18 passed plus 1 isolated passed
+### 12:31 KST ??MODIFIED
+- Task: AleFrontier structure guide
+- Summary: Notion page completed with folder map, main file roles, workflows, examples, and status cautions
+- Artifacts: https://app.notion.com/p/3e4ae94086248018924bf7c3d94b6bd8
+### 12:37 KST ??MODIFIED
+- Task: AleFrontier visual structure guide
+- Summary: Reworked Notion overview with diagrams and added code guide subpage
+- Artifacts: https://app.notion.com/p/3e4ae94086248018924bf7c3d94b6bd8
+### 12:37 KST ??UPLOAD_ATTEMPTED
+- Task: AleFrontier visual structure guide
+- Summary: Notion visual overview and code guide publication attempted
+- Artifacts: https://app.notion.com/p/3e4ae94086248018924bf7c3d94b6bd8
+### 12:37 KST — VERIFIED
+- Task: 해커톤 대회별 노션 문서화
+- Summary: harness_check.ps1 통과
+- Evidence: Harness check passed: 10 required artifacts and policy links verified.
+### 12:37 KST ??UPLOADED
+- Task: AleFrontier visual structure guide
+- Summary: Notion visual overview and code guide fetched successfully
+- Artifacts: https://app.notion.com/p/3e4ae94086248018924bf7c3d94b6bd8
+- Evidence: Notion fetch confirmed four Mermaid blocks, code guide child page, and no malformed LISTING link
+### 12:37 KST ??VERIFIED
+- Task: AleFrontier visual structure guide
+- Summary: Harness check passed
+- Evidence: scripts/harness_check.ps1: exit 0, 10 required artifacts and policy links verified
+### 12:38 KST — VERIFY_FAILED
+- Task: 해커톤 대회별 노션 문서화
+- Summary: verify.ps1 실행 중 Studio GUI 테스트 실패
+- Evidence: 236 passed; phi-worker/test_studio.py::test_control_center_navigation_keeps_studio_editor failed because Tk init.tcl was not found; verify.ps1 exit 1.
+### 12:41 KST ??VERIFIED
+- Task: AleFrontier visual structure guide
+- Summary: Full repository verification passed
+- Evidence: scripts/verify.ps1: exit 0; product gate passed; 236 passed, Studio 18 passed plus 1 isolated passed
+### 12:41 KST — VERIFIED
+- Task: 해커톤 대회별 노션 문서화
+- Summary: verify.ps1 제한 없는 환경에서 통과
+- Evidence: 236 passed; Studio 18 passed plus isolated GUI test 1 passed; AleFrontier verification passed.
+### 13:08 KST ??VERIFIED
+- Task: AleFrontier full code review
+- Summary: Harness contract passed
+- Evidence: scripts/harness_check.ps1: exit 0, 10 required artifacts and policy links verified
+### 13:10 KST ??VERIFIED
+- Task: AleFrontier full code review
+- Summary: Full repository verification passed
+- Evidence: scripts/verify.ps1: exit 0; product gate passed; 236 passed plus Studio 18 and isolated 1 passed
+### 13:12 KST ??MODIFIED
+- Task: AleFrontier full code review
+- Summary: Saved Notion code review with eight evidence-backed findings and test matrix
+- Artifacts: https://app.notion.com/p/3e4ae940862480628c4cfcfd572e0bf0
+### 13:12 KST ??UPLOAD_ATTEMPTED
+- Task: AleFrontier full code review
+- Summary: Notion review update attempted
+- Artifacts: https://app.notion.com/p/3e4ae940862480628c4cfcfd572e0bf0
+### 13:12 KST ??UPLOADED
+- Task: AleFrontier full code review
+- Summary: Notion code review saved and fetched
+- Artifacts: https://app.notion.com/p/3e4ae940862480628c4cfcfd572e0bf0
+- Evidence: Notion fetch confirmed diagram, F1-F8 findings, test matrix and final section
+### 13:13 KST ??VERIFIED
+- Task: AleFrontier full code review
+- Summary: Supplemental JavaScript and product checks passed
+- Evidence: SchemaLens API assertions passed; browser tests 10 passed; product 02 workbook PASS and Apps Script 9 passed; product 03 verifier PASS
+### 13:13 KST ??VERIFY_FAILED
+- Task: AleFrontier full code review
+- Summary: Initial product 03 pattern test could not launch default Python
+- Evidence: node qa/test_public_patterns.mjs: spawnSync python UNKNOWN; rerun with ALE_QA_PYTHON later passed
+### 13:13 KST ??VERIFY_FAILED
+- Task: AleFrontier full code review
+- Summary: Portfolio test collection lacked pandas
+- Evidence: portfolio/line-fintech-risk-prototype/tests/test_run_analysis.py: ModuleNotFoundError pandas; no portfolio result claimed
+### 13:13 KST ??VERIFIED
+- Task: AleFrontier full code review
+- Summary: Supplemental product 03 and learning tests passed
+- Evidence: Product 03 public pattern tests 16 passed with ALE_QA_PYTHON; learning CSV tests 13 passed
+### 13:13 KST ??VERIFIED
+- Task: AleFrontier full code review
+- Summary: Read-only source syntax scan passed
+- Evidence: Python ast.parse 153 files errors 0; node --check 26 JavaScript files errors 0
+### 13:21 KST ??MODIFIED
+- Task: N2 Apertus cost guard
+- Summary: Limited smoke test response to 128 tokens; live inference remains unrun
+- Artifacts: scripts/apertus_smoke_test.py
+### 13:22 KST ??VERIFIED
+- Task: N2 Apertus cost guard
+- Summary: Harness check passed
+- Evidence: scripts/harness_check.ps1: 10 required artifacts and policy links verified
+### 13:23 KST ??VERIFY_FAILED
+- Task: N2 Apertus cost guard
+- Summary: Sandboxed full verify failed in Tk GUI initialization after 236 tests passed
+- Evidence: scripts/verify.ps1: 236 passed; Studio 17 passed, 1 failed because init.tcl unavailable in sandbox
+### 13:25 KST ??VERIFIED
+- Task: N2 Apertus cost guard
+- Summary: Full verification passed outside sandbox; no external inference call
+- Evidence: scripts/verify.ps1: product gate passed; 236 passed; Studio 18 passed plus isolated GUI 1 passed
+### 13:26 KST ??UPLOAD_ATTEMPTED
+- Task: N2 Apertus cost guard
+- Summary: Submitted progress and cost status to canonical Notion task
+- Artifacts: https://app.notion.com/p/3dfae9408624814dbb5bf044d748420a
+### 13:26 KST ??UPLOADED
+- Task: N2 Apertus cost guard
+- Summary: Canonical Notion task updated with account status, cost evidence, token cap, and verification
+- Artifacts: https://app.notion.com/p/3dfae9408624814dbb5bf044d748420a
+- Evidence: Notion update_page success: page_id 3dfae940-8624-814d-bb5b-f044d748420a
+### 13:26 KST ??VERIFY_FAILED
+- Task: N2 Apertus cost guard
+- Summary: Optional SDK signature check could not start WindowsApps Python launcher in sandbox
+- Evidence: py -3.14: WindowsApps py.exe ResourceUnavailable; no model call attempted
+### 13:27 KST ??VERIFIED
+- Task: N2 Apertus cost guard
+- Summary: Python syntax and installed SDK max_tokens parameter confirmed locally
+- Evidence: Python 3.14 ast.parse OK; huggingface_hub InferenceClient.chat.completions.create supports max_tokens; no network/model call
+### 13:30 KST ??UPLOAD_ATTEMPTED
+- Task: N2 Jira progress audit
+- Summary: Submitted updated KAN-44 description and completion comparison comment
+- Artifacts: https://raphaelahn777.atlassian.net/browse/KAN-44
+### 13:30 KST ??UPLOADED
+- Task: N2 Jira progress audit
+- Summary: KAN-44 description and comment show completed preparation and outstanding experiment; status remains To Do
+- Artifacts: https://raphaelahn777.atlassian.net/browse/KAN-44
+- Evidence: Jira KAN-44 page displayed corrected HF_TOKEN text and saved 2026-09-23 progress comment
+### 13:33 KST ??UPLOAD_ATTEMPTED
+- Task: N2 Jira partial completion
+- Summary: Submitted Jira progress comment and transition to Incomplete
+- Artifacts: https://raphaelahn777.atlassian.net/browse/KAN-44
+### 13:33 KST ??UPLOADED
+- Task: N2 Jira partial completion
+- Summary: KAN-44 progress comment saved and status changed from To Do to Incomplete
+- Artifacts: https://raphaelahn777.atlassian.net/browse/KAN-44
+- Evidence: Jira issue page shows saved state-change comment and status 미완료
+### 13:40 KST ??UPLOAD_ATTEMPTED
+- Task: Toolkit preview Jira task analysis
+- Summary: Submitted analyzed preview-image task to Jira KAN project
+- Artifacts: https://raphaelahn777.atlassian.net/browse/KAN-45
+### 13:40 KST ??UPLOADED
+- Task: Toolkit preview Jira task analysis
+- Summary: Jira task created with scope, existing assets, acceptance criteria and hold condition
+- Artifacts: https://raphaelahn777.atlassian.net/browse/KAN-45
+- Evidence: Jira KAN-45 page displayed saved description and status 할 일
+### 13:40 KST ??VERIFIED
+- Task: Toolkit preview Jira task analysis
+- Summary: Harness contract check passed
+- Evidence: scripts/harness_check.ps1: exit 0, 10 required artifacts and policy links verified
+### 13:42 KST ??VERIFIED
+- Task: B-2 Jira work item preparation
+- Summary: Harness contract check passed after Jira KAN-46 creation
+- Evidence: scripts/harness_check.ps1: exit 0; 10 required artifacts and policy links verified
+### 13:42 KST ??VERIFY_FAILED
+- Task: Toolkit preview Jira task analysis
+- Summary: Full repository verification stopped in Studio GUI test
+- Evidence: scripts/verify.ps1: exit 1; product gate passed, 236 core tests passed, Studio 17 passed/1 failed because _tkinter could not find init.tcl
+### 13:43 KST ??MODIFIED
+- Task: Notion 티스토리 초안 Jira 카드
+- Summary: Notion 일정 분석을 바탕으로 Jira KAN-47 생성 및 저장 확인
+- Artifacts: https://raphaelahn777.atlassian.net/browse/KAN-47
+- Evidence: Jira 이슈 화면에서 제목, 설명, 할 일 상태 확인
+- Next action: 기존 글 중복 대조 후 노션 또는 피그마 주제 1개 선택
+### 13:43 KST ??VERIFIED
+- Task: Notion 티스토리 초안 Jira 카드
+- Summary: Harness check 통과
+- Evidence: scripts/harness_check.ps1: exit 0; 10 required artifacts and policy links verified
+### 13:44 KST ??VERIFY_FAILED
+- Task: B-2 Jira work item preparation
+- Summary: Repository verify failed in unrelated Studio Tk navigation test; B-2 product gate and core tests passed
+- Evidence: scripts/verify.ps1: exit 1; product gate passed, core 236 passed; phi-worker/test_studio.py test_control_center_navigation_keeps_studio_editor failed because init.tcl was unavailable
+### 13:44 KST — UPLOAD_ATTEMPTED
+- Task: Wanted A-2 Jira follow-up
+- Summary: Submitted analyzed evidence follow-up to Jira KAN project
+- Artifacts: https://raphaelahn777.atlassian.net/browse/KAN-48
+### 13:44 KST — UPLOADED
+- Task: Wanted A-2 Jira follow-up
+- Summary: Jira KAN-48 created with submission evidence scope and acceptance criteria
+- Artifacts: https://raphaelahn777.atlassian.net/browse/KAN-48
+- Evidence: Jira issue page displayed saved description and status 할 일
+### 13:44 KST ??MODIFIED
+- Task: B-2 Jira work item preparation
+- Summary: Created Jira KAN-46 with Notion source, hold decision, remaining checks, and completion criteria
+- Artifacts: https://raphaelahn777.atlassian.net/browse/KAN-46
+### 13:44 KST ??VERIFIED
+- Task: Tistory Jira task analysis
+- Summary: Harness contract check passed
+- Evidence: scripts/harness_check.ps1: 10 required artifacts and policy links verified
+### 13:44 KST — VERIFIED
+- Task: Wanted A-2 Jira follow-up
+- Summary: Harness contract check passed after Jira KAN-48 creation
+- Evidence: scripts/harness_check.ps1: exit 0; 10 required artifacts and policy links verified
+### 13:45 KST ??MODIFIED
+- Task: D-2 Jira task analysis
+- Summary: Created Jira task KAN-50 with analysis, existing evidence, acceptance criteria and publication gate
+- Artifacts: https://raphaelahn777.atlassian.net/browse/KAN-50
+- Evidence: Jira issue page displayed saved description and status 할 일
+- Next action: Revalidate workbook evidence and decide whether B-2 pre-sale value validation principle applies to D-2
+### 13:45 KST ??VERIFIED
+- Task: Toolkit preview Jira task analysis
+- Summary: Full repository verification passed on rerun with Tk access
+- Evidence: scripts/verify.ps1: exit 0; Toolkit 32 script tests, product artifact and 132 formula parity cases passed; core 236, Studio 18 plus isolated 1 passed
+### 13:45 KST ??VERIFIED
+- Task: D-2 Jira task analysis
+- Summary: Harness contract check passed after Jira KAN-50 creation
+- Artifacts: https://raphaelahn777.atlassian.net/browse/KAN-50
+- Evidence: scripts/harness_check.ps1: passed; 10 required artifacts and policy links verified
+- Next action: Run scripts/verify.ps1
+### 13:47 KST — VERIFY_FAILED
+- Task: Wanted A-2 Jira follow-up
+- Summary: Repository verification failed in Studio GUI test after 236 core tests passed
+- Evidence: scripts/verify.ps1: exit 1; phi-worker/test_studio.py::test_control_center_navigation_keeps_studio_editor failed because Tk init.tcl was missing from Python installation
+### 13:47 KST ??VERIFY_FAILED
+- Task: Notion 티스토리 초안 Jira 카드
+- Summary: 전체 검증 중 Studio GUI 테스트 1건 실패
+- Evidence: scripts/verify.ps1: product gate passed; main tests 236 passed; Studio 17 passed, 1 failed because tkinter could not find init.tcl (exit 1)
+- Next action: Tk/Tcl 설치 경로 복구 후 verify.ps1 재실행
+### 13:47 KST ??MODIFIED
+- Task: Tistory Jira task analysis
+- Summary: Created Jira task KAN-49 with analysis and acceptance criteria
+- Artifacts: https://raphaelahn777.atlassian.net/browse/KAN-49
+### 13:47 KST ??VERIFY_FAILED
+- Task: Tistory Jira task analysis
+- Summary: Full verification failed in Studio GUI test because Tcl init.tcl is unavailable
+- Evidence: scripts/verify.ps1: 236 passed in main suite; Studio 17 passed, 1 failed, 1 deselected; TclError init.tcl unavailable
+### 13:47 KST ??VERIFY_FAILED
+- Task: D-2 Jira task analysis
+- Summary: Repository verification did not complete
+- Artifacts: https://raphaelahn777.atlassian.net/browse/KAN-50
+- Evidence: scripts/verify.ps1: 236 passed in main suite; Studio suite 17 passed, 1 failed, 1 deselected. phi-worker/test_studio.py::test_control_center_navigation_keeps_studio_editor failed because tkinter could not find init.tcl.
+- Next action: Check local Tcl installation or interpreter configuration; rerun full verification after environment repair
+### 13:48 KST — VERIFY_FAILED
+- Task: Wanted A-2 Jira follow-up
+- Summary: Focused Studio GUI test failed after Tcl/Tk environment override
+- Evidence: phi-worker/.venv/Scripts/python.exe -m pytest phi-worker/test_studio.py::test_control_center_navigation_keeps_studio_editor: exit 1; TclError could not initialize Tcl despite init.tcl existing
+### 13:50 KST ??VERIFIED
+- Task: D-2 Jira task analysis
+- Summary: Full repository verification passed on retry outside sandbox after initial Tcl GUI environment failure
+- Artifacts: https://raphaelahn777.atlassian.net/browse/KAN-50
+- Evidence: scripts/verify.ps1: Data Cleaning Toolkit gate passed; AleFrontier 236 passed; Studio 18 passed, 1 deselected then isolated test 1 passed; exit code 0
+- Next action: Execute D-2 portfolio evidence work after resolving product validation priority decision
+### 13:52 KST ??MODIFIED
+- Task: Tistory Jira task analysis
+- Summary: KAN-49 moved to Done due to user change of Tistory content plan; comment clarifies no publication occurred
+- Artifacts: https://raphaelahn777.atlassian.net/browse/KAN-49
+### 13:53 KST ??MODIFIED
+- Task: KAN-47 콘텐츠 방향 변경 종료
+- Summary: 사용자 결정에 따라 티스토리 노션/피그마 초안 작업을 종료하고 Jira 상태를 완료로 변경
+- Artifacts: https://raphaelahn777.atlassian.net/browse/KAN-47
+- Evidence: Jira 화면에서 종료 사유 댓글과 완료 상태 확인
+### 13:53 KST — UPLOAD_ATTEMPTED
+- Task: Wanted A-2 Jira completion
+- Summary: Updated KAN-48 title, completion note and status
+- Artifacts: https://raphaelahn777.atlassian.net/browse/KAN-48
+### 13:53 KST — UPLOADED
+- Task: Wanted A-2 Jira completion
+- Summary: KAN-48 moved to 완료 after user confirmed Wanted submission
+- Artifacts: https://raphaelahn777.atlassian.net/browse/KAN-48
+- Evidence: Jira issue displayed 완료 and 해결됨; completion comment saved; evidence attachment still noted as missing
+### 13:53 KST — VERIFIED
+- Task: Wanted A-2 Jira completion
+- Summary: Harness contract check passed after KAN-48 completion
+- Evidence: scripts/harness_check.ps1: exit 0; 10 required artifacts and policy links verified
+### 13:55 KST ??UPLOAD_ATTEMPTED
+- Task: KAN-45 hold scope correction
+- Summary: Submitted corrected Jira description distinguishing internal preview production from deferred sales actions
+- Artifacts: https://raphaelahn777.atlassian.net/browse/KAN-45
+### 13:55 KST ??UPLOADED
+- Task: KAN-45 hold scope correction
+- Summary: Corrected Jira description and immediate internal preview work
+- Artifacts: https://raphaelahn777.atlassian.net/browse/KAN-45
+- Evidence: KAN-45 reloaded page shows 지금 제작 가능하다 and no prior blanket sales-asset hold wording
+### 13:55 KST — VERIFY_FAILED
+- Task: Wanted A-2 Jira completion
+- Summary: Repository verification failed in Studio GUI test after KAN-48 status update
+- Evidence: scripts/verify.ps1: exit 1; 236 non-Studio tests passed; 17 Studio tests passed; test_control_center_navigation_keeps_studio_editor failed on local Tcl init.tcl initialization
+### 13:55 KST ??VERIFIED
+- Task: KAN-45 hold scope correction
+- Summary: Harness check passed
+- Evidence: scripts/harness_check.ps1 exit 0: 10 required artifacts and policy links verified
+### 13:56 KST ??MODIFIED
+- Task: B-2 Jira responsibility split
+- Summary: Created three role-specific Jira subtasks and recorded responsibilities on parent issue
+- Artifacts: https://raphaelahn777.atlassian.net/browse/KAN-46
+### 13:56 KST ??VERIFIED
+- Task: B-2 Jira responsibility split
+- Summary: Harness contract check passed
+- Evidence: scripts/harness_check.ps1: exit 0; 10 required artifacts and policy links verified
+### 13:58 KST ??VERIFY_FAILED
+- Task: B-2 Jira responsibility split
+- Summary: Product gate and core tests passed; repository verify failed in Studio Tk navigation test
+- Evidence: scripts/verify.ps1: exit 1; Apps Script 32 passed, formula parity 132 passed, core 236 passed; phi-worker/test_studio.py failed because init.tcl was unavailable
+### 13:59 KST ??MODIFIED
+- Task: Tistory Notion task closure
+- Summary: Notion schedule checklist and completion property updated; plan-change reason linked to KAN-49 and fetch verified
+- Artifacts: https://app.notion.com/p/3caae94086248196bea1e3a9b33be894
+### 13:59 KST ??MODIFIED
+- Task: Notion 티스토리 일정 종료
+- Summary: Notion 완료 속성과 체크리스트를 체크하고 콘텐츠 방향 변경 사유 및 Jira KAN-47 링크 기록
+- Artifacts: https://app.notion.com/p/3caae940862481868a8ed7c3b3ed6cd9
+- Evidence: Notion 재조회에서 완료 __YES__, 체크리스트 [x], 처리 기록 확인
+### 13:59 KST — UPLOAD_ATTEMPTED
+- Task: Wanted A-2 Notion completion
+- Summary: Updated Notion A-2 completion property and checklist
+- Artifacts: https://app.notion.com/p/3caae940862481c3b930ccccc7f8103b
+### 13:59 KST — UPLOADED
+- Task: Wanted A-2 Notion completion
+- Summary: Notion A-2 completion property and checklist saved
+- Artifacts: https://app.notion.com/p/3caae940862481c3b930ccccc7f8103b
+- Evidence: Fetched page shows 완료=__YES__ and - [x] 일정 완료; submission and evidence caveat retained
+### 13:59 KST ??VERIFIED
+- Task: KAN-45 hold scope correction
+- Summary: Full repository verification passed
+- Evidence: scripts/verify.ps1 exit 0: Toolkit 32 script tests, product artifact, 132 parity cases; 236 core tests, 18 Studio tests plus isolated 1 test passed
+### 14:00 KST — VERIFIED
+- Task: Wanted A-2 Notion completion
+- Summary: Harness contract check passed
+- Evidence: scripts/harness_check.ps1: exit 0; 10 required artifacts and policy links verified
+### 14:01 KST ??MODIFIED
+- Task: D-2 portfolio evidence
+- Summary: Recorded user decision to apply B-2 pre-sale value validation priority to D-2
+- Artifacts: PROJECT_STATUS.md
+- Evidence: User selected same principle on 2026-09-23
+- Next action: Recalculate workbook and build portfolio evidence
+### 14:01 KST ??MODIFIED
+- Task: D-2 portfolio evidence
+- Summary: Updated Notion D-2 page with user decision and Jira link without marking schedule complete
+- Artifacts: https://app.notion.com/p/3caae940862481a592f9d7eac4ec4fa7
+- Evidence: Notion update_page returned page_id 3caae940-8624-81a5-92f9-d7eac4ec4fa7
+- Next action: Build and verify portfolio evidence
+### 14:01 KST — VERIFY_FAILED
+- Task: Wanted A-2 Notion completion
+- Summary: Repository verification failed in Studio GUI test after Notion update
+- Evidence: scripts/verify.ps1: exit 1; 236 non-Studio tests passed; 17 Studio tests passed; test_control_center_navigation_keeps_studio_editor failed on local Tcl init.tcl initialization
+### 14:02 KST ??MODIFIED
+- Task: B-2 Jira status update
+- Summary: Moved KAN-46 from To Do to Incomplete; product work remains on hold until after 2026-10-15
+- Artifacts: https://raphaelahn777.atlassian.net/browse/KAN-46
+### 14:02 KST ??VERIFIED
+- Task: B-2 Jira status update
+- Summary: Harness contract check passed
+- Evidence: scripts/harness_check.ps1: exit 0; 10 required artifacts and policy links verified
+### 14:03 KST ??MODIFIED
+- Task: D-2 portfolio evidence
+- Summary: Added limited synthetic August transaction and category examples with standard-library recalculation command
+- Artifacts: 'portfolio/budget-expense-evidence/examples/august_2026_transactions.csv','portfolio/budget-expense-evidence/examples/categories.csv','portfolio/budget-expense-evidence/verify/recalculate.py'
+- Evidence: August source rows and category budgets transcribed from workbook review
+- Next action: Verify source parity, boundary behavior, and public example outputs
+### 14:03 KST ??MODIFIED
+- Task: D-2 portfolio evidence
+- Summary: Added repeatable source parity check for workbook and limited public example
+- Artifacts: products/02-budget-tracker/verify_portfolio_source.py
+- Next action: Run source parity verification
+### 14:04 KST ??VERIFIED
+- Task: D-2 portfolio evidence
+- Summary: Independent CSV recalculation and saved-workbook source parity passed
+- Artifacts: 'portfolio/budget-expense-evidence/verify/recalculate.py','products/02-budget-tracker/verify_portfolio_source.py'
+- Evidence: recalculate.py --check: 13 rows, income 5475, expenses 3223, net 2252, budget 4345, variance 1122; verify_portfolio_source.py: workbook 99 synthetic rows, source parity, cached values and formula scan passed
+- Next action: Document definitions and package private portfolio candidate
+### 14:04 KST ??VERIFY_FAILED
+- Task: B-2 Jira status update
+- Summary: Product gate and core tests passed; repository verify failed again in Studio Tk navigation test
+- Evidence: scripts/verify.ps1: exit 1; Apps Script 32 passed, formula parity 132 passed, core 236 passed; phi-worker/test_studio.py failed because init.tcl was unavailable
+### 14:04 KST ??VERIFY_FAILED
+- Task: D-2 portfolio evidence
+- Summary: Bundled artifact-tool workbook renderer printed PASS but Node process exited abnormally; result was not accepted as verification
+- Artifacts: .test-tmp/d2-20260923/verify_workbook.mjs
+- Evidence: verify_workbook.mjs output reported 99 rows and expected KPI values, but NODE_EXIT=-1073740791
+- Next action: Use independent openpyxl source parity and standard-library recalculation as accepted evidence; investigate renderer crash separately if rendering again is required
+### 14:04 KST ??MODIFIED
+- Task: D-2 portfolio evidence
+- Summary: Copied synthetic-only dashboard screenshot to limited portfolio example
+- Artifacts: portfolio/budget-expense-evidence/screenshots/dashboard.png
+- Evidence: SHA256 C86D615E3C597ECAE4625EC15EB7AE3139EBE3BA0FC3295BFD55361EB3D15938
+- Next action: Document calculations and verification instructions
+### 14:05 KST ??MODIFIED
+- Task: D-2 portfolio evidence
+- Summary: Documented synthetic portfolio result, reproducible command, calculation mapping and savings-rate limitation
+- Artifacts: 'portfolio/budget-expense-evidence/README.md','portfolio/budget-expense-evidence/docs/calculation-definitions.md'
+- Next action: Verify input changes, copied links and clean environment execution
+### 14:06 KST ??VERIFIED
+- Task: D-2 portfolio evidence
+- Summary: Clean-copy recalculation, input-change detection and local link check passed
+- Artifacts: portfolio/budget-expense-evidence/README.md
+- Evidence: Clean copy recalculate.py --check exit 0; +1 salary input changed income 5475 to 5476 and net 2252 to 2253; --check then failed as designed; 5 local Markdown links resolved
+- Next action: Review public-only contents and record completion evidence
+### 14:06 KST ??VERIFY_FAILED
+- Task: D-2 portfolio evidence
+- Summary: Public-content scan command did not run because the regex was malformed
+- Artifacts: portfolio/budget-expense-evidence/
+- Evidence: rg regex parse error: unclosed group; no scan result produced
+- Next action: Rerun with literal fixed-string patterns
+### 14:06 KST ??VERIFIED
+- Task: D-2 portfolio evidence
+- Summary: Public candidate contains only limited CSV, docs, recalculator and synthetic screenshot
+- Artifacts: portfolio/budget-expense-evidence/
+- Evidence: rg fixed-string scan found no credential, internal-path, Jira, Notion or pricing patterns; six allowlisted files listed, no workbook or Apps Script
+- Next action: Complete task record and repository verification
+### 14:07 KST ??MODIFIED
+- Task: D-2 portfolio evidence
+- Summary: Created task completion record with source hashes, checks, renderer failure and publication boundary
+- Artifacts: specs/tasks/TASK-2026-PROJECT-D-2-PORTFOLIO.md
+- Next action: Run mandatory repository checks and finalize result
+### 14:07 KST ??VERIFIED
+- Task: D-2 portfolio evidence
+- Summary: Harness contract check passed
+- Artifacts: specs/tasks/TASK-2026-PROJECT-D-2-PORTFOLIO.md
+- Evidence: scripts/harness_check.ps1: passed; 10 required artifacts and policy links verified
+- Next action: Run scripts/verify.ps1
+### 14:09 KST ??VERIFIED
+- Task: D-2 portfolio evidence
+- Summary: Repository standard verification passed after portfolio changes
+- Artifacts: specs/tasks/TASK-2026-PROJECT-D-2-PORTFOLIO.md
+- Evidence: scripts/verify.ps1: toolkit gate passed; 236 non-Studio passed; Studio 18 passed plus isolated 1 passed; exit code 0
+- Next action: Finalize task record and synchronize Jira and Notion state
+### 14:09 KST ??MODIFIED
+- Task: D-2 portfolio evidence
+- Summary: Recorded final mandatory verification result in D-2 task record
+- Artifacts: specs/tasks/TASK-2026-PROJECT-D-2-PORTFOLIO.md
+- Evidence: harness_check.ps1 and verify.ps1 passed
+- Next action: Update current status and external task records
+### 14:10 KST ??MODIFIED
+- Task: D-2 portfolio evidence
+- Summary: Updated current status with local portfolio evidence result and unresolved savings-rate terminology
+- Artifacts: PROJECT_STATUS.md
+- Next action: Synchronize Jira and Notion records without publishing
+### 14:10 KST ??MODIFIED
+- Task: B-2 Notion task analysis
+- Summary: Linked the 2026-09-17 Notion B-2 schedule to existing Jira KAN-46 with scope, acceptance criteria, current gaps, and hold decision
+- Artifacts: https://raphaelahn777.atlassian.net/browse/KAN-46
+- Evidence: Jira page showed saved comment with exact Notion link and analysis
+### 14:10 KST ??VERIFIED
+- Task: B-2 Notion task analysis
+- Summary: Harness check passed after Jira analysis record
+- Evidence: scripts/harness_check.ps1 exit 0: 10 required artifacts and policy links verified
+### 14:11 KST ??MODIFIED
+- Task: D-2 portfolio evidence
+- Summary: Updated Jira KAN-50 with completed evidence, priority decision and quality limitation; moved to 완료
+- Artifacts: https://raphaelahn777.atlassian.net/browse/KAN-50
+- Evidence: Jira issue displayed saved description and 완료 status
+- Next action: Synchronize Notion D-2 and retain sales/publication gate
+### 14:11 KST ??MODIFIED
+- Task: D-2 portfolio evidence
+- Summary: Added verified D-2 local evidence result and publication caveat to Notion page
+- Artifacts: https://app.notion.com/p/3caae940862481a592f9d7eac4ec4fa7
+- Evidence: Notion update_page returned D-2 page id
+- Next action: Mark D-2 checklist and property complete for private evidence task
+### 14:12 KST ??MODIFIED
+- Task: D-2 portfolio evidence
+- Summary: Checked D-2 Notion schedule checklist after private evidence completion
+- Artifacts: https://app.notion.com/p/3caae940862481a592f9d7eac4ec4fa7
+- Evidence: Notion update_content returned D-2 page id
+- Next action: Set completion property consistently
+### 14:12 KST ??UPLOAD_ATTEMPTED
+- Task: Toolkit preview Jira reschedule
+- Summary: Submitted external schedule update
+- Artifacts: https://raphaelahn777.atlassian.net/browse/KAN-45
+### 14:12 KST ??UPLOADED
+- Task: Toolkit preview Jira reschedule
+- Summary: Set due date to 2026-10-31, recorded prioritization reason, and moved card to 미완료
+- Artifacts: https://raphaelahn777.atlassian.net/browse/KAN-45
+- Evidence: KAN-45 reloaded with 미완료, due 2026-10-31, and saved reschedule comment
+### 14:12 KST ??UPLOAD_ATTEMPTED
+- Task: Toolkit preview Notion reschedule
+- Summary: Submitted external schedule update
+- Artifacts: https://app.notion.com/p/3caae9408624815f8f3de1a87e031879
+### 14:12 KST ??UPLOADED
+- Task: Toolkit preview Notion reschedule
+- Summary: Moved Notion item date to 2026-10-31 and kept property and checklist incomplete
+- Artifacts: https://app.notion.com/p/3caae9408624815f8f3de1a87e031879
+- Evidence: Notion fetch shows date 2026-10-31, 완료 __NO__, and unchecked checklist with reason
+### 14:12 KST ??MODIFIED
+- Task: D-2 portfolio evidence
+- Summary: Set D-2 Notion 완료 property for private portfolio evidence task
+- Artifacts: https://app.notion.com/p/3caae940862481a592f9d7eac4ec4fa7
+- Evidence: Notion update_properties returned D-2 page id
+- Next action: Verify Notion state and final repository results
+### 14:12 KST ??UPLOAD_ATTEMPTED
+- Task: Toolkit preview Calendar reschedule
+- Summary: Submitted external schedule update
+- Artifacts: https://www.google.com/calendar/event?eid=X2M1bTZhcGppZHRuNzhxYjVlOG1tdXMzajVrb2plZzNjZHRobTJyMCBhc2VvbmdjaGFuMjNAbQ&ctz=Asia/Seoul
+### 14:12 KST ??UPLOADED
+- Task: Toolkit preview Calendar reschedule
+- Summary: Moved source Google Calendar all-day event from 2026-09-16 to 2026-10-31
+- Artifacts: https://www.google.com/calendar/event?eid=X2M1bTZhcGppZHRuNzhxYjVlOG1tdXMzajVrb2plZzNjZHRobTJyMCBhc2VvbmdjaGFuMjNAbQ&ctz=Asia/Seoul
+- Evidence: Event link reopens October 31 calendar dialog showing same event on Saturday 2026-10-31
+### 14:12 KST ??VERIFY_FAILED
+- Task: B-2 Notion task analysis
+- Summary: Full repository verification failed in Studio Tk GUI test after product and core checks passed
+- Evidence: scripts/verify.ps1 exit 1: product gate 32 Apps Script tests, workbook verifier and 132 parity cases passed; 236 core passed; Studio 17 passed, 1 failed: Tcl init.tcl unavailable
+### 14:12 KST ??VERIFIED
+- Task: Toolkit preview October reschedule
+- Summary: Harness contract check passed
+- Evidence: scripts/harness_check.ps1 exit 0: 10 required artifacts and policy links verified
+### 14:12 KST ??MODIFIED
+- Task: D-2 portfolio evidence
+- Summary: Clarified chronology of D-2 Notion priority decision and later verified completion
+- Artifacts: https://app.notion.com/p/3caae940862481a592f9d7eac4ec4fa7
+- Evidence: Notion update_content returned D-2 page id
+- Next action: Final status and repository consistency check
+### 14:12 KST ??MODIFIED
+- Task: B-2 Notion task analysis
+- Summary: Linked the 2026-09-18 Notion B-2 schedule to existing Jira KAN-46 with analysis, remaining checks, role split and hold decision
+- Artifacts: https://raphaelahn777.atlassian.net/browse/KAN-46
+- Evidence: Jira page displayed saved comment with exact 2026-09-18 Notion link
+### 14:12 KST ??MODIFIED
+- Task: D-2 portfolio evidence
+- Summary: Aligned current status text with completed private evidence and Jira KAN-50 status
+- Artifacts: PROJECT_STATUS.md
+- Next action: Rerun mandatory checks after final local edits
+### 14:12 KST ??VERIFIED
+- Task: B-2 Notion task analysis
+- Summary: Harness check passed after Jira analysis record
+- Evidence: scripts/harness_check.ps1: exit 0; 10 required artifacts and policy links verified
+### 14:13 KST ??VERIFIED
+- Task: D-2 portfolio evidence
+- Summary: Final diff whitespace check passed
+- Evidence: git diff --check exit 0; only existing LF to CRLF working-copy warnings
+- Next action: Run mandatory harness and full verification
+### 14:13 KST ??VERIFIED
+- Task: D-2 portfolio evidence
+- Summary: Final harness contract check passed after status synchronization
+- Evidence: scripts/harness_check.ps1: passed; 10 required artifacts and policy links verified
+- Next action: Run final scripts/verify.ps1
+### 14:14 KST ??VERIFIED
+- Task: Toolkit preview October reschedule
+- Summary: Full repository verification passed after schedule updates
+- Evidence: scripts/verify.ps1 exit 0: Toolkit 32 script tests, product artifact, 132 formula parity cases, 236 core, 18 Studio plus isolated 1 passed
+### 14:14 KST ??VERIFIED
+- Task: B-2 Notion task analysis
+- Summary: Full repository verification passed on unrestricted rerun after sandbox Tcl initialization failure
+- Evidence: scripts/verify.ps1 exit 0: product gate 32 Apps Script tests, workbook verifier, 132 formula parity cases; 236 core, 18 Studio, isolated GUI test 1 passed
+### 14:16 KST ??VERIFY_FAILED
+- Task: B-2 Notion task analysis
+- Summary: Repository verification failed in existing Studio Tk navigation test; B-2 product gate and core suite passed
+- Evidence: scripts/verify.ps1 exit 1: Apps Script 32 passed; product verifier and formula parity 132 passed; core 236 passed; Studio 17 passed, 1 failed: TclError init.tcl unavailable in Python 3.12 installation
+- Next action: Repair or isolate Studio Tk runtime, then rerun scripts/verify.ps1 before treating repository verification as complete
+### 14:16 KST ??VERIFIED
+- Task: D-2 portfolio evidence
+- Summary: Final repository verification passed after all local edits and status synchronization
+- Artifacts: specs/tasks/TASK-2026-PROJECT-D-2-PORTFOLIO.md
+- Evidence: scripts/verify.ps1: toolkit gate passed; 236 non-Studio passed; 18 Studio passed and 1 isolated Studio passed; exit code 0
+- Next action: Retain private portfolio evidence; resolve savings-rate terminology before sales or public posting
+### 14:18 KST ??MODIFIED
+- Task: B-2 Notion Jira analysis
+- Summary: Updated KAN-46 description with source, analysis, pending scope and To Do status
+- Artifacts: https://raphaelahn777.atlassian.net/browse/KAN-46
+### 14:19 KST ??VERIFIED
+- Task: B-2 Notion Jira analysis
+- Summary: Harness check passed
+- Evidence: scripts/harness_check.ps1: exit 0; 10 required artifacts and policy links verified
+### 14:20 KST ??VERIFY_FAILED
+- Task: B-2 Notion Jira analysis
+- Summary: Full repository verification failed in Studio Tk navigation test
+- Evidence: scripts/verify.ps1: exit 1; product gate passed, core 236 passed; Studio 17 passed/1 failed because init.tcl unavailable
+### 14:21 KST ??VERIFY_FAILED
+- Task: D-2 income-left metric correction
+- Summary: Artifact-tool edit process wrote a staged workbook and preview but Node exited abnormally after output
+- Artifacts: .test-tmp/d2-edit/budget_expense_tracker.xlsx
+- Evidence: edit_metric.mjs printed expected metrics but NODE_EXIT=-1073740791; output was not accepted without independent comparison
+- Next action: Use independent workbook comparison and source parity before installing staged artifact
+### 14:21 KST ??VERIFIED
+- Task: D-2 income-left metric correction
+- Summary: Staged workbook differs from source only at Dashboard G5 and preserves relevant workbook features
+- Artifacts: .test-tmp/d2-edit/budget_expense_tracker.xlsx
+- Evidence: openpyxl comparison: one cell difference SAVINGS RATE to INCOME LEFT; zero style differences; five sheet names and chart/validation/merge/freeze/conditional-format counts match; preview visually inspected
+- Next action: Install workbook edit and align source/docs
+### 14:21 KST ??MODIFIED
+- Task: D-2 income-left metric correction
+- Summary: Changed dashboard label to INCOME LEFT and refreshed product and portfolio screenshots
+- Artifacts: 'products/02-budget-tracker/budget_expense_tracker.xlsx','products/02-budget-tracker/preview_Dashboard.png','portfolio/budget-expense-evidence/screenshots/dashboard.png'
+- Evidence: Workbook SHA256 C7205271E47BCC5C48DA99C6A9412D4AD806C56E58136CEF3758894934940ACE; screenshot SHA256 ACEF1339452E23D782E020BCCD9ADDE9E2D7E4B5250A4DECB0C870C2C7518126
+- Next action: Align builder and explanatory text
+### 14:22 KST ??VERIFIED
+- Task: B-2 Notion Jira analysis
+- Summary: Full repository verification passed on escalated rerun after sandbox Tk failure
+- Evidence: scripts/verify.ps1: exit 0; toolkit 32 tests, product and formula parity passed; 236 core tests, 18 Studio tests plus 1 isolated Studio test passed
+### 14:22 KST ??MODIFIED
+- Task: D-2 income-left metric correction
+- Summary: Aligned workbook generator, source verifier, listing, blog draft and portfolio calculation terminology
+- Artifacts: 'products/02-budget-tracker/build_workbook.mjs','products/02-budget-tracker/verify_portfolio_source.py','products/02-budget-tracker/LISTING.md','docs/wordpress-posts/day3-budget-expense-tracker-why-automate.md','portfolio/budget-expense-evidence/verify/recalculate.py','portfolio/budget-expense-evidence/README.md','portfolio/budget-expense-evidence/docs/calculation-definitions.md'
+- Next action: Update historical record and validate workbook, script and screen parity
+### 14:23 KST ??MODIFIED
+- Task: D-2 income-left metric correction
+- Summary: Recorded corrected KPI definition in product history, current status and D-2 evidence record
+- Artifacts: 'products/02-budget-tracker/WORKBOOK_COMPLETION_RECORD.md','PROJECT_STATUS.md','specs/tasks/TASK-2026-PROJECT-D-2-PORTFOLIO.md'
+- Next action: Validate new workbook and step 2 Google Sheets behavior
+### 14:23 KST ??MODIFIED
+- Task: B-2 Notion Jira analysis
+- Summary: Added successful rerun evidence and remaining manual gates to KAN-46
+- Artifacts: https://raphaelahn777.atlassian.net/browse/KAN-46
+### 14:23 KST ??VERIFIED
+- Task: D-2 income-left metric correction
+- Summary: Workbook source parity passed
+- Evidence: verify_portfolio_source.py: PASS; 99 synthetic rows, 13 August rows, KPI label/formulas/cached values and formula error scan
+- Next action: Continue Google Sheets validation
+### 14:23 KST ??VERIFIED
+- Task: D-2 income-left metric correction
+- Summary: Portfolio CSV recalculation passed
+- Evidence: recalculate.py --check: PASS; income 5475, expenses 3223, net 2252, income left 41.1%, budget variance 1122
+- Next action: Continue Google Sheets validation
+### 14:23 KST ??VERIFIED
+- Task: D-2 income-left metric correction
+- Summary: Apps Script regression passed
+- Evidence: node test_budget_tracker_script.mjs: 9 passed, 0 failed
+- Next action: Continue Google Sheets validation
+### 14:27 KST ??VERIFIED
+- Task: A-2 Wanted Jira 증빙 후속 카드
+- Summary: Harness check passed after Jira card creation
+- Evidence: scripts/harness_check.ps1: 10 required artifacts and policy links verified
+### 14:27 KST ??MODIFIED
+- Task: B-2 Jira status
+- Summary: Changed KAN-46 from To Do to Incomplete as requested
+- Artifacts: https://raphaelahn777.atlassian.net/browse/KAN-46
+### 14:28 KST ??VERIFIED
+- Task: B-2 Jira status
+- Summary: Harness check passed
+- Evidence: scripts/harness_check.ps1: exit 0; 10 required artifacts and policy links verified
+### 14:28 KST ??MODIFIED
+- Task: D-2 Google Sheets validation
+- Summary: Created private ChatGPT folder in My Drive for validation copy
+- Artifacts: https://drive.google.com/drive/folders/1l1Top7WTxi8W_g_agLsZAeNxWIg9cVoC
+- Evidence: Drive create_folder returned success and folder id
+- Next action: Import corrected workbook as a native Google Sheet
+### 14:29 KST ??UPLOAD_ATTEMPTED
+- Task: D-2 Google Sheets validation
+- Summary: Submitted corrected synthetic-only budget workbook for native Google Sheets conversion
+- Artifacts: https://docs.google.com/spreadsheets/d/1tnaW8NpK2NkZuLgwpwiN9mfdSndk8Go9VQoqa5r7EHE
+- Evidence: Google Drive import_spreadsheet action was submitted
+- Next action: Read native sheet metadata and verify imported values
+### 14:29 KST ??UPLOADED
+- Task: D-2 Google Sheets validation
+- Summary: Native Google Sheets validation copy created in private ChatGPT folder
+- Artifacts: https://docs.google.com/spreadsheets/d/1tnaW8NpK2NkZuLgwpwiN9mfdSndk8Go9VQoqa5r7EHE
+- Evidence: converted=true; mimeType=application/vnd.google-apps.spreadsheet; spreadsheetId=1tnaW8NpK2NkZuLgwpwiN9mfdSndk8Go9VQoqa5r7EHE
+- Next action: Read native sheet metadata and verify imported values
+### 14:29 KST ??VERIFY_FAILED
+- Task: A-2 Wanted Jira 증빙 후속 카드
+- Summary: Repository verify failed in Tk Studio test
+- Evidence: scripts/verify.ps1: 236 passed; studio 17 passed, 1 failed, 1 deselected; init.tcl missing
+### 14:30 KST ??VERIFIED
+- Task: B-2 Jira status
+- Summary: Full repository verification passed after Jira status change
+- Evidence: scripts/verify.ps1: exit 0; toolkit 32 tests, product and formula parity passed; 236 core tests, 18 Studio tests plus 1 isolated Studio test passed
+### 14:32 KST ??VERIFIED
+- Task: A-2 Wanted Jira 증빙 후속 카드
+- Summary: Repository standard verification passed outside sandbox
+- Evidence: scripts/verify.ps1: Harness 10 artifacts; product gate passed; 236 + 18 + 1 tests passed
+### 14:33 KST ??MODIFIED
+- Task: D-2
+- Summary: Added public candidate license
+- Artifacts: portfolio/budget-expense-evidence/LICENSE
+### 14:34 KST ??MODIFIED
+- Task: D-2
+- Summary: Added public candidate changelog, attribution, standalone prepublication check and README links
+- Artifacts: 'portfolio/budget-expense-evidence/CHANGELOG.md','portfolio/budget-expense-evidence/docs/attribution.md','portfolio/budget-expense-evidence/verify/prepublish.ps1','portfolio/budget-expense-evidence/README.md'
+### 14:34 KST ??VERIFIED
+- Task: D-2
+- Summary: Standalone public portfolio check passed
+- Evidence: powershell -ExecutionPolicy Bypass -File portfolio/budget-expense-evidence/verify/prepublish.ps1: exit 0, Public portfolio check passed
+### 14:35 KST ??VERIFIED
+- Task: D-2
+- Summary: Clean copy standalone prepublication check passed
+- Evidence: C:\AleFrontier\.test-tmp\d2-public-check-20260923: verify/prepublish.ps1 exit 0
+### 14:35 KST ??VERIFIED
+- Task: D-2
+- Summary: Clean copy calculation check passed
+- Evidence: C:\AleFrontier\.test-tmp\d2-public-check-20260923: recalculate.py --check exit 0, income 5475, expenses 3223, net 2252
+### 14:35 KST ??VERIFIED
+- Task: D-2
+- Summary: Clean copy relative Markdown links passed
+- Evidence: PowerShell regex link enumeration: Markdown relative links PASS
+### 14:36 KST ??MODIFIED
+- Task: D-2
+- Summary: Recorded live Sheets and release gate evidence
+- Artifacts: 'docs/d2-budget-tracker-release-readiness.md','PROJECT_STATUS.md','specs/tasks/TASK-2026-PROJECT-D-2-PORTFOLIO.md'
+### 14:36 KST ??VERIFIED
+- Task: D-2
+- Summary: Harness check passed after D-2 changes
+- Evidence: scripts/harness_check.ps1 exit 0; 10 required artifacts and policy links verified
+### 14:39 KST ??VERIFIED
+- Task: D-2
+- Summary: Full repository verification passed after D-2 changes
+- Evidence: scripts/verify.ps1 exit 0; 236 non-Studio tests, 18 Studio tests, 1 isolated Studio test passed
+### 14:41 KST ??UPLOAD_ATTEMPTED
+- Task: D-2
+- Summary: Pasted optional Apps Script into private validation copy
+- Artifacts: products/02-budget-tracker/budget_tracker_script.gs
+- Evidence: Apps Script editor project 1VxYD0R_6Pt_AdLXT-i_48jlb08nl-2ccubP02SN9LC1zLHsFRqaQKPrn
+### 14:42 KST ??UPLOADED
+- Task: D-2
+- Summary: Saved optional Apps Script in private validation project
+- Artifacts: products/02-budget-tracker/budget_tracker_script.gs
+- Evidence: Apps Script UI displayed Drive에 저장됨 at https://script.google.com/u/0/home/projects/1VxYD0R_6Pt_AdLXT-i_48jlb08nl-2ccubP02SN9LC1zLHsFRqaQKPrn/edit
+### 14:43 KST ??MODIFIED
+- Task: D-2
+- Summary: Named private Apps Script validation project
+- Artifacts: https://script.google.com/u/0/home/projects/1VxYD0R_6Pt_AdLXT-i_48jlb08nl-2ccubP02SN9LC1zLHsFRqaQKPrn/edit
+- Evidence: Apps Script UI: 프로젝트 이름이 변경되었습니다
+### 14:44 KST ??VERIFY_FAILED
+- Task: D-2
+- Summary: Live Apps Script execution could not pass Google authorization
+- Evidence: Custom menu appeared after reload; Refresh Dashboard requested authorization. The permission review popup did not appear in the in-app browser, and editor run was cancelled while awaiting authorization. No successful execution receipt.
+- Next action: Complete Google authorization in an accessible browser and rerun Refresh Dashboard and Add Transaction against private validation copy
+### 14:44 KST ??MODIFIED
+- Task: D-2
+- Summary: Updated release report with actual Apps Script authorization outcome
+- Artifacts: docs/d2-budget-tracker-release-readiness.md
+### 14:44 KST ??VERIFIED
+- Task: D-2
+- Summary: Final harness check passed
+- Evidence: scripts/harness_check.ps1 exit 0; 10 required artifacts and policy links verified
+### 14:50 KST ??VERIFIED
+- Task: D-2
+- Summary: Final full repository verification passed
+- Evidence: scripts/verify.ps1 exit 0; 236 non-Studio tests, 18 Studio tests, 1 isolated Studio test passed
+### 14:54 KST ??MODIFIED
+- Task: D-2
+- Summary: Moved Jira KAN-50 to Incomplete and aligned local status records
+- Artifacts: 'https://raphaelahn777.atlassian.net/browse/KAN-50','PROJECT_STATUS.md','specs/tasks/TASK-2026-PROJECT-D-2-PORTFOLIO.md'
+- Evidence: Jira UI displayed 미완료 - 상태 변경 after transition
+### 14:54 KST ??VERIFIED
+- Task: D-2
+- Summary: Harness check passed after Jira state alignment
+- Evidence: scripts/harness_check.ps1 exit 0; 10 required artifacts and policy links verified
+### 14:56 KST ??VERIFIED
+- Task: D-2
+- Summary: Full verification passed after Jira state alignment
+- Evidence: scripts/verify.ps1 exit 0; 236 non-Studio tests, 18 Studio tests, 1 isolated Studio test passed
+### 15:11 KST ??MODIFIED
+- Task: AI-D004-1 티스토리 원고 수정
+- Summary: 컨텍스트 윈도우 글 재작성, 실습 파일명과 메타 설명 및 태그 수정
+- Artifacts: https://app.notion.com/p/3e1ae9408624814e95ebd27081754641
+### 15:12 KST ??UPLOADED
+- Task: AI-D004-1 티스토리 원고 수정
+- Summary: 수정 원고를 노션 페이지에 저장하고 재조회함
+- Artifacts: https://app.notion.com/p/3e1ae9408624814e95ebd27081754641
+- Evidence: Notion page URL and 2026-09-23T06:11:41.613Z last-edited timestamp returned by fetch
+### 15:12 KST ??VERIFIED
+- Task: AI-D004-1 티스토리 원고 수정
+- Summary: Harness 계약 검사 통과
+- Evidence: scripts/harness_check.ps1 exit 0: 10 required artifacts and policy links verified
+### 15:13 KST ??VERIFY_FAILED
+- Task: AI-D004-1 티스토리 원고 수정
+- Summary: 전체 검증 중 Studio GUI 테스트 1건 실패
+- Evidence: scripts/verify.ps1 exit 1: 236 passed, Studio 17 passed 1 failed; tkinter TclError cannot find init.tcl
+### 15:15 KST ??VERIFIED
+- Task: AI-D004-1 티스토리 원고 수정
+- Summary: Tcl 환경 확인: 샌드박스 밖 초기화 성공
+- Evidence: phi-worker/.venv/Scripts/python.exe tkinter.Tcl returned 8.6.15 outside sandbox; inside sandbox init.tcl lookup failed
+### 15:16 KST ??VERIFIED
+- Task: AI-D004-1 티스토리 원고 수정
+- Summary: 저장소 전체 검증 통과
+- Evidence: scripts/verify.ps1 exit 0 outside sandbox: 236 + 18 + 1 pytest passed; product gate passed
+### 15:21 KST ??MODIFIED
+- Task: AI-D004-2 티스토리 원고 수정
+- Summary: 노션 원고의 마무리 행동과 검색 설명 수정
+- Artifacts: https://app.notion.com/p/3e1ae940862481108be2d776ec7328cb
+### 15:21 KST ??VERIFIED
+- Task: AI-D004-2 티스토리 원고 수정
+- Summary: Harness 검증 통과
+- Evidence: scripts/harness_check.ps1: 10 required artifacts and policy links verified
+### 15:23 KST ??VERIFY_FAILED
+- Task: AI-D004-2 티스토리 원고 수정
+- Summary: 전체 검증에서 Studio GUI 환경 테스트 실패
+- Evidence: scripts/verify.ps1: 236 passed; Studio 17 passed, 1 failed, 1 deselected; TclError usable init.tcl missing
+### 15:31 KST ??MODIFIED
+- Task: AI-D004-1 티스토리 원고 재작성
+- Summary: 실습 판정과 검증 출력 보강, 게시용 편집 메모 정리
+- Artifacts: https://app.notion.com/p/3e1ae9408624814e95ebd27081754641
+### 15:31 KST ??UPLOAD_ATTEMPTED
+- Task: AI-D004-1 티스토리 원고 재작성
+- Summary: 수정 원고를 노션 페이지에 저장 요청
+- Artifacts: https://app.notion.com/p/3e1ae9408624814e95ebd27081754641
+### 15:32 KST ??UPLOADED
+- Task: AI-D004-1 티스토리 원고 재작성
+- Summary: 노션 원고 저장과 재조회 확인
+- Artifacts: https://app.notion.com/p/3e1ae9408624814e95ebd27081754641
+- Evidence: Notion fetch: page_last_edited_at 2026-09-23T06:31:25.413Z; revised code and output present
+### 15:32 KST ??VERIFIED
+- Task: AI-D004-1 티스토리 원고 재작성
+- Summary: Harness 계약 검사 통과
+- Evidence: scripts/harness_check.ps1 exit 0: 10 required artifacts and policy links verified
+### 15:33 KST ??VERIFY_FAILED
+- Task: AI-D004-1 티스토리 원고 재작성
+- Summary: 전체 검증에서 Studio GUI 환경 테스트 실패
+- Evidence: scripts/verify.ps1: 236 passed; Studio 17 passed, 1 failed, 1 deselected; Tkinter init.tcl unavailable
+### 15:35 KST ??VERIFY_FAILED
+- Task: AI-D004-1 티스토리 원고 재작성
+- Summary: Studio 단일 테스트 기본 권한에서 실패
+- Evidence: test_control_center_navigation_keeps_studio_editor: init.tcl inaccessible under sandbox
+### 15:35 KST ??VERIFIED
+- Task: AI-D004-1 티스토리 원고 재작성
+- Summary: Studio 단일 테스트 권한 확장 후 통과
+- Evidence: test_control_center_navigation_keeps_studio_editor: 1 passed with Tcl/Tk access
+### 15:36 KST ??VERIFIED
+- Task: AI-D004-1 티스토리 원고 재작성
+- Summary: 전체 검증 권한 확장 환경에서 통과
+- Evidence: scripts/verify.ps1 exit 0: product gate passed; main 236 passed; Studio 18 passed plus isolated GUI 1 passed
+### 15:45 KST ??MODIFIED
+- Task: AI-D004-2 티스토리 원고 수정
+- Summary: 노션 원고의 소제목, 실습 예시, 마무리, 키워드와 태그를 수정함
+- Artifacts: https://app.notion.com/p/3e1ae940862481108be2d776ec7328cb
+### 15:45 KST ??VERIFIED
+- Task: AI-D004-2 티스토리 원고 수정
+- Summary: harness_check.ps1 통과
+- Evidence: Harness check passed: 10 required artifacts and policy links verified.
+### 15:47 KST ??VERIFY_FAILED
+- Task: AI-D004-2 티스토리 원고 수정
+- Summary: verify.ps1 전체 검증 실패
+- Evidence: 236 passed; studio 17 passed, 1 failed: tkinter TclError, init.tcl not found in Python 3.12 installation
+### 15:49 KST ??VERIFIED
+- Task: AI-D004-2 티스토리 원고 수정
+- Summary: 노션 반영 확인 및 전체 검증 통과
+- Evidence: Notion re-fetch confirmed edits; harness_check.ps1 passed; verify.ps1 passed: 236 + 18 + 1 tests
+### 15:58 KST — MODIFIED
+- Task: AI-D005-2 티스토리 원고 수정
+- Summary: 모델 크기 설명과 가상 비교 실습, 시간 및 비용 계산 범위, 메타 설명과 키워드를 반영해 노션 원고를 다시 작성함.
+- Artifacts: https://app.notion.com/p/3e1ae940862481ca90aaf527b5d0cfc0
+- Evidence: 노션 페이지 재조회에서 수정 본문과 게시 설정 확인
+- Next action: 티스토리 게시 전 편집 화면에서 표와 요약 박스 표시를 확인
+### 15:59 KST — VERIFIED
+- Task: AI-D005-2 티스토리 원고 수정
+- Summary: 노션 재조회와 원고 구조·계산 점검 완료.
+- Artifacts: https://app.notion.com/p/3e1ae940862481ca90aaf527b5d0cfc0
+- Evidence: 재조회에서 수정 본문 확인; 실습 1개, Q&A 3개, A 8x3+2=26분, B 2x3+5=11분, 메타 설명과 키워드 존재
+### 15:59 KST — VERIFIED
+- Task: AI-D005-2 티스토리 원고 수정
+- Summary: Harness 검사 통과.
+- Evidence: scripts/harness_check.ps1: Harness check passed; 10 required artifacts and policy links verified.
+### 16:01 KST — VERIFY_FAILED
+- Task: AI-D005-2 티스토리 원고 수정
+- Summary: 전체 저장소 검증에서 기존 Studio Tkinter 환경 오류 발생.
+- Evidence: scripts/verify.ps1: product gate passed; main suite 236 passed; Studio 17 passed, 1 failed, 1 deselected. test_control_center_navigation_keeps_studio_editor failed because Tkinter could not find init.tcl.
+- Next action: Studio 실행 환경의 Tcl 설치 또는 경로를 별도 점검
+### 16:02 KST — VERIFY_FAILED
+- Task: AI-D005-2 티스토리 원고 수정
+- Summary: Tkinter 직접 초기화 실패
+- Evidence: TCL_LIBRARY and TK_LIBRARY set; tkinter.Tk returned TclError: init.tcl unusable.
+
+## 2026-09-24
+
+### 07:43 KST ??MODIFIED
+- Task: AI-D006-1 티스토리 원고 수정
+- Summary: 노션 원고의 개념 범위, 실습 명령과 출력, 참고 문구, 검색 설명과 키워드를 수정함
+- Artifacts: https://app.notion.com/p/3e1ae940862481f0a8d5e9fbf387fb52
+### 07:43 KST ??VERIFIED
+- Task: AI-D006-1 티스토리 원고 수정
+- Summary: Harness 검사 통과
+- Evidence: scripts/harness_check.ps1: exit 0, 10 required artifacts and policy links verified
+### 07:45 KST ??VERIFY_FAILED
+- Task: AI-D006-1 티스토리 원고 수정
+- Summary: 전체 검증에서 Studio GUI 환경 테스트 실패
+- Evidence: scripts/verify.ps1: product gate passed; main suite 236 passed; Studio 17 passed, 1 failed, 1 deselected; TclError: init.tcl unavailable
+- Next action: 노션 내용은 반영됨. Studio Tcl 환경을 복구한 뒤 전체 검증 재실행
+### 07:48 KST ??MODIFIED
+- Task: AI-D006-1 생성 규칙 대조 및 수정
+- Summary: 노션 도입, 소제목, 코드블록, 오류 대응, 댓글 유도, 태그를 티스토리 원고 규칙에 맞게 수정함
+- Artifacts: https://app.notion.com/p/3e1ae940862481f0a8d5e9fbf387fb52
+### 07:49 KST ??VERIFIED
+- Task: AI-D006-1 생성 규칙 대조 및 수정
+- Summary: 노션 저장 후 원고를 다시 읽어 구조와 메타데이터 확인
+- Evidence: Notion fetch: 본문 Q&A 제외 2419자, 개념 4개, 실습 7단계, Q&A 3개 각 5줄, 코드블록 1개, 태그 10개, 메타 설명 82자
+### 07:50 KST ??MODIFIED
+- Task: AI-D006-1 생성 규칙 대조 및 수정
+- Summary: 노션 원고에 AI 카테고리 연결, 중간 학습 요약, 결론 전 bullet 요약을 추가함
+- Artifacts: https://app.notion.com/p/3e1ae940862481f0a8d5e9fbf387fb52
+### 07:50 KST ??VERIFIED
+- Task: AI-D006-1 생성 규칙 대조 및 수정
+- Summary: 최종 노션 원고를 다시 읽어 티스토리 글 구조와 메타데이터 확인
+- Evidence: Notion fetch: Q&A 제외 2449자, 개념 4개, 실습 7단계, Q&A 3개 각 5줄, 코드블록 1개, 결론 전 요약, 태그 10개, 메타 설명 82자
+### 07:57 KST ??MODIFIED
+- Task: AI-D006-1 티스토리 원고 재작성
+- Summary: 노션 본문을 생성 규칙에 맞춰 전면 재작성하고 실습, Q&A, 메타데이터를 갱신함
+- Artifacts: https://app.notion.com/p/3e1ae940862481f0a8d5e9fbf387fb52
+### 07:58 KST ??VERIFIED
+- Task: AI-D006-1 티스토리 원고 재작성
+- Summary: Harness 검사 통과
+- Evidence: scripts/harness_check.ps1: exit 0, 10 required artifacts and policy links verified
+### 08:00 KST ??VERIFY_FAILED
+- Task: AI-D006-1 티스토리 원고 재작성
+- Summary: 전체 검증에서 Studio GUI 환경 테스트 실패
+- Evidence: scripts/verify.ps1: product gate passed; main suite 236 passed; Studio 17 passed, 1 failed, 1 deselected; TclError: init.tcl unavailable
+- Next action: Studio Tcl 환경 점검 후 전체 검증 재실행
+### 08:43 KST ??MODIFIED
+- Task: AI-D003-2 티스토리 원고 재작성
+- Summary: 티스토리 생성 규칙 검수 결과를 반영해 노션 본문 전면 재작성(tokens.py 자동 링크 제거, 용어 풀이·비유 추가, ZeroDivisionError 재현→수정 단계, 실행 결과 코드블록, 비율 칸, 검색형 소제목, 메타 설명·태그 10개)
+- Evidence: tiktoken 0.14.0 cl100k_base 로컬 실행으로 25자·7토큰 / 18자·18토큰 / 빈 문자열 ZeroDivisionError 및 수정 후 None 출력 확인
+- Artifacts: https://app.notion.com/p/3e1ae9408624812faacdf75e4354fa8a
+
+### 08:45 KST — MODIFIED
+- Task: AI-D006-2 티스토리 원고 수정
+- Summary: 제목과 본문 연결 설명, 기대 결과 표, 태그 10개, 검색 설명을 Notion 원고에 반영
+- Artifacts: https://app.notion.com/p/3e1ae94086248186a2f6e8cb7ee3d577
+- Evidence: Notion update_page 응답 page_id 확인
+### 08:45 KST — VERIFIED
+- Task: AI-D006-2 티스토리 원고 수정
+- Summary: Notion 재조회로 수정 내용 확인
+- Artifacts: https://app.notion.com/p/3e1ae94086248186a2f6e8cb7ee3d577
+- Evidence: Notion fetch: 재학습 설명 있음, 표 4개 항목 있음, 태그 10개, 검색 설명 99자, Q&A 3개, Q&A 앞부분 2425자
+### 08:49 KST ??MODIFIED
+- Task: 한글 영어 토큰 비교 썸네일
+- Summary: 흰 배경 제목과 AleFrontier 워드마크 썸네일 저장
+- Artifacts: docs/blog-drafts/assets/korean-english-token-count-thumbnail.png
+
+## 2026-09-25
+
+### 17:24 KST ??VERIFIED
+- Task: 한글 영어 토큰 비교 썸네일
+- Summary: Harness check passed
+- Evidence: scripts/harness_check.ps1: 10 required artifacts and policy links verified
+### 18:03 KST ??VERIFY_FAILED
+- Task: 한글 영어 토큰 비교 썸네일
+- Summary: 전체 검증에서 Studio GUI 테스트 실패
+- Evidence: scripts/verify.ps1: 236 passed; Studio 1 failed, 17 passed; Tcl init.tcl unavailable
+
+## 2026-09-26
+
+### KST — MODIFIED
+- Task: 넥토리얼 탈락 반영
+- Summary: 사용자 확인으로 넥토리얼 탈락 확정. PROJECT_STATUS 갱신, Jira KAN-63 생성·완료, Notion 페이지 4곳(World Bank 2·N2 시작·N3 D02)에 10/3 충돌 해소 메모 추가. Notion 넥토리얼 일정 항목은 9/20 일괄 삭제로 이미 휴지통 상태 확인
+- Artifacts: PROJECT_STATUS.md
+
+### 14:13 KST ??MODIFIED
+- Task: 원티드 통합 이력서 초안
+- Summary: 게임 기획 경력과 데이터 엔지니어링 개인 프로젝트를 구분한 통합 이력서 문안 작성
+- Artifacts: outputs/wanted_game_data_resume_20260926.md
+### 14:13 KST ??VERIFIED
+- Task: 원티드 통합 이력서 초안
+- Summary: Harness check passed
+- Evidence: scripts/harness_check.ps1: exit 0; 10 required artifacts and policy links verified
+### 14:15 KST ??VERIFY_FAILED
+- Task: 원티드 통합 이력서 초안
+- Summary: Repository verify failed in local Qwen smoke test
+- Evidence: scripts/verify.ps1: exit 1; 235 passed, 1 failed; test_real_qwen_worker_writes_one_final_result_to_an_isolated_queue returned FAILED instead of COMPLETED
+### 14:19 KST ??VERIFY_FAILED
+- Task: 원티드 통합 이력서 초안
+- Summary: Elevated repository verify still failed in local Qwen smoke test
+- Evidence: scripts/verify.ps1 elevated: exit 1; 235 passed, 1 failed; Qwen worker smoke returned FAILED instead of COMPLETED
+### 14:25 KST ??VERIFY_FAILED
+- Task: 원티드 통합 이력서 초안
+- Summary: Third repository verify failed in Studio GUI environment after Qwen smoke passed
+- Evidence: scripts/verify.ps1: exit 1; non-Studio 236 passed; Studio 17 passed, 1 failed, 1 deselected; Tk init.tcl missing
+### 14:49 KST — MODIFIED
+- Task: Korean English token count thumbnail
+- Summary: Created a white thumbnail with an AI symbol and removed the AleFrontier footer.
+- Artifacts: docs/blog-drafts/assets/korean-english-token-count-thumbnail-v2.png
+### 14:49 KST — VERIFIED
+- Task: Korean English token count thumbnail
+- Summary: Harness check completed.
+- Evidence: scripts/harness_check.ps1 exited 0: 10 required artifacts and policy links verified.
+### 14:51 KST — VERIFY_FAILED
+- Task: Korean English token count thumbnail
+- Summary: Full repository verification failed in Tk studio test after 236 core tests passed.
+- Evidence: scripts/verify.ps1 exited 1: phi-worker/test_studio.py::test_control_center_navigation_keeps_studio_editor failed because Tk could not find init.tcl.
+### 14:55 KST — VERIFIED
+- Task: Korean English token count thumbnail
+- Summary: Full repository verification completed in the normal execution environment.
+- Evidence: scripts/verify.ps1 exited 0: 236 core tests, 18 Studio tests, and 1 isolated GUI test passed.
+### 15:40 KST ??MODIFIED
+- Task: 2026-09-26 작업 인계 및 Git 동기화
+- Summary: 현재 저장소 작업과 보류 조건, 다음 실행 순서를 인계서로 정리
+- Artifacts: docs/HANDOVER_2026-09-26.md
+### 15:40 KST ??VERIFIED
+- Task: 2026-09-26 작업 인계 및 Git 동기화
+- Summary: Harness 계약 검사 통과
+- Evidence: scripts/harness_check.ps1: exit 0; 10 required artifacts and policy links verified
+### 15:42 KST ??VERIFY_FAILED
+- Task: 2026-09-26 작업 인계 및 Git 동기화
+- Summary: 전체 검증에서 Studio GUI 환경 테스트 실패
+- Evidence: scripts/verify.ps1: exit 1; core 236 passed; Studio 17 passed, 1 failed, 1 deselected; Tcl init.tcl unavailable
+- Next action: Tcl 설치 경로 확인 후 전체 검증 재실행

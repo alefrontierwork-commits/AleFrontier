@@ -1,5 +1,24 @@
 # D08 날짜·윤년 검증 실행 기록
 
+## 현재 판정 — 2026-09-18 재검증
+
+D08 날짜·윤년 범위 완료. 전체 DE·QA 운영은 PAUSED이며 U01·U02 결정은 10/15 이후, 점검일은 10/16이다. D08 완료가 운영 재개 승인을 뜻하지 않는다.
+
+이번 대조에서 이전 9/18 전체 PASS 서술 자체의 원시 실행 로그는 확보하지 못했다. 따라서 그 서술을 복사해 증명하지 않고 이번에 동일 필수 명령을 직접 실행했다. 아래는 새 실행 근거다.
+
+| 실행 명령 | 실제 결과 | 원시 로그 |
+|---|---|---|
+| .\phi-worker\.venv\Scripts\python.exe -m unittest learning/90-day-data-engineering-extreme-qa/test_csv_intake.py -v | 13 tests, OK, exit 0 | [전용 테스트](../../../reports/2026-09-18-status-sync/d08-tests.txt) |
+| scripts/harness_check.ps1 | 10개 필수 산출물·정책 링크 PASS, exit 0 | [harness](../../../reports/2026-09-18-status-sync/harness-unrestricted.txt) |
+| scripts/verify.ps1 — 샌드박스 실행 | Studio Tcl 초기화 접근 오류, exit 1 | [실패 원문](../../../reports/2026-09-18-status-sync/verify.txt) |
+| scripts/verify.ps1 — 승인된 샌드박스 밖 재실행 | 제품 회귀 32, 산출물 검사, parity 132 통과; pytest 236+18+1 통과, exit 0 | [전체 통과 원문](../../../reports/2026-09-18-status-sync/verify-unrestricted.txt) |
+
+통과 실행에도 cp949 디코딩 관련 스레드 경고 8건이 있다. 실패·skip은 없으며 Studio 단계의 deselected 1건은 다음 격리 단계에서 실제 PASS했다. 이번에는 런타임이나 테스트를 고치거나 경고를 숨기지 않았다. 샌드박스 여부에 따라 결과가 달랐다는 관찰이며 과거 오류의 원인을 확정한 것은 아니다.
+
+D05/D06 완료 근거는 미확인이다. 아래 9/17 문단의 '빈 파일과 헤더만 있는 파일(D05)'은 번호가 잘못 붙은 과거 기록이며 실제 해당 범위는 D09다. 원문은 이력으로 보존한다.
+
+## 2026-09-17 당시 기록 — 아래 원문 보존
+
 기준 일정일: 2026-09-15  
 실제 실행일: 2026-09-17  
 입력: 학습용 합성 CSV만 사용  

@@ -1,0 +1,18 @@
+test_duplicate_column_stops_for_review_before_row_parsing (learning.90-day-data-engineering-extreme-qa.test_csv_intake.CsvIntakeTests.test_duplicate_column_stops_for_review_before_row_parsing) ... ok
+test_duplicate_record_id_stops_for_review_on_second_occurrence (learning.90-day-data-engineering-extreme-qa.test_csv_intake.CsvIntakeTests.test_duplicate_record_id_stops_for_review_on_second_occurrence) ... ok
+test_event_date_must_use_extended_iso_date_format (learning.90-day-data-engineering-extreme-qa.test_csv_intake.CsvIntakeTests.test_event_date_must_use_extended_iso_date_format) ... ok
+test_impossible_calendar_dates_are_rejected (learning.90-day-data-engineering-extreme-qa.test_csv_intake.CsvIntakeTests.test_impossible_calendar_dates_are_rejected) ... ok
+test_invalid_record_id_stops_for_review (learning.90-day-data-engineering-extreme-qa.test_csv_intake.CsvIntakeTests.test_invalid_record_id_stops_for_review) ... ok
+test_invalid_synthetic_input_stops_for_review (learning.90-day-data-engineering-extreme-qa.test_csv_intake.CsvIntakeTests.test_invalid_synthetic_input_stops_for_review) ... ok
+test_leap_day_is_accepted_in_a_leap_year (learning.90-day-data-engineering-extreme-qa.test_csv_intake.CsvIntakeTests.test_leap_day_is_accepted_in_a_leap_year) ... ok
+test_missing_required_column_stops_for_review (learning.90-day-data-engineering-extreme-qa.test_csv_intake.CsvIntakeTests.test_missing_required_column_stops_for_review) ... ok
+test_non_leap_year_february_29_is_rejected (learning.90-day-data-engineering-extreme-qa.test_csv_intake.CsvIntakeTests.test_non_leap_year_february_29_is_rejected) ... ok
+test_record_id_length_boundary_accepts_64_and_rejects_65_characters (learning.90-day-data-engineering-extreme-qa.test_csv_intake.CsvIntakeTests.test_record_id_length_boundary_accepts_64_and_rejects_65_characters) ... ok
+test_reordered_required_columns_are_accepted (learning.90-day-data-engineering-extreme-qa.test_csv_intake.CsvIntakeTests.test_reordered_required_columns_are_accepted) ... ok
+test_unexpected_column_stops_for_review_before_row_parsing (learning.90-day-data-engineering-extreme-qa.test_csv_intake.CsvIntakeTests.test_unexpected_column_stops_for_review_before_row_parsing) ... ok
+test_valid_synthetic_input_is_accepted (learning.90-day-data-engineering-extreme-qa.test_csv_intake.CsvIntakeTests.test_valid_synthetic_input_is_accepted) ... ok
+
+----------------------------------------------------------------------
+Ran 13 tests in 0.005s
+
+OK

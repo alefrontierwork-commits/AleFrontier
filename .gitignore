@@ -51,3 +51,8 @@ outputs/nextorial_20260905/NexonPortfolio/Library/
 outputs/nextorial_20260905/NexonPortfolio/Temp/
 outputs/nextorial_20260905/NexonPortfolio/obj/
 outputs/nextorial_20260905/original-backup/Library/
+
+# Obsidian reads the project directly; personal settings and imported history stay local.
+/.obsidian/
+/docs/obsidian-archive/
+/reports/2026-09-18-status-sync/local/
