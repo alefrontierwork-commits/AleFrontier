@@ -1,0 +1,22 @@
+{
+  "result": "PASS",
+  "checks": [
+    "actual sources",
+    "six teams",
+    "task detail",
+    "team filter",
+    "blog filter",
+    "attention filter",
+    "automatic state update",
+    "search",
+    "pause",
+    "disconnect and recovery",
+    "corrupt source",
+    "activity view",
+    "mobile overflow",
+    "HTML injection",
+    "browser errors"
+  ],
+  "sourceSteps": 65,
+  "liveRuns": 6
+}

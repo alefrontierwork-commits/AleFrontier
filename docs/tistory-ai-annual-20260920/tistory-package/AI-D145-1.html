@@ -1,0 +1,121 @@
+﻿<p>검색 결과에 예시 수 2와 4가 함께 나오면 평균 3으로 합치는 것은 사용자 지시를 새로 만드는 일이에요. 어떤 값이 현재 유효한지 판단할 근거가 필요해요. 같은 신뢰 경로의 확인된 수정 순서를 이용하되 해결할 수 없는 동점 충돌은 그대로 드러내는 규칙을 만들어봐요.</p>
+
+<blockquote>
+  <p>이 글에서 배울 내용: 충돌 범위, 확인 상태, 수정 순서, 미해결 반환.</p>
+</blockquote>
+
+<h2>충돌 정책의 세 가지 전제</h2>
+
+<h3>같은 대상을 말하는 기억끼리 비교해요</h3>
+
+<p>프로젝트가 다르거나 항목이 다르면 값이 달라도 충돌이 아닐 수 있어요. 비교 전에 project와 key를 고정해요. 서로 다른 대상의 값 중 최신 하나를 고르면 다른 작업의 조건을 잘못 가져오게 돼요. 이 예제에서는 이미 유효기간과 삭제 필터를 통과한 후보를 받는다고 가정해요. 검색 자격 검사와 충돌 선택은 별도 단계예요.</p>
+
+<h3>확인된 수정 순서는 출처가 신뢰될 때만 사용해요</h3>
+
+<p>사용자에게서 확인된 이벤트 흐름이라면 뒤의 수정이 앞의 같은 항목을 대체할 수 있어요. 원문에서 자동 추출한 후보는 확인된 수정과 같은 지위를 주지 않아요. sequence는 단순 파일 수정 시각이 아니라 신뢰된 흐름의 순서를 나타내요. 다른 권한의 자료를 시각 하나로 비교하는 방식은 이번 규칙에 포함하지 않아요. 전제가 맞지 않으면 다른 충돌 정책이 필요해요.</p>
+
+<h3>같은 순서에 다른 값이 있으면 선택을 멈춰요</h3>
+
+<p>동일한 수정 순서인데 값이 다르면 수집이나 저장 과정의 오류일 수 있어요. 임의로 첫 행을 고르면 입력 순서에 따라 답이 달라져요. 예제는 conflict 상태와 후보 식별자를 반환해 조사할 수 있게 해요. 값이 같다면 출처 목록을 모아 같은 결론을 반환해요. 충돌을 숨기는 것보다 해결되지 않았다는 상태를 명확히 만드는 것이 중요해요.</p>
+
+<h2>실습: 확인된 최신 값과 동점 충돌을 구분하기</h2>
+
+<p>입력은 같은 사용자 지시 흐름에서 온 합성 후보예요. 실제 사용자 인증이나 외부 원장을 구현하지 않아요. conflict_policy.py로 저장해 정상 선택·미확인 제외·동점 충돌을 검사해요.</p>
+
+<p>① project와 key가 같은지 확인해요. confirmed 후보만 선택에 사용하고 아무것도 없으면 unresolved를 반환해요. 미확인 후보를 확정값으로 자동 승격하지 않아요.</p>
+
+<div class="codehilite">
+<pre><span></span><code><span class="k">def</span><span class="w"> </span><span class="nf">resolve</span><span class="p">(</span><span class="n">rows</span><span class="p">,</span> <span class="n">project</span><span class="p">,</span> <span class="n">key</span><span class="p">):</span>
+    <span class="k">if</span> <span class="nb">any</span><span class="p">(</span><span class="n">r</span><span class="p">[</span><span class="s2">&quot;project&quot;</span><span class="p">]</span> <span class="o">!=</span> <span class="n">project</span> <span class="ow">or</span> <span class="n">r</span><span class="p">[</span><span class="s2">&quot;key&quot;</span><span class="p">]</span> <span class="o">!=</span> <span class="n">key</span> <span class="k">for</span> <span class="n">r</span> <span class="ow">in</span> <span class="n">rows</span><span class="p">):</span>
+        <span class="k">raise</span> <span class="ne">ValueError</span><span class="p">(</span><span class="s2">&quot;mixed scope&quot;</span><span class="p">)</span>
+    <span class="n">confirmed</span> <span class="o">=</span> <span class="p">[</span><span class="n">r</span> <span class="k">for</span> <span class="n">r</span> <span class="ow">in</span> <span class="n">rows</span> <span class="k">if</span> <span class="n">r</span><span class="p">[</span><span class="s2">&quot;status&quot;</span><span class="p">]</span> <span class="o">==</span> <span class="s2">&quot;confirmed&quot;</span><span class="p">]</span>
+    <span class="k">if</span> <span class="ow">not</span> <span class="n">confirmed</span><span class="p">:</span>
+        <span class="k">return</span> <span class="p">{</span><span class="s2">&quot;status&quot;</span><span class="p">:</span> <span class="s2">&quot;unresolved&quot;</span><span class="p">,</span> <span class="s2">&quot;sources&quot;</span><span class="p">:</span> <span class="p">[]}</span>
+    <span class="k">if</span> <span class="nb">any</span><span class="p">(</span><span class="nb">type</span><span class="p">(</span><span class="n">r</span><span class="p">[</span><span class="s2">&quot;sequence&quot;</span><span class="p">])</span> <span class="ow">is</span> <span class="ow">not</span> <span class="nb">int</span> <span class="ow">or</span> <span class="n">r</span><span class="p">[</span><span class="s2">&quot;sequence&quot;</span><span class="p">]</span> <span class="o">&lt;</span> <span class="mi">1</span> <span class="k">for</span> <span class="n">r</span> <span class="ow">in</span> <span class="n">confirmed</span><span class="p">):</span>
+        <span class="k">raise</span> <span class="ne">ValueError</span><span class="p">(</span><span class="s2">&quot;invalid sequence&quot;</span><span class="p">)</span>
+    <span class="n">newest</span> <span class="o">=</span> <span class="nb">max</span><span class="p">(</span><span class="n">r</span><span class="p">[</span><span class="s2">&quot;sequence&quot;</span><span class="p">]</span> <span class="k">for</span> <span class="n">r</span> <span class="ow">in</span> <span class="n">confirmed</span><span class="p">)</span>
+    <span class="n">top</span> <span class="o">=</span> <span class="p">[</span><span class="n">r</span> <span class="k">for</span> <span class="n">r</span> <span class="ow">in</span> <span class="n">confirmed</span> <span class="k">if</span> <span class="n">r</span><span class="p">[</span><span class="s2">&quot;sequence&quot;</span><span class="p">]</span> <span class="o">==</span> <span class="n">newest</span><span class="p">]</span>
+    <span class="n">sources</span> <span class="o">=</span> <span class="nb">sorted</span><span class="p">(</span><span class="n">r</span><span class="p">[</span><span class="s2">&quot;id&quot;</span><span class="p">]</span> <span class="k">for</span> <span class="n">r</span> <span class="ow">in</span> <span class="n">top</span><span class="p">)</span>
+    <span class="k">if</span> <span class="nb">any</span><span class="p">(</span><span class="n">r</span><span class="p">[</span><span class="s2">&quot;value&quot;</span><span class="p">]</span> <span class="o">!=</span> <span class="n">top</span><span class="p">[</span><span class="mi">0</span><span class="p">][</span><span class="s2">&quot;value&quot;</span><span class="p">]</span> <span class="k">for</span> <span class="n">r</span> <span class="ow">in</span> <span class="n">top</span><span class="p">[</span><span class="mi">1</span><span class="p">:]):</span>
+        <span class="k">return</span> <span class="p">{</span><span class="s2">&quot;status&quot;</span><span class="p">:</span> <span class="s2">&quot;conflict&quot;</span><span class="p">,</span> <span class="s2">&quot;sources&quot;</span><span class="p">:</span> <span class="n">sources</span><span class="p">}</span>
+    <span class="k">return</span> <span class="p">{</span><span class="s2">&quot;status&quot;</span><span class="p">:</span> <span class="s2">&quot;resolved&quot;</span><span class="p">,</span> <span class="s2">&quot;value&quot;</span><span class="p">:</span> <span class="n">top</span><span class="p">[</span><span class="mi">0</span><span class="p">][</span><span class="s2">&quot;value&quot;</span><span class="p">],</span>
+            <span class="s2">&quot;sequence&quot;</span><span class="p">:</span> <span class="n">newest</span><span class="p">,</span> <span class="s2">&quot;sources&quot;</span><span class="p">:</span> <span class="n">sources</span><span class="p">}</span>
+
+<span class="n">base</span> <span class="o">=</span> <span class="p">{</span><span class="s2">&quot;project&quot;</span><span class="p">:</span> <span class="s2">&quot;A&quot;</span><span class="p">,</span> <span class="s2">&quot;key&quot;</span><span class="p">:</span> <span class="s2">&quot;examples&quot;</span><span class="p">,</span> <span class="s2">&quot;status&quot;</span><span class="p">:</span> <span class="s2">&quot;confirmed&quot;</span><span class="p">}</span>
+<span class="n">old</span> <span class="o">=</span> <span class="nb">dict</span><span class="p">(</span><span class="n">base</span><span class="p">,</span> <span class="nb">id</span><span class="o">=</span><span class="s2">&quot;m1&quot;</span><span class="p">,</span> <span class="n">sequence</span><span class="o">=</span><span class="mi">1</span><span class="p">,</span> <span class="n">value</span><span class="o">=</span><span class="mi">2</span><span class="p">)</span>
+<span class="n">new</span> <span class="o">=</span> <span class="nb">dict</span><span class="p">(</span><span class="n">base</span><span class="p">,</span> <span class="nb">id</span><span class="o">=</span><span class="s2">&quot;m2&quot;</span><span class="p">,</span> <span class="n">sequence</span><span class="o">=</span><span class="mi">2</span><span class="p">,</span> <span class="n">value</span><span class="o">=</span><span class="mi">4</span><span class="p">)</span>
+<span class="n">guess</span> <span class="o">=</span> <span class="nb">dict</span><span class="p">(</span><span class="n">base</span><span class="p">,</span> <span class="nb">id</span><span class="o">=</span><span class="s2">&quot;g3&quot;</span><span class="p">,</span> <span class="n">sequence</span><span class="o">=</span><span class="mi">3</span><span class="p">,</span> <span class="n">value</span><span class="o">=</span><span class="mi">9</span><span class="p">,</span> <span class="n">status</span><span class="o">=</span><span class="s2">&quot;extracted&quot;</span><span class="p">)</span>
+<span class="n">answer</span> <span class="o">=</span> <span class="n">resolve</span><span class="p">([</span><span class="n">old</span><span class="p">,</span> <span class="n">new</span><span class="p">,</span> <span class="n">guess</span><span class="p">],</span> <span class="s2">&quot;A&quot;</span><span class="p">,</span> <span class="s2">&quot;examples&quot;</span><span class="p">)</span>
+<span class="k">assert</span> <span class="n">answer</span><span class="p">[</span><span class="s2">&quot;status&quot;</span><span class="p">]</span> <span class="o">==</span> <span class="s2">&quot;resolved&quot;</span> <span class="ow">and</span> <span class="n">answer</span><span class="p">[</span><span class="s2">&quot;value&quot;</span><span class="p">]</span> <span class="o">==</span> <span class="mi">4</span>
+<span class="k">assert</span> <span class="n">answer</span><span class="p">[</span><span class="s2">&quot;sources&quot;</span><span class="p">]</span> <span class="o">==</span> <span class="p">[</span><span class="s2">&quot;m2&quot;</span><span class="p">]</span>
+<span class="n">conflict</span> <span class="o">=</span> <span class="nb">dict</span><span class="p">(</span><span class="n">base</span><span class="p">,</span> <span class="nb">id</span><span class="o">=</span><span class="s2">&quot;m2b&quot;</span><span class="p">,</span> <span class="n">sequence</span><span class="o">=</span><span class="mi">2</span><span class="p">,</span> <span class="n">value</span><span class="o">=</span><span class="mi">5</span><span class="p">)</span>
+<span class="k">assert</span> <span class="n">resolve</span><span class="p">([</span><span class="n">new</span><span class="p">,</span> <span class="n">conflict</span><span class="p">],</span> <span class="s2">&quot;A&quot;</span><span class="p">,</span> <span class="s2">&quot;examples&quot;</span><span class="p">)[</span><span class="s2">&quot;status&quot;</span><span class="p">]</span> <span class="o">==</span> <span class="s2">&quot;conflict&quot;</span>
+<span class="n">same</span> <span class="o">=</span> <span class="nb">dict</span><span class="p">(</span><span class="n">base</span><span class="p">,</span> <span class="nb">id</span><span class="o">=</span><span class="s2">&quot;m2c&quot;</span><span class="p">,</span> <span class="n">sequence</span><span class="o">=</span><span class="mi">2</span><span class="p">,</span> <span class="n">value</span><span class="o">=</span><span class="mi">4</span><span class="p">)</span>
+<span class="k">assert</span> <span class="n">resolve</span><span class="p">([</span><span class="n">new</span><span class="p">,</span> <span class="n">same</span><span class="p">],</span> <span class="s2">&quot;A&quot;</span><span class="p">,</span> <span class="s2">&quot;examples&quot;</span><span class="p">)[</span><span class="s2">&quot;sources&quot;</span><span class="p">]</span> <span class="o">==</span> <span class="p">[</span><span class="s2">&quot;m2&quot;</span><span class="p">,</span> <span class="s2">&quot;m2c&quot;</span><span class="p">]</span>
+<span class="k">assert</span> <span class="n">resolve</span><span class="p">([</span><span class="n">guess</span><span class="p">],</span> <span class="s2">&quot;A&quot;</span><span class="p">,</span> <span class="s2">&quot;examples&quot;</span><span class="p">)[</span><span class="s2">&quot;status&quot;</span><span class="p">]</span> <span class="o">==</span> <span class="s2">&quot;unresolved&quot;</span>
+<span class="k">try</span><span class="p">:</span>
+    <span class="n">resolve</span><span class="p">([</span><span class="n">old</span><span class="p">,</span> <span class="nb">dict</span><span class="p">(</span><span class="n">new</span><span class="p">,</span> <span class="n">project</span><span class="o">=</span><span class="s2">&quot;B&quot;</span><span class="p">)],</span> <span class="s2">&quot;A&quot;</span><span class="p">,</span> <span class="s2">&quot;examples&quot;</span><span class="p">)</span>
+<span class="k">except</span> <span class="ne">ValueError</span><span class="p">:</span>
+    <span class="k">pass</span>
+<span class="k">else</span><span class="p">:</span>
+    <span class="k">raise</span> <span class="ne">AssertionError</span><span class="p">(</span><span class="s2">&quot;mixed project accepted&quot;</span><span class="p">)</span>
+<span class="nb">print</span><span class="p">(</span><span class="s2">&quot;memory conflict policy checks passed&quot;</span><span class="p">)</span>
+</code></pre>
+</div>
+
+<p>② 확인된 순서 1의 값 2와 순서 2의 값 4를 비교해요. 현재 값은 4이고 출처는 m2여야 해요. 순서 3의 추출 후보 9는 더 뒤에 있어도 확정 수정으로 사용하지 않아요.</p>
+
+<p>③ 같은 순서 2에 값 5를 추가해 실패 상황을 만들어요. 결과는 conflict이며 value를 임의로 반환하지 않아야 해요. 평균이나 첫 행 선택으로 모순을 숨기지 않아요.</p>
+
+<p>④ 같은 순서와 같은 값의 후보를 추가해요. resolved 상태로 같은 값을 반환하고 두 출처를 남겨요. 같은 내용의 반복과 실제 값 충돌을 구분하는 검사예요.</p>
+
+<p>⑤ 미확인 후보만 있거나 다른 프로젝트가 섞인 입력을 검사해요. 앞은 unresolved, 뒤는 오류예요. 두 경우 모두 정상적인 확정값을 만들어내지 않아야 해요.</p>
+
+<p>⑥ 규칙 문서에 전제를 적어요. 동일한 신뢰 경로의 순서이며 후보의 만료·삭제 검사는 앞 단계에서 수행됐다고 명시해요. 여러 사용자와 관리 문서가 충돌하는 상황은 별도의 권위와 적용 범위 판단이 필요해요.</p>
+
+<h2>Q&amp;A</h2>
+
+<h3>Q1. 가장 최신 시각을 고르면 안 되나요?</h3>
+
+<p>같은 대상과 신뢰 경로인지 먼저 확인해야 해요.<br />
+파일 수정 시각은 지시의 권위를 뜻하지 않아요.<br />
+이 예제는 확인된 이벤트 순서를 사용해요.<br />
+다른 출처를 단순 시간순으로 합치지 않아요.<br />
+선택 전제를 정책에 명시하세요.</p>
+
+<h3>Q2. conflict가 나오면 무조건 사용자에게 묻나요?</h3>
+
+<p>먼저 원문과 수집 오류를 조사할 수 있어요.<br />
+중복 저장이나 잘못된 순서일 수도 있어요.<br />
+독립적으로 가능한 작업은 계속할 수 있어요.<br />
+해결에 실제 선택이 필요할 때 필요한 질문을 해요.<br />
+충돌을 숨기고 임의 값을 사용하지 않아요.</p>
+
+<h3>Q3. 추출 후보는 쓸모가 없나요?</h3>
+
+<p>검토할 사실 후보로 유용해요.<br />
+확정 정보와 구분해서 표시하면 돼요.<br />
+원문과 의미를 확인하는 과정을 거칠 수 있어요.<br />
+확인되지 않은 값을 사용자 지시처럼 쓰지 않아요.<br />
+검토 결과와 전환 근거를 기록하세요.</p>
+
+<h2>정리: 선택할 근거가 없으면 충돌을 드러내요</h2>
+
+<ul>
+<li>같은 대상과 신뢰 경로의 후보끼리 비교해요.</li>
+<li>확인된 순서와 추출 후보를 구분해요.</li>
+<li>동점의 다른 값은 임의로 합치지 않아요.</li>
+</ul>
+
+<p>다음 글에서는 사용자가 확인한 정보와 자동 추출 정보를 더 자세히 구분해요. 충돌 정책과 반례를 저장해두고 검색 결과 해석에 적용해보세요.</p>
+
+<p>참고 자료: <a href="https://docs.python.org/3/library/functions.html">Python 내장 함수</a>, <a href="https://www.w3.org/TR/prov-dm/">W3C PROV 데이터 모델</a>.</p>
+
+<h2>참고 자료</h2>
+
+<ul>
+<li><a href="https://docs.python.org/3/library/functions.html">Python 내장 함수</a></li>
+<li><a href="https://www.w3.org/TR/prov-dm/">W3C PROV 데이터 모델</a></li>
+</ul>
+
+<p>원고 작성 기준일: 2026-09-20. 미래 게시 시 변경 가능한 제품 정보는 다시 확인하세요.</p>

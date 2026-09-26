@@ -1,0 +1,223 @@
+{
+  "hub": {
+    "id": "3e1ae940-8624-8114-9bb0-ec86c31331b1",
+    "url": "https://app.notion.com/p/3e1ae940862481149bb0ec86c31331b1?pvs=204",
+    "properties": {
+      "title": "W25 본문 원고 · Day169~175 · 티스토리 14편"
+    }
+  },
+  "pages": [
+    {
+      "id": "3e1ae940-8624-81fb-9232-ff52c9852d9c",
+      "url": "https://app.notion.com/p/3e1ae940862481fb9232ff52c9852d9c?pvs=204",
+      "properties": {
+        "title": "AI-D169-1 | 프롬프트를 코드처럼 버전 관리하기: 이름이 같은 내용 변경을 거절해요"
+      }
+    },
+    {
+      "id": "3e1ae940-8624-8144-9c9f-ec96a9dda6e4",
+      "url": "https://app.notion.com/p/3e1ae940862481449c9fec96a9dda6e4?pvs=204",
+      "properties": {
+        "title": "AI-D169-2 | 프롬프트의 작은 문구 변경이 회귀를 만드는 이유: 새 지시와 기존 조건의 충돌"
+      }
+    },
+    {
+      "id": "3e1ae940-8624-815e-a42c-d5400c288033",
+      "url": "https://app.notion.com/p/3e1ae9408624815ea42cd5400c288033?pvs=204",
+      "properties": {
+        "title": "AI-D170-1 | 프롬프트 변경 전후 비교하기: 같은 사례 ID와 입력을 짝지어 검사해요"
+      }
+    },
+    {
+      "id": "3e1ae940-8624-81a7-8f55-f0d0b0233ca8",
+      "url": "https://app.notion.com/p/3e1ae940862481a78f55f0d0b0233ca8?pvs=204",
+      "properties": {
+        "title": "AI-D170-2 | 모델 응답 변동과 프롬프트 효과 구분하기: 한 번의 성공으로 결론 내리지 않아요"
+      }
+    },
+    {
+      "id": "3e1ae940-8624-814a-879e-f0655cea55d1",
+      "url": "https://app.notion.com/p/3e1ae9408624814a879ef0655cea55d1?pvs=204",
+      "properties": {
+        "title": "AI-D171-1 | 필수 통과 사례와 허용 오차 정의하기: 평균 개선으로 중요한 회귀를 덮지 않아요"
+      }
+    },
+    {
+      "id": "3e1ae940-8624-81df-8c87-fff2ff0d1d93",
+      "url": "https://app.notion.com/p/3e1ae940862481df8c87fff2ff0d1d93?pvs=204",
+      "properties": {
+        "title": "AI-D171-2 | 평균 점수가 올라도 확인할 회귀: 입력 유형별 실패를 따로 살펴봐요"
+      }
+    },
+    {
+      "id": "3e1ae940-8624-81a1-92c0-f16f0b321bfa",
+      "url": "https://app.notion.com/p/3e1ae940862481a192c0f16f0b321bfa?pvs=204",
+      "properties": {
+        "title": "AI-D172-1 | 응답 형식 회귀 검사 만들기: 정상 출력과 과거 실패를 함께 실행해요"
+      }
+    },
+    {
+      "id": "3e1ae940-8624-8148-ad74-f1aa4e21bdc0",
+      "url": "https://app.notion.com/p/3e1ae94086248148ad74f1aa4e21bdc0?pvs=204",
+      "properties": {
+        "title": "AI-D172-2 | 회귀 검사에서 정답 문자열을 쓰는 기준: 형식 값과 자유로운 문장을 구분해요"
+      }
+    },
+    {
+      "id": "3e1ae940-8624-81d6-8e89-da9a4d972bdc",
+      "url": "https://app.notion.com/p/3e1ae940862481d68e89da9a4d972bdc?pvs=204",
+      "properties": {
+        "title": "AI-D173-1 | 프롬프트 변경 이유와 되돌릴 조건 기록하기: 실패했을 때 판단을 다시 만들지 않아요"
+      }
+    },
+    {
+      "id": "3e1ae940-8624-819f-ba6c-d92c956ec6f5",
+      "url": "https://app.notion.com/p/3e1ae9408624819fba6cd92c956ec6f5?pvs=204",
+      "properties": {
+        "title": "AI-D173-2 | 프롬프트·모델·데이터를 동시에 바꿀 때: 좋아진 이유를 설명할 수 있나요"
+      }
+    },
+    {
+      "id": "3e1ae940-8624-81bd-8126-c850de8e8880",
+      "url": "https://app.notion.com/p/3e1ae940862481bd8126c850de8e8880?pvs=204",
+      "properties": {
+        "title": "AI-D174-1 | 평가를 통과한 프롬프트 후보 선택하기: 실행 근거와 내용 해시를 연결해요"
+      }
+    },
+    {
+      "id": "3e1ae940-8624-81ae-8893-d7d608c67583",
+      "url": "https://app.notion.com/p/3e1ae940862481ae8893d7d608c67583?pvs=204",
+      "properties": {
+        "title": "AI-D174-2 | 회귀 검사 통과와 운영 품질의 차이: 검사하지 않은 조건을 함께 남겨요"
+      }
+    },
+    {
+      "id": "3e1ae940-8624-8111-8d4d-dfc08ecbd4d5",
+      "url": "https://app.notion.com/p/3e1ae940862481118d4ddfc08ecbd4d5?pvs=204",
+      "properties": {
+        "title": "AI-D175-1 | 프롬프트 버전과 회귀 검사 주간 정리: 변경 후보를 검증 근거와 묶어요"
+      }
+    },
+    {
+      "id": "3e1ae940-8624-8168-a806-c3b7b5688507",
+      "url": "https://app.notion.com/p/3e1ae94086248168a806c3b7b5688507?pvs=204",
+      "properties": {
+        "title": "AI-D175-2 | 프롬프트 회귀 검사 셀프 점검: 변경·비교·통과의 의미 구분하기"
+      }
+    }
+  ],
+  "readback": [
+    {
+      "id": "3e1ae940-8624-81fb-9232-ff52c9852d9c",
+      "qa": 3,
+      "exercise": true,
+      "settings": true,
+      "conclusion": true,
+      "truncated": false
+    },
+    {
+      "id": "3e1ae940-8624-8144-9c9f-ec96a9dda6e4",
+      "qa": 3,
+      "exercise": true,
+      "settings": true,
+      "conclusion": true,
+      "truncated": false
+    },
+    {
+      "id": "3e1ae940-8624-815e-a42c-d5400c288033",
+      "qa": 3,
+      "exercise": true,
+      "settings": true,
+      "conclusion": true,
+      "truncated": false
+    },
+    {
+      "id": "3e1ae940-8624-81a7-8f55-f0d0b0233ca8",
+      "qa": 3,
+      "exercise": true,
+      "settings": true,
+      "conclusion": true,
+      "truncated": false
+    },
+    {
+      "id": "3e1ae940-8624-814a-879e-f0655cea55d1",
+      "qa": 3,
+      "exercise": true,
+      "settings": true,
+      "conclusion": true,
+      "truncated": false
+    },
+    {
+      "id": "3e1ae940-8624-81df-8c87-fff2ff0d1d93",
+      "qa": 3,
+      "exercise": true,
+      "settings": true,
+      "conclusion": true,
+      "truncated": false
+    },
+    {
+      "id": "3e1ae940-8624-81a1-92c0-f16f0b321bfa",
+      "qa": 3,
+      "exercise": true,
+      "settings": true,
+      "conclusion": true,
+      "truncated": false
+    },
+    {
+      "id": "3e1ae940-8624-8148-ad74-f1aa4e21bdc0",
+      "qa": 3,
+      "exercise": true,
+      "settings": true,
+      "conclusion": true,
+      "truncated": false
+    },
+    {
+      "id": "3e1ae940-8624-81d6-8e89-da9a4d972bdc",
+      "qa": 3,
+      "exercise": true,
+      "settings": true,
+      "conclusion": true,
+      "truncated": false
+    },
+    {
+      "id": "3e1ae940-8624-819f-ba6c-d92c956ec6f5",
+      "qa": 3,
+      "exercise": true,
+      "settings": true,
+      "conclusion": true,
+      "truncated": false
+    },
+    {
+      "id": "3e1ae940-8624-81bd-8126-c850de8e8880",
+      "qa": 3,
+      "exercise": true,
+      "settings": true,
+      "conclusion": true,
+      "truncated": false
+    },
+    {
+      "id": "3e1ae940-8624-81ae-8893-d7d608c67583",
+      "qa": 3,
+      "exercise": true,
+      "settings": true,
+      "conclusion": true,
+      "truncated": false
+    },
+    {
+      "id": "3e1ae940-8624-8111-8d4d-dfc08ecbd4d5",
+      "qa": 3,
+      "exercise": true,
+      "settings": true,
+      "conclusion": true,
+      "truncated": false
+    },
+    {
+      "id": "3e1ae940-8624-8168-a806-c3b7b5688507",
+      "qa": 3,
+      "exercise": true,
+      "settings": true,
+      "conclusion": true,
+      "truncated": false
+    }
+  ]
+}

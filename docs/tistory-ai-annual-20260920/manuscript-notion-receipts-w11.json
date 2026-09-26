@@ -1,0 +1,223 @@
+{
+  "hub": {
+    "id": "3e1ae940-8624-81dd-97d8-d0ac799ada9a",
+    "url": "https://app.notion.com/p/3e1ae940862481dd97d8d0ac799ada9a?pvs=204",
+    "properties": {
+      "title": "W11 본문 원고 · Day71~77 · 티스토리 14편"
+    }
+  },
+  "pages": [
+    {
+      "id": "3e1ae940-8624-81a7-8ac3-d1a99e40f0aa",
+      "url": "https://app.notion.com/p/3e1ae940862481a78ac3d1a99e40f0aa?pvs=204",
+      "properties": {
+        "title": "AI-D071-1 | n8n이란 무엇인가: AI 자동화를 노드와 데이터 흐름으로 이해하기"
+      }
+    },
+    {
+      "id": "3e1ae940-8624-8145-b6b4-cff492ca4518",
+      "url": "https://app.notion.com/p/3e1ae94086248145b6b4cff492ca4518?pvs=204",
+      "properties": {
+        "title": "AI-D071-2 | 노코드 자동화의 한계: 코딩 대신 먼저 정해야 할 네 가지 기준"
+      }
+    },
+    {
+      "id": "3e1ae940-8624-8124-a665-ec0a7f9a428a",
+      "url": "https://app.notion.com/p/3e1ae94086248124a665ec0a7f9a428a?pvs=204",
+      "properties": {
+        "title": "AI-D072-1 | n8n 시작하기: 사용 환경을 고르고 첫 수동 워크플로우 실행하기"
+      }
+    },
+    {
+      "id": "3e1ae940-8624-8119-9196-d0fb5632ab16",
+      "url": "https://app.notion.com/p/3e1ae940862481199196d0fb5632ab16?pvs=204",
+      "properties": {
+        "title": "AI-D072-2 | n8n 오류 해결의 출발점: 실행 기록에서 입력과 실패 지점 찾기"
+      }
+    },
+    {
+      "id": "3e1ae940-8624-8198-a297-e0695d5b4042",
+      "url": "https://app.notion.com/p/3e1ae94086248198a297e0695d5b4042?pvs=204",
+      "properties": {
+        "title": "AI-D073-1 | n8n AI 이메일 자동화 설계: 응답을 발송 가능한 초안으로 바꾸기"
+      }
+    },
+    {
+      "id": "3e1ae940-8624-81ab-aef2-e780af9bb15e",
+      "url": "https://app.notion.com/p/3e1ae940862481abaef2e780af9bb15e?pvs=204",
+      "properties": {
+        "title": "AI-D073-2 | 자동 이메일 발송 전 사람 승인 넣기: 대기와 승인 조건을 구분하는 법"
+      }
+    },
+    {
+      "id": "3e1ae940-8624-81aa-9d95-f8f4017937a8",
+      "url": "https://app.notion.com/p/3e1ae940862481aa9d95f8f4017937a8?pvs=204",
+      "properties": {
+        "title": "AI-D074-1 | Make 시작하기: 시나리오와 매핑을 n8n과 비교해 이해하기"
+      }
+    },
+    {
+      "id": "3e1ae940-8624-81e5-8a90-f391863405ea",
+      "url": "https://app.notion.com/p/3e1ae940862481e58a90f391863405ea?pvs=204",
+      "properties": {
+        "title": "AI-D074-2 | n8n·Make·Zapier 비교: 앱 개수보다 먼저 확인할 연결 조건"
+      }
+    },
+    {
+      "id": "3e1ae940-8624-8116-958a-f07d42f806f8",
+      "url": "https://app.notion.com/p/3e1ae94086248116958af07d42f806f8?pvs=204",
+      "properties": {
+        "title": "AI-D075-1 | AI 자동화 에러 처리: 재시도할 실패와 알릴 실패를 구분하기"
+      }
+    },
+    {
+      "id": "3e1ae940-8624-8193-96a0-c9c656915ce5",
+      "url": "https://app.notion.com/p/3e1ae9408624819396a0c9c656915ce5?pvs=204",
+      "properties": {
+        "title": "AI-D075-2 | 무한 재시도 막기: 총 시도 횟수와 중단 조건을 코드로 확인하기"
+      }
+    },
+    {
+      "id": "3e1ae940-8624-8132-a4c1-e37379b1d0ab",
+      "url": "https://app.notion.com/p/3e1ae94086248132a4c1e37379b1d0ab?pvs=204",
+      "properties": {
+        "title": "AI-D076-1 | RSS와 n8n으로 AI 요약 초안 만들기: 티스토리 발행 전까지 연결하기"
+      }
+    },
+    {
+      "id": "3e1ae940-8624-8121-8a09-d6cf037cffc7",
+      "url": "https://app.notion.com/p/3e1ae940862481218a09d6cf037cffc7?pvs=204",
+      "properties": {
+        "title": "AI-D076-2 | 자동 생성 글의 검수는 어디에 둘까: 초안부터 티스토리 공개 전까지"
+      }
+    },
+    {
+      "id": "3e1ae940-8624-81b7-ae4b-ddef78aafef4",
+      "url": "https://app.notion.com/p/3e1ae940862481b7ae4bddef78aafef4?pvs=204",
+      "properties": {
+        "title": "AI-D077-1 | n8n·Make·Zapier 주간 정리: 기능 비교표에 검증 범위를 함께 남기기"
+      }
+    },
+    {
+      "id": "3e1ae940-8624-81dc-9cbf-faa2afb1d5c2",
+      "url": "https://app.notion.com/p/3e1ae940862481dc9cbffaa2afb1d5c2?pvs=204",
+      "properties": {
+        "title": "AI-D077-2 | 내 반복 업무도 노코드로 자동화할 수 있을까: 다섯 질문으로 범위 정하기"
+      }
+    }
+  ],
+  "readback": [
+    {
+      "id": "3e1ae940-8624-81a7-8ac3-d1a99e40f0aa",
+      "qa": 3,
+      "exercise": true,
+      "settings": true,
+      "conclusion": true,
+      "truncated": false
+    },
+    {
+      "id": "3e1ae940-8624-8145-b6b4-cff492ca4518",
+      "qa": 3,
+      "exercise": true,
+      "settings": true,
+      "conclusion": true,
+      "truncated": false
+    },
+    {
+      "id": "3e1ae940-8624-8124-a665-ec0a7f9a428a",
+      "qa": 3,
+      "exercise": true,
+      "settings": true,
+      "conclusion": true,
+      "truncated": false
+    },
+    {
+      "id": "3e1ae940-8624-8119-9196-d0fb5632ab16",
+      "qa": 3,
+      "exercise": true,
+      "settings": true,
+      "conclusion": true,
+      "truncated": false
+    },
+    {
+      "id": "3e1ae940-8624-8198-a297-e0695d5b4042",
+      "qa": 3,
+      "exercise": true,
+      "settings": true,
+      "conclusion": true,
+      "truncated": false
+    },
+    {
+      "id": "3e1ae940-8624-81ab-aef2-e780af9bb15e",
+      "qa": 3,
+      "exercise": true,
+      "settings": true,
+      "conclusion": true,
+      "truncated": false
+    },
+    {
+      "id": "3e1ae940-8624-81aa-9d95-f8f4017937a8",
+      "qa": 3,
+      "exercise": true,
+      "settings": true,
+      "conclusion": true,
+      "truncated": false
+    },
+    {
+      "id": "3e1ae940-8624-81e5-8a90-f391863405ea",
+      "qa": 3,
+      "exercise": true,
+      "settings": true,
+      "conclusion": true,
+      "truncated": false
+    },
+    {
+      "id": "3e1ae940-8624-8116-958a-f07d42f806f8",
+      "qa": 3,
+      "exercise": true,
+      "settings": true,
+      "conclusion": true,
+      "truncated": false
+    },
+    {
+      "id": "3e1ae940-8624-8193-96a0-c9c656915ce5",
+      "qa": 3,
+      "exercise": true,
+      "settings": true,
+      "conclusion": true,
+      "truncated": false
+    },
+    {
+      "id": "3e1ae940-8624-8132-a4c1-e37379b1d0ab",
+      "qa": 3,
+      "exercise": true,
+      "settings": true,
+      "conclusion": true,
+      "truncated": false
+    },
+    {
+      "id": "3e1ae940-8624-8121-8a09-d6cf037cffc7",
+      "qa": 3,
+      "exercise": true,
+      "settings": true,
+      "conclusion": true,
+      "truncated": false
+    },
+    {
+      "id": "3e1ae940-8624-81b7-ae4b-ddef78aafef4",
+      "qa": 3,
+      "exercise": true,
+      "settings": true,
+      "conclusion": true,
+      "truncated": false
+    },
+    {
+      "id": "3e1ae940-8624-81dc-9cbf-faa2afb1d5c2",
+      "qa": 3,
+      "exercise": true,
+      "settings": true,
+      "conclusion": true,
+      "truncated": false
+    }
+  ]
+}

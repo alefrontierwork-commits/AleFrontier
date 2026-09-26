@@ -1,0 +1,543 @@
+{
+  "target": 730,
+  "packaged": 730,
+  "uploaded": 730,
+  "readback_confirmed": 730,
+  "not_packaged": 0,
+  "packaged_not_uploaded": [],
+  "uploaded_not_readback": [],
+  "duplicate_titles": [],
+  "duplicate_bodies": [],
+  "repeated_long_paragraphs": [
+    {
+      "ids": [
+        "AI-D087-2",
+        "AI-D090-2"
+      ],
+      "text": "- [Git: Recording Changes to the Repository](https://git-scm.com/book/en/v2/Git-Basics-Recording-Changes-to-the-Repository) - [Claude Code: Common workflows](https://code.claude.com/docs/en/common-workflows)"
+    },
+    {
+      "ids": [
+        "AI-D129-1",
+        "AI-D131-1"
+      ],
+      "text": "참고 자료: [Python JSON](https://docs.python.org/3/library/json.html), [Python copy](https://docs.python.org/3/library/copy.html)."
+    },
+    {
+      "ids": [
+        "AI-D134-1",
+        "AI-D134-2"
+      ],
+      "text": "참고 자료: [Anthropic 문맥 엔지니어링](https://www.anthropic.com/engineering/effective-context-engineering-for-ai-agents), [W3C PROV 개요](https://www.w3.org/TR/2013/NOTE-prov-overview-20130430/)."
+    },
+    {
+      "ids": [
+        "AI-D135-2",
+        "AI-D142-2",
+        "AI-D146-2"
+      ],
+      "text": "참고 자료: [Anthropic 문맥 엔지니어링](https://www.anthropic.com/engineering/effective-context-engineering-for-ai-agents), [W3C PROV 데이터 모델](https://www.w3.org/TR/prov-dm/)."
+    },
+    {
+      "ids": [
+        "AI-D138-2",
+        "AI-D140-2",
+        "AI-D141-2",
+        "AI-D143-2",
+        "AI-D144-2"
+      ],
+      "text": "참고 자료: [W3C PROV 데이터 모델](https://www.w3.org/TR/prov-dm/), [Anthropic 문맥 엔지니어링](https://www.anthropic.com/engineering/effective-context-engineering-for-ai-agents)."
+    },
+    {
+      "ids": [
+        "AI-D139-2",
+        "AI-D145-2"
+      ],
+      "text": "참고 자료: [W3C PROV 데이터 모델](https://www.w3.org/TR/prov-dm/), [W3C PROV 개요](https://www.w3.org/TR/2013/NOTE-prov-overview-20130430/)."
+    },
+    {
+      "ids": [
+        "AI-D142-1",
+        "AI-D147-2"
+      ],
+      "text": "참고 자료: [Python datetime](https://docs.python.org/3/library/datetime.html), [W3C PROV 데이터 모델](https://www.w3.org/TR/prov-dm/)."
+    },
+    {
+      "ids": [
+        "AI-D148-1",
+        "AI-D154-2"
+      ],
+      "text": "참고 자료: [Stanford 정보 검색 평가](https://nlp.stanford.edu/IR-book/html/htmledition/information-retrieval-system-evaluation-1.html), [Stanford 정밀도와 재현율](https://nlp.stanford.edu/IR-book/html/htmledition/evaluation-of-unranked-retrieval-sets-1.html)."
+    },
+    {
+      "ids": [
+        "AI-D149-2",
+        "AI-D153-2"
+      ],
+      "text": "참고 자료: [Stanford 정보 검색 평가](https://nlp.stanford.edu/IR-book/html/htmledition/information-retrieval-system-evaluation-1.html), [Anthropic 문맥 엔지니어링](https://www.anthropic.com/engineering/effective-context-engineering-for-ai-agents)."
+    },
+    {
+      "ids": [
+        "AI-D155-1",
+        "AI-D157-1",
+        "AI-D172-2",
+        "AI-D175-2"
+      ],
+      "text": "참고 자료: [Anthropic 에이전트 평가](https://www.anthropic.com/engineering/demystifying-evals-for-ai-agents), [Python unittest](https://docs.python.org/3/library/unittest.html)."
+    },
+    {
+      "ids": [
+        "AI-D155-2",
+        "AI-D156-2",
+        "AI-D161-2",
+        "AI-D171-2"
+      ],
+      "text": "참고 자료: [Anthropic 에이전트 평가](https://www.anthropic.com/engineering/demystifying-evals-for-ai-agents), [Stanford 정보 검색 평가](https://nlp.stanford.edu/IR-book/html/htmledition/information-retrieval-system-evaluation-1.html)."
+    },
+    {
+      "ids": [
+        "AI-D158-1",
+        "AI-D318-1"
+      ],
+      "text": "참고 자료: [Python 문자열 메서드](https://docs.python.org/3/library/stdtypes.html), [Anthropic 에이전트 평가](https://www.anthropic.com/engineering/demystifying-evals-for-ai-agents)."
+    },
+    {
+      "ids": [
+        "AI-D158-2",
+        "AI-D161-1",
+        "AI-D165-2",
+        "AI-D168-1",
+        "AI-D173-2",
+        "AI-D175-1",
+        "AI-D182-1"
+      ],
+      "text": "참고 자료: [Anthropic 에이전트 평가](https://www.anthropic.com/engineering/demystifying-evals-for-ai-agents), [W3C 데이터 출처 모델](https://www.w3.org/TR/prov-dm/)."
+    },
+    {
+      "ids": [
+        "AI-D160-2",
+        "AI-D169-2",
+        "AI-D316-1"
+      ],
+      "text": "참고 자료: [Anthropic 효과적인 에이전트 구축](https://www.anthropic.com/engineering/building-effective-agents), [Anthropic 에이전트 평가](https://www.anthropic.com/engineering/demystifying-evals-for-ai-agents)."
+    },
+    {
+      "ids": [
+        "AI-D163-1",
+        "AI-D165-1",
+        "AI-D170-1",
+        "AI-D171-1"
+      ],
+      "text": "참고 자료: [Python 기본 자료형](https://docs.python.org/3/library/stdtypes.html), [Anthropic 에이전트 평가](https://www.anthropic.com/engineering/demystifying-evals-for-ai-agents)."
+    },
+    {
+      "ids": [
+        "AI-D166-2",
+        "AI-D174-2",
+        "AI-D181-1",
+        "AI-D318-2"
+      ],
+      "text": "참고 자료: [Anthropic 에이전트 평가](https://www.anthropic.com/engineering/demystifying-evals-for-ai-agents), [Google SRE 모니터링](https://sre.google/sre-book/monitoring-distributed-systems/)."
+    },
+    {
+      "ids": [
+        "AI-D167-1",
+        "AI-D168-2"
+      ],
+      "text": "참고 자료: [Python 기본 자료형](https://docs.python.org/3/library/stdtypes.html), [Anthropic 에이전트 평가](https://www.anthropic.com/engineering/demystifying-evals-for-ai-agents), [OWASP 권한 검사](https://cheatsheetseries.owasp.org/cheatsheets/Authorization_Cheat_Sheet.html)."
+    },
+    {
+      "ids": [
+        "AI-D173-1",
+        "AI-D180-2"
+      ],
+      "text": "참고 자료: [W3C 데이터 출처 모델](https://www.w3.org/TR/prov-dm/), [Anthropic 에이전트 평가](https://www.anthropic.com/engineering/demystifying-evals-for-ai-agents)."
+    },
+    {
+      "ids": [
+        "AI-D183-2",
+        "AI-D187-1",
+        "AI-D187-2"
+      ],
+      "text": "참고 자료: [Python Decimal](https://docs.python.org/3/library/decimal.html), [W3C 데이터 출처 모델](https://www.w3.org/TR/prov-dm/)."
+    },
+    {
+      "ids": [
+        "AI-D186-1",
+        "AI-D188-1"
+      ],
+      "text": "참고 자료: [Python Decimal](https://docs.python.org/3/library/decimal.html), [Google SRE 모니터링](https://sre.google/sre-book/monitoring-distributed-systems/)."
+    },
+    {
+      "ids": [
+        "AI-D189-1",
+        "AI-D189-2"
+      ],
+      "text": "참고 자료: [Python time](https://docs.python.org/3/library/time.html), [Python Decimal](https://docs.python.org/3/library/decimal.html), [Google SRE 모니터링](https://sre.google/sre-book/monitoring-distributed-systems/)."
+    },
+    {
+      "ids": [
+        "AI-D225-2",
+        "AI-D229-1"
+      ],
+      "text": "참고 자료: [OWASP Secrets Management Cheat Sheet](https://cheatsheetseries.owasp.org/cheatsheets/Secrets_Management_Cheat_Sheet.html)."
+    },
+    {
+      "ids": [
+        "AI-D320-1",
+        "AI-D327-1"
+      ],
+      "text": "- [Python hashlib](https://docs.python.org/3/library/hashlib.html) - [Python json](https://docs.python.org/3/library/json.html)"
+    },
+    {
+      "ids": [
+        "AI-D321-2",
+        "AI-D325-2",
+        "AI-D327-2"
+      ],
+      "text": "- [W3C PROV 개요](https://www.w3.org/TR/2013/NOTE-prov-overview-20130430/) - [Google SRE: 분산 시스템 모니터링](https://sre.google/sre-book/monitoring-distributed-systems/)"
+    },
+    {
+      "ids": [
+        "AI-D323-1",
+        "AI-D328-1"
+      ],
+      "text": "- [Python 내장 자료형](https://docs.python.org/3/library/stdtypes.html) - [Google SRE: 분산 시스템 모니터링](https://sre.google/sre-book/monitoring-distributed-systems/)"
+    },
+    {
+      "ids": [
+        "AI-D328-2",
+        "AI-D329-1"
+      ],
+      "text": "- [W3C PROV 데이터 모델](https://www.w3.org/TR/prov-dm/) - [Google SRE: 분산 시스템 모니터링](https://sre.google/sre-book/monitoring-distributed-systems/)"
+    },
+    {
+      "ids": [
+        "AI-D334-1",
+        "AI-D335-2"
+      ],
+      "text": "- [Google Technical Writing: Audience](https://developers.google.com/tech-writing/one/audience) - [Microsoft: Architecture decision record](https://learn.microsoft.com/en-us/azure/well-architected/architect-role/architecture-decision-record)"
+    }
+  ],
+  "weeks": [
+    {
+      "receipt": "manuscript-notion-receipts-w01.json",
+      "hub": "https://app.notion.com/p/3e1ae9408624814a9c14c0036d42f7d7?pvs=204",
+      "uploaded": 14,
+      "readback_confirmed": 14
+    },
+    {
+      "receipt": "manuscript-notion-receipts-w02.json",
+      "hub": "https://app.notion.com/p/3e1ae940862481748e41cd0037e45999?pvs=204",
+      "uploaded": 14,
+      "readback_confirmed": 14
+    },
+    {
+      "receipt": "manuscript-notion-receipts-w03.json",
+      "hub": "https://app.notion.com/p/3e1ae940862481aebe5dd60ab4567dbf?pvs=204",
+      "uploaded": 14,
+      "readback_confirmed": 14
+    },
+    {
+      "receipt": "manuscript-notion-receipts-w04.json",
+      "hub": "https://app.notion.com/p/3e1ae94086248167a1a0ea8240341e8c?pvs=204",
+      "uploaded": 14,
+      "readback_confirmed": 14
+    },
+    {
+      "receipt": "manuscript-notion-receipts-w05.json",
+      "hub": "https://app.notion.com/p/3e1ae94086248184bf6cf5a47aefca95?pvs=204",
+      "uploaded": 14,
+      "readback_confirmed": 14
+    },
+    {
+      "receipt": "manuscript-notion-receipts-w06.json",
+      "hub": "https://app.notion.com/p/3e1ae9408624813ea2a8d9695d10038a?pvs=204",
+      "uploaded": 14,
+      "readback_confirmed": 14
+    },
+    {
+      "receipt": "manuscript-notion-receipts-w07.json",
+      "hub": "https://app.notion.com/p/3e1ae940862481a7b2dcff00379a98d9?pvs=204",
+      "uploaded": 14,
+      "readback_confirmed": 14
+    },
+    {
+      "receipt": "manuscript-notion-receipts-w08.json",
+      "hub": "https://app.notion.com/p/3e1ae940862481eea4d4d2c7fc9eb501?pvs=204",
+      "uploaded": 14,
+      "readback_confirmed": 14
+    },
+    {
+      "receipt": "manuscript-notion-receipts-w09.json",
+      "hub": "https://app.notion.com/p/3e1ae9408624810592aecceca2e248e0?pvs=204",
+      "uploaded": 14,
+      "readback_confirmed": 14
+    },
+    {
+      "receipt": "manuscript-notion-receipts-w10.json",
+      "hub": "https://app.notion.com/p/3e1ae9408624815ca0c5da7c9a85ed78?pvs=204",
+      "uploaded": 14,
+      "readback_confirmed": 14
+    },
+    {
+      "receipt": "manuscript-notion-receipts-w11.json",
+      "hub": "https://app.notion.com/p/3e1ae940862481dd97d8d0ac799ada9a?pvs=204",
+      "uploaded": 14,
+      "readback_confirmed": 14
+    },
+    {
+      "receipt": "manuscript-notion-receipts-w12.json",
+      "hub": "https://app.notion.com/p/3e1ae9408624819db458c98cfa115769?pvs=204",
+      "uploaded": 14,
+      "readback_confirmed": 14
+    },
+    {
+      "receipt": "manuscript-notion-receipts-w13.json",
+      "hub": "https://app.notion.com/p/3e1ae9408624813498f3ef386c59ea57?pvs=204",
+      "uploaded": 14,
+      "readback_confirmed": 14
+    },
+    {
+      "receipt": "manuscript-notion-receipts-w14.json",
+      "hub": "https://app.notion.com/p/3e1ae9408624810a8949c798392d070d?pvs=204",
+      "uploaded": 14,
+      "readback_confirmed": 14
+    },
+    {
+      "receipt": "manuscript-notion-receipts-w15.json",
+      "hub": "https://app.notion.com/p/3e1ae94086248188af60d2d3d72003c2?pvs=204",
+      "uploaded": 14,
+      "readback_confirmed": 14
+    },
+    {
+      "receipt": "manuscript-notion-receipts-w16.json",
+      "hub": "https://app.notion.com/p/3e1ae940862481029488d0b659ad6221?pvs=204",
+      "uploaded": 14,
+      "readback_confirmed": 14
+    },
+    {
+      "receipt": "manuscript-notion-receipts-w17.json",
+      "hub": "https://app.notion.com/p/3e1ae94086248121b221c0d12c662b06?pvs=204",
+      "uploaded": 14,
+      "readback_confirmed": 14
+    },
+    {
+      "receipt": "manuscript-notion-receipts-w18.json",
+      "hub": "https://app.notion.com/p/3e1ae9408624819f95eee7bac30d0fa6?pvs=204",
+      "uploaded": 14,
+      "readback_confirmed": 14
+    },
+    {
+      "receipt": "manuscript-notion-receipts-w19.json",
+      "hub": "https://app.notion.com/p/3e1ae940862481529b2fe1a2508b0dc1?pvs=204",
+      "uploaded": 14,
+      "readback_confirmed": 14
+    },
+    {
+      "receipt": "manuscript-notion-receipts-w20.json",
+      "hub": "https://app.notion.com/p/3e1ae94086248196ae9add8e0a90009d?pvs=204",
+      "uploaded": 14,
+      "readback_confirmed": 14
+    },
+    {
+      "receipt": "manuscript-notion-receipts-w21.json",
+      "hub": "https://app.notion.com/p/3e1ae9408624810fa596e48eef4857f3?pvs=204",
+      "uploaded": 14,
+      "readback_confirmed": 14
+    },
+    {
+      "receipt": "manuscript-notion-receipts-w22.json",
+      "hub": "https://app.notion.com/p/3e1ae9408624814db7b8c0a83e1c3579?pvs=204",
+      "uploaded": 14,
+      "readback_confirmed": 14
+    },
+    {
+      "receipt": "manuscript-notion-receipts-w23.json",
+      "hub": "https://app.notion.com/p/3e1ae940862481d18ab9f17171f5d6cd?pvs=204",
+      "uploaded": 14,
+      "readback_confirmed": 14
+    },
+    {
+      "receipt": "manuscript-notion-receipts-w24.json",
+      "hub": "https://app.notion.com/p/3e1ae940862481ff88b6ed754d90c617?pvs=204",
+      "uploaded": 14,
+      "readback_confirmed": 14
+    },
+    {
+      "receipt": "manuscript-notion-receipts-w25.json",
+      "hub": "https://app.notion.com/p/3e1ae940862481149bb0ec86c31331b1?pvs=204",
+      "uploaded": 14,
+      "readback_confirmed": 14
+    },
+    {
+      "receipt": "manuscript-notion-receipts-w26.json",
+      "hub": "https://app.notion.com/p/3e1ae94086248131a14ec43d7e2f2cd8?pvs=204",
+      "uploaded": 14,
+      "readback_confirmed": 14
+    },
+    {
+      "receipt": "manuscript-notion-receipts-w27.json",
+      "hub": "https://app.notion.com/p/3e2ae94086248136af4dce106f377c42?pvs=204",
+      "uploaded": 14,
+      "readback_confirmed": 14
+    },
+    {
+      "receipt": "manuscript-notion-receipts-w28.json",
+      "hub": "https://app.notion.com/p/3e1ae94086248157adcfea03524359fa?pvs=204",
+      "uploaded": 14,
+      "readback_confirmed": 14
+    },
+    {
+      "receipt": "manuscript-notion-receipts-w29.json",
+      "hub": "https://app.notion.com/p/3e1ae940862481ad829cd637a50c8301?pvs=204",
+      "uploaded": 14,
+      "readback_confirmed": 14
+    },
+    {
+      "receipt": "manuscript-notion-receipts-w30.json",
+      "hub": "https://app.notion.com/p/3e1ae940862481cd863fc31342e4d790?pvs=204",
+      "uploaded": 14,
+      "readback_confirmed": 14
+    },
+    {
+      "receipt": "manuscript-notion-receipts-w31.json",
+      "hub": "https://app.notion.com/p/3e1ae940862481ffa5a9f35984b105d4?pvs=204",
+      "uploaded": 14,
+      "readback_confirmed": 14
+    },
+    {
+      "receipt": "manuscript-notion-receipts-w32.json",
+      "hub": "https://app.notion.com/p/3e1ae9408624812aae4fea2ac02f0e03?pvs=204",
+      "uploaded": 14,
+      "readback_confirmed": 14
+    },
+    {
+      "receipt": "manuscript-notion-receipts-w33.json",
+      "hub": "https://app.notion.com/p/3e1ae9408624818abea2e42d1c2db4b0?pvs=204",
+      "uploaded": 14,
+      "readback_confirmed": 14
+    },
+    {
+      "receipt": "manuscript-notion-receipts-w34.json",
+      "hub": "https://app.notion.com/p/3e1ae9408624810383c2e447140126e5?pvs=204",
+      "uploaded": 14,
+      "readback_confirmed": 14
+    },
+    {
+      "receipt": "manuscript-notion-receipts-w35.json",
+      "hub": "https://app.notion.com/p/3e1ae94086248124905ecf424b88a82f?pvs=204",
+      "uploaded": 14,
+      "readback_confirmed": 14
+    },
+    {
+      "receipt": "manuscript-notion-receipts-w36.json",
+      "hub": "https://app.notion.com/p/3e1ae9408624819db72fc0ba63b8f6a7?pvs=204",
+      "uploaded": 14,
+      "readback_confirmed": 14
+    },
+    {
+      "receipt": "manuscript-notion-receipts-w37.json",
+      "hub": "https://app.notion.com/p/3e1ae94086248119a234c0e3fee1c4a8?pvs=204",
+      "uploaded": 14,
+      "readback_confirmed": 14
+    },
+    {
+      "receipt": "manuscript-notion-receipts-w38.json",
+      "hub": "https://app.notion.com/p/3e1ae940862481a5be45c91dcc951900?pvs=204",
+      "uploaded": 14,
+      "readback_confirmed": 14
+    },
+    {
+      "receipt": "manuscript-notion-receipts-w39.json",
+      "hub": "https://app.notion.com/p/3e1ae9408624819d9771e540e8a69bac?pvs=204",
+      "uploaded": 14,
+      "readback_confirmed": 14
+    },
+    {
+      "receipt": "manuscript-notion-receipts-w40.json",
+      "hub": "https://app.notion.com/p/3e1ae940862481998e05cbc375b82e05?pvs=204",
+      "uploaded": 14,
+      "readback_confirmed": 14
+    },
+    {
+      "receipt": "manuscript-notion-receipts-w41.json",
+      "hub": "https://app.notion.com/p/3e1ae94086248146880df75faf92b867?pvs=204",
+      "uploaded": 14,
+      "readback_confirmed": 14
+    },
+    {
+      "receipt": "manuscript-notion-receipts-w42.json",
+      "hub": "https://app.notion.com/p/3e1ae9408624814b9d05fbf1108e207d?pvs=204",
+      "uploaded": 14,
+      "readback_confirmed": 14
+    },
+    {
+      "receipt": "manuscript-notion-receipts-w43.json",
+      "hub": "https://app.notion.com/p/3e1ae940862481708cffca5269e6169c?pvs=204",
+      "uploaded": 14,
+      "readback_confirmed": 14
+    },
+    {
+      "receipt": "manuscript-notion-receipts-w44.json",
+      "hub": "https://app.notion.com/p/3e1ae9408624813a99ffc3a43f82ad0b?pvs=204",
+      "uploaded": 14,
+      "readback_confirmed": 14
+    },
+    {
+      "receipt": "manuscript-notion-receipts-w45.json",
+      "hub": "https://app.notion.com/p/3e1ae9408624813697abc5f743831e97?pvs=204",
+      "uploaded": 14,
+      "readback_confirmed": 14
+    },
+    {
+      "receipt": "manuscript-notion-receipts-w46.json",
+      "hub": "https://app.notion.com/p/3e2ae94086248131b3bee01bdfc8a2d5?pvs=204",
+      "uploaded": 14,
+      "readback_confirmed": 14
+    },
+    {
+      "receipt": "manuscript-notion-receipts-w47.json",
+      "hub": "https://app.notion.com/p/3e2ae940862481bcb0bed5a3f384f9cf?pvs=204",
+      "uploaded": 14,
+      "readback_confirmed": 14
+    },
+    {
+      "receipt": "manuscript-notion-receipts-w48.json",
+      "hub": "https://app.notion.com/p/3e2ae940862481e8a5e8f714119447c6?pvs=204",
+      "uploaded": 14,
+      "readback_confirmed": 14
+    },
+    {
+      "receipt": "manuscript-notion-receipts-w49.json",
+      "hub": "https://app.notion.com/p/3e1ae940862481d79a64e68f3b346d58?pvs=204",
+      "uploaded": 14,
+      "readback_confirmed": 14
+    },
+    {
+      "receipt": "manuscript-notion-receipts-w50.json",
+      "hub": "https://app.notion.com/p/3e1ae940862481e6a304debbabea3abe?pvs=204",
+      "uploaded": 14,
+      "readback_confirmed": 14
+    },
+    {
+      "receipt": "manuscript-notion-receipts-w51.json",
+      "hub": "https://app.notion.com/p/3e2ae940862481519db0dbf18decf8ce?pvs=204",
+      "uploaded": 14,
+      "readback_confirmed": 14
+    },
+    {
+      "receipt": "manuscript-notion-receipts-w52.json",
+      "hub": "https://app.notion.com/p/3e2ae940862481828c30f78c6f0ca8c6?pvs=204",
+      "uploaded": 14,
+      "readback_confirmed": 14
+    },
+    {
+      "receipt": "manuscript-notion-receipts-w53.json",
+      "hub": "https://app.notion.com/p/3e2ae940862481ffa8e9c6de9ae2305e?pvs=204",
+      "uploaded": 2,
+      "readback_confirmed": 2
+    }
+  ],
+  "scope": "Exact duplicate and receipt audit only; not proof of factual accuracy or actual Tistory publication."
+}

@@ -1,0 +1,837 @@
+{
+  "week": 32,
+  "article_count": 14,
+  "passed": true,
+  "python": "3.12.10 (tags/v3.12.10:0cc8128, Apr  8 2025, 12:21:36) [MSC v.1943 64 bit (AMD64)]",
+  "reports": [
+    {
+      "id": "AI-D218-1",
+      "rule_checks": {
+        "passed": true,
+        "score": 71,
+        "checks": [
+          {
+            "name": "글자 수",
+            "passed": true,
+            "critical": true,
+            "detail": "2,608자 (기준 1,500자)"
+          },
+          {
+            "name": "Q&A 개수",
+            "passed": true,
+            "critical": true,
+            "detail": "3개 (기준 3개)"
+          },
+          {
+            "name": "금지 표현",
+            "passed": true,
+            "critical": false,
+            "detail": "없음"
+          },
+          {
+            "name": "연도 일관성",
+            "passed": false,
+            "critical": false,
+            "detail": "'2026년' 기준 표기 없음"
+          },
+          {
+            "name": "소제목 구조",
+            "passed": true,
+            "critical": false,
+            "detail": "H2/H3 소제목 10개"
+          },
+          {
+            "name": "UI 경로 표기",
+            "passed": false,
+            "critical": false,
+            "detail": "'[메뉴] → [옵션]' 형식 경로 없음"
+          },
+          {
+            "name": "번호 단계",
+            "passed": true,
+            "critical": false,
+            "detail": "번호 클릭 단계 있음"
+          }
+        ],
+        "issues": [
+          "연도 일관성: '2026년' 기준 표기 없음",
+          "UI 경로 표기: '[메뉴] → [옵션]' 형식 경로 없음"
+        ]
+      },
+      "executed_code_blocks": 1,
+      "outputs": [
+        "only approved classification fields retained\n"
+      ],
+      "scope": "local synthetic fields, regex, event and state checks; no service or deletion validation"
+    },
+    {
+      "id": "AI-D218-2",
+      "rule_checks": {
+        "passed": true,
+        "score": 71,
+        "checks": [
+          {
+            "name": "글자 수",
+            "passed": true,
+            "critical": true,
+            "detail": "2,122자 (기준 1,500자)"
+          },
+          {
+            "name": "Q&A 개수",
+            "passed": true,
+            "critical": true,
+            "detail": "3개 (기준 3개)"
+          },
+          {
+            "name": "금지 표현",
+            "passed": true,
+            "critical": false,
+            "detail": "없음"
+          },
+          {
+            "name": "연도 일관성",
+            "passed": false,
+            "critical": false,
+            "detail": "'2026년' 기준 표기 없음"
+          },
+          {
+            "name": "소제목 구조",
+            "passed": true,
+            "critical": false,
+            "detail": "H2/H3 소제목 10개"
+          },
+          {
+            "name": "UI 경로 표기",
+            "passed": false,
+            "critical": false,
+            "detail": "'[메뉴] → [옵션]' 형식 경로 없음"
+          },
+          {
+            "name": "번호 단계",
+            "passed": true,
+            "critical": false,
+            "detail": "번호 클릭 단계 있음"
+          }
+        ],
+        "issues": [
+          "연도 일관성: '2026년' 기준 표기 없음",
+          "UI 경로 표기: '[메뉴] → [옵션]' 형식 경로 없음"
+        ]
+      },
+      "executed_code_blocks": 0,
+      "outputs": [],
+      "scope": "design exercise and editorial structure checks"
+    },
+    {
+      "id": "AI-D219-1",
+      "rule_checks": {
+        "passed": true,
+        "score": 71,
+        "checks": [
+          {
+            "name": "글자 수",
+            "passed": true,
+            "critical": true,
+            "detail": "2,566자 (기준 1,500자)"
+          },
+          {
+            "name": "Q&A 개수",
+            "passed": true,
+            "critical": true,
+            "detail": "3개 (기준 3개)"
+          },
+          {
+            "name": "금지 표현",
+            "passed": true,
+            "critical": false,
+            "detail": "없음"
+          },
+          {
+            "name": "연도 일관성",
+            "passed": false,
+            "critical": false,
+            "detail": "'2026년' 기준 표기 없음"
+          },
+          {
+            "name": "소제목 구조",
+            "passed": true,
+            "critical": false,
+            "detail": "H2/H3 소제목 10개"
+          },
+          {
+            "name": "UI 경로 표기",
+            "passed": false,
+            "critical": false,
+            "detail": "'[메뉴] → [옵션]' 형식 경로 없음"
+          },
+          {
+            "name": "번호 단계",
+            "passed": true,
+            "critical": false,
+            "detail": "번호 클릭 단계 있음"
+          }
+        ],
+        "issues": [
+          "연도 일관성: '2026년' 기준 표기 없음",
+          "UI 경로 표기: '[메뉴] → [옵션]' 형식 경로 없음"
+        ]
+      },
+      "executed_code_blocks": 1,
+      "outputs": [
+        "{'hits': 2, 'types': ['synthetic_user_id', 'synthetic_email']}\n"
+      ],
+      "scope": "local synthetic fields, regex, event and state checks; no service or deletion validation"
+    },
+    {
+      "id": "AI-D219-2",
+      "rule_checks": {
+        "passed": true,
+        "score": 71,
+        "checks": [
+          {
+            "name": "글자 수",
+            "passed": true,
+            "critical": true,
+            "detail": "2,153자 (기준 1,500자)"
+          },
+          {
+            "name": "Q&A 개수",
+            "passed": true,
+            "critical": true,
+            "detail": "3개 (기준 3개)"
+          },
+          {
+            "name": "금지 표현",
+            "passed": true,
+            "critical": false,
+            "detail": "없음"
+          },
+          {
+            "name": "연도 일관성",
+            "passed": false,
+            "critical": false,
+            "detail": "'2026년' 기준 표기 없음"
+          },
+          {
+            "name": "소제목 구조",
+            "passed": true,
+            "critical": false,
+            "detail": "H2/H3 소제목 10개"
+          },
+          {
+            "name": "UI 경로 표기",
+            "passed": false,
+            "critical": false,
+            "detail": "'[메뉴] → [옵션]' 형식 경로 없음"
+          },
+          {
+            "name": "번호 단계",
+            "passed": true,
+            "critical": false,
+            "detail": "번호 클릭 단계 있음"
+          }
+        ],
+        "issues": [
+          "연도 일관성: '2026년' 기준 표기 없음",
+          "UI 경로 표기: '[메뉴] → [옵션]' 형식 경로 없음"
+        ]
+      },
+      "executed_code_blocks": 0,
+      "outputs": [],
+      "scope": "design exercise and editorial structure checks"
+    },
+    {
+      "id": "AI-D220-1",
+      "rule_checks": {
+        "passed": true,
+        "score": 71,
+        "checks": [
+          {
+            "name": "글자 수",
+            "passed": true,
+            "critical": true,
+            "detail": "2,657자 (기준 1,500자)"
+          },
+          {
+            "name": "Q&A 개수",
+            "passed": true,
+            "critical": true,
+            "detail": "3개 (기준 3개)"
+          },
+          {
+            "name": "금지 표현",
+            "passed": true,
+            "critical": false,
+            "detail": "없음"
+          },
+          {
+            "name": "연도 일관성",
+            "passed": false,
+            "critical": false,
+            "detail": "'2026년' 기준 표기 없음"
+          },
+          {
+            "name": "소제목 구조",
+            "passed": true,
+            "critical": false,
+            "detail": "H2/H3 소제목 10개"
+          },
+          {
+            "name": "UI 경로 표기",
+            "passed": false,
+            "critical": false,
+            "detail": "'[메뉴] → [옵션]' 형식 경로 없음"
+          },
+          {
+            "name": "번호 단계",
+            "passed": true,
+            "critical": false,
+            "detail": "번호 클릭 단계 있음"
+          }
+        ],
+        "issues": [
+          "연도 일관성: '2026년' 기준 표기 없음",
+          "UI 경로 표기: '[메뉴] → [옵션]' 형식 경로 없음"
+        ]
+      },
+      "executed_code_blocks": 1,
+      "outputs": [
+        "{\"event\": \"UPSTREAM_FAILURE\", \"trace_number\": 17}\n"
+      ],
+      "scope": "local synthetic fields, regex, event and state checks; no service or deletion validation"
+    },
+    {
+      "id": "AI-D220-2",
+      "rule_checks": {
+        "passed": true,
+        "score": 71,
+        "checks": [
+          {
+            "name": "글자 수",
+            "passed": true,
+            "critical": true,
+            "detail": "2,228자 (기준 1,500자)"
+          },
+          {
+            "name": "Q&A 개수",
+            "passed": true,
+            "critical": true,
+            "detail": "3개 (기준 3개)"
+          },
+          {
+            "name": "금지 표현",
+            "passed": true,
+            "critical": false,
+            "detail": "없음"
+          },
+          {
+            "name": "연도 일관성",
+            "passed": false,
+            "critical": false,
+            "detail": "'2026년' 기준 표기 없음"
+          },
+          {
+            "name": "소제목 구조",
+            "passed": true,
+            "critical": false,
+            "detail": "H2/H3 소제목 10개"
+          },
+          {
+            "name": "UI 경로 표기",
+            "passed": false,
+            "critical": false,
+            "detail": "'[메뉴] → [옵션]' 형식 경로 없음"
+          },
+          {
+            "name": "번호 단계",
+            "passed": true,
+            "critical": false,
+            "detail": "번호 클릭 단계 있음"
+          }
+        ],
+        "issues": [
+          "연도 일관성: '2026년' 기준 표기 없음",
+          "UI 경로 표기: '[메뉴] → [옵션]' 형식 경로 없음"
+        ]
+      },
+      "executed_code_blocks": 0,
+      "outputs": [],
+      "scope": "design exercise and editorial structure checks"
+    },
+    {
+      "id": "AI-D221-1",
+      "rule_checks": {
+        "passed": true,
+        "score": 71,
+        "checks": [
+          {
+            "name": "글자 수",
+            "passed": true,
+            "critical": true,
+            "detail": "2,489자 (기준 1,500자)"
+          },
+          {
+            "name": "Q&A 개수",
+            "passed": true,
+            "critical": true,
+            "detail": "3개 (기준 3개)"
+          },
+          {
+            "name": "금지 표현",
+            "passed": true,
+            "critical": false,
+            "detail": "없음"
+          },
+          {
+            "name": "연도 일관성",
+            "passed": false,
+            "critical": false,
+            "detail": "'2026년' 기준 표기 없음"
+          },
+          {
+            "name": "소제목 구조",
+            "passed": true,
+            "critical": false,
+            "detail": "H2/H3 소제목 10개"
+          },
+          {
+            "name": "UI 경로 표기",
+            "passed": false,
+            "critical": false,
+            "detail": "'[메뉴] → [옵션]' 형식 경로 없음"
+          },
+          {
+            "name": "번호 단계",
+            "passed": true,
+            "critical": false,
+            "detail": "번호 클릭 단계 있음"
+          }
+        ],
+        "issues": [
+          "연도 일관성: '2026년' 기준 표기 없음",
+          "UI 경로 표기: '[메뉴] → [옵션]' 형식 경로 없음"
+        ]
+      },
+      "executed_code_blocks": 1,
+      "outputs": [
+        "{'strict': {'tp': 3, 'fp': 0, 'fn': 0}, 'loose': {'tp': 3, 'fp': 2, 'fn': 0}}\n"
+      ],
+      "scope": "local synthetic fields, regex, event and state checks; no service or deletion validation"
+    },
+    {
+      "id": "AI-D221-2",
+      "rule_checks": {
+        "passed": true,
+        "score": 71,
+        "checks": [
+          {
+            "name": "글자 수",
+            "passed": true,
+            "critical": true,
+            "detail": "1,963자 (기준 1,500자)"
+          },
+          {
+            "name": "Q&A 개수",
+            "passed": true,
+            "critical": true,
+            "detail": "3개 (기준 3개)"
+          },
+          {
+            "name": "금지 표현",
+            "passed": true,
+            "critical": false,
+            "detail": "없음"
+          },
+          {
+            "name": "연도 일관성",
+            "passed": false,
+            "critical": false,
+            "detail": "'2026년' 기준 표기 없음"
+          },
+          {
+            "name": "소제목 구조",
+            "passed": true,
+            "critical": false,
+            "detail": "H2/H3 소제목 10개"
+          },
+          {
+            "name": "UI 경로 표기",
+            "passed": false,
+            "critical": false,
+            "detail": "'[메뉴] → [옵션]' 형식 경로 없음"
+          },
+          {
+            "name": "번호 단계",
+            "passed": true,
+            "critical": false,
+            "detail": "번호 클릭 단계 있음"
+          }
+        ],
+        "issues": [
+          "연도 일관성: '2026년' 기준 표기 없음",
+          "UI 경로 표기: '[메뉴] → [옵션]' 형식 경로 없음"
+        ]
+      },
+      "executed_code_blocks": 0,
+      "outputs": [],
+      "scope": "design exercise and editorial structure checks"
+    },
+    {
+      "id": "AI-D222-1",
+      "rule_checks": {
+        "passed": true,
+        "score": 71,
+        "checks": [
+          {
+            "name": "글자 수",
+            "passed": true,
+            "critical": true,
+            "detail": "2,700자 (기준 1,500자)"
+          },
+          {
+            "name": "Q&A 개수",
+            "passed": true,
+            "critical": true,
+            "detail": "3개 (기준 3개)"
+          },
+          {
+            "name": "금지 표현",
+            "passed": true,
+            "critical": false,
+            "detail": "없음"
+          },
+          {
+            "name": "연도 일관성",
+            "passed": false,
+            "critical": false,
+            "detail": "'2026년' 기준 표기 없음"
+          },
+          {
+            "name": "소제목 구조",
+            "passed": true,
+            "critical": false,
+            "detail": "H2/H3 소제목 10개"
+          },
+          {
+            "name": "UI 경로 표기",
+            "passed": false,
+            "critical": false,
+            "detail": "'[메뉴] → [옵션]' 형식 경로 없음"
+          },
+          {
+            "name": "번호 단계",
+            "passed": true,
+            "critical": false,
+            "detail": "번호 클릭 단계 있음"
+          }
+        ],
+        "issues": [
+          "연도 일관성: '2026년' 기준 표기 없음",
+          "UI 경로 표기: '[메뉴] → [옵션]' 형식 경로 없음"
+        ]
+      },
+      "executed_code_blocks": 1,
+      "outputs": [
+        "{'state': 'pending', 'pending': ['cache', 'index']}\n"
+      ],
+      "scope": "local synthetic fields, regex, event and state checks; no service or deletion validation"
+    },
+    {
+      "id": "AI-D222-2",
+      "rule_checks": {
+        "passed": true,
+        "score": 71,
+        "checks": [
+          {
+            "name": "글자 수",
+            "passed": true,
+            "critical": true,
+            "detail": "2,106자 (기준 1,500자)"
+          },
+          {
+            "name": "Q&A 개수",
+            "passed": true,
+            "critical": true,
+            "detail": "3개 (기준 3개)"
+          },
+          {
+            "name": "금지 표현",
+            "passed": true,
+            "critical": false,
+            "detail": "없음"
+          },
+          {
+            "name": "연도 일관성",
+            "passed": false,
+            "critical": false,
+            "detail": "'2026년' 기준 표기 없음"
+          },
+          {
+            "name": "소제목 구조",
+            "passed": true,
+            "critical": false,
+            "detail": "H2/H3 소제목 10개"
+          },
+          {
+            "name": "UI 경로 표기",
+            "passed": false,
+            "critical": false,
+            "detail": "'[메뉴] → [옵션]' 형식 경로 없음"
+          },
+          {
+            "name": "번호 단계",
+            "passed": true,
+            "critical": false,
+            "detail": "번호 클릭 단계 있음"
+          }
+        ],
+        "issues": [
+          "연도 일관성: '2026년' 기준 표기 없음",
+          "UI 경로 표기: '[메뉴] → [옵션]' 형식 경로 없음"
+        ]
+      },
+      "executed_code_blocks": 0,
+      "outputs": [],
+      "scope": "design exercise and editorial structure checks"
+    },
+    {
+      "id": "AI-D223-1",
+      "rule_checks": {
+        "passed": true,
+        "score": 71,
+        "checks": [
+          {
+            "name": "글자 수",
+            "passed": true,
+            "critical": true,
+            "detail": "2,116자 (기준 1,500자)"
+          },
+          {
+            "name": "Q&A 개수",
+            "passed": true,
+            "critical": true,
+            "detail": "3개 (기준 3개)"
+          },
+          {
+            "name": "금지 표현",
+            "passed": true,
+            "critical": false,
+            "detail": "없음"
+          },
+          {
+            "name": "연도 일관성",
+            "passed": false,
+            "critical": false,
+            "detail": "'2026년' 기준 표기 없음"
+          },
+          {
+            "name": "소제목 구조",
+            "passed": true,
+            "critical": false,
+            "detail": "H2/H3 소제목 10개"
+          },
+          {
+            "name": "UI 경로 표기",
+            "passed": false,
+            "critical": false,
+            "detail": "'[메뉴] → [옵션]' 형식 경로 없음"
+          },
+          {
+            "name": "번호 단계",
+            "passed": true,
+            "critical": false,
+            "detail": "번호 클릭 단계 있음"
+          }
+        ],
+        "issues": [
+          "연도 일관성: '2026년' 기준 표기 없음",
+          "UI 경로 표기: '[메뉴] → [옵션]' 형식 경로 없음"
+        ]
+      },
+      "executed_code_blocks": 0,
+      "outputs": [],
+      "scope": "design exercise and editorial structure checks"
+    },
+    {
+      "id": "AI-D223-2",
+      "rule_checks": {
+        "passed": true,
+        "score": 71,
+        "checks": [
+          {
+            "name": "글자 수",
+            "passed": true,
+            "critical": true,
+            "detail": "2,940자 (기준 1,500자)"
+          },
+          {
+            "name": "Q&A 개수",
+            "passed": true,
+            "critical": true,
+            "detail": "3개 (기준 3개)"
+          },
+          {
+            "name": "금지 표현",
+            "passed": true,
+            "critical": false,
+            "detail": "없음"
+          },
+          {
+            "name": "연도 일관성",
+            "passed": false,
+            "critical": false,
+            "detail": "'2026년' 기준 표기 없음"
+          },
+          {
+            "name": "소제목 구조",
+            "passed": true,
+            "critical": false,
+            "detail": "H2/H3 소제목 10개"
+          },
+          {
+            "name": "UI 경로 표기",
+            "passed": false,
+            "critical": false,
+            "detail": "'[메뉴] → [옵션]' 형식 경로 없음"
+          },
+          {
+            "name": "번호 단계",
+            "passed": true,
+            "critical": false,
+            "detail": "번호 클릭 단계 있음"
+          }
+        ],
+        "issues": [
+          "연도 일관성: '2026년' 기준 표기 없음",
+          "UI 경로 표기: '[메뉴] → [옵션]' 형식 경로 없음"
+        ]
+      },
+      "executed_code_blocks": 1,
+      "outputs": [
+        "{'synthetic_case_count': 4}\n"
+      ],
+      "scope": "local synthetic fields, regex, event and state checks; no service or deletion validation"
+    },
+    {
+      "id": "AI-D224-1",
+      "rule_checks": {
+        "passed": true,
+        "score": 71,
+        "checks": [
+          {
+            "name": "글자 수",
+            "passed": true,
+            "critical": true,
+            "detail": "2,215자 (기준 1,500자)"
+          },
+          {
+            "name": "Q&A 개수",
+            "passed": true,
+            "critical": true,
+            "detail": "3개 (기준 3개)"
+          },
+          {
+            "name": "금지 표현",
+            "passed": true,
+            "critical": false,
+            "detail": "없음"
+          },
+          {
+            "name": "연도 일관성",
+            "passed": false,
+            "critical": false,
+            "detail": "'2026년' 기준 표기 없음"
+          },
+          {
+            "name": "소제목 구조",
+            "passed": true,
+            "critical": false,
+            "detail": "H2/H3 소제목 10개"
+          },
+          {
+            "name": "UI 경로 표기",
+            "passed": false,
+            "critical": false,
+            "detail": "'[메뉴] → [옵션]' 형식 경로 없음"
+          },
+          {
+            "name": "번호 단계",
+            "passed": true,
+            "critical": false,
+            "detail": "번호 클릭 단계 있음"
+          }
+        ],
+        "issues": [
+          "연도 일관성: '2026년' 기준 표기 없음",
+          "UI 경로 표기: '[메뉴] → [옵션]' 형식 경로 없음"
+        ]
+      },
+      "executed_code_blocks": 0,
+      "outputs": [],
+      "scope": "design exercise and editorial structure checks"
+    },
+    {
+      "id": "AI-D224-2",
+      "rule_checks": {
+        "passed": true,
+        "score": 71,
+        "checks": [
+          {
+            "name": "글자 수",
+            "passed": true,
+            "critical": true,
+            "detail": "2,165자 (기준 1,500자)"
+          },
+          {
+            "name": "Q&A 개수",
+            "passed": true,
+            "critical": true,
+            "detail": "3개 (기준 3개)"
+          },
+          {
+            "name": "금지 표현",
+            "passed": true,
+            "critical": false,
+            "detail": "없음"
+          },
+          {
+            "name": "연도 일관성",
+            "passed": false,
+            "critical": false,
+            "detail": "'2026년' 기준 표기 없음"
+          },
+          {
+            "name": "소제목 구조",
+            "passed": true,
+            "critical": false,
+            "detail": "H2/H3 소제목 10개"
+          },
+          {
+            "name": "UI 경로 표기",
+            "passed": false,
+            "critical": false,
+            "detail": "'[메뉴] → [옵션]' 형식 경로 없음"
+          },
+          {
+            "name": "번호 단계",
+            "passed": true,
+            "critical": false,
+            "detail": "번호 클릭 단계 있음"
+          }
+        ],
+        "issues": [
+          "연도 일관성: '2026년' 기준 표기 없음",
+          "UI 경로 표기: '[메뉴] → [옵션]' 형식 경로 없음"
+        ]
+      },
+      "executed_code_blocks": 0,
+      "outputs": [],
+      "scope": "design exercise and editorial structure checks"
+    }
+  ],
+  "additional_checks": [
+    "unknown/blank/malformed receipts rejected; fabricated nonblank receipt passes shape only",
+    "invalid trace numbers rejected",
+    "malformed synthetic case rows rejected"
+  ]
+}

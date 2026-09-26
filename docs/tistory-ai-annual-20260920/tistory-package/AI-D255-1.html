@@ -1,0 +1,103 @@
+﻿<p>오류 한 건이 발생할 때마다 알림을 보내면 적은 요청량의 일시적인 변동에도 경고가 반복될 수 있어요. 반대로 비율만 높게 잡으면 중요한 변화가 늦게 드러날 수 있어요. 이번 글에서는 최소 요청 수와 연속 시간창 조건을 가진 합성 오류율 경고기를 만들고, 자료 부족 상태를 정상으로 처리하지 않아요.</p>
+
+<blockquote>
+  <p>이 글에서 배울 내용: 임계값의 분모, 최소 건수, 연속 창 조건, 경고·정상·자료 부족 상태 분리.</p>
+</blockquote>
+
+<h2>경고 규칙을 구성하는 세 가지 조건</h2>
+
+<h3>비율과 절대 건수를 함께 봐요</h3>
+
+<p>요청 두 건 중 한 건이 실패하면 오류율은 50%예요. 요청 수천 건에서 같은 비율이 나온 상황과 영향 범위가 다를 수 있어요. 따라서 경고에 사용할 최소 표본과 절대 오류 수를 함께 검토할 수 있어요. 다만 최소 건수에 못 미친다고 문제가 없다는 뜻은 아니에요. 작은 트래픽의 중요한 요청은 별도의 사건 기준이 필요할 수 있어요.</p>
+
+<h3>연속 초과는 잡음을 줄이지만 탐지를 늦춰요</h3>
+
+<p>한 시간창의 초과 대신 여러 창의 연속 초과를 요구하면 짧은 변동에 덜 반응할 수 있어요. 그 대신 실제 문제가 시작된 뒤 알림까지 시간이 늘어날 수 있어요. 지연의 대가를 허용할 수 있는지 서비스 목적에 맞게 판단해야 해요. 이 글의 두 창 조건과 수치는 계산 연습용이에요. 실제 운영 경고의 권장 임계값으로 제시하지 않아요.</p>
+
+<h3>자료 부족은 별도 상태예요</h3>
+
+<p>관측 건수가 없거나 너무 적으면 오류율을 안정적으로 판단하기 어려워요. 이를 정상으로 기록하면 수집 중단을 놓칠 수 있어요. 경고기는 자료 부족을 반환하고 수집 상태 검사는 별도 경로에서 다룰 수 있어요. 연속 창 계산에서 자료 부족이 나오면 이전 초과 연속성을 유지할지 초기화할지도 정해야 해요. 아래 모형은 연속성을 끊는 계약을 사용해요.</p>
+
+<h2>실습: 두 시간창 연속 초과 경고기 만들기</h2>
+
+<p>① 최소 10건, 오류율 20% 초과, 연속 두 창을 실습 조건으로 정해요. 20%와 정확히 같으면 초과가 아니라는 경계도 명시해요.</p>
+
+<div class="codehilite">
+<pre><span></span><code><span class="k">class</span><span class="w"> </span><span class="nc">ErrorAlert</span><span class="p">:</span>
+    <span class="k">def</span><span class="w"> </span><span class="fm">__init__</span><span class="p">(</span><span class="bp">self</span><span class="p">):</span>
+        <span class="bp">self</span><span class="o">.</span><span class="n">streak</span> <span class="o">=</span> <span class="mi">0</span>
+
+    <span class="k">def</span><span class="w"> </span><span class="nf">observe</span><span class="p">(</span><span class="bp">self</span><span class="p">,</span> <span class="n">requests</span><span class="p">,</span> <span class="n">errors</span><span class="p">):</span>
+        <span class="k">if</span> <span class="nb">any</span><span class="p">(</span><span class="nb">type</span><span class="p">(</span><span class="n">value</span><span class="p">)</span> <span class="ow">is</span> <span class="ow">not</span> <span class="nb">int</span> <span class="k">for</span> <span class="n">value</span> <span class="ow">in</span> <span class="p">(</span><span class="n">requests</span><span class="p">,</span> <span class="n">errors</span><span class="p">)):</span>
+            <span class="k">raise</span> <span class="ne">ValueError</span><span class="p">(</span><span class="s2">&quot;integer counts required&quot;</span><span class="p">)</span>
+        <span class="k">if</span> <span class="n">requests</span> <span class="o">&lt;</span> <span class="mi">0</span> <span class="ow">or</span> <span class="n">errors</span> <span class="o">&lt;</span> <span class="mi">0</span> <span class="ow">or</span> <span class="n">errors</span> <span class="o">&gt;</span> <span class="n">requests</span><span class="p">:</span>
+            <span class="k">raise</span> <span class="ne">ValueError</span><span class="p">(</span><span class="s2">&quot;invalid event counts&quot;</span><span class="p">)</span>
+        <span class="k">if</span> <span class="n">requests</span> <span class="o">&lt;</span> <span class="mi">10</span><span class="p">:</span>
+            <span class="bp">self</span><span class="o">.</span><span class="n">streak</span> <span class="o">=</span> <span class="mi">0</span>
+            <span class="k">return</span> <span class="s2">&quot;insufficient_data&quot;</span>
+        <span class="n">breached</span> <span class="o">=</span> <span class="n">errors</span> <span class="o">/</span> <span class="n">requests</span> <span class="o">&gt;</span> <span class="mf">0.20</span>
+        <span class="bp">self</span><span class="o">.</span><span class="n">streak</span> <span class="o">=</span> <span class="bp">self</span><span class="o">.</span><span class="n">streak</span> <span class="o">+</span> <span class="mi">1</span> <span class="k">if</span> <span class="n">breached</span> <span class="k">else</span> <span class="mi">0</span>
+        <span class="k">return</span> <span class="s2">&quot;alert&quot;</span> <span class="k">if</span> <span class="bp">self</span><span class="o">.</span><span class="n">streak</span> <span class="o">&gt;=</span> <span class="mi">2</span> <span class="k">else</span> <span class="p">(</span><span class="s2">&quot;pending&quot;</span> <span class="k">if</span> <span class="n">breached</span> <span class="k">else</span> <span class="s2">&quot;normal&quot;</span><span class="p">)</span>
+
+<span class="n">rule</span> <span class="o">=</span> <span class="n">ErrorAlert</span><span class="p">()</span>
+<span class="k">assert</span> <span class="n">rule</span><span class="o">.</span><span class="n">observe</span><span class="p">(</span><span class="mi">20</span><span class="p">,</span> <span class="mi">4</span><span class="p">)</span> <span class="o">==</span> <span class="s2">&quot;normal&quot;</span>
+<span class="k">assert</span> <span class="n">rule</span><span class="o">.</span><span class="n">observe</span><span class="p">(</span><span class="mi">20</span><span class="p">,</span> <span class="mi">5</span><span class="p">)</span> <span class="o">==</span> <span class="s2">&quot;pending&quot;</span>
+<span class="k">assert</span> <span class="n">rule</span><span class="o">.</span><span class="n">observe</span><span class="p">(</span><span class="mi">20</span><span class="p">,</span> <span class="mi">6</span><span class="p">)</span> <span class="o">==</span> <span class="s2">&quot;alert&quot;</span>
+<span class="k">assert</span> <span class="n">rule</span><span class="o">.</span><span class="n">observe</span><span class="p">(</span><span class="mi">0</span><span class="p">,</span> <span class="mi">0</span><span class="p">)</span> <span class="o">==</span> <span class="s2">&quot;insufficient_data&quot;</span>
+<span class="k">assert</span> <span class="n">rule</span><span class="o">.</span><span class="n">observe</span><span class="p">(</span><span class="mi">20</span><span class="p">,</span> <span class="mi">5</span><span class="p">)</span> <span class="o">==</span> <span class="s2">&quot;pending&quot;</span>
+<span class="k">assert</span> <span class="n">rule</span><span class="o">.</span><span class="n">observe</span><span class="p">(</span><span class="mi">20</span><span class="p">,</span> <span class="mi">1</span><span class="p">)</span> <span class="o">==</span> <span class="s2">&quot;normal&quot;</span>
+<span class="nb">print</span><span class="p">({</span><span class="s2">&quot;checked_windows&quot;</span><span class="p">:</span> <span class="mi">6</span><span class="p">,</span> <span class="s2">&quot;threshold_boundary&quot;</span><span class="p">:</span> <span class="s2">&quot;strictly_greater&quot;</span><span class="p">})</span>
+</code></pre>
+</div>
+
+<p>② 정상 입력은 충분한 요청 수에서 임계값 이하인 창이에요. 실패 신호는 충분한 표본에서 연속으로 임계값을 넘는 두 창이에요. 첫 초과는 대기이고 두 번째에 경고로 바뀌는지 확인해요.</p>
+
+<p>③ 요청 0건의 창이 정상으로 나오지 않는지 검사해요. 그 뒤 초과가 다시 시작되면 연속 횟수가 새로 계산돼야 해요. 자료 없는 구간을 건너뛰어 연속으로 취급하지 않는다는 계약을 코드로 고정한 것이에요.</p>
+
+<p>④ 오류 수가 요청 수보다 큰 입력을 실패 자료로 추가해요. 이런 값은 서비스 장애 신호 이전에 집계 계약 오류예요. 알림 임계값을 조절하기 전에 자료의 형식을 확인해야 해요.</p>
+
+<p>⑤ 실제 알림 전송은 별도 계층으로 남겨요. 이 함수는 상태 문자열만 반환하며 이메일이나 메신저를 보내지 않아요. 경고 지속 중 반복 통지와 복구 통지를 어떻게 묶을지는 다음 글에서 다뤄요.</p>
+
+<p>⑥ 재사용 산출물은 임계값 정의와 여섯 시간창의 기대 상태예요. 로컬 실행은 합성 건수의 상태 전이만 확인하며 실제 트래픽·수집기·경고 전달·대응 시간을 측정하지 않아요. 운영 값은 요청 특성과 영향 범위를 검토해 정해야 해요.</p>
+
+<h2>Q&amp;A</h2>
+
+<h3>Q1. 최소 10건은 적절한 기준인가요?</h3>
+
+<p>이 예제를 짧게 검증하기 위한 가정이에요.<br />
+실제 기준은 요청량과 중요한 실패의 성격에 따라 달라요.<br />
+적은 건수라도 즉시 확인할 사건이 있을 수 있어요.<br />
+비율 경고와 사건 경고를 나눌 수 있어요.<br />
+실습 숫자를 운영 기준으로 그대로 복사하지 않아요.</p>
+
+<h3>Q2. 자료 부족이면 알림을 보내지 않아도 되나요?</h3>
+
+<p>이 품질 규칙은 판단을 보류하는 상태를 반환해요.<br />
+수집 중단이나 트래픽 소실은 별도 경고가 필요할 수 있어요.<br />
+자료 부족을 정상과 동일하게 표시하지 않아요.<br />
+기대 요청량과 수집 신호를 함께 확인해요.<br />
+규칙의 책임을 나눠 연결하는 것이 좋아요.</p>
+
+<h3>Q3. 연속 두 창이면 항상 더 정확한가요?</h3>
+
+<p>짧은 변동을 줄이는 대신 탐지가 늦어질 수 있어요.<br />
+시간창이 길면 그 지연도 커져요.<br />
+문제 영향과 대응 목표에 맞게 선택해야 해요.<br />
+합성 급증과 정상 변동을 함께 시험해요.<br />
+더 엄격한 조건이 무조건 좋은 것은 아니에요.</p>
+
+<h2>정리: 경고 조건과 자료 상태를 함께 정의해요</h2>
+
+<ul>
+<li>비율·건수·시간창을 같이 적어요.</li>
+<li>연속 조건의 탐지 지연을 고려해요.</li>
+<li>자료 부족을 정상으로 바꾸지 않아요.</li>
+</ul>
+
+<p>이 글이 도움이 됐다면 북마크해두세요! 다음 글에서는 반복 경고를 묶고 경고 피로를 줄이는 기준을 살펴봐요.</p>
+
+<h2>참고 자료</h2>
+
+<p>예제 코드·정책표·판단 사례는 설명을 위한 자체 설계입니다. 외부 운영 성과나 공식 제품 구현으로 제시하지 않습니다.</p>
+
+<p>원고 작성 기준일: 2026-09-20. 미래 게시 시 변경 가능한 제품 정보는 다시 확인하세요.</p>

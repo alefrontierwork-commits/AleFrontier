@@ -1,0 +1,223 @@
+{
+  "hub": {
+    "id": "3e1ae940-8624-814b-9d05-fbf1108e207d",
+    "url": "https://app.notion.com/p/3e1ae9408624814b9d05fbf1108e207d?pvs=204",
+    "properties": {
+      "title": "W42 본문 원고 · Day288~294 · 티스토리 14편"
+    }
+  },
+  "pages": [
+    {
+      "id": "3e1ae940-8624-81ba-bb99-f744e7de25b1",
+      "url": "https://app.notion.com/p/3e1ae940862481babb99f744e7de25b1?pvs=204",
+      "properties": {
+        "title": "AI-D288-1 | AI 업무 파일럿 설계: 대상 한 건과 성공 기준부터 정하기"
+      }
+    },
+    {
+      "id": "3e1ae940-8624-8100-8008-fc728d124838",
+      "url": "https://app.notion.com/p/3e1ae940862481008008fc728d124838?pvs=204",
+      "properties": {
+        "title": "AI-D288-2 | AI 시범 적용과 전체 전환의 차이: 성공한 한 건으로 확대를 결정하지 않기"
+      }
+    },
+    {
+      "id": "3e1ae940-8624-81b7-a3e5-e5a0bb3d131a",
+      "url": "https://app.notion.com/p/3e1ae940862481b7a3e5e5a0bb3d131a?pvs=204",
+      "properties": {
+        "title": "AI-D289-1 | AI 파일럿 사전 검증: 복사본과 합성 입력으로 원본 보존 확인하기"
+      }
+    },
+    {
+      "id": "3e1ae940-8624-81da-943c-c0ba0b55c737",
+      "url": "https://app.notion.com/p/3e1ae940862481da943cc0ba0b55c737?pvs=204",
+      "properties": {
+        "title": "AI-D289-2 | AI 테스트 데이터 설계: 실제 작업에서 빠지기 쉬운 조건 찾기"
+      }
+    },
+    {
+      "id": "3e1ae940-8624-81a7-a394-e1137daa1c8e",
+      "url": "https://app.notion.com/p/3e1ae940862481a7a394e1137daa1c8e?pvs=204",
+      "properties": {
+        "title": "AI-D290-1 | AI 초안 생성 파일럿: 검토할 수 있는 결과 묶음 만들기"
+      }
+    },
+    {
+      "id": "3e1ae940-8624-81b7-87a8-c6786edaf3b1",
+      "url": "https://app.notion.com/p/3e1ae940862481b787a8c6786edaf3b1?pvs=204",
+      "properties": {
+        "title": "AI-D290-2 | 초안 자동화와 자동 발행 구분하기: 결과 생성 뒤에 남는 판단"
+      }
+    },
+    {
+      "id": "3e1ae940-8624-8198-ba0e-dc6cfc6504ca",
+      "url": "https://app.notion.com/p/3e1ae94086248198ba0edc6cfc6504ca?pvs=204",
+      "properties": {
+        "title": "AI-D291-1 | AI 파일럿 실패 복구: 중간에 멈춘 작업을 수동 수정으로 연결하기"
+      }
+    },
+    {
+      "id": "3e1ae940-8624-810c-aa47-de1a94d99700",
+      "url": "https://app.notion.com/p/3e1ae9408624810caa47de1a94d99700?pvs=204",
+      "properties": {
+        "title": "AI-D291-2 | AI 재실행 덮어쓰기 방지: 사람이 고친 초안을 보존하는 버전 검사"
+      }
+    },
+    {
+      "id": "3e1ae940-8624-81b7-a9da-dee3c777ed12",
+      "url": "https://app.notion.com/p/3e1ae940862481b7a9dadee3c777ed12?pvs=204",
+      "properties": {
+        "title": "AI-D292-1 | AI 파일럿 측정 기록: 생성 시간·수정량·오류를 분리해 남기기"
+      }
+    },
+    {
+      "id": "3e1ae940-8624-81ca-b435-cbc149ed35c0",
+      "url": "https://app.notion.com/p/3e1ae940862481cab435cbc149ed35c0?pvs=204",
+      "properties": {
+        "title": "AI-D292-2 | AI 초안은 빨라졌는데 일이 늘었다면: 검수 부담까지 비교하기"
+      }
+    },
+    {
+      "id": "3e1ae940-8624-8146-bfa1-caa101717173",
+      "url": "https://app.notion.com/p/3e1ae94086248146bfa1caa101717173?pvs=204",
+      "properties": {
+        "title": "AI-D293-1 | AI 업무 파일럿 보고서: 실제 결과와 미확인 범위를 함께 문서화하기"
+      }
+    },
+    {
+      "id": "3e1ae940-8624-8155-bfcd-f555c2792916",
+      "url": "https://app.notion.com/p/3e1ae94086248155bfcdf555c2792916?pvs=204",
+      "properties": {
+        "title": "AI-D293-2 | AI 파일럿 결과 해석: 작은 표본의 성공을 과장하지 않는 방법"
+      }
+    },
+    {
+      "id": "3e1ae940-8624-816d-9ebc-da6b2a60b5b1",
+      "url": "https://app.notion.com/p/3e1ae9408624816d9ebcda6b2a60b5b1?pvs=204",
+      "properties": {
+        "title": "AI-D294-1 | W42 프로젝트 정리: AI 업무 파일럿의 산출물과 미확인 범위 점검하기"
+      }
+    },
+    {
+      "id": "3e1ae940-8624-81b9-aaad-e97a83c51b74",
+      "url": "https://app.notion.com/p/3e1ae940862481b9aaade97a83c51b74?pvs=204",
+      "properties": {
+        "title": "AI-D294-2 | W42 셀프 점검: AI 업무 파일럿에서 확대·보류·재검토 판단하기"
+      }
+    }
+  ],
+  "readback": [
+    {
+      "id": "3e1ae940-8624-81ba-bb99-f744e7de25b1",
+      "qa": 3,
+      "exercise": true,
+      "settings": true,
+      "conclusion": true,
+      "truncated": false
+    },
+    {
+      "id": "3e1ae940-8624-8100-8008-fc728d124838",
+      "qa": 3,
+      "exercise": true,
+      "settings": true,
+      "conclusion": true,
+      "truncated": false
+    },
+    {
+      "id": "3e1ae940-8624-81b7-a3e5-e5a0bb3d131a",
+      "qa": 3,
+      "exercise": true,
+      "settings": true,
+      "conclusion": true,
+      "truncated": false
+    },
+    {
+      "id": "3e1ae940-8624-81da-943c-c0ba0b55c737",
+      "qa": 3,
+      "exercise": true,
+      "settings": true,
+      "conclusion": true,
+      "truncated": false
+    },
+    {
+      "id": "3e1ae940-8624-81a7-a394-e1137daa1c8e",
+      "qa": 3,
+      "exercise": true,
+      "settings": true,
+      "conclusion": true,
+      "truncated": false
+    },
+    {
+      "id": "3e1ae940-8624-81b7-87a8-c6786edaf3b1",
+      "qa": 3,
+      "exercise": true,
+      "settings": true,
+      "conclusion": true,
+      "truncated": false
+    },
+    {
+      "id": "3e1ae940-8624-8198-ba0e-dc6cfc6504ca",
+      "qa": 3,
+      "exercise": true,
+      "settings": true,
+      "conclusion": true,
+      "truncated": false
+    },
+    {
+      "id": "3e1ae940-8624-810c-aa47-de1a94d99700",
+      "qa": 3,
+      "exercise": true,
+      "settings": true,
+      "conclusion": true,
+      "truncated": false
+    },
+    {
+      "id": "3e1ae940-8624-81b7-a9da-dee3c777ed12",
+      "qa": 3,
+      "exercise": true,
+      "settings": true,
+      "conclusion": true,
+      "truncated": false
+    },
+    {
+      "id": "3e1ae940-8624-81ca-b435-cbc149ed35c0",
+      "qa": 3,
+      "exercise": true,
+      "settings": true,
+      "conclusion": true,
+      "truncated": false
+    },
+    {
+      "id": "3e1ae940-8624-8146-bfa1-caa101717173",
+      "qa": 3,
+      "exercise": true,
+      "settings": true,
+      "conclusion": true,
+      "truncated": false
+    },
+    {
+      "id": "3e1ae940-8624-8155-bfcd-f555c2792916",
+      "qa": 3,
+      "exercise": true,
+      "settings": true,
+      "conclusion": true,
+      "truncated": false
+    },
+    {
+      "id": "3e1ae940-8624-816d-9ebc-da6b2a60b5b1",
+      "qa": 3,
+      "exercise": true,
+      "settings": true,
+      "conclusion": true,
+      "truncated": false
+    },
+    {
+      "id": "3e1ae940-8624-81b9-aaad-e97a83c51b74",
+      "qa": 3,
+      "exercise": true,
+      "settings": true,
+      "conclusion": true,
+      "truncated": false
+    }
+  ]
+}

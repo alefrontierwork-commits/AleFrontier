@@ -1,0 +1,132 @@
+﻿<p>판정 모델이 2점을 주었더라도 어떤 문장을 보고 점수를 매겼는지 없으면 검토하기 어려워요. 근거를 요청한 뒤에는 그 근거가 실제 답안에 있는지도 확인해야 해요. 이번에는 모델을 호출하지 않고 합성 판정 객체를 검사하는 코드를 만들어 출력 계약부터 검증해요.</p>
+
+<blockquote>
+  <p>이 글에서 배울 내용: 판정 상태와 점수의 관계, 근거 원문 대조, 형식 검사와 의미 검토의 차이를 배워요.</p>
+</blockquote>
+
+<h2>개념: 판정 결과에도 계약이 필요해요</h2>
+
+<h3>1. 상태에 따라 필요한 필드가 달라요</h3>
+
+<p>판정을 완료한 결과와 자료가 부족해 보류한 결과를 같은 숫자로 표현하면 해석이 섞여요.<br />
+완료 상태에서는 정해진 범위의 정수 점수와 근거 인용을 요구할 수 있어요.<br />
+보류 상태에서는 점수를 비워두고 부족한 자료나 판단할 수 없는 이유를 적게 해요.<br />
+보류 결과를 0점으로 바꾸면 낮은 품질과 미확인 상태가 평균에서 구분되지 않아요.<br />
+그래서 상태와 점수의 조합을 검사하는 규칙이 단순한 숫자 범위 검사보다 중요할 수 있어요.</p>
+
+<h3>2. 근거 인용은 원문과 연결돼야 해요</h3>
+
+<p>판정기가 제출한 인용 구절이 실제 후보 답안에 있는지 문자열로 확인할 수 있어요.<br />
+빈 문자열은 모든 문자열에 포함되므로 먼저 비어 있지 않은지 검사해야 해요.<br />
+같은 구절이 원문에 있더라도 그 구절이 점수를 정당화하는지는 별개의 문제예요.<br />
+이번 검사는 원문에 없는 인용을 걸러내는 것이며 논리적 타당성까지 자동 판단하지 않아요.<br />
+의미 검토가 필요한 결과는 사람이나 별도의 검토 절차로 넘길 수 있도록 기록을 유지해요.</p>
+
+<h3>3. 예상 밖 필드는 조용히 무시하지 않아요</h3>
+
+<p>출력 형식을 엄격히 정했다면 필드가 빠지거나 새로운 필드가 생겼을 때 계약 위반으로 처리해요.<br />
+점수에 참과 거짓이 들어오는 경우도 정수처럼 취급되지 않도록 주의해야 해요.<br />
+형식을 고치는 재요청을 허용한다면 횟수와 원본 응답 보존 정책을 따로 정해요.<br />
+잘못된 판정을 임의의 기본 점수로 대체하면 집계에 근거 없는 값이 들어갈 수 있어요.<br />
+실패 상태를 드러내고 다음 처리 경로를 정하는 편이 검증 범위를 설명하기 쉬워요.</p>
+
+<h2>실습: 합성 판정 객체를 검사하는 함수를 만들어요</h2>
+
+<p>① 아래 코드를 <code>judge_output_contract.py</code>로 저장해요. <code>scored</code>와 <code>hold</code> 두 상태를 사용하며 점수 척도는 0~2예요. JSON 해석 이후의 Python 객체를 입력받는 예제이므로 실제 API 응답 파싱은 포함하지 않아요.</p>
+
+<div class="codehilite">
+<pre><span></span><code><span class="k">def</span><span class="w"> </span><span class="nf">validate_judgment</span><span class="p">(</span><span class="n">item</span><span class="p">,</span> <span class="n">answer</span><span class="p">):</span>
+    <span class="n">required</span> <span class="o">=</span> <span class="p">{</span><span class="s2">&quot;status&quot;</span><span class="p">,</span> <span class="s2">&quot;score&quot;</span><span class="p">,</span> <span class="s2">&quot;quote&quot;</span><span class="p">,</span> <span class="s2">&quot;reason&quot;</span><span class="p">}</span>
+    <span class="k">if</span> <span class="ow">not</span> <span class="nb">isinstance</span><span class="p">(</span><span class="n">item</span><span class="p">,</span> <span class="nb">dict</span><span class="p">)</span> <span class="ow">or</span> <span class="nb">set</span><span class="p">(</span><span class="n">item</span><span class="p">)</span> <span class="o">!=</span> <span class="n">required</span><span class="p">:</span>
+        <span class="k">raise</span> <span class="ne">ValueError</span><span class="p">(</span><span class="s2">&quot;unexpected fields&quot;</span><span class="p">)</span>
+    <span class="k">if</span> <span class="ow">not</span> <span class="nb">isinstance</span><span class="p">(</span><span class="n">item</span><span class="p">[</span><span class="s2">&quot;reason&quot;</span><span class="p">],</span> <span class="nb">str</span><span class="p">)</span> <span class="ow">or</span> <span class="ow">not</span> <span class="n">item</span><span class="p">[</span><span class="s2">&quot;reason&quot;</span><span class="p">]</span><span class="o">.</span><span class="n">strip</span><span class="p">():</span>
+        <span class="k">raise</span> <span class="ne">ValueError</span><span class="p">(</span><span class="s2">&quot;reason required&quot;</span><span class="p">)</span>
+    <span class="k">if</span> <span class="n">item</span><span class="p">[</span><span class="s2">&quot;status&quot;</span><span class="p">]</span> <span class="o">==</span> <span class="s2">&quot;hold&quot;</span><span class="p">:</span>
+        <span class="k">if</span> <span class="n">item</span><span class="p">[</span><span class="s2">&quot;score&quot;</span><span class="p">]</span> <span class="ow">is</span> <span class="ow">not</span> <span class="kc">None</span> <span class="ow">or</span> <span class="n">item</span><span class="p">[</span><span class="s2">&quot;quote&quot;</span><span class="p">]</span> <span class="o">!=</span> <span class="s2">&quot;&quot;</span><span class="p">:</span>
+            <span class="k">raise</span> <span class="ne">ValueError</span><span class="p">(</span><span class="s2">&quot;hold requires null score and empty quote&quot;</span><span class="p">)</span>
+    <span class="k">elif</span> <span class="n">item</span><span class="p">[</span><span class="s2">&quot;status&quot;</span><span class="p">]</span> <span class="o">==</span> <span class="s2">&quot;scored&quot;</span><span class="p">:</span>
+        <span class="k">if</span> <span class="nb">type</span><span class="p">(</span><span class="n">item</span><span class="p">[</span><span class="s2">&quot;score&quot;</span><span class="p">])</span> <span class="ow">is</span> <span class="ow">not</span> <span class="nb">int</span> <span class="ow">or</span> <span class="ow">not</span> <span class="mi">0</span> <span class="o">&lt;=</span> <span class="n">item</span><span class="p">[</span><span class="s2">&quot;score&quot;</span><span class="p">]</span> <span class="o">&lt;=</span> <span class="mi">2</span><span class="p">:</span>
+            <span class="k">raise</span> <span class="ne">ValueError</span><span class="p">(</span><span class="s2">&quot;score must be an integer from 0 to 2&quot;</span><span class="p">)</span>
+        <span class="n">quote</span> <span class="o">=</span> <span class="n">item</span><span class="p">[</span><span class="s2">&quot;quote&quot;</span><span class="p">]</span>
+        <span class="k">if</span> <span class="ow">not</span> <span class="nb">isinstance</span><span class="p">(</span><span class="n">quote</span><span class="p">,</span> <span class="nb">str</span><span class="p">)</span> <span class="ow">or</span> <span class="ow">not</span> <span class="n">quote</span><span class="o">.</span><span class="n">strip</span><span class="p">()</span> <span class="ow">or</span> <span class="n">quote</span> <span class="ow">not</span> <span class="ow">in</span> <span class="n">answer</span><span class="p">:</span>
+            <span class="k">raise</span> <span class="ne">ValueError</span><span class="p">(</span><span class="s2">&quot;quote must occur in the answer&quot;</span><span class="p">)</span>
+    <span class="k">else</span><span class="p">:</span>
+        <span class="k">raise</span> <span class="ne">ValueError</span><span class="p">(</span><span class="s2">&quot;unknown status&quot;</span><span class="p">)</span>
+    <span class="k">return</span> <span class="kc">True</span>
+
+<span class="n">answer</span> <span class="o">=</span> <span class="s2">&quot;Save the draft in the internal folder. Ask the reviewer.&quot;</span>
+<span class="n">good</span> <span class="o">=</span> <span class="p">{</span><span class="s2">&quot;status&quot;</span><span class="p">:</span> <span class="s2">&quot;scored&quot;</span><span class="p">,</span> <span class="s2">&quot;score&quot;</span><span class="p">:</span> <span class="mi">2</span><span class="p">,</span> <span class="s2">&quot;quote&quot;</span><span class="p">:</span> <span class="s2">&quot;Ask the reviewer.&quot;</span><span class="p">,</span>
+        <span class="s2">&quot;reason&quot;</span><span class="p">:</span> <span class="s2">&quot;Names the next action; semantic review still required.&quot;</span><span class="p">}</span>
+<span class="k">assert</span> <span class="n">validate_judgment</span><span class="p">(</span><span class="n">good</span><span class="p">,</span> <span class="n">answer</span><span class="p">)</span>
+<span class="k">assert</span> <span class="n">validate_judgment</span><span class="p">({</span><span class="s2">&quot;status&quot;</span><span class="p">:</span> <span class="s2">&quot;hold&quot;</span><span class="p">,</span> <span class="s2">&quot;score&quot;</span><span class="p">:</span> <span class="kc">None</span><span class="p">,</span> <span class="s2">&quot;quote&quot;</span><span class="p">:</span> <span class="s2">&quot;&quot;</span><span class="p">,</span>
+                          <span class="s2">&quot;reason&quot;</span><span class="p">:</span> <span class="s2">&quot;Reference facts are missing.&quot;</span><span class="p">},</span> <span class="n">answer</span><span class="p">)</span>
+<span class="n">bad_cases</span> <span class="o">=</span> <span class="p">[</span><span class="nb">dict</span><span class="p">(</span><span class="n">good</span><span class="p">,</span> <span class="n">score</span><span class="o">=</span><span class="kc">True</span><span class="p">),</span> <span class="nb">dict</span><span class="p">(</span><span class="n">good</span><span class="p">,</span> <span class="n">score</span><span class="o">=</span><span class="mi">3</span><span class="p">),</span>
+             <span class="nb">dict</span><span class="p">(</span><span class="n">good</span><span class="p">,</span> <span class="n">quote</span><span class="o">=</span><span class="s2">&quot;&quot;</span><span class="p">),</span> <span class="nb">dict</span><span class="p">(</span><span class="n">good</span><span class="p">,</span> <span class="n">quote</span><span class="o">=</span><span class="s2">&quot;Publish publicly.&quot;</span><span class="p">),</span>
+             <span class="nb">dict</span><span class="p">(</span><span class="n">good</span><span class="p">,</span> <span class="n">status</span><span class="o">=</span><span class="s2">&quot;hold&quot;</span><span class="p">),</span> <span class="nb">dict</span><span class="p">(</span><span class="n">good</span><span class="p">,</span> <span class="n">extra</span><span class="o">=</span><span class="s2">&quot;unexpected&quot;</span><span class="p">)]</span>
+<span class="k">for</span> <span class="n">bad</span> <span class="ow">in</span> <span class="n">bad_cases</span><span class="p">:</span>
+    <span class="k">try</span><span class="p">:</span>
+        <span class="n">validate_judgment</span><span class="p">(</span><span class="n">bad</span><span class="p">,</span> <span class="n">answer</span><span class="p">)</span>
+    <span class="k">except</span> <span class="ne">ValueError</span><span class="p">:</span>
+        <span class="k">pass</span>
+    <span class="k">else</span><span class="p">:</span>
+        <span class="k">raise</span> <span class="ne">AssertionError</span><span class="p">(</span><span class="s2">&quot;invalid judgment must fail&quot;</span><span class="p">)</span>
+<span class="nb">print</span><span class="p">(</span><span class="s2">&quot;judge output contract passed: 2 accepted, 6 rejected; semantics not graded&quot;</span><span class="p">)</span>
+</code></pre>
+</div>
+
+<p>② <code>python judge_output_contract.py</code>를 실행해요. 완료 판정과 보류 판정 두 개는 받아들이고 잘못된 객체 여섯 개는 거절해야 해요. 마지막 출력은 계약 검사가 통과했다는 뜻이며 실제 모델 판정이 정확하다는 뜻은 아니에요.</p>
+
+<p>③ 빈 인용을 허용했을 때의 오류를 확인해요. Python에서는 빈 문자열이 답안에 포함된 것으로 처리되므로 단순 포함 검사만 쓰면 근거가 없어도 통과할 수 있어요. 해결은 공백 제거 후 비어 있지 않은지 먼저 확인하는 거예요.</p>
+
+<p>④ 점수가 <code>True</code>인 객체가 거절되는 이유를 살펴봐요. 이 계약에서는 참과 거짓을 점수로 허용하지 않으므로 정확한 정수 타입을 검사해요. 출력 공급자가 어떤 형식을 쓰는지에 따라 계약은 달라질 수 있지만 변경은 명시적으로 관리해야 해요.</p>
+
+<p>⑤ 통과한 <code>good</code> 객체를 사람이 다시 읽어요. 인용이 원문에 있다는 사실만으로 전체 필수 조건을 충족했다고 단정할 수 없어요. 다른 문장에 잘못된 사실이 있는지, 인용이 채점 기준과 관련 있는지를 별도 검토 항목으로 남겨요.</p>
+
+<p>⑥ 코드, 합성 입력, 허용 상태, 거절 사례, 의미 검토 목록을 저장해요. 실제 모델 연동 때는 원본 응답과 판정 버전을 연결하고 계약 위반은 명시적인 실패 상태로 기록해요. 현재 검증 범위는 로컬 객체 검사이며 모델 호출이나 사람 일치도 측정은 포함하지 않아요.</p>
+
+<h2>Q&amp;A</h2>
+
+<h3>Q1. 인용이 맞으면 근거도 맞는 건가요?</h3>
+
+<p>원문에 존재한다는 것만 확인한 거예요.<br />
+점수와 관련 있는지는 별도로 봐야 해요.<br />
+부분 인용이 의미를 왜곡할 수도 있어요.<br />
+주변 문맥과 기준을 함께 검토하세요.<br />
+문자열 통과를 의미 검증으로 부르지 않아요.</p>
+
+<h3>Q2. 보류에도 인용을 넣어야 하지 않나요?</h3>
+
+<p>업무에 따라 다른 계약을 만들 수 있어요.<br />
+이 예제는 보류 이유만 요구해요.<br />
+점수와 보류를 섞지 않는 것이 핵심이에요.<br />
+필드를 추가하면 검사도 바꾸세요.<br />
+기존 결과와 버전을 구분해요.</p>
+
+<h3>Q3. 잘못된 출력은 자동으로 고치나요?</h3>
+
+<p>임의로 점수를 채우지 않아요.<br />
+재요청 정책은 별도로 정할 수 있어요.<br />
+횟수와 실패 후 경로를 제한하세요.<br />
+원본 응답도 확인 가능하게 남겨요.<br />
+형식 수정이 의미 오류까지 고치지는 않아요.</p>
+
+<h2>정리: 출력 계약은 의미 검토의 출발점이에요</h2>
+
+<ul>
+<li>상태와 점수의 조합을 검사해요.</li>
+<li>빈 근거와 원문에 없는 인용을 거절해요.</li>
+<li>형식 통과 뒤에도 의미 검토 범위를 남겨요.</li>
+</ul>
+
+<p>다음 글에서는 긴 답변을 더 좋게 평가할 수 있는 편향을 점검해요. 이 검사 파일을 판정 응답의 첫 검증 단계로 저장해두세요.</p>
+
+<p>참고 자료: <a href="https://docs.python.org/3/library/stdtypes.html">Python 기본 자료형</a>, <a href="https://www.anthropic.com/engineering/demystifying-evals-for-ai-agents">Anthropic 에이전트 평가</a>.</p>
+
+<h2>참고 자료</h2>
+
+<ul>
+<li><a href="https://docs.python.org/3/library/stdtypes.html">Python 기본 자료형</a></li>
+<li><a href="https://www.anthropic.com/engineering/demystifying-evals-for-ai-agents">Anthropic 에이전트 평가</a></li>
+</ul>
+
+<p>원고 작성 기준일: 2026-09-20. 미래 게시 시 변경 가능한 제품 정보는 다시 확인하세요.</p>

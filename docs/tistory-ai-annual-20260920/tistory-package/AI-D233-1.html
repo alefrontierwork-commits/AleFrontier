@@ -1,0 +1,110 @@
+﻿<p>여러 AI 작업이 동시에 진행되면 비슷한 문서 이름만으로 요청과 승인과 변경을 연결하기 어려워요. 특히 재시도가 섞이면 다른 작업의 승인 기록을 잘못 참조할 수 있어요. 이번 글에서는 합성 이벤트에 작업 ID와 이벤트 ID를 나누어 넣고, 실행이 같은 작업의 승인을 참조하는지 확인하는 로컬 검사를 만들어요.</p>
+
+<blockquote>
+  <p>이 글에서 배울 내용: 작업 ID와 이벤트 ID, 명시적인 승인 참조, 연결 오류 검사, 실제 승인 진위와 구조 검증의 차이.</p>
+</blockquote>
+
+<h2>사건 연결에 필요한 세 가지 식별자</h2>
+
+<h3>작업 ID는 하나의 목적을 묶어요</h3>
+
+<p>요청 접수부터 결과 확인까지 같은 목적의 이벤트는 공통 작업 ID로 묶을 수 있어요. 그러나 같은 문서를 수정하는 별도 요청까지 같은 작업으로 취급하면 승인 범위가 섞일 수 있어요. 작업의 시작과 끝을 정의하고 새 요청의 식별자를 구분하는 것이 좋아요. ID 문자열 안에 고객 이름이나 이메일을 넣을 필요는 없어요. 이 글에서는 <code>job-17</code>과 <code>job-18</code>이라는 합성 값을 사용해요.</p>
+
+<h3>이벤트 ID는 각각의 관측을 구분해요</h3>
+
+<p>하나의 작업에도 요청, 승인, 실행, 확인이라는 여러 이벤트가 있어요. 각 이벤트에 고유 ID를 두면 특정 승인을 가리키거나 중복 기록을 찾을 수 있어요. 재시도 이벤트를 새로운 ID로 기록할지 같은 작업 시도 ID로 묶을지도 미리 정해야 해요. 공통 작업 ID만으로는 어느 시도의 결과인지 충분하지 않을 수 있어요. 이번 예제는 한 번의 실행을 가정하고 재시도 구분은 다음 확장 범위로 남겨요.</p>
+
+<h3>참조의 존재와 의미를 함께 확인해요</h3>
+
+<p>실행 이벤트의 승인 ID가 목록에 있다는 사실만으로 연결이 맞는 것은 아니에요. 그 이벤트가 실제 승인 유형인지, 같은 작업인지 확인해야 해요. 대상과 행동 범위도 맞아야 하지만 이 글의 작은 검사는 작업과 유형의 연결까지만 다뤄요. 승인 주체의 권한과 서명 진위는 별도의 책임이에요. 구조 검증 결과를 실제 사용자의 승인 증거 전체로 설명하지 않아요.</p>
+
+<h2>실습: 다른 작업의 승인을 참조하는 오류 찾기</h2>
+
+<p>① 요청·승인·실행 세 종류의 합성 이벤트를 만들어요. 실행 이벤트는 승인 이벤트의 ID를 명시적으로 참조하도록 해요.</p>
+
+<p>② ID 중복과 참조 대상의 유형·작업 일치를 검사해요. 원문이나 실제 계정 정보 없이 연결 관계만 다뤄요.</p>
+
+<div class="codehilite">
+<pre><span></span><code><span class="k">def</span><span class="w"> </span><span class="nf">validate_links</span><span class="p">(</span><span class="n">events</span><span class="p">):</span>
+    <span class="n">by_id</span> <span class="o">=</span> <span class="p">{}</span>
+    <span class="k">for</span> <span class="n">event</span> <span class="ow">in</span> <span class="n">events</span><span class="p">:</span>
+        <span class="k">if</span> <span class="n">event</span><span class="p">[</span><span class="s2">&quot;event_id&quot;</span><span class="p">]</span> <span class="ow">in</span> <span class="n">by_id</span><span class="p">:</span>
+            <span class="k">raise</span> <span class="ne">ValueError</span><span class="p">(</span><span class="s2">&quot;duplicate event id&quot;</span><span class="p">)</span>
+        <span class="n">by_id</span><span class="p">[</span><span class="n">event</span><span class="p">[</span><span class="s2">&quot;event_id&quot;</span><span class="p">]]</span> <span class="o">=</span> <span class="n">event</span>
+    <span class="k">for</span> <span class="n">event</span> <span class="ow">in</span> <span class="n">events</span><span class="p">:</span>
+        <span class="k">if</span> <span class="n">event</span><span class="p">[</span><span class="s2">&quot;type&quot;</span><span class="p">]</span> <span class="o">!=</span> <span class="s2">&quot;execution&quot;</span><span class="p">:</span>
+            <span class="k">continue</span>
+        <span class="n">approval</span> <span class="o">=</span> <span class="n">by_id</span><span class="o">.</span><span class="n">get</span><span class="p">(</span><span class="n">event</span><span class="o">.</span><span class="n">get</span><span class="p">(</span><span class="s2">&quot;approval_id&quot;</span><span class="p">))</span>
+        <span class="k">if</span> <span class="n">approval</span> <span class="ow">is</span> <span class="kc">None</span> <span class="ow">or</span> <span class="n">approval</span><span class="p">[</span><span class="s2">&quot;type&quot;</span><span class="p">]</span> <span class="o">!=</span> <span class="s2">&quot;approval&quot;</span><span class="p">:</span>
+            <span class="k">raise</span> <span class="ne">ValueError</span><span class="p">(</span><span class="s2">&quot;approval reference missing or wrong type&quot;</span><span class="p">)</span>
+        <span class="k">if</span> <span class="n">approval</span><span class="p">[</span><span class="s2">&quot;job_id&quot;</span><span class="p">]</span> <span class="o">!=</span> <span class="n">event</span><span class="p">[</span><span class="s2">&quot;job_id&quot;</span><span class="p">]:</span>
+            <span class="k">raise</span> <span class="ne">ValueError</span><span class="p">(</span><span class="s2">&quot;approval belongs to another job&quot;</span><span class="p">)</span>
+    <span class="k">return</span> <span class="kc">True</span>
+
+<span class="n">events</span> <span class="o">=</span> <span class="p">[</span>
+    <span class="p">{</span><span class="s2">&quot;event_id&quot;</span><span class="p">:</span> <span class="s2">&quot;e1&quot;</span><span class="p">,</span> <span class="s2">&quot;job_id&quot;</span><span class="p">:</span> <span class="s2">&quot;job-17&quot;</span><span class="p">,</span> <span class="s2">&quot;type&quot;</span><span class="p">:</span> <span class="s2">&quot;request&quot;</span><span class="p">},</span>
+    <span class="p">{</span><span class="s2">&quot;event_id&quot;</span><span class="p">:</span> <span class="s2">&quot;e2&quot;</span><span class="p">,</span> <span class="s2">&quot;job_id&quot;</span><span class="p">:</span> <span class="s2">&quot;job-17&quot;</span><span class="p">,</span> <span class="s2">&quot;type&quot;</span><span class="p">:</span> <span class="s2">&quot;approval&quot;</span><span class="p">},</span>
+    <span class="p">{</span><span class="s2">&quot;event_id&quot;</span><span class="p">:</span> <span class="s2">&quot;e3&quot;</span><span class="p">,</span> <span class="s2">&quot;job_id&quot;</span><span class="p">:</span> <span class="s2">&quot;job-17&quot;</span><span class="p">,</span> <span class="s2">&quot;type&quot;</span><span class="p">:</span> <span class="s2">&quot;execution&quot;</span><span class="p">,</span> <span class="s2">&quot;approval_id&quot;</span><span class="p">:</span> <span class="s2">&quot;e2&quot;</span><span class="p">},</span>
+<span class="p">]</span>
+<span class="k">assert</span> <span class="n">validate_links</span><span class="p">(</span><span class="n">events</span><span class="p">)</span>
+<span class="n">wrong</span> <span class="o">=</span> <span class="p">[</span><span class="nb">dict</span><span class="p">(</span><span class="n">event</span><span class="p">)</span> <span class="k">for</span> <span class="n">event</span> <span class="ow">in</span> <span class="n">events</span><span class="p">]</span>
+<span class="n">wrong</span><span class="p">[</span><span class="mi">1</span><span class="p">][</span><span class="s2">&quot;job_id&quot;</span><span class="p">]</span> <span class="o">=</span> <span class="s2">&quot;job-18&quot;</span>
+<span class="k">try</span><span class="p">:</span>
+    <span class="n">validate_links</span><span class="p">(</span><span class="n">wrong</span><span class="p">)</span>
+<span class="k">except</span> <span class="ne">ValueError</span><span class="p">:</span>
+    <span class="k">pass</span>
+<span class="k">else</span><span class="p">:</span>
+    <span class="k">raise</span> <span class="ne">AssertionError</span><span class="p">(</span><span class="s2">&quot;cross-job approval accepted&quot;</span><span class="p">)</span>
+<span class="nb">print</span><span class="p">({</span><span class="s2">&quot;events_checked&quot;</span><span class="p">:</span> <span class="nb">len</span><span class="p">(</span><span class="n">events</span><span class="p">),</span> <span class="s2">&quot;cross_job_rejected&quot;</span><span class="p">:</span> <span class="kc">True</span><span class="p">})</span>
+</code></pre>
+</div>
+
+<p>③ 정상 입력에서는 같은 작업의 승인에 연결돼요. 실패 입력은 승인 이벤트의 작업 ID만 바꾼 목록이에요. 문서 이름이 같더라도 다른 작업의 승인을 재사용하지 않는 이유를 설명해봐요.</p>
+
+<p>④ 승인 ID를 요청 이벤트의 ID로 바꾸는 실패도 검토해요. 참조가 존재하는지만 검사하면 통과할 수 있으므로 유형 검사가 필요해요. 이 코드의 필수 필드 형식은 앞단에서 검증됐다는 전제이며 완전한 입력 스키마 검증기는 아니에요.</p>
+
+<p>⑤ 실제 운영 설계에는 대상 ID, 행동, 자료 버전, 시도 ID를 추가할 수 있어요. 필요한 필드를 결정한 뒤 같은 작업 안에서도 범위가 일치하는지 검사해요. ID 연결이 맞아도 승인 범위가 달라질 수 있다는 한계를 문서에 남겨요.</p>
+
+<p>⑥ 재사용 산출물은 이벤트 관계표와 교차 작업 참조 거부 검사예요. 로컬 실행은 합성 목록의 연결만 검증하며 실제 주체 인증이나 로그 누락 여부는 확인하지 않아요. 실제 저장소를 연결하면 누락·중복·늦게 도착한 이벤트를 다루는 별도 규칙이 필요해요.</p>
+
+<h2>Q&amp;A</h2>
+
+<h3>Q1. 작업 ID와 이벤트 ID를 하나로 써도 되나요?</h3>
+
+<p>작업에 이벤트가 하나뿐이라면 단순할 수 있어요.<br />
+하지만 승인과 실행, 재시도가 생기면 구분이 필요해져요.<br />
+공통 ID는 묶는 역할이고 이벤트 ID는 개별 참조 역할이에요.<br />
+두 역할을 나누면 특정 관측을 정확히 가리킬 수 있어요.<br />
+자료 규모보다 사건의 구조를 기준으로 판단해요.</p>
+
+<h3>Q2. ID가 맞으면 승인된 실행이라고 결론 내릴 수 있나요?</h3>
+
+<p>이 검사는 연결 구조만 확인해요.<br />
+승인 주체의 권한과 대상 범위는 별도로 봐야 해요.<br />
+이벤트 내용이 위조되지 않았는지도 다른 문제예요.<br />
+존재와 연결, 의미와 진위를 구분해요.<br />
+작은 검사를 전체 승인 보증으로 확대하지 않아요.</p>
+
+<h3>Q3. 이벤트가 늦게 도착하면 오류로 처리하나요?</h3>
+
+<p>실시간 검사와 최종 완결 검사의 정책이 다를 수 있어요.<br />
+잠시 대기할 수 있는 참조인지 먼저 정해야 해요.<br />
+정해진 시간 뒤에도 없으면 누락 상태로 표시할 수 있어요.<br />
+이 예제는 전체 목록이 준비됐다는 가정을 사용해요.<br />
+실제 수집 지연은 별도의 시험으로 확인해야 해요.</p>
+
+<h2>정리: 같은 작업의 올바른 이벤트를 참조해요</h2>
+
+<ul>
+<li>작업과 이벤트의 식별자 역할을 나눠요.</li>
+<li>승인 참조의 존재·유형·작업 일치를 검사해요.</li>
+<li>구조 확인과 실제 승인 진위는 다른 검증이에요.</li>
+</ul>
+
+<p>이 글이 도움이 됐다면 북마크해두세요! 다음 글에서는 누가 무엇을 승인했는지 잃지 않는 기록 방식을 살펴봐요.</p>
+
+<h2>참고 자료</h2>
+
+<p>예제 코드·정책표·판단 사례는 설명을 위한 자체 설계입니다. 외부 운영 성과나 공식 제품 구현으로 제시하지 않습니다.</p>
+
+<p>원고 작성 기준일: 2026-09-20. 미래 게시 시 변경 가능한 제품 정보는 다시 확인하세요.</p>

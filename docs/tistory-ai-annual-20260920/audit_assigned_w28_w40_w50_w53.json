@@ -1,0 +1,97 @@
+{
+  "articles": 226,
+  "python_snippets": 74,
+  "minimum_pre_qa_chars": [
+    1631,
+    "AI-D258-2"
+  ],
+  "weeks": [
+    {
+      "week": 28,
+      "articles": 14,
+      "recorded_week_validation_passed": true
+    },
+    {
+      "week": 29,
+      "articles": 14,
+      "recorded_week_validation_passed": true
+    },
+    {
+      "week": 30,
+      "articles": 14,
+      "recorded_week_validation_passed": true
+    },
+    {
+      "week": 31,
+      "articles": 14,
+      "recorded_week_validation_passed": true
+    },
+    {
+      "week": 32,
+      "articles": 14,
+      "recorded_week_validation_passed": true
+    },
+    {
+      "week": 33,
+      "articles": 14,
+      "recorded_week_validation_passed": true
+    },
+    {
+      "week": 34,
+      "articles": 14,
+      "recorded_week_validation_passed": true
+    },
+    {
+      "week": 35,
+      "articles": 14,
+      "recorded_week_validation_passed": true
+    },
+    {
+      "week": 36,
+      "articles": 14,
+      "recorded_week_validation_passed": true
+    },
+    {
+      "week": 37,
+      "articles": 14,
+      "recorded_week_validation_passed": true
+    },
+    {
+      "week": 38,
+      "articles": 14,
+      "recorded_week_validation_passed": true
+    },
+    {
+      "week": 39,
+      "articles": 14,
+      "recorded_week_validation_passed": true
+    },
+    {
+      "week": 40,
+      "articles": 14,
+      "recorded_week_validation_passed": true
+    },
+    {
+      "week": 50,
+      "articles": 14,
+      "recorded_week_validation_passed": true
+    },
+    {
+      "week": 51,
+      "articles": 14,
+      "recorded_week_validation_passed": true
+    },
+    {
+      "week": 52,
+      "articles": 14,
+      "recorded_week_validation_passed": true
+    },
+    {
+      "week": 53,
+      "articles": 2,
+      "recorded_week_validation_passed": true
+    }
+  ],
+  "passed": true,
+  "scope": "Current manuscript and metadata consistency plus presence of prior passing weekly validation records; not a rerun of all earlier snippets or external publication check"
+}

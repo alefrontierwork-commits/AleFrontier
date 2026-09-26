@@ -1,0 +1,237 @@
+{
+  "hub": {
+    "id": "3e1ae940-8624-8188-af60-d2d3d72003c2",
+    "url": "https://app.notion.com/p/3e1ae94086248188af60d2d3d72003c2?pvs=204",
+    "properties": {
+      "title": "W15 본문 원고 · Day99~105 · 티스토리 14편"
+    }
+  },
+  "pages": [
+    {
+      "id": "3e1ae940-8624-8125-a181-ccbb45dbe30f",
+      "url": "https://app.notion.com/p/3e1ae94086248125a181ccbb45dbe30f?pvs=204",
+      "properties": {
+        "title": "AI-D099-1 | 에이전트 상태 그래프 설계: 작업 단계와 전이 조건을 나누는 방법"
+      }
+    },
+    {
+      "id": "3e1ae940-8624-8113-baf5-d8458591b53f",
+      "url": "https://app.notion.com/p/3e1ae94086248113baf5d8458591b53f?pvs=204",
+      "properties": {
+        "title": "AI-D099-2 | 순차 파이프라인과 상태 그래프 비교: 에이전트 구조를 고르는 기준"
+      }
+    },
+    {
+      "id": "3e1ae940-8624-81d9-b91d-e62bb3ae3e6a",
+      "url": "https://app.notion.com/p/3e1ae940862481d9b91de62bb3ae3e6a?pvs=204",
+      "properties": {
+        "title": "AI-D100-1 | 에이전트 라우터 구현: 분류 결과를 다음 작업에 연결하는 방법"
+      }
+    },
+    {
+      "id": "3e1ae940-8624-81d0-8a5e-e598704139d7",
+      "url": "https://app.notion.com/p/3e1ae940862481d08a5ee598704139d7?pvs=204",
+      "properties": {
+        "title": "AI-D100-2 | 에이전트 라우팅 오류 줄이기: 모호한 요청을 처리하는 기준"
+      }
+    },
+    {
+      "id": "3e1ae940-8624-818c-a2b7-c88bd25d34ee",
+      "url": "https://app.notion.com/p/3e1ae9408624818ca2b7c88bd25d34ee?pvs=204",
+      "properties": {
+        "title": "AI-D101-1 | 검수 실패 시 재작성하기: 에이전트 피드백 루프 설계 방법"
+      }
+    },
+    {
+      "id": "3e1ae940-8624-812d-b326-c4e56a84582e",
+      "url": "https://app.notion.com/p/3e1ae9408624812db326c4e56a84582e?pvs=204",
+      "properties": {
+        "title": "AI-D101-2 | 에이전트 재작성 횟수와 품질: 무조건 반복하면 안 되는 이유"
+      }
+    },
+    {
+      "id": "3e1ae940-8624-813e-886a-c4b93d47db3b",
+      "url": "https://app.notion.com/p/3e1ae9408624813e886ac4b93d47db3b?pvs=204",
+      "properties": {
+        "title": "AI-D102-1 | 에이전트 무한 반복 방지: 최대 시도 횟수와 종료 조건 테스트"
+      }
+    },
+    {
+      "id": "3e1ae940-8624-8121-b586-c8aae149db45",
+      "url": "https://app.notion.com/p/3e1ae94086248121b586c8aae149db45?pvs=204",
+      "properties": {
+        "title": "AI-D102-2 | 에이전트 작업 상태 설계: 완료와 중단을 구분하는 방법"
+      }
+    },
+    {
+      "id": "3e1ae940-8624-81d7-a610-dcce031ff6c0",
+      "url": "https://app.notion.com/p/3e1ae940862481d7a610dcce031ff6c0?pvs=204",
+      "properties": {
+        "title": "AI-D103-1 | 에이전트 실행 이력 기록: 노드 책임과 상태 변경을 추적하는 방법"
+      }
+    },
+    {
+      "id": "3e1ae940-8624-812b-ba7a-d09ffd1a1d52",
+      "url": "https://app.notion.com/p/3e1ae9408624812bba7ad09ffd1a1d52?pvs=204",
+      "properties": {
+        "title": "AI-D103-2 | 에이전트 공유 상태 줄이기: 노드 간 결합을 낮추는 설계 방법"
+      }
+    },
+    {
+      "id": "3e1ae940-8624-810b-95cf-c53fb4c894e2",
+      "url": "https://app.notion.com/p/3e1ae9408624810b95cfc53fb4c894e2?pvs=204",
+      "properties": {
+        "title": "AI-D104-1 | 그래프 실행기와 순차 코드 비교: 같은 입력으로 동작을 확인하는 방법"
+      }
+    },
+    {
+      "id": "3e1ae940-8624-816c-9cd8-df2a07b9a841",
+      "url": "https://app.notion.com/p/3e1ae9408624816c9cd8df2a07b9a841?pvs=204",
+      "properties": {
+        "title": "AI-D104-2 | 에이전트 프레임워크 도입 기준: 유지보수 비용을 비교하는 방법"
+      }
+    },
+    {
+      "id": "3e1ae940-8624-81e7-9057-c43efef13767",
+      "url": "https://app.notion.com/p/3e1ae940862481e79057c43efef13767?pvs=204",
+      "properties": {
+        "title": "AI-D105-1 | 상태 그래프 프로젝트 정리: 산출물과 검증 범위를 기록하는 방법"
+      }
+    },
+    {
+      "id": "3e1ae940-8624-810c-946b-f68e4e1e1ae7",
+      "url": "https://app.notion.com/p/3e1ae9408624810c946bf68e4e1e1ae7?pvs=204",
+      "properties": {
+        "title": "AI-D105-2 | 상태 그래프 설계 퀴즈: 라우팅·재작성·완료 조건 판단하기"
+      }
+    }
+  ],
+  "readback": [
+    {
+      "id": "3e1ae940-8624-8125-a181-ccbb45dbe30f",
+      "title": "AI-D099-1 | 에이전트 상태 그래프 설계: 작업 단계와 전이 조건을 나누는 방법",
+      "qa": 3,
+      "exercise": true,
+      "settings": true,
+      "conclusion": true,
+      "truncated": false
+    },
+    {
+      "id": "3e1ae940-8624-8113-baf5-d8458591b53f",
+      "title": "AI-D099-2 | 순차 파이프라인과 상태 그래프 비교: 에이전트 구조를 고르는 기준",
+      "qa": 3,
+      "exercise": true,
+      "settings": true,
+      "conclusion": true,
+      "truncated": false
+    },
+    {
+      "id": "3e1ae940-8624-81d9-b91d-e62bb3ae3e6a",
+      "title": "AI-D100-1 | 에이전트 라우터 구현: 분류 결과를 다음 작업에 연결하는 방법",
+      "qa": 3,
+      "exercise": true,
+      "settings": true,
+      "conclusion": true,
+      "truncated": false
+    },
+    {
+      "id": "3e1ae940-8624-81d0-8a5e-e598704139d7",
+      "title": "AI-D100-2 | 에이전트 라우팅 오류 줄이기: 모호한 요청을 처리하는 기준",
+      "qa": 3,
+      "exercise": true,
+      "settings": true,
+      "conclusion": true,
+      "truncated": false
+    },
+    {
+      "id": "3e1ae940-8624-818c-a2b7-c88bd25d34ee",
+      "title": "AI-D101-1 | 검수 실패 시 재작성하기: 에이전트 피드백 루프 설계 방법",
+      "qa": 3,
+      "exercise": true,
+      "settings": true,
+      "conclusion": true,
+      "truncated": false
+    },
+    {
+      "id": "3e1ae940-8624-812d-b326-c4e56a84582e",
+      "title": "AI-D101-2 | 에이전트 재작성 횟수와 품질: 무조건 반복하면 안 되는 이유",
+      "qa": 3,
+      "exercise": true,
+      "settings": true,
+      "conclusion": true,
+      "truncated": false
+    },
+    {
+      "id": "3e1ae940-8624-813e-886a-c4b93d47db3b",
+      "title": "AI-D102-1 | 에이전트 무한 반복 방지: 최대 시도 횟수와 종료 조건 테스트",
+      "qa": 3,
+      "exercise": true,
+      "settings": true,
+      "conclusion": true,
+      "truncated": false
+    },
+    {
+      "id": "3e1ae940-8624-8121-b586-c8aae149db45",
+      "title": "AI-D102-2 | 에이전트 작업 상태 설계: 완료와 중단을 구분하는 방법",
+      "qa": 3,
+      "exercise": true,
+      "settings": true,
+      "conclusion": true,
+      "truncated": false
+    },
+    {
+      "id": "3e1ae940-8624-81d7-a610-dcce031ff6c0",
+      "title": "AI-D103-1 | 에이전트 실행 이력 기록: 노드 책임과 상태 변경을 추적하는 방법",
+      "qa": 3,
+      "exercise": true,
+      "settings": true,
+      "conclusion": true,
+      "truncated": false
+    },
+    {
+      "id": "3e1ae940-8624-812b-ba7a-d09ffd1a1d52",
+      "title": "AI-D103-2 | 에이전트 공유 상태 줄이기: 노드 간 결합을 낮추는 설계 방법",
+      "qa": 3,
+      "exercise": true,
+      "settings": true,
+      "conclusion": true,
+      "truncated": false
+    },
+    {
+      "id": "3e1ae940-8624-810b-95cf-c53fb4c894e2",
+      "title": "AI-D104-1 | 그래프 실행기와 순차 코드 비교: 같은 입력으로 동작을 확인하는 방법",
+      "qa": 3,
+      "exercise": true,
+      "settings": true,
+      "conclusion": true,
+      "truncated": false
+    },
+    {
+      "id": "3e1ae940-8624-816c-9cd8-df2a07b9a841",
+      "title": "AI-D104-2 | 에이전트 프레임워크 도입 기준: 유지보수 비용을 비교하는 방법",
+      "qa": 3,
+      "exercise": true,
+      "settings": true,
+      "conclusion": true,
+      "truncated": false
+    },
+    {
+      "id": "3e1ae940-8624-81e7-9057-c43efef13767",
+      "title": "AI-D105-1 | 상태 그래프 프로젝트 정리: 산출물과 검증 범위를 기록하는 방법",
+      "qa": 3,
+      "exercise": true,
+      "settings": true,
+      "conclusion": true,
+      "truncated": false
+    },
+    {
+      "id": "3e1ae940-8624-810c-946b-f68e4e1e1ae7",
+      "title": "AI-D105-2 | 상태 그래프 설계 퀴즈: 라우팅·재작성·완료 조건 판단하기",
+      "qa": 3,
+      "exercise": true,
+      "settings": true,
+      "conclusion": true,
+      "truncated": false
+    }
+  ]
+}

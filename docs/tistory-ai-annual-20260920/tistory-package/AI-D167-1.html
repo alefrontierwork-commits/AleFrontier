@@ -1,0 +1,135 @@
+﻿<p>글자 수와 필수 필드는 코드로 확인하기 쉽지만 설명의 타당성은 다른 검토가 필요할 수 있어요. 모든 검사를 하나의 점수로 합치면 중요한 규칙 위반이 높은 의미 점수에 가려질 수 있어요. 이번에는 세 검토 결과를 받아 다음 처리 경로만 정하는 로컬 함수를 만들어요.</p>
+
+<blockquote>
+  <p>이 글에서 배울 내용: 검사 역할 분담, 필수 실패 우선 처리, 검토 통과와 실제 실행 승인의 분리를 배워요.</p>
+</blockquote>
+
+<h2>개념: 각 검사는 서로 다른 질문에 답해요</h2>
+
+<h3>1. 규칙 검사는 명시적인 조건을 확인해요</h3>
+
+<p>필수 필드 존재, 출력 길이, 허용 값처럼 명확한 조건은 코드로 검사할 수 있어요.<br />
+이런 조건을 위반하면 의미 점수가 높아도 먼저 수정이 필요할 수 있어요.<br />
+하지만 필드가 모두 있다고 내용의 사실성과 유용성까지 보장되지는 않아요.<br />
+검사 결과에는 무엇을 검사했고 무엇을 검사하지 않았는지 함께 기록해야 해요.<br />
+규칙 통과는 다음 검토에 필요한 조건으로 사용하고 전체 품질 인증처럼 다루지 않아요.</p>
+
+<h3>2. 모델 판정은 검토할 근거를 제공해요</h3>
+
+<p>모델은 명료성이나 요구사항 충족처럼 문맥을 읽는 판단에 보조 자료를 줄 수 있어요.<br />
+그 결과에도 형식 검사와 원문 근거 확인이 필요하며 보류 상태를 허용해야 해요.<br />
+모델 판정이 실패하면 수정으로 보내고 보류하면 필요한 자료를 확인하는 경로를 둘 수 있어요.<br />
+규칙 검사와 모델 판정이 충돌할 때는 각 결과가 어떤 조건을 다루는지 먼저 확인해요.<br />
+모델이 통과라고 했다는 이유만으로 명시적 필수 조건 위반을 덮어쓰지 않아요.</p>
+
+<h3>3. 사람 검토와 실행 권한은 별도예요</h3>
+
+<p>업무 정책상 사람 검토가 필요한 항목은 자동 검사 통과 뒤에도 대기할 수 있어요.<br />
+사람이 거절하거나 판단을 보류했다면 그 상태를 그대로 다음 처리에 반영해요.<br />
+모든 품질 검토를 통과했더라도 외부 게시나 공유의 실행 권한이 생기는 것은 아니에요.<br />
+검토 함수는 다음 검토 상태를 반환하고 실제 실행은 별도의 승인 경계에서 처리하도록 나누어요.<br />
+이렇게 하면 품질 판단과 행위 권한의 근거를 각각 설명할 수 있어요.</p>
+
+<h2>실습: 세 검토 결과로 다음 경로를 결정해요</h2>
+
+<p>① 아래 코드를 <code>review_routing.py</code>로 저장해요. 실제 규칙 검사기나 모델을 호출하는 코드가 아니라 이미 받은 합성 상태를 연결하는 예제예요. 반환값에는 게시나 공유를 실행하는 동작이 없어요.</p>
+
+<div class="codehilite">
+<pre><span></span><code><span class="k">def</span><span class="w"> </span><span class="nf">route_review</span><span class="p">(</span><span class="n">rules</span><span class="p">,</span> <span class="n">judge</span><span class="p">,</span> <span class="n">human_required</span><span class="p">,</span> <span class="n">human</span><span class="p">):</span>
+    <span class="k">if</span> <span class="n">rules</span> <span class="ow">not</span> <span class="ow">in</span> <span class="p">{</span><span class="s2">&quot;pass&quot;</span><span class="p">,</span> <span class="s2">&quot;fail&quot;</span><span class="p">}:</span>
+        <span class="k">raise</span> <span class="ne">ValueError</span><span class="p">(</span><span class="s2">&quot;invalid rule status&quot;</span><span class="p">)</span>
+    <span class="k">if</span> <span class="n">judge</span> <span class="ow">not</span> <span class="ow">in</span> <span class="p">{</span><span class="s2">&quot;pass&quot;</span><span class="p">,</span> <span class="s2">&quot;fail&quot;</span><span class="p">,</span> <span class="s2">&quot;hold&quot;</span><span class="p">}:</span>
+        <span class="k">raise</span> <span class="ne">ValueError</span><span class="p">(</span><span class="s2">&quot;invalid judge status&quot;</span><span class="p">)</span>
+    <span class="k">if</span> <span class="nb">type</span><span class="p">(</span><span class="n">human_required</span><span class="p">)</span> <span class="ow">is</span> <span class="ow">not</span> <span class="nb">bool</span><span class="p">:</span>
+        <span class="k">raise</span> <span class="ne">ValueError</span><span class="p">(</span><span class="s2">&quot;human_required must be boolean&quot;</span><span class="p">)</span>
+    <span class="k">if</span> <span class="n">human</span> <span class="ow">not</span> <span class="ow">in</span> <span class="p">{</span><span class="s2">&quot;pending&quot;</span><span class="p">,</span> <span class="s2">&quot;approve&quot;</span><span class="p">,</span> <span class="s2">&quot;reject&quot;</span><span class="p">,</span> <span class="s2">&quot;hold&quot;</span><span class="p">}:</span>
+        <span class="k">raise</span> <span class="ne">ValueError</span><span class="p">(</span><span class="s2">&quot;invalid human status&quot;</span><span class="p">)</span>
+    <span class="k">if</span> <span class="n">rules</span> <span class="o">==</span> <span class="s2">&quot;fail&quot;</span><span class="p">:</span>
+        <span class="k">return</span> <span class="s2">&quot;revise_rules&quot;</span>
+    <span class="k">if</span> <span class="n">human</span> <span class="o">==</span> <span class="s2">&quot;reject&quot;</span><span class="p">:</span>
+        <span class="k">return</span> <span class="s2">&quot;revise_human&quot;</span>
+    <span class="k">if</span> <span class="n">judge</span> <span class="o">==</span> <span class="s2">&quot;fail&quot;</span><span class="p">:</span>
+        <span class="k">return</span> <span class="s2">&quot;revise_semantics&quot;</span>
+    <span class="k">if</span> <span class="n">judge</span> <span class="o">==</span> <span class="s2">&quot;hold&quot;</span> <span class="ow">or</span> <span class="n">human</span> <span class="o">==</span> <span class="s2">&quot;hold&quot;</span><span class="p">:</span>
+        <span class="k">return</span> <span class="s2">&quot;needs_evidence&quot;</span>
+    <span class="k">if</span> <span class="n">human_required</span> <span class="ow">and</span> <span class="n">human</span> <span class="o">!=</span> <span class="s2">&quot;approve&quot;</span><span class="p">:</span>
+        <span class="k">return</span> <span class="s2">&quot;await_human_review&quot;</span>
+    <span class="k">return</span> <span class="s2">&quot;review_complete&quot;</span>
+
+<span class="n">cases</span> <span class="o">=</span> <span class="p">[(</span><span class="s2">&quot;fail&quot;</span><span class="p">,</span> <span class="s2">&quot;pass&quot;</span><span class="p">,</span> <span class="kc">True</span><span class="p">,</span> <span class="s2">&quot;approve&quot;</span><span class="p">,</span> <span class="s2">&quot;revise_rules&quot;</span><span class="p">),</span>
+         <span class="p">(</span><span class="s2">&quot;pass&quot;</span><span class="p">,</span> <span class="s2">&quot;pass&quot;</span><span class="p">,</span> <span class="kc">False</span><span class="p">,</span> <span class="s2">&quot;reject&quot;</span><span class="p">,</span> <span class="s2">&quot;revise_human&quot;</span><span class="p">),</span>
+         <span class="p">(</span><span class="s2">&quot;pass&quot;</span><span class="p">,</span> <span class="s2">&quot;fail&quot;</span><span class="p">,</span> <span class="kc">True</span><span class="p">,</span> <span class="s2">&quot;approve&quot;</span><span class="p">,</span> <span class="s2">&quot;revise_semantics&quot;</span><span class="p">),</span>
+         <span class="p">(</span><span class="s2">&quot;pass&quot;</span><span class="p">,</span> <span class="s2">&quot;hold&quot;</span><span class="p">,</span> <span class="kc">False</span><span class="p">,</span> <span class="s2">&quot;pending&quot;</span><span class="p">,</span> <span class="s2">&quot;needs_evidence&quot;</span><span class="p">),</span>
+         <span class="p">(</span><span class="s2">&quot;pass&quot;</span><span class="p">,</span> <span class="s2">&quot;pass&quot;</span><span class="p">,</span> <span class="kc">False</span><span class="p">,</span> <span class="s2">&quot;hold&quot;</span><span class="p">,</span> <span class="s2">&quot;needs_evidence&quot;</span><span class="p">),</span>
+         <span class="p">(</span><span class="s2">&quot;pass&quot;</span><span class="p">,</span> <span class="s2">&quot;pass&quot;</span><span class="p">,</span> <span class="kc">True</span><span class="p">,</span> <span class="s2">&quot;pending&quot;</span><span class="p">,</span> <span class="s2">&quot;await_human_review&quot;</span><span class="p">),</span>
+         <span class="p">(</span><span class="s2">&quot;pass&quot;</span><span class="p">,</span> <span class="s2">&quot;pass&quot;</span><span class="p">,</span> <span class="kc">True</span><span class="p">,</span> <span class="s2">&quot;approve&quot;</span><span class="p">,</span> <span class="s2">&quot;review_complete&quot;</span><span class="p">),</span>
+         <span class="p">(</span><span class="s2">&quot;pass&quot;</span><span class="p">,</span> <span class="s2">&quot;pass&quot;</span><span class="p">,</span> <span class="kc">False</span><span class="p">,</span> <span class="s2">&quot;pending&quot;</span><span class="p">,</span> <span class="s2">&quot;review_complete&quot;</span><span class="p">)]</span>
+<span class="k">for</span> <span class="n">rules</span><span class="p">,</span> <span class="n">judge</span><span class="p">,</span> <span class="n">required</span><span class="p">,</span> <span class="n">human</span><span class="p">,</span> <span class="n">expected</span> <span class="ow">in</span> <span class="n">cases</span><span class="p">:</span>
+    <span class="k">assert</span> <span class="n">route_review</span><span class="p">(</span><span class="n">rules</span><span class="p">,</span> <span class="n">judge</span><span class="p">,</span> <span class="n">required</span><span class="p">,</span> <span class="n">human</span><span class="p">)</span> <span class="o">==</span> <span class="n">expected</span>
+<span class="k">try</span><span class="p">:</span>
+    <span class="n">route_review</span><span class="p">(</span><span class="s2">&quot;pass&quot;</span><span class="p">,</span> <span class="s2">&quot;pass&quot;</span><span class="p">,</span> <span class="s2">&quot;false&quot;</span><span class="p">,</span> <span class="s2">&quot;pending&quot;</span><span class="p">)</span>
+<span class="k">except</span> <span class="ne">ValueError</span><span class="p">:</span>
+    <span class="k">pass</span>
+<span class="k">else</span><span class="p">:</span>
+    <span class="k">raise</span> <span class="ne">AssertionError</span><span class="p">(</span><span class="s2">&quot;string flag must fail&quot;</span><span class="p">)</span>
+<span class="nb">print</span><span class="p">(</span><span class="s2">&quot;review routing passed: 8 routes; review_complete grants no execution permission&quot;</span><span class="p">)</span>
+</code></pre>
+</div>
+
+<p>② <code>python review_routing.py</code>로 실행해요. 여덟 상태 조합과 잘못된 플래그 거절이 단정문대로 동작해야 해요. <code>review_complete</code>는 이 함수의 검토 조건을 충족했다는 뜻이며 외부 서비스에 실제 행동을 수행하지 않아요.</p>
+
+<p>③ 규칙 실패와 모델 통과가 동시에 들어온 첫 사례를 확인해요. 평균 점수로 상쇄하면 필수 필드가 빠진 결과도 통과할 수 있어요. 원인은 서로 다른 성격의 검사를 하나의 점수로 섞은 것이며, 해결은 규칙 실패의 우선 처리 경로를 명시하는 거예요.</p>
+
+<p>④ 사람 검토가 필수가 아닌 경우에도 명시적인 거절이나 보류는 무시하지 않는지 확인해요. 이 예제는 이미 기록된 사람 판단이 있다면 그 상태를 반영하도록 설계했어요. 업무 정책이 다르면 분기 규칙을 바꾸기 전에 그 이유와 검증 사례를 추가해야 해요.</p>
+
+<p>⑤ 검토 결과의 최신성 조건을 문서에 적어요. 실제 시스템에서는 답안이 수정된 뒤 과거 승인 상태를 그대로 재사용하면 안 되므로 답안 버전과 각 검토 결과를 연결해야 해요. 현재 함수는 버전이나 승인자 권한을 검사하지 않으므로 운영 승인 시스템으로 사용할 수 없어요.</p>
+
+<p>⑥ 코드, 상태 표, 버전 연결 요구사항을 저장해요. 로컬 검증 기준은 각 합성 입력이 예상한 처리 경로로 가는 것이에요. 실제 게시나 공유 기능을 붙이려면 실행 권한과 대상, 내용, 만료 조건을 별도 단계에서 검증해야 하며 이 실습에서는 구현하지 않았어요.</p>
+
+<h2>Q&amp;A</h2>
+
+<h3>Q1. 사람 승인이 있으면 규칙 실패를 무시하나요?</h3>
+
+<p>이 예제에서는 규칙 수정으로 보내요.<br />
+필수 조건을 우선 처리하는 계약이에요.<br />
+예외 정책이 필요하면 별도로 정의하세요.<br />
+예외 근거와 적용 범위를 남겨요.<br />
+조용히 실패를 통과로 바꾸지 않아요.</p>
+
+<h3>Q2. 검토 완료면 자동 게시해도 되나요?</h3>
+
+<p>이 상태에는 실행 권한이 없어요.<br />
+품질 검토와 외부 행동 승인은 달라요.<br />
+대상과 내용의 승인 범위를 확인해야 해요.<br />
+최신 버전과 만료 여부도 중요해요.<br />
+별도의 실행 경계에서 처리해요.</p>
+
+<h3>Q3. 이 함수를 그대로 운영에 써도 되나요?</h3>
+
+<p>분기 개념을 보여주는 로컬 예제예요.<br />
+버전과 권한 검사는 포함하지 않았어요.<br />
+실제 검사 결과의 출처도 확인해야 해요.<br />
+업무 정책에 맞는 추가 구현이 필요해요.<br />
+합성 테스트 통과 범위를 넘겨 주장하지 않아요.</p>
+
+<h2>정리: 점수를 합치기 전에 처리 규칙을 분명히 해요</h2>
+
+<ul>
+<li>필수 규칙 실패를 별도 경로로 처리해요.</li>
+<li>모델 보류와 사람 판단을 상태에 반영해요.</li>
+<li>검토 완료와 외부 실행 승인을 구분해요.</li>
+</ul>
+
+<p>다음 글에서는 자동 점수만으로 배포를 결정하지 않는 검토 방법을 살펴봐요. 이 분기 예제와 적용 한계를 함께 저장해두세요.</p>
+
+<p>참고 자료: <a href="https://docs.python.org/3/library/stdtypes.html">Python 기본 자료형</a>, <a href="https://www.anthropic.com/engineering/demystifying-evals-for-ai-agents">Anthropic 에이전트 평가</a>, <a href="https://cheatsheetseries.owasp.org/cheatsheets/Authorization_Cheat_Sheet.html">OWASP 권한 검사</a>.</p>
+
+<h2>참고 자료</h2>
+
+<ul>
+<li><a href="https://docs.python.org/3/library/stdtypes.html">Python 기본 자료형</a></li>
+<li><a href="https://www.anthropic.com/engineering/demystifying-evals-for-ai-agents">Anthropic 에이전트 평가</a></li>
+<li><a href="https://cheatsheetseries.owasp.org/cheatsheets/Authorization_Cheat_Sheet.html">OWASP 권한 검사</a></li>
+</ul>
+
+<p>원고 작성 기준일: 2026-09-20. 미래 게시 시 변경 가능한 제품 정보는 다시 확인하세요.</p>

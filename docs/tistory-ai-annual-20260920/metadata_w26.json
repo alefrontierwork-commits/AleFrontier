@@ -1,0 +1,340 @@
+[
+  {
+    "id": "AI-D176-1",
+    "title": "AI 초안 파이프라인 통합하기: 구성요소보다 입출력 계약을 먼저 연결해요",
+    "tags": [
+      "AI에이전트",
+      "LLM",
+      "통합계약",
+      "의존관계",
+      "파이썬"
+    ],
+    "description": "단계별 필요 필드와 산출물 의존 관계를 검사하고 설계 계약 통과와 실제 파이프라인 실행을 구분해요.",
+    "sources": [
+      {
+        "title": "Python 기본 자료형",
+        "url": "https://docs.python.org/3/library/stdtypes.html"
+      },
+      {
+        "title": "Anthropic 효과적인 에이전트 구축",
+        "url": "https://www.anthropic.com/engineering/building-effective-agents"
+      }
+    ],
+    "execution_status": "inline_python_executed_passed; Python 3.12.10; independent synthetic local examples; see verification_w26.json"
+  },
+  {
+    "id": "AI-D176-2",
+    "title": "통합 전에 불필요한 에이전트 줄이기: 각 단계가 바꾸는 결과를 확인해요",
+    "tags": [
+      "AI에이전트",
+      "LLM",
+      "구조단순화",
+      "역할분담",
+      "통합설계"
+    ],
+    "description": "각 에이전트의 새 정보와 실패 탐지 책임을 확인하고 불필요한 단계를 줄이는 비교 계획을 세워요.",
+    "sources": [
+      {
+        "title": "Anthropic 효과적인 에이전트 구축",
+        "url": "https://www.anthropic.com/engineering/building-effective-agents"
+      }
+    ],
+    "execution_status": "document_exercise; live_model_remote_service_and_production_not_performed; structure_checks_passed"
+  },
+  {
+    "id": "AI-D177-1",
+    "title": "입력부터 검수까지 실행 이력 연결하기: 요청 ID와 산출물 해시로 흐름 확인하기",
+    "tags": [
+      "AI에이전트",
+      "LLM",
+      "실행이력",
+      "산출물연결",
+      "파이썬"
+    ],
+    "description": "요청·실행 ID와 산출물 해시로 합성 이력의 누락·혼입·변경·순서 오류를 검사해요.",
+    "sources": [
+      {
+        "title": "Python hashlib",
+        "url": "https://docs.python.org/3/library/hashlib.html"
+      },
+      {
+        "title": "W3C 데이터 출처 모델",
+        "url": "https://www.w3.org/TR/prov-dm/"
+      }
+    ],
+    "execution_status": "inline_python_executed_passed; Python 3.12.10; independent synthetic local examples; see verification_w26.json"
+  },
+  {
+    "id": "AI-D177-2",
+    "title": "부분별 테스트가 전체 성공을 보장하지 않는 이유: 연결 지점의 실패를 확인해요",
+    "tags": [
+      "AI에이전트",
+      "LLM",
+      "통합테스트",
+      "경계조건",
+      "상태전달"
+    ],
+    "description": "부품 검사 통과가 전체 성공을 보장하지 않는 이유를 빈 검색 결과와 보류 상태 전달로 확인해요.",
+    "sources": [
+      {
+        "title": "Python unittest",
+        "url": "https://docs.python.org/3/library/unittest.html"
+      },
+      {
+        "title": "Anthropic 에이전트 평가",
+        "url": "https://www.anthropic.com/engineering/demystifying-evals-for-ai-agents"
+      }
+    ],
+    "execution_status": "document_exercise; live_model_remote_service_and_production_not_performed; structure_checks_passed"
+  },
+  {
+    "id": "AI-D178-1",
+    "title": "메모리와 검색을 연결한 초안 파이프라인: 허용 문서가 없으면 보류해요",
+    "tags": [
+      "AI에이전트",
+      "LLM",
+      "메모리검색",
+      "초안파이프라인",
+      "파이썬"
+    ],
+    "description": "확인된 프로젝트 메모리와 허용 문서를 연결하는 로컬 초안 흐름에서 자료 없음과 충돌을 검사해요.",
+    "sources": [
+      {
+        "title": "Python 기본 자료형",
+        "url": "https://docs.python.org/3/library/stdtypes.html"
+      },
+      {
+        "title": "Anthropic 문맥 엔지니어링",
+        "url": "https://www.anthropic.com/engineering/effective-context-engineering-for-ai-agents"
+      },
+      {
+        "title": "OWASP 권한 검사",
+        "url": "https://cheatsheetseries.owasp.org/cheatsheets/Authorization_Cheat_Sheet.html"
+      }
+    ],
+    "execution_status": "inline_python_executed_passed; Python 3.12.10; independent synthetic local examples; see verification_w26.json"
+  },
+  {
+    "id": "AI-D178-2",
+    "title": "AI 자동화 범위를 작게 시작하기: 초안 생성과 외부 실행을 나누는 이유",
+    "tags": [
+      "AI에이전트",
+      "LLM",
+      "자동화범위",
+      "실행경계",
+      "확장계획"
+    ],
+    "description": "내부 초안과 외부 실행의 끝점을 나누고 자동화 범위를 확장할 때 새로 필요한 검증 조건을 정해요.",
+    "sources": [
+      {
+        "title": "Anthropic 효과적인 에이전트 구축",
+        "url": "https://www.anthropic.com/engineering/building-effective-agents"
+      },
+      {
+        "title": "OWASP 권한 검사",
+        "url": "https://cheatsheetseries.owasp.org/cheatsheets/Authorization_Cheat_Sheet.html"
+      }
+    ],
+    "execution_status": "document_exercise; live_model_remote_service_and_production_not_performed; structure_checks_passed"
+  },
+  {
+    "id": "AI-D179-1",
+    "title": "중단·재개·승인 거절 통합 검사: 초안 상태와 승인 대상을 함께 확인해요",
+    "tags": [
+      "AI에이전트",
+      "LLM",
+      "중단재개",
+      "승인검사",
+      "통합테스트"
+    ],
+    "description": "메모리 상태 복원과 합성 승인 거절·만료·내용 변경·중복 완료를 실제 로컬 코드로 검사해요.",
+    "sources": [
+      {
+        "title": "Python JSON",
+        "url": "https://docs.python.org/3/library/json.html"
+      },
+      {
+        "title": "OWASP 트랜잭션 승인",
+        "url": "https://cheatsheetseries.owasp.org/cheatsheets/Transaction_Authorization_Cheat_Sheet.html"
+      },
+      {
+        "title": "W3C 상태 기계",
+        "url": "https://www.w3.org/TR/scxml/"
+      }
+    ],
+    "execution_status": "inline_python_executed_passed; Python 3.12.10; independent synthetic local examples; see verification_w26.json"
+  },
+  {
+    "id": "AI-D179-2",
+    "title": "외부 서비스를 모사한 통합 테스트의 한계: 가짜 성공 응답 뒤에 남는 조건",
+    "tags": [
+      "AI에이전트",
+      "LLM",
+      "모사테스트",
+      "외부서비스",
+      "검증한계"
+    ],
+    "description": "모사 응답으로 확인한 로컬 분기와 실제 서비스의 권한·응답 유실·원격 중복 조건을 구분해요.",
+    "sources": [
+      {
+        "title": "Python unittest",
+        "url": "https://docs.python.org/3/library/unittest.html"
+      },
+      {
+        "title": "HTTP 멱등 메서드",
+        "url": "https://www.rfc-editor.org/rfc/rfc9110.html#name-idempotent-methods"
+      },
+      {
+        "title": "OWASP 권한 검사",
+        "url": "https://cheatsheetseries.owasp.org/cheatsheets/Authorization_Cheat_Sheet.html"
+      }
+    ],
+    "execution_status": "document_exercise; live_model_remote_service_and_production_not_performed; structure_checks_passed"
+  },
+  {
+    "id": "AI-D180-1",
+    "title": "미니 시스템 재현 안내 만들기: 입력·설정·예상 결과를 한 묶음으로 남겨요",
+    "tags": [
+      "AI에이전트",
+      "LLM",
+      "재현기록",
+      "내용해시",
+      "실행환경"
+    ],
+    "description": "입력·설정·환경·기대 결과를 묶어 결정적인 로컬 초안 변환의 재현과 내용 변경 감지를 확인해요.",
+    "sources": [
+      {
+        "title": "Python platform",
+        "url": "https://docs.python.org/3/library/platform.html"
+      },
+      {
+        "title": "Python hashlib",
+        "url": "https://docs.python.org/3/library/hashlib.html"
+      },
+      {
+        "title": "Python JSON",
+        "url": "https://docs.python.org/3/library/json.html"
+      }
+    ],
+    "execution_status": "inline_python_executed_passed; Python 3.12.10; independent synthetic local examples; see verification_w26.json"
+  },
+  {
+    "id": "AI-D180-2",
+    "title": "실행 로그가 없는 AI 성과를 포트폴리오에 쓰는 법: 구현과 관찰을 구분해요",
+    "tags": [
+      "AI에이전트",
+      "LLM",
+      "증거기반",
+      "성과표현",
+      "재검증"
+    ],
+    "description": "로그 없는 성과는 수치를 만들지 않고 설계·구현·실행·운영 근거에 맞는 포트폴리오 문장으로 정리해요.",
+    "sources": [
+      {
+        "title": "W3C 데이터 출처 모델",
+        "url": "https://www.w3.org/TR/prov-dm/"
+      },
+      {
+        "title": "Anthropic 에이전트 평가",
+        "url": "https://www.anthropic.com/engineering/demystifying-evals-for-ai-agents"
+      }
+    ],
+    "execution_status": "document_exercise; live_model_remote_service_and_production_not_performed; structure_checks_passed"
+  },
+  {
+    "id": "AI-D181-1",
+    "title": "Q2 AI 시스템 검증 보고서 만들기: 품질·비용·실패의 측정 범위를 맞추어요",
+    "tags": [
+      "AI에이전트",
+      "LLM",
+      "분기보고서",
+      "품질비용",
+      "실패기록"
+    ],
+    "description": "Q2 보고서의 품질·비용·실패 지표를 분모와 출처에 연결하고 미측정 항목을 구분해요.",
+    "sources": [
+      {
+        "title": "Anthropic 에이전트 평가",
+        "url": "https://www.anthropic.com/engineering/demystifying-evals-for-ai-agents"
+      },
+      {
+        "title": "Google SRE 모니터링",
+        "url": "https://sre.google/sre-book/monitoring-distributed-systems/"
+      }
+    ],
+    "execution_status": "document_exercise; live_model_remote_service_and_production_not_performed; structure_checks_passed"
+  },
+  {
+    "id": "AI-D181-2",
+    "title": "다음 분기의 AI 최적화 병목 고르기: 느린 느낌보다 측정과 영향으로 정해요",
+    "tags": [
+      "AI에이전트",
+      "LLM",
+      "병목분석",
+      "계측계획",
+      "최적화가설"
+    ],
+    "description": "다음 최적화 후보를 단계 시간과 재작업, 업무 목표로 비교하고 확인 가능한 작은 실험을 선택해요.",
+    "sources": [
+      {
+        "title": "Google SRE 모니터링",
+        "url": "https://sre.google/sre-book/monitoring-distributed-systems/"
+      },
+      {
+        "title": "Anthropic 효과적인 에이전트 구축",
+        "url": "https://www.anthropic.com/engineering/building-effective-agents"
+      }
+    ],
+    "execution_status": "document_exercise; live_model_remote_service_and_production_not_performed; structure_checks_passed"
+  },
+  {
+    "id": "AI-D182-1",
+    "title": "Q2 통합 시스템 검증 주간 정리: 연결된 범위와 남은 외부 조건을 구분해요",
+    "tags": [
+      "AI에이전트",
+      "LLM",
+      "주간프로젝트",
+      "통합인수",
+      "검증범위"
+    ],
+    "description": "다섯 로컬 통합 예제의 확인 범위와 외부 조건을 인수표에 정리하고 다음 분기 검증 과제를 연결해요.",
+    "sources": [
+      {
+        "title": "Anthropic 에이전트 평가",
+        "url": "https://www.anthropic.com/engineering/demystifying-evals-for-ai-agents"
+      },
+      {
+        "title": "W3C 데이터 출처 모델",
+        "url": "https://www.w3.org/TR/prov-dm/"
+      }
+    ],
+    "execution_status": "document_exercise; live_model_remote_service_and_production_not_performed; structure_checks_passed"
+  },
+  {
+    "id": "AI-D182-2",
+    "title": "Q2 통합 검증 셀프 점검: 로컬 성공과 전체 성공을 구분하는 다섯 질문",
+    "tags": [
+      "AI에이전트",
+      "LLM",
+      "셀프점검",
+      "통합해석",
+      "학습퀴즈"
+    ],
+    "description": "계약과 실행, 합성과 실제 증거, 보류와 완료, 로컬과 원격 상태를 다섯 상황으로 점검해요.",
+    "sources": [
+      {
+        "title": "W3C 데이터 출처 모델",
+        "url": "https://www.w3.org/TR/prov-dm/"
+      },
+      {
+        "title": "HTTP 멱등 메서드",
+        "url": "https://www.rfc-editor.org/rfc/rfc9110.html#name-idempotent-methods"
+      },
+      {
+        "title": "Anthropic 에이전트 평가",
+        "url": "https://www.anthropic.com/engineering/demystifying-evals-for-ai-agents"
+      }
+    ],
+    "execution_status": "document_exercise; live_model_remote_service_and_production_not_performed; structure_checks_passed"
+  }
+]

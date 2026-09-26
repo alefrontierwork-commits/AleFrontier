@@ -1,0 +1,223 @@
+{
+  "hub": {
+    "id": "3e1ae940-8624-8170-8cff-ca5269e6169c",
+    "url": "https://app.notion.com/p/3e1ae940862481708cffca5269e6169c?pvs=204",
+    "properties": {
+      "title": "W43 본문 원고 · Day295~301 · 티스토리 14편"
+    }
+  },
+  "pages": [
+    {
+      "id": "3e1ae940-8624-81d9-9379-f149a80b32b0",
+      "url": "https://app.notion.com/p/3e1ae940862481d99379f149a80b32b0?pvs=204",
+      "properties": {
+        "title": "AI-D295-1 | AI 파이프라인 리팩터링 대상 고르기: 파일럿에서 확인한 병목부터"
+      }
+    },
+    {
+      "id": "3e1ae940-8624-81bb-b55e-f8fa598cdc3d",
+      "url": "https://app.notion.com/p/3e1ae940862481bbb55ef8fa598cdc3d?pvs=204",
+      "properties": {
+        "title": "AI-D295-2 | 보기 좋은 코드와 유지보수 효과의 차이: AI 파이프라인 구조 평가하기"
+      }
+    },
+    {
+      "id": "3e1ae940-8624-81e2-8d9c-e0142306c5c8",
+      "url": "https://app.notion.com/p/3e1ae940862481e28d9ce0142306c5c8?pvs=204",
+      "properties": {
+        "title": "AI-D296-1 | 입력 어댑터 만들기: 기존 AI 작업 자료를 새 계약으로 변환하기"
+      }
+    },
+    {
+      "id": "3e1ae940-8624-81b0-b2f2-dafee7d1fe87",
+      "url": "https://app.notion.com/p/3e1ae940862481b0b2f2dafee7d1fe87?pvs=204",
+      "properties": {
+        "title": "AI-D296-2 | AI 시스템 이관 범위 정하기: 모든 모듈을 한꺼번에 바꿀 때 생기는 문제"
+      }
+    },
+    {
+      "id": "3e1ae940-8624-8130-ad29-f8d251054515",
+      "url": "https://app.notion.com/p/3e1ae94086248130ad29f8d251054515?pvs=204",
+      "properties": {
+        "title": "AI-D297-1 | AI 실행기 비교 구조 만들기: 같은 입력과 같은 결과 계약으로 묶기"
+      }
+    },
+    {
+      "id": "3e1ae940-8624-816e-a2ba-e10f7babdcf1",
+      "url": "https://app.notion.com/p/3e1ae9408624816ea2bae10f7babdcf1?pvs=204",
+      "properties": {
+        "title": "AI-D297-2 | 비교 실행의 중복 작업 막기: AI 결과 평가와 외부 적용 분리하기"
+      }
+    },
+    {
+      "id": "3e1ae940-8624-8183-a43a-f212b45b2575",
+      "url": "https://app.notion.com/p/3e1ae94086248183a43af212b45b2575?pvs=204",
+      "properties": {
+        "title": "AI-D298-1 | AI 이관 호환성 검사: 정상 결과와 실패 시 원본 보존을 함께 확인하기"
+      }
+    },
+    {
+      "id": "3e1ae940-8624-814b-a200-fcee9fcd2bc6",
+      "url": "https://app.notion.com/p/3e1ae9408624814ba200fcee9fcd2bc6?pvs=204",
+      "properties": {
+        "title": "AI-D298-2 | AI 결과 비교에서 문구 변화와 기능 회귀 구분하기"
+      }
+    },
+    {
+      "id": "3e1ae940-8624-8157-bc41-df234e05ff47",
+      "url": "https://app.notion.com/p/3e1ae94086248157bc41df234e05ff47?pvs=204",
+      "properties": {
+        "title": "AI-D299-1 | AI 업무 전환 계획서: 전환 순서와 되돌리기 조건 문서화하기"
+      }
+    },
+    {
+      "id": "3e1ae940-8624-813d-b9d8-d5186b62e194",
+      "url": "https://app.notion.com/p/3e1ae9408624813db9d8d5186b62e194?pvs=204",
+      "properties": {
+        "title": "AI-D299-2 | 임시 호환 코드 제거 시점: 이관 완료 조건부터 확인하기"
+      }
+    },
+    {
+      "id": "3e1ae940-8624-8125-ac6a-ec8b38222ade",
+      "url": "https://app.notion.com/p/3e1ae94086248125ac6aec8b38222ade?pvs=204",
+      "properties": {
+        "title": "AI-D300-1 | AI 업무 전환 기록 작성법: 허용 범위·변경 내용·확인 결과 연결하기"
+      }
+    },
+    {
+      "id": "3e1ae940-8624-81d2-8fd3-f21c862302bb",
+      "url": "https://app.notion.com/p/3e1ae940862481d28fd3f21c862302bb?pvs=204",
+      "properties": {
+        "title": "AI-D300-2 | 리팩터링 효과 평가: 코드 줄 수보다 변경과 오류 처리의 결과 보기"
+      }
+    },
+    {
+      "id": "3e1ae940-8624-8188-a824-dd0f9e509553",
+      "url": "https://app.notion.com/p/3e1ae94086248188a824dd0f9e509553?pvs=204",
+      "properties": {
+        "title": "AI-D301-1 | W43 프로젝트 정리: AI 리팩터링과 이관의 근거 묶기"
+      }
+    },
+    {
+      "id": "3e1ae940-8624-8156-816d-dc467cfe226d",
+      "url": "https://app.notion.com/p/3e1ae94086248156816ddc467cfe226d?pvs=204",
+      "properties": {
+        "title": "AI-D301-2 | W43 셀프 점검: AI 이관에서 호환·회귀·복구 판단하기"
+      }
+    }
+  ],
+  "readback": [
+    {
+      "id": "3e1ae940-8624-81d9-9379-f149a80b32b0",
+      "qa": 3,
+      "exercise": true,
+      "settings": true,
+      "conclusion": true,
+      "truncated": false
+    },
+    {
+      "id": "3e1ae940-8624-81bb-b55e-f8fa598cdc3d",
+      "qa": 3,
+      "exercise": true,
+      "settings": true,
+      "conclusion": true,
+      "truncated": false
+    },
+    {
+      "id": "3e1ae940-8624-81e2-8d9c-e0142306c5c8",
+      "qa": 3,
+      "exercise": true,
+      "settings": true,
+      "conclusion": true,
+      "truncated": false
+    },
+    {
+      "id": "3e1ae940-8624-81b0-b2f2-dafee7d1fe87",
+      "qa": 3,
+      "exercise": true,
+      "settings": true,
+      "conclusion": true,
+      "truncated": false
+    },
+    {
+      "id": "3e1ae940-8624-8130-ad29-f8d251054515",
+      "qa": 3,
+      "exercise": true,
+      "settings": true,
+      "conclusion": true,
+      "truncated": false
+    },
+    {
+      "id": "3e1ae940-8624-816e-a2ba-e10f7babdcf1",
+      "qa": 3,
+      "exercise": true,
+      "settings": true,
+      "conclusion": true,
+      "truncated": false
+    },
+    {
+      "id": "3e1ae940-8624-8183-a43a-f212b45b2575",
+      "qa": 3,
+      "exercise": true,
+      "settings": true,
+      "conclusion": true,
+      "truncated": false
+    },
+    {
+      "id": "3e1ae940-8624-814b-a200-fcee9fcd2bc6",
+      "qa": 3,
+      "exercise": true,
+      "settings": true,
+      "conclusion": true,
+      "truncated": false
+    },
+    {
+      "id": "3e1ae940-8624-8157-bc41-df234e05ff47",
+      "qa": 3,
+      "exercise": true,
+      "settings": true,
+      "conclusion": true,
+      "truncated": false
+    },
+    {
+      "id": "3e1ae940-8624-813d-b9d8-d5186b62e194",
+      "qa": 3,
+      "exercise": true,
+      "settings": true,
+      "conclusion": true,
+      "truncated": false
+    },
+    {
+      "id": "3e1ae940-8624-8125-ac6a-ec8b38222ade",
+      "qa": 3,
+      "exercise": true,
+      "settings": true,
+      "conclusion": true,
+      "truncated": false
+    },
+    {
+      "id": "3e1ae940-8624-81d2-8fd3-f21c862302bb",
+      "qa": 3,
+      "exercise": true,
+      "settings": true,
+      "conclusion": true,
+      "truncated": false
+    },
+    {
+      "id": "3e1ae940-8624-8188-a824-dd0f9e509553",
+      "qa": 3,
+      "exercise": true,
+      "settings": true,
+      "conclusion": true,
+      "truncated": false
+    },
+    {
+      "id": "3e1ae940-8624-8156-816d-dc467cfe226d",
+      "qa": 3,
+      "exercise": true,
+      "settings": true,
+      "conclusion": true,
+      "truncated": false
+    }
+  ]
+}

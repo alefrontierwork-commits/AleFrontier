@@ -1,0 +1,223 @@
+{
+  "hub": {
+    "id": "3e1ae940-8624-819d-9771-e540e8a69bac",
+    "url": "https://app.notion.com/p/3e1ae9408624819d9771e540e8a69bac?pvs=204",
+    "properties": {
+      "title": "W39 본문 원고 · Day267~273 · 티스토리 14편"
+    }
+  },
+  "pages": [
+    {
+      "id": "3e1ae940-8624-816c-9d93-eca8bb46a97e",
+      "url": "https://app.notion.com/p/3e1ae9408624816c9d93eca8bb46a97e?pvs=204",
+      "properties": {
+        "title": "AI-D267-1 | AI 운영 준비 기준 나누기: 품질·비용·보안의 필수 근거 정의"
+      }
+    },
+    {
+      "id": "3e1ae940-8624-81f7-94bf-da45d3d8ea54",
+      "url": "https://app.notion.com/p/3e1ae940862481f794bfda45d3d8ea54?pvs=204",
+      "properties": {
+        "title": "AI-D267-2 | 데모 완성과 운영 준비 완료의 차이: 동작·재현·실패·운영 근거 비교"
+      }
+    },
+    {
+      "id": "3e1ae940-8624-81ab-a41e-e3bffa0b508b",
+      "url": "https://app.notion.com/p/3e1ae940862481aba41ee3bffa0b508b?pvs=204",
+      "properties": {
+        "title": "AI-D268-1 | 처음 실행부터 상태 조회까지 통합 점검: 설정·요청·작업·소유자 계약 연결"
+      }
+    },
+    {
+      "id": "3e1ae940-8624-8143-9749-c3904f81f21c",
+      "url": "https://app.notion.com/p/3e1ae940862481439749c3904f81f21c?pvs=204",
+      "properties": {
+        "title": "AI-D268-2 | 부분 최적화가 전체 지연을 늘리는 경우: 대기·검색·생성·재시도 함께 보기"
+      }
+    },
+    {
+      "id": "3e1ae940-8624-811b-9664-c33d79596925",
+      "url": "https://app.notion.com/p/3e1ae9408624811b9664c33d79596925?pvs=204",
+      "properties": {
+        "title": "AI-D269-1 | 설정 오류와 외부 서비스 실패 대응 연결: 호출 전 거절과 제한된 대체 경로"
+      }
+    },
+    {
+      "id": "3e1ae940-8624-8104-b01d-fc17a9c97465",
+      "url": "https://app.notion.com/p/3e1ae94086248104b01dfc17a9c97465?pvs=204",
+      "properties": {
+        "title": "AI-D269-2 | 대체 모델도 실패하면 어떻게 멈출까: 종료 상태와 재요청 조건 설계"
+      }
+    },
+    {
+      "id": "3e1ae940-8624-8197-91de-c0e705fb971d",
+      "url": "https://app.notion.com/p/3e1ae9408624819791dec0e705fb971d?pvs=204",
+      "properties": {
+        "title": "AI-D270-1 | 복구와 접근 제한 함께 검증하기: 소유자 없는 스냅샷 거절과 기존 상태 보존"
+      }
+    },
+    {
+      "id": "3e1ae940-8624-81fe-b95b-f9a6b1de2e30",
+      "url": "https://app.notion.com/p/3e1ae940862481feb95bf9a6b1de2e30?pvs=204",
+      "properties": {
+        "title": "AI-D270-2 | 장애 상황에서 보안 경계를 풀면 안 되는 이유: 복구 속도와 접근 범위 함께 지키기"
+      }
+    },
+    {
+      "id": "3e1ae940-8624-81f6-96ec-e696af2fb30f",
+      "url": "https://app.notion.com/p/3e1ae940862481f696ece696af2fb30f?pvs=204",
+      "properties": {
+        "title": "AI-D271-1 | 운영 준비 보고서에 증거와 미해결 사항 담기: 주장마다 재현 조건 연결"
+      }
+    },
+    {
+      "id": "3e1ae940-8624-8174-bceb-c3ef50080e30",
+      "url": "https://app.notion.com/p/3e1ae94086248174bcebc3ef50080e30?pvs=204",
+      "properties": {
+        "title": "AI-D271-2 | 아직 검증하지 않은 기능 설명하기: 구현·검토·실행·운영을 나누는 문장"
+      }
+    },
+    {
+      "id": "3e1ae940-8624-815b-94ff-d36f02c99b1c",
+      "url": "https://app.notion.com/p/3e1ae9408624815b94ffd36f02c99b1c?pvs=204",
+      "properties": {
+        "title": "AI-D272-1 | Q3 기준선과 개선 결과 비교하기: 같은 입력·동시성·캐시 조건 고정"
+      }
+    },
+    {
+      "id": "3e1ae940-8624-81e2-9726-f013d9e85bfe",
+      "url": "https://app.notion.com/p/3e1ae940862481e29726f013d9e85bfe?pvs=204",
+      "properties": {
+        "title": "AI-D272-2 | 실제 업무 적용 전 운영 여유 남기기: 처리량·시간·예산·대응 여력 구분"
+      }
+    },
+    {
+      "id": "3e1ae940-8624-812a-a5a8-eda8017d96f0",
+      "url": "https://app.notion.com/p/3e1ae9408624812aa5a8eda8017d96f0?pvs=204",
+      "properties": {
+        "title": "AI-D273-1 | W39 운영 준비 프로젝트 정리: 통합 경로·실패 종료·복구·비교 근거 묶기"
+      }
+    },
+    {
+      "id": "3e1ae940-8624-8194-97fb-ea6b3c821b83",
+      "url": "https://app.notion.com/p/3e1ae9408624819497fbea6b3c821b83?pvs=204",
+      "properties": {
+        "title": "AI-D273-2 | W39 운영 준비 퀴즈: 통합·대체·복구·성능·완료 표현 셀프 점검"
+      }
+    }
+  ],
+  "readback": [
+    {
+      "id": "3e1ae940-8624-816c-9d93-eca8bb46a97e",
+      "qa": 3,
+      "exercise": true,
+      "settings": true,
+      "conclusion": true,
+      "truncated": false
+    },
+    {
+      "id": "3e1ae940-8624-81f7-94bf-da45d3d8ea54",
+      "qa": 3,
+      "exercise": true,
+      "settings": true,
+      "conclusion": true,
+      "truncated": false
+    },
+    {
+      "id": "3e1ae940-8624-81ab-a41e-e3bffa0b508b",
+      "qa": 3,
+      "exercise": true,
+      "settings": true,
+      "conclusion": true,
+      "truncated": false
+    },
+    {
+      "id": "3e1ae940-8624-8143-9749-c3904f81f21c",
+      "qa": 3,
+      "exercise": true,
+      "settings": true,
+      "conclusion": true,
+      "truncated": false
+    },
+    {
+      "id": "3e1ae940-8624-811b-9664-c33d79596925",
+      "qa": 3,
+      "exercise": true,
+      "settings": true,
+      "conclusion": true,
+      "truncated": false
+    },
+    {
+      "id": "3e1ae940-8624-8104-b01d-fc17a9c97465",
+      "qa": 3,
+      "exercise": true,
+      "settings": true,
+      "conclusion": true,
+      "truncated": false
+    },
+    {
+      "id": "3e1ae940-8624-8197-91de-c0e705fb971d",
+      "qa": 3,
+      "exercise": true,
+      "settings": true,
+      "conclusion": true,
+      "truncated": false
+    },
+    {
+      "id": "3e1ae940-8624-81fe-b95b-f9a6b1de2e30",
+      "qa": 3,
+      "exercise": true,
+      "settings": true,
+      "conclusion": true,
+      "truncated": false
+    },
+    {
+      "id": "3e1ae940-8624-81f6-96ec-e696af2fb30f",
+      "qa": 3,
+      "exercise": true,
+      "settings": true,
+      "conclusion": true,
+      "truncated": false
+    },
+    {
+      "id": "3e1ae940-8624-8174-bceb-c3ef50080e30",
+      "qa": 3,
+      "exercise": true,
+      "settings": true,
+      "conclusion": true,
+      "truncated": false
+    },
+    {
+      "id": "3e1ae940-8624-815b-94ff-d36f02c99b1c",
+      "qa": 3,
+      "exercise": true,
+      "settings": true,
+      "conclusion": true,
+      "truncated": false
+    },
+    {
+      "id": "3e1ae940-8624-81e2-9726-f013d9e85bfe",
+      "qa": 3,
+      "exercise": true,
+      "settings": true,
+      "conclusion": true,
+      "truncated": false
+    },
+    {
+      "id": "3e1ae940-8624-812a-a5a8-eda8017d96f0",
+      "qa": 3,
+      "exercise": true,
+      "settings": true,
+      "conclusion": true,
+      "truncated": false
+    },
+    {
+      "id": "3e1ae940-8624-8194-97fb-ea6b3c821b83",
+      "qa": 3,
+      "exercise": true,
+      "settings": true,
+      "conclusion": true,
+      "truncated": false
+    }
+  ]
+}

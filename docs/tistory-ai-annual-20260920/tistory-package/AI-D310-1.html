@@ -1,0 +1,88 @@
+﻿<p>코드가 공개되어 있어도 어떤 자료를 넣고 무엇을 기대해야 하는지 없으면 처음 실행하기 어려워요. 명령 하나를 적는 것만으로는 작업 위치와 입력 형식, 결과 판정이 빠질 수 있습니다. 실행 안내는 독자가 같은 조건에서 결과를 확인할 수 있도록 이어져야 해요. 이번 글에서는 외부 의존성이 없는 작은 문자열 검사 예제를 기준으로 안내 문서를 작성합니다.</p>
+
+<blockquote>
+  <p>이 글에서 배울 내용: 실행 위치, 입력 계약, 기대 출력, 실패 예시와 검증 범위.</p>
+</blockquote>
+
+<h2>실행 안내의 네 가지 구성</h2>
+
+<h3>1. 시작할 위치를 적어요</h3>
+
+<p>상대 경로를 사용하는 명령은 어느 폴더에서 실행하는지에 따라 달라져요. 저장소 루트인지 프로젝트 하위 폴더인지 안내에 표시해야 합니다. 실행 파일의 이름과 필요한 입력 파일의 위치도 함께 적으세요. 독자가 자신의 환경에서 경로를 바꿔야 한다면 그 부분을 구분합니다. 특정 개인 컴퓨터의 경로를 보편적인 명령처럼 제시하지 않아요.</p>
+
+<h3>2. 입력의 형식과 의미를 설명해요</h3>
+
+<p>문자열 하나를 받는 예제라도 빈 문자열을 허용하는지 길이를 어떻게 세는지 정해야 해요. 한글 글자 수와 모델 토큰 수는 서로 다른 개념입니다. 이번 예제는 Python 문자열의 길이를 확인하는 범위로 제한합니다. 파일의 바이트 크기나 실제 모델의 입력 한도를 검사한 것으로 설명하지 않아요. 입력 계약을 먼저 적으면 결과의 의미를 오해하지 않을 수 있습니다.</p>
+
+<h3>3. 기대 출력은 판정 기준과 연결해요</h3>
+
+<p>‘정상 실행됩니다’보다 어떤 값과 상태가 나와야 하는지 적는 편이 유용해요. 성공 예시뿐 아니라 빈 입력처럼 거절할 사례도 포함할 수 있습니다. 출력 문구가 달라도 같은 의미로 허용되는지 여부는 검사 목적에 맞춰 정하세요. 이번 예제는 결정적인 반환값을 사용해 정확히 비교합니다. 실제 모델처럼 출력이 변할 수 있는 경우에는 별도 평가 기준이 필요해요.</p>
+
+<h3>4. 실행한 환경과 미확인 범위를 남겨요</h3>
+
+<p>코드를 작성했다는 사실과 실제 실행한 사실은 달라요. 실행 기록이 있다면 사용한 인터프리터와 명령, 결과를 연결합니다. 다른 운영체제나 버전에서 확인하지 않았다면 그 범위를 표시하세요. 외부 의존성이 없는 예제도 모든 환경을 보장하는 것은 아닙니다. 안내 문서의 주장은 확보한 실행 근거와 같은 범위여야 해요.</p>
+
+<h2>실습: 문자열 길이 검사의 실행 계약 작성하기</h2>
+
+<p>① 새 연습 폴더에 <code>length_demo.py</code>라는 파일로 아래 코드를 저장하세요. 입력 문자열은 코드 안의 합성 값이며 파일 읽기나 외부 모델 호출은 하지 않습니다.</p>
+
+<div class="codehilite">
+<pre><span></span><code><span class="k">def</span><span class="w"> </span><span class="nf">inspect_text</span><span class="p">(</span><span class="n">text</span><span class="p">,</span> <span class="n">limit</span><span class="o">=</span><span class="mi">10</span><span class="p">):</span>
+    <span class="k">if</span> <span class="ow">not</span> <span class="nb">isinstance</span><span class="p">(</span><span class="n">text</span><span class="p">,</span> <span class="nb">str</span><span class="p">)</span> <span class="ow">or</span> <span class="ow">not</span> <span class="n">text</span><span class="o">.</span><span class="n">strip</span><span class="p">():</span>
+        <span class="k">return</span> <span class="p">{</span><span class="s2">&quot;status&quot;</span><span class="p">:</span> <span class="s2">&quot;invalid&quot;</span><span class="p">,</span> <span class="s2">&quot;reason&quot;</span><span class="p">:</span> <span class="s2">&quot;nonempty string required&quot;</span><span class="p">}</span>
+    <span class="k">if</span> <span class="nb">type</span><span class="p">(</span><span class="n">limit</span><span class="p">)</span> <span class="ow">is</span> <span class="ow">not</span> <span class="nb">int</span> <span class="ow">or</span> <span class="n">limit</span> <span class="o">&lt;</span> <span class="mi">1</span><span class="p">:</span>
+        <span class="k">raise</span> <span class="ne">ValueError</span><span class="p">(</span><span class="s2">&quot;positive integer limit required&quot;</span><span class="p">)</span>
+    <span class="k">return</span> <span class="p">{</span><span class="s2">&quot;status&quot;</span><span class="p">:</span> <span class="s2">&quot;accepted&quot;</span> <span class="k">if</span> <span class="nb">len</span><span class="p">(</span><span class="n">text</span><span class="p">)</span> <span class="o">&lt;=</span> <span class="n">limit</span> <span class="k">else</span> <span class="s2">&quot;too_long&quot;</span><span class="p">,</span> <span class="s2">&quot;length&quot;</span><span class="p">:</span> <span class="nb">len</span><span class="p">(</span><span class="n">text</span><span class="p">)}</span>
+
+<span class="k">assert</span> <span class="n">inspect_text</span><span class="p">(</span><span class="s2">&quot;안녕하세요&quot;</span><span class="p">)</span> <span class="o">==</span> <span class="p">{</span><span class="s2">&quot;status&quot;</span><span class="p">:</span> <span class="s2">&quot;accepted&quot;</span><span class="p">,</span> <span class="s2">&quot;length&quot;</span><span class="p">:</span> <span class="mi">5</span><span class="p">}</span>
+<span class="k">assert</span> <span class="n">inspect_text</span><span class="p">(</span><span class="s2">&quot;abcdefghijkl&quot;</span><span class="p">)</span> <span class="o">==</span> <span class="p">{</span><span class="s2">&quot;status&quot;</span><span class="p">:</span> <span class="s2">&quot;too_long&quot;</span><span class="p">,</span> <span class="s2">&quot;length&quot;</span><span class="p">:</span> <span class="mi">12</span><span class="p">}</span>
+<span class="k">assert</span> <span class="n">inspect_text</span><span class="p">(</span><span class="s2">&quot; &quot;</span><span class="p">)[</span><span class="s2">&quot;status&quot;</span><span class="p">]</span> <span class="o">==</span> <span class="s2">&quot;invalid&quot;</span>
+<span class="nb">print</span><span class="p">(</span><span class="s2">&quot;three text cases passed; not a token counter&quot;</span><span class="p">)</span>
+</code></pre>
+</div>
+
+<p>② 파일을 저장한 폴더에서 <code>python length_demo.py</code>를 실행합니다. Python 실행 명령이 환경에서 다른 이름이라면 그 환경의 명령을 확인하세요. 실제 출력과 종료 상태를 기록하고 미실행이면 통과라고 쓰지 않아요.</p>
+
+<p>③ <code>README.md</code>에 입력 계약을 적습니다. 문자열만 받고 공백만 있는 값은 거절하며 기본 길이 기준은 10이라는 예제 규칙입니다. 이 숫자는 어떤 AI 서비스의 실제 제한이 아니라 연습용 설정이라고 표시해요.</p>
+
+<p>④ 기대 결과 표를 만드세요. ‘안녕하세요’는 길이 5로 허용, 영문 12자는 길이 12로 초과, 공백은 무효라는 세 행을 적습니다. 코드의 길이 계산을 토큰 계산이라고 쓴 설명이 있다면 문자열 길이로 고칩니다.</p>
+
+<p>⑤ 잘못된 제한값을 추가로 시험할 계획을 적으세요. 0이나 음수, 참·거짓 값은 양의 정수 설정으로 허용하지 않는다는 조건입니다. 실제 실행한 사례와 계획만 세운 사례를 검사 기록에서 구분합니다.</p>
+
+<p>⑥ 실행 위치, 명령, 입력, 기대 출력, 알려진 한계를 한 안내에 연결합니다. 재사용 산출물은 코드와 README, 실제 실행 기록입니다. 이 예제의 통과를 실제 LLM 컨텍스트 검증이나 입력 토큰 계산의 결과로 확대하지 않아요.</p>
+
+<h2>Q&amp;A</h2>
+
+<h3>Q1. 실행 명령 하나만 적으면 충분하지 않나요?</h3>
+
+<p>작업 위치와 입력, 결과 판정이 빠질 수 있어요.<br />
+독자가 같은 조건을 준비할 정보를 함께 적으세요.<br />
+실패 사례도 있으면 동작 범위를 이해하기 좋습니다.<br />
+명령이 환경별로 달라지는 부분은 구분하세요.<br />
+짧더라도 실행 흐름이 끊기지 않게 구성합니다.</p>
+
+<h3>Q2. 문자열 길이가 모델 토큰 수와 같나요?</h3>
+
+<p>같은 값이라고 볼 수 없어요.<br />
+이번 코드는 Python 문자열의 길이를 사용합니다.<br />
+모델 토큰 수는 해당 토크나이저로 확인해야 해요.<br />
+바이트 크기도 다른 단위입니다.<br />
+입력 제한을 설명할 때 단위를 명확히 하세요.</p>
+
+<h3>Q3. 코드에 assert가 있으면 실행 증거인가요?</h3>
+
+<p>검사 코드를 포함했다는 사실이에요.<br />
+실제로 실행한 결과가 있어야 통과를 말할 수 있습니다.<br />
+명령과 환경, 결과를 연결하세요.<br />
+실행하지 않은 환경은 미확인으로 남깁니다.<br />
+검사 존재와 검사 통과를 구분해요.</p>
+
+<h2>정리: 명령에서 결과 판정까지 이어지게 적어요</h2>
+
+<p>실행 안내는 작업 위치와 입력 의미, 기대 출력과 실패 범위를 연결해야 합니다. 코드의 역할과 실제 실행 근거를 명확히 남기세요. 다음 글에서는 설치 설명에서 빠진 환경 가정을 찾습니다. 이 글이 도움이 됐다면 북마크해두세요!</p>
+
+<h2>참고 자료</h2>
+
+<p>예제 코드·정책표·판단 사례는 설명을 위한 자체 설계입니다. 외부 운영 성과나 공식 제품 구현으로 제시하지 않습니다.</p>
+
+<p>원고 작성 기준일: 2026-09-20. 미래 게시 시 변경 가능한 제품 정보는 다시 확인하세요.</p>

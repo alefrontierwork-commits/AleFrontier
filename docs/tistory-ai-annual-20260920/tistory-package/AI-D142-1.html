@@ -1,0 +1,115 @@
+﻿<p>지난 검토 기간에만 적용된 조건이 검색 결과에 계속 나오면 현재 판단을 잘못 이끌 수 있어요. 메모리의 출처와 유효 구간을 함께 저장하면 언제 사용할 수 있는지 확인할 수 있어요. 이번에는 시간대가 있는 시각으로 시작 포함·만료 제외 규칙을 검사해요.</p>
+
+<blockquote>
+  <p>이 글에서 배울 내용: 출처 필드, 반열린 유효 구간, 시간대 검사, 만료 경계 테스트.</p>
+</blockquote>
+
+<h2>유효기간 설계의 세 가지 원칙</h2>
+
+<h3>유효 시각과 기록 시각을 구분해요</h3>
+
+<p>메모리를 저장한 시간이 그 사실의 적용 시작일과 같지는 않아요. 내일부터 적용되는 조건을 오늘 기록할 수도 있어요. created<em>at은 기록 이력이고 valid</em>from은 사용 가능한 시작 시각이에요. 예제에서는 유효 구간에 집중해 valid<em>from과 expires</em>at만 검사해요. 실제 스키마에는 기록 시각과 확인 시각을 별도로 넣을 수 있어요.</p>
+
+<h3>경계의 포함 여부를 명시해요</h3>
+
+<p>시작 시각은 포함하고 만료 시각은 제외하는 규칙을 사용해요. 따라서 valid<em>from과 now가 같으면 유효하고 expires</em>at과 now가 같으면 만료예요. 이런 규칙이 없으면 서로 다른 실행기가 경계에서 다른 결론을 낼 수 있어요. 시작보다 종료가 빠르거나 같은 구간은 거절해요. 만료가 없는 자료는 별도 정책으로 다루며 이 예제의 필수 종료 필드를 임의로 생략하지 않아요.</p>
+
+<h3>비교하는 시각에 시간대가 있어야 해요</h3>
+
+<p>오전 9시라는 값만으로는 어느 지역의 시간인지 알 수 없어요. 시간대 정보가 없는 값과 있는 값을 섞으면 비교가 실패하거나 잘못 해석될 수 있어요. 예제는 datetime 객체와 시간대 존재를 먼저 검사해요. 출처와 프로젝트도 비어 있으면 유효 후보로 보지 않아요. 날짜 문자열 파싱이나 실제 시계 동기화는 이번 범위에 포함하지 않아요.</p>
+
+<h2>실습: 만료 직전과 정확한 만료 시각을 비교하기</h2>
+
+<p>입력은 합성 메모리와 고정된 시험 시각이에요. 2000년 날짜는 경계 검사용 상수이며 실제 업무 날짜가 아니에요. memory_window.py로 저장해 Python으로 실행해요.</p>
+
+<p>① 메모리에 project, source<em>id, status, valid</em>from, expires_at을 넣어요. active 상태와 비어 있지 않은 식별자를 사용 자격의 일부로 정해요. 출처 식별자가 존재한다는 검사와 실제 원문 조회는 다르다는 점을 기억해요.</p>
+
+<div class="codehilite">
+<pre><span></span><code><span class="kn">from</span><span class="w"> </span><span class="nn">datetime</span><span class="w"> </span><span class="kn">import</span> <span class="n">datetime</span><span class="p">,</span> <span class="n">timedelta</span><span class="p">,</span> <span class="n">timezone</span>
+
+<span class="k">def</span><span class="w"> </span><span class="nf">eligible</span><span class="p">(</span><span class="n">record</span><span class="p">,</span> <span class="n">project</span><span class="p">,</span> <span class="n">now</span><span class="p">):</span>
+    <span class="k">if</span> <span class="n">record</span><span class="o">.</span><span class="n">get</span><span class="p">(</span><span class="s2">&quot;project&quot;</span><span class="p">)</span> <span class="o">!=</span> <span class="n">project</span> <span class="ow">or</span> <span class="n">record</span><span class="o">.</span><span class="n">get</span><span class="p">(</span><span class="s2">&quot;status&quot;</span><span class="p">)</span> <span class="o">!=</span> <span class="s2">&quot;active&quot;</span><span class="p">:</span>
+        <span class="k">return</span> <span class="kc">False</span>
+    <span class="k">if</span> <span class="ow">not</span> <span class="nb">isinstance</span><span class="p">(</span><span class="n">record</span><span class="o">.</span><span class="n">get</span><span class="p">(</span><span class="s2">&quot;source_id&quot;</span><span class="p">),</span> <span class="nb">str</span><span class="p">)</span> <span class="ow">or</span> <span class="ow">not</span> <span class="n">record</span><span class="p">[</span><span class="s2">&quot;source_id&quot;</span><span class="p">]</span><span class="o">.</span><span class="n">strip</span><span class="p">():</span>
+        <span class="k">return</span> <span class="kc">False</span>
+    <span class="n">start</span><span class="p">,</span> <span class="n">end</span> <span class="o">=</span> <span class="n">record</span><span class="o">.</span><span class="n">get</span><span class="p">(</span><span class="s2">&quot;valid_from&quot;</span><span class="p">),</span> <span class="n">record</span><span class="o">.</span><span class="n">get</span><span class="p">(</span><span class="s2">&quot;expires_at&quot;</span><span class="p">)</span>
+    <span class="k">if</span> <span class="nb">any</span><span class="p">(</span><span class="ow">not</span> <span class="nb">isinstance</span><span class="p">(</span><span class="n">x</span><span class="p">,</span> <span class="n">datetime</span><span class="p">)</span> <span class="ow">or</span> <span class="n">x</span><span class="o">.</span><span class="n">utcoffset</span><span class="p">()</span> <span class="ow">is</span> <span class="kc">None</span>
+           <span class="k">for</span> <span class="n">x</span> <span class="ow">in</span> <span class="p">(</span><span class="n">start</span><span class="p">,</span> <span class="n">end</span><span class="p">,</span> <span class="n">now</span><span class="p">)):</span>
+        <span class="k">return</span> <span class="kc">False</span>
+    <span class="k">return</span> <span class="n">start</span> <span class="o">&lt;</span> <span class="n">end</span> <span class="ow">and</span> <span class="n">start</span> <span class="o">&lt;=</span> <span class="n">now</span> <span class="o">&lt;</span> <span class="n">end</span>
+
+<span class="n">start</span> <span class="o">=</span> <span class="n">datetime</span><span class="p">(</span><span class="mi">2000</span><span class="p">,</span> <span class="mi">1</span><span class="p">,</span> <span class="mi">1</span><span class="p">,</span> <span class="n">tzinfo</span><span class="o">=</span><span class="n">timezone</span><span class="o">.</span><span class="n">utc</span><span class="p">)</span>
+<span class="n">end</span> <span class="o">=</span> <span class="n">start</span> <span class="o">+</span> <span class="n">timedelta</span><span class="p">(</span><span class="n">hours</span><span class="o">=</span><span class="mi">1</span><span class="p">)</span>
+<span class="n">record</span> <span class="o">=</span> <span class="p">{</span><span class="s2">&quot;project&quot;</span><span class="p">:</span> <span class="s2">&quot;guide-D&quot;</span><span class="p">,</span> <span class="s2">&quot;source_id&quot;</span><span class="p">:</span> <span class="s2">&quot;m4&quot;</span><span class="p">,</span> <span class="s2">&quot;status&quot;</span><span class="p">:</span> <span class="s2">&quot;active&quot;</span><span class="p">,</span>
+          <span class="s2">&quot;valid_from&quot;</span><span class="p">:</span> <span class="n">start</span><span class="p">,</span> <span class="s2">&quot;expires_at&quot;</span><span class="p">:</span> <span class="n">end</span><span class="p">}</span>
+<span class="k">assert</span> <span class="n">eligible</span><span class="p">(</span><span class="n">record</span><span class="p">,</span> <span class="s2">&quot;guide-D&quot;</span><span class="p">,</span> <span class="n">start</span><span class="p">)</span>
+<span class="k">assert</span> <span class="n">eligible</span><span class="p">(</span><span class="n">record</span><span class="p">,</span> <span class="s2">&quot;guide-D&quot;</span><span class="p">,</span> <span class="n">end</span> <span class="o">-</span> <span class="n">timedelta</span><span class="p">(</span><span class="n">microseconds</span><span class="o">=</span><span class="mi">1</span><span class="p">))</span>
+<span class="k">assert</span> <span class="ow">not</span> <span class="n">eligible</span><span class="p">(</span><span class="n">record</span><span class="p">,</span> <span class="s2">&quot;guide-D&quot;</span><span class="p">,</span> <span class="n">end</span><span class="p">)</span>
+<span class="k">assert</span> <span class="ow">not</span> <span class="n">eligible</span><span class="p">(</span><span class="n">record</span><span class="p">,</span> <span class="s2">&quot;guide-D&quot;</span><span class="p">,</span> <span class="n">start</span> <span class="o">-</span> <span class="n">timedelta</span><span class="p">(</span><span class="n">seconds</span><span class="o">=</span><span class="mi">1</span><span class="p">))</span>
+<span class="k">assert</span> <span class="ow">not</span> <span class="n">eligible</span><span class="p">(</span><span class="n">record</span><span class="p">,</span> <span class="s2">&quot;other&quot;</span><span class="p">,</span> <span class="n">start</span><span class="p">)</span>
+<span class="k">assert</span> <span class="ow">not</span> <span class="n">eligible</span><span class="p">(</span><span class="nb">dict</span><span class="p">(</span><span class="n">record</span><span class="p">,</span> <span class="n">source_id</span><span class="o">=</span><span class="s2">&quot; &quot;</span><span class="p">),</span> <span class="s2">&quot;guide-D&quot;</span><span class="p">,</span> <span class="n">start</span><span class="p">)</span>
+<span class="k">assert</span> <span class="ow">not</span> <span class="n">eligible</span><span class="p">(</span><span class="nb">dict</span><span class="p">(</span><span class="n">record</span><span class="p">,</span> <span class="n">status</span><span class="o">=</span><span class="s2">&quot;deleted&quot;</span><span class="p">),</span> <span class="s2">&quot;guide-D&quot;</span><span class="p">,</span> <span class="n">start</span><span class="p">)</span>
+<span class="k">assert</span> <span class="ow">not</span> <span class="n">eligible</span><span class="p">(</span><span class="nb">dict</span><span class="p">(</span><span class="n">record</span><span class="p">,</span> <span class="n">expires_at</span><span class="o">=</span><span class="n">start</span><span class="p">),</span> <span class="s2">&quot;guide-D&quot;</span><span class="p">,</span> <span class="n">start</span><span class="p">)</span>
+<span class="k">assert</span> <span class="ow">not</span> <span class="n">eligible</span><span class="p">(</span><span class="n">record</span><span class="p">,</span> <span class="s2">&quot;guide-D&quot;</span><span class="p">,</span> <span class="n">start</span><span class="o">.</span><span class="n">replace</span><span class="p">(</span><span class="n">tzinfo</span><span class="o">=</span><span class="kc">None</span><span class="p">))</span>
+<span class="n">local_same</span> <span class="o">=</span> <span class="n">start</span><span class="o">.</span><span class="n">astimezone</span><span class="p">(</span><span class="n">timezone</span><span class="p">(</span><span class="n">timedelta</span><span class="p">(</span><span class="n">hours</span><span class="o">=</span><span class="mi">9</span><span class="p">)))</span>
+<span class="k">assert</span> <span class="n">eligible</span><span class="p">(</span><span class="n">record</span><span class="p">,</span> <span class="s2">&quot;guide-D&quot;</span><span class="p">,</span> <span class="n">local_same</span><span class="p">)</span>
+<span class="nb">print</span><span class="p">(</span><span class="s2">&quot;memory validity boundary checks passed&quot;</span><span class="p">)</span>
+</code></pre>
+</div>
+
+<p>② 시작 시각과 만료 직전에서 True인지 확인해요. 두 입력은 같은 유효 구간에 속해요. 만료 직전을 고를 때 임의의 여유 시간을 더하지 않고 정확한 비교 규칙을 유지해요.</p>
+
+<p>③ 정확한 만료 시각과 시작 이전을 넣어요. 두 경우 모두 False여야 해요. 만료 당일 전체를 유효하게 보는 날짜 기준과 혼동하지 않아요.</p>
+
+<p>④ 시간대 없는 now를 넣어 실패를 재현해요. 코드가 지역 시간을 추정하지 않고 False를 반환해야 해요. 같은 순간을 UTC와 UTC+9로 표현한 경우에는 같은 판단이 나와야 해요.</p>
+
+<p>⑤ 다른 프로젝트와 삭제 상태와 빈 출처를 검사해요. 시간 구간이 맞아도 사용 자격이 없으면 제외해요. 만료 필터만 통과했다고 현재 작업에 적합하다고 판단하지 않아요.</p>
+
+<p>⑥ 저장 명세에 유효 구간의 경계와 잘못된 입력의 처리 방법을 적어요. 이 코드는 후보 필터이며 사용자 인증이나 원문 진위 검증을 구현하지 않아요. 실제 검색에 연결할 때도 이 한계를 보존해요.</p>
+
+<h2>Q&amp;A</h2>
+
+<h3>Q1. 만료일이 없는 기억은 어떻게 하나요?</h3>
+
+<p>명시적인 정책을 따로 정할 수 있어요.<br />
+None을 무조건 영구 유효로 해석하지 마세요.<br />
+검토 주기나 원문 변경 이벤트를 사용할 수 있어요.<br />
+이 예제는 종료 시각이 있는 항목만 다뤄요.<br />
+지원 범위를 넓히면 경계 검사를 추가하세요.</p>
+
+<h3>Q2. 날짜만 있으면 자정으로 바꾸면 되나요?</h3>
+
+<p>어느 시간대의 자정인지 정해야 해요.<br />
+해당 날짜를 포함하는지 여부도 필요해요.<br />
+사용자의 업무 규칙에 맞게 변환하세요.<br />
+추정한 규칙을 원래 조건처럼 저장하지 않아요.<br />
+날짜 입력 규약과 시각 비교 규약을 연결해요.</p>
+
+<h3>Q3. 출처가 있으면 유효한 사실인가요?</h3>
+
+<p>식별자가 있다는 것만으로는 부족해요.<br />
+원문이 존재하고 접근 가능한지 확인해야 해요.<br />
+그 원문이 값을 뒷받침하는지도 별도예요.<br />
+현재 버전과 적용 범위를 함께 확인하세요.<br />
+이 함수는 최소 자격 조건만 검사해요.</p>
+
+<h2>정리: 유효 구간과 출처 조건을 명확히 검사해요</h2>
+
+<ul>
+<li>시작 포함·만료 제외 규칙을 경계값으로 확인해요.</li>
+<li>시간대 없는 값을 추정해 사용하지 않아요.</li>
+<li>시간 조건과 프로젝트·삭제·출처 조건을 함께 봐요.</li>
+</ul>
+
+<p>다음 글에서는 자주 나온 정보와 중요한 정보의 차이를 비교해요. 경계 테스트를 저장해두고 날짜 처리 규칙을 바꿀 때 다시 실행해보세요.</p>
+
+<p>참고 자료: <a href="https://docs.python.org/3/library/datetime.html">Python datetime</a>, <a href="https://www.w3.org/TR/prov-dm/">W3C PROV 데이터 모델</a>.</p>
+
+<h2>참고 자료</h2>
+
+<ul>
+<li><a href="https://docs.python.org/3/library/datetime.html">Python datetime</a></li>
+<li><a href="https://www.w3.org/TR/prov-dm/">W3C PROV 데이터 모델</a></li>
+</ul>
+
+<p>원고 작성 기준일: 2026-09-20. 미래 게시 시 변경 가능한 제품 정보는 다시 확인하세요.</p>

@@ -1,0 +1,328 @@
+[
+  {
+    "id": "AI-D316-1",
+    "title": "AI 자동화 사례 연구의 문제 정의 다시 쓰기: 기술보다 바뀌어야 할 업무를 설명해요",
+    "tags": [
+      "AI에이전트",
+      "LLM",
+      "사례연구",
+      "문제정의",
+      "포트폴리오"
+    ],
+    "description": "업무 문제와 성공 조건을 연결하고 AI 자동화 사례 연구의 구현 범위와 검증 계획을 명확히 정리해요.",
+    "sources": [
+      {
+        "title": "Anthropic 효과적인 에이전트 구축",
+        "url": "https://www.anthropic.com/engineering/building-effective-agents"
+      },
+      {
+        "title": "Anthropic 에이전트 평가",
+        "url": "https://www.anthropic.com/engineering/demystifying-evals-for-ai-agents"
+      }
+    ],
+    "execution_status": "document_exercise_and_structure_checked_no_service_execution"
+  },
+  {
+    "id": "AI-D316-2",
+    "title": "기술 목록만 있는 AI 포트폴리오 고치기: 도구 이름을 판단과 증거로 연결해요",
+    "tags": [
+      "AI에이전트",
+      "LLM",
+      "기술포트폴리오",
+      "설계판단",
+      "증거"
+    ],
+    "description": "기술 목록을 책임·선택 이유·검증 근거로 바꾸어 AI 포트폴리오의 설계 판단을 보여주는 방법을 다뤄요.",
+    "sources": [
+      {
+        "title": "Anthropic 효과적인 에이전트 구축",
+        "url": "https://www.anthropic.com/engineering/building-effective-agents"
+      },
+      {
+        "title": "W3C 데이터 출처 모델",
+        "url": "https://www.w3.org/TR/prov-dm/"
+      }
+    ],
+    "execution_status": "document_exercise_and_structure_checked_no_service_execution"
+  },
+  {
+    "id": "AI-D317-1",
+    "title": "AI 설계 대안 비교하기: 필수 제약과 비용·품질의 선택 이유를 분리해요",
+    "tags": [
+      "AI에이전트",
+      "LLM",
+      "대안비교",
+      "비용평가",
+      "설계제약"
+    ],
+    "description": "필수 제약과 미측정 후보를 구분하고 합성 품질·비용 조건에서 설계 대안을 비교하는 코드를 검사해요.",
+    "sources": [
+      {
+        "title": "Python Decimal",
+        "url": "https://docs.python.org/3/library/decimal.html"
+      },
+      {
+        "title": "Anthropic 효과적인 에이전트 구축",
+        "url": "https://www.anthropic.com/engineering/building-effective-agents"
+      },
+      {
+        "title": "W3C 데이터 출처 모델",
+        "url": "https://www.w3.org/TR/prov-dm/"
+      }
+    ],
+    "execution_status": "local_python_passed_synthetic_only"
+  },
+  {
+    "id": "AI-D317-2",
+    "title": "설계 결정을 나중에 꾸미지 않는 기록 습관: 당시 가설과 새 해석을 나누어요",
+    "tags": [
+      "AI에이전트",
+      "LLM",
+      "결정기록",
+      "설계가설",
+      "변경이력"
+    ],
+    "description": "당시 가설과 사후 해석을 분리하고 설계 결정의 변경 이유를 시간 순서대로 보존하는 방법을 정리해요.",
+    "sources": [
+      {
+        "title": "W3C 데이터 출처 모델",
+        "url": "https://www.w3.org/TR/prov-dm/"
+      },
+      {
+        "title": "Anthropic 효과적인 에이전트 구축",
+        "url": "https://www.anthropic.com/engineering/building-effective-agents"
+      }
+    ],
+    "execution_status": "document_exercise_and_structure_checked_no_service_execution"
+  },
+  {
+    "id": "AI-D318-1",
+    "title": "실패와 개선 과정을 사례 연구로 쓰기: 재현 입력·수정·재검사를 연결해요",
+    "tags": [
+      "AI에이전트",
+      "LLM",
+      "실패분석",
+      "재현검사",
+      "검색개선"
+    ],
+    "description": "합성 검색 사례의 대문자 처리 실패를 재현하고 수정 전후 검사와 남은 동의어 한계를 연결해요.",
+    "sources": [
+      {
+        "title": "Python 문자열 메서드",
+        "url": "https://docs.python.org/3/library/stdtypes.html"
+      },
+      {
+        "title": "Anthropic 에이전트 평가",
+        "url": "https://www.anthropic.com/engineering/demystifying-evals-for-ai-agents"
+      }
+    ],
+    "execution_status": "local_python_passed_synthetic_only"
+  },
+  {
+    "id": "AI-D318-2",
+    "title": "실패를 솔직하게 쓰는 AI 포트폴리오: 미해결 문제와 대응 판단을 함께 보여줘요",
+    "tags": [
+      "AI에이전트",
+      "LLM",
+      "실패기록",
+      "오류대응",
+      "기술설명"
+    ],
+    "description": "해결과 완화를 구분하고 미해결 문제의 영향·대응·다음 실험을 전문적으로 설명하는 방법을 다뤄요.",
+    "sources": [
+      {
+        "title": "Anthropic 에이전트 평가",
+        "url": "https://www.anthropic.com/engineering/demystifying-evals-for-ai-agents"
+      },
+      {
+        "title": "Google SRE 모니터링",
+        "url": "https://sre.google/sre-book/monitoring-distributed-systems/"
+      }
+    ],
+    "execution_status": "document_exercise_and_structure_checked_no_service_execution"
+  },
+  {
+    "id": "AI-D319-1",
+    "title": "AI 사례 연구의 수치 검증하기: 요약표와 실행 로그를 같은 기준으로 맞춰요",
+    "tags": [
+      "AI에이전트",
+      "LLM",
+      "로그검증",
+      "평가지표",
+      "분모점검"
+    ],
+    "description": "평가 계획과 로그를 대조하고 중복·누락·잘못된 판정을 거절하여 사례 연구의 분모를 검증해요.",
+    "sources": [
+      {
+        "title": "Python 내장 자료형: 집합과 사전",
+        "url": "https://docs.python.org/3/library/stdtypes.html"
+      },
+      {
+        "title": "W3C PROV 데이터 모델",
+        "url": "https://www.w3.org/TR/prov-dm/"
+      }
+    ],
+    "execution_status": "local_python_passed_synthetic_only"
+  },
+  {
+    "id": "AI-D319-2",
+    "title": "AI 프로젝트 성과를 과장하지 않고 쓰는 법: 측정 대상·환경·기간을 문장에 넣어요",
+    "tags": [
+      "AI에이전트",
+      "LLM",
+      "성과작성",
+      "주장검증",
+      "측정범위"
+    ],
+    "description": "관찰 대상과 환경을 성과 문장에 명시하고 미측정 효과를 가설과 다음 검증으로 구분해요.",
+    "sources": [
+      {
+        "title": "W3C PROV 개요",
+        "url": "https://www.w3.org/TR/2013/NOTE-prov-overview-20130430/"
+      },
+      {
+        "title": "Anthropic: 에이전트 평가 설계",
+        "url": "https://www.anthropic.com/engineering/demystifying-evals-for-ai-agents"
+      }
+    ],
+    "execution_status": "document_exercise_and_structure_checked_no_service_execution"
+  },
+  {
+    "id": "AI-D320-1",
+    "title": "AI 사례 연구 재현 경로 만들기: 입력·설정·예상 결과를 하나의 검사로 연결해요",
+    "tags": [
+      "AI에이전트",
+      "LLM",
+      "재현성",
+      "README",
+      "범위검사"
+    ],
+    "description": "합성 입력과 예상 출력, 범위 검사, 실행 안내를 연결해 독자가 따라 할 수 있는 최소 재현 경로를 만들어요.",
+    "sources": [
+      {
+        "title": "Python hashlib",
+        "url": "https://docs.python.org/3/library/hashlib.html"
+      },
+      {
+        "title": "Python json",
+        "url": "https://docs.python.org/3/library/json.html"
+      }
+    ],
+    "execution_status": "local_python_passed_synthetic_only"
+  },
+  {
+    "id": "AI-D320-2",
+    "title": "공개할 수 없는 AI 프로젝트 자료 설명하기: 합성 데이터와 검증 절차를 대체 증거로 준비해요",
+    "tags": [
+      "AI에이전트",
+      "LLM",
+      "공개증거",
+      "합성데이터",
+      "정보보호"
+    ],
+    "description": "비공개 원본 대신 합성 데이터와 검사 절차를 준비하고 공개 권한·증거 한계·검토 경로를 정리해요.",
+    "sources": [
+      {
+        "title": "OWASP 인가 점검 지침",
+        "url": "https://cheatsheetseries.owasp.org/cheatsheets/Authorization_Cheat_Sheet.html"
+      },
+      {
+        "title": "W3C PROV 데이터 모델",
+        "url": "https://www.w3.org/TR/prov-dm/"
+      }
+    ],
+    "execution_status": "document_exercise_and_structure_checked_no_service_execution"
+  },
+  {
+    "id": "AI-D321-1",
+    "title": "완결된 AI 자동화 사례 연구 만들기: 문제·설계·검증·한계를 한 흐름으로 연결해요",
+    "tags": [
+      "AI에이전트",
+      "LLM",
+      "사례연구",
+      "증거연결",
+      "완결성"
+    ],
+    "description": "문제부터 설계·검증·운영 한계까지 연결하고 주장과 증거 참조의 누락을 찾는 사례 연구 검사를 만들어요.",
+    "sources": [
+      {
+        "title": "Python 내장 자료형",
+        "url": "https://docs.python.org/3/library/stdtypes.html"
+      },
+      {
+        "title": "Anthropic: 효과적인 에이전트 구축",
+        "url": "https://www.anthropic.com/engineering/building-effective-agents"
+      }
+    ],
+    "execution_status": "local_python_passed_synthetic_only"
+  },
+  {
+    "id": "AI-D321-2",
+    "title": "기술 독자와 비기술 독자에게 AI 사례 연구 설명하기: 같은 사실을 다른 질문에 맞춰 전달해요",
+    "tags": [
+      "AI에이전트",
+      "LLM",
+      "기술소통",
+      "업무설명",
+      "독자분석"
+    ],
+    "description": "기술 독자와 업무 독자의 질문에 맞춰 설명 순서를 바꾸면서 관찰 사실과 한계를 일치시키는 방법을 다뤄요.",
+    "sources": [
+      {
+        "title": "W3C PROV 개요",
+        "url": "https://www.w3.org/TR/2013/NOTE-prov-overview-20130430/"
+      },
+      {
+        "title": "Google SRE: 분산 시스템 모니터링",
+        "url": "https://sre.google/sre-book/monitoring-distributed-systems/"
+      }
+    ],
+    "execution_status": "document_exercise_and_structure_checked_no_service_execution"
+  },
+  {
+    "id": "AI-D322-1",
+    "title": "W46 프로젝트 정리: AI 자동화 사례 연구의 산출물·검증 기록·남은 한계",
+    "tags": [
+      "AI에이전트",
+      "LLM",
+      "주간정리",
+      "검증기록",
+      "운영준비"
+    ],
+    "description": "W46의 사례 연구 산출물과 다섯 로컬 예제의 검증 범위를 정리하고 운영 전에 필요한 검사를 연결해요.",
+    "sources": [
+      {
+        "title": "Anthropic: 에이전트 평가 설계",
+        "url": "https://www.anthropic.com/engineering/demystifying-evals-for-ai-agents"
+      },
+      {
+        "title": "W3C PROV 데이터 모델",
+        "url": "https://www.w3.org/TR/prov-dm/"
+      }
+    ],
+    "execution_status": "document_exercise_and_structure_checked_no_service_execution"
+  },
+  {
+    "id": "AI-D322-2",
+    "title": "W46 정리 퀴즈: AI 사례 연구의 주장과 증거를 상황별로 점검해요",
+    "tags": [
+      "AI에이전트",
+      "LLM",
+      "셀프점검",
+      "사례연구",
+      "증거검토"
+    ],
+    "description": "성과 해석·결정 기록·공개 자료·재현 안내의 다섯 상황을 판단하고 부족한 증거와 수정 방향을 점검해요.",
+    "sources": [
+      {
+        "title": "W3C PROV 개요",
+        "url": "https://www.w3.org/TR/2013/NOTE-prov-overview-20130430/"
+      },
+      {
+        "title": "Anthropic: 효과적인 에이전트 구축",
+        "url": "https://www.anthropic.com/engineering/building-effective-agents"
+      }
+    ],
+    "execution_status": "document_exercise_and_structure_checked_no_service_execution"
+  }
+]

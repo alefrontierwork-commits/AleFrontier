@@ -1,0 +1,110 @@
+﻿<p>요구 문서의 모든 칸에 글자가 있다고 필요한 조건이 확인된 것은 아니에요. “나중에 확인”이라는 답도 정보는 있지만 구현 기준으로 쓰기에는 부족할 수 있어요. 빈칸과 미확인, 제외된 항목을 구분해야 다음 질문을 정확히 정할 수 있어요. 이번에는 합성 의뢰의 요구 상태를 검사해 검토 항목을 만드는 코드를 작성해요.</p>
+
+<blockquote>
+  <p>이 글에서 배울 내용: 요구 상태의 표현, 확인 근거의 최소 계약, 누락된 답과 확인 대기를 나눠 반환하는 예제를 배워요.</p>
+</blockquote>
+
+<h2>개념 1. 누락과 미확인은 다른 후속 행동이 필요해요</h2>
+
+<p>입력 형식 항목 자체가 없으면 질문지를 보완해야 해요. 항목은 있지만 답을 모르면 대표 자료를 확인하는 작업이 필요해요. 범위 밖이라고 정한 외부 발송은 구현할 답을 수집할 필요가 없을 수 있어요. 다만 제외가 실제로 확인된 것인지와 어떤 영향이 있는지 기록해야 해요. 상태를 구분하면 미확인을 기본값으로 바꿔 구현하는 실수를 줄일 수 있어요.</p>
+
+<h2>개념 2. 확인됨 상태에는 근거가 연결돼야 해요</h2>
+
+<p>누군가 <code>confirmed</code>라고 적었다는 사실만으로 실제 합의와 자료 확인이 증명되지는 않아요. 문서 참조나 확인 기록이 있어야 나중에 무엇을 확인했는지 찾을 수 있어요. 이 예제는 비어 있지 않은 참조 문자열이 있는지만 검사해요. 참조의 진위와 접근 가능성, 내용 적합성은 별도 검토예요. 최소 구조 검사와 실제 확인의 차이를 명시해야 자동 통과를 과신하지 않아요.</p>
+
+<h2>개념 3. 검토 목록은 실행 승인과 분리해요</h2>
+
+<p>필수 답이 모였다고 바로 실제 자료를 처리하거나 외부 동작을 수행하지 않아요. 요구 검토 완료와 구현·수락·운영 적용은 다른 단계예요. 코드의 출력은 다음에 확인할 항목을 정리하는 데 사용해요. 민감한 답변 원문 대신 상태와 짧은 참조만 받아 자료 노출을 줄일 수 있어요. 질문지의 실제 답변을 저장하는 위치와 권한은 별도 설계가 필요해요.</p>
+
+<h2>실습: 합성 요구 목록에서 누락과 미확인 찾기</h2>
+
+<p>① <code>requirement_gaps.py</code>를 만들어요. 필수 항목은 입력 형식·기대 결과·자료 경계·실패 처리예요. 각 항목은 상태와 근거 참조를 가져요. 상태는 확인됨과 미확인 두 가지로 제한하고 제외 항목은 필수 목록 밖의 별도 문서로 관리해요.</p>
+
+<p>② 없는 항목은 <code>missing</code>, 미확인은 <code>unresolved</code>, 확인됐지만 참조가 빈 항목은 <code>missing_evidence</code>로 반환해요. 잘못된 상태 표기는 예외로 거절해요.</p>
+
+<div class="codehilite">
+<pre><span></span><code><span class="k">def</span><span class="w"> </span><span class="nf">requirement_gaps</span><span class="p">(</span><span class="n">answers</span><span class="p">):</span>
+    <span class="n">required</span> <span class="o">=</span> <span class="p">(</span><span class="s2">&quot;input_format&quot;</span><span class="p">,</span> <span class="s2">&quot;expected_output&quot;</span><span class="p">,</span> <span class="s2">&quot;data_boundary&quot;</span><span class="p">,</span> <span class="s2">&quot;failure_behavior&quot;</span><span class="p">)</span>
+    <span class="k">if</span> <span class="ow">not</span> <span class="nb">isinstance</span><span class="p">(</span><span class="n">answers</span><span class="p">,</span> <span class="nb">dict</span><span class="p">)</span> <span class="ow">or</span> <span class="nb">set</span><span class="p">(</span><span class="n">answers</span><span class="p">)</span> <span class="o">-</span> <span class="nb">set</span><span class="p">(</span><span class="n">required</span><span class="p">):</span>
+        <span class="k">raise</span> <span class="ne">ValueError</span><span class="p">(</span><span class="s2">&quot;unknown requirement&quot;</span><span class="p">)</span>
+    <span class="n">gaps</span> <span class="o">=</span> <span class="p">[]</span>
+    <span class="k">for</span> <span class="n">name</span> <span class="ow">in</span> <span class="n">required</span><span class="p">:</span>
+        <span class="k">if</span> <span class="n">name</span> <span class="ow">not</span> <span class="ow">in</span> <span class="n">answers</span><span class="p">:</span>
+            <span class="n">gaps</span><span class="o">.</span><span class="n">append</span><span class="p">({</span><span class="s2">&quot;field&quot;</span><span class="p">:</span> <span class="n">name</span><span class="p">,</span> <span class="s2">&quot;reason&quot;</span><span class="p">:</span> <span class="s2">&quot;missing&quot;</span><span class="p">})</span>
+            <span class="k">continue</span>
+        <span class="n">row</span> <span class="o">=</span> <span class="n">answers</span><span class="p">[</span><span class="n">name</span><span class="p">]</span>
+        <span class="k">if</span> <span class="ow">not</span> <span class="nb">isinstance</span><span class="p">(</span><span class="n">row</span><span class="p">,</span> <span class="nb">dict</span><span class="p">)</span> <span class="ow">or</span> <span class="nb">set</span><span class="p">(</span><span class="n">row</span><span class="p">)</span> <span class="o">!=</span> <span class="p">{</span><span class="s2">&quot;state&quot;</span><span class="p">,</span> <span class="s2">&quot;evidence_ref&quot;</span><span class="p">}:</span>
+            <span class="k">raise</span> <span class="ne">ValueError</span><span class="p">(</span><span class="s2">&quot;answer fields&quot;</span><span class="p">)</span>
+        <span class="k">if</span> <span class="n">row</span><span class="p">[</span><span class="s2">&quot;state&quot;</span><span class="p">]</span> <span class="ow">not</span> <span class="ow">in</span> <span class="p">(</span><span class="s2">&quot;confirmed&quot;</span><span class="p">,</span> <span class="s2">&quot;unknown&quot;</span><span class="p">)</span> <span class="ow">or</span> <span class="ow">not</span> <span class="nb">isinstance</span><span class="p">(</span><span class="n">row</span><span class="p">[</span><span class="s2">&quot;evidence_ref&quot;</span><span class="p">],</span> <span class="nb">str</span><span class="p">):</span>
+            <span class="k">raise</span> <span class="ne">ValueError</span><span class="p">(</span><span class="s2">&quot;answer state&quot;</span><span class="p">)</span>
+        <span class="k">if</span> <span class="n">row</span><span class="p">[</span><span class="s2">&quot;state&quot;</span><span class="p">]</span> <span class="o">==</span> <span class="s2">&quot;unknown&quot;</span><span class="p">:</span>
+            <span class="n">gaps</span><span class="o">.</span><span class="n">append</span><span class="p">({</span><span class="s2">&quot;field&quot;</span><span class="p">:</span> <span class="n">name</span><span class="p">,</span> <span class="s2">&quot;reason&quot;</span><span class="p">:</span> <span class="s2">&quot;unresolved&quot;</span><span class="p">})</span>
+        <span class="k">elif</span> <span class="ow">not</span> <span class="n">row</span><span class="p">[</span><span class="s2">&quot;evidence_ref&quot;</span><span class="p">]</span><span class="o">.</span><span class="n">strip</span><span class="p">():</span>
+            <span class="n">gaps</span><span class="o">.</span><span class="n">append</span><span class="p">({</span><span class="s2">&quot;field&quot;</span><span class="p">:</span> <span class="n">name</span><span class="p">,</span> <span class="s2">&quot;reason&quot;</span><span class="p">:</span> <span class="s2">&quot;missing_evidence&quot;</span><span class="p">})</span>
+    <span class="k">return</span> <span class="p">{</span><span class="s2">&quot;gaps&quot;</span><span class="p">:</span> <span class="n">gaps</span><span class="p">,</span> <span class="s2">&quot;requirements_structured&quot;</span><span class="p">:</span> <span class="ow">not</span> <span class="n">gaps</span><span class="p">,</span> <span class="s2">&quot;execution_authorized&quot;</span><span class="p">:</span> <span class="kc">False</span><span class="p">}</span>
+
+<span class="n">answers</span> <span class="o">=</span> <span class="p">{</span><span class="s2">&quot;input_format&quot;</span><span class="p">:</span> <span class="p">{</span><span class="s2">&quot;state&quot;</span><span class="p">:</span> <span class="s2">&quot;confirmed&quot;</span><span class="p">,</span> <span class="s2">&quot;evidence_ref&quot;</span><span class="p">:</span> <span class="s2">&quot;sample-shape-v1&quot;</span><span class="p">},</span>
+           <span class="s2">&quot;expected_output&quot;</span><span class="p">:</span> <span class="p">{</span><span class="s2">&quot;state&quot;</span><span class="p">:</span> <span class="s2">&quot;confirmed&quot;</span><span class="p">,</span> <span class="s2">&quot;evidence_ref&quot;</span><span class="p">:</span> <span class="s2">&quot; &quot;</span><span class="p">},</span>
+           <span class="s2">&quot;data_boundary&quot;</span><span class="p">:</span> <span class="p">{</span><span class="s2">&quot;state&quot;</span><span class="p">:</span> <span class="s2">&quot;unknown&quot;</span><span class="p">,</span> <span class="s2">&quot;evidence_ref&quot;</span><span class="p">:</span> <span class="s2">&quot;question-3&quot;</span><span class="p">}}</span>
+<span class="n">result</span> <span class="o">=</span> <span class="n">requirement_gaps</span><span class="p">(</span><span class="n">answers</span><span class="p">)</span>
+<span class="k">assert</span> <span class="n">result</span><span class="p">[</span><span class="s2">&quot;gaps&quot;</span><span class="p">]</span> <span class="o">==</span> <span class="p">[</span>
+    <span class="p">{</span><span class="s2">&quot;field&quot;</span><span class="p">:</span> <span class="s2">&quot;expected_output&quot;</span><span class="p">,</span> <span class="s2">&quot;reason&quot;</span><span class="p">:</span> <span class="s2">&quot;missing_evidence&quot;</span><span class="p">},</span>
+    <span class="p">{</span><span class="s2">&quot;field&quot;</span><span class="p">:</span> <span class="s2">&quot;data_boundary&quot;</span><span class="p">,</span> <span class="s2">&quot;reason&quot;</span><span class="p">:</span> <span class="s2">&quot;unresolved&quot;</span><span class="p">},</span>
+    <span class="p">{</span><span class="s2">&quot;field&quot;</span><span class="p">:</span> <span class="s2">&quot;failure_behavior&quot;</span><span class="p">,</span> <span class="s2">&quot;reason&quot;</span><span class="p">:</span> <span class="s2">&quot;missing&quot;</span><span class="p">}]</span>
+<span class="n">complete</span> <span class="o">=</span> <span class="p">{</span><span class="n">name</span><span class="p">:</span> <span class="p">{</span><span class="s2">&quot;state&quot;</span><span class="p">:</span> <span class="s2">&quot;confirmed&quot;</span><span class="p">,</span> <span class="s2">&quot;evidence_ref&quot;</span><span class="p">:</span> <span class="s2">&quot;synthetic-reference&quot;</span><span class="p">}</span>
+            <span class="k">for</span> <span class="n">name</span> <span class="ow">in</span> <span class="p">(</span><span class="s2">&quot;input_format&quot;</span><span class="p">,</span> <span class="s2">&quot;expected_output&quot;</span><span class="p">,</span> <span class="s2">&quot;data_boundary&quot;</span><span class="p">,</span> <span class="s2">&quot;failure_behavior&quot;</span><span class="p">)}</span>
+<span class="k">assert</span> <span class="n">requirement_gaps</span><span class="p">(</span><span class="n">complete</span><span class="p">)[</span><span class="s2">&quot;requirements_structured&quot;</span><span class="p">]</span>
+<span class="k">assert</span> <span class="ow">not</span> <span class="n">requirement_gaps</span><span class="p">(</span><span class="n">complete</span><span class="p">)[</span><span class="s2">&quot;execution_authorized&quot;</span><span class="p">]</span>
+<span class="nb">print</span><span class="p">(</span><span class="s2">&quot;requirement gap checks passed&quot;</span><span class="p">)</span>
+</code></pre>
+</div>
+
+<p>③ 첫 결과의 세 사유를 각각 읽어요. 기대 결과는 근거 보완, 자료 경계는 실제 확인, 실패 처리는 질문 추가로 연결돼요. 모두 같은 빈칸으로 표시하는 것보다 필요한 다음 행동이 구체적이에요. 담당과 확인 시점은 결과 목록을 사용하는 문서에 추가해요.</p>
+
+<p>④ <code>complete</code> 예시는 모든 참조가 같은 합성 문자열이어도 구조상 통과해요. 이것은 실제 내용이 확인됐다는 증거가 아니라 검사 한계를 보여주는 사례예요. 잘못된 참조를 실제 문서처럼 받아들이는 것이 실패 사용이에요. 해결은 참조의 내용과 합의 범위를 별도로 확인하는 것이에요.</p>
+
+<p>⑤ 실패 입력에는 오타 상태나 예상하지 않은 필드 이름을 넣어봐요. 조용히 무시하면 필수 요구가 다른 이름으로 빠질 수 있어요. 정해진 질문지 버전과 필드명을 맞추고 새 항목이면 계약을 갱신해요. 범위 밖 항목은 이유와 확인 상태를 별도로 보존해요.</p>
+
+<p>⑥ <code>requirement-gap-review.md</code>에 검사 출력과 실제 확인 과제를 저장해요. 코드가 확인한 것은 구조와 상태 분기예요. 실제 고객 합의·자료 전달 허용·기능 수락은 검증하지 않았어요. 요구 정리 완료와 실행 승인을 구분한 상태로 다음 제안 단계에 넘겨요.</p>
+
+<h2>Q&amp;A</h2>
+
+<h3>Q1. 근거 참조만 있으면 확인됨으로 볼 수 있나요?</h3>
+
+<p>이 코드는 문자열 존재만 확인해요.<br />
+실제 자료와 내용은 별도로 검토해야 해요.<br />
+누가 무엇을 확인했는지도 필요할 수 있어요.<br />
+가짜 참조가 구조 검사를 통과할 수 있다는 한계가 있어요.<br />
+자동 통과를 실제 합의로 읽지 않아요.</p>
+
+<h3>Q2. 모든 항목을 confirmed로 바꾸면 되나요?</h3>
+
+<p>상태는 실제 확인 결과를 반영해야 해요.<br />
+통과를 위해 값을 바꾸면 요구가 해결되지 않아요.<br />
+모르는 항목은 질문과 근거 수집으로 연결해요.<br />
+미확인을 유지하는 것이 정확한 기록일 수 있어요.<br />
+상태 변경 이유를 남겨요.</p>
+
+<h3>Q3. 범위 밖 항목도 질문지에 넣나요?</h3>
+
+<p>제외 이유와 확인 상태는 남기는 편이 좋아요.<br />
+이 예제는 필수 항목 검사와 분리했어요.<br />
+실제 양식에서는 제외 목록을 연결할 수 있어요.<br />
+범위 밖이 미확인의 다른 이름이 되지 않게 해요.<br />
+추가 요청이 생기면 변경 검토로 연결해요.</p>
+
+<h2>정리: 빈칸을 채우는 대신 확인 상태를 정확히 남겨요</h2>
+
+<ul>
+<li>누락·미확인·근거 부족을 다른 후속 작업으로 연결해요.</li>
+<li>참조 문자열 검사와 실제 내용 확인을 구분해요.</li>
+<li>요구 정리 상태가 외부 실행 권한을 대신하지 않아요.</li>
+</ul>
+
+<p>이 글이 도움이 됐다면 북마크해두세요! 다음 글에서는 예상 효과와 보장 성과를 섞지 않는 제안 문장을 다뤄요.</p>
+
+<h2>참고 자료</h2>
+
+<p>예제 코드·정책표·판단 사례는 설명을 위한 자체 설계입니다. 외부 운영 성과나 공식 제품 구현으로 제시하지 않습니다.</p>
+
+<p>원고 작성 기준일: 2026-09-20. 미래 게시 시 변경 가능한 제품 정보는 다시 확인하세요.</p>

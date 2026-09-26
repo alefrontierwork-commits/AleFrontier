@@ -1,0 +1,223 @@
+{
+  "hub": {
+    "id": "3e1ae940-8624-8121-b221-c0d12c662b06",
+    "url": "https://app.notion.com/p/3e1ae94086248121b221c0d12c662b06?pvs=204",
+    "properties": {
+      "title": "W17 본문 원고 · Day113~119 · 티스토리 14편"
+    }
+  },
+  "pages": [
+    {
+      "id": "3e1ae940-8624-8148-a0a3-d595f59ba42d",
+      "url": "https://app.notion.com/p/3e1ae94086248148a0a3d595f59ba42d?pvs=204",
+      "properties": {
+        "title": "AI-D113-1 | 에이전트 재시도 정책: 실패 유형에 따라 다시 실행할지 정하는 방법"
+      }
+    },
+    {
+      "id": "3e1ae940-8624-81f5-ab4c-e3d0753bba38",
+      "url": "https://app.notion.com/p/3e1ae940862481f5ab4ce3d0753bba38?pvs=204",
+      "properties": {
+        "title": "AI-D113-2 | 무조건 재시도하면 안 되는 이유: 중복 실행과 오류 은폐를 막는 방법"
+      }
+    },
+    {
+      "id": "3e1ae940-8624-8197-8450-c1ec14082f6a",
+      "url": "https://app.notion.com/p/3e1ae940862481978450c1ec14082f6a?pvs=204",
+      "properties": {
+        "title": "AI-D114-1 | 에이전트 재시도 대기 구현: 지수 백오프와 최대 시도 횟수 설정"
+      }
+    },
+    {
+      "id": "3e1ae940-8624-816f-a88e-cec62dc12d70",
+      "url": "https://app.notion.com/p/3e1ae9408624816fa88ecec62dc12d70?pvs=204",
+      "properties": {
+        "title": "AI-D114-2 | 에이전트 타임아웃 설계: 응답 지연과 실행 실패를 구분하는 방법"
+      }
+    },
+    {
+      "id": "3e1ae940-8624-81fe-84de-eecb7ab77116",
+      "url": "https://app.notion.com/p/3e1ae940862481fe84deeecb7ab77116?pvs=204",
+      "properties": {
+        "title": "AI-D115-1 | 에이전트 중복 실행 방지: 작업 키와 결과 기록을 연결하는 방법"
+      }
+    },
+    {
+      "id": "3e1ae940-8624-81f1-8d7b-f02fd1325c92",
+      "url": "https://app.notion.com/p/3e1ae940862481f18d7bf02fd1325c92?pvs=204",
+      "properties": {
+        "title": "AI-D115-2 | 중복 방지 키 설계: 시각과 시도 번호를 넣으면 안 되는 이유"
+      }
+    },
+    {
+      "id": "3e1ae940-8624-810a-8b45-d5d84b3d3ca0",
+      "url": "https://app.notion.com/p/3e1ae9408624810a8b45d5d84b3d3ca0?pvs=204",
+      "properties": {
+        "title": "AI-D116-1 | 에이전트 복구 테스트: 실패를 주입해 재시도 경로 확인하기"
+      }
+    },
+    {
+      "id": "3e1ae940-8624-8191-aa27-f6c55cfe0da6",
+      "url": "https://app.notion.com/p/3e1ae94086248191aa27f6c55cfe0da6?pvs=204",
+      "properties": {
+        "title": "AI-D116-2 | 에이전트 장애 알림 설계: 재시도 메시지가 너무 많을 때의 해결 방법"
+      }
+    },
+    {
+      "id": "3e1ae940-8624-81d6-b535-d2fa3fc5efe4",
+      "url": "https://app.notion.com/p/3e1ae940862481d6b535d2fa3fc5efe4?pvs=204",
+      "properties": {
+        "title": "AI-D117-1 | 에이전트 수동 재개 절차: 최종 실패 뒤 무엇을 확인해야 할까"
+      }
+    },
+    {
+      "id": "3e1ae940-8624-812c-8aa7-d49bba025ea6",
+      "url": "https://app.notion.com/p/3e1ae9408624812c8aa7d49bba025ea6?pvs=204",
+      "properties": {
+        "title": "AI-D117-2 | 에이전트 자동 복구 중단 기준: 사람이 개입해야 하는 시점 정하기"
+      }
+    },
+    {
+      "id": "3e1ae940-8624-81fa-af47-cc405322c708",
+      "url": "https://app.notion.com/p/3e1ae940862481faaf47cc405322c708?pvs=204",
+      "properties": {
+        "title": "AI-D118-1 | 에이전트 복구 흐름 연결: 역할 파이프라인에 재시도와 알림 넣기"
+      }
+    },
+    {
+      "id": "3e1ae940-8624-81ac-a88b-e6fa5da72e05",
+      "url": "https://app.notion.com/p/3e1ae940862481aca88be6fa5da72e05?pvs=204",
+      "properties": {
+        "title": "AI-D118-2 | 에이전트 복구 성공률 계산: 최초 성공률과 최종 성공률을 나누는 방법"
+      }
+    },
+    {
+      "id": "3e1ae940-8624-816c-b010-e77d0d3e4aa9",
+      "url": "https://app.notion.com/p/3e1ae9408624816cb010e77d0d3e4aa9?pvs=204",
+      "properties": {
+        "title": "AI-D119-1 | 재시도·복구 프로젝트 정리: 실행 증거와 남은 위험을 기록하는 방법"
+      }
+    },
+    {
+      "id": "3e1ae940-8624-810d-9cf9-dd085f74472a",
+      "url": "https://app.notion.com/p/3e1ae9408624810d9cf9dd085f74472a?pvs=204",
+      "properties": {
+        "title": "AI-D119-2 | 에이전트 재시도 퀴즈: 결과 불명·대기 상한·복구율 판단하기"
+      }
+    }
+  ],
+  "readback": [
+    {
+      "id": "3e1ae940-8624-8148-a0a3-d595f59ba42d",
+      "qa": 3,
+      "exercise": true,
+      "settings": true,
+      "conclusion": true,
+      "truncated": false
+    },
+    {
+      "id": "3e1ae940-8624-81f5-ab4c-e3d0753bba38",
+      "qa": 3,
+      "exercise": true,
+      "settings": true,
+      "conclusion": true,
+      "truncated": false
+    },
+    {
+      "id": "3e1ae940-8624-8197-8450-c1ec14082f6a",
+      "qa": 3,
+      "exercise": true,
+      "settings": true,
+      "conclusion": true,
+      "truncated": false
+    },
+    {
+      "id": "3e1ae940-8624-816f-a88e-cec62dc12d70",
+      "qa": 3,
+      "exercise": true,
+      "settings": true,
+      "conclusion": true,
+      "truncated": false
+    },
+    {
+      "id": "3e1ae940-8624-81fe-84de-eecb7ab77116",
+      "qa": 3,
+      "exercise": true,
+      "settings": true,
+      "conclusion": true,
+      "truncated": false
+    },
+    {
+      "id": "3e1ae940-8624-81f1-8d7b-f02fd1325c92",
+      "qa": 3,
+      "exercise": true,
+      "settings": true,
+      "conclusion": true,
+      "truncated": false
+    },
+    {
+      "id": "3e1ae940-8624-810a-8b45-d5d84b3d3ca0",
+      "qa": 3,
+      "exercise": true,
+      "settings": true,
+      "conclusion": true,
+      "truncated": false
+    },
+    {
+      "id": "3e1ae940-8624-8191-aa27-f6c55cfe0da6",
+      "qa": 3,
+      "exercise": true,
+      "settings": true,
+      "conclusion": true,
+      "truncated": false
+    },
+    {
+      "id": "3e1ae940-8624-81d6-b535-d2fa3fc5efe4",
+      "qa": 3,
+      "exercise": true,
+      "settings": true,
+      "conclusion": true,
+      "truncated": false
+    },
+    {
+      "id": "3e1ae940-8624-812c-8aa7-d49bba025ea6",
+      "qa": 3,
+      "exercise": true,
+      "settings": true,
+      "conclusion": true,
+      "truncated": false
+    },
+    {
+      "id": "3e1ae940-8624-81fa-af47-cc405322c708",
+      "qa": 3,
+      "exercise": true,
+      "settings": true,
+      "conclusion": true,
+      "truncated": false
+    },
+    {
+      "id": "3e1ae940-8624-81ac-a88b-e6fa5da72e05",
+      "qa": 3,
+      "exercise": true,
+      "settings": true,
+      "conclusion": true,
+      "truncated": false
+    },
+    {
+      "id": "3e1ae940-8624-816c-b010-e77d0d3e4aa9",
+      "qa": 3,
+      "exercise": true,
+      "settings": true,
+      "conclusion": true,
+      "truncated": false
+    },
+    {
+      "id": "3e1ae940-8624-810d-9cf9-dd085f74472a",
+      "qa": 3,
+      "exercise": true,
+      "settings": true,
+      "conclusion": true,
+      "truncated": false
+    }
+  ]
+}

@@ -1,0 +1,223 @@
+{
+  "hub": {
+    "id": "3e1ae940-8624-8157-adcf-ea03524359fa",
+    "url": "https://app.notion.com/p/3e1ae94086248157adcfea03524359fa?pvs=204",
+    "properties": {
+      "title": "W28 본문 원고 · Day190~196 · 티스토리 14편"
+    }
+  },
+  "pages": [
+    {
+      "id": "3e1ae940-8624-8161-bb14-fda873186345",
+      "url": "https://app.notion.com/p/3e1ae94086248161bb14fda873186345?pvs=204",
+      "properties": {
+        "title": "AI-D190-1 | LLM 응답 캐시 설계: 저장해도 되는 답변부터 구분하는 방법"
+      }
+    },
+    {
+      "id": "3e1ae940-8624-81aa-a9d9-c032ebe887f6",
+      "url": "https://app.notion.com/p/3e1ae940862481aaa9d9c032ebe887f6?pvs=204",
+      "properties": {
+        "title": "AI-D190-2 | 개인화 응답 캐시: 사용자와 권한 경계를 분리하는 방법"
+      }
+    },
+    {
+      "id": "3e1ae940-8624-8166-99a7-f6bca462e626",
+      "url": "https://app.notion.com/p/3e1ae9408624816699a7f6bca462e626?pvs=204",
+      "properties": {
+        "title": "AI-D191-1 | LLM 캐시 키 만들기: 모델·프롬프트·데이터 버전을 넣는 방법"
+      }
+    },
+    {
+      "id": "3e1ae940-8624-8145-8132-ebdd7cb9eb9e",
+      "url": "https://app.notion.com/p/3e1ae940862481458132ebdd7cb9eb9e?pvs=204",
+      "properties": {
+        "title": "AI-D191-2 | 입력 텍스트만 쓰는 LLM 캐시 키가 실패하는 이유"
+      }
+    },
+    {
+      "id": "3e1ae940-8624-819d-9880-d89d2421292b",
+      "url": "https://app.notion.com/p/3e1ae9408624819d9880d89d2421292b?pvs=204",
+      "properties": {
+        "title": "AI-D192-1 | 캐시 만료와 무효화 구현: TTL 경계와 문서 변경 처리하기"
+      }
+    },
+    {
+      "id": "3e1ae940-8624-8157-aaa5-d0ecbd7c495c",
+      "url": "https://app.notion.com/p/3e1ae94086248157aaa5d0ecbd7c495c?pvs=204",
+      "properties": {
+        "title": "AI-D192-2 | 오래된 답변이 빨리 나오는 캐시: 응답시간과 최신성을 함께 측정하기"
+      }
+    },
+    {
+      "id": "3e1ae940-8624-8159-80f8-fb1c7691f833",
+      "url": "https://app.notion.com/p/3e1ae9408624815980f8fb1c7691f833?pvs=204",
+      "properties": {
+        "title": "AI-D193-1 | LLM 캐시 테스트 만들기: 적중·오염·만료를 구분하는 검증표"
+      }
+    },
+    {
+      "id": "3e1ae940-8624-81cc-bc1e-e3baa1798165",
+      "url": "https://app.notion.com/p/3e1ae940862481ccbc1ee3baa1798165?pvs=204",
+      "properties": {
+        "title": "AI-D193-2 | 캐시 적중률이 높아도 품질이 나쁜 이유: 유효 적중률 계산하기"
+      }
+    },
+    {
+      "id": "3e1ae940-8624-81a8-8508-eac6b38945c8",
+      "url": "https://app.notion.com/p/3e1ae940862481a88508eac6b38945c8?pvs=204",
+      "properties": {
+        "title": "AI-D194-1 | LLM 캐시 운영 규칙 문서화: 제외 조건과 장애 대응을 연결하는 방법"
+      }
+    },
+    {
+      "id": "3e1ae940-8624-81e7-b5cf-e48f91f1dbd7",
+      "url": "https://app.notion.com/p/3e1ae940862481e7b5cfe48f91f1dbd7?pvs=204",
+      "properties": {
+        "title": "AI-D194-2 | 의미 기반 캐시와 정확 일치 캐시 비교: 비슷한 질문을 합쳐도 될까"
+      }
+    },
+    {
+      "id": "3e1ae940-8624-8151-8a96-e567417e141b",
+      "url": "https://app.notion.com/p/3e1ae940862481518a96e567417e141b?pvs=204",
+      "properties": {
+        "title": "AI-D195-1 | LLM 캐시 비용과 응답시간 비교: 같은 요청으로 전후 효과 계산하기"
+      }
+    },
+    {
+      "id": "3e1ae940-8624-8121-a174-cf5d25558ffa",
+      "url": "https://app.notion.com/p/3e1ae94086248121a174cf5d25558ffa?pvs=204",
+      "properties": {
+        "title": "AI-D195-2 | 캐시 성능 비교 실험: 요청 분포와 초기 상태를 맞추는 방법"
+      }
+    },
+    {
+      "id": "3e1ae940-8624-816a-9709-d3eaf55ac010",
+      "url": "https://app.notion.com/p/3e1ae9408624816a9709d3eaf55ac010?pvs=204",
+      "properties": {
+        "title": "AI-D196-1 | W28 캐싱과 무효화 프로젝트 정리: 코드·검증 기록·운영 한계 묶기"
+      }
+    },
+    {
+      "id": "3e1ae940-8624-81bf-bcfd-da697d560b1e",
+      "url": "https://app.notion.com/p/3e1ae940862481bfbcfdda697d560b1e?pvs=204",
+      "properties": {
+        "title": "AI-D196-2 | W28 캐시 설계 셀프 점검: 만료·권한·유사도·비용을 구분하는 다섯 문제"
+      }
+    }
+  ],
+  "readback": [
+    {
+      "id": "3e1ae940-8624-8161-bb14-fda873186345",
+      "qa": 3,
+      "exercise": true,
+      "settings": true,
+      "conclusion": true,
+      "truncated": false
+    },
+    {
+      "id": "3e1ae940-8624-81aa-a9d9-c032ebe887f6",
+      "qa": 3,
+      "exercise": true,
+      "settings": true,
+      "conclusion": true,
+      "truncated": false
+    },
+    {
+      "id": "3e1ae940-8624-8166-99a7-f6bca462e626",
+      "qa": 3,
+      "exercise": true,
+      "settings": true,
+      "conclusion": true,
+      "truncated": false
+    },
+    {
+      "id": "3e1ae940-8624-8145-8132-ebdd7cb9eb9e",
+      "qa": 3,
+      "exercise": true,
+      "settings": true,
+      "conclusion": true,
+      "truncated": false
+    },
+    {
+      "id": "3e1ae940-8624-819d-9880-d89d2421292b",
+      "qa": 3,
+      "exercise": true,
+      "settings": true,
+      "conclusion": true,
+      "truncated": false
+    },
+    {
+      "id": "3e1ae940-8624-8157-aaa5-d0ecbd7c495c",
+      "qa": 3,
+      "exercise": true,
+      "settings": true,
+      "conclusion": true,
+      "truncated": false
+    },
+    {
+      "id": "3e1ae940-8624-8159-80f8-fb1c7691f833",
+      "qa": 3,
+      "exercise": true,
+      "settings": true,
+      "conclusion": true,
+      "truncated": false
+    },
+    {
+      "id": "3e1ae940-8624-81cc-bc1e-e3baa1798165",
+      "qa": 3,
+      "exercise": true,
+      "settings": true,
+      "conclusion": true,
+      "truncated": false
+    },
+    {
+      "id": "3e1ae940-8624-81a8-8508-eac6b38945c8",
+      "qa": 3,
+      "exercise": true,
+      "settings": true,
+      "conclusion": true,
+      "truncated": false
+    },
+    {
+      "id": "3e1ae940-8624-81e7-b5cf-e48f91f1dbd7",
+      "qa": 3,
+      "exercise": true,
+      "settings": true,
+      "conclusion": true,
+      "truncated": false
+    },
+    {
+      "id": "3e1ae940-8624-8151-8a96-e567417e141b",
+      "qa": 3,
+      "exercise": true,
+      "settings": true,
+      "conclusion": true,
+      "truncated": false
+    },
+    {
+      "id": "3e1ae940-8624-8121-a174-cf5d25558ffa",
+      "qa": 3,
+      "exercise": true,
+      "settings": true,
+      "conclusion": true,
+      "truncated": false
+    },
+    {
+      "id": "3e1ae940-8624-816a-9709-d3eaf55ac010",
+      "qa": 3,
+      "exercise": true,
+      "settings": true,
+      "conclusion": true,
+      "truncated": false
+    },
+    {
+      "id": "3e1ae940-8624-81bf-bcfd-da697d560b1e",
+      "qa": 3,
+      "exercise": true,
+      "settings": true,
+      "conclusion": true,
+      "truncated": false
+    }
+  ]
+}

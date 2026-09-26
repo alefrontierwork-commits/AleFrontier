@@ -1,0 +1,396 @@
+[
+  {
+    "id": "AI-D071-1",
+    "title": "n8n이란 무엇인가: AI 자동화를 노드와 데이터 흐름으로 이해하기",
+    "tags": [
+      "n8n",
+      "워크플로우",
+      "AI자동화",
+      "트리거",
+      "입출력설계"
+    ],
+    "description": "n8n의 트리거와 노드, 입출력과 자격 증명을 이해하고 외부 발송 없는 요약 흐름을 설계합니다.",
+    "sources": [
+      {
+        "title": "n8n 공식 첫 워크플로우 안내",
+        "url": "https://docs.n8n.io/build-your-first-workflow"
+      },
+      {
+        "title": "n8n 사용 방식 선택",
+        "url": "https://docs.n8n.io/choose-how-to-use-n8n"
+      }
+    ],
+    "execution_status": "공식 자료 기반 원고·구조 검사 완료. 제품 UI, 모델 호출, 이메일 발송, 워크플로우 내보내기·가져오기는 실제 실행하지 않음."
+  },
+  {
+    "id": "AI-D071-2",
+    "title": "노코드 자동화의 한계: 코딩 대신 먼저 정해야 할 네 가지 기준",
+    "tags": [
+      "노코드",
+      "자동화설계",
+      "예외처리",
+      "업무분석",
+      "n8n"
+    ],
+    "description": "규칙과 데이터 구조, 외부 변경, 운영 부담으로 노코드 자동화의 적용 범위를 판단합니다.",
+    "sources": [
+      {
+        "title": "n8n 사용 방식 선택",
+        "url": "https://docs.n8n.io/choose-how-to-use-n8n"
+      },
+      {
+        "title": "n8n 공식 첫 워크플로우 안내",
+        "url": "https://docs.n8n.io/build-your-first-workflow"
+      }
+    ],
+    "execution_status": "공식 자료 기반 원고·구조 검사 완료. 제품 UI, 모델 호출, 이메일 발송, 워크플로우 내보내기·가져오기는 실제 실행하지 않음."
+  },
+  {
+    "id": "AI-D072-1",
+    "title": "n8n 시작하기: 사용 환경을 고르고 첫 수동 워크플로우 실행하기",
+    "tags": [
+      "n8n시작",
+      "ManualTrigger",
+      "EditFields",
+      "수동실행",
+      "데이터검증"
+    ],
+    "description": "n8n 사용 환경을 고르고 고정 문자열을 전달하는 첫 수동 워크플로우의 입출력을 확인합니다.",
+    "sources": [
+      {
+        "title": "n8n 첫 워크플로우",
+        "url": "https://docs.n8n.io/build-your-first-workflow"
+      },
+      {
+        "title": "Edit Fields 공식 문서",
+        "url": "https://docs.n8n.io/integrations/builtin/core-nodes/n8n-nodes-base.set"
+      },
+      {
+        "title": "Manual Trigger 공식 문서",
+        "url": "https://docs.n8n.io/integrations/builtin/core-nodes/n8n-nodes-base.manualworkflowtrigger"
+      },
+      {
+        "title": "현재 Docker Compose 설치 안내",
+        "url": "https://docs.n8n.io/deploy/host-n8n/install-options/install-using-docker-compose"
+      }
+    ],
+    "execution_status": "공식 자료 기반 원고·구조 검사 완료. 제품 UI, 모델 호출, 이메일 발송, 워크플로우 내보내기·가져오기는 실제 실행하지 않음."
+  },
+  {
+    "id": "AI-D072-2",
+    "title": "n8n 오류 해결의 출발점: 실행 기록에서 입력과 실패 지점 찾기",
+    "tags": [
+      "n8n오류",
+      "실행기록",
+      "디버깅",
+      "필드매핑",
+      "재현"
+    ],
+    "description": "실행 기록과 노드 입출력으로 필드 오타를 추적하고 실제 확인 범위를 남기는 방법입니다.",
+    "sources": [
+      {
+        "title": "n8n 실행 목록 공식 문서",
+        "url": "https://docs.n8n.io/build/understand-workflows/understand-executions/view-executions-for-a-single-workflow"
+      },
+      {
+        "title": "n8n 실행 디버깅 공식 문서",
+        "url": "https://docs.n8n.io/build/understand-workflows/understand-executions/debug-executions"
+      },
+      {
+        "title": "Edit Fields 공식 문서",
+        "url": "https://docs.n8n.io/integrations/builtin/core-nodes/n8n-nodes-base.set"
+      }
+    ],
+    "execution_status": "공식 자료 기반 원고·구조 검사 완료. 제품 UI, 모델 호출, 이메일 발송, 워크플로우 내보내기·가져오기는 실제 실행하지 않음."
+  },
+  {
+    "id": "AI-D073-1",
+    "title": "n8n AI 이메일 자동화 설계: 응답을 발송 가능한 초안으로 바꾸기",
+    "tags": [
+      "AI이메일",
+      "n8n",
+      "SMTP",
+      "초안검토",
+      "발송설계"
+    ],
+    "description": "AI 본문과 수신 대상을 분리하고 이메일 발송 전 검토할 초안 필드와 검사 기준을 만듭니다.",
+    "sources": [
+      {
+        "title": "n8n Send Email 공식 문서",
+        "url": "https://docs.n8n.io/integrations/builtin/core-nodes/n8n-nodes-base.sendemail"
+      },
+      {
+        "title": "n8n 오류 처리 안내",
+        "url": "https://docs.n8n.io/build/flow-logic/handle-errors-gracefully"
+      }
+    ],
+    "execution_status": "공식 자료 기반 원고·구조 검사 완료. 제품 UI, 모델 호출, 이메일 발송, 워크플로우 내보내기·가져오기는 실제 실행하지 않음."
+  },
+  {
+    "id": "AI-D073-2",
+    "title": "자동 이메일 발송 전 사람 승인 넣기: 대기와 승인 조건을 구분하는 법",
+    "tags": [
+      "승인게이트",
+      "이메일자동화",
+      "버전관리",
+      "응답대기",
+      "n8n"
+    ],
+    "description": "승인과 대기 종료를 구분하고 특정 초안 버전과 수신 대상에 연결된 승인 규칙을 설계합니다.",
+    "sources": [
+      {
+        "title": "Send Email 응답 대기와 승인",
+        "url": "https://docs.n8n.io/integrations/builtin/core-nodes/n8n-nodes-base.sendemail"
+      },
+      {
+        "title": "Wait 재개 조건과 인증",
+        "url": "https://docs.n8n.io/integrations/builtin/core-nodes/n8n-nodes-base.wait"
+      }
+    ],
+    "execution_status": "공식 자료 기반 원고·구조 검사 완료. 제품 UI, 모델 호출, 이메일 발송, 워크플로우 내보내기·가져오기는 실제 실행하지 않음."
+  },
+  {
+    "id": "AI-D074-1",
+    "title": "Make 시작하기: 시나리오와 매핑을 n8n과 비교해 이해하기",
+    "tags": [
+      "Make",
+      "시나리오",
+      "매핑",
+      "변수수명",
+      "노코드"
+    ],
+    "description": "Make의 모듈과 매핑, 임시 변수 수명을 이해하고 작은 문자열 전달 작업을 n8n과 비교합니다.",
+    "sources": [
+      {
+        "title": "Make 매핑 공식 안내",
+        "url": "https://help.make.com/mapping"
+      },
+      {
+        "title": "Make 시나리오 변수 공식 안내",
+        "url": "https://help.make.com/scenario-variables"
+      },
+      {
+        "title": "Make Tools 공식 안내",
+        "url": "https://help.make.com/util"
+      },
+      {
+        "title": "n8n 사용 방식 선택",
+        "url": "https://docs.n8n.io/choose-how-to-use-n8n"
+      }
+    ],
+    "execution_status": "공식 자료 기반 원고·구조 검사 완료. 제품 UI, 모델 호출, 이메일 발송, 워크플로우 내보내기·가져오기는 실제 실행하지 않음."
+  },
+  {
+    "id": "AI-D074-2",
+    "title": "n8n·Make·Zapier 비교: 앱 개수보다 먼저 확인할 연결 조건",
+    "tags": [
+      "Zapier",
+      "Make",
+      "n8n",
+      "도구비교",
+      "액션테스트"
+    ],
+    "description": "세 자동화 도구를 실제 작업 지원과 필드 형식, 테스트가 외부 앱에 남기는 변화로 비교합니다.",
+    "sources": [
+      {
+        "title": "Zapier 액션 설정 공식 문서",
+        "url": "https://help.zapier.com/hc/en-us/articles/8496257774221-Set-up-your-Zap-action"
+      },
+      {
+        "title": "Zapier 단계 테스트 공식 문서",
+        "url": "https://help.zapier.com/hc/en-us/articles/18811411817741-Test-Zap-steps"
+      },
+      {
+        "title": "Zapier 데이터 형식 오류 안내",
+        "url": "https://help.zapier.com/hc/en-us/articles/8496199127053-Zap-field-will-not-accept-your-data"
+      },
+      {
+        "title": "Make 매핑 공식 안내",
+        "url": "https://help.make.com/mapping"
+      },
+      {
+        "title": "n8n 사용 방식 선택",
+        "url": "https://docs.n8n.io/choose-how-to-use-n8n"
+      }
+    ],
+    "execution_status": "공식 자료 기반 원고·구조 검사 완료. 제품 UI, 모델 호출, 이메일 발송, 워크플로우 내보내기·가져오기는 실제 실행하지 않음."
+  },
+  {
+    "id": "AI-D075-1",
+    "title": "AI 자동화 에러 처리: 재시도할 실패와 알릴 실패를 구분하기",
+    "tags": [
+      "에러처리",
+      "재시도",
+      "ErrorTrigger",
+      "n8n",
+      "운영알림"
+    ],
+    "description": "일시 오류와 설정 오류를 구분하고 오류 알림에 필요한 근거와 다음 행동을 설계합니다.",
+    "sources": [
+      {
+        "title": "n8n 오류 처리",
+        "url": "https://docs.n8n.io/build/flow-logic/handle-errors-gracefully"
+      },
+      {
+        "title": "Error Trigger의 실행 조건",
+        "url": "https://docs.n8n.io/integrations/builtin/core-nodes/n8n-nodes-base.errortrigger"
+      },
+      {
+        "title": "노드 오류 동작 설정",
+        "url": "https://docs.n8n.io/build/understand-workflows/workflow-components/work-with-nodes"
+      }
+    ],
+    "execution_status": "공식 자료 기반 원고·구조 검사 완료. 제품 UI, 모델 호출, 이메일 발송, 워크플로우 내보내기·가져오기는 실제 실행하지 않음."
+  },
+  {
+    "id": "AI-D075-2",
+    "title": "무한 재시도 막기: 총 시도 횟수와 중단 조건을 코드로 확인하기",
+    "tags": [
+      "재시도제한",
+      "Python",
+      "오류분류",
+      "호출상한",
+      "자동화검증"
+    ],
+    "description": "총 시도 횟수와 중단 조건을 순수 Python 함수로 확인하고 쓰기 결과 불명확 상태를 분리합니다.",
+    "sources": [
+      {
+        "title": "n8n 노드 설정",
+        "url": "https://docs.n8n.io/build/understand-workflows/workflow-components/work-with-nodes"
+      },
+      {
+        "title": "n8n 오류 처리",
+        "url": "https://docs.n8n.io/build/flow-logic/handle-errors-gracefully"
+      },
+      {
+        "title": "Python 예외 처리 공식 안내",
+        "url": "https://docs.python.org/3/tutorial/errors.html"
+      }
+    ],
+    "execution_status": "원고의 Python 재시도 정책을 합성 입력 16개로 실행해 통과. n8n 설정 변경과 외부 API 호출은 하지 않음."
+  },
+  {
+    "id": "AI-D076-1",
+    "title": "RSS와 n8n으로 AI 요약 초안 만들기: 티스토리 발행 전까지 연결하기",
+    "tags": [
+      "RSS",
+      "n8n",
+      "AI요약",
+      "티스토리",
+      "워크플로우내보내기"
+    ],
+    "description": "RSS 자료와 출처를 유지하며 AI 요약 초안을 만들고 티스토리 에디터 게시 전까지의 흐름을 설계합니다.",
+    "sources": [
+      {
+        "title": "RSS Read 공식 문서",
+        "url": "https://docs.n8n.io/integrations/builtin/core-nodes/n8n-nodes-base.rssfeedread"
+      },
+      {
+        "title": "RSS 2.0 명세",
+        "url": "https://www.rssboard.org/rss-specification"
+      },
+      {
+        "title": "Basic LLM Chain 공식 문서",
+        "url": "https://docs.n8n.io/integrations/builtin/cluster-nodes/root-nodes/n8n-nodes-langchain.chainllm"
+      },
+      {
+        "title": "n8n 내보내기와 가져오기",
+        "url": "https://docs.n8n.io/build/manage-workflows/export-and-import"
+      },
+      {
+        "title": "티스토리 Open API 종료 공식 공지",
+        "url": "https://notice.tistory.com/2664"
+      }
+    ],
+    "execution_status": "공식 자료 기반 원고·구조 검사 완료. 제품 UI, 모델 호출, 이메일 발송, 워크플로우 내보내기·가져오기는 실제 실행하지 않음."
+  },
+  {
+    "id": "AI-D076-2",
+    "title": "자동 생성 글의 검수는 어디에 둘까: 초안부터 티스토리 공개 전까지",
+    "tags": [
+      "발행전검수",
+      "AI초안",
+      "출처확인",
+      "티스토리",
+      "승인상태"
+    ],
+    "description": "입력 검사와 근거 대조, 승인 버전과 게시 표시 확인을 나눠 자동 생성 글을 검토합니다.",
+    "sources": [
+      {
+        "title": "티스토리 Open API 종료 공식 공지",
+        "url": "https://notice.tistory.com/2664"
+      },
+      {
+        "title": "n8n 내보내기와 가져오기",
+        "url": "https://docs.n8n.io/build/manage-workflows/export-and-import"
+      },
+      {
+        "title": "OWASP 프롬프트 인젝션 안내",
+        "url": "https://genai.owasp.org/llmrisk/llm01-prompt-injection/"
+      }
+    ],
+    "execution_status": "공식 자료 기반 원고·구조 검사 완료. 제품 UI, 모델 호출, 이메일 발송, 워크플로우 내보내기·가져오기는 실제 실행하지 않음."
+  },
+  {
+    "id": "AI-D077-1",
+    "title": "n8n·Make·Zapier 주간 정리: 기능 비교표에 검증 범위를 함께 남기기",
+    "tags": [
+      "자동화비교",
+      "n8n",
+      "Make",
+      "Zapier",
+      "검증기록"
+    ],
+    "description": "도구의 기능 설명과 실제 실행 근거를 분리하고 주간 산출물의 재사용 조건을 정리합니다.",
+    "sources": [
+      {
+        "title": "n8n 내보내기와 가져오기",
+        "url": "https://docs.n8n.io/build/manage-workflows/export-and-import"
+      },
+      {
+        "title": "Make 시나리오 변수",
+        "url": "https://help.make.com/scenario-variables"
+      },
+      {
+        "title": "Zapier 단계 테스트",
+        "url": "https://help.zapier.com/hc/en-us/articles/18811411817741-Test-Zap-steps"
+      },
+      {
+        "title": "티스토리 Open API 종료 안내",
+        "url": "https://notice.tistory.com/2664"
+      }
+    ],
+    "execution_status": "공식 자료 기반 원고·구조 검사 완료. 제품 UI, 모델 호출, 이메일 발송, 워크플로우 내보내기·가져오기는 실제 실행하지 않음."
+  },
+  {
+    "id": "AI-D077-2",
+    "title": "내 반복 업무도 노코드로 자동화할 수 있을까: 다섯 질문으로 범위 정하기",
+    "tags": [
+      "업무자동화",
+      "노코드",
+      "적용범위",
+      "중복처리",
+      "완료기준"
+    ],
+    "description": "입력과 규칙, 중복 영향, 완료 증거, 운영 권한의 다섯 질문으로 첫 자동화 과제를 정합니다.",
+    "sources": [
+      {
+        "title": "n8n 첫 워크플로우 안내",
+        "url": "https://docs.n8n.io/build-your-first-workflow"
+      },
+      {
+        "title": "n8n 오류 처리",
+        "url": "https://docs.n8n.io/build/flow-logic/handle-errors-gracefully"
+      },
+      {
+        "title": "Make 매핑 안내",
+        "url": "https://help.make.com/mapping"
+      },
+      {
+        "title": "Zapier 테스트 범위",
+        "url": "https://help.zapier.com/hc/en-us/articles/18811411817741-Test-Zap-steps"
+      }
+    ],
+    "execution_status": "공식 자료 기반 원고·구조 검사 완료. 제품 UI, 모델 호출, 이메일 발송, 워크플로우 내보내기·가져오기는 실제 실행하지 않음."
+  }
+]

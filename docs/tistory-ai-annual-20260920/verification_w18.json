@@ -1,0 +1,400 @@
+{
+  "week": 18,
+  "week_complete": true,
+  "article_count": 14,
+  "structure": "passed",
+  "inline_blocks_executed": 5,
+  "checks": [
+    {
+      "id": "AI-D120-1",
+      "sha256": "ea051548251ee88f841ab52701544b5aa77f7bb09b01ce27278d18c1b03b8ff1",
+      "rule_check_passed": true,
+      "pre_qa_chars": 2150,
+      "exercise_count": 1,
+      "qa_count": 3,
+      "answer_lines": [
+        5,
+        5,
+        5
+      ],
+      "concept_count": 3,
+      "concept_sentence_counts": [
+        5,
+        5,
+        5
+      ],
+      "steps_present": true,
+      "advisories": [
+        "연도 일관성: '2026년' 기준 표기 없음",
+        "UI 경로 표기: '[메뉴] → [옵션]' 형식 경로 없음"
+      ],
+      "inline_execution": []
+    },
+    {
+      "id": "AI-D120-2",
+      "sha256": "6fd7f0cb10d1ddf801d2a9df64673d72b0d4cc6b7a38001fd392cfca7f63c6a5",
+      "rule_check_passed": true,
+      "pre_qa_chars": 2209,
+      "exercise_count": 1,
+      "qa_count": 3,
+      "answer_lines": [
+        5,
+        5,
+        5
+      ],
+      "concept_count": 3,
+      "concept_sentence_counts": [
+        5,
+        5,
+        5
+      ],
+      "steps_present": true,
+      "advisories": [
+        "연도 일관성: '2026년' 기준 표기 없음",
+        "UI 경로 표기: '[메뉴] → [옵션]' 형식 경로 없음"
+      ],
+      "inline_execution": []
+    },
+    {
+      "id": "AI-D121-1",
+      "sha256": "ef464b3f6c4180ac42216f0acb4143b1fd7cb00a8107e47f7dcc3b4f6192b455",
+      "rule_check_passed": true,
+      "pre_qa_chars": 3622,
+      "exercise_count": 1,
+      "qa_count": 3,
+      "answer_lines": [
+        5,
+        5,
+        5
+      ],
+      "concept_count": 3,
+      "concept_sentence_counts": [
+        5,
+        5,
+        5
+      ],
+      "steps_present": true,
+      "advisories": [
+        "연도 일관성: '2026년' 기준 표기 없음",
+        "UI 경로 표기: '[메뉴] → [옵션]' 형식 경로 없음"
+      ],
+      "inline_execution": [
+        {
+          "block": 1,
+          "status": "passed",
+          "stdout": "proposal checks passed",
+          "python": "3.12.10"
+        }
+      ]
+    },
+    {
+      "id": "AI-D121-2",
+      "sha256": "ca675405d877c29f20a39b79f88c9beed611793b9809e40c1d90f20910c50feb",
+      "rule_check_passed": true,
+      "pre_qa_chars": 2085,
+      "exercise_count": 1,
+      "qa_count": 3,
+      "answer_lines": [
+        5,
+        5,
+        5
+      ],
+      "concept_count": 3,
+      "concept_sentence_counts": [
+        5,
+        5,
+        5
+      ],
+      "steps_present": true,
+      "advisories": [
+        "연도 일관성: '2026년' 기준 표기 없음",
+        "UI 경로 표기: '[메뉴] → [옵션]' 형식 경로 없음"
+      ],
+      "inline_execution": []
+    },
+    {
+      "id": "AI-D122-1",
+      "sha256": "4cccc88b691c2c8577c41771b7483029570a4f962ff3d5c98f73966d0544397b",
+      "rule_check_passed": true,
+      "pre_qa_chars": 3238,
+      "exercise_count": 1,
+      "qa_count": 3,
+      "answer_lines": [
+        5,
+        5,
+        5
+      ],
+      "concept_count": 3,
+      "concept_sentence_counts": [
+        5,
+        5,
+        5
+      ],
+      "steps_present": true,
+      "advisories": [
+        "연도 일관성: '2026년' 기준 표기 없음",
+        "UI 경로 표기: '[메뉴] → [옵션]' 형식 경로 없음"
+      ],
+      "inline_execution": [
+        {
+          "block": 1,
+          "status": "passed",
+          "stdout": "approval window checks passed",
+          "python": "3.12.10"
+        }
+      ]
+    },
+    {
+      "id": "AI-D122-2",
+      "sha256": "201f63ba61c20f603f64cc341a22ec9f5c9193480595aa9b569d66170368a82f",
+      "rule_check_passed": true,
+      "pre_qa_chars": 2263,
+      "exercise_count": 1,
+      "qa_count": 3,
+      "answer_lines": [
+        5,
+        5,
+        5
+      ],
+      "concept_count": 3,
+      "concept_sentence_counts": [
+        5,
+        5,
+        5
+      ],
+      "steps_present": true,
+      "advisories": [
+        "연도 일관성: '2026년' 기준 표기 없음",
+        "UI 경로 표기: '[메뉴] → [옵션]' 형식 경로 없음"
+      ],
+      "inline_execution": []
+    },
+    {
+      "id": "AI-D123-1",
+      "sha256": "810074d1ea63b2c83450bbe450bdccbb481a6b88ede32043017a1afb5923bd84",
+      "rule_check_passed": true,
+      "pre_qa_chars": 3047,
+      "exercise_count": 1,
+      "qa_count": 3,
+      "answer_lines": [
+        5,
+        5,
+        5
+      ],
+      "concept_count": 3,
+      "concept_sentence_counts": [
+        5,
+        5,
+        5
+      ],
+      "steps_present": true,
+      "advisories": [
+        "연도 일관성: '2026년' 기준 표기 없음",
+        "UI 경로 표기: '[메뉴] → [옵션]' 형식 경로 없음"
+      ],
+      "inline_execution": [
+        {
+          "block": 1,
+          "status": "passed",
+          "stdout": "proposal digest checks passed",
+          "python": "3.12.10"
+        }
+      ]
+    },
+    {
+      "id": "AI-D123-2",
+      "sha256": "06950eb1f43419a7240c33d4aded38a196e5fb4029af4fba0a9208e98adbfa1f",
+      "rule_check_passed": true,
+      "pre_qa_chars": 2212,
+      "exercise_count": 1,
+      "qa_count": 3,
+      "answer_lines": [
+        5,
+        5,
+        5
+      ],
+      "concept_count": 3,
+      "concept_sentence_counts": [
+        5,
+        5,
+        5
+      ],
+      "steps_present": true,
+      "advisories": [
+        "연도 일관성: '2026년' 기준 표기 없음",
+        "UI 경로 표기: '[메뉴] → [옵션]' 형식 경로 없음"
+      ],
+      "inline_execution": []
+    },
+    {
+      "id": "AI-D124-1",
+      "sha256": "26035371cb33e288ebd75030d92268c45c9d46b39981c37f28c38d2222c35167",
+      "rule_check_passed": true,
+      "pre_qa_chars": 3458,
+      "exercise_count": 1,
+      "qa_count": 3,
+      "answer_lines": [
+        5,
+        5,
+        5
+      ],
+      "concept_count": 3,
+      "concept_sentence_counts": [
+        5,
+        5,
+        5
+      ],
+      "steps_present": true,
+      "advisories": [
+        "연도 일관성: '2026년' 기준 표기 없음",
+        "UI 경로 표기: '[메뉴] → [옵션]' 형식 경로 없음"
+      ],
+      "inline_execution": [
+        {
+          "block": 1,
+          "status": "passed",
+          "stdout": "approval state checks passed",
+          "python": "3.12.10"
+        }
+      ]
+    },
+    {
+      "id": "AI-D124-2",
+      "sha256": "0cfc26317d1f4d8cbc5e16384009d9a7280b1b22ddfee31da7d1c6230bf6861d",
+      "rule_check_passed": true,
+      "pre_qa_chars": 2238,
+      "exercise_count": 1,
+      "qa_count": 3,
+      "answer_lines": [
+        5,
+        5,
+        5
+      ],
+      "concept_count": 3,
+      "concept_sentence_counts": [
+        5,
+        5,
+        5
+      ],
+      "steps_present": true,
+      "advisories": [
+        "연도 일관성: '2026년' 기준 표기 없음",
+        "UI 경로 표기: '[메뉴] → [옵션]' 형식 경로 없음"
+      ],
+      "inline_execution": []
+    },
+    {
+      "id": "AI-D125-1",
+      "sha256": "0b524485ab5a1cfd75aa323245c685df3da05b4c7443f6da0b543350ec0a15c0",
+      "rule_check_passed": true,
+      "pre_qa_chars": 5090,
+      "exercise_count": 1,
+      "qa_count": 3,
+      "answer_lines": [
+        5,
+        5,
+        5
+      ],
+      "concept_count": 3,
+      "concept_sentence_counts": [
+        5,
+        5,
+        5
+      ],
+      "steps_present": true,
+      "advisories": [
+        "연도 일관성: '2026년' 기준 표기 없음",
+        "UI 경로 표기: '[메뉴] → [옵션]' 형식 경로 없음"
+      ],
+      "inline_execution": [
+        {
+          "block": 1,
+          "status": "passed",
+          "stdout": "approval gate checks passed",
+          "python": "3.12.10"
+        }
+      ]
+    },
+    {
+      "id": "AI-D125-2",
+      "sha256": "6ecd568428dcb77df35a529e7e12aca3989aaf878560df5b00bb955914d9e6d0",
+      "rule_check_passed": true,
+      "pre_qa_chars": 2074,
+      "exercise_count": 1,
+      "qa_count": 3,
+      "answer_lines": [
+        5,
+        5,
+        5
+      ],
+      "concept_count": 3,
+      "concept_sentence_counts": [
+        5,
+        5,
+        5
+      ],
+      "steps_present": true,
+      "advisories": [
+        "연도 일관성: '2026년' 기준 표기 없음",
+        "UI 경로 표기: '[메뉴] → [옵션]' 형식 경로 없음"
+      ],
+      "inline_execution": []
+    },
+    {
+      "id": "AI-D126-1",
+      "sha256": "fb9e27e9a2a627022fa965476580f9be86b06f6370401430c6ba66877d30a63c",
+      "rule_check_passed": true,
+      "pre_qa_chars": 2246,
+      "exercise_count": 1,
+      "qa_count": 3,
+      "answer_lines": [
+        5,
+        5,
+        5
+      ],
+      "concept_count": 3,
+      "concept_sentence_counts": [
+        5,
+        5,
+        5
+      ],
+      "steps_present": true,
+      "advisories": [
+        "연도 일관성: '2026년' 기준 표기 없음",
+        "UI 경로 표기: '[메뉴] → [옵션]' 형식 경로 없음"
+      ],
+      "inline_execution": []
+    },
+    {
+      "id": "AI-D126-2",
+      "sha256": "a47c8a49b35fc50ce73890edf16bd5a57a51d26c895adb3c86bf167122cc1fe8",
+      "rule_check_passed": true,
+      "pre_qa_chars": 2333,
+      "exercise_count": 1,
+      "qa_count": 3,
+      "answer_lines": [
+        5,
+        5,
+        5
+      ],
+      "concept_count": 3,
+      "concept_sentence_counts": [
+        5,
+        5,
+        5
+      ],
+      "steps_present": true,
+      "advisories": [
+        "연도 일관성: '2026년' 기준 표기 없음",
+        "UI 경로 표기: '[메뉴] → [옵션]' 형식 경로 없음"
+      ],
+      "inline_execution": []
+    }
+  ],
+  "limitations": [
+    "UI/year advisories excluded for version-independent non-UI examples; synthetic year 2000 is a deterministic clock fixture.",
+    "Approval records are trusted synthetic fixtures, not actual human approvals.",
+    "All writes occur in local Python dictionaries; no external service or publication was used.",
+    "Identity authorization, durable storage, concurrent execution, external cancellation and atomic effects remain outside these examples."
+  ]
+}

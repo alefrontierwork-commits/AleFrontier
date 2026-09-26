@@ -1,0 +1,10 @@
+{
+  "execution_key": "DEQA-2026-09-16",
+  "day": 9,
+  "started_at": "2026-09-16T09:39:09+09:00",
+  "phase": "blocked_report_preparation",
+  "automation_state": "PAUSED",
+  "development_executed": false,
+  "mail_state": "pending",
+  "head": "c8feb3ba158e676eefe8850ffa079b1023e8085b"
+}

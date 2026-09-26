@@ -1,0 +1,117 @@
+﻿<p>재현율이 올랐다는 표만 남기면 어떤 자료와 설정에서 나온 결과인지 나중에 알기 어려워요. 청크 크기뿐 아니라 문서 버전과 질문 목록과 필터가 바뀌었을 수 있어요. 실험 조건을 한 묶음으로 기록하고 같은 조건인지 비교할 식별값을 만들어봐요.</p>
+
+<blockquote>
+  <p>이 글에서 배울 내용: 실험 명세, 데이터 식별, 설정 비교, 해시의 보장 범위.</p>
+</blockquote>
+
+<h2>실험 기록의 세 가지 구성</h2>
+
+<h3>자료와 라벨을 함께 고정해요</h3>
+
+<p>원문만 같아도 질문이나 관련 문서 라벨이 바뀌면 점수가 달라질 수 있어요. 문서 버전과 질문 집합과 근거 라벨을 같은 실험 명세에 연결해요. 개발용과 확인용 분할도 기록해야 해요. 민감한 원문을 무조건 로그에 복사하기보다 관리되는 자료 식별과 접근 경로를 사용할 수 있어요. 해시가 있어도 실제 자료를 다시 구할 수 없으면 재현이 어려워요.</p>
+
+<h3>바꾼 설정과 고정한 설정을 모두 적어요</h3>
+
+<p>청크 크기만 적고 중첩과 반환 개수와 전처리를 빼면 같은 실험을 다시 만들기 어려워요. 키워드와 벡터 방식을 비교한다면 각 방식과 모델 버전도 필요해요. 점수 단위와 중복 제거 규칙과 답 없음 처리도 결과에 영향을 줘요. 기본값에 의존했다면 실제 사용한 값을 기록해요. 설정 파일이 바뀌어도 과거 실험의 명세는 보존해요.</p>
+
+<h3>해시는 동일성 확인을 돕지만 성능을 증명하지 않아요</h3>
+
+<p>같은 정규화 JSON에서 같은 해시가 나오면 기록 내용의 비교에 도움이 돼요. 그러나 코드가 실제로 그 설정으로 실행됐는지는 실행 기록이 더 필요해요. 해시는 결과의 진실성과 사용자 승인도 보장하지 않아요. 명세와 코드 버전과 실제 출력물을 연결해야 해요. 이번 예제는 명세 식별값 계산과 변경 감지만 검사해요.</p>
+
+<h2>실습: 합성 검색 실험 명세의 변경 감지하기</h2>
+
+<p>입력은 작은 문서·질문 묶음과 청킹 설정이에요. 실제 검색이나 모델 호출은 하지 않아요. experiment_manifest.py로 저장해 키 순서와 설정·자료 변경이 해시에 미치는 영향을 확인해요.</p>
+
+<p>① 자료에는 문서 ID와 본문, 질문 ID와 정답 문서를 넣어요. 설정에는 단위와 크기와 중첩과 top_k와 검색 방식을 명시해요. 이 예제의 단위는 공백 단어예요.</p>
+
+<div class="codehilite">
+<pre><span></span><code><span class="kn">import</span><span class="w"> </span><span class="nn">hashlib</span>
+<span class="kn">import</span><span class="w"> </span><span class="nn">json</span>
+<span class="kn">from</span><span class="w"> </span><span class="nn">copy</span><span class="w"> </span><span class="kn">import</span> <span class="n">deepcopy</span>
+
+<span class="k">def</span><span class="w"> </span><span class="nf">fingerprint</span><span class="p">(</span><span class="n">value</span><span class="p">):</span>
+    <span class="n">payload</span> <span class="o">=</span> <span class="n">json</span><span class="o">.</span><span class="n">dumps</span><span class="p">(</span><span class="n">value</span><span class="p">,</span> <span class="n">ensure_ascii</span><span class="o">=</span><span class="kc">False</span><span class="p">,</span> <span class="n">sort_keys</span><span class="o">=</span><span class="kc">True</span><span class="p">,</span>
+                         <span class="n">separators</span><span class="o">=</span><span class="p">(</span><span class="s2">&quot;,&quot;</span><span class="p">,</span> <span class="s2">&quot;:&quot;</span><span class="p">),</span> <span class="n">allow_nan</span><span class="o">=</span><span class="kc">False</span><span class="p">)</span><span class="o">.</span><span class="n">encode</span><span class="p">(</span><span class="s2">&quot;utf-8&quot;</span><span class="p">)</span>
+    <span class="k">return</span> <span class="n">hashlib</span><span class="o">.</span><span class="n">sha256</span><span class="p">(</span><span class="n">payload</span><span class="p">)</span><span class="o">.</span><span class="n">hexdigest</span><span class="p">()</span>
+
+<span class="n">dataset</span> <span class="o">=</span> <span class="p">{</span><span class="s2">&quot;documents&quot;</span><span class="p">:</span> <span class="p">[{</span><span class="s2">&quot;id&quot;</span><span class="p">:</span> <span class="s2">&quot;d1&quot;</span><span class="p">,</span> <span class="s2">&quot;version&quot;</span><span class="p">:</span> <span class="mi">1</span><span class="p">,</span> <span class="s2">&quot;text&quot;</span><span class="p">:</span> <span class="s2">&quot;check damage before return&quot;</span><span class="p">}],</span>
+           <span class="s2">&quot;queries&quot;</span><span class="p">:</span> <span class="p">[{</span><span class="s2">&quot;id&quot;</span><span class="p">:</span> <span class="s2">&quot;q1&quot;</span><span class="p">,</span> <span class="s2">&quot;text&quot;</span><span class="p">:</span> <span class="s2">&quot;return check&quot;</span><span class="p">,</span> <span class="s2">&quot;gold_docs&quot;</span><span class="p">:</span> <span class="p">[</span><span class="s2">&quot;d1&quot;</span><span class="p">]}],</span>
+           <span class="s2">&quot;split&quot;</span><span class="p">:</span> <span class="p">{</span><span class="s2">&quot;development&quot;</span><span class="p">:</span> <span class="p">[</span><span class="s2">&quot;d1&quot;</span><span class="p">],</span> <span class="s2">&quot;held_out&quot;</span><span class="p">:</span> <span class="p">[]}}</span>
+<span class="n">settings</span> <span class="o">=</span> <span class="p">{</span><span class="s2">&quot;chunk_unit&quot;</span><span class="p">:</span> <span class="s2">&quot;whitespace_word&quot;</span><span class="p">,</span> <span class="s2">&quot;chunk_size&quot;</span><span class="p">:</span> <span class="mi">4</span><span class="p">,</span> <span class="s2">&quot;overlap&quot;</span><span class="p">:</span> <span class="mi">1</span><span class="p">,</span>
+            <span class="s2">&quot;top_k&quot;</span><span class="p">:</span> <span class="mi">3</span><span class="p">,</span> <span class="s2">&quot;retriever&quot;</span><span class="p">:</span> <span class="s2">&quot;word_overlap&quot;</span><span class="p">,</span> <span class="s2">&quot;metric_unit&quot;</span><span class="p">:</span> <span class="s2">&quot;document&quot;</span><span class="p">}</span>
+<span class="n">manifest</span> <span class="o">=</span> <span class="p">{</span><span class="s2">&quot;dataset_hash&quot;</span><span class="p">:</span> <span class="n">fingerprint</span><span class="p">(</span><span class="n">dataset</span><span class="p">),</span> <span class="s2">&quot;settings&quot;</span><span class="p">:</span> <span class="n">settings</span><span class="p">,</span>
+            <span class="s2">&quot;evaluation_version&quot;</span><span class="p">:</span> <span class="mi">1</span><span class="p">,</span> <span class="s2">&quot;execution_status&quot;</span><span class="p">:</span> <span class="s2">&quot;planned&quot;</span><span class="p">}</span>
+<span class="n">identity</span> <span class="o">=</span> <span class="n">fingerprint</span><span class="p">(</span><span class="n">manifest</span><span class="p">)</span>
+<span class="n">reordered</span> <span class="o">=</span> <span class="p">{</span><span class="n">key</span><span class="p">:</span> <span class="n">manifest</span><span class="p">[</span><span class="n">key</span><span class="p">]</span> <span class="k">for</span> <span class="n">key</span> <span class="ow">in</span> <span class="nb">reversed</span><span class="p">(</span><span class="nb">list</span><span class="p">(</span><span class="n">manifest</span><span class="p">))}</span>
+<span class="k">assert</span> <span class="n">fingerprint</span><span class="p">(</span><span class="n">reordered</span><span class="p">)</span> <span class="o">==</span> <span class="n">identity</span>
+<span class="n">changed_setting</span> <span class="o">=</span> <span class="n">deepcopy</span><span class="p">(</span><span class="n">manifest</span><span class="p">)</span>
+<span class="n">changed_setting</span><span class="p">[</span><span class="s2">&quot;settings&quot;</span><span class="p">][</span><span class="s2">&quot;top_k&quot;</span><span class="p">]</span> <span class="o">=</span> <span class="mi">5</span>
+<span class="k">assert</span> <span class="n">fingerprint</span><span class="p">(</span><span class="n">changed_setting</span><span class="p">)</span> <span class="o">!=</span> <span class="n">identity</span>
+<span class="n">changed_data</span> <span class="o">=</span> <span class="n">deepcopy</span><span class="p">(</span><span class="n">dataset</span><span class="p">)</span>
+<span class="n">changed_data</span><span class="p">[</span><span class="s2">&quot;queries&quot;</span><span class="p">][</span><span class="mi">0</span><span class="p">][</span><span class="s2">&quot;gold_docs&quot;</span><span class="p">]</span> <span class="o">=</span> <span class="p">[]</span>
+<span class="k">assert</span> <span class="n">fingerprint</span><span class="p">(</span><span class="n">changed_data</span><span class="p">)</span> <span class="o">!=</span> <span class="n">fingerprint</span><span class="p">(</span><span class="n">dataset</span><span class="p">)</span>
+<span class="k">assert</span> <span class="n">manifest</span><span class="p">[</span><span class="s2">&quot;execution_status&quot;</span><span class="p">]</span> <span class="o">==</span> <span class="s2">&quot;planned&quot;</span>
+<span class="k">assert</span> <span class="nb">len</span><span class="p">(</span><span class="n">identity</span><span class="p">)</span> <span class="o">==</span> <span class="mi">64</span>
+<span class="nb">print</span><span class="p">(</span><span class="s2">&quot;experiment identity checks passed; search execution remains planned&quot;</span><span class="p">)</span>
+</code></pre>
+</div>
+
+<p>② 키 순서를 바꾼 명세는 같은 해시인지 확인해요. sort_keys로 객체 키 순서를 정규화했기 때문이에요. 목록 순서는 그대로 의미가 있으므로 임의로 정렬하지 않아요.</p>
+
+<p>③ top_k를 3에서 5로 바꿔요. 명세 해시가 달라져야 해요. 같은 실험 이름을 쓰더라도 설정이 다르다는 사실을 식별할 수 있어요.</p>
+
+<p>④ 정답 문서 라벨을 비워 자료 해시 변화를 확인해요. 원문이 같아도 평가 기준이 바뀌면 다른 데이터 조건이에요. 질문과 라벨을 자료 식별에서 빠뜨리지 않아요.</p>
+
+<p>⑤ execution_status가 planned로 남는지 확인해요. 해시를 계산했다는 이유로 검색을 실행했다고 바꾸지 않아요. 실제 실행 후에는 관찰 출력과 실행 환경을 별도 기록으로 연결해요.</p>
+
+<p>⑥ 명세의 한계를 적어요. 확인용 문서가 빈 합성 예제이므로 최종 성능 평가에 적합하지 않아요. 실제 실험에서는 문서 단위 분할과 코드 버전과 실행 시각과 결과 파일 참조를 추가해야 해요.</p>
+
+<p>이 명세는 복잡한 실험 관리 도구를 대신하는 최소 기록이에요. 파일 이름만 보고 설정을 추측하지 않게 만드는 것이 목적이에요. 결과표를 공유할 때는 점수 옆에 명세 식별과 평가 단위를 붙여 어떤 조건의 비교인지 확인할 수 있게 해보세요.</p>
+
+<h2>Q&amp;A</h2>
+
+<h3>Q1. 해시만 저장하면 자료를 복원할 수 있나요?</h3>
+
+<p>해시는 원문을 복원하는 기능이 아니에요.<br />
+자료를 찾을 수 있는 경로나 버전이 필요해요.<br />
+접근 권한과 보관 기간도 관리해야 해요.<br />
+해시는 같은 내용인지 비교하는 보조값이에요.<br />
+재현 가능한 자료 참조와 함께 사용하세요.</p>
+
+<h3>Q2. 모든 실행마다 해시가 달라져야 하나요?</h3>
+
+<p>조건 명세가 같으면 같을 수 있어요.<br />
+실제 실행 식별자는 별도로 둘 수 있어요.<br />
+같은 조건을 여러 번 실행한 결과를 구분하세요.<br />
+실행 시각과 환경과 출력 참조를 연결해요.<br />
+조건 동일성과 실행 동일성을 혼동하지 않아요.</p>
+
+<h3>Q3. planned 상태를 검증한 의미는 무엇인가요?</h3>
+
+<p>명세 작성과 실제 검색 실행을 구분해요.<br />
+준비 작업을 성과로 오해하지 않게 해요.<br />
+실제 실행 근거가 있을 때 상태를 갱신하세요.<br />
+관찰 결과 없이 completed로 바꾸지 않아요.<br />
+작은 상태 구분이 재현 기록의 신뢰를 높여요.</p>
+
+<h2>정리: 점수에 앞서 어떤 실험인지 식별하게 해요</h2>
+
+<ul>
+<li>문서·질문·라벨·분할을 함께 기록해요.</li>
+<li>실제 사용한 설정과 평가 단위를 명시해요.</li>
+<li>명세 해시 계산과 검색 실행을 구분해요.</li>
+</ul>
+
+<p>다음 글에서는 같은 질문으로 설정을 계속 고를 때 생기는 과적합을 다뤄요. 명세 예제를 저장해두고 실험 조건이 바뀔 때 비교해보세요.</p>
+
+<p>참고 자료: <a href="https://docs.python.org/3/library/hashlib.html">Python hashlib</a>, <a href="https://docs.python.org/3/library/json.html">Python JSON</a>, <a href="https://nlp.stanford.edu/IR-book/html/htmledition/information-retrieval-system-evaluation-1.html">Stanford 정보 검색 평가</a>.</p>
+
+<h2>참고 자료</h2>
+
+<ul>
+<li><a href="https://docs.python.org/3/library/hashlib.html">Python hashlib</a></li>
+<li><a href="https://docs.python.org/3/library/json.html">Python JSON</a></li>
+<li><a href="https://nlp.stanford.edu/IR-book/html/htmledition/information-retrieval-system-evaluation-1.html">Stanford 정보 검색 평가</a></li>
+</ul>
+
+<p>원고 작성 기준일: 2026-09-20. 미래 게시 시 변경 가능한 제품 정보는 다시 확인하세요.</p>

@@ -1,0 +1,300 @@
+[
+  {
+    "id": "AI-D113-1",
+    "title": "에이전트 재시도 정책: 실패 유형에 따라 다시 실행할지 정하는 방법",
+    "tags": [
+      "AI에이전트",
+      "LLM",
+      "재시도정책",
+      "오류분류",
+      "결과확인"
+    ],
+    "description": "오류 유형과 재실행 안전성, 남은 시도 수를 함께 검사하는 에이전트 재시도 정책을 Python 예제로 확인해요.",
+    "sources": [
+      {
+        "title": "RFC 9110의 멱등 메서드",
+        "url": "https://www.rfc-editor.org/rfc/rfc9110.html#name-idempotent-methods"
+      },
+      {
+        "title": "RFC 6585의 요청 제한 응답",
+        "url": "https://www.rfc-editor.org/rfc/rfc6585.html#section-4"
+      }
+    ],
+    "execution_status": "inline_python_executed_passed; Python 3.12; see verification_w17.json"
+  },
+  {
+    "id": "AI-D113-2",
+    "title": "무조건 재시도하면 안 되는 이유: 중복 실행과 오류 은폐를 막는 방법",
+    "tags": [
+      "AI에이전트",
+      "LLM",
+      "중복실행",
+      "응답유실",
+      "복구순서"
+    ],
+    "description": "타임아웃 뒤의 중복 실행과 잘못된 입력 반복을 구분하고, 결과 확인을 우선하는 복구 순서표를 만들어요.",
+    "sources": [
+      {
+        "title": "RFC 9110의 재시도와 멱등 메서드 설명",
+        "url": "https://www.rfc-editor.org/rfc/rfc9110.html#name-idempotent-methods"
+      }
+    ],
+    "execution_status": "document_exercise; production_workflow_not_executed; structure_checks_passed"
+  },
+  {
+    "id": "AI-D114-1",
+    "title": "에이전트 재시도 대기 구현: 지수 백오프와 최대 시도 횟수 설정",
+    "tags": [
+      "AI에이전트",
+      "LLM",
+      "지수백오프",
+      "지터",
+      "시도상한"
+    ],
+    "description": "지수 백오프와 지터의 대기 상한을 구현하고 총 시도 횟수와 대기 목록 길이를 테스트해요.",
+    "sources": [
+      {
+        "title": "AWS의 지수 백오프와 지터 설명",
+        "url": "https://aws.amazon.com/blogs/architecture/exponential-backoff-and-jitter/"
+      },
+      {
+        "title": "Python random",
+        "url": "https://docs.python.org/3/library/random.html"
+      },
+      {
+        "title": "RFC 9110 Retry-After",
+        "url": "https://www.rfc-editor.org/rfc/rfc9110.html#name-retry-after"
+      }
+    ],
+    "execution_status": "inline_python_executed_passed; Python 3.12; see verification_w17.json"
+  },
+  {
+    "id": "AI-D114-2",
+    "title": "에이전트 타임아웃 설계: 응답 지연과 실행 실패를 구분하는 방법",
+    "tags": [
+      "AI에이전트",
+      "LLM",
+      "타임아웃",
+      "시간예산",
+      "응답지연"
+    ],
+    "description": "호출 타임아웃과 전체 작업 마감을 구분하고, 재시도 대기와 늦은 응답을 시간 예산표로 정리해요.",
+    "sources": [
+      {
+        "title": "Python concurrent.futures의 타임아웃과 취소 의미",
+        "url": "https://docs.python.org/3/library/concurrent.futures.html"
+      },
+      {
+        "title": "RFC 9110의 멱등성과 재시도",
+        "url": "https://www.rfc-editor.org/rfc/rfc9110.html#name-idempotent-methods"
+      }
+    ],
+    "execution_status": "document_exercise; production_workflow_not_executed; structure_checks_passed"
+  },
+  {
+    "id": "AI-D115-1",
+    "title": "에이전트 중복 실행 방지: 작업 키와 결과 기록을 연결하는 방법",
+    "tags": [
+      "AI에이전트",
+      "LLM",
+      "중복방지키",
+      "멱등성",
+      "결과기록"
+    ],
+    "description": "같은 작업 키와 입력의 결과를 재사용하고, 입력 충돌과 결과 불명 상태를 거절하는 메모리 모형을 만들어요.",
+    "sources": [
+      {
+        "title": "RFC 9110의 멱등성",
+        "url": "https://www.rfc-editor.org/rfc/rfc9110.html#name-idempotent-methods"
+      },
+      {
+        "title": "Python 사전",
+        "url": "https://docs.python.org/3/library/stdtypes.html"
+      }
+    ],
+    "execution_status": "inline_python_executed_passed; Python 3.12; see verification_w17.json"
+  },
+  {
+    "id": "AI-D115-2",
+    "title": "중복 방지 키 설계: 시각과 시도 번호를 넣으면 안 되는 이유",
+    "tags": [
+      "AI에이전트",
+      "LLM",
+      "작업키설계",
+      "시도식별자",
+      "요청정체성"
+    ],
+    "description": "중복 방지 키에서 현재 시각과 시도 번호를 분리하고, 같은 작업의 범위와 내용 해시의 한계를 확인해요.",
+    "sources": [
+      {
+        "title": "RFC 9110의 멱등성 의미",
+        "url": "https://www.rfc-editor.org/rfc/rfc9110.html#name-idempotent-methods"
+      }
+    ],
+    "execution_status": "document_exercise; production_workflow_not_executed; structure_checks_passed"
+  },
+  {
+    "id": "AI-D116-1",
+    "title": "에이전트 복구 테스트: 실패를 주입해 재시도 경로 확인하기",
+    "tags": [
+      "AI에이전트",
+      "LLM",
+      "실패주입",
+      "복구테스트",
+      "호출횟수"
+    ],
+    "description": "합성 오류를 순서대로 주입해 성공, 영구 실패, 시도 상한과 마지막 시도 성공 경로를 검사해요.",
+    "sources": [
+      {
+        "title": "Python unittest의 검사 개념",
+        "url": "https://docs.python.org/3/library/unittest.html"
+      }
+    ],
+    "execution_status": "inline_python_executed_passed; Python 3.12; see verification_w17.json"
+  },
+  {
+    "id": "AI-D116-2",
+    "title": "에이전트 장애 알림 설계: 재시도 메시지가 너무 많을 때의 해결 방법",
+    "tags": [
+      "AI에이전트",
+      "LLM",
+      "장애알림",
+      "알림중복",
+      "운영기록"
+    ],
+    "description": "재시도 기록과 사람 알림을 나누고, 동일 장애를 묶어 필요한 행동을 전달하는 메시지를 설계해요.",
+    "sources": [
+      {
+        "title": "Google SRE의 모니터링과 알림 원칙",
+        "url": "https://sre.google/sre-book/monitoring-distributed-systems/"
+      }
+    ],
+    "execution_status": "document_exercise; production_workflow_not_executed; structure_checks_passed"
+  },
+  {
+    "id": "AI-D117-1",
+    "title": "에이전트 수동 재개 절차: 최종 실패 뒤 무엇을 확인해야 할까",
+    "tags": [
+      "AI에이전트",
+      "LLM",
+      "수동재개",
+      "실패대응",
+      "상태확인"
+    ],
+    "description": "최종 실패 후 확인할 상태와 보존 결과, 외부 효과, 재개 조건을 한 장의 운영 문서로 정리해요.",
+    "sources": [
+      {
+        "title": "RFC 9110의 멱등성과 재시도 의미",
+        "url": "https://www.rfc-editor.org/rfc/rfc9110.html#name-idempotent-methods"
+      }
+    ],
+    "execution_status": "document_exercise; production_workflow_not_executed; structure_checks_passed"
+  },
+  {
+    "id": "AI-D117-2",
+    "title": "에이전트 자동 복구 중단 기준: 사람이 개입해야 하는 시점 정하기",
+    "tags": [
+      "AI에이전트",
+      "LLM",
+      "사람개입",
+      "복구중단",
+      "인계문서"
+    ],
+    "description": "자동 반복으로 해결할 수 없는 오류와 결과 불명 상태를 구분하고 사람이 판단할 인계 정보를 작성해요.",
+    "sources": [
+      {
+        "title": "Google SRE의 사람이 개입할 알림에 관한 설명",
+        "url": "https://sre.google/sre-book/monitoring-distributed-systems/"
+      }
+    ],
+    "execution_status": "document_exercise; production_workflow_not_executed; structure_checks_passed"
+  },
+  {
+    "id": "AI-D118-1",
+    "title": "에이전트 복구 흐름 연결: 역할 파이프라인에 재시도와 알림 넣기",
+    "tags": [
+      "AI에이전트",
+      "LLM",
+      "복구흐름",
+      "역할파이프라인",
+      "실패알림"
+    ],
+    "description": "역할별 복구 책임과 중간 결과 보존, 필수 실패 판정, 최종 알림 입력을 하나의 흐름으로 연결해요.",
+    "sources": [
+      {
+        "title": "RFC 9110의 재시도와 멱등성",
+        "url": "https://www.rfc-editor.org/rfc/rfc9110.html#name-idempotent-methods"
+      },
+      {
+        "title": "Google SRE의 모니터링 원칙",
+        "url": "https://sre.google/sre-book/monitoring-distributed-systems/"
+      }
+    ],
+    "execution_status": "document_exercise; production_workflow_not_executed; structure_checks_passed"
+  },
+  {
+    "id": "AI-D118-2",
+    "title": "에이전트 복구 성공률 계산: 최초 성공률과 최종 성공률을 나누는 방법",
+    "tags": [
+      "AI에이전트",
+      "LLM",
+      "복구성공률",
+      "최초성공률",
+      "지표분모"
+    ],
+    "description": "합성 요청 20건으로 최초 성공률, 복구 성공률, 최종 성공률과 추가 호출 수의 차이를 계산해요.",
+    "sources": [
+      {
+        "title": "Python 내장 sum 함수",
+        "url": "https://docs.python.org/3/library/functions.html#sum"
+      },
+      {
+        "title": "Google SRE의 오류와 지연 관찰",
+        "url": "https://sre.google/sre-book/monitoring-distributed-systems/"
+      }
+    ],
+    "execution_status": "inline_python_executed_passed; Python 3.12; see verification_w17.json"
+  },
+  {
+    "id": "AI-D119-1",
+    "title": "재시도·복구 프로젝트 정리: 실행 증거와 남은 위험을 기록하는 방법",
+    "tags": [
+      "AI에이전트",
+      "LLM",
+      "프로젝트정리",
+      "복구검증",
+      "실행증거"
+    ],
+    "description": "재시도 정책부터 작업 키와 실패 주입까지 실행 범위를 기록하고 실제 연결에서 남은 검증을 확인해요.",
+    "sources": [
+      {
+        "title": "Python 테스트의 실행과 단언",
+        "url": "https://docs.python.org/3/library/unittest.html"
+      },
+      {
+        "title": "RFC 9110의 멱등성과 재시도",
+        "url": "https://www.rfc-editor.org/rfc/rfc9110.html#name-idempotent-methods"
+      }
+    ],
+    "execution_status": "document_exercise; production_workflow_not_executed; structure_checks_passed"
+  },
+  {
+    "id": "AI-D119-2",
+    "title": "에이전트 재시도 퀴즈: 결과 불명·대기 상한·복구율 판단하기",
+    "tags": [
+      "AI에이전트",
+      "LLM",
+      "재시도퀴즈",
+      "결과불명",
+      "복구판단"
+    ],
+    "description": "결과 불명, 시도와 대기 횟수, 복구율 분모를 세 상황과 반례로 점검해요.",
+    "sources": [
+      {
+        "title": "RFC 9110의 멱등 메서드와 재시도",
+        "url": "https://www.rfc-editor.org/rfc/rfc9110.html#name-idempotent-methods"
+      }
+    ],
+    "execution_status": "document_exercise; production_workflow_not_executed; structure_checks_passed"
+  }
+]

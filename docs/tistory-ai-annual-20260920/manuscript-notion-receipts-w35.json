@@ -1,0 +1,223 @@
+{
+  "hub": {
+    "id": "3e1ae940-8624-8124-905e-cf424b88a82f",
+    "url": "https://app.notion.com/p/3e1ae94086248124905ecf424b88a82f?pvs=204",
+    "properties": {
+      "title": "W35 본문 원고 · Day239~245 · 티스토리 14편"
+    }
+  },
+  "pages": [
+    {
+      "id": "3e1ae940-8624-8106-b35d-db55e098b68d",
+      "url": "https://app.notion.com/p/3e1ae94086248106b35ddb55e098b68d?pvs=204",
+      "properties": {
+        "title": "AI-D239-1 | 에이전트 실행기를 API 경계로 감싸기: 요청 계약과 실행 로직 분리하기"
+      }
+    },
+    {
+      "id": "3e1ae940-8624-811d-86ac-ff66eb7bb680",
+      "url": "https://app.notion.com/p/3e1ae9408624811d86acff66eb7bb680?pvs=204",
+      "properties": {
+        "title": "AI-D239-2 | 대화 UI와 서버 API의 책임: 화면 검증과 실행 권한을 나누는 설계"
+      }
+    },
+    {
+      "id": "3e1ae940-8624-817b-9236-ccbd23a6b61f",
+      "url": "https://app.notion.com/p/3e1ae9408624817b9236ccbd23a6b61f?pvs=204",
+      "properties": {
+        "title": "AI-D240-1 | API 요청 크기와 JSON 형식 제한: 바이트 검사와 업무 입력 검증 나누기"
+      }
+    },
+    {
+      "id": "3e1ae940-8624-81f6-ae14-fa053b16829c",
+      "url": "https://app.notion.com/p/3e1ae940862481f6ae14fa053b16829c?pvs=204",
+      "properties": {
+        "title": "AI-D240-2 | 파일 업로드 API를 열기 전 정할 조건: 형식·크기·보관·처리 범위"
+      }
+    },
+    {
+      "id": "3e1ae940-8624-814c-b617-e0410e556ff0",
+      "url": "https://app.notion.com/p/3e1ae9408624814cb617e0410e556ff0?pvs=204",
+      "properties": {
+        "title": "AI-D241-1 | 장기 실행 작업의 상태 조회 만들기: 작업 ID와 소유자를 함께 확인하기"
+      }
+    },
+    {
+      "id": "3e1ae940-8624-81df-8c86-ee60f3387dd4",
+      "url": "https://app.notion.com/p/3e1ae940862481df8c86ee60f3387dd4?pvs=204",
+      "properties": {
+        "title": "AI-D241-2 | 긴 HTTP 요청과 작업 상태 조회 비교: 연결 수명과 작업 수명 나누기"
+      }
+    },
+    {
+      "id": "3e1ae940-8624-810c-b8ba-f7d8e40f4ab4",
+      "url": "https://app.notion.com/p/3e1ae9408624810cb8baf7d8e40f4ab4?pvs=204",
+      "properties": {
+        "title": "AI-D242-1 | 동시 사용자와 취소 요청 테스트: 한 작업의 취소가 다른 작업에 번지지 않게 하기"
+      }
+    },
+    {
+      "id": "3e1ae940-8624-8170-9be6-c89a052d3ec1",
+      "url": "https://app.notion.com/p/3e1ae940862481709be6c89a052d3ec1?pvs=204",
+      "properties": {
+        "title": "AI-D242-2 | 사용자 상태가 섞이는 API 오류: 전역 변수와 잘못된 조회 범위 점검하기"
+      }
+    },
+    {
+      "id": "3e1ae940-8624-81ee-a345-d9cadef3f234",
+      "url": "https://app.notion.com/p/3e1ae940862481eea345d9cadef3f234?pvs=204",
+      "properties": {
+        "title": "AI-D243-1 | API 계약과 오류 응답 문서화: 클라이언트가 판단할 수 있는 약속 만들기"
+      }
+    },
+    {
+      "id": "3e1ae940-8624-8172-b351-dbd2109f0251",
+      "url": "https://app.notion.com/p/3e1ae94086248172b351dbd2109f0251?pvs=204",
+      "properties": {
+        "title": "AI-D243-2 | 내부 오류를 API 응답에 그대로 넣지 않기: 진단 정보와 사용자 안내 분리하기"
+      }
+    },
+    {
+      "id": "3e1ae940-8624-813d-8871-d9326cb779e4",
+      "url": "https://app.notion.com/p/3e1ae9408624813d8871d9326cb779e4?pvs=204",
+      "properties": {
+        "title": "AI-D244-1 | 로컬 WSGI API 데모 만들기: JSON 요청과 클라이언트 응답을 함께 검사하기"
+      }
+    },
+    {
+      "id": "3e1ae940-8624-81ac-af2a-fcde8dc8fa9f",
+      "url": "https://app.notion.com/p/3e1ae940862481acaf2afcde8dc8fa9f?pvs=204",
+      "properties": {
+        "title": "AI-D244-2 | 로컬 API 성공과 운영 배포 준비의 차이: 남은 경계를 검증 작업으로 바꾸기"
+      }
+    },
+    {
+      "id": "3e1ae940-8624-81a1-9ad3-d8a6ce1bcfe6",
+      "url": "https://app.notion.com/p/3e1ae940862481a19ad3d8a6ce1bcfe6?pvs=204",
+      "properties": {
+        "title": "AI-D245-1 | W35 API 서빙 프로젝트 정리: 입력·상태·취소·오류 계약과 로컬 검증"
+      }
+    },
+    {
+      "id": "3e1ae940-8624-8181-b32d-eceff3faffa7",
+      "url": "https://app.notion.com/p/3e1ae94086248181b32deceff3faffa7?pvs=204",
+      "properties": {
+        "title": "AI-D245-2 | W35 API 서빙 퀴즈: 입력·소유자·취소·응답 계약 판단 점검"
+      }
+    }
+  ],
+  "readback": [
+    {
+      "id": "3e1ae940-8624-8106-b35d-db55e098b68d",
+      "qa": 3,
+      "exercise": true,
+      "settings": true,
+      "conclusion": true,
+      "truncated": false
+    },
+    {
+      "id": "3e1ae940-8624-811d-86ac-ff66eb7bb680",
+      "qa": 3,
+      "exercise": true,
+      "settings": true,
+      "conclusion": true,
+      "truncated": false
+    },
+    {
+      "id": "3e1ae940-8624-817b-9236-ccbd23a6b61f",
+      "qa": 3,
+      "exercise": true,
+      "settings": true,
+      "conclusion": true,
+      "truncated": false
+    },
+    {
+      "id": "3e1ae940-8624-81f6-ae14-fa053b16829c",
+      "qa": 3,
+      "exercise": true,
+      "settings": true,
+      "conclusion": true,
+      "truncated": false
+    },
+    {
+      "id": "3e1ae940-8624-814c-b617-e0410e556ff0",
+      "qa": 3,
+      "exercise": true,
+      "settings": true,
+      "conclusion": true,
+      "truncated": false
+    },
+    {
+      "id": "3e1ae940-8624-81df-8c86-ee60f3387dd4",
+      "qa": 3,
+      "exercise": true,
+      "settings": true,
+      "conclusion": true,
+      "truncated": false
+    },
+    {
+      "id": "3e1ae940-8624-810c-b8ba-f7d8e40f4ab4",
+      "qa": 3,
+      "exercise": true,
+      "settings": true,
+      "conclusion": true,
+      "truncated": false
+    },
+    {
+      "id": "3e1ae940-8624-8170-9be6-c89a052d3ec1",
+      "qa": 3,
+      "exercise": true,
+      "settings": true,
+      "conclusion": true,
+      "truncated": false
+    },
+    {
+      "id": "3e1ae940-8624-81ee-a345-d9cadef3f234",
+      "qa": 3,
+      "exercise": true,
+      "settings": true,
+      "conclusion": true,
+      "truncated": false
+    },
+    {
+      "id": "3e1ae940-8624-8172-b351-dbd2109f0251",
+      "qa": 3,
+      "exercise": true,
+      "settings": true,
+      "conclusion": true,
+      "truncated": false
+    },
+    {
+      "id": "3e1ae940-8624-813d-8871-d9326cb779e4",
+      "qa": 3,
+      "exercise": true,
+      "settings": true,
+      "conclusion": true,
+      "truncated": false
+    },
+    {
+      "id": "3e1ae940-8624-81ac-af2a-fcde8dc8fa9f",
+      "qa": 3,
+      "exercise": true,
+      "settings": true,
+      "conclusion": true,
+      "truncated": false
+    },
+    {
+      "id": "3e1ae940-8624-81a1-9ad3-d8a6ce1bcfe6",
+      "qa": 3,
+      "exercise": true,
+      "settings": true,
+      "conclusion": true,
+      "truncated": false
+    },
+    {
+      "id": "3e1ae940-8624-8181-b32d-eceff3faffa7",
+      "qa": 3,
+      "exercise": true,
+      "settings": true,
+      "conclusion": true,
+      "truncated": false
+    }
+  ]
+}

@@ -1,0 +1,47 @@
+{
+  "execution_key": "DEQA-2026-09-16",
+  "started_at": "2026-09-16T09:39:09+09:00",
+  "mail_confirmed_at": "2026-09-16T12:33:59+09:00",
+  "elapsed_seconds_to_mail": 10490,
+  "notion_url": "https://app.notion.com/p/3ddae9408624810bb5defa4ad49ae50a",
+  "notion_report_id": "3ddae940-8624-810b-b5de-fa4ad49ae50a",
+  "notion_body_readback": true,
+  "mail_state": "sent",
+  "gmail_message_id": "1a0a84749f9dd21a",
+  "notion_receipt_pending": false,
+  "phase": "blocked_reported",
+  "status": "blocked",
+  "mail_status": "sent",
+  "mail_id": "1a0a84749f9dd21a",
+  "final_readback_at": "2026-09-16T12:37:01+09:00",
+  "elapsed_seconds_to_final_readback": 10672,
+  "development_executed": false,
+  "tests": {
+    "passed": null,
+    "failed": null,
+    "not_run": 11
+  },
+  "readbacks": [
+    {
+      "id": "3ddae940-8624-810b-b5de-fa4ad49ae50a",
+      "ok": true
+    },
+    {
+      "id": "3d5ae940-8624-81d4-a4e8-d79400b553de",
+      "ok": true
+    },
+    {
+      "id": "3d5ae940-8624-817e-b213-c1eee9a03441",
+      "ok": true
+    },
+    {
+      "id": "3d5ae940-8624-8158-a4c2-c0f8395de92d",
+      "ok": true
+    },
+    {
+      "id": "3d5ae940-8624-81d7-90c1-e4470bac3183",
+      "ok": true
+    }
+  ],
+  "next_action": "Confirm baseline environment and document/evidence locations; resolve PAUSED resumption scope; recover prerequisites D05 -> D06 -> D08 -> D09."
+}

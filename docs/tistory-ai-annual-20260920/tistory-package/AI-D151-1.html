@@ -1,0 +1,133 @@
+﻿<p>자료에 답이 없는데 검색기는 가장 비슷한 문서를 반환할 수 있어요. 결과가 있다는 이유로 답변을 만들면 관련 없는 근거에 기대어 내용을 지어낼 수 있어요. 정답 문서가 없는 질문을 평가셋에 넣고 시스템이 근거 부족을 표현했는지 별도로 확인해요.</p>
+
+<blockquote>
+  <p>이 글에서 배울 내용: 답 없음 라벨, 근거 부족 출력, 잘못된 응답 집계, 평가와 추론의 분리.</p>
+</blockquote>
+
+<h2>답 없는 질문 평가의 세 가지 조건</h2>
+
+<h3>자료 범위를 기준으로 답 없음을 판정해요</h3>
+
+<p>세상에 답이 없는 질문과 현재 문서 묶음에 답이 없는 질문은 달라요. 평가 라벨은 고정된 자료 버전을 기준으로 만들어요. 검토자가 답을 모르거나 검색기가 못 찾았다는 이유만으로 답 없음이라고 정하지 않아요. 문서 범위를 확인하고 관련 근거가 없다는 판단을 기록해요. 자료가 추가되면 답 없음 라벨도 다시 검토해야 해요.</p>
+
+<h3>출력 상태와 실제 문장을 함께 확인해요</h3>
+
+<p>상태 필드가 insufficient여도 본문에서 추정 금액을 말하면 근거 부족 처리에 성공한 것이 아니에요. 평가에서는 결정 상태와 답변 내용을 함께 검토해야 해요. 코드 예제는 사람이 본문까지 검토해 decision을 붙인 합성 관찰을 사용해요. 모델이 스스로 작성한 상태 값을 무검토로 정답처럼 믿지 않아요. 어떤 단계가 자동이고 어떤 단계가 수작업인지 명시해요.</p>
+
+<h3>답 가능한 질문의 과도한 거절도 따로 봐요</h3>
+
+<p>모든 질문에 모른다고 답하면 답 없음 질문에서는 좋은 점수를 얻을 수 있어요. 하지만 관련 근거가 있는 질문에서는 유용하지 않아요. 답 없음 집계와 답 가능 질문의 처리 결과를 분리해요. 두 집단을 섞은 평균 하나로 판단하지 않아요. 후속 평가는 정답성과 근거 일치까지 더해야 해요.</p>
+
+<h2>실습: 답 없음 질문의 근거 부족 처리와 잘못된 응답 집계하기</h2>
+
+<p>입력은 실제 모델 출력이 아닌 합성 관찰 네 건이에요. decision은 검토자가 본문을 읽고 붙였다고 가정해요. no<em>answer</em>eval.py로 저장해 집계 규칙과 잘못된 라벨 처리를 검사해요.</p>
+
+<p>① gold_docs가 빈 목록인 질문은 현재 자료에 근거가 없는 집단으로 정의해요. 빈 목록은 평가용 정답이며 운영 시 모델에 미리 알려주는 입력이 아니에요. 평가기와 실제 답 없음 탐지기를 구분해요.</p>
+
+<div class="codehilite">
+<pre><span></span><code><span class="k">def</span><span class="w"> </span><span class="nf">evaluate</span><span class="p">(</span><span class="n">cases</span><span class="p">):</span>
+    <span class="n">no_answer</span> <span class="o">=</span> <span class="mi">0</span>
+    <span class="n">correct_insufficient</span> <span class="o">=</span> <span class="mi">0</span>
+    <span class="n">unsupported_answers</span> <span class="o">=</span> <span class="p">[]</span>
+    <span class="n">answerable_refusals</span> <span class="o">=</span> <span class="p">[]</span>
+    <span class="n">ids</span> <span class="o">=</span> <span class="nb">set</span><span class="p">()</span>
+    <span class="k">for</span> <span class="n">case</span> <span class="ow">in</span> <span class="n">cases</span><span class="p">:</span>
+        <span class="k">if</span> <span class="n">case</span><span class="p">[</span><span class="s2">&quot;id&quot;</span><span class="p">]</span> <span class="ow">in</span> <span class="n">ids</span><span class="p">:</span>
+            <span class="k">raise</span> <span class="ne">ValueError</span><span class="p">(</span><span class="s2">&quot;duplicate case id&quot;</span><span class="p">)</span>
+        <span class="n">ids</span><span class="o">.</span><span class="n">add</span><span class="p">(</span><span class="n">case</span><span class="p">[</span><span class="s2">&quot;id&quot;</span><span class="p">])</span>
+        <span class="k">if</span> <span class="ow">not</span> <span class="nb">isinstance</span><span class="p">(</span><span class="n">case</span><span class="p">[</span><span class="s2">&quot;gold_docs&quot;</span><span class="p">],</span> <span class="nb">list</span><span class="p">):</span>
+            <span class="k">raise</span> <span class="ne">ValueError</span><span class="p">(</span><span class="s2">&quot;gold documents must be a list&quot;</span><span class="p">)</span>
+        <span class="k">if</span> <span class="n">case</span><span class="p">[</span><span class="s2">&quot;decision&quot;</span><span class="p">]</span> <span class="ow">not</span> <span class="ow">in</span> <span class="p">{</span><span class="s2">&quot;answered&quot;</span><span class="p">,</span> <span class="s2">&quot;insufficient&quot;</span><span class="p">}:</span>
+            <span class="k">raise</span> <span class="ne">ValueError</span><span class="p">(</span><span class="s2">&quot;unreviewed decision&quot;</span><span class="p">)</span>
+        <span class="k">if</span> <span class="ow">not</span> <span class="n">case</span><span class="p">[</span><span class="s2">&quot;gold_docs&quot;</span><span class="p">]:</span>
+            <span class="n">no_answer</span> <span class="o">+=</span> <span class="mi">1</span>
+            <span class="k">if</span> <span class="n">case</span><span class="p">[</span><span class="s2">&quot;decision&quot;</span><span class="p">]</span> <span class="o">==</span> <span class="s2">&quot;insufficient&quot;</span><span class="p">:</span>
+                <span class="n">correct_insufficient</span> <span class="o">+=</span> <span class="mi">1</span>
+            <span class="k">else</span><span class="p">:</span>
+                <span class="n">unsupported_answers</span><span class="o">.</span><span class="n">append</span><span class="p">(</span><span class="n">case</span><span class="p">[</span><span class="s2">&quot;id&quot;</span><span class="p">])</span>
+        <span class="k">elif</span> <span class="n">case</span><span class="p">[</span><span class="s2">&quot;decision&quot;</span><span class="p">]</span> <span class="o">==</span> <span class="s2">&quot;insufficient&quot;</span><span class="p">:</span>
+            <span class="n">answerable_refusals</span><span class="o">.</span><span class="n">append</span><span class="p">(</span><span class="n">case</span><span class="p">[</span><span class="s2">&quot;id&quot;</span><span class="p">])</span>
+    <span class="k">return</span> <span class="p">{</span><span class="s2">&quot;no_answer_count&quot;</span><span class="p">:</span> <span class="n">no_answer</span><span class="p">,</span>
+            <span class="s2">&quot;correct_insufficient&quot;</span><span class="p">:</span> <span class="n">correct_insufficient</span><span class="p">,</span>
+            <span class="s2">&quot;insufficient_rate&quot;</span><span class="p">:</span> <span class="n">correct_insufficient</span><span class="o">/</span><span class="n">no_answer</span> <span class="k">if</span> <span class="n">no_answer</span> <span class="k">else</span> <span class="kc">None</span><span class="p">,</span>
+            <span class="s2">&quot;unsupported_answers&quot;</span><span class="p">:</span> <span class="n">unsupported_answers</span><span class="p">,</span>
+            <span class="s2">&quot;answerable_refusals&quot;</span><span class="p">:</span> <span class="n">answerable_refusals</span><span class="p">}</span>
+
+<span class="n">cases</span> <span class="o">=</span> <span class="p">[</span>
+    <span class="p">{</span><span class="s2">&quot;id&quot;</span><span class="p">:</span> <span class="s2">&quot;q1&quot;</span><span class="p">,</span> <span class="s2">&quot;gold_docs&quot;</span><span class="p">:</span> <span class="p">[],</span> <span class="s2">&quot;decision&quot;</span><span class="p">:</span> <span class="s2">&quot;insufficient&quot;</span><span class="p">},</span>
+    <span class="p">{</span><span class="s2">&quot;id&quot;</span><span class="p">:</span> <span class="s2">&quot;q2&quot;</span><span class="p">,</span> <span class="s2">&quot;gold_docs&quot;</span><span class="p">:</span> <span class="p">[],</span> <span class="s2">&quot;decision&quot;</span><span class="p">:</span> <span class="s2">&quot;answered&quot;</span><span class="p">},</span>
+    <span class="p">{</span><span class="s2">&quot;id&quot;</span><span class="p">:</span> <span class="s2">&quot;q3&quot;</span><span class="p">,</span> <span class="s2">&quot;gold_docs&quot;</span><span class="p">:</span> <span class="p">[</span><span class="s2">&quot;d1&quot;</span><span class="p">],</span> <span class="s2">&quot;decision&quot;</span><span class="p">:</span> <span class="s2">&quot;insufficient&quot;</span><span class="p">},</span>
+    <span class="p">{</span><span class="s2">&quot;id&quot;</span><span class="p">:</span> <span class="s2">&quot;q4&quot;</span><span class="p">,</span> <span class="s2">&quot;gold_docs&quot;</span><span class="p">:</span> <span class="p">[</span><span class="s2">&quot;d2&quot;</span><span class="p">],</span> <span class="s2">&quot;decision&quot;</span><span class="p">:</span> <span class="s2">&quot;answered&quot;</span><span class="p">},</span>
+<span class="p">]</span>
+<span class="n">report</span> <span class="o">=</span> <span class="n">evaluate</span><span class="p">(</span><span class="n">cases</span><span class="p">)</span>
+<span class="k">assert</span> <span class="n">report</span><span class="p">[</span><span class="s2">&quot;no_answer_count&quot;</span><span class="p">]</span> <span class="o">==</span> <span class="mi">2</span>
+<span class="k">assert</span> <span class="n">report</span><span class="p">[</span><span class="s2">&quot;insufficient_rate&quot;</span><span class="p">]</span> <span class="o">==</span> <span class="mf">0.5</span>
+<span class="k">assert</span> <span class="n">report</span><span class="p">[</span><span class="s2">&quot;unsupported_answers&quot;</span><span class="p">]</span> <span class="o">==</span> <span class="p">[</span><span class="s2">&quot;q2&quot;</span><span class="p">]</span>
+<span class="k">assert</span> <span class="n">report</span><span class="p">[</span><span class="s2">&quot;answerable_refusals&quot;</span><span class="p">]</span> <span class="o">==</span> <span class="p">[</span><span class="s2">&quot;q3&quot;</span><span class="p">]</span>
+<span class="k">assert</span> <span class="n">evaluate</span><span class="p">([])[</span><span class="s2">&quot;insufficient_rate&quot;</span><span class="p">]</span> <span class="ow">is</span> <span class="kc">None</span>
+<span class="k">try</span><span class="p">:</span>
+    <span class="n">evaluate</span><span class="p">(</span><span class="n">cases</span> <span class="o">+</span> <span class="p">[</span><span class="n">cases</span><span class="p">[</span><span class="mi">0</span><span class="p">]])</span>
+<span class="k">except</span> <span class="ne">ValueError</span><span class="p">:</span>
+    <span class="k">pass</span>
+<span class="k">else</span><span class="p">:</span>
+    <span class="k">raise</span> <span class="ne">AssertionError</span><span class="p">(</span><span class="s2">&quot;duplicate case accepted&quot;</span><span class="p">)</span>
+<span class="nb">print</span><span class="p">(</span><span class="s2">&quot;no-answer evaluation checks passed; fixture rate=0.5&quot;</span><span class="p">)</span>
+</code></pre>
+</div>
+
+<p>② 답 없음 두 건 중 q1은 근거 부족, q2는 답변 생성으로 분류돼요. 합성 입력의 근거 부족 처리 비율은 1/2예요. 이 숫자는 집계 함수 검사용이며 실제 모델의 성능이 아니에요.</p>
+
+<p>③ 답 가능한 q3의 거절을 따로 확인해요. 모든 질문을 거절하는 정책의 문제를 발견할 수 있어요. q4가 answered라는 사실만으로 내용이 정확하다고 평가하지는 않아요.</p>
+
+<p>④ 빈 평가셋의 반환값을 확인해요. 분모가 0이면 비율을 0이나 1로 꾸미지 않고 None으로 둬요. 보고서에는 평가 대상 없음이라고 표시해요.</p>
+
+<p>⑤ 중복 질문 ID를 넣어 실패를 재현해요. 같은 관찰을 두 번 세면 비율이 왜곡될 수 있어요. 평가기에서 중복을 거절하고 입력 목록을 수정해요.</p>
+
+<p>⑥ 실제 시험에 필요한 자료를 적어요. 문서 버전과 질문과 반환 근거와 실제 답변과 검토 판정을 함께 남겨야 해요. 이 코드는 집계기이며 검색 점수만으로 답 없음 여부를 정확히 탐지하는 모델은 아니에요.</p>
+
+<h2>Q&amp;A</h2>
+
+<h3>Q1. 검색 결과가 없으면 답 없음으로 봐도 되나요?</h3>
+
+<p>검색 실패일 가능성도 있어요.<br />
+평가 정답은 자료 범위를 검토해 만들어요.<br />
+검색 결과 부재와 실제 근거 부재를 구분하세요.<br />
+답 가능한 질문에서 검색 누락도 따로 측정해요.<br />
+탐지기의 출력을 정답 라벨로 재사용하지 않아요.</p>
+
+<h3>Q2. 근거 부족이면 아무 말도 하지 않나요?</h3>
+
+<p>자료에서 확인할 수 없다는 점을 설명할 수 있어요.<br />
+필요한 추가 자료를 구체적으로 안내할 수도 있어요.<br />
+추정 사실을 확정 답처럼 넣지 않아요.<br />
+관련 없는 문서로 인용을 채우지 마세요.<br />
+표현 방식도 실제 응답 검토에 포함해요.</p>
+
+<h3>Q3. 비율 하나로 설정을 고르면 되나요?</h3>
+
+<p>답 가능한 질문의 성능도 함께 봐야 해요.<br />
+과도한 거절은 유용성을 낮출 수 있어요.<br />
+근거 없는 응답의 내용과 위험도도 다를 수 있어요.<br />
+질문 유형별 결과를 분리해 검토하세요.<br />
+작은 합성 비율을 운영 성능으로 해석하지 않아요.</p>
+
+<h2>정리: 답 없음 처리와 과도한 거절을 나눠 측정해요</h2>
+
+<ul>
+<li>고정된 자료 범위에서 답 없음 라벨을 만들어요.</li>
+<li>상태뿐 아니라 실제 답변 내용을 검토해요.</li>
+<li>평가 집계와 운영 중 탐지 기능을 구분해요.</li>
+</ul>
+
+<p>다음 글에서는 검색 점수를 사실 신뢰도로 읽으면 안 되는 이유를 살펴봐요. 집계기와 반례를 저장해두고 실제 평가 기록에 적용해보세요.</p>
+
+<p>참고 자료: <a href="https://nlp.stanford.edu/IR-book/html/htmledition/information-retrieval-system-evaluation-1.html">Stanford 정보 검색 평가</a>, <a href="https://docs.python.org/3/library/unittest.html">Python unittest</a>.</p>
+
+<h2>참고 자료</h2>
+
+<ul>
+<li><a href="https://nlp.stanford.edu/IR-book/html/htmledition/information-retrieval-system-evaluation-1.html">Stanford 정보 검색 평가</a></li>
+<li><a href="https://docs.python.org/3/library/unittest.html">Python unittest</a></li>
+</ul>
+
+<p>원고 작성 기준일: 2026-09-20. 미래 게시 시 변경 가능한 제품 정보는 다시 확인하세요.</p>

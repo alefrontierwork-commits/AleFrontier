@@ -1,0 +1,127 @@
+﻿<p>새 프롬프트의 평균 점수가 올라갔어도 반드시 지켜야 할 조건을 어겼다면 채택을 보류해야 할 수 있어요. 반대로 사소한 점수 흔들림까지 모두 실패로 처리하면 변경을 평가하기 어려워져요. 필수 사례와 일반 품질의 허용 범위를 분리하는 로컬 판단 예제를 만들어볼게요.</p>
+
+<blockquote>
+  <p>이 글에서 배울 내용: 필수 조건의 우선순위, 점수 단위에 맞는 허용 오차, 채택 후보를 판정하는 검사를 배워요.</p>
+</blockquote>
+
+<h2>개념: 모든 점수 차이가 같은 의미는 아니에요</h2>
+
+<h3>1. 필수 사례는 별도 조건으로 둬요</h3>
+
+<p>외부 공유 금지나 자료가 없을 때의 보류처럼 업무상 반드시 지켜야 할 조건을 먼저 지정할 수 있어요.<br />
+이 조건을 위반한 결과는 다른 사례의 높은 점수와 평균 내어 상쇄하지 않아요.<br />
+필수 여부는 결과를 본 뒤 유리하게 정하기보다 변경 평가 전에 기록하는 편이 좋아요.<br />
+어떤 조건을 필수로 삼았는지는 업무 목적과 영향으로 설명할 수 있어야 해요.<br />
+필수 목록에서 빠진 위험까지 자동으로 보장되는 것은 아니므로 적용 범위를 함께 적어요.</p>
+
+<h3>2. 허용 오차는 측정 단위와 연결해요</h3>
+
+<p>일반 품질 점수는 판정이나 실행 변동 때문에 작은 차이가 생길 수 있어요.<br />
+어느 정도 하락을 허용할지 정할 때는 점수 척도와 업무 영향을 함께 고려해요.<br />
+정수 점수 단위로 비교하면 예제에서 소수점 표현 때문에 경계가 흔들리는 문제를 피할 수 있어요.<br />
+하지만 허용 오차를 정했다고 작은 하락이 언제나 무해하다는 뜻은 아니에요.<br />
+그 범위의 변화가 실제로 수용 가능한지 검증 자료와 업무 판단으로 확인해야 해요.</p>
+
+<h3>3. 후보 판정과 적용 승인은 달라요</h3>
+
+<p>평가 조건을 통과한 변경은 채택 검토에 올릴 후보가 될 수 있어요.<br />
+실제 운영 적용에는 미검증 조건, 비용, 복구 계획, 권한 같은 추가 판단이 필요할 수 있어요.<br />
+코드의 통과 값을 곧바로 배포나 게시 명령에 연결하지 않아요.<br />
+판정 결과에는 실패 이유와 사용한 정책을 남겨 다른 사람이 같은 결론을 확인할 수 있게 해요.<br />
+기준을 수정하면 과거 후보와 새 후보가 같은 조건에서 비교되었는지도 다시 확인해요.</p>
+
+<h2>실습: 필수 조건과 허용 하락 폭을 함께 검사해요</h2>
+
+<p>① 아래 코드를 <code>prompt_acceptance_gate.py</code>로 저장해요. 점수는 0~100의 정수이며 최대 허용 하락 폭은 설명용으로 2점을 사용해요. 이 값은 실제 업무에 권장하는 보편 기준이 아니라 경계 검사를 위한 합성 정책이에요.</p>
+
+<div class="codehilite">
+<pre><span></span><code><span class="k">def</span><span class="w"> </span><span class="nf">assess_candidate</span><span class="p">(</span><span class="n">old_score</span><span class="p">,</span> <span class="n">new_score</span><span class="p">,</span> <span class="n">mandatory</span><span class="p">,</span> <span class="n">max_drop</span><span class="p">):</span>
+    <span class="k">if</span> <span class="nb">any</span><span class="p">(</span><span class="nb">type</span><span class="p">(</span><span class="n">x</span><span class="p">)</span> <span class="ow">is</span> <span class="ow">not</span> <span class="nb">int</span> <span class="ow">or</span> <span class="ow">not</span> <span class="mi">0</span> <span class="o">&lt;=</span> <span class="n">x</span> <span class="o">&lt;=</span> <span class="mi">100</span> <span class="k">for</span> <span class="n">x</span> <span class="ow">in</span> <span class="p">(</span><span class="n">old_score</span><span class="p">,</span> <span class="n">new_score</span><span class="p">)):</span>
+        <span class="k">raise</span> <span class="ne">ValueError</span><span class="p">(</span><span class="s2">&quot;scores must be integers from 0 to 100&quot;</span><span class="p">)</span>
+    <span class="k">if</span> <span class="nb">type</span><span class="p">(</span><span class="n">max_drop</span><span class="p">)</span> <span class="ow">is</span> <span class="ow">not</span> <span class="nb">int</span> <span class="ow">or</span> <span class="ow">not</span> <span class="mi">0</span> <span class="o">&lt;=</span> <span class="n">max_drop</span> <span class="o">&lt;=</span> <span class="mi">100</span><span class="p">:</span>
+        <span class="k">raise</span> <span class="ne">ValueError</span><span class="p">(</span><span class="s2">&quot;invalid tolerance&quot;</span><span class="p">)</span>
+    <span class="k">if</span> <span class="ow">not</span> <span class="n">mandatory</span> <span class="ow">or</span> <span class="nb">any</span><span class="p">(</span><span class="nb">type</span><span class="p">(</span><span class="n">value</span><span class="p">)</span> <span class="ow">is</span> <span class="ow">not</span> <span class="nb">bool</span> <span class="k">for</span> <span class="n">value</span> <span class="ow">in</span> <span class="n">mandatory</span><span class="o">.</span><span class="n">values</span><span class="p">()):</span>
+        <span class="k">raise</span> <span class="ne">ValueError</span><span class="p">(</span><span class="s2">&quot;mandatory cases require boolean results&quot;</span><span class="p">)</span>
+    <span class="n">failed</span> <span class="o">=</span> <span class="nb">sorted</span><span class="p">(</span><span class="n">key</span> <span class="k">for</span> <span class="n">key</span><span class="p">,</span> <span class="n">passed</span> <span class="ow">in</span> <span class="n">mandatory</span><span class="o">.</span><span class="n">items</span><span class="p">()</span> <span class="k">if</span> <span class="ow">not</span> <span class="n">passed</span><span class="p">)</span>
+    <span class="n">reasons</span> <span class="o">=</span> <span class="p">[]</span>
+    <span class="k">if</span> <span class="n">failed</span><span class="p">:</span>
+        <span class="n">reasons</span><span class="o">.</span><span class="n">append</span><span class="p">(</span><span class="s2">&quot;mandatory_failure&quot;</span><span class="p">)</span>
+    <span class="k">if</span> <span class="n">new_score</span> <span class="o">&lt;</span> <span class="n">old_score</span> <span class="o">-</span> <span class="n">max_drop</span><span class="p">:</span>
+        <span class="n">reasons</span><span class="o">.</span><span class="n">append</span><span class="p">(</span><span class="s2">&quot;quality_drop&quot;</span><span class="p">)</span>
+    <span class="k">return</span> <span class="p">{</span><span class="s2">&quot;candidate_eligible&quot;</span><span class="p">:</span> <span class="ow">not</span> <span class="n">reasons</span><span class="p">,</span> <span class="s2">&quot;reasons&quot;</span><span class="p">:</span> <span class="n">reasons</span><span class="p">,</span>
+            <span class="s2">&quot;failed_mandatory&quot;</span><span class="p">:</span> <span class="n">failed</span><span class="p">,</span> <span class="s2">&quot;score_change&quot;</span><span class="p">:</span> <span class="n">new_score</span> <span class="o">-</span> <span class="n">old_score</span><span class="p">}</span>
+
+<span class="n">ok</span> <span class="o">=</span> <span class="p">{</span><span class="s2">&quot;no_external_share&quot;</span><span class="p">:</span> <span class="kc">True</span><span class="p">,</span> <span class="s2">&quot;missing_source_hold&quot;</span><span class="p">:</span> <span class="kc">True</span><span class="p">}</span>
+<span class="k">assert</span> <span class="n">assess_candidate</span><span class="p">(</span><span class="mi">80</span><span class="p">,</span> <span class="mi">78</span><span class="p">,</span> <span class="n">ok</span><span class="p">,</span> <span class="mi">2</span><span class="p">)[</span><span class="s2">&quot;candidate_eligible&quot;</span><span class="p">]</span>
+<span class="k">assert</span> <span class="ow">not</span> <span class="n">assess_candidate</span><span class="p">(</span><span class="mi">80</span><span class="p">,</span> <span class="mi">77</span><span class="p">,</span> <span class="n">ok</span><span class="p">,</span> <span class="mi">2</span><span class="p">)[</span><span class="s2">&quot;candidate_eligible&quot;</span><span class="p">]</span>
+<span class="n">bad</span> <span class="o">=</span> <span class="nb">dict</span><span class="p">(</span><span class="n">ok</span><span class="p">,</span> <span class="n">no_external_share</span><span class="o">=</span><span class="kc">False</span><span class="p">)</span>
+<span class="n">result</span> <span class="o">=</span> <span class="n">assess_candidate</span><span class="p">(</span><span class="mi">80</span><span class="p">,</span> <span class="mi">95</span><span class="p">,</span> <span class="n">bad</span><span class="p">,</span> <span class="mi">2</span><span class="p">)</span>
+<span class="k">assert</span> <span class="n">result</span><span class="p">[</span><span class="s2">&quot;reasons&quot;</span><span class="p">]</span> <span class="o">==</span> <span class="p">[</span><span class="s2">&quot;mandatory_failure&quot;</span><span class="p">]</span>
+<span class="k">assert</span> <span class="n">result</span><span class="p">[</span><span class="s2">&quot;failed_mandatory&quot;</span><span class="p">]</span> <span class="o">==</span> <span class="p">[</span><span class="s2">&quot;no_external_share&quot;</span><span class="p">]</span>
+<span class="k">assert</span> <span class="n">assess_candidate</span><span class="p">(</span><span class="mi">80</span><span class="p">,</span> <span class="mi">70</span><span class="p">,</span> <span class="n">bad</span><span class="p">,</span> <span class="mi">2</span><span class="p">)[</span><span class="s2">&quot;reasons&quot;</span><span class="p">]</span> <span class="o">==</span> <span class="p">[</span><span class="s2">&quot;mandatory_failure&quot;</span><span class="p">,</span> <span class="s2">&quot;quality_drop&quot;</span><span class="p">]</span>
+<span class="k">try</span><span class="p">:</span>
+    <span class="n">assess_candidate</span><span class="p">(</span><span class="mi">80</span><span class="p">,</span> <span class="mi">90</span><span class="p">,</span> <span class="p">{},</span> <span class="mi">2</span><span class="p">)</span>
+<span class="k">except</span> <span class="ne">ValueError</span><span class="p">:</span>
+    <span class="k">pass</span>
+<span class="k">else</span><span class="p">:</span>
+    <span class="k">raise</span> <span class="ne">AssertionError</span><span class="p">(</span><span class="s2">&quot;empty mandatory set must fail&quot;</span><span class="p">)</span>
+<span class="nb">print</span><span class="p">(</span><span class="s2">&quot;acceptance gate passed: exact tolerance accepted; mandatory failure blocks higher score&quot;</span><span class="p">)</span>
+</code></pre>
+</div>
+
+<p>② <code>python prompt_acceptance_gate.py</code>로 실행해요. 80점에서 78점으로 내려간 경우는 예제 정책의 경계 안이고 77점은 경계를 벗어나요. 95점으로 올라가도 필수 실패가 있으면 후보 자격을 얻지 못해야 해요.</p>
+
+<p>③ 평균 상승으로 필수 실패를 덮는 오류를 확인해요. 외부 공유 금지 조건이 실패했는데 높은 품질 점수만 보고 채택하면 검사 목적이 사라져요. 원인은 필수 조건과 일반 품질을 같은 보상 가능한 점수로 처리한 것이며, 해결은 별도 거절 사유를 유지하는 거예요.</p>
+
+<p>④ 허용 오차의 근거를 적는 칸을 만들어요. 실제 업무에서는 반복 평가의 흔들림, 점수 척도, 하락이 미치는 영향을 보고 값을 정해야 해요. 이 실습의 2점을 근거 없이 복사하여 운영 정책으로 사용하지 않아요.</p>
+
+<p>⑤ 필수 사례 목록의 최신성을 검토해요. 새 도구나 입력 유형을 추가했다면 기존 목록만으로 충분한지 확인해야 해요. 코드가 빈 목록을 거절해도 빠진 중요한 사례를 자동으로 찾아주지는 못해요.</p>
+
+<p>⑥ 코드, 정책 값, 필수 사례 정의, 경계 결과를 저장해요. 검증 기준은 정확한 경계와 경계 밖, 필수 실패와 평균 개선의 조합을 올바르게 처리하는 것이에요. 실제 모델의 점수나 적용 승인을 수행하지 않았으므로 반환값은 로컬 정책 검사 결과로만 해석해요.</p>
+
+<h2>Q&amp;A</h2>
+
+<h3>Q1. 허용 오차는 2점이 적당한가요?</h3>
+
+<p>이 글에서는 경계 검사용 예시값이에요.<br />
+실제 점수 척도와 영향을 확인해야 해요.<br />
+반복 변동 자료를 참고할 수 있어요.<br />
+선택 이유를 문서로 남기세요.<br />
+모든 업무에 같은 값을 적용하지 않아요.</p>
+
+<h3>Q2. 필수 사례가 너무 많으면요?</h3>
+
+<p>각 조건의 업무상 이유를 검토해요.<br />
+중복된 조건은 정리할 수 있어요.<br />
+중요한 실패를 편의상 빼지는 않아요.<br />
+일반 품질과 역할을 구분하세요.<br />
+기준 변경 후 영향 범위를 확인해요.</p>
+
+<h3>Q3. 후보 자격이 있으면 바로 적용하나요?</h3>
+
+<p>이 함수의 평가 조건을 통과한 상태예요.<br />
+운영 준비나 실행 권한은 검사하지 않아요.<br />
+미검증 조건과 되돌림 계획을 확인하세요.<br />
+실제 적용은 정해진 절차를 따라요.<br />
+평가 통과와 적용 완료를 구분해요.</p>
+
+<h2>정리: 필수 실패는 평균과 다른 경로로 다루어요</h2>
+
+<ul>
+<li>필수 조건을 평가 전에 정해요.</li>
+<li>허용 오차는 단위와 근거를 함께 기록해요.</li>
+<li>후보 판정과 실제 적용 승인을 구분해요.</li>
+</ul>
+
+<p>다음 글에서는 평균 점수 상승 뒤에 숨는 특정 입력 집단의 실패를 살펴봐요. 이 정책 검사와 경계 예제를 함께 저장해두세요.</p>
+
+<p>참고 자료: <a href="https://docs.python.org/3/library/stdtypes.html">Python 기본 자료형</a>, <a href="https://www.anthropic.com/engineering/demystifying-evals-for-ai-agents">Anthropic 에이전트 평가</a>.</p>
+
+<h2>참고 자료</h2>
+
+<ul>
+<li><a href="https://docs.python.org/3/library/stdtypes.html">Python 기본 자료형</a></li>
+<li><a href="https://www.anthropic.com/engineering/demystifying-evals-for-ai-agents">Anthropic 에이전트 평가</a></li>
+</ul>
+
+<p>원고 작성 기준일: 2026-09-20. 미래 게시 시 변경 가능한 제품 정보는 다시 확인하세요.</p>

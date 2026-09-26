@@ -1,0 +1,27 @@
+{
+  "article": "AI-D056-1",
+  "scope": "exact article Python block compiled and executed with mocked subprocess only",
+  "real_model_calls": 0,
+  "cases": [
+    {
+      "branch": "completed",
+      "records": 2,
+      "passed": true
+    },
+    {
+      "branch": "command_error",
+      "records": 2,
+      "passed": true
+    },
+    {
+      "branch": "timeout",
+      "records": 2,
+      "passed": true
+    },
+    {
+      "branch": "launch_error",
+      "records": 2,
+      "passed": true
+    }
+  ]
+}

@@ -1,0 +1,31 @@
+{
+  "article": "AI-D047-1",
+  "related_article": "AI-D047-2",
+  "method": "Extracted exact manuscript Python fences and executed in memory. No model calls, no CLI/account setup.",
+  "runs": [
+    {
+      "variant": "baseline",
+      "tests_run": 4,
+      "success": true,
+      "failures": 0,
+      "errors": 0,
+      "output": "test_average (article_test.AverageScoreTests.test_average) ... ok\ntest_cancelling_values (article_test.AverageScoreTests.test_cancelling_values) ... ok\ntest_empty_values (article_test.AverageScoreTests.test_empty_values) ... ok\ntest_input_is_preserved (article_test.AverageScoreTests.test_input_is_preserved) ... ok\n\n----------------------------------------------------------------------\nRan 4 tests in 0.000s\n\nOK\n"
+    },
+    {
+      "variant": "sum_mutation",
+      "tests_run": 4,
+      "success": false,
+      "failures": 1,
+      "errors": 0,
+      "output": "test_average (article_test.AverageScoreTests.test_average) ... FAIL\ntest_cancelling_values (article_test.AverageScoreTests.test_cancelling_values) ... ok\ntest_empty_values (article_test.AverageScoreTests.test_empty_values) ... ok\ntest_input_is_preserved (article_test.AverageScoreTests.test_input_is_preserved) ... ok\n\n======================================================================\nFAIL: test_average (article_test.AverageScoreTests.test_average)\n----------------------------------------------------------------------\nTraceback (most recent call last):\n  File \"<string>\", line 6, in test_average\nAssertionError: 30 != 15\n\n----------------------------------------------------------------------\nRan 4 tests in 0.000s\n\nFAILED (failures=1)\n"
+    },
+    {
+      "variant": "empty_zero_mutation",
+      "tests_run": 4,
+      "success": false,
+      "failures": 1,
+      "errors": 0,
+      "output": "test_average (article_test.AverageScoreTests.test_average) ... ok\ntest_cancelling_values (article_test.AverageScoreTests.test_cancelling_values) ... ok\ntest_empty_values (article_test.AverageScoreTests.test_empty_values) ... FAIL\ntest_input_is_preserved (article_test.AverageScoreTests.test_input_is_preserved) ... ok\n\n======================================================================\nFAIL: test_empty_values (article_test.AverageScoreTests.test_empty_values)\n----------------------------------------------------------------------\nTraceback (most recent call last):\n  File \"<string>\", line 12, in test_empty_values\nAssertionError: ValueError not raised\n\n----------------------------------------------------------------------\nRan 4 tests in 0.000s\n\nFAILED (failures=1)\n"
+    }
+  ]
+}

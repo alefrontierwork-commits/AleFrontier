@@ -1,0 +1,336 @@
+[
+  {
+    "id": "AI-D183-1",
+    "title": "LLM 요청 비용의 기록 단위 정하기: 사용자 요청과 호출 시도를 나누어요",
+    "tags": [
+      "AI에이전트",
+      "LLM",
+      "요청비용",
+      "시도기록",
+      "파이썬"
+    ],
+    "description": "요청과 개별 호출 시도를 나누고 사용량 출처와 미확인 상태를 보존하는 로컬 기록 계약을 검사해요.",
+    "sources": [
+      {
+        "title": "Python 기본 자료형",
+        "url": "https://docs.python.org/3/library/stdtypes.html"
+      },
+      {
+        "title": "Google SRE 모니터링",
+        "url": "https://sre.google/sre-book/monitoring-distributed-systems/"
+      }
+    ],
+    "execution_status": "inline_python_executed_passed; Python 3.12.10; synthetic usage and prices; local timing only; see verification_w27.json"
+  },
+  {
+    "id": "AI-D183-2",
+    "title": "구독료와 API 사용료 구분하기: 요청별 비용에 무엇을 배분했는지 밝혀요",
+    "tags": [
+      "AI에이전트",
+      "LLM",
+      "구독료배분",
+      "사용량비용",
+      "비용단위"
+    ],
+    "description": "기간 지출과 사용량 비용을 구분하고 요청당 내부 배분값의 분모와 포함 범위를 명시해요.",
+    "sources": [
+      {
+        "title": "Python Decimal",
+        "url": "https://docs.python.org/3/library/decimal.html"
+      },
+      {
+        "title": "W3C 데이터 출처 모델",
+        "url": "https://www.w3.org/TR/prov-dm/"
+      }
+    ],
+    "execution_status": "document_exercise; actual_api_prices_billing_and_model_latency_not_measured; structure_checks_passed"
+  },
+  {
+    "id": "AI-D184-1",
+    "title": "입력·출력 사용량 수집하기: 같은 호출의 중복 기록과 미확인을 구분해요",
+    "tags": [
+      "AI에이전트",
+      "LLM",
+      "사용량수집",
+      "중복처리",
+      "파이썬"
+    ],
+    "description": "동일 시도의 재전달과 충돌을 처리하고 입력·출력 사용량의 부분 미확인을 함께 집계해요.",
+    "sources": [
+      {
+        "title": "Python copy",
+        "url": "https://docs.python.org/3/library/copy.html"
+      },
+      {
+        "title": "Python 기본 자료형",
+        "url": "https://docs.python.org/3/library/stdtypes.html"
+      },
+      {
+        "title": "W3C 데이터 출처 모델",
+        "url": "https://www.w3.org/TR/prov-dm/"
+      }
+    ],
+    "execution_status": "inline_python_executed_passed; Python 3.12.10; synthetic usage and prices; local timing only; see verification_w27.json"
+  },
+  {
+    "id": "AI-D184-2",
+    "title": "추정 토큰과 청구 사용량 구분하기: 같은 요청인데 숫자가 다른 이유",
+    "tags": [
+      "AI에이전트",
+      "LLM",
+      "토큰추정",
+      "청구대조",
+      "사용량출처"
+    ],
+    "description": "사전 추정·응답 사용량·가격표 계산·실제 청구를 다른 자료로 관리하고 차이의 원인을 대조해요.",
+    "sources": [
+      {
+        "title": "W3C 데이터 출처 모델",
+        "url": "https://www.w3.org/TR/prov-dm/"
+      },
+      {
+        "title": "Google SRE 모니터링",
+        "url": "https://sre.google/sre-book/monitoring-distributed-systems/"
+      }
+    ],
+    "execution_status": "document_exercise; actual_api_prices_billing_and_model_latency_not_measured; structure_checks_passed"
+  },
+  {
+    "id": "AI-D185-1",
+    "title": "대기·검색·생성 시간 나누어 측정하기: 경과 시간과 벽시계를 구분해요",
+    "tags": [
+      "AI에이전트",
+      "LLM",
+      "지연계측",
+      "단조시계",
+      "파이썬"
+    ],
+    "description": "고정 시계와 실제 로컬 시계로 단계 시간 집계를 검사하고 오류 단계와 전체 경과 시간을 기록해요.",
+    "sources": [
+      {
+        "title": "Python time",
+        "url": "https://docs.python.org/3/library/time.html"
+      },
+      {
+        "title": "Google SRE 모니터링",
+        "url": "https://sre.google/sre-book/monitoring-distributed-systems/"
+      }
+    ],
+    "execution_status": "inline_python_executed_passed; Python 3.12.10; synthetic usage and prices; local timing only; see verification_w27.json"
+  },
+  {
+    "id": "AI-D185-2",
+    "title": "평균 응답시간이 느린 요청을 숨기는 이유: 분포와 실패 상태를 함께 읽어요",
+    "tags": [
+      "AI에이전트",
+      "LLM",
+      "응답시간",
+      "분포해석",
+      "평균한계"
+    ],
+    "description": "평균이 같은 합성 자료의 분포 차이를 읽고 느린 요청·시간 초과·제외 범위를 함께 보고해요.",
+    "sources": [
+      {
+        "title": "Google SRE 모니터링",
+        "url": "https://sre.google/sre-book/monitoring-distributed-systems/"
+      },
+      {
+        "title": "Python statistics",
+        "url": "https://docs.python.org/3/library/statistics.html"
+      }
+    ],
+    "execution_status": "document_exercise; actual_api_prices_billing_and_model_latency_not_measured; structure_checks_passed"
+  },
+  {
+    "id": "AI-D186-1",
+    "title": "오류와 재시도 비용 포함하기: 알려진 사용량을 Decimal로 합산해요",
+    "tags": [
+      "AI에이전트",
+      "LLM",
+      "재시도비용",
+      "Decimal",
+      "비용검사"
+    ],
+    "description": "실패와 재시도의 알려진 합성 사용량을 Decimal로 계산하고 미확인 비용과 중복 기록을 구분해요.",
+    "sources": [
+      {
+        "title": "Python Decimal",
+        "url": "https://docs.python.org/3/library/decimal.html"
+      },
+      {
+        "title": "Google SRE 모니터링",
+        "url": "https://sre.google/sre-book/monitoring-distributed-systems/"
+      }
+    ],
+    "execution_status": "inline_python_executed_passed; Python 3.12.10; synthetic usage and prices; local timing only; see verification_w27.json"
+  },
+  {
+    "id": "AI-D186-2",
+    "title": "성공 요청만 집계하면 비용이 작게 보이는 이유: 분자와 분모를 함께 정해요",
+    "tags": [
+      "AI에이전트",
+      "LLM",
+      "성공비용",
+      "집계분모",
+      "실패포함"
+    ],
+    "description": "전체 요청당 비용과 성공 결과당 비용의 분자·분모를 구분하고 실패 제외와 0분모 오류를 점검해요.",
+    "sources": [
+      {
+        "title": "Google SRE 모니터링",
+        "url": "https://sre.google/sre-book/monitoring-distributed-systems/"
+      },
+      {
+        "title": "Anthropic 에이전트 평가",
+        "url": "https://www.anthropic.com/engineering/demystifying-evals-for-ai-agents"
+      }
+    ],
+    "execution_status": "document_exercise; actual_api_prices_billing_and_model_latency_not_measured; structure_checks_passed"
+  },
+  {
+    "id": "AI-D187-1",
+    "title": "비용 추정의 가격 기준일 기록하기: 단가표와 누락 범위를 함께 보관해요",
+    "tags": [
+      "AI에이전트",
+      "LLM",
+      "가격기준일",
+      "단가표",
+      "추정범위"
+    ],
+    "description": "가격표의 출처·단위·확인일·적용 기간과 누락 항목을 기록하여 사용량 기반 추정 범위를 명확히 해요.",
+    "sources": [
+      {
+        "title": "Python Decimal",
+        "url": "https://docs.python.org/3/library/decimal.html"
+      },
+      {
+        "title": "W3C 데이터 출처 모델",
+        "url": "https://www.w3.org/TR/prov-dm/"
+      }
+    ],
+    "execution_status": "document_exercise; actual_api_prices_billing_and_model_latency_not_measured; structure_checks_passed"
+  },
+  {
+    "id": "AI-D187-2",
+    "title": "모델 가격 변경 후 과거 비용 다루기: 당시 기록과 현재 기준 재계산을 나누어요",
+    "tags": [
+      "AI에이전트",
+      "LLM",
+      "가격변경",
+      "과거비용",
+      "재계산"
+    ],
+    "description": "가격 변경 시 과거 청구와 당시 추정을 보존하고 현재 기준 재계산을 별도의 가정 분석으로 관리해요.",
+    "sources": [
+      {
+        "title": "Python Decimal",
+        "url": "https://docs.python.org/3/library/decimal.html"
+      },
+      {
+        "title": "W3C 데이터 출처 모델",
+        "url": "https://www.w3.org/TR/prov-dm/"
+      }
+    ],
+    "execution_status": "document_exercise; actual_api_prices_billing_and_model_latency_not_measured; structure_checks_passed"
+  },
+  {
+    "id": "AI-D188-1",
+    "title": "요청별 비용·지연시간 보고서 만들기: 시도 합계와 전체 시간을 한 행에 연결해요",
+    "tags": [
+      "AI에이전트",
+      "LLM",
+      "요청보고서",
+      "비용지연",
+      "파이썬"
+    ],
+    "description": "요청과 시도를 연결해 알려진 비용·미확인 시도·전체 경과 시간을 함께 보고하고 고아 기록을 거절해요.",
+    "sources": [
+      {
+        "title": "Python Decimal",
+        "url": "https://docs.python.org/3/library/decimal.html"
+      },
+      {
+        "title": "Google SRE 모니터링",
+        "url": "https://sre.google/sre-book/monitoring-distributed-systems/"
+      }
+    ],
+    "execution_status": "inline_python_executed_passed; Python 3.12.10; synthetic usage and prices; local timing only; see verification_w27.json"
+  },
+  {
+    "id": "AI-D188-2",
+    "title": "먼저 줄일 LLM 비용 고르기: 가장 비싼 호출보다 불필요한 반복을 확인해요",
+    "tags": [
+      "AI에이전트",
+      "LLM",
+      "비용최적화",
+      "반복분석",
+      "품질유지"
+    ],
+    "description": "큰 비용과 불필요한 반복을 구분하고 필수 품질을 유지하는 작은 절감 실험을 선택해요.",
+    "sources": [
+      {
+        "title": "Anthropic 효과적인 에이전트 구축",
+        "url": "https://www.anthropic.com/engineering/building-effective-agents"
+      },
+      {
+        "title": "Google SRE 모니터링",
+        "url": "https://sre.google/sre-book/monitoring-distributed-systems/"
+      }
+    ],
+    "execution_status": "document_exercise; actual_api_prices_billing_and_model_latency_not_measured; structure_checks_passed"
+  },
+  {
+    "id": "AI-D189-1",
+    "title": "비용과 지연시간 계측 주간 정리: 부분 값과 실제 측정을 구분한 보고서 만들기",
+    "tags": [
+      "AI에이전트",
+      "LLM",
+      "주간프로젝트",
+      "계측인수",
+      "검증범위"
+    ],
+    "description": "다섯 계측 예제의 출처와 범위를 정리하고 합성 비용·실제 로컬 시간·미검증 청구를 인수표로 구분해요.",
+    "sources": [
+      {
+        "title": "Python time",
+        "url": "https://docs.python.org/3/library/time.html"
+      },
+      {
+        "title": "Python Decimal",
+        "url": "https://docs.python.org/3/library/decimal.html"
+      },
+      {
+        "title": "Google SRE 모니터링",
+        "url": "https://sre.google/sre-book/monitoring-distributed-systems/"
+      }
+    ],
+    "execution_status": "document_exercise; actual_api_prices_billing_and_model_latency_not_measured; structure_checks_passed"
+  },
+  {
+    "id": "AI-D189-2",
+    "title": "비용·지연시간 계측 셀프 점검: 0과 미확인, 평균과 실제 비용을 구분해요",
+    "tags": [
+      "AI에이전트",
+      "LLM",
+      "셀프점검",
+      "비용해석",
+      "학습퀴즈"
+    ],
+    "description": "0과 미확인, 비용 분모, 평균과 분포, 과거 기록과 재계산, 단계 합계와 경과 시간을 점검해요.",
+    "sources": [
+      {
+        "title": "Python time",
+        "url": "https://docs.python.org/3/library/time.html"
+      },
+      {
+        "title": "Python Decimal",
+        "url": "https://docs.python.org/3/library/decimal.html"
+      },
+      {
+        "title": "Google SRE 모니터링",
+        "url": "https://sre.google/sre-book/monitoring-distributed-systems/"
+      }
+    ],
+    "execution_status": "document_exercise; actual_api_prices_billing_and_model_latency_not_measured; structure_checks_passed"
+  }
+]

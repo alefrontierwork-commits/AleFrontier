@@ -1,0 +1,223 @@
+{
+  "hub": {
+    "id": "3e1ae940-8624-8105-92ae-cceca2e248e0",
+    "url": "https://app.notion.com/p/3e1ae9408624810592aecceca2e248e0?pvs=204",
+    "properties": {
+      "title": "W9 본문 원고 · Day57~63 · 티스토리 14편"
+    }
+  },
+  "pages": [
+    {
+      "id": "3e1ae940-8624-8144-aedc-e857bbeb303e",
+      "url": "https://app.notion.com/p/3e1ae94086248144aedce857bbeb303e?pvs=204",
+      "properties": {
+        "title": "AI-D057-1 | 임베딩이란? 문장을 숫자로 바꾸어 검색하는 이유"
+      }
+    },
+    {
+      "id": "3e1ae940-8624-81b4-b6ee-ef0e94908117",
+      "url": "https://app.notion.com/p/3e1ae940862481b4b6eeef0e94908117?pvs=204",
+      "properties": {
+        "title": "AI-D057-2 | 벡터 유사도 이해하기: 가까운 문장이 정답은 아닌 이유"
+      }
+    },
+    {
+      "id": "3e1ae940-8624-81e7-8888-ffa663d0674d",
+      "url": "https://app.notion.com/p/3e1ae940862481e78888ffa663d0674d?pvs=204",
+      "properties": {
+        "title": "AI-D058-1 | 벡터 데이터베이스란? 유사한 문서 후보를 찾는 저장소"
+      }
+    },
+    {
+      "id": "3e1ae940-8624-8188-b254-e634f430f81f",
+      "url": "https://app.notion.com/p/3e1ae94086248188b254e634f430f81f?pvs=204",
+      "properties": {
+        "title": "AI-D058-2 | 벡터DB 없이 파일 검색해도 될까? 작은 RAG의 시작 기준"
+      }
+    },
+    {
+      "id": "3e1ae940-8624-8104-aeb6-d7f9af463d29",
+      "url": "https://app.notion.com/p/3e1ae94086248104aeb6d7f9af463d29?pvs=204",
+      "properties": {
+        "title": "AI-D059-1 | RAG란? 검색한 내 문서를 근거로 답변을 만드는 구조"
+      }
+    },
+    {
+      "id": "3e1ae940-8624-8173-a799-f5697990e633",
+      "url": "https://app.notion.com/p/3e1ae94086248173a799f5697990e633?pvs=204",
+      "properties": {
+        "title": "AI-D059-2 | RAG의 한계: 문서를 연결해도 잘못된 답변이 생기는 이유"
+      }
+    },
+    {
+      "id": "3e1ae940-8624-817f-a8de-c3cae39bb2df",
+      "url": "https://app.notion.com/p/3e1ae9408624817fa8dec3cae39bb2df?pvs=204",
+      "properties": {
+        "title": "AI-D060-1 | Python으로 작은 RAG 만들기: 텍스트 파일 검색과 답변 생성 연결"
+      }
+    },
+    {
+      "id": "3e1ae940-8624-81c0-a93c-f07719cb55a9",
+      "url": "https://app.notion.com/p/3e1ae940862481c0a93cf07719cb55a9?pvs=204",
+      "properties": {
+        "title": "AI-D060-2 | RAG 청킹 방법: 문서를 나눌 때 조건과 예외를 지키기"
+      }
+    },
+    {
+      "id": "3e1ae940-8624-8111-8d22-e86b254e2a42",
+      "url": "https://app.notion.com/p/3e1ae940862481118d22e86b254e2a42?pvs=204",
+      "properties": {
+        "title": "AI-D061-1 | RAG 검색 오류 진단: 엉뚱한 문서가 나오는 원인 찾기"
+      }
+    },
+    {
+      "id": "3e1ae940-8624-8100-bdde-e39e2c148f67",
+      "url": "https://app.notion.com/p/3e1ae94086248100bddee39e2c148f67?pvs=204",
+      "properties": {
+        "title": "AI-D061-2 | RAG 검색은 맞았는데 답변이 틀릴 때 확인할 것"
+      }
+    },
+    {
+      "id": "3e1ae940-8624-8171-b574-f4d6fbea32de",
+      "url": "https://app.notion.com/p/3e1ae94086248171b574f4d6fbea32de?pvs=204",
+      "properties": {
+        "title": "AI-D062-1 | RAG와 파인튜닝 차이: 지식 검색과 모델 학습을 구분하기"
+      }
+    },
+    {
+      "id": "3e1ae940-8624-8146-af7a-f83683a961b7",
+      "url": "https://app.notion.com/p/3e1ae94086248146af7af83683a961b7?pvs=204",
+      "properties": {
+        "title": "AI-D062-2 | RAG와 파인튜닝을 함께 쓰기: 역할과 검증을 나누는 방법"
+      }
+    },
+    {
+      "id": "3e1ae940-8624-81cb-bb69-d14872c587c7",
+      "url": "https://app.notion.com/p/3e1ae940862481cbbb69d14872c587c7?pvs=204",
+      "properties": {
+        "title": "AI-D063-1 | RAG 미니 프로젝트 점검: 입력부터 근거와 답변까지 확인하기"
+      }
+    },
+    {
+      "id": "3e1ae940-8624-8197-bd17-f790d7c39083",
+      "url": "https://app.notion.com/p/3e1ae94086248197bd17f790d7c39083?pvs=204",
+      "properties": {
+        "title": "AI-D063-2 | AI 도구 활용 복습: 문서·코드·로컬·RAG를 상황에 맞게 고르기"
+      }
+    }
+  ],
+  "readback": [
+    {
+      "id": "3e1ae940-8624-8144-aedc-e857bbeb303e",
+      "qa": 3,
+      "exercise": true,
+      "settings": true,
+      "conclusion": true,
+      "truncated": false
+    },
+    {
+      "id": "3e1ae940-8624-81b4-b6ee-ef0e94908117",
+      "qa": 3,
+      "exercise": true,
+      "settings": true,
+      "conclusion": true,
+      "truncated": false
+    },
+    {
+      "id": "3e1ae940-8624-81e7-8888-ffa663d0674d",
+      "qa": 3,
+      "exercise": true,
+      "settings": true,
+      "conclusion": true,
+      "truncated": false
+    },
+    {
+      "id": "3e1ae940-8624-8188-b254-e634f430f81f",
+      "qa": 3,
+      "exercise": true,
+      "settings": true,
+      "conclusion": true,
+      "truncated": false
+    },
+    {
+      "id": "3e1ae940-8624-8104-aeb6-d7f9af463d29",
+      "qa": 3,
+      "exercise": true,
+      "settings": true,
+      "conclusion": true,
+      "truncated": false
+    },
+    {
+      "id": "3e1ae940-8624-8173-a799-f5697990e633",
+      "qa": 3,
+      "exercise": true,
+      "settings": true,
+      "conclusion": true,
+      "truncated": false
+    },
+    {
+      "id": "3e1ae940-8624-817f-a8de-c3cae39bb2df",
+      "qa": 3,
+      "exercise": true,
+      "settings": true,
+      "conclusion": true,
+      "truncated": false
+    },
+    {
+      "id": "3e1ae940-8624-81c0-a93c-f07719cb55a9",
+      "qa": 3,
+      "exercise": true,
+      "settings": true,
+      "conclusion": true,
+      "truncated": false
+    },
+    {
+      "id": "3e1ae940-8624-8111-8d22-e86b254e2a42",
+      "qa": 3,
+      "exercise": true,
+      "settings": true,
+      "conclusion": true,
+      "truncated": false
+    },
+    {
+      "id": "3e1ae940-8624-8100-bdde-e39e2c148f67",
+      "qa": 3,
+      "exercise": true,
+      "settings": true,
+      "conclusion": true,
+      "truncated": false
+    },
+    {
+      "id": "3e1ae940-8624-8171-b574-f4d6fbea32de",
+      "qa": 3,
+      "exercise": true,
+      "settings": true,
+      "conclusion": true,
+      "truncated": false
+    },
+    {
+      "id": "3e1ae940-8624-8146-af7a-f83683a961b7",
+      "qa": 3,
+      "exercise": true,
+      "settings": true,
+      "conclusion": true,
+      "truncated": false
+    },
+    {
+      "id": "3e1ae940-8624-81cb-bb69-d14872c587c7",
+      "qa": 3,
+      "exercise": true,
+      "settings": true,
+      "conclusion": true,
+      "truncated": false
+    },
+    {
+      "id": "3e1ae940-8624-8197-bd17-f790d7c39083",
+      "qa": 3,
+      "exercise": true,
+      "settings": true,
+      "conclusion": true,
+      "truncated": false
+    }
+  ]
+}

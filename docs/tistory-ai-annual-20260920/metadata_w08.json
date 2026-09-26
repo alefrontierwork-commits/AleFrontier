@@ -1,0 +1,352 @@
+[
+  {
+    "id": "AI-D050-1",
+    "title": "로컬 LLM이 필요한 이유: 오프라인 실행과 데이터 관리의 조건",
+    "tags": [
+      "로컬LLM",
+      "오프라인AI",
+      "데이터관리",
+      "모델실행",
+      "AI입문"
+    ],
+    "description": "로컬 LLM의 실행 위치와 오프라인 준비, 저장 경로를 가상 공방 메모로 구분합니다.",
+    "sources": [
+      {
+        "title": "LM Studio 오프라인 동작 안내",
+        "url": "https://lmstudio.ai/docs/app/offline"
+      },
+      {
+        "title": "Ollama 로컬 실행과 클라우드 설정 안내",
+        "url": "https://docs.ollama.com/faq"
+      }
+    ],
+    "execution_status": "공식 문서 확인 및 원고 구조·규칙 검사 완료. 모델 설치·호출·앱 UI 실습은 미실행."
+  },
+  {
+    "id": "AI-D050-2",
+    "title": "로컬 LLM의 단점: 속도·품질·관리 비용부터 비교하기",
+    "tags": [
+      "로컬LLM",
+      "클라우드AI",
+      "모델비교",
+      "하드웨어",
+      "AI운영"
+    ],
+    "description": "로컬 모델의 메모리와 품질, 설치·검수 시간을 포함한 실제 운영 부담을 비교합니다.",
+    "sources": [
+      {
+        "title": "LM Studio 시스템 요구 사항",
+        "url": "https://lmstudio.ai/docs/app/system-requirements"
+      },
+      {
+        "title": "Ollama Windows 설치와 저장 공간 안내",
+        "url": "https://docs.ollama.com/windows"
+      }
+    ],
+    "execution_status": "공식 문서 확인 및 원고 구조·규칙 검사 완료. 모델 설치·호출·앱 UI 실습은 미실행."
+  },
+  {
+    "id": "AI-D051-1",
+    "title": "Ollama Windows 설치: 작은 모델로 첫 응답 확인하기",
+    "tags": [
+      "Ollama",
+      "윈도우설치",
+      "로컬LLM",
+      "모델다운로드",
+      "AI입문"
+    ],
+    "description": "Windows에서 Ollama를 설치하고 작은 모델의 다운로드·목록·첫 응답을 단계별로 확인합니다.",
+    "sources": [
+      {
+        "title": "Ollama Windows 공식 설치 안내",
+        "url": "https://docs.ollama.com/windows"
+      },
+      {
+        "title": "Ollama CLI 명령 안내",
+        "url": "https://docs.ollama.com/cli"
+      },
+      {
+        "title": "llama3.2:1b 모델 정보와 지원 언어",
+        "url": "https://ollama.com/library/llama3.2:1b"
+      }
+    ],
+    "execution_status": "공식 문서 확인 및 원고 구조·규칙 검사 완료. 모델 설치·호출·앱 UI 실습은 미실행."
+  },
+  {
+    "id": "AI-D051-2",
+    "title": "Ollama 명령어 기본기: pull·run·ls·ps의 차이",
+    "tags": [
+      "Ollama",
+      "CLI",
+      "모델관리",
+      "로컬AI",
+      "메모리"
+    ],
+    "description": "pull·run·ls·ps와 stop·rm의 역할을 구분하고 모델의 저장 상태와 실행 상태를 기록합니다.",
+    "sources": [
+      {
+        "title": "Ollama CLI 공식 명령 목록",
+        "url": "https://docs.ollama.com/cli"
+      },
+      {
+        "title": "Ollama 메모리 유지와 실행 상태 안내",
+        "url": "https://docs.ollama.com/faq"
+      }
+    ],
+    "execution_status": "공식 문서 확인 및 원고 구조·규칙 검사 완료. 모델 설치·호출·앱 UI 실습은 미실행."
+  },
+  {
+    "id": "AI-D052-1",
+    "title": "LM Studio 사용법: 모델 다운로드와 메모리 로드를 구분하기",
+    "tags": [
+      "LMStudio",
+      "로컬LLM",
+      "모델다운로드",
+      "GUI",
+      "메모요약"
+    ],
+    "description": "LM Studio에서 모델 검색, 다운로드, 메모리 로드와 첫 대화를 연결하고 원문 보존을 확인합니다.",
+    "sources": [
+      {
+        "title": "LM Studio 시작 안내",
+        "url": "https://lmstudio.ai/docs/app/basics"
+      },
+      {
+        "title": "LM Studio 모델 다운로드 안내",
+        "url": "https://lmstudio.ai/docs/app/basics/download-model"
+      },
+      {
+        "title": "LM Studio 시스템 요구 사항",
+        "url": "https://lmstudio.ai/docs/app/system-requirements"
+      }
+    ],
+    "execution_status": "공식 문서 확인 및 원고 구조·규칙 검사 완료. 모델 설치·호출·앱 UI 실습은 미실행."
+  },
+  {
+    "id": "AI-D052-2",
+    "title": "LM Studio와 Ollama 비교: 같은 조건으로 사용 흐름 평가하기",
+    "tags": [
+      "LMStudio",
+      "Ollama",
+      "로컬AI비교",
+      "모델평가",
+      "AI도구"
+    ],
+    "description": "Ollama와 LM Studio의 사용 흐름을 같은 모델·입력 조건으로 비교하는 기준표를 만듭니다.",
+    "sources": [
+      {
+        "title": "LM Studio 개발자 기능 안내",
+        "url": "https://lmstudio.ai/docs/developer"
+      },
+      {
+        "title": "Ollama CLI 공식 문서",
+        "url": "https://docs.ollama.com/cli"
+      },
+      {
+        "title": "LM Studio 기본 사용 흐름",
+        "url": "https://lmstudio.ai/docs/app/basics"
+      }
+    ],
+    "execution_status": "공식 문서 확인 및 원고 구조·규칙 검사 완료. 모델 설치·호출·앱 UI 실습은 미실행."
+  },
+  {
+    "id": "AI-D053-1",
+    "title": "로컬 모델 크기 고르기: 7B·12B·70B와 메모리의 관계",
+    "tags": [
+      "모델크기",
+      "파라미터",
+      "로컬LLM",
+      "메모리",
+      "양자화"
+    ],
+    "description": "7B·12B·70B의 의미와 단순 가중치 계산, 실제 실행 메모리의 차이를 알아봅니다.",
+    "sources": [
+      {
+        "title": "Hugging Face 양자화 개요",
+        "url": "https://huggingface.co/docs/transformers/v5.8.0/quantization/overview"
+      },
+      {
+        "title": "Ollama 문맥 길이와 메모리 안내",
+        "url": "https://docs.ollama.com/context-length"
+      }
+    ],
+    "execution_status": "공식 문서 확인 및 원고 구조·규칙 검사 완료. 모델 설치·호출·앱 UI 실습은 미실행."
+  },
+  {
+    "id": "AI-D053-2",
+    "title": "Windows RAM·GPU 확인하기: 로컬 AI용 사양 기록표 만들기",
+    "tags": [
+      "윈도우사양",
+      "RAM",
+      "GPU",
+      "VRAM",
+      "로컬AI"
+    ],
+    "description": "Windows 시스템 정보와 작업 관리자로 RAM·GPU·전용 및 공유 메모리를 구분해 기록합니다.",
+    "sources": [
+      {
+        "title": "Microsoft Windows 지원 도구와 작업 관리자 안내",
+        "url": "https://support.microsoft.com/en-au/accessibility/windows/use-a-screen-reader-to-navigate-windows-support-tools"
+      },
+      {
+        "title": "Microsoft 작업 관리자의 GPU 메모리 설명",
+        "url": "https://devblogs.microsoft.com/directx/gpus-in-the-task-manager/"
+      },
+      {
+        "title": "Ollama 하드웨어 지원",
+        "url": "https://docs.ollama.com/gpu"
+      }
+    ],
+    "execution_status": "공식 문서 확인 및 원고 구조·규칙 검사 완료. 모델 설치·호출·앱 UI 실습은 미실행."
+  },
+  {
+    "id": "AI-D054-1",
+    "title": "로컬 LLM이 느릴 때: 로드 시간·GPU·문맥 길이 점검하기",
+    "tags": [
+      "Ollama",
+      "응답속도",
+      "GPU",
+      "문맥길이",
+      "로컬LLM"
+    ],
+    "description": "첫 로드와 반복 요청, GPU 배치와 문맥 길이를 나누어 로컬 모델의 느린 응답을 진단합니다.",
+    "sources": [
+      {
+        "title": "Ollama GPU 배치와 모델 메모리 안내",
+        "url": "https://docs.ollama.com/faq"
+      },
+      {
+        "title": "Ollama 문맥 길이 안내",
+        "url": "https://docs.ollama.com/context-length"
+      },
+      {
+        "title": "Ollama 하드웨어 지원 조건",
+        "url": "https://docs.ollama.com/gpu"
+      }
+    ],
+    "execution_status": "공식 문서 확인 및 원고 구조·규칙 검사 완료. 모델 설치·호출·앱 UI 실습은 미실행."
+  },
+  {
+    "id": "AI-D054-2",
+    "title": "모델 양자화란? 파일 크기가 줄어드는 이유와 품질 비교법",
+    "tags": [
+      "양자화",
+      "모델정밀도",
+      "모델평가",
+      "로컬LLM",
+      "메모리"
+    ],
+    "description": "양자화가 파일 크기를 줄이는 원리를 이해하고 같은 원본 모델의 사실 보존을 비교합니다.",
+    "sources": [
+      {
+        "title": "Hugging Face 양자화 개요",
+        "url": "https://huggingface.co/docs/transformers/v5.8.0/quantization/overview"
+      },
+      {
+        "title": "LM Studio 양자화 파일 선택 안내",
+        "url": "https://lmstudio.ai/docs/app/basics/download-model"
+      }
+    ],
+    "execution_status": "공식 문서 확인 및 원고 구조·규칙 검사 완료. 모델 설치·호출·앱 UI 실습은 미실행."
+  },
+  {
+    "id": "AI-D055-1",
+    "title": "로컬 LLM으로 문서 요약하기: 가상 자료로 오프라인 절차 검증",
+    "tags": [
+      "오프라인AI",
+      "문서요약",
+      "가상데이터",
+      "로컬LLM",
+      "데이터보관"
+    ],
+    "description": "가상 내부 메모로 오프라인 요약의 처리 경로와 예정·확정·미정 정보의 보존을 확인합니다.",
+    "sources": [
+      {
+        "title": "LM Studio 오프라인 기능과 연결이 필요한 작업",
+        "url": "https://lmstudio.ai/docs/app/offline"
+      },
+      {
+        "title": "Ollama 로컬 실행과 클라우드 비활성화 안내",
+        "url": "https://docs.ollama.com/faq"
+      }
+    ],
+    "execution_status": "공식 문서 확인 및 원고 구조·규칙 검사 완료. 모델 설치·호출·앱 UI 실습은 미실행."
+  },
+  {
+    "id": "AI-D055-2",
+    "title": "오프라인 AI의 한계: 최신 정보와 외부 작업을 구분하기",
+    "tags": [
+      "오프라인AI",
+      "최신정보",
+      "도구실행",
+      "근거검증",
+      "로컬LLM"
+    ],
+    "description": "오프라인 분석과 최신 근거 조회, 메일 초안과 실제 발송의 경계를 다섯 요청으로 구분합니다.",
+    "sources": [
+      {
+        "title": "LM Studio 연결이 필요한 작업 안내",
+        "url": "https://lmstudio.ai/docs/app/offline"
+      },
+      {
+        "title": "Ollama 클라우드 기능과 로컬 실행 안내",
+        "url": "https://docs.ollama.com/faq"
+      }
+    ],
+    "execution_status": "공식 문서 확인 및 원고 구조·규칙 검사 완료. 모델 설치·호출·앱 UI 실습은 미실행."
+  },
+  {
+    "id": "AI-D056-1",
+    "title": "클라우드 AI와 로컬 AI 선택 기준: 재현 가능한 주간 기록 만들기",
+    "tags": [
+      "로컬AI",
+      "클라우드AI",
+      "성능기록",
+      "Python",
+      "Ollama"
+    ],
+    "description": "Ollama 요청의 실제 출력과 전체 대기 시간을 남기는 예제로 로컬·클라우드 선택 근거를 정리합니다.",
+    "sources": [
+      {
+        "title": "Ollama CLI 실행 명령",
+        "url": "https://docs.ollama.com/cli"
+      },
+      {
+        "title": "Python subprocess 공식 문서",
+        "url": "https://docs.python.org/3/library/subprocess.html"
+      },
+      {
+        "title": "Python 시간 측정 함수",
+        "url": "https://docs.python.org/3/library/time.html"
+      }
+    ],
+    "execution_status": "원고 Python 블록 구문 검사와 subprocess 모의 정상·명령오류·시간초과·실행파일누락 4분기 통과. 실제 모델 호출·속도 측정은 미실행."
+  },
+  {
+    "id": "AI-D056-2",
+    "title": "로컬 AI와 클라우드 AI 선택 퀴즈: 다섯 상황의 근거 찾기",
+    "tags": [
+      "로컬AI퀴즈",
+      "클라우드AI",
+      "모델선택",
+      "양자화",
+      "실행검증"
+    ],
+    "description": "데이터 경로·메모리·양자화·최신성·실행 완료의 다섯 상황을 판정하며 8주차를 복습합니다.",
+    "sources": [
+      {
+        "title": "Ollama 로컬 실행과 메모리 안내",
+        "url": "https://docs.ollama.com/faq"
+      },
+      {
+        "title": "LM Studio 오프라인 동작 범위",
+        "url": "https://lmstudio.ai/docs/app/offline"
+      },
+      {
+        "title": "Hugging Face 양자화 개요",
+        "url": "https://huggingface.co/docs/transformers/v5.8.0/quantization/overview"
+      }
+    ],
+    "execution_status": "공식 문서 확인 및 원고 구조·규칙 검사 완료. 모델 설치·호출·앱 UI 실습은 미실행."
+  }
+]

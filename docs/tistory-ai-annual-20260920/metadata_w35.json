@@ -1,0 +1,232 @@
+[
+  {
+    "id": "AI-D239-1",
+    "title": "에이전트 실행기를 API 경계로 감싸기: 요청 계약과 실행 로직 분리하기",
+    "tags": [
+      "API경계",
+      "요청계약",
+      "실행기",
+      "Python",
+      "입력검증"
+    ],
+    "description": "공개 입력 계약을 합성 실행기 앞에 두고 잘못된 요청이 실행기에 도달하지 않는지 검사해요.",
+    "sources": [],
+    "execution_status": "본문 합성 Python 예제 로컬 실행 통과; WSGI는 인프로세스 검사; 실제 소켓·모델·인증·배포 미검증"
+  },
+  {
+    "id": "AI-D239-2",
+    "title": "대화 UI와 서버 API의 책임: 화면 검증과 실행 권한을 나누는 설계",
+    "tags": [
+      "대화UI",
+      "서버API",
+      "책임분리",
+      "인증주체",
+      "작업상태"
+    ],
+    "description": "대화 UI의 안내와 서버의 입력·권한 집행을 나누고 작업 상태 표시의 근거를 연결해요.",
+    "sources": [],
+    "execution_status": "자체 API 설계·합성 판단 실습; 구조 검사 통과, 실제 운영·배포 성과 미주장"
+  },
+  {
+    "id": "AI-D240-1",
+    "title": "API 요청 크기와 JSON 형식 제한: 바이트 검사와 업무 입력 검증 나누기",
+    "tags": [
+      "JSON검증",
+      "요청크기",
+      "중복키",
+      "Python",
+      "입력계약"
+    ],
+    "description": "JSON 본문의 바이트·UTF-8·중복 키·필드·문자 길이를 순서대로 검사하고 실제 수신 제한과 구분해요.",
+    "sources": [
+      {
+        "title": "Python json 공식 문서",
+        "url": "https://docs.python.org/3/library/json.html"
+      }
+    ],
+    "execution_status": "본문 합성 Python 예제 로컬 실행 통과; WSGI는 인프로세스 검사; 실제 소켓·모델·인증·배포 미검증"
+  },
+  {
+    "id": "AI-D240-2",
+    "title": "파일 업로드 API를 열기 전 정할 조건: 형식·크기·보관·처리 범위",
+    "tags": [
+      "파일업로드",
+      "형식검증",
+      "수신제한",
+      "소유자권한",
+      "파일수명"
+    ],
+    "description": "업로드의 이름·내용·처리 크기·소유자·보관 조건을 카드로 정리하고 확장자 검사 한계를 살펴봐요.",
+    "sources": [
+      {
+        "title": "OWASP File Upload Cheat Sheet",
+        "url": "https://cheatsheetseries.owasp.org/cheatsheets/File_Upload_Cheat_Sheet.html"
+      }
+    ],
+    "execution_status": "자체 API 설계·합성 판단 실습; 구조 검사 통과, 실제 운영·배포 성과 미주장"
+  },
+  {
+    "id": "AI-D241-1",
+    "title": "장기 실행 작업의 상태 조회 만들기: 작업 ID와 소유자를 함께 확인하기",
+    "tags": [
+      "장기작업",
+      "상태조회",
+      "소유자검사",
+      "Python",
+      "상태전이"
+    ],
+    "description": "합성 작업의 상태 전이와 소유자 조회를 검사하고 접수 응답·완료·영속성의 차이를 구분해요.",
+    "sources": [
+      {
+        "title": "RFC 9110 HTTP Semantics",
+        "url": "https://www.rfc-editor.org/rfc/rfc9110.html#name-202-accepted"
+      }
+    ],
+    "execution_status": "본문 합성 Python 예제 로컬 실행 통과; WSGI는 인프로세스 검사; 실제 소켓·모델·인증·배포 미검증"
+  },
+  {
+    "id": "AI-D241-2",
+    "title": "긴 HTTP 요청과 작업 상태 조회 비교: 연결 수명과 작업 수명 나누기",
+    "tags": [
+      "HTTP수명",
+      "상태조회",
+      "비동기작업",
+      "조회비용",
+      "취소계약"
+    ],
+    "description": "합성 시간표로 단일 응답과 접수·조회 방식을 비교하고 연결 종료·취소·중복 실행의 계약을 정리해요.",
+    "sources": [],
+    "execution_status": "자체 API 설계·합성 판단 실습; 구조 검사 통과, 실제 운영·배포 성과 미주장"
+  },
+  {
+    "id": "AI-D242-1",
+    "title": "동시 사용자와 취소 요청 테스트: 한 작업의 취소가 다른 작업에 번지지 않게 하기",
+    "tags": [
+      "취소테스트",
+      "동시사용자",
+      "asyncio",
+      "Python",
+      "비간섭검사"
+    ],
+    "description": "두 asyncio 합성 작업에서 타 사용자 취소를 거부하고 한 작업 취소 뒤 다른 작업의 정상 완료를 확인해요.",
+    "sources": [
+      {
+        "title": "Python asyncio 태스크 공식 문서",
+        "url": "https://docs.python.org/3/library/asyncio-task.html"
+      }
+    ],
+    "execution_status": "본문 합성 Python 예제 로컬 실행 통과; WSGI는 인프로세스 검사; 실제 소켓·모델·인증·배포 미검증"
+  },
+  {
+    "id": "AI-D242-2",
+    "title": "사용자 상태가 섞이는 API 오류: 전역 변수와 잘못된 조회 범위 점검하기",
+    "tags": [
+      "사용자격리",
+      "전역상태",
+      "작업ID",
+      "캐시범위",
+      "API권한"
+    ],
+    "description": "전역 현재 작업의 덮어쓰기와 캐시 범위를 합성 순서표로 재현하고 작업 키·소유자 인가를 연결해요.",
+    "sources": [],
+    "execution_status": "자체 API 설계·합성 판단 실습; 구조 검사 통과, 실제 운영·배포 성과 미주장"
+  },
+  {
+    "id": "AI-D243-1",
+    "title": "API 계약과 오류 응답 문서화: 클라이언트가 판단할 수 있는 약속 만들기",
+    "tags": [
+      "API계약",
+      "오류응답",
+      "상태코드",
+      "Python",
+      "추적참조"
+    ],
+    "description": "요청·응답·오류 계약을 문서화하고 HTTP 상태와 업무 코드, 추적 참조의 역할을 나누어요.",
+    "sources": [
+      {
+        "title": "RFC 9110 HTTP Semantics",
+        "url": "https://www.rfc-editor.org/rfc/rfc9110.html"
+      }
+    ],
+    "execution_status": "본문 합성 Python 예제 로컬 실행 통과; WSGI는 인프로세스 검사; 실제 소켓·모델·인증·배포 미검증"
+  },
+  {
+    "id": "AI-D243-2",
+    "title": "내부 오류를 API 응답에 그대로 넣지 않기: 진단 정보와 사용자 안내 분리하기",
+    "tags": [
+      "내부오류",
+      "정보노출",
+      "진단로그",
+      "사용자안내",
+      "API보안"
+    ],
+    "description": "내부 예외를 사용자 안내와 진단 기록으로 나누고 원문·설정 노출을 줄이는 오류 범위표를 만들어요.",
+    "sources": [],
+    "execution_status": "자체 API 설계·합성 판단 실습; 구조 검사 통과, 실제 운영·배포 성과 미주장"
+  },
+  {
+    "id": "AI-D244-1",
+    "title": "로컬 WSGI API 데모 만들기: JSON 요청과 클라이언트 응답을 함께 검사하기",
+    "tags": [
+      "WSGI",
+      "로컬API",
+      "클라이언트검사",
+      "Python",
+      "요청응답"
+    ],
+    "description": "표준 WSGI 앱과 프로세스 내부 클라이언트로 JSON 상태·헤더·본문 및 실패 입력을 실행 검사해요.",
+    "sources": [
+      {
+        "title": "Python wsgiref 공식 문서",
+        "url": "https://docs.python.org/3/library/wsgiref.html"
+      },
+      {
+        "title": "PEP 3333 WSGI 규약",
+        "url": "https://peps.python.org/pep-3333/"
+      }
+    ],
+    "execution_status": "본문 합성 Python 예제 로컬 실행 통과; WSGI는 인프로세스 검사; 실제 소켓·모델·인증·배포 미검증"
+  },
+  {
+    "id": "AI-D244-2",
+    "title": "로컬 API 성공과 운영 배포 준비의 차이: 남은 경계를 검증 작업으로 바꾸기",
+    "tags": [
+      "배포준비",
+      "검증범위",
+      "로컬데모",
+      "운영전제",
+      "API서빙"
+    ],
+    "description": "로컬 계약 통과와 네트워크·인증·영속성·관측의 남은 검증을 구분해 배포 준비 범위표를 작성해요.",
+    "sources": [],
+    "execution_status": "자체 API 설계·합성 판단 실습; 구조 검사 통과, 실제 운영·배포 성과 미주장"
+  },
+  {
+    "id": "AI-D245-1",
+    "title": "W35 API 서빙 프로젝트 정리: 입력·상태·취소·오류 계약과 로컬 검증",
+    "tags": [
+      "API프로젝트",
+      "README",
+      "검증기록",
+      "공개계약",
+      "로컬실행"
+    ],
+    "description": "입력·상태·취소·오류·WSGI 산출물을 README로 연결하고 합성 실행과 실제 배포의 범위를 나눠요.",
+    "sources": [],
+    "execution_status": "자체 API 설계·합성 판단 실습; 구조 검사 통과, 실제 운영·배포 성과 미주장"
+  },
+  {
+    "id": "AI-D245-2",
+    "title": "W35 API 서빙 퀴즈: 입력·소유자·취소·응답 계약 판단 점검",
+    "tags": [
+      "API퀴즈",
+      "셀프점검",
+      "입력검증",
+      "사용자격리",
+      "실행근거"
+    ],
+    "description": "여섯 합성 상황으로 UI·JSON·접수·소유자·취소·로컬 배포의 판단과 필요한 증거를 점검해요.",
+    "sources": [],
+    "execution_status": "자체 API 설계·합성 판단 실습; 구조 검사 통과, 실제 운영·배포 성과 미주장"
+  }
+]

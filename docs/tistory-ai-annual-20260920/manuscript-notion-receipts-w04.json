@@ -1,0 +1,223 @@
+{
+  "hub": {
+    "id": "3e1ae940-8624-8167-a1a0-ea8240341e8c",
+    "url": "https://app.notion.com/p/3e1ae94086248167a1a0ea8240341e8c?pvs=204",
+    "properties": {
+      "title": "W4 본문 원고 · Day22~28 · 티스토리 14편"
+    }
+  },
+  "pages": [
+    {
+      "id": "3e1ae940-8624-8145-981d-f219dab22fe7",
+      "url": "https://app.notion.com/p/3e1ae94086248145981df219dab22fe7?pvs=204",
+      "properties": {
+        "title": "AI-D022-1 | 회사 자료를 AI에 입력하기 전 확인할 것: PII 스캐너 설계 시작"
+      }
+    },
+    {
+      "id": "3e1ae940-8624-8173-86ca-df72cf72e353",
+      "url": "https://app.notion.com/p/3e1ae9408624817386cadf72cf72e353?pvs=204",
+      "properties": {
+        "title": "AI-D022-2 | 무료 AI 서비스와 데이터 처리: 가격만으로 개인정보 정책 판단하지 않기"
+      }
+    },
+    {
+      "id": "3e1ae940-8624-81e8-b627-f0f3ba4c8a8e",
+      "url": "https://app.notion.com/p/3e1ae940862481e8b627f0f3ba4c8a8e?pvs=204",
+      "properties": {
+        "title": "AI-D023-1 | 샌드박스란? AI 스캐너를 제한된 테스트 환경에서 실행하는 이유"
+      }
+    },
+    {
+      "id": "3e1ae940-8624-8174-add3-f418a61a0eb6",
+      "url": "https://app.notion.com/p/3e1ae94086248174add3f418a61a0eb6?pvs=204",
+      "properties": {
+        "title": "AI-D023-2 | AI 에이전트 파일 권한 정하기: 필요한 폴더와 행동만 허용하는 방법"
+      }
+    },
+    {
+      "id": "3e1ae940-8624-8189-80f3-f3660d37928d",
+      "url": "https://app.notion.com/p/3e1ae9408624818980f3f3660d37928d?pvs=204",
+      "properties": {
+        "title": "AI-D024-1 | 프롬프트 인젝션이란? 정규식 탐지로 확인할 수 있는 범위"
+      }
+    },
+    {
+      "id": "3e1ae940-8624-81f2-aff1-f47d35cb4676",
+      "url": "https://app.notion.com/p/3e1ae940862481f2aff1f47d35cb4676?pvs=204",
+      "properties": {
+        "title": "AI-D024-2 | 이메일 속 지시가 AI 행동을 바꾸는 이유: EchoLeak 사례 읽기"
+      }
+    },
+    {
+      "id": "3e1ae940-8624-81df-83c6-c1a432db2db7",
+      "url": "https://app.notion.com/p/3e1ae940862481df83c6c1a432db2db7?pvs=204",
+      "properties": {
+        "title": "AI-D025-1 | PII 정규식 만들기: 이메일·전화번호 후보 찾기와 한계"
+      }
+    },
+    {
+      "id": "3e1ae940-8624-812e-9d4d-d759251751b3",
+      "url": "https://app.notion.com/p/3e1ae9408624812e9d4dd759251751b3?pvs=204",
+      "properties": {
+        "title": "AI-D025-2 | 회사 AI 사용 규칙 만들기: 데이터·도구·행동·검토 기준 정하기"
+      }
+    },
+    {
+      "id": "3e1ae940-8624-815f-bfba-f45ee0471554",
+      "url": "https://app.notion.com/p/3e1ae9408624815fbfbaf45ee0471554?pvs=204",
+      "properties": {
+        "title": "AI-D026-1 | AI 데이터 보관 정책 비교표 만들기: 스캐너 보고서에 남길 정보"
+      }
+    },
+    {
+      "id": "3e1ae940-8624-81c3-85e8-d99e6b8ea6e6",
+      "url": "https://app.notion.com/p/3e1ae940862481c385e8d99e6b8ea6e6?pvs=204",
+      "properties": {
+        "title": "AI-D026-2 | AI가 만든 글의 저작권: 이용 약관과 사람의 창작을 구분하기"
+      }
+    },
+    {
+      "id": "3e1ae940-8624-81ca-9405-f74845e9b06d",
+      "url": "https://app.notion.com/p/3e1ae940862481ca9405f74845e9b06d?pvs=204",
+      "properties": {
+        "title": "AI-D027-1 | PII 스캐너 보안 검토: CLI 연결 전에 입력·출력·실패 기준 확인하기"
+      }
+    },
+    {
+      "id": "3e1ae940-8624-8194-90b3-fc028aad58c3",
+      "url": "https://app.notion.com/p/3e1ae9408624819490b3fc028aad58c3?pvs=204",
+      "properties": {
+        "title": "AI-D027-2 | 공개 AI 보안 사례 3가지: 서비스 오류·인젝션·도구 악용 구분하기"
+      }
+    },
+    {
+      "id": "3e1ae940-8624-8130-82a6-ee836a92cd77",
+      "url": "https://app.notion.com/p/3e1ae9408624813082a6ee836a92cd77?pvs=204",
+      "properties": {
+        "title": "AI-D028-1 | AI 학습 첫 달 프로젝트 회고: 산출물과 검증 범위 연결하기"
+      }
+    },
+    {
+      "id": "3e1ae940-8624-81fc-911d-d816723cd574",
+      "url": "https://app.notion.com/p/3e1ae940862481fc911dd816723cd574?pvs=204",
+      "properties": {
+        "title": "AI-D028-2 | AI 입문 4주 용어 정리: 토큰·프롬프트·검증·권한 셀프 테스트"
+      }
+    }
+  ],
+  "readback": [
+    {
+      "id": "3e1ae940-8624-8145-981d-f219dab22fe7",
+      "qa": 3,
+      "exercise": true,
+      "settings": true,
+      "conclusion": true,
+      "truncated": false
+    },
+    {
+      "id": "3e1ae940-8624-8173-86ca-df72cf72e353",
+      "qa": 3,
+      "exercise": true,
+      "settings": true,
+      "conclusion": true,
+      "truncated": false
+    },
+    {
+      "id": "3e1ae940-8624-81e8-b627-f0f3ba4c8a8e",
+      "qa": 3,
+      "exercise": true,
+      "settings": true,
+      "conclusion": true,
+      "truncated": false
+    },
+    {
+      "id": "3e1ae940-8624-8174-add3-f418a61a0eb6",
+      "qa": 3,
+      "exercise": true,
+      "settings": true,
+      "conclusion": true,
+      "truncated": false
+    },
+    {
+      "id": "3e1ae940-8624-8189-80f3-f3660d37928d",
+      "qa": 3,
+      "exercise": true,
+      "settings": true,
+      "conclusion": true,
+      "truncated": false
+    },
+    {
+      "id": "3e1ae940-8624-81f2-aff1-f47d35cb4676",
+      "qa": 3,
+      "exercise": true,
+      "settings": true,
+      "conclusion": true,
+      "truncated": false
+    },
+    {
+      "id": "3e1ae940-8624-81df-83c6-c1a432db2db7",
+      "qa": 3,
+      "exercise": true,
+      "settings": true,
+      "conclusion": true,
+      "truncated": false
+    },
+    {
+      "id": "3e1ae940-8624-812e-9d4d-d759251751b3",
+      "qa": 3,
+      "exercise": true,
+      "settings": true,
+      "conclusion": true,
+      "truncated": false
+    },
+    {
+      "id": "3e1ae940-8624-815f-bfba-f45ee0471554",
+      "qa": 3,
+      "exercise": true,
+      "settings": true,
+      "conclusion": true,
+      "truncated": false
+    },
+    {
+      "id": "3e1ae940-8624-81c3-85e8-d99e6b8ea6e6",
+      "qa": 3,
+      "exercise": true,
+      "settings": true,
+      "conclusion": true,
+      "truncated": false
+    },
+    {
+      "id": "3e1ae940-8624-81ca-9405-f74845e9b06d",
+      "qa": 3,
+      "exercise": true,
+      "settings": true,
+      "conclusion": true,
+      "truncated": false
+    },
+    {
+      "id": "3e1ae940-8624-8194-90b3-fc028aad58c3",
+      "qa": 3,
+      "exercise": true,
+      "settings": true,
+      "conclusion": true,
+      "truncated": false
+    },
+    {
+      "id": "3e1ae940-8624-8130-82a6-ee836a92cd77",
+      "qa": 3,
+      "exercise": true,
+      "settings": true,
+      "conclusion": true,
+      "truncated": false
+    },
+    {
+      "id": "3e1ae940-8624-81fc-911d-d816723cd574",
+      "qa": 3,
+      "exercise": true,
+      "settings": true,
+      "conclusion": true,
+      "truncated": false
+    }
+  ]
+}

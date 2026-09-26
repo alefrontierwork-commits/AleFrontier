@@ -1,0 +1,132 @@
+﻿<p>검색 결과 첫 줄이 현재 작업과 다른 프로젝트의 기억이라면 문장 유사도만 높아도 사용할 수 없어요. 검색 전 자격 필터와 필터 통과 후 순위를 나눠보세요. 이번 코드는 작은 합성 메모리에서 단어 겹침을 계산하며 벡터 데이터베이스나 모델 API를 사용하지 않아요.</p>
+
+<blockquote>
+  <p>이 글에서 배울 내용: 사전 필터, 단순 관련성 점수, 동점 정렬, 빈 검색 결과.</p>
+</blockquote>
+
+<h2>검색기의 세 가지 판단 단계</h2>
+
+<h3>사용할 수 없는 기억을 먼저 제외해요</h3>
+
+<p>현재 프로젝트와 다르거나 삭제됐거나 만료된 기억은 순위 계산에서 제외해요. 출처가 비어 있는 후보도 이 예제에서는 사용하지 않아요. 관련성 점수가 높다는 이유로 이러한 조건을 완화하지 않아요. 검색 자격을 코드의 별도 조건으로 표현하면 검사하기 쉬워요. 실제 접근 권한은 별도 보안 경로에서 확인해야 하며 project 필드 비교만으로 대체되지 않아요.</p>
+
+<h3>관련성 점수의 의미를 작게 정의해요</h3>
+
+<p>이 예제는 질문과 본문의 영문 단어 집합이 겹치는 개수를 사용해요. 같은 단어가 많이 겹치면 단순 점수가 높아져요. 동의어와 부정과 문맥을 이해하지 못하므로 의미 검색 성능을 주장할 수 없어요. 방식이 단순한 대신 점수가 왜 나왔는지 설명하기 쉬워요. 한국어 형태소 처리나 임베딩 검색을 추가하면 그 방식에 맞는 평가가 필요해요.</p>
+
+<h3>반환 결과에도 출처를 남겨요</h3>
+
+<p>본문만 돌려주면 다음 단계에서 유효성이나 출처를 다시 확인하기 어려워요. memory<em>id와 source</em>id와 프로젝트를 결과에 유지해요. 같은 점수에서는 식별자로 정렬해 시험 결과가 흔들리지 않게 해요. 관련 후보가 없으면 빈 목록을 반환해 없는 근거를 만들어내지 않아요. 상위 개수 제한은 후보 자격을 바꾸지 않고 반환량만 조절해요.</p>
+
+<h2>실습: 관련 있지만 만료된 기억을 제외하고 현재 후보 찾기</h2>
+
+<p>입력은 합성 영문 문장 네 개와 고정된 UTC 시각이에요. 2000년 날짜는 시험용 기준이에요. retrieve_memory.py에 코드를 저장해 필터와 순위를 검사해요.</p>
+
+<p>① 질문을 example limit로 정해요. 현재 프로젝트의 유효 후보와 다른 프로젝트 후보와 삭제·만료 후보를 함께 넣어요. 점수 계산 전에 자격 필터가 적용되는지 확인할 입력이에요.</p>
+
+<div class="codehilite">
+<pre><span></span><code><span class="kn">import</span><span class="w"> </span><span class="nn">re</span>
+<span class="kn">from</span><span class="w"> </span><span class="nn">datetime</span><span class="w"> </span><span class="kn">import</span> <span class="n">datetime</span><span class="p">,</span> <span class="n">timedelta</span><span class="p">,</span> <span class="n">timezone</span>
+
+<span class="k">def</span><span class="w"> </span><span class="nf">words</span><span class="p">(</span><span class="n">text</span><span class="p">):</span>
+    <span class="k">return</span> <span class="nb">set</span><span class="p">(</span><span class="n">re</span><span class="o">.</span><span class="n">findall</span><span class="p">(</span><span class="sa">r</span><span class="s2">&quot;[a-z]+&quot;</span><span class="p">,</span> <span class="n">text</span><span class="o">.</span><span class="n">lower</span><span class="p">()))</span>
+
+<span class="k">def</span><span class="w"> </span><span class="nf">retrieve</span><span class="p">(</span><span class="n">records</span><span class="p">,</span> <span class="n">project</span><span class="p">,</span> <span class="n">query</span><span class="p">,</span> <span class="n">now</span><span class="p">,</span> <span class="n">limit</span><span class="o">=</span><span class="mi">3</span><span class="p">):</span>
+    <span class="k">if</span> <span class="nb">type</span><span class="p">(</span><span class="n">limit</span><span class="p">)</span> <span class="ow">is</span> <span class="ow">not</span> <span class="nb">int</span> <span class="ow">or</span> <span class="n">limit</span> <span class="o">&lt;</span> <span class="mi">0</span><span class="p">:</span>
+        <span class="k">raise</span> <span class="ne">ValueError</span><span class="p">(</span><span class="s2">&quot;invalid limit&quot;</span><span class="p">)</span>
+    <span class="k">if</span> <span class="ow">not</span> <span class="nb">isinstance</span><span class="p">(</span><span class="n">now</span><span class="p">,</span> <span class="n">datetime</span><span class="p">)</span> <span class="ow">or</span> <span class="n">now</span><span class="o">.</span><span class="n">utcoffset</span><span class="p">()</span> <span class="ow">is</span> <span class="kc">None</span><span class="p">:</span>
+        <span class="k">raise</span> <span class="ne">ValueError</span><span class="p">(</span><span class="s2">&quot;timezone required&quot;</span><span class="p">)</span>
+    <span class="n">scored</span> <span class="o">=</span> <span class="p">[]</span>
+    <span class="k">for</span> <span class="n">record</span> <span class="ow">in</span> <span class="n">records</span><span class="p">:</span>
+        <span class="k">if</span> <span class="n">record</span><span class="p">[</span><span class="s2">&quot;project&quot;</span><span class="p">]</span> <span class="o">!=</span> <span class="n">project</span> <span class="ow">or</span> <span class="n">record</span><span class="p">[</span><span class="s2">&quot;status&quot;</span><span class="p">]</span> <span class="o">!=</span> <span class="s2">&quot;active&quot;</span><span class="p">:</span>
+            <span class="k">continue</span>
+        <span class="k">if</span> <span class="ow">not</span> <span class="n">record</span><span class="p">[</span><span class="s2">&quot;source_id&quot;</span><span class="p">]:</span>
+            <span class="k">continue</span>
+        <span class="n">start</span><span class="p">,</span> <span class="n">end</span> <span class="o">=</span> <span class="n">record</span><span class="p">[</span><span class="s2">&quot;start&quot;</span><span class="p">],</span> <span class="n">record</span><span class="p">[</span><span class="s2">&quot;end&quot;</span><span class="p">]</span>
+        <span class="k">if</span> <span class="nb">any</span><span class="p">(</span><span class="ow">not</span> <span class="nb">isinstance</span><span class="p">(</span><span class="n">x</span><span class="p">,</span> <span class="n">datetime</span><span class="p">)</span> <span class="ow">or</span> <span class="n">x</span><span class="o">.</span><span class="n">utcoffset</span><span class="p">()</span> <span class="ow">is</span> <span class="kc">None</span> <span class="k">for</span> <span class="n">x</span> <span class="ow">in</span> <span class="p">(</span><span class="n">start</span><span class="p">,</span> <span class="n">end</span><span class="p">)):</span>
+            <span class="k">continue</span>
+        <span class="k">if</span> <span class="ow">not</span> <span class="n">start</span> <span class="o">&lt;=</span> <span class="n">now</span> <span class="o">&lt;</span> <span class="n">end</span><span class="p">:</span>
+            <span class="k">continue</span>
+        <span class="n">score</span> <span class="o">=</span> <span class="nb">len</span><span class="p">(</span><span class="n">words</span><span class="p">(</span><span class="n">query</span><span class="p">)</span> <span class="o">&amp;</span> <span class="n">words</span><span class="p">(</span><span class="n">record</span><span class="p">[</span><span class="s2">&quot;text&quot;</span><span class="p">]))</span>
+        <span class="k">if</span> <span class="n">score</span><span class="p">:</span>
+            <span class="n">scored</span><span class="o">.</span><span class="n">append</span><span class="p">((</span><span class="n">score</span><span class="p">,</span> <span class="n">record</span><span class="p">[</span><span class="s2">&quot;id&quot;</span><span class="p">],</span> <span class="nb">dict</span><span class="p">(</span><span class="n">record</span><span class="p">)))</span>
+    <span class="n">scored</span><span class="o">.</span><span class="n">sort</span><span class="p">(</span><span class="n">key</span><span class="o">=</span><span class="k">lambda</span> <span class="n">x</span><span class="p">:</span> <span class="p">(</span><span class="o">-</span><span class="n">x</span><span class="p">[</span><span class="mi">0</span><span class="p">],</span> <span class="n">x</span><span class="p">[</span><span class="mi">1</span><span class="p">]))</span>
+    <span class="k">return</span> <span class="p">[{</span><span class="s2">&quot;score&quot;</span><span class="p">:</span> <span class="n">score</span><span class="p">,</span> <span class="s2">&quot;memory&quot;</span><span class="p">:</span> <span class="n">record</span><span class="p">}</span> <span class="k">for</span> <span class="n">score</span><span class="p">,</span> <span class="n">_</span><span class="p">,</span> <span class="n">record</span> <span class="ow">in</span> <span class="n">scored</span><span class="p">[:</span><span class="n">limit</span><span class="p">]]</span>
+
+<span class="n">now</span> <span class="o">=</span> <span class="n">datetime</span><span class="p">(</span><span class="mi">2000</span><span class="p">,</span> <span class="mi">1</span><span class="p">,</span> <span class="mi">1</span><span class="p">,</span> <span class="mi">12</span><span class="p">,</span> <span class="n">tzinfo</span><span class="o">=</span><span class="n">timezone</span><span class="o">.</span><span class="n">utc</span><span class="p">)</span>
+<span class="n">base</span> <span class="o">=</span> <span class="p">{</span><span class="s2">&quot;project&quot;</span><span class="p">:</span> <span class="s2">&quot;A&quot;</span><span class="p">,</span> <span class="s2">&quot;status&quot;</span><span class="p">:</span> <span class="s2">&quot;active&quot;</span><span class="p">,</span> <span class="s2">&quot;source_id&quot;</span><span class="p">:</span> <span class="s2">&quot;m1&quot;</span><span class="p">,</span>
+        <span class="s2">&quot;start&quot;</span><span class="p">:</span> <span class="n">now</span> <span class="o">-</span> <span class="n">timedelta</span><span class="p">(</span><span class="n">hours</span><span class="o">=</span><span class="mi">1</span><span class="p">),</span> <span class="s2">&quot;end&quot;</span><span class="p">:</span> <span class="n">now</span> <span class="o">+</span> <span class="n">timedelta</span><span class="p">(</span><span class="n">hours</span><span class="o">=</span><span class="mi">1</span><span class="p">)}</span>
+<span class="n">records</span> <span class="o">=</span> <span class="p">[</span>
+    <span class="nb">dict</span><span class="p">(</span><span class="n">base</span><span class="p">,</span> <span class="nb">id</span><span class="o">=</span><span class="s2">&quot;r1&quot;</span><span class="p">,</span> <span class="n">text</span><span class="o">=</span><span class="s2">&quot;example limit three&quot;</span><span class="p">),</span>
+    <span class="nb">dict</span><span class="p">(</span><span class="n">base</span><span class="p">,</span> <span class="nb">id</span><span class="o">=</span><span class="s2">&quot;r2&quot;</span><span class="p">,</span> <span class="n">text</span><span class="o">=</span><span class="s2">&quot;example limit five&quot;</span><span class="p">,</span> <span class="n">project</span><span class="o">=</span><span class="s2">&quot;B&quot;</span><span class="p">),</span>
+    <span class="nb">dict</span><span class="p">(</span><span class="n">base</span><span class="p">,</span> <span class="nb">id</span><span class="o">=</span><span class="s2">&quot;r3&quot;</span><span class="p">,</span> <span class="n">text</span><span class="o">=</span><span class="s2">&quot;example limit two&quot;</span><span class="p">,</span> <span class="n">end</span><span class="o">=</span><span class="n">now</span><span class="p">),</span>
+    <span class="nb">dict</span><span class="p">(</span><span class="n">base</span><span class="p">,</span> <span class="nb">id</span><span class="o">=</span><span class="s2">&quot;r4&quot;</span><span class="p">,</span> <span class="n">text</span><span class="o">=</span><span class="s2">&quot;example limit four&quot;</span><span class="p">,</span> <span class="n">status</span><span class="o">=</span><span class="s2">&quot;deleted&quot;</span><span class="p">),</span>
+<span class="p">]</span>
+<span class="n">found</span> <span class="o">=</span> <span class="n">retrieve</span><span class="p">(</span><span class="n">records</span><span class="p">,</span> <span class="s2">&quot;A&quot;</span><span class="p">,</span> <span class="s2">&quot;example limit&quot;</span><span class="p">,</span> <span class="n">now</span><span class="p">)</span>
+<span class="k">assert</span> <span class="p">[</span><span class="n">r</span><span class="p">[</span><span class="s2">&quot;memory&quot;</span><span class="p">][</span><span class="s2">&quot;id&quot;</span><span class="p">]</span> <span class="k">for</span> <span class="n">r</span> <span class="ow">in</span> <span class="n">found</span><span class="p">]</span> <span class="o">==</span> <span class="p">[</span><span class="s2">&quot;r1&quot;</span><span class="p">]</span>
+<span class="k">assert</span> <span class="n">found</span><span class="p">[</span><span class="mi">0</span><span class="p">][</span><span class="s2">&quot;score&quot;</span><span class="p">]</span> <span class="o">==</span> <span class="mi">2</span>
+<span class="k">assert</span> <span class="n">found</span><span class="p">[</span><span class="mi">0</span><span class="p">][</span><span class="s2">&quot;memory&quot;</span><span class="p">][</span><span class="s2">&quot;source_id&quot;</span><span class="p">]</span> <span class="o">==</span> <span class="s2">&quot;m1&quot;</span>
+<span class="k">assert</span> <span class="n">retrieve</span><span class="p">(</span><span class="n">records</span><span class="p">,</span> <span class="s2">&quot;A&quot;</span><span class="p">,</span> <span class="s2">&quot;unrelated topic&quot;</span><span class="p">,</span> <span class="n">now</span><span class="p">)</span> <span class="o">==</span> <span class="p">[]</span>
+<span class="k">assert</span> <span class="n">retrieve</span><span class="p">(</span><span class="n">records</span><span class="p">,</span> <span class="s2">&quot;A&quot;</span><span class="p">,</span> <span class="s2">&quot;example limit&quot;</span><span class="p">,</span> <span class="n">now</span><span class="p">,</span> <span class="mi">0</span><span class="p">)</span> <span class="o">==</span> <span class="p">[]</span>
+<span class="k">assert</span> <span class="n">retrieve</span><span class="p">(</span><span class="n">records</span><span class="p">,</span> <span class="s2">&quot;A&quot;</span><span class="p">,</span> <span class="s2">&quot;example limit&quot;</span><span class="p">,</span> <span class="n">now</span> <span class="o">+</span> <span class="n">timedelta</span><span class="p">(</span><span class="n">hours</span><span class="o">=</span><span class="mi">1</span><span class="p">))</span> <span class="o">==</span> <span class="p">[]</span>
+<span class="nb">print</span><span class="p">(</span><span class="s2">&quot;filtered memory retrieval checks passed&quot;</span><span class="p">)</span>
+</code></pre>
+</div>
+
+<p>② 정상 후보 r1만 남는지 확인해요. 질문의 두 단어가 겹쳐 점수는 2가 되고 source_id는 m1로 유지돼야 해요. 점수와 출처를 함께 반환하는 구조를 살펴요.</p>
+
+<p>③ r2는 다른 프로젝트, r3는 정확한 만료 시각, r4는 삭제 상태라 제외되는지 확인해요. 본문에 질문 단어가 모두 있어도 사용 자격은 달라요. 필터를 순위 계산 뒤로 미뤘을 때 생길 혼동을 비교해요.</p>
+
+<p>④ 관련 단어가 없는 질문을 넣어요. 빈 목록이 나와야 해요. 가장 높은 점수가 0인 후보를 억지로 반환하지 않는 규칙을 확인해요.</p>
+
+<p>⑤ 반환 개수 0과 만료 한 시간 뒤를 검사해요. 두 경우 모두 빈 목록이지만 원인은 다르므로 시험 기록에서 구분해요. 첫 경우는 요청한 반환량, 둘째는 유효 후보 부재예요.</p>
+
+<p>⑥ 결과를 문맥에 넣기 전 출처 참조를 유지해요. 이 코드는 단어 겹침과 필터 동작만 검증하며 사실의 의미 정확성이나 실제 모델 응답을 보장하지 않아요. 중첩 객체가 있는 스키마로 확장한다면 얕은 복사 대신 적절한 격리 방식도 검토해요.</p>
+
+<h2>Q&amp;A</h2>
+
+<h3>Q1. 이 점수가 높으면 의미도 관련 있나요?</h3>
+
+<p>같은 단어가 겹친다는 뜻일 뿐이에요.<br />
+부정이나 다른 적용 범위를 이해하지 못해요.<br />
+현재 작업의 의미 관련성은 추가 검토가 필요해요.<br />
+실제 검색 방식에 맞는 평가 사례를 준비하세요.<br />
+단순 예제를 임베딩 성능 결과로 설명하지 않아요.</p>
+
+<h3>Q2. 필터 후 결과가 없으면 어떻게 하나요?</h3>
+
+<p>현재 사용할 기억이 없다는 상태를 반환해요.<br />
+필요하면 원문을 새로 조회할 수 있어요.<br />
+만료나 삭제 조건을 자동으로 풀지 않아요.<br />
+없는 사실을 모델이 채우지 않도록 안내하세요.<br />
+빈 결과도 정상적인 검색 결과예요.</p>
+
+<h3>Q3. 검색 시각은 한 번만 잡아도 되나요?</h3>
+
+<p>한 검색 안에서는 같은 시각을 쓰면 일관적이에요.<br />
+오래 지연된 실행 전에 다시 확인할 수 있어요.<br />
+검색 후 만료될 가능성도 고려하세요.<br />
+실제 효과를 내는 단계의 검사는 별도로 유지해요.<br />
+검색 결과를 영구 유효한 허가처럼 쓰지 않아요.</p>
+
+<h2>정리: 자격을 먼저 확인하고 그 안에서 순위를 정해요</h2>
+
+<ul>
+<li>프로젝트·삭제·만료·출처 조건을 점수와 분리해요.</li>
+<li>반환 결과에는 식별자와 원문 참조를 남겨요.</li>
+<li>단어 겹침 검증을 의미 검색 성능으로 확대하지 않아요.</li>
+</ul>
+
+<p>다음 글에서는 비슷한 문장이 현재 작업과 무관할 수 있는 이유를 비교해요. 필터 검사를 저장해두고 검색 방식을 바꿔도 같은 조건이 유지되는지 확인해보세요.</p>
+
+<p>참고 자료: <a href="https://docs.python.org/3/library/re.html">Python re</a>, <a href="https://docs.python.org/3/library/datetime.html">Python datetime</a>, <a href="https://docs.python.org/3/howto/sorting.html">Python 정렬</a>.</p>
+
+<h2>참고 자료</h2>
+
+<ul>
+<li><a href="https://docs.python.org/3/library/re.html">Python re</a></li>
+<li><a href="https://docs.python.org/3/library/datetime.html">Python datetime</a></li>
+<li><a href="https://docs.python.org/3/howto/sorting.html">Python 정렬</a></li>
+</ul>
+
+<p>원고 작성 기준일: 2026-09-20. 미래 게시 시 변경 가능한 제품 정보는 다시 확인하세요.</p>

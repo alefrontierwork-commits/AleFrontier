@@ -1,0 +1,237 @@
+[
+  {
+    "id": "AI-D190-1",
+    "title": "LLM 응답 캐시 설계: 저장해도 되는 답변부터 구분하는 방법",
+    "tags": [
+      "LLM",
+      "캐시정책",
+      "데이터분류",
+      "Python",
+      "AI시스템"
+    ],
+    "description": "LLM 응답을 캐시해도 되는 조건을 공개 여부·개인화·문서 버전으로 분류하고 정책 함수를 검증해요.",
+    "sources": [
+      {
+        "title": "RFC 9111의 캐시 정의와 보안 고려사항",
+        "url": "https://www.rfc-editor.org/rfc/rfc9111.html"
+      }
+    ],
+    "execution_status": "본문 Python 코드 블록 로컬 실행 통과; 실제 API·DB 미연결"
+  },
+  {
+    "id": "AI-D190-2",
+    "title": "개인화 응답 캐시: 사용자와 권한 경계를 분리하는 방법",
+    "tags": [
+      "개인화",
+      "캐시보안",
+      "권한검사",
+      "사용자분리",
+      "LLM"
+    ],
+    "description": "개인화 응답이 다른 사용자에게 섞이는 원인을 살펴보고 권한 확인 뒤 캐시를 조회하는 모형을 만들어요.",
+    "sources": [
+      {
+        "title": "RFC 9111의 Private와 Shared Cache 구분",
+        "url": "https://www.rfc-editor.org/rfc/rfc9111.html"
+      }
+    ],
+    "execution_status": "본문 Python 코드 블록 로컬 실행 통과; 실제 API·DB 미연결"
+  },
+  {
+    "id": "AI-D191-1",
+    "title": "LLM 캐시 키 만들기: 모델·프롬프트·데이터 버전을 넣는 방법",
+    "tags": [
+      "캐시키",
+      "버전관리",
+      "해시",
+      "Python",
+      "LLM"
+    ],
+    "description": "모델·프롬프트·문서 버전을 캐시 키에 포함하고 직렬화와 키 변경을 Python으로 확인해요.",
+    "sources": [
+      {
+        "title": "Python JSON 직렬화",
+        "url": "https://docs.python.org/3/library/json.html"
+      },
+      {
+        "title": "Python hashlib",
+        "url": "https://docs.python.org/3/library/hashlib.html"
+      }
+    ],
+    "execution_status": "본문 Python 코드 블록 로컬 실행 통과; 실제 API·DB 미연결"
+  },
+  {
+    "id": "AI-D191-2",
+    "title": "입력 텍스트만 쓰는 LLM 캐시 키가 실패하는 이유",
+    "tags": [
+      "캐시키",
+      "입력정규화",
+      "반례",
+      "시스템설계",
+      "LLM"
+    ],
+    "description": "질문 문자열만으로 캐시를 찾을 때 발생하는 언어·문서·권한 오류를 다섯 반례로 검토해요.",
+    "sources": [
+      {
+        "title": "Python JSON의 정렬 직렬화 옵션",
+        "url": "https://docs.python.org/3/library/json.html"
+      }
+    ],
+    "execution_status": "설계·판단 실습 원고; 구조 검사 통과, 서비스 실행 성과 주장 없음"
+  },
+  {
+    "id": "AI-D192-1",
+    "title": "캐시 만료와 무효화 구현: TTL 경계와 문서 변경 처리하기",
+    "tags": [
+      "TTL",
+      "캐시무효화",
+      "Python",
+      "경계테스트",
+      "문서버전"
+    ],
+    "description": "시간을 주입하는 캐시 모형으로 TTL 경계와 문서별 무효화를 구현하고 운영 확장 한계를 구분해요.",
+    "sources": [
+      {
+        "title": "RFC 9111의 Freshness와 Staleness 정의",
+        "url": "https://www.rfc-editor.org/rfc/rfc9111.html"
+      }
+    ],
+    "execution_status": "본문 Python 코드 블록 로컬 실행 통과; 실제 API·DB 미연결"
+  },
+  {
+    "id": "AI-D192-2",
+    "title": "오래된 답변이 빨리 나오는 캐시: 응답시간과 최신성을 함께 측정하기",
+    "tags": [
+      "최신성",
+      "캐시품질",
+      "문서개정",
+      "모니터링",
+      "LLM"
+    ],
+    "description": "응답속도와 최신성을 분리하고 문서 개정 타임라인으로 오래된 답변의 발생 위치를 찾아요.",
+    "sources": [
+      {
+        "title": "RFC 9111의 신선도 개념",
+        "url": "https://www.rfc-editor.org/rfc/rfc9111.html"
+      }
+    ],
+    "execution_status": "설계·판단 실습 원고; 구조 검사 통과, 서비스 실행 성과 주장 없음"
+  },
+  {
+    "id": "AI-D193-1",
+    "title": "LLM 캐시 테스트 만들기: 적중·오염·만료를 구분하는 검증표",
+    "tags": [
+      "캐시테스트",
+      "결함주입",
+      "Python",
+      "권한분리",
+      "회귀검증"
+    ],
+    "description": "반환값과 생성 횟수로 캐시 적중을 검증하고 키 필드를 제거한 결함이 테스트에 잡히는지 확인해요.",
+    "sources": [],
+    "execution_status": "본문 Python 코드 블록 로컬 실행 통과; 실제 API·DB 미연결"
+  },
+  {
+    "id": "AI-D193-2",
+    "title": "캐시 적중률이 높아도 품질이 나쁜 이유: 유효 적중률 계산하기",
+    "tags": [
+      "캐시지표",
+      "유효적중률",
+      "품질평가",
+      "Python",
+      "LLM"
+    ],
+    "description": "전체 적중률과 유효 적중률을 나누어 계산하고 높은 적중률이 품질을 보장하지 않는 이유를 설명해요.",
+    "sources": [],
+    "execution_status": "본문 Python 코드 블록 로컬 실행 통과; 실제 API·DB 미연결"
+  },
+  {
+    "id": "AI-D194-1",
+    "title": "LLM 캐시 운영 규칙 문서화: 제외 조건과 장애 대응을 연결하는 방법",
+    "tags": [
+      "캐시운영",
+      "정책문서",
+      "장애대응",
+      "비용통제",
+      "LLM"
+    ],
+    "description": "캐시 제외 사유와 장애 우회 규칙을 운영 계약으로 작성하고 규칙마다 확인 가능한 증거를 연결해요.",
+    "sources": [],
+    "execution_status": "설계·판단 실습 원고; 구조 검사 통과, 서비스 실행 성과 주장 없음"
+  },
+  {
+    "id": "AI-D194-2",
+    "title": "의미 기반 캐시와 정확 일치 캐시 비교: 비슷한 질문을 합쳐도 될까",
+    "tags": [
+      "의미캐시",
+      "정확일치",
+      "유사도",
+      "평가설계",
+      "LLM"
+    ],
+    "description": "정확 일치와 의미 기반 캐시를 비교하고 부정·숫자·날짜 반례로 재사용 허용 기준을 만들어요.",
+    "sources": [
+      {
+        "title": "Redis의 의미 기반 캐시 설명",
+        "url": "https://redis.io/docs/latest/develop/use-cases/semantic-cache/"
+      }
+    ],
+    "execution_status": "설계·판단 실습 원고; 구조 검사 통과, 서비스 실행 성과 주장 없음"
+  },
+  {
+    "id": "AI-D195-1",
+    "title": "LLM 캐시 비용과 응답시간 비교: 같은 요청으로 전후 효과 계산하기",
+    "tags": [
+      "캐시비용",
+      "응답시간",
+      "성능비교",
+      "Python",
+      "비용모형"
+    ],
+    "description": "같은 요청열에서 조회·생성·저장 비용과 지연을 계산하고 합성 계산을 실제 비용 절감과 구분해요.",
+    "sources": [],
+    "execution_status": "본문 Python 코드 블록 로컬 실행 통과; 실제 API·DB 미연결"
+  },
+  {
+    "id": "AI-D195-2",
+    "title": "캐시 성능 비교 실험: 요청 분포와 초기 상태를 맞추는 방법",
+    "tags": [
+      "캐시실험",
+      "요청분포",
+      "성능평가",
+      "재현성",
+      "실험설계"
+    ],
+    "description": "캐시 비교 실험에서 요청 반복·순서·시간 간격·초기 상태를 통제하는 실험 카드를 작성해요.",
+    "sources": [],
+    "execution_status": "설계·판단 실습 원고; 구조 검사 통과, 서비스 실행 성과 주장 없음"
+  },
+  {
+    "id": "AI-D196-1",
+    "title": "W28 캐싱과 무효화 프로젝트 정리: 코드·검증 기록·운영 한계 묶기",
+    "tags": [
+      "캐시프로젝트",
+      "README",
+      "검증기록",
+      "운영한계",
+      "LLM"
+    ],
+    "description": "캐시 정책·키·만료·테스트 산출물을 README로 연결하고 로컬 검증과 운영 준비 범위를 정리해요.",
+    "sources": [],
+    "execution_status": "설계·판단 실습 원고; 구조 검사 통과, 서비스 실행 성과 주장 없음"
+  },
+  {
+    "id": "AI-D196-2",
+    "title": "W28 캐시 설계 셀프 점검: 만료·권한·유사도·비용을 구분하는 다섯 문제",
+    "tags": [
+      "캐시퀴즈",
+      "셀프점검",
+      "권한",
+      "최신성",
+      "비용검증"
+    ],
+    "description": "권한·버전·유사도·지표·비용의 다섯 상황을 판정하고 반례를 후속 테스트로 바꾸어요.",
+    "sources": [],
+    "execution_status": "설계·판단 실습 원고; 구조 검사 통과, 서비스 실행 성과 주장 없음"
+  }
+]

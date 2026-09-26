@@ -1,0 +1,120 @@
+﻿<p>로그 행에 해시를 붙이면 누구도 기록을 바꿀 수 없다고 생각하기 쉬워요. 하지만 로그와 해시를 함께 바꿀 수 있는 주체가 있다면 단순한 해시만으로 변경을 막지 못해요. 이번 글에서는 합성 이벤트를 이전 해시에 연결하는 작은 모형을 만들고, 한 행 변경 탐지와 전체 재계산 가능성을 함께 확인해요.</p>
+
+<blockquote>
+  <p>이 글에서 배울 내용: 연결 해시, 직렬화 기준, 수정 탐지와 방지의 차이, 별도 신뢰 기준점의 필요성.</p>
+</blockquote>
+
+<h2>해시 기반 기록에서 구분할 세 가지 성질</h2>
+
+<h3>같은 직렬화 규칙으로 계산해야 비교할 수 있어요</h3>
+
+<p>사전의 같은 내용도 공백과 키 순서가 달라지면 바이트 표현이 달라질 수 있어요. 그래서 예제에서는 정렬된 키와 고정 구분자로 JSON 문자열을 만들어요. 이 방식은 예제 자료의 일관된 계산 규칙이지 모든 언어에 통용되는 정규 JSON 표준 구현은 아니에요. Python hashlib는 바이트 입력으로 해시를 계산하는 기능을 제공해요. 해시 값의 존재가 사건 내용의 사실성이나 승인 적절성을 보장하지는 않아요.</p>
+
+<h3>이전 해시에 연결하면 중간 변경을 발견할 수 있어요</h3>
+
+<p>각 행의 계산에 이전 행의 해시를 포함하면 앞부분이 바뀔 때 뒤의 연결도 달라져요. 원래 해시를 유지한 채 한 행만 수정하면 검증에서 불일치를 찾을 수 있어요. 이 성질은 우발적 손상이나 일부 변경을 탐지하는 데 도움이 될 수 있어요. 그러나 변경된 행부터 끝까지 다시 계산할 수 있다면 내부 연결을 다시 맞출 수도 있어요. 탐지 예제의 통과를 변경 불가능성으로 설명하면 안 돼요.</p>
+
+<h3>독립적인 기준점과 접근 보호가 필요해요</h3>
+
+<p>전체 기록을 다시 쓴 결과와 원본을 구분하려면 별도로 신뢰하는 끝 해시나 서명 같은 기준을 검토할 수 있어요. 그 기준점도 같은 관리자에게 자유롭게 수정된다면 독립성이 약해져요. 실제 시스템에서는 저장소 권한과 보존 기능, 서명 키 관리 등 여러 요소를 함께 봐야 해요. 이 글은 그런 운영 보호를 구현하지 않아요. 단순 모형을 통해 어떤 질문이 추가로 필요한지 드러내는 것이 목적이에요.</p>
+
+<h2>실습: 한 행 수정과 전체 재계산을 비교하기</h2>
+
+<p>① 합성 이벤트 세 개를 준비해요. 실제 승인 주체나 고객 자료 대신 요청·승인·확인이라는 상태 이름만 사용해요.</p>
+
+<p>② 이전 해시를 포함한 행을 만들고 같은 규칙으로 검증해요. 계산 범위를 단순하게 유지하려고 값은 문자열과 정수만 사용해요.</p>
+
+<div class="codehilite">
+<pre><span></span><code><span class="kn">import</span><span class="w"> </span><span class="nn">hashlib</span>
+<span class="kn">import</span><span class="w"> </span><span class="nn">json</span>
+
+<span class="k">def</span><span class="w"> </span><span class="nf">digest</span><span class="p">(</span><span class="n">payload</span><span class="p">):</span>
+    <span class="n">raw</span> <span class="o">=</span> <span class="n">json</span><span class="o">.</span><span class="n">dumps</span><span class="p">(</span><span class="n">payload</span><span class="p">,</span> <span class="n">sort_keys</span><span class="o">=</span><span class="kc">True</span><span class="p">,</span> <span class="n">separators</span><span class="o">=</span><span class="p">(</span><span class="s2">&quot;,&quot;</span><span class="p">,</span> <span class="s2">&quot;:&quot;</span><span class="p">))</span><span class="o">.</span><span class="n">encode</span><span class="p">(</span><span class="s2">&quot;utf-8&quot;</span><span class="p">)</span>
+    <span class="k">return</span> <span class="n">hashlib</span><span class="o">.</span><span class="n">sha256</span><span class="p">(</span><span class="n">raw</span><span class="p">)</span><span class="o">.</span><span class="n">hexdigest</span><span class="p">()</span>
+
+<span class="k">def</span><span class="w"> </span><span class="nf">build_chain</span><span class="p">(</span><span class="n">events</span><span class="p">):</span>
+    <span class="n">rows</span><span class="p">,</span> <span class="n">previous</span> <span class="o">=</span> <span class="p">[],</span> <span class="s2">&quot;GENESIS&quot;</span>
+    <span class="k">for</span> <span class="n">event</span> <span class="ow">in</span> <span class="n">events</span><span class="p">:</span>
+        <span class="n">payload</span> <span class="o">=</span> <span class="p">{</span><span class="s2">&quot;previous&quot;</span><span class="p">:</span> <span class="n">previous</span><span class="p">,</span> <span class="s2">&quot;event&quot;</span><span class="p">:</span> <span class="nb">dict</span><span class="p">(</span><span class="n">event</span><span class="p">)}</span>
+        <span class="n">previous</span> <span class="o">=</span> <span class="n">digest</span><span class="p">(</span><span class="n">payload</span><span class="p">)</span>
+        <span class="n">rows</span><span class="o">.</span><span class="n">append</span><span class="p">({</span><span class="o">**</span><span class="n">payload</span><span class="p">,</span> <span class="s2">&quot;hash&quot;</span><span class="p">:</span> <span class="n">previous</span><span class="p">})</span>
+    <span class="k">return</span> <span class="n">rows</span>
+
+<span class="k">def</span><span class="w"> </span><span class="nf">valid_chain</span><span class="p">(</span><span class="n">rows</span><span class="p">):</span>
+    <span class="n">previous</span> <span class="o">=</span> <span class="s2">&quot;GENESIS&quot;</span>
+    <span class="k">for</span> <span class="n">row</span> <span class="ow">in</span> <span class="n">rows</span><span class="p">:</span>
+        <span class="k">if</span> <span class="n">row</span><span class="p">[</span><span class="s2">&quot;previous&quot;</span><span class="p">]</span> <span class="o">!=</span> <span class="n">previous</span><span class="p">:</span>
+            <span class="k">return</span> <span class="kc">False</span>
+        <span class="n">payload</span> <span class="o">=</span> <span class="p">{</span><span class="s2">&quot;previous&quot;</span><span class="p">:</span> <span class="n">row</span><span class="p">[</span><span class="s2">&quot;previous&quot;</span><span class="p">],</span> <span class="s2">&quot;event&quot;</span><span class="p">:</span> <span class="n">row</span><span class="p">[</span><span class="s2">&quot;event&quot;</span><span class="p">]}</span>
+        <span class="k">if</span> <span class="n">digest</span><span class="p">(</span><span class="n">payload</span><span class="p">)</span> <span class="o">!=</span> <span class="n">row</span><span class="p">[</span><span class="s2">&quot;hash&quot;</span><span class="p">]:</span>
+            <span class="k">return</span> <span class="kc">False</span>
+        <span class="n">previous</span> <span class="o">=</span> <span class="n">row</span><span class="p">[</span><span class="s2">&quot;hash&quot;</span><span class="p">]</span>
+    <span class="k">return</span> <span class="kc">True</span>
+
+<span class="n">events</span> <span class="o">=</span> <span class="p">[{</span><span class="s2">&quot;id&quot;</span><span class="p">:</span> <span class="mi">1</span><span class="p">,</span> <span class="s2">&quot;type&quot;</span><span class="p">:</span> <span class="s2">&quot;request&quot;</span><span class="p">},</span> <span class="p">{</span><span class="s2">&quot;id&quot;</span><span class="p">:</span> <span class="mi">2</span><span class="p">,</span> <span class="s2">&quot;type&quot;</span><span class="p">:</span> <span class="s2">&quot;approval&quot;</span><span class="p">},</span> <span class="p">{</span><span class="s2">&quot;id&quot;</span><span class="p">:</span> <span class="mi">3</span><span class="p">,</span> <span class="s2">&quot;type&quot;</span><span class="p">:</span> <span class="s2">&quot;confirmation&quot;</span><span class="p">}]</span>
+<span class="n">original</span> <span class="o">=</span> <span class="n">build_chain</span><span class="p">(</span><span class="n">events</span><span class="p">)</span>
+<span class="k">assert</span> <span class="n">valid_chain</span><span class="p">(</span><span class="n">original</span><span class="p">)</span>
+<span class="n">changed</span> <span class="o">=</span> <span class="n">json</span><span class="o">.</span><span class="n">loads</span><span class="p">(</span><span class="n">json</span><span class="o">.</span><span class="n">dumps</span><span class="p">(</span><span class="n">original</span><span class="p">))</span>
+<span class="n">changed</span><span class="p">[</span><span class="mi">1</span><span class="p">][</span><span class="s2">&quot;event&quot;</span><span class="p">][</span><span class="s2">&quot;type&quot;</span><span class="p">]</span> <span class="o">=</span> <span class="s2">&quot;denial&quot;</span>
+<span class="k">assert</span> <span class="ow">not</span> <span class="n">valid_chain</span><span class="p">(</span><span class="n">changed</span><span class="p">)</span>
+<span class="n">rebuilt</span> <span class="o">=</span> <span class="n">build_chain</span><span class="p">([</span><span class="n">row</span><span class="p">[</span><span class="s2">&quot;event&quot;</span><span class="p">]</span> <span class="k">for</span> <span class="n">row</span> <span class="ow">in</span> <span class="n">changed</span><span class="p">])</span>
+<span class="k">assert</span> <span class="n">valid_chain</span><span class="p">(</span><span class="n">rebuilt</span><span class="p">)</span>
+<span class="k">assert</span> <span class="n">rebuilt</span><span class="p">[</span><span class="o">-</span><span class="mi">1</span><span class="p">][</span><span class="s2">&quot;hash&quot;</span><span class="p">]</span> <span class="o">!=</span> <span class="n">original</span><span class="p">[</span><span class="o">-</span><span class="mi">1</span><span class="p">][</span><span class="s2">&quot;hash&quot;</span><span class="p">]</span>
+<span class="nb">print</span><span class="p">({</span><span class="s2">&quot;single_edit_detected&quot;</span><span class="p">:</span> <span class="kc">True</span><span class="p">,</span> <span class="s2">&quot;rewritten_chain_passes_internal_check&quot;</span><span class="p">:</span> <span class="kc">True</span><span class="p">})</span>
+</code></pre>
+</div>
+
+<p>③ 정상 체인은 내부 검사를 통과해요. 실패 사례는 승인 행을 거부로 바꾸고 기존 해시를 그대로 둔 목록이에요. 내용과 해시가 맞지 않아 검사에서 거짓을 반환해야 해요.</p>
+
+<p>④ 전체를 다시 계산한 <code>rebuilt</code>도 내부 검사를 통과한다는 점을 확인해요. 이것은 코드 실패가 아니라 내부 일관성만 확인하는 검사의 한계예요. 원래 끝 해시를 신뢰할 수 있는 별도 위치에서 비교해야 변경을 구분할 수 있어요.</p>
+
+<p>⑤ 끝부분 삭제도 검토해요. 짧아진 체인이 내부적으로 연결돼 있다면 단순 검사만으로 누락을 모를 수 있어요. 기대 이벤트 수나 별도 기준점 등 완전성을 확인할 다른 근거가 필요해요.</p>
+
+<p>⑥ 재사용 산출물은 변경 탐지 예제와 보호 범위 설명이에요. 로컬 실행은 합성 메모리 자료의 해시 일관성을 검사하며 실제 저장소의 변경 방지, 서명, 키 관리, 법적 증거 능력을 검증하지 않아요. 실제 설계에서는 누가 원본과 기준점을 바꿀 수 있는지부터 확인해요.</p>
+
+<h2>Q&amp;A</h2>
+
+<h3>Q1. SHA-256을 쓰면 위조가 불가능한가요?</h3>
+
+<p>해시 함수 선택만으로 전체 기록의 위조가 불가능해지지는 않아요.<br />
+내용과 해시를 함께 다시 계산할 수 있는 주체를 고려해야 해요.<br />
+실습에서도 다시 만든 체인이 내부 검사를 통과해요.<br />
+독립된 기준점과 접근 보호가 필요할 수 있어요.<br />
+해시 일관성과 사건의 진위를 구분해요.</p>
+
+<h3>Q2. 마지막 해시만 보관하면 충분한가요?</h3>
+
+<p>어디에 누가 보관하고 바꿀 수 있는지가 중요해요.<br />
+원본과 같은 권한으로 수정할 수 있으면 독립성이 약해요.<br />
+기준점의 시점과 자료 범위도 연결해야 해요.<br />
+실제 보존과 서명 요구에 맞는 설계가 필요해요.<br />
+이 예제는 그 운영 보호를 구현하지 않아요.</p>
+
+<h3>Q3. 잘못 기록된 이벤트를 수정하려면 어떻게 하나요?</h3>
+
+<p>정정 이벤트를 추가하는 방식 등을 검토할 수 있어요.<br />
+원래 기록과 정정 이유를 연결하면 변화가 드러나요.<br />
+개인정보 삭제나 보존 요구와의 관계도 별도로 봐야 해요.<br />
+모든 환경에서 영구 보존이 정답이라고 단정하지 않아요.<br />
+기록 목적과 적용되는 정책에 맞게 결정해야 해요.</p>
+
+<h2>정리: 변경 탐지와 변경 방지는 달라요</h2>
+
+<ul>
+<li>고정된 직렬화 규칙으로 해시를 비교해요.</li>
+<li>한 행 수정 탐지와 전체 재계산 가능성을 함께 확인해요.</li>
+<li>독립 기준점·접근 권한·완전성은 별도 검증이에요.</li>
+</ul>
+
+<p>이 글이 도움이 됐다면 북마크해두세요! 다음 글에서는 합성 실패 작업 한 건을 로그로 재구성해요.</p>
+
+<p>참고 자료: <a href="https://docs.python.org/3/library/hashlib.html">Python hashlib 공식 문서</a>, <a href="https://docs.python.org/3/library/json.html">Python json 공식 문서</a>.</p>
+
+<h2>참고 자료</h2>
+
+<ul>
+<li><a href="https://docs.python.org/3/library/hashlib.html">Python hashlib 공식 문서</a></li>
+<li><a href="https://docs.python.org/3/library/json.html">Python json 공식 문서</a></li>
+</ul>
+
+<p>원고 작성 기준일: 2026-09-20. 미래 게시 시 변경 가능한 제품 정보는 다시 확인하세요.</p>

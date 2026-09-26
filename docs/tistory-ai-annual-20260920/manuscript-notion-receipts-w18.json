@@ -1,0 +1,223 @@
+{
+  "hub": {
+    "id": "3e1ae940-8624-819f-95ee-e7bac30d0fa6",
+    "url": "https://app.notion.com/p/3e1ae9408624819f95eee7bac30d0fa6?pvs=204",
+    "properties": {
+      "title": "W18 본문 원고 · Day120~126 · 티스토리 14편"
+    }
+  },
+  "pages": [
+    {
+      "id": "3e1ae940-8624-8186-9e67-c57941fafad6",
+      "url": "https://app.notion.com/p/3e1ae940862481869e67c57941fafad6?pvs=204",
+      "properties": {
+        "title": "AI-D120-1 | 에이전트 승인 설계: 변경 제안과 실제 실행을 나누는 방법"
+      }
+    },
+    {
+      "id": "3e1ae940-8624-8139-b1b5-d652029df3ac",
+      "url": "https://app.notion.com/p/3e1ae94086248139b1b5d652029df3ac?pvs=204",
+      "properties": {
+        "title": "AI-D120-2 | 에이전트 읽기와 쓰기 권한: 외부 변경의 경계를 구분하는 방법"
+      }
+    },
+    {
+      "id": "3e1ae940-8624-8187-ab14-d1e8cfb0e355",
+      "url": "https://app.notion.com/p/3e1ae94086248187ab14d1e8cfb0e355?pvs=204",
+      "properties": {
+        "title": "AI-D121-1 | 승인 요청 데이터 만들기: 변경 대상과 전후 내용을 연결하는 방법"
+      }
+    },
+    {
+      "id": "3e1ae940-8624-81bc-aa47-c5de709098f0",
+      "url": "https://app.notion.com/p/3e1ae940862481bcaa47c5de709098f0?pvs=204",
+      "properties": {
+        "title": "AI-D121-2 | 에이전트 승인 화면 설계: 실행 전에 보여줘야 할 정보"
+      }
+    },
+    {
+      "id": "3e1ae940-8624-81b0-8708-e01211f39350",
+      "url": "https://app.notion.com/p/3e1ae940862481b08708e01211f39350?pvs=204",
+      "properties": {
+        "title": "AI-D122-1 | 승인 유효기간 검사: 만료 시각과 대상 버전을 함께 확인하기"
+      }
+    },
+    {
+      "id": "3e1ae940-8624-81ac-acd1-e3733f15152d",
+      "url": "https://app.notion.com/p/3e1ae940862481acacd1e3733f15152d?pvs=204",
+      "properties": {
+        "title": "AI-D122-2 | 승인 재사용 오류 막기: 한 번의 허가를 다른 작업에 적용하지 않는 방법"
+      }
+    },
+    {
+      "id": "3e1ae940-8624-814f-8ad5-fab63db91d5b",
+      "url": "https://app.notion.com/p/3e1ae9408624814f8ad5fab63db91d5b?pvs=204",
+      "properties": {
+        "title": "AI-D123-1 | 승인 후 내용 변경 테스트: 해시로 검토한 제안과 실행 데이터를 비교하기"
+      }
+    },
+    {
+      "id": "3e1ae940-8624-81d4-b8ef-f0c4aa0ee7a8",
+      "url": "https://app.notion.com/p/3e1ae940862481d4b8eff0c4aa0ee7a8?pvs=204",
+      "properties": {
+        "title": "AI-D123-2 | 에이전트 승인 대기 상태 저장: 작업을 잃지 않고 다시 이어가는 방법"
+      }
+    },
+    {
+      "id": "3e1ae940-8624-8174-8e6e-edcb6b303f1e",
+      "url": "https://app.notion.com/p/3e1ae940862481748e6eedcb6b303f1e?pvs=204",
+      "properties": {
+        "title": "AI-D124-1 | 승인 거절과 작업 취소 처리: 상태 전이를 코드로 명확히 만드는 방법"
+      }
+    },
+    {
+      "id": "3e1ae940-8624-8108-97aa-f1fb555c33a6",
+      "url": "https://app.notion.com/p/3e1ae9408624810897aaf1fb555c33a6?pvs=204",
+      "properties": {
+        "title": "AI-D124-2 | 승인 요청을 줄이면서 경계 지키기: 확인 횟수와 안전성을 구분하는 방법"
+      }
+    },
+    {
+      "id": "3e1ae940-8624-8140-a6b0-fa3451761291",
+      "url": "https://app.notion.com/p/3e1ae94086248140a6b0fa3451761291?pvs=204",
+      "properties": {
+        "title": "AI-D125-1 | 승인 게이트 통합 예제: 미승인·만료·중복 요청에서 실행 제어하기"
+      }
+    },
+    {
+      "id": "3e1ae940-8624-81c7-ae7f-f6d7854a04bb",
+      "url": "https://app.notion.com/p/3e1ae940862481c7ae7ff6d7854a04bb?pvs=204",
+      "properties": {
+        "title": "AI-D125-2 | 변경 요약 작성법: 승인자가 중요한 차이를 빠르게 확인하도록 정리하기"
+      }
+    },
+    {
+      "id": "3e1ae940-8624-8148-ad2c-ccde3e917b55",
+      "url": "https://app.notion.com/p/3e1ae94086248148ad2cccde3e917b55?pvs=204",
+      "properties": {
+        "title": "AI-D126-1 | 승인 게이트 프로젝트 정리: 차단 검사와 실제 승인 시스템의 범위 나누기"
+      }
+    },
+    {
+      "id": "3e1ae940-8624-8177-8d50-c367afe825e0",
+      "url": "https://app.notion.com/p/3e1ae940862481778d50c367afe825e0?pvs=204",
+      "properties": {
+        "title": "AI-D126-2 | 승인·실행 경계 퀴즈: 만료와 변경과 취소를 판단하는 다섯 상황"
+      }
+    }
+  ],
+  "readback": [
+    {
+      "id": "3e1ae940-8624-8186-9e67-c57941fafad6",
+      "qa": 3,
+      "exercise": true,
+      "settings": true,
+      "conclusion": true,
+      "truncated": false
+    },
+    {
+      "id": "3e1ae940-8624-8139-b1b5-d652029df3ac",
+      "qa": 3,
+      "exercise": true,
+      "settings": true,
+      "conclusion": true,
+      "truncated": false
+    },
+    {
+      "id": "3e1ae940-8624-8187-ab14-d1e8cfb0e355",
+      "qa": 3,
+      "exercise": true,
+      "settings": true,
+      "conclusion": true,
+      "truncated": false
+    },
+    {
+      "id": "3e1ae940-8624-81bc-aa47-c5de709098f0",
+      "qa": 3,
+      "exercise": true,
+      "settings": true,
+      "conclusion": true,
+      "truncated": false
+    },
+    {
+      "id": "3e1ae940-8624-81b0-8708-e01211f39350",
+      "qa": 3,
+      "exercise": true,
+      "settings": true,
+      "conclusion": true,
+      "truncated": false
+    },
+    {
+      "id": "3e1ae940-8624-81ac-acd1-e3733f15152d",
+      "qa": 3,
+      "exercise": true,
+      "settings": true,
+      "conclusion": true,
+      "truncated": false
+    },
+    {
+      "id": "3e1ae940-8624-814f-8ad5-fab63db91d5b",
+      "qa": 3,
+      "exercise": true,
+      "settings": true,
+      "conclusion": true,
+      "truncated": false
+    },
+    {
+      "id": "3e1ae940-8624-81d4-b8ef-f0c4aa0ee7a8",
+      "qa": 3,
+      "exercise": true,
+      "settings": true,
+      "conclusion": true,
+      "truncated": false
+    },
+    {
+      "id": "3e1ae940-8624-8174-8e6e-edcb6b303f1e",
+      "qa": 3,
+      "exercise": true,
+      "settings": true,
+      "conclusion": true,
+      "truncated": false
+    },
+    {
+      "id": "3e1ae940-8624-8108-97aa-f1fb555c33a6",
+      "qa": 3,
+      "exercise": true,
+      "settings": true,
+      "conclusion": true,
+      "truncated": false
+    },
+    {
+      "id": "3e1ae940-8624-8140-a6b0-fa3451761291",
+      "qa": 3,
+      "exercise": true,
+      "settings": true,
+      "conclusion": true,
+      "truncated": false
+    },
+    {
+      "id": "3e1ae940-8624-81c7-ae7f-f6d7854a04bb",
+      "qa": 3,
+      "exercise": true,
+      "settings": true,
+      "conclusion": true,
+      "truncated": false
+    },
+    {
+      "id": "3e1ae940-8624-8148-ad2c-ccde3e917b55",
+      "qa": 3,
+      "exercise": true,
+      "settings": true,
+      "conclusion": true,
+      "truncated": false
+    },
+    {
+      "id": "3e1ae940-8624-8177-8d50-c367afe825e0",
+      "qa": 3,
+      "exercise": true,
+      "settings": true,
+      "conclusion": true,
+      "truncated": false
+    }
+  ]
+}

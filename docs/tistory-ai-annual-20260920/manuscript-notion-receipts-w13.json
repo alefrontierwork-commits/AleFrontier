@@ -1,0 +1,223 @@
+{
+  "hub": {
+    "id": "3e1ae940-8624-8134-98f3-ef386c59ea57",
+    "url": "https://app.notion.com/p/3e1ae9408624813498f3ef386c59ea57?pvs=204",
+    "properties": {
+      "title": "W13 본문 원고 · Day85~91 · 티스토리 14편"
+    }
+  },
+  "pages": [
+    {
+      "id": "3e1ae940-8624-8157-9e66-f16eb7f35c9f",
+      "url": "https://app.notion.com/p/3e1ae940862481579e66f16eb7f35c9f?pvs=204",
+      "properties": {
+        "title": "AI-D085-1 | AI 학습 3개월 회고 방법: 개념부터 오케스트레이션까지 근거로 돌아보기"
+      }
+    },
+    {
+      "id": "3e1ae940-8624-8131-baf9-f058a9579f5f",
+      "url": "https://app.notion.com/p/3e1ae94086248131baf9f058a9579f5f?pvs=204",
+      "properties": {
+        "title": "AI-D085-2 | AI 입문 때 알면 좋은 구분: 모델·앱·도구·검증을 섞지 않기"
+      }
+    },
+    {
+      "id": "3e1ae940-8624-81e3-9824-fc1441d73d13",
+      "url": "https://app.notion.com/p/3e1ae940862481e39824fc1441d73d13?pvs=204",
+      "properties": {
+        "title": "AI-D086-1 | AI 활용 도구 12종 비교: 대화·코딩·로컬 실행·자동화로 나누어 보기"
+      }
+    },
+    {
+      "id": "3e1ae940-8624-81cf-9d57-ccc98a701b04",
+      "url": "https://app.notion.com/p/3e1ae940862481cf9d57ccc98a701b04?pvs=204",
+      "properties": {
+        "title": "AI-D086-2 | AI 도구 하나만 고른다면: 가장 자주 끝내야 하는 작업부터 정하기"
+      }
+    },
+    {
+      "id": "3e1ae940-8624-81fe-8ee3-f2b0d1043271",
+      "url": "https://app.notion.com/p/3e1ae940862481fe8ee3f2b0d1043271?pvs=204",
+      "properties": {
+        "title": "AI-D087-1 | 초보자를 위한 AI 학습 로드맵: 13주를 다시 보는 순서와 통과 기준"
+      }
+    },
+    {
+      "id": "3e1ae940-8624-81e7-b5da-ca75be92b656",
+      "url": "https://app.notion.com/p/3e1ae940862481e7b5daca75be92b656?pvs=204",
+      "properties": {
+        "title": "AI-D087-2 | AI 학습 스터디 운영 방법: 13주 연재를 나누고 서로 검토하기"
+      }
+    },
+    {
+      "id": "3e1ae940-8624-8168-b376-ed4c4dc6cc40",
+      "url": "https://app.notion.com/p/3e1ae94086248168b376ed4c4dc6cc40?pvs=204",
+      "properties": {
+        "title": "AI-D088-1 | AI 도구 선택 가이드: 상황별 필수 조건으로 후보를 좁히기"
+      }
+    },
+    {
+      "id": "3e1ae940-8624-8114-a152-e1a79e3682eb",
+      "url": "https://app.notion.com/p/3e1ae94086248114a152e1a79e3682eb?pvs=204",
+      "properties": {
+        "title": "AI-D088-2 | AI 학습 예산이 0원이라면: 추가 결제 없이 시작하는 도구 구성"
+      }
+    },
+    {
+      "id": "3e1ae940-8624-81e5-872b-eb607501791b",
+      "url": "https://app.notion.com/p/3e1ae940862481e5872beb607501791b?pvs=204",
+      "properties": {
+        "title": "AI-D089-1 | AI 자동화가 실패하는 이유: 13주 학습에서 점검할 네 가지 패턴"
+      }
+    },
+    {
+      "id": "3e1ae940-8624-816e-8883-d5283b23d236",
+      "url": "https://app.notion.com/p/3e1ae9408624816e8883d5283b23d236?pvs=204",
+      "properties": {
+        "title": "AI-D089-2 | AI 자동화 시작 전 체크리스트: 실패를 줄이는 자가진단표 만들기"
+      }
+    },
+    {
+      "id": "3e1ae940-8624-81b0-a04b-dce6ed94559d",
+      "url": "https://app.notion.com/p/3e1ae940862481b0a04bdce6ed94559d?pvs=204",
+      "properties": {
+        "title": "AI-D090-1 | 다음 3개월 AI 학습 계획: 에이전트 계약부터 통합 검증까지"
+      }
+    },
+    {
+      "id": "3e1ae940-8624-8130-8cbe-cd10d3d9c321",
+      "url": "https://app.notion.com/p/3e1ae940862481308cbecd10d3d9c321?pvs=204",
+      "properties": {
+        "title": "AI-D090-2 | AI 심화 학습 전 준비: 13주 결과물과 미확인 항목 정리하기"
+      }
+    },
+    {
+      "id": "3e1ae940-8624-81f8-ad92-d0fac3d86b96",
+      "url": "https://app.notion.com/p/3e1ae940862481f8ad92d0fac3d86b96?pvs=204",
+      "properties": {
+        "title": "AI-D091-1 | AI 입문 핵심 질문 정리: 첫 13주에서 혼동하기 쉬운 개념"
+      }
+    },
+    {
+      "id": "3e1ae940-8624-81f3-b606-cebf90d0b78f",
+      "url": "https://app.notion.com/p/3e1ae940862481f3b606cebf90d0b78f?pvs=204",
+      "properties": {
+        "title": "AI-D091-2 | AI 학습 Q1 자가테스트: 13주 182편의 핵심 판단 점검하기"
+      }
+    }
+  ],
+  "readback": [
+    {
+      "id": "3e1ae940-8624-8157-9e66-f16eb7f35c9f",
+      "qa": 3,
+      "exercise": true,
+      "settings": true,
+      "conclusion": true,
+      "truncated": false
+    },
+    {
+      "id": "3e1ae940-8624-8131-baf9-f058a9579f5f",
+      "qa": 3,
+      "exercise": true,
+      "settings": true,
+      "conclusion": true,
+      "truncated": false
+    },
+    {
+      "id": "3e1ae940-8624-81e3-9824-fc1441d73d13",
+      "qa": 3,
+      "exercise": true,
+      "settings": true,
+      "conclusion": true,
+      "truncated": false
+    },
+    {
+      "id": "3e1ae940-8624-81cf-9d57-ccc98a701b04",
+      "qa": 3,
+      "exercise": true,
+      "settings": true,
+      "conclusion": true,
+      "truncated": false
+    },
+    {
+      "id": "3e1ae940-8624-81fe-8ee3-f2b0d1043271",
+      "qa": 3,
+      "exercise": true,
+      "settings": true,
+      "conclusion": true,
+      "truncated": false
+    },
+    {
+      "id": "3e1ae940-8624-81e7-b5da-ca75be92b656",
+      "qa": 3,
+      "exercise": true,
+      "settings": true,
+      "conclusion": true,
+      "truncated": false
+    },
+    {
+      "id": "3e1ae940-8624-8168-b376-ed4c4dc6cc40",
+      "qa": 3,
+      "exercise": true,
+      "settings": true,
+      "conclusion": true,
+      "truncated": false
+    },
+    {
+      "id": "3e1ae940-8624-8114-a152-e1a79e3682eb",
+      "qa": 3,
+      "exercise": true,
+      "settings": true,
+      "conclusion": true,
+      "truncated": false
+    },
+    {
+      "id": "3e1ae940-8624-81e5-872b-eb607501791b",
+      "qa": 3,
+      "exercise": true,
+      "settings": true,
+      "conclusion": true,
+      "truncated": false
+    },
+    {
+      "id": "3e1ae940-8624-816e-8883-d5283b23d236",
+      "qa": 3,
+      "exercise": true,
+      "settings": true,
+      "conclusion": true,
+      "truncated": false
+    },
+    {
+      "id": "3e1ae940-8624-81b0-a04b-dce6ed94559d",
+      "qa": 3,
+      "exercise": true,
+      "settings": true,
+      "conclusion": true,
+      "truncated": false
+    },
+    {
+      "id": "3e1ae940-8624-8130-8cbe-cd10d3d9c321",
+      "qa": 3,
+      "exercise": true,
+      "settings": true,
+      "conclusion": true,
+      "truncated": false
+    },
+    {
+      "id": "3e1ae940-8624-81f8-ad92-d0fac3d86b96",
+      "qa": 3,
+      "exercise": true,
+      "settings": true,
+      "conclusion": true,
+      "truncated": false
+    },
+    {
+      "id": "3e1ae940-8624-81f3-b606-cebf90d0b78f",
+      "qa": 3,
+      "exercise": true,
+      "settings": true,
+      "conclusion": true,
+      "truncated": false
+    }
+  ]
+}

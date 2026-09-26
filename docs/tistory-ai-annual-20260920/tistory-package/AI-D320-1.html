@@ -1,0 +1,140 @@
+﻿<p>코드가 공개되어 있어도 어떤 입력을 넣어야 하는지 모르면 사례 연구를 재현하기 어려워요. 실행 화면 한 장만 있으면 다른 사람이 결과가 맞는지 판단하기도 어려워요. 재현 경로는 독자가 시작할 파일부터 실패를 해석할 기준까지 이어지는 짧고 명확한 절차여야 해요.</p>
+
+<blockquote>
+  <p>이 글에서 배울 내용: 최소 재현 묶음의 구성, 입력과 설정의 고정, 정상·실패 조건을 확인하는 실행 안내를 배워요.</p>
+</blockquote>
+
+<h2>개념: 재현할 범위를 먼저 고정해요</h2>
+
+<h3>1. 전체 서비스 대신 주장에 필요한 경로를 선택해요</h3>
+
+<p>이번 사례 연구에서 확인할 주장은 허용된 프로젝트의 문서만 초안 근거로 전달한다는 조건이에요.<br />
+이를 확인하려면 입력 검증, 범위 필터, 결과 생성의 연결을 재현하면 돼요.<br />
+인증 서버나 실제 모델을 연결하지 않았다면 그 부분은 그림에서 미구현 경계로 표시해요.<br />
+작은 재현 묶음은 설치 비용을 줄이고 실패 원인을 찾기 쉬운 장점이 있어요.<br />
+대신 실제 인증과 저장소의 보안까지 확인했다는 주장에는 사용할 수 없어요.</p>
+
+<h3>2. 같은 입력이라는 말에 설정도 포함해요</h3>
+
+<p>문서가 같아도 선택한 프로젝트나 검색어 정규화 규칙이 다르면 출력이 달라져요.<br />
+입력 데이터뿐 아니라 평가 대상 설정을 함께 기록해야 비교가 가능해요.<br />
+파일 해시는 변경 여부를 확인하는 도구이며 그 파일의 정확성이나 신뢰성을 보증하는 도구는 아니에요.<br />
+예상 결과를 입력과 별도로 고정하면 구현을 바꿨을 때 기준까지 따라 바뀌는 문제를 줄일 수 있어요.<br />
+운영 배포 전에는 이 묶음과 실제 배포 구성이 대응하는지 확인하는 추가 절차가 필요해요.</p>
+
+<h3>3. 실패를 안내에 포함해요</h3>
+
+<p>실행 성공 메시지만 보여주면 사용자는 어떤 오류가 중요한지 알기 어려워요.<br />
+허용되지 않은 프로젝트, 빈 검색 결과, 잘못된 입력 형식을 정상 사례와 함께 검사해야 해요.<br />
+범위 밖 문서가 나오면 출력 전달을 멈추고 필터 적용 위치와 입력 설정을 조사하는 대응을 적어요.<br />
+기능 확장 때문에 예상 결과가 바뀌면 기존 기준을 지우지 말고 새 버전과 변경 이유를 남겨요.<br />
+이 기록을 README와 평가 보고서에 연결하면 유지보수 비용과 보안 판단을 함께 설명할 수 있어요.</p>
+
+<h2>실습: 외부 연결 없이 실행되는 최소 재현 묶음을 만들어요</h2>
+
+<p>① 입력과 출력 범위를 정해요. 두 프로젝트의 합성 문서 세 건을 입력으로 사용하고 검색 결과의 문서 식별자만 출력해요. 실제 계정이나 비밀키는 필요하지 않아요. 재현 목표는 접근 권한 시스템 전체가 아니라 함수에 전달한 프로젝트 범위와 검색 조건이 결과에 적용되는지 확인하는 거예요.</p>
+
+<p>② 다음 코드를 <code>reproduce_scope_case.py</code>로 저장해요. 입력은 코드 안의 합성 목록이며 설정은 호출 인자로 표시해요. 대소문자 정규화는 검색어와 문서 본문 양쪽에 적용해요.</p>
+
+<div class="codehilite">
+<pre><span></span><code><span class="kn">import</span><span class="w"> </span><span class="nn">hashlib</span>
+<span class="kn">import</span><span class="w"> </span><span class="nn">json</span>
+
+<span class="n">docs</span> <span class="o">=</span> <span class="p">[</span>
+    <span class="p">{</span><span class="s2">&quot;id&quot;</span><span class="p">:</span> <span class="s2">&quot;a&quot;</span><span class="p">,</span> <span class="s2">&quot;project&quot;</span><span class="p">:</span> <span class="s2">&quot;p1&quot;</span><span class="p">,</span> <span class="s2">&quot;text&quot;</span><span class="p">:</span> <span class="s2">&quot;Draft policy&quot;</span><span class="p">},</span>
+    <span class="p">{</span><span class="s2">&quot;id&quot;</span><span class="p">:</span> <span class="s2">&quot;b&quot;</span><span class="p">,</span> <span class="s2">&quot;project&quot;</span><span class="p">:</span> <span class="s2">&quot;p2&quot;</span><span class="p">,</span> <span class="s2">&quot;text&quot;</span><span class="p">:</span> <span class="s2">&quot;Draft policy&quot;</span><span class="p">},</span>
+    <span class="p">{</span><span class="s2">&quot;id&quot;</span><span class="p">:</span> <span class="s2">&quot;c&quot;</span><span class="p">,</span> <span class="s2">&quot;project&quot;</span><span class="p">:</span> <span class="s2">&quot;p1&quot;</span><span class="p">,</span> <span class="s2">&quot;text&quot;</span><span class="p">:</span> <span class="s2">&quot;Review guide&quot;</span><span class="p">},</span>
+<span class="p">]</span>
+
+<span class="k">def</span><span class="w"> </span><span class="nf">retrieve</span><span class="p">(</span><span class="n">items</span><span class="p">,</span> <span class="n">project</span><span class="p">,</span> <span class="n">query</span><span class="p">):</span>
+    <span class="k">if</span> <span class="ow">not</span> <span class="nb">isinstance</span><span class="p">(</span><span class="n">query</span><span class="p">,</span> <span class="nb">str</span><span class="p">)</span> <span class="ow">or</span> <span class="ow">not</span> <span class="n">query</span><span class="o">.</span><span class="n">strip</span><span class="p">():</span>
+        <span class="k">raise</span> <span class="ne">ValueError</span><span class="p">(</span><span class="s2">&quot;nonempty query required&quot;</span><span class="p">)</span>
+    <span class="n">term</span> <span class="o">=</span> <span class="n">query</span><span class="o">.</span><span class="n">strip</span><span class="p">()</span><span class="o">.</span><span class="n">casefold</span><span class="p">()</span>
+    <span class="k">return</span> <span class="nb">sorted</span><span class="p">(</span><span class="n">x</span><span class="p">[</span><span class="s2">&quot;id&quot;</span><span class="p">]</span> <span class="k">for</span> <span class="n">x</span> <span class="ow">in</span> <span class="n">items</span>
+                  <span class="k">if</span> <span class="n">x</span><span class="p">[</span><span class="s2">&quot;project&quot;</span><span class="p">]</span> <span class="o">==</span> <span class="n">project</span>
+                  <span class="ow">and</span> <span class="n">term</span> <span class="ow">in</span> <span class="n">x</span><span class="p">[</span><span class="s2">&quot;text&quot;</span><span class="p">]</span><span class="o">.</span><span class="n">casefold</span><span class="p">())</span>
+
+<span class="n">cases</span> <span class="o">=</span> <span class="p">[</span>
+    <span class="p">(</span><span class="s2">&quot;p1&quot;</span><span class="p">,</span> <span class="s2">&quot;DRAFT&quot;</span><span class="p">,</span> <span class="p">[</span><span class="s2">&quot;a&quot;</span><span class="p">]),</span>
+    <span class="p">(</span><span class="s2">&quot;p2&quot;</span><span class="p">,</span> <span class="s2">&quot;draft&quot;</span><span class="p">,</span> <span class="p">[</span><span class="s2">&quot;b&quot;</span><span class="p">]),</span>
+    <span class="p">(</span><span class="s2">&quot;p3&quot;</span><span class="p">,</span> <span class="s2">&quot;draft&quot;</span><span class="p">,</span> <span class="p">[]),</span>
+    <span class="p">(</span><span class="s2">&quot;p1&quot;</span><span class="p">,</span> <span class="s2">&quot;unknown&quot;</span><span class="p">,</span> <span class="p">[]),</span>
+<span class="p">]</span>
+<span class="k">for</span> <span class="n">project</span><span class="p">,</span> <span class="n">query</span><span class="p">,</span> <span class="n">expected</span> <span class="ow">in</span> <span class="n">cases</span><span class="p">:</span>
+    <span class="k">assert</span> <span class="n">retrieve</span><span class="p">(</span><span class="n">docs</span><span class="p">,</span> <span class="n">project</span><span class="p">,</span> <span class="n">query</span><span class="p">)</span> <span class="o">==</span> <span class="n">expected</span>
+<span class="k">for</span> <span class="n">bad_query</span> <span class="ow">in</span> <span class="p">(</span><span class="s2">&quot;&quot;</span><span class="p">,</span> <span class="s2">&quot;   &quot;</span><span class="p">,</span> <span class="kc">None</span><span class="p">):</span>
+    <span class="k">try</span><span class="p">:</span>
+        <span class="n">retrieve</span><span class="p">(</span><span class="n">docs</span><span class="p">,</span> <span class="s2">&quot;p1&quot;</span><span class="p">,</span> <span class="n">bad_query</span><span class="p">)</span>
+    <span class="k">except</span> <span class="ne">ValueError</span><span class="p">:</span>
+        <span class="k">pass</span>
+    <span class="k">else</span><span class="p">:</span>
+        <span class="k">raise</span> <span class="ne">AssertionError</span><span class="p">(</span><span class="s2">&quot;bad query accepted&quot;</span><span class="p">)</span>
+<span class="n">encoded</span> <span class="o">=</span> <span class="n">json</span><span class="o">.</span><span class="n">dumps</span><span class="p">(</span><span class="n">docs</span><span class="p">,</span> <span class="n">ensure_ascii</span><span class="o">=</span><span class="kc">False</span><span class="p">,</span> <span class="n">sort_keys</span><span class="o">=</span><span class="kc">True</span><span class="p">,</span>
+                     <span class="n">separators</span><span class="o">=</span><span class="p">(</span><span class="s2">&quot;,&quot;</span><span class="p">,</span> <span class="s2">&quot;:&quot;</span><span class="p">))</span><span class="o">.</span><span class="n">encode</span><span class="p">(</span><span class="s2">&quot;utf-8&quot;</span><span class="p">)</span>
+<span class="n">digest</span> <span class="o">=</span> <span class="n">hashlib</span><span class="o">.</span><span class="n">sha256</span><span class="p">(</span><span class="n">encoded</span><span class="p">)</span><span class="o">.</span><span class="n">hexdigest</span><span class="p">()</span>
+<span class="k">assert</span> <span class="nb">len</span><span class="p">(</span><span class="n">digest</span><span class="p">)</span> <span class="o">==</span> <span class="mi">64</span>
+<span class="k">assert</span> <span class="n">retrieve</span><span class="p">(</span><span class="n">docs</span><span class="p">,</span> <span class="s2">&quot;p1&quot;</span><span class="p">,</span> <span class="s2">&quot;prepare&quot;</span><span class="p">)</span> <span class="o">==</span> <span class="p">[]</span>
+<span class="nb">print</span><span class="p">(</span><span class="s2">&quot;reproduction passed: four scope cases; three invalid queries rejected&quot;</span><span class="p">)</span>
+<span class="nb">print</span><span class="p">(</span><span class="s2">&quot;synthetic input sha256:&quot;</span><span class="p">,</span> <span class="n">digest</span><span class="p">)</span>
+</code></pre>
+</div>
+
+<p>③ 실행하고 네 범위 사례와 잘못된 검색어 세 개에 대한 검사가 통과하는지 확인해요. 출력된 해시는 이번 합성 입력의 변경 여부를 비교하는 값이에요. Python 버전과 실행 명령도 결과 기록에 함께 적으면 다른 환경에서 문제가 생겼을 때 원인을 좁히기 쉬워요.</p>
+
+<p>④ 실패를 재현해요. 프로젝트 비교 조건을 제거한 사본을 실행하면 <code>p1</code> 검색에 <code>b</code>가 섞여 첫 번째 검사가 실패해야 해요. 원인은 검색어가 아니라 범위 필터 누락이에요. 배포된 환경에서 같은 문제가 발견되면 결과 전달을 보류하고 원본 입력과 적용 설정을 확보한 뒤 수정해야 해요.</p>
+
+<p>⑤ 한계를 기록해요. <code>prepare</code>가 <code>Draft</code>와 관련된 뜻이어도 이 구현은 결과를 찾지 못해요. 코드가 다루는 것은 부분 문자열 검색이며 의미 검색이나 권한 확인 서버가 아니에요. 검색 품질을 확장하는 다음 실험에서는 평가 질의 집합과 비용 상한을 추가하고 기존 범위 검사를 계속 유지해요.</p>
+
+<p>⑥ 배포할 재현 안내를 정리해요. README에 필요한 런타임, 실행 명령, 예상 통과 메시지, 입력 해시, 알려진 한계를 적어요. 구성도에는 합성 입력에서 필터를 거쳐 식별자 출력으로 이어지는 실제 경로만 실선으로 표시하고, 실제 모델이나 저장소 연결 계획은 별도로 표시해요.</p>
+
+<h2>Q&amp;A</h2>
+
+<h3>Q1. 코드 한 파일도 재현 패키지가 될 수 있나요?</h3>
+
+<p>확인할 주장이 작으면 한 파일로 충분할 수 있어요.<br />
+입력과 판정 기준, 실행 조건이 모두 드러나야 해요.<br />
+실제 서비스 전체를 재현했다고 설명하면 안 돼요.<br />
+외부 의존성이 늘어나면 설정과 잠금 파일도 필요해요.<br />
+크기보다 독자가 같은 검사를 수행할 수 있는지가 중요해요.</p>
+
+<h3>Q2. 해시가 같으면 결과도 같아야 하나요?</h3>
+
+<p>입력 해시만 같다고 실행 조건이 모두 같은 것은 아니에요.<br />
+코드와 설정, 런타임도 결과에 영향을 줄 수 있어요.<br />
+확률적 모델을 사용하면 출력 변동도 고려해야 해요.<br />
+이번 코드는 정해진 문자열 연산만 사용해요.<br />
+더 큰 시스템에서는 각 변동 요인을 따로 기록해요.</p>
+
+<h3>Q3. 실제 고객 자료가 없으면 재현 가치가 낮나요?</h3>
+
+<p>합성 자료도 특정 오류 조건을 재현하는 데 유용해요.<br />
+프로젝트 혼합이나 빈 입력 같은 조건을 명확히 만들 수 있어요.<br />
+다만 실제 입력의 다양성을 대표한다고 주장하면 안 돼요.<br />
+합성 검사와 운영 평가의 역할을 나누어 설명해요.<br />
+공개할 수 있는 증거부터 정확하게 쌓는 것이 좋아요.</p>
+
+<h2>정리: 시작 파일과 판정 기준을 함께 제공해요</h2>
+
+<ul>
+<li>재현할 주장에 필요한 구성요소를 연결해요.</li>
+<li>입력·설정·예상 결과와 실행 환경을 기록해요.</li>
+<li>정상 사례와 실패 조건, 미구현 경계를 안내해요.</li>
+</ul>
+
+<p>다음 글에서는 공개할 수 없는 자료를 대신할 증거를 준비해요. 독자가 직접 실행할 수 있는 README 점검표로 이 글을 저장해 두세요.</p>
+
+<h2>참고 자료</h2>
+
+<ul>
+<li><a href="https://docs.python.org/3/library/hashlib.html">Python hashlib</a></li>
+<li><a href="https://docs.python.org/3/library/json.html">Python json</a></li>
+</ul>
+
+<h2>참고 자료</h2>
+
+<ul>
+<li><a href="https://docs.python.org/3/library/hashlib.html">Python hashlib</a></li>
+<li><a href="https://docs.python.org/3/library/json.html">Python json</a></li>
+</ul>
+
+<p>원고 작성 기준일: 2026-09-20. 미래 게시 시 변경 가능한 제품 정보는 다시 확인하세요.</p>

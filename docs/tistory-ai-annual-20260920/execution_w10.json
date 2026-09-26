@@ -1,0 +1,121 @@
+{
+  "scope": "exact two article Python blocks executed with deterministic toy functions only; illustrative usage arithmetic",
+  "real_model_calls": 0,
+  "cases": [
+    {
+      "article": "AI-D065-2",
+      "check": "('draft_ready',) -> review_needed",
+      "passed": true
+    },
+    {
+      "article": "AI-D065-2",
+      "check": "('review_needed', True) -> ready_to_package",
+      "passed": true
+    },
+    {
+      "article": "AI-D065-2",
+      "check": "('review_needed', False, 0) -> revision_needed",
+      "passed": true
+    },
+    {
+      "article": "AI-D065-2",
+      "check": "('review_needed', False, 2) -> blocked",
+      "passed": true
+    },
+    {
+      "article": "AI-D065-2",
+      "check": "('review_needed', False, 0, 0) -> blocked",
+      "passed": true
+    },
+    {
+      "article": "AI-D065-2",
+      "check": "string boolean",
+      "passed": true
+    },
+    {
+      "article": "AI-D065-2",
+      "check": "missing review",
+      "passed": true
+    },
+    {
+      "article": "AI-D065-2",
+      "check": "negative count",
+      "passed": true
+    },
+    {
+      "article": "AI-D065-2",
+      "check": "float count",
+      "passed": true
+    },
+    {
+      "article": "AI-D065-2",
+      "check": "boolean count",
+      "passed": true
+    },
+    {
+      "article": "AI-D065-2",
+      "check": "unknown state",
+      "passed": true
+    },
+    {
+      "article": "AI-D065-2",
+      "check": "premature result",
+      "passed": true
+    },
+    {
+      "article": "AI-D068-2",
+      "check": "3 steps reach limit without completion",
+      "passed": true
+    },
+    {
+      "article": "AI-D068-2",
+      "check": "completed after 1 step",
+      "passed": true
+    },
+    {
+      "article": "AI-D068-2",
+      "check": "cancel before step prevents call",
+      "passed": true
+    },
+    {
+      "article": "AI-D068-2",
+      "check": "cancel after step takes precedence over done",
+      "passed": true
+    },
+    {
+      "article": "AI-D068-2",
+      "check": "zero limit",
+      "passed": true
+    },
+    {
+      "article": "AI-D068-2",
+      "check": "boolean limit",
+      "passed": true
+    },
+    {
+      "article": "AI-D068-2",
+      "check": "noninteger limit",
+      "passed": true
+    },
+    {
+      "article": "AI-D068-2",
+      "check": "nonmapping result",
+      "passed": true
+    },
+    {
+      "article": "AI-D068-2",
+      "check": "unknown result",
+      "passed": true
+    },
+    {
+      "article": "AI-D068-2",
+      "check": "unhashable status",
+      "passed": true
+    },
+    {
+      "article": "AI-D067-2",
+      "check": "hypothetical input 7000 and output 2000 arithmetic",
+      "passed": true
+    }
+  ]
+}

@@ -1,0 +1,103 @@
+﻿<p>인덱스에 프로젝트 제목이 모두 들어갔다고 탐색이 완성되는 것은 아니에요. 링크가 맞는지, 실행 안내가 존재하는지, 상태 설명이 실제 근거와 일치하는지 확인해야 합니다. 독자가 처음 보는 프로젝트를 선택하고 시작할 수 있어야 해요. 이번 글에서는 합성 목록으로 인덱스의 필수 정보를 검사하는 작은 코드를 만듭니다.</p>
+
+<blockquote>
+  <p>이 글에서 배울 내용: 인덱스 계약, 중복 ID, 상태 참조, 구조 검사와 실제 링크 확인의 차이.</p>
+</blockquote>
+
+<h2>인덱스 완성 전에 확인할 네 가지</h2>
+
+<h3>1. 프로젝트를 구분할 ID가 필요해요</h3>
+
+<p>제목은 수정될 수 있고 비슷한 이름이 여러 개 있을 수 있어요. 안정적인 ID를 두면 문서와 실행 기록을 연결하기 쉬워집니다. 중복 ID가 있으면 어느 항목을 가리키는지 혼동할 수 있어요. ID 형식과 고유성을 검사할 수 있지만 그 자체가 내용의 정확성을 보장하지는 않습니다. 실제 항목과 참조 대상도 확인해야 해요.</p>
+
+<h3>2. 실행 안내와 상태의 입구를 제공해요</h3>
+
+<p>독자는 코드보다 먼저 실행 조건과 현재 상태를 확인할 수 있어야 해요. README 경로와 구현·실행 상태를 인덱스에 연결할 수 있습니다. 실제 실행 기록이 없다면 확인 완료라는 값을 쓰지 않습니다. 구조 검사에서는 필드가 있는지 확인하고 내용 검토에서는 그 값이 근거와 맞는지 읽어요. 두 검사의 역할을 나누면 과도한 자동 판정을 피할 수 있습니다.</p>
+
+<h3>3. 경로 문자열과 실제 존재는 달라요</h3>
+
+<p><code>README.md</code>라는 값이 있어도 해당 파일이 없을 수 있어요. 문자열 형식 검사만으로 링크가 열린다고 주장하면 안 됩니다. 실제 저장소에서는 파일 존재와 상대 경로, 외부 링크의 대상까지 확인해야 해요. 이번 예제는 합성 목록의 구조만 검사합니다. 파일 시스템과 브라우저 확인은 별도 단계라는 범위를 명시해요.</p>
+
+<h3>4. 목적별 탐색과 학습 순서를 함께 확인해요</h3>
+
+<p>항목이 많아지면 찾는 문제와 시작 수준에 따라 탐색 방식이 달라져요. 목적과 선행 조건을 짧게 제공하면 선택에 도움이 됩니다. 분류가 비어 있거나 서로 모순되면 독자가 잘못된 순서로 시작할 수 있어요. 자동 검사는 빈칸을 찾을 수 있지만 실제 선행 관계의 적절성은 내용을 읽어야 합니다. 목차의 완성은 구조와 의미를 함께 확인하는 일이에요.</p>
+
+<h2>실습: 합성 인덱스의 필수 필드와 중복 검사하기</h2>
+
+<p>① 아래 코드를 <code>index_contract.py</code>로 저장합니다. 실제 폴더를 읽거나 링크를 열지 않는 합성 목록 검사예요.</p>
+
+<div class="codehilite">
+<pre><span></span><code><span class="kn">from</span><span class="w"> </span><span class="nn">copy</span><span class="w"> </span><span class="kn">import</span> <span class="n">deepcopy</span>
+
+<span class="k">def</span><span class="w"> </span><span class="nf">check_index</span><span class="p">(</span><span class="n">rows</span><span class="p">):</span>
+    <span class="n">errors</span><span class="p">,</span> <span class="n">seen</span> <span class="o">=</span> <span class="p">[],</span> <span class="nb">set</span><span class="p">()</span>
+    <span class="k">for</span> <span class="n">position</span><span class="p">,</span> <span class="n">row</span> <span class="ow">in</span> <span class="nb">enumerate</span><span class="p">(</span><span class="n">rows</span><span class="p">):</span>
+        <span class="k">for</span> <span class="n">key</span> <span class="ow">in</span> <span class="p">(</span><span class="s2">&quot;id&quot;</span><span class="p">,</span> <span class="s2">&quot;title&quot;</span><span class="p">,</span> <span class="s2">&quot;purpose&quot;</span><span class="p">,</span> <span class="s2">&quot;readme&quot;</span><span class="p">,</span> <span class="s2">&quot;status&quot;</span><span class="p">):</span>
+            <span class="k">if</span> <span class="ow">not</span> <span class="nb">isinstance</span><span class="p">(</span><span class="n">row</span><span class="o">.</span><span class="n">get</span><span class="p">(</span><span class="n">key</span><span class="p">),</span> <span class="nb">str</span><span class="p">)</span> <span class="ow">or</span> <span class="ow">not</span> <span class="n">row</span><span class="p">[</span><span class="n">key</span><span class="p">]</span><span class="o">.</span><span class="n">strip</span><span class="p">():</span>
+                <span class="n">errors</span><span class="o">.</span><span class="n">append</span><span class="p">((</span><span class="n">position</span><span class="p">,</span> <span class="n">key</span><span class="p">,</span> <span class="s2">&quot;missing&quot;</span><span class="p">))</span>
+        <span class="n">identifier</span> <span class="o">=</span> <span class="n">row</span><span class="o">.</span><span class="n">get</span><span class="p">(</span><span class="s2">&quot;id&quot;</span><span class="p">)</span>
+        <span class="k">if</span> <span class="nb">isinstance</span><span class="p">(</span><span class="n">identifier</span><span class="p">,</span> <span class="nb">str</span><span class="p">):</span>
+            <span class="k">if</span> <span class="n">identifier</span> <span class="ow">in</span> <span class="n">seen</span><span class="p">:</span>
+                <span class="n">errors</span><span class="o">.</span><span class="n">append</span><span class="p">((</span><span class="n">position</span><span class="p">,</span> <span class="s2">&quot;id&quot;</span><span class="p">,</span> <span class="s2">&quot;duplicate&quot;</span><span class="p">))</span>
+            <span class="n">seen</span><span class="o">.</span><span class="n">add</span><span class="p">(</span><span class="n">identifier</span><span class="p">)</span>
+    <span class="k">return</span> <span class="n">errors</span>
+
+<span class="n">good</span> <span class="o">=</span> <span class="p">[{</span><span class="s2">&quot;id&quot;</span><span class="p">:</span> <span class="s2">&quot;P1&quot;</span><span class="p">,</span> <span class="s2">&quot;title&quot;</span><span class="p">:</span> <span class="s2">&quot;입력 검사&quot;</span><span class="p">,</span> <span class="s2">&quot;purpose&quot;</span><span class="p">:</span> <span class="s2">&quot;누락 확인&quot;</span><span class="p">,</span>
+         <span class="s2">&quot;readme&quot;</span><span class="p">:</span> <span class="s2">&quot;p1/README.md&quot;</span><span class="p">,</span> <span class="s2">&quot;status&quot;</span><span class="p">:</span> <span class="s2">&quot;design_only&quot;</span><span class="p">}]</span>
+<span class="k">assert</span> <span class="n">check_index</span><span class="p">(</span><span class="n">good</span><span class="p">)</span> <span class="o">==</span> <span class="p">[]</span>
+<span class="n">duplicate</span> <span class="o">=</span> <span class="n">good</span> <span class="o">+</span> <span class="n">deepcopy</span><span class="p">(</span><span class="n">good</span><span class="p">)</span>
+<span class="k">assert</span> <span class="p">(</span><span class="mi">1</span><span class="p">,</span> <span class="s2">&quot;id&quot;</span><span class="p">,</span> <span class="s2">&quot;duplicate&quot;</span><span class="p">)</span> <span class="ow">in</span> <span class="n">check_index</span><span class="p">(</span><span class="n">duplicate</span><span class="p">)</span>
+<span class="n">missing</span> <span class="o">=</span> <span class="n">deepcopy</span><span class="p">(</span><span class="n">good</span><span class="p">)</span>
+<span class="n">missing</span><span class="p">[</span><span class="mi">0</span><span class="p">][</span><span class="s2">&quot;readme&quot;</span><span class="p">]</span> <span class="o">=</span> <span class="s2">&quot; &quot;</span>
+<span class="k">assert</span> <span class="p">(</span><span class="mi">0</span><span class="p">,</span> <span class="s2">&quot;readme&quot;</span><span class="p">,</span> <span class="s2">&quot;missing&quot;</span><span class="p">)</span> <span class="ow">in</span> <span class="n">check_index</span><span class="p">(</span><span class="n">missing</span><span class="p">)</span>
+<span class="nb">print</span><span class="p">(</span><span class="s2">&quot;index fields and duplicate checks passed; paths not checked&quot;</span><span class="p">)</span>
+</code></pre>
+</div>
+
+<p>② <code>python index_contract.py</code>로 실행하고 실제 출력과 종료 상태를 기록하세요. 합성 정상 목록은 통과하고 중복 ID와 빈 안내 경로는 오류로 나와야 합니다. 실제 파일을 확인하지 않았다는 출력 문구도 유지해요.</p>
+
+<p>③ 중복 항목의 ID만 임의로 바꾸면 되는지 생각해 보세요. 같은 프로젝트를 잘못 복제한 경우라면 항목 자체를 통합해야 할 수 있습니다. 오류를 없애는 것과 목록의 의미를 바로잡는 것은 다르다는 점을 기록해요.</p>
+
+<p>④ <code>p1/README.md</code>가 존재하지 않는 상황을 반례로 넣습니다. 현재 검사는 비어 있지 않은 문자열만 확인하므로 통과할 수 있어요. 실제 파일 존재와 내용 검토를 후속 검사로 추가해야 합니다.</p>
+
+<p>⑤ 상태를 <code>executed</code>로 바꾸려면 어떤 근거가 필요한지 적습니다. 실제 명령과 입력, 결과가 있어야 하며 상태 문자열만 수정해 실행 사실을 만들 수는 없어요. 구조 검사는 이런 사실 확인을 대신하지 않습니다.</p>
+
+<p>⑥ 코드와 <code>index-review.md</code>를 보관합니다. 필수 필드, 중복, 실제 경로, 상태 근거, 목적·선행 관계의 다섯 확인을 분리하세요. 재사용 기준은 검사한 범위와 수동 확인할 범위가 모두 드러나는 것입니다.</p>
+
+<h2>Q&amp;A</h2>
+
+<h3>Q1. 필드 검사가 통과하면 인덱스가 완성된 건가요?</h3>
+
+<p>구조의 일부를 확인한 것이에요.<br />
+실제 링크와 상태 근거는 별도 확인해야 합니다.<br />
+목적과 선행 조건도 읽어 보세요.<br />
+자동 검사 결과를 전체 품질 보장으로 쓰지 않아요.<br />
+검사 범위를 명시하는 것이 중요합니다.</p>
+
+<h3>Q2. 중복 ID는 새 번호를 붙이면 해결되나요?</h3>
+
+<p>같은 프로젝트를 중복 등록한 것인지 확인해야 해요.<br />
+실제 별도 항목이라면 구분할 ID가 필요합니다.<br />
+참조한 문서도 함께 갱신해야 할 수 있어요.<br />
+숫자만 바꿔 의미의 중복을 숨기지 마세요.<br />
+오류 원인을 보고 수정합니다.</p>
+
+<h3>Q3. 상태를 자동으로 완료로 바꿔도 되나요?</h3>
+
+<p>완료 기준과 실제 근거가 필요해요.<br />
+필드 존재만으로 실행을 확인할 수는 없습니다.<br />
+명령과 결과를 연결한 별도 절차가 있어야 합니다.<br />
+미확인 항목은 그 상태를 유지하세요.<br />
+문자열 변경이 실행 사건을 만들지는 않아요.</p>
+
+<h2>정리: 목차의 구조와 실제 연결을 따로 확인해요</h2>
+
+<p>고유 ID와 필수 정보 검사는 인덱스 점검의 시작입니다. 실제 안내 파일과 실행 상태 근거, 목적별 경로까지 확인해야 독자가 사용할 수 있어요. 다음 글에서는 실행 증거와 스크린샷을 연결하는 방법을 다룹니다. 이 글이 도움이 됐다면 북마크해두세요!</p>
+
+<h2>참고 자료</h2>
+
+<ul>
+<li><a href="https://docs.python.org/3/library/copy.html">Python copy 공식 문서</a></li>
+</ul>
+
+<p>원고 작성 기준일: 2026-09-20. 미래 게시 시 변경 가능한 제품 정보는 다시 확인하세요.</p>

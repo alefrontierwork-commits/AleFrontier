@@ -1,0 +1,17 @@
+{
+  "date": "2026-09-21",
+  "head": "597eaf8d0ddde329fad4c2bdb3d38ffd32405fd1",
+  "schedule_active_count": 0,
+  "deleted_page_ids": [
+    "3d5ae940-8624-81f1-b596-ed6a334f2099",
+    "3d5ae940-8624-81d4-a4e8-d79400b553de"
+  ],
+  "functional_tests": "not_run",
+  "notion_query": {
+    "results": [],
+    "has_more": false,
+    "data_source_ids": [
+      "3697b636-3fc3-4f02-b197-6b9a1e3267a3"
+    ]
+  }
+}

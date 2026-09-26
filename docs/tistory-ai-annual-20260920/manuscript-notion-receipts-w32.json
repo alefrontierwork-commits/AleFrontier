@@ -1,0 +1,223 @@
+{
+  "hub": {
+    "id": "3e1ae940-8624-812a-ae4f-ea2ac02f0e03",
+    "url": "https://app.notion.com/p/3e1ae9408624812aae4fea2ac02f0e03?pvs=204",
+    "properties": {
+      "title": "W32 본문 원고 · Day218~224 · 티스토리 14편"
+    }
+  },
+  "pages": [
+    {
+      "id": "3e1ae940-8624-8192-96aa-e8eec0df4236",
+      "url": "https://app.notion.com/p/3e1ae9408624819296aae8eec0df4236?pvs=204",
+      "properties": {
+        "title": "AI-D218-1 | LLM 입력 데이터 최소화: 보내지 않아도 되는 필드부터 제거하기"
+      }
+    },
+    {
+      "id": "3e1ae940-8624-8166-b84d-d2acbcd227c4",
+      "url": "https://app.notion.com/p/3e1ae94086248166b84dd2acbcd227c4?pvs=204",
+      "properties": {
+        "title": "AI-D218-2 | 마스킹과 익명화의 차이: 이름을 가려도 식별 가능성이 남는 이유"
+      }
+    },
+    {
+      "id": "3e1ae940-8624-811f-ac31-d274a6c4780b",
+      "url": "https://app.notion.com/p/3e1ae9408624811fac31d274a6c4780b?pvs=204",
+      "properties": {
+        "title": "AI-D219-1 | 합성 문서로 식별자 탐지 규칙 만들기: 위치와 유형을 반환하는 정규식"
+      }
+    },
+    {
+      "id": "3e1ae940-8624-8185-93a8-db189adb1349",
+      "url": "https://app.notion.com/p/3e1ae9408624818593a8db189adb1349?pvs=204",
+      "properties": {
+        "title": "AI-D219-2 | 정규식이 놓치는 개인정보: 이름·희귀 조합·문맥 정보를 따로 보는 이유"
+      }
+    },
+    {
+      "id": "3e1ae940-8624-8101-9c18-efb0796a4890",
+      "url": "https://app.notion.com/p/3e1ae940862481019c18efb0796a4890?pvs=204",
+      "properties": {
+        "title": "AI-D220-1 | 개인정보 로그 마스킹: 오류 메시지보다 안전한 이벤트를 먼저 설계하기"
+      }
+    },
+    {
+      "id": "3e1ae940-8624-8134-87a4-f7da99d71cd1",
+      "url": "https://app.notion.com/p/3e1ae9408624813487a4f7da99d71cd1?pvs=204",
+      "properties": {
+        "title": "AI-D220-2 | 본문을 지워도 남는 개인정보: 파일명·메타데이터·추적 정보를 함께 점검하기"
+      }
+    },
+    {
+      "id": "3e1ae940-8624-81e8-9cab-ebb43b6b0346",
+      "url": "https://app.notion.com/p/3e1ae940862481e89cabebb43b6b0346?pvs=204",
+      "properties": {
+        "title": "AI-D221-1 | 개인정보 탐지 테스트: 놓친 식별자와 잘못 지운 문장을 함께 계산하기"
+      }
+    },
+    {
+      "id": "3e1ae940-8624-811d-a5e5-f865665167bc",
+      "url": "https://app.notion.com/p/3e1ae9408624811da5e5f865665167bc?pvs=204",
+      "properties": {
+        "title": "AI-D221-2 | 개인정보 탐지 정확도 해석: 하나의 점수보다 오류 종류와 단위를 먼저 보기"
+      }
+    },
+    {
+      "id": "3e1ae940-8624-8102-9a5b-c0f78c61e28b",
+      "url": "https://app.notion.com/p/3e1ae940862481029a5bc0f78c61e28b?pvs=204",
+      "properties": {
+        "title": "AI-D222-1 | 데이터 보관 기간과 삭제 확인: 실행 시점과 완료 증거를 분리하는 문서"
+      }
+    },
+    {
+      "id": "3e1ae940-8624-816f-be22-f7f2d0d958c8",
+      "url": "https://app.notion.com/p/3e1ae9408624816fbe22f7f2d0d958c8?pvs=204",
+      "properties": {
+        "title": "AI-D222-2 | 데이터 삭제와 백업·캐시: 원본이 사라진 뒤에도 확인해야 할 경로"
+      }
+    },
+    {
+      "id": "3e1ae940-8624-8117-81ef-fedc93582214",
+      "url": "https://app.notion.com/p/3e1ae9408624811781effedc93582214?pvs=204",
+      "properties": {
+        "title": "AI-D223-1 | LLM 데이터 흐름 점검: 입력·출력·로그를 연결해 누락 경로 찾기"
+      }
+    },
+    {
+      "id": "3e1ae940-8624-8148-8835-ce8ce02ce551",
+      "url": "https://app.notion.com/p/3e1ae940862481488835ce8ce02ce551?pvs=204",
+      "properties": {
+        "title": "AI-D223-2 | 실제 고객 데이터 없이 보안 실습 설계하기: 합성 자료의 목적과 한계"
+      }
+    },
+    {
+      "id": "3e1ae940-8624-81fd-ba70-d0b83ecc476b",
+      "url": "https://app.notion.com/p/3e1ae940862481fdba70d0b83ecc476b?pvs=204",
+      "properties": {
+        "title": "AI-D224-1 | W32 개인정보 최소화 프로젝트 정리: 산출물·검증 범위·남은 한계"
+      }
+    },
+    {
+      "id": "3e1ae940-8624-8143-b1e2-e66f16eeec09",
+      "url": "https://app.notion.com/p/3e1ae94086248143b1e2e66f16eeec09?pvs=204",
+      "properties": {
+        "title": "AI-D224-2 | W32 개인정보 최소화 퀴즈: 마스킹·로그·삭제 상황별 판단 점검"
+      }
+    }
+  ],
+  "readback": [
+    {
+      "id": "3e1ae940-8624-8192-96aa-e8eec0df4236",
+      "qa": 3,
+      "exercise": true,
+      "settings": true,
+      "conclusion": true,
+      "truncated": false
+    },
+    {
+      "id": "3e1ae940-8624-8166-b84d-d2acbcd227c4",
+      "qa": 3,
+      "exercise": true,
+      "settings": true,
+      "conclusion": true,
+      "truncated": false
+    },
+    {
+      "id": "3e1ae940-8624-811f-ac31-d274a6c4780b",
+      "qa": 3,
+      "exercise": true,
+      "settings": true,
+      "conclusion": true,
+      "truncated": false
+    },
+    {
+      "id": "3e1ae940-8624-8185-93a8-db189adb1349",
+      "qa": 3,
+      "exercise": true,
+      "settings": true,
+      "conclusion": true,
+      "truncated": false
+    },
+    {
+      "id": "3e1ae940-8624-8101-9c18-efb0796a4890",
+      "qa": 3,
+      "exercise": true,
+      "settings": true,
+      "conclusion": true,
+      "truncated": false
+    },
+    {
+      "id": "3e1ae940-8624-8134-87a4-f7da99d71cd1",
+      "qa": 3,
+      "exercise": true,
+      "settings": true,
+      "conclusion": true,
+      "truncated": false
+    },
+    {
+      "id": "3e1ae940-8624-81e8-9cab-ebb43b6b0346",
+      "qa": 3,
+      "exercise": true,
+      "settings": true,
+      "conclusion": true,
+      "truncated": false
+    },
+    {
+      "id": "3e1ae940-8624-811d-a5e5-f865665167bc",
+      "qa": 3,
+      "exercise": true,
+      "settings": true,
+      "conclusion": true,
+      "truncated": false
+    },
+    {
+      "id": "3e1ae940-8624-8102-9a5b-c0f78c61e28b",
+      "qa": 3,
+      "exercise": true,
+      "settings": true,
+      "conclusion": true,
+      "truncated": false
+    },
+    {
+      "id": "3e1ae940-8624-816f-be22-f7f2d0d958c8",
+      "qa": 3,
+      "exercise": true,
+      "settings": true,
+      "conclusion": true,
+      "truncated": false
+    },
+    {
+      "id": "3e1ae940-8624-8117-81ef-fedc93582214",
+      "qa": 3,
+      "exercise": true,
+      "settings": true,
+      "conclusion": true,
+      "truncated": false
+    },
+    {
+      "id": "3e1ae940-8624-8148-8835-ce8ce02ce551",
+      "qa": 3,
+      "exercise": true,
+      "settings": true,
+      "conclusion": true,
+      "truncated": false
+    },
+    {
+      "id": "3e1ae940-8624-81fd-ba70-d0b83ecc476b",
+      "qa": 3,
+      "exercise": true,
+      "settings": true,
+      "conclusion": true,
+      "truncated": false
+    },
+    {
+      "id": "3e1ae940-8624-8143-b1e2-e66f16eeec09",
+      "qa": 3,
+      "exercise": true,
+      "settings": true,
+      "conclusion": true,
+      "truncated": false
+    }
+  ]
+}

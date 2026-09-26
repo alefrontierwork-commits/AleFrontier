@@ -1,0 +1,348 @@
+[
+  {
+    "id": "AI-D022-1",
+    "title": "회사 자료를 AI에 입력하기 전 확인할 것: PII 스캐너 설계 시작",
+    "tags": [
+      "PII",
+      "회사자료",
+      "AI보안",
+      "입력최소화",
+      "스캐너"
+    ],
+    "description": "회사 자료의 입력 목적과 민감 정보 범위를 구분하고 PII 후보 스캐너의 기능과 한계를 설계합니다.",
+    "sources": [
+      {
+        "title": "OpenAI 기업 데이터 보호 안내",
+        "url": "https://openai.com/enterprise-privacy/"
+      },
+      {
+        "title": "OWASP 민감 정보 노출",
+        "url": "https://genai.owasp.org/llmrisk/llm022025-sensitive-information-disclosure/"
+      }
+    ],
+    "execution_status": "문서·공개자료 분석. 실제 계정 변경·자료 전송·공격 재현·보안 성능 측정 미실행."
+  },
+  {
+    "id": "AI-D022-2",
+    "title": "무료 AI 서비스와 데이터 처리: 가격만으로 개인정보 정책 판단하지 않기",
+    "tags": [
+      "무료AI",
+      "데이터정책",
+      "개인정보",
+      "학습설정",
+      "데이터보관"
+    ],
+    "description": "무료와 유료 대신 계정과 설정, 학습 이용, 보관·삭제, 외부 전달 경로로 AI 정책을 확인합니다.",
+    "sources": [
+      {
+        "title": "OpenAI Data Controls FAQ",
+        "url": "https://help.openai.com/en/articles/7730893-data-controls-faq"
+      },
+      {
+        "title": "OpenAI 기업 데이터 보호 안내",
+        "url": "https://openai.com/enterprise-privacy/"
+      }
+    ],
+    "execution_status": "문서·공개자료 분석. 실제 계정 변경·자료 전송·공격 재현·보안 성능 측정 미실행."
+  },
+  {
+    "id": "AI-D023-1",
+    "title": "샌드박스란? AI 스캐너를 제한된 테스트 환경에서 실행하는 이유",
+    "tags": [
+      "샌드박스",
+      "Python",
+      "pathlib",
+      "경로검사",
+      "격리환경"
+    ],
+    "description": "작업 폴더 분리와 실제 권한 격리를 구분하고 허용 폴더 안의 합성 TXT 파일만 읽는 예제를 만듭니다.",
+    "sources": [
+      {
+        "title": "Python pathlib 공식 문서",
+        "url": "https://docs.python.org/3/library/pathlib.html"
+      },
+      {
+        "title": "OWASP 프롬프트 인젝션 완화 원칙",
+        "url": "https://genai.owasp.org/llmrisk/llm01-prompt-injection/"
+      }
+    ],
+    "execution_status": "문서·합성 실습 설계. 인라인 Python 원고 작성 단계 미실행. 실제 보안 공격·자료 전송 미실행."
+  },
+  {
+    "id": "AI-D023-2",
+    "title": "AI 에이전트 파일 권한 정하기: 필요한 폴더와 행동만 허용하는 방법",
+    "tags": [
+      "최소권한",
+      "AI에이전트",
+      "파일접근",
+      "권한설계",
+      "보안"
+    ],
+    "description": "에이전트의 읽기·수정·외부 전달 권한을 나누고 스캐너 작업에 필요한 최소 범위를 표로 정리합니다.",
+    "sources": [
+      {
+        "title": "OWASP 프롬프트 인젝션과 최소 권한 원칙",
+        "url": "https://genai.owasp.org/llmrisk/llm01-prompt-injection/"
+      }
+    ],
+    "execution_status": "문서·공개자료 분석. 실제 계정 변경·자료 전송·공격 재현·보안 성능 측정 미실행."
+  },
+  {
+    "id": "AI-D024-1",
+    "title": "프롬프트 인젝션이란? 정규식 탐지로 확인할 수 있는 범위",
+    "tags": [
+      "프롬프트인젝션",
+      "정규식",
+      "오탐",
+      "미탐",
+      "Python"
+    ],
+    "description": "지시형 문구를 후보로 표시하는 정규식을 만들며 탐지와 차단, 오탐과 미탐의 차이를 확인합니다.",
+    "sources": [
+      {
+        "title": "OWASP 프롬프트 인젝션",
+        "url": "https://genai.owasp.org/llmrisk/llm01-prompt-injection/"
+      },
+      {
+        "title": "Python re 문서",
+        "url": "https://docs.python.org/3/library/re.html"
+      }
+    ],
+    "execution_status": "문서·합성 실습 설계. 인라인 Python 원고 작성 단계 미실행. 실제 보안 공격·자료 전송 미실행."
+  },
+  {
+    "id": "AI-D024-2",
+    "title": "이메일 속 지시가 AI 행동을 바꾸는 이유: EchoLeak 사례 읽기",
+    "tags": [
+      "EchoLeak",
+      "간접인젝션",
+      "이메일보안",
+      "AI권한",
+      "사례분석"
+    ],
+    "description": "EchoLeak 공개 사례의 자료·권한 경계를 읽고 합성 메일 요약 흐름에 필요한 방어 지점을 정리합니다.",
+    "sources": [
+      {
+        "title": "EchoLeak 사례 연구",
+        "url": "https://arxiv.org/abs/2509.10540"
+      },
+      {
+        "title": "Microsoft 보안 공지 CVE-2025-32711",
+        "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2025-32711"
+      },
+      {
+        "title": "OWASP 프롬프트 인젝션",
+        "url": "https://genai.owasp.org/llmrisk/llm01-prompt-injection/"
+      }
+    ],
+    "execution_status": "문서·공개자료 분석. 실제 계정 변경·자료 전송·공격 재현·보안 성능 측정 미실행."
+  },
+  {
+    "id": "AI-D025-1",
+    "title": "PII 정규식 만들기: 이메일·전화번호 후보 찾기와 한계",
+    "tags": [
+      "PII탐지",
+      "이메일정규식",
+      "전화번호",
+      "Python",
+      "스캐너"
+    ],
+    "description": "합성 텍스트에서 이메일과 전화번호 형태의 후보 위치를 찾고 원문 보존과 탐지 한계를 설명합니다.",
+    "sources": [
+      {
+        "title": "Python re 공식 문서",
+        "url": "https://docs.python.org/3/library/re.html"
+      },
+      {
+        "title": "OWASP 민감 정보 노출",
+        "url": "https://genai.owasp.org/llmrisk/llm022025-sensitive-information-disclosure/"
+      }
+    ],
+    "execution_status": "문서·합성 실습 설계. 인라인 Python 원고 작성 단계 미실행. 실제 보안 공격·자료 전송 미실행."
+  },
+  {
+    "id": "AI-D025-2",
+    "title": "회사 AI 사용 규칙 만들기: 데이터·도구·행동·검토 기준 정하기",
+    "tags": [
+      "사내AI",
+      "사용규칙",
+      "데이터분류",
+      "도구승인",
+      "검토책임"
+    ],
+    "description": "가상 팀의 AI 사용 기준을 데이터·도구·행동·검토 책임으로 나누고 예외 확인 절차를 작성합니다.",
+    "sources": [
+      {
+        "title": "OWASP 민감 정보 노출과 접근 통제",
+        "url": "https://genai.owasp.org/llmrisk/llm022025-sensitive-information-disclosure/"
+      },
+      {
+        "title": "OpenAI 기업 데이터 보호 안내",
+        "url": "https://openai.com/enterprise-privacy/"
+      }
+    ],
+    "execution_status": "문서·공개자료 분석. 실제 계정 변경·자료 전송·공격 재현·보안 성능 측정 미실행."
+  },
+  {
+    "id": "AI-D026-1",
+    "title": "AI 데이터 보관 정책 비교표 만들기: 스캐너 보고서에 남길 정보",
+    "tags": [
+      "AI정책비교",
+      "데이터보관",
+      "ChatGPT",
+      "Claude",
+      "Gemini"
+    ],
+    "description": "공식 정책의 적용 기능과 보관 조건을 비교하고 스캐너 리포트에 정책·권리 검토 상태를 분리합니다.",
+    "sources": [
+      {
+        "title": "OpenAI Data Controls FAQ",
+        "url": "https://help.openai.com/en/articles/7730893-data-controls-faq"
+      },
+      {
+        "title": "Claude 소비자 데이터 보관 안내",
+        "url": "https://privacy.claude.com/en/articles/10023548-how-long-do-you-store-my-data"
+      },
+      {
+        "title": "Gemini Apps Privacy Hub",
+        "url": "https://support.google.com/gemini/answer/13594961"
+      },
+      {
+        "title": "미국 저작권청 AI 안내",
+        "url": "https://www.copyright.gov/ai/"
+      }
+    ],
+    "execution_status": "문서·공개자료 분석. 실제 계정 변경·자료 전송·공격 재현·보안 성능 측정 미실행."
+  },
+  {
+    "id": "AI-D026-2",
+    "title": "AI가 만든 글의 저작권: 이용 약관과 사람의 창작을 구분하기",
+    "tags": [
+      "AI저작권",
+      "이용약관",
+      "창작기여",
+      "출처기록",
+      "블로그"
+    ],
+    "description": "AI 글의 약관상 이용과 법적 보호, 타인 권리를 구분하며 실제 창작 기여와 출처 기록을 정리합니다.",
+    "sources": [
+      {
+        "title": "미국 저작권청 AI 보고서 모음",
+        "url": "https://www.copyright.gov/ai/"
+      },
+      {
+        "title": "2025년 Part 2: Copyrightability 보고서",
+        "url": "https://www.copyright.gov/ai/Copyright-and-Artificial-Intelligence-Part-2-Copyrightability-Report.pdf"
+      }
+    ],
+    "execution_status": "문서·공개자료 분석. 실제 계정 변경·자료 전송·공격 재현·보안 성능 측정 미실행."
+  },
+  {
+    "id": "AI-D027-1",
+    "title": "PII 스캐너 보안 검토: CLI 연결 전에 입력·출력·실패 기준 확인하기",
+    "tags": [
+      "스캐너CLI",
+      "보안검토",
+      "실패처리",
+      "보고서",
+      "Python"
+    ],
+    "description": "스캐너 CLI의 입력·출력 계약과 실패 상태를 정하고 함수 검사와 통합 실행 검증의 범위를 나눕니다.",
+    "sources": [
+      {
+        "title": "Python argparse 문서",
+        "url": "https://docs.python.org/3/library/argparse.html"
+      },
+      {
+        "title": "OWASP 민감 정보 노출",
+        "url": "https://genai.owasp.org/llmrisk/llm022025-sensitive-information-disclosure/"
+      }
+    ],
+    "execution_status": "문서·공개자료 분석. 실제 계정 변경·자료 전송·공격 재현·보안 성능 측정 미실행."
+  },
+  {
+    "id": "AI-D027-2",
+    "title": "공개 AI 보안 사례 3가지: 서비스 오류·인젝션·도구 악용 구분하기",
+    "tags": [
+      "AI보안사례",
+      "서비스오류",
+      "EchoLeak",
+      "에이전트악용",
+      "보안검토"
+    ],
+    "description": "공개된 서비스 오류·인젝션 연구·에이전트 악용 보고 세 사례를 구분하고 적합한 방어 검토 항목을 연결합니다.",
+    "sources": [
+      {
+        "title": "OpenAI 2023년 3월 20일 장애 보고",
+        "url": "https://openai.com/index/march-20-chatgpt-outage/"
+      },
+      {
+        "title": "EchoLeak 사례 연구",
+        "url": "https://arxiv.org/abs/2509.10540"
+      },
+      {
+        "title": "Anthropic의 AI 악용 조사 보고",
+        "url": "https://www.anthropic.com/news/disrupting-AI-espionage"
+      }
+    ],
+    "execution_status": "문서·공개자료 분석. 실제 계정 변경·자료 전송·공격 재현·보안 성능 측정 미실행."
+  },
+  {
+    "id": "AI-D028-1",
+    "title": "AI 학습 첫 달 프로젝트 회고: 산출물과 검증 범위 연결하기",
+    "tags": [
+      "AI프로젝트",
+      "첫달회고",
+      "산출물",
+      "검증범위",
+      "재현성"
+    ],
+    "description": "첫 달 네 프로젝트의 실제 파일과 실행 기록을 대조하고 설계·구현·실행 상태와 다음 행동을 정리합니다.",
+    "sources": [
+      {
+        "title": "tiktoken 공식 저장소",
+        "url": "https://github.com/openai/tiktoken"
+      },
+      {
+        "title": "OpenAI 프롬프트 가이드",
+        "url": "https://developers.openai.com/api/docs/guides/prompt-engineering"
+      },
+      {
+        "title": "Python 공식 문서",
+        "url": "https://docs.python.org/3/"
+      },
+      {
+        "title": "OWASP 프롬프트 인젝션",
+        "url": "https://genai.owasp.org/llmrisk/llm01-prompt-injection/"
+      }
+    ],
+    "execution_status": "문서·공개자료 분석. 실제 계정 변경·자료 전송·공격 재현·보안 성능 측정 미실행."
+  },
+  {
+    "id": "AI-D028-2",
+    "title": "AI 입문 4주 용어 정리: 토큰·프롬프트·검증·권한 셀프 테스트",
+    "tags": [
+      "AI용어",
+      "셀프테스트",
+      "토큰",
+      "프롬프트",
+      "권한"
+    ],
+    "description": "토큰과 예시, 검증 근거, 탐지와 승인, 자료와 권한을 다섯 상황으로 구분하는 첫 달 셀프 테스트입니다.",
+    "sources": [
+      {
+        "title": "tiktoken 공식 저장소",
+        "url": "https://github.com/openai/tiktoken"
+      },
+      {
+        "title": "OpenAI 프롬프트 가이드",
+        "url": "https://developers.openai.com/api/docs/guides/prompt-engineering"
+      },
+      {
+        "title": "OWASP 프롬프트 인젝션",
+        "url": "https://genai.owasp.org/llmrisk/llm01-prompt-injection/"
+      }
+    ],
+    "execution_status": "문서·공개자료 분석. 실제 계정 변경·자료 전송·공격 재현·보안 성능 측정 미실행."
+  }
+]

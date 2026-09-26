@@ -1,0 +1,179 @@
+﻿<p>승인 여부를 검사하는 함수가 있어도 실제 쓰기 작업 앞에 연결되지 않으면 원본 변경을 막을 수 없어요. 승인 게이트는 현재 제안과 기록을 확인한 뒤에만 실행 경로를 열어야 해요. 외부 서비스 대신 메모리 문서를 사용해 차단과 한 번의 적용을 직접 확인해볼게요.</p>
+
+<blockquote>
+  <p>이 글에서 배울 내용: 실행 직전 검사, 승인 내용 연결, 차단 시 원본 보존, 중복 요청의 결과 복원.</p>
+</blockquote>
+
+<h2>통합 게이트의 세 가지 책임</h2>
+
+<h3>검사와 적용의 순서를 명확히 해요</h3>
+
+<p>제안 일치, 승인 상태, 유효기간, 대상 버전을 확인하기 전에 문서를 바꾸면 안 돼요. 검사 실패의 반환값만 확인하고 쓰기 작업을 이미 수행하는 실수를 피해야 해요. 차단 테스트에서는 오류가 났는지뿐 아니라 원본과 쓰기 횟수가 그대로인지 봐요. 입장 확인 뒤에 문을 여는 것처럼 실행 순서 자체가 계약이에요. 실제 동시 실행에서는 이 순서를 보장할 저장 방식도 필요해요.</p>
+
+<h3>완료된 동일 요청은 기존 결과를 돌려줘요</h3>
+
+<p>같은 작업의 응답을 다시 요청할 때 새 변경을 만들 필요는 없어요. 완료 기록과 동일 제안 지문이 맞으면 기존 영수증을 반환할 수 있어요. 완료 영수증 조회는 새 실행이 아니므로 예제에서는 승인 시간이 지난 뒤에도 기록을 읽을 수 있게 해요. 이 영수증은 그 작업의 결과이며 문서의 현재 최신 상태를 보장하지는 않아요. 다른 내용의 요청은 완료 기록이 있어도 일치 검사에서 거절해야 해요.</p>
+
+<h3>교육용 게이트와 실제 승인 시스템은 달라요</h3>
+
+<p>이번 예제의 승인 기록은 테스트가 준비한 가짜 자료예요. 실제 사용자의 신원 확인과 권한 판정과 안전한 저장은 구현하지 않아요. 메모리 딕셔너리는 프로세스 재시작과 동시 요청에서도 보장을 제공하지 않아요. 따라서 코드 통과는 정한 로컬 분기의 증거로 제한해요. 외부 서비스로 옮길 때는 신뢰할 수 있는 승인 저장소와 조건부 쓰기와 중복 처리 정책이 추가로 필요해요.</p>
+
+<h2>실습: 메모리 문서에만 적용하는 승인 게이트 만들기</h2>
+
+<p>입력 제안은 doc-A의 버전 3 제목을 New로 바꾸는 작업이에요. 쓰기 기록은 writes 목록으로 세고 실제 API나 파일 저장은 하지 않아요. 다음 코드는 독립 실행 가능하며 앞 글의 파일을 불러오지 않아요.</p>
+
+<p>① gate_demo.py를 만들고 아래 코드를 저장해요. 승인 기록의 digest는 테스트 입력을 고정하기 위한 것이며 승인자를 인증하는 서명은 아니에요. 날짜는 실제 승인일이 아닌 합성 시각이에요.</p>
+
+<div class="codehilite">
+<pre><span></span><code><span class="kn">import</span><span class="w"> </span><span class="nn">copy</span>
+<span class="kn">import</span><span class="w"> </span><span class="nn">hashlib</span>
+<span class="kn">import</span><span class="w"> </span><span class="nn">json</span>
+<span class="kn">from</span><span class="w"> </span><span class="nn">datetime</span><span class="w"> </span><span class="kn">import</span> <span class="n">datetime</span><span class="p">,</span> <span class="n">timedelta</span><span class="p">,</span> <span class="n">timezone</span>
+
+<span class="k">def</span><span class="w"> </span><span class="nf">digest</span><span class="p">(</span><span class="n">value</span><span class="p">):</span>
+    <span class="n">raw</span> <span class="o">=</span> <span class="n">json</span><span class="o">.</span><span class="n">dumps</span><span class="p">(</span><span class="n">value</span><span class="p">,</span> <span class="n">sort_keys</span><span class="o">=</span><span class="kc">True</span><span class="p">,</span> <span class="n">separators</span><span class="o">=</span><span class="p">(</span><span class="s2">&quot;,&quot;</span><span class="p">,</span> <span class="s2">&quot;:&quot;</span><span class="p">))</span><span class="o">.</span><span class="n">encode</span><span class="p">()</span>
+    <span class="k">return</span> <span class="n">hashlib</span><span class="o">.</span><span class="n">sha256</span><span class="p">(</span><span class="n">raw</span><span class="p">)</span><span class="o">.</span><span class="n">hexdigest</span><span class="p">()</span>
+
+<span class="k">def</span><span class="w"> </span><span class="nf">commit</span><span class="p">(</span><span class="n">proposal</span><span class="p">,</span> <span class="n">record</span><span class="p">,</span> <span class="n">document</span><span class="p">,</span> <span class="n">now</span><span class="p">,</span> <span class="n">writes</span><span class="p">):</span>
+    <span class="k">if</span> <span class="n">record</span><span class="o">.</span><span class="n">get</span><span class="p">(</span><span class="s2">&quot;digest&quot;</span><span class="p">)</span> <span class="o">!=</span> <span class="n">digest</span><span class="p">(</span><span class="n">proposal</span><span class="p">):</span>
+        <span class="k">raise</span> <span class="ne">PermissionError</span><span class="p">(</span><span class="s2">&quot;proposal changed&quot;</span><span class="p">)</span>
+    <span class="k">if</span> <span class="n">record</span><span class="o">.</span><span class="n">get</span><span class="p">(</span><span class="s2">&quot;status&quot;</span><span class="p">)</span> <span class="o">==</span> <span class="s2">&quot;completed&quot;</span><span class="p">:</span>
+        <span class="k">return</span> <span class="nb">dict</span><span class="p">(</span><span class="n">record</span><span class="p">[</span><span class="s2">&quot;receipt&quot;</span><span class="p">])</span>
+    <span class="k">if</span> <span class="n">record</span><span class="o">.</span><span class="n">get</span><span class="p">(</span><span class="s2">&quot;status&quot;</span><span class="p">)</span> <span class="o">!=</span> <span class="s2">&quot;approved&quot;</span><span class="p">:</span>
+        <span class="k">raise</span> <span class="ne">PermissionError</span><span class="p">(</span><span class="s2">&quot;not approved&quot;</span><span class="p">)</span>
+    <span class="k">if</span> <span class="ow">not</span> <span class="n">record</span><span class="p">[</span><span class="s2">&quot;issued&quot;</span><span class="p">]</span> <span class="o">&lt;=</span> <span class="n">now</span> <span class="o">&lt;</span> <span class="n">record</span><span class="p">[</span><span class="s2">&quot;expires&quot;</span><span class="p">]:</span>
+        <span class="k">raise</span> <span class="ne">PermissionError</span><span class="p">(</span><span class="s2">&quot;approval outside valid time&quot;</span><span class="p">)</span>
+    <span class="k">if</span> <span class="n">document</span><span class="p">[</span><span class="s2">&quot;target_id&quot;</span><span class="p">]</span> <span class="o">!=</span> <span class="n">proposal</span><span class="p">[</span><span class="s2">&quot;target_id&quot;</span><span class="p">]:</span>
+        <span class="k">raise</span> <span class="ne">PermissionError</span><span class="p">(</span><span class="s2">&quot;target mismatch&quot;</span><span class="p">)</span>
+    <span class="k">if</span> <span class="n">document</span><span class="p">[</span><span class="s2">&quot;version&quot;</span><span class="p">]</span> <span class="o">!=</span> <span class="n">proposal</span><span class="p">[</span><span class="s2">&quot;base_version&quot;</span><span class="p">]:</span>
+        <span class="k">raise</span> <span class="ne">PermissionError</span><span class="p">(</span><span class="s2">&quot;target version changed&quot;</span><span class="p">)</span>
+    <span class="n">record</span><span class="p">[</span><span class="s2">&quot;status&quot;</span><span class="p">]</span> <span class="o">=</span> <span class="s2">&quot;executing&quot;</span>
+    <span class="n">document</span><span class="p">[</span><span class="s2">&quot;title&quot;</span><span class="p">]</span> <span class="o">=</span> <span class="n">proposal</span><span class="p">[</span><span class="s2">&quot;new_title&quot;</span><span class="p">]</span>
+    <span class="n">document</span><span class="p">[</span><span class="s2">&quot;version&quot;</span><span class="p">]</span> <span class="o">+=</span> <span class="mi">1</span>
+    <span class="n">writes</span><span class="o">.</span><span class="n">append</span><span class="p">(</span><span class="n">proposal</span><span class="p">[</span><span class="s2">&quot;task_id&quot;</span><span class="p">])</span>
+    <span class="n">receipt</span> <span class="o">=</span> <span class="p">{</span>
+        <span class="s2">&quot;task_id&quot;</span><span class="p">:</span> <span class="n">proposal</span><span class="p">[</span><span class="s2">&quot;task_id&quot;</span><span class="p">],</span>
+        <span class="s2">&quot;target_id&quot;</span><span class="p">:</span> <span class="n">document</span><span class="p">[</span><span class="s2">&quot;target_id&quot;</span><span class="p">],</span>
+        <span class="s2">&quot;result_version&quot;</span><span class="p">:</span> <span class="n">document</span><span class="p">[</span><span class="s2">&quot;version&quot;</span><span class="p">],</span>
+    <span class="p">}</span>
+    <span class="n">record</span><span class="o">.</span><span class="n">update</span><span class="p">(</span><span class="n">status</span><span class="o">=</span><span class="s2">&quot;completed&quot;</span><span class="p">,</span> <span class="n">receipt</span><span class="o">=</span><span class="n">receipt</span><span class="p">)</span>
+    <span class="k">return</span> <span class="nb">dict</span><span class="p">(</span><span class="n">receipt</span><span class="p">)</span>
+
+<span class="n">t0</span> <span class="o">=</span> <span class="n">datetime</span><span class="p">(</span><span class="mi">2000</span><span class="p">,</span> <span class="mi">1</span><span class="p">,</span> <span class="mi">1</span><span class="p">,</span> <span class="n">tzinfo</span><span class="o">=</span><span class="n">timezone</span><span class="o">.</span><span class="n">utc</span><span class="p">)</span>
+<span class="n">proposal</span> <span class="o">=</span> <span class="p">{</span>
+    <span class="s2">&quot;task_id&quot;</span><span class="p">:</span> <span class="s2">&quot;task-1&quot;</span><span class="p">,</span> <span class="s2">&quot;target_id&quot;</span><span class="p">:</span> <span class="s2">&quot;doc-A&quot;</span><span class="p">,</span>
+    <span class="s2">&quot;base_version&quot;</span><span class="p">:</span> <span class="mi">3</span><span class="p">,</span> <span class="s2">&quot;new_title&quot;</span><span class="p">:</span> <span class="s2">&quot;New&quot;</span><span class="p">,</span>
+<span class="p">}</span>
+<span class="n">original</span> <span class="o">=</span> <span class="p">{</span><span class="s2">&quot;target_id&quot;</span><span class="p">:</span> <span class="s2">&quot;doc-A&quot;</span><span class="p">,</span> <span class="s2">&quot;version&quot;</span><span class="p">:</span> <span class="mi">3</span><span class="p">,</span> <span class="s2">&quot;title&quot;</span><span class="p">:</span> <span class="s2">&quot;Old&quot;</span><span class="p">}</span>
+
+<span class="k">def</span><span class="w"> </span><span class="nf">approval</span><span class="p">(</span><span class="n">status</span><span class="o">=</span><span class="s2">&quot;approved&quot;</span><span class="p">,</span> <span class="n">expires</span><span class="o">=</span><span class="kc">None</span><span class="p">):</span>
+    <span class="k">return</span> <span class="p">{</span>
+        <span class="s2">&quot;status&quot;</span><span class="p">:</span> <span class="n">status</span><span class="p">,</span> <span class="s2">&quot;digest&quot;</span><span class="p">:</span> <span class="n">digest</span><span class="p">(</span><span class="n">proposal</span><span class="p">),</span> <span class="s2">&quot;issued&quot;</span><span class="p">:</span> <span class="n">t0</span><span class="p">,</span>
+        <span class="s2">&quot;expires&quot;</span><span class="p">:</span> <span class="n">expires</span> <span class="ow">or</span> <span class="n">t0</span> <span class="o">+</span> <span class="n">timedelta</span><span class="p">(</span><span class="n">minutes</span><span class="o">=</span><span class="mi">10</span><span class="p">),</span>
+    <span class="p">}</span>
+
+<span class="k">for</span> <span class="n">state</span> <span class="ow">in</span> <span class="p">(</span><span class="s2">&quot;pending&quot;</span><span class="p">,</span> <span class="s2">&quot;rejected&quot;</span><span class="p">,</span> <span class="s2">&quot;cancelled&quot;</span><span class="p">):</span>
+    <span class="n">document</span><span class="p">,</span> <span class="n">writes</span> <span class="o">=</span> <span class="n">copy</span><span class="o">.</span><span class="n">deepcopy</span><span class="p">(</span><span class="n">original</span><span class="p">),</span> <span class="p">[]</span>
+    <span class="k">try</span><span class="p">:</span>
+        <span class="n">commit</span><span class="p">(</span><span class="n">proposal</span><span class="p">,</span> <span class="n">approval</span><span class="p">(</span><span class="n">state</span><span class="p">),</span> <span class="n">document</span><span class="p">,</span> <span class="n">t0</span><span class="p">,</span> <span class="n">writes</span><span class="p">)</span>
+    <span class="k">except</span> <span class="ne">PermissionError</span><span class="p">:</span>
+        <span class="k">pass</span>
+    <span class="k">else</span><span class="p">:</span>
+        <span class="k">raise</span> <span class="ne">AssertionError</span><span class="p">(</span><span class="s2">&quot;blocked state executed&quot;</span><span class="p">)</span>
+    <span class="k">assert</span> <span class="n">document</span> <span class="o">==</span> <span class="n">original</span> <span class="ow">and</span> <span class="n">writes</span> <span class="o">==</span> <span class="p">[]</span>
+
+<span class="n">document</span><span class="p">,</span> <span class="n">writes</span> <span class="o">=</span> <span class="n">copy</span><span class="o">.</span><span class="n">deepcopy</span><span class="p">(</span><span class="n">original</span><span class="p">),</span> <span class="p">[]</span>
+<span class="k">try</span><span class="p">:</span>
+    <span class="n">commit</span><span class="p">(</span><span class="n">proposal</span><span class="p">,</span> <span class="n">approval</span><span class="p">(</span><span class="n">expires</span><span class="o">=</span><span class="n">t0</span><span class="p">),</span> <span class="n">document</span><span class="p">,</span> <span class="n">t0</span><span class="p">,</span> <span class="n">writes</span><span class="p">)</span>
+<span class="k">except</span> <span class="ne">PermissionError</span><span class="p">:</span>
+    <span class="k">pass</span>
+<span class="k">else</span><span class="p">:</span>
+    <span class="k">raise</span> <span class="ne">AssertionError</span><span class="p">(</span><span class="s2">&quot;expired approval executed&quot;</span><span class="p">)</span>
+<span class="k">assert</span> <span class="n">document</span> <span class="o">==</span> <span class="n">original</span> <span class="ow">and</span> <span class="n">writes</span> <span class="o">==</span> <span class="p">[]</span>
+
+<span class="k">for</span> <span class="n">altered</span> <span class="ow">in</span> <span class="p">({</span><span class="o">**</span><span class="n">original</span><span class="p">,</span> <span class="s2">&quot;version&quot;</span><span class="p">:</span> <span class="mi">4</span><span class="p">},</span> <span class="p">{</span><span class="o">**</span><span class="n">original</span><span class="p">,</span> <span class="s2">&quot;target_id&quot;</span><span class="p">:</span> <span class="s2">&quot;doc-B&quot;</span><span class="p">}):</span>
+    <span class="n">document</span><span class="p">,</span> <span class="n">writes</span> <span class="o">=</span> <span class="n">copy</span><span class="o">.</span><span class="n">deepcopy</span><span class="p">(</span><span class="n">altered</span><span class="p">),</span> <span class="p">[]</span>
+    <span class="k">try</span><span class="p">:</span>
+        <span class="n">commit</span><span class="p">(</span><span class="n">proposal</span><span class="p">,</span> <span class="n">approval</span><span class="p">(),</span> <span class="n">document</span><span class="p">,</span> <span class="n">t0</span><span class="p">,</span> <span class="n">writes</span><span class="p">)</span>
+    <span class="k">except</span> <span class="ne">PermissionError</span><span class="p">:</span>
+        <span class="k">pass</span>
+    <span class="k">else</span><span class="p">:</span>
+        <span class="k">raise</span> <span class="ne">AssertionError</span><span class="p">(</span><span class="s2">&quot;changed target state accepted&quot;</span><span class="p">)</span>
+    <span class="k">assert</span> <span class="n">document</span> <span class="o">==</span> <span class="n">altered</span> <span class="ow">and</span> <span class="n">writes</span> <span class="o">==</span> <span class="p">[]</span>
+
+<span class="n">document</span><span class="p">,</span> <span class="n">writes</span> <span class="o">=</span> <span class="n">copy</span><span class="o">.</span><span class="n">deepcopy</span><span class="p">(</span><span class="n">original</span><span class="p">),</span> <span class="p">[]</span>
+<span class="n">record</span> <span class="o">=</span> <span class="n">approval</span><span class="p">()</span>
+<span class="n">receipt</span> <span class="o">=</span> <span class="n">commit</span><span class="p">(</span><span class="n">proposal</span><span class="p">,</span> <span class="n">record</span><span class="p">,</span> <span class="n">document</span><span class="p">,</span> <span class="n">t0</span><span class="p">,</span> <span class="n">writes</span><span class="p">)</span>
+<span class="k">assert</span> <span class="n">document</span><span class="p">[</span><span class="s2">&quot;title&quot;</span><span class="p">]</span> <span class="o">==</span> <span class="s2">&quot;New&quot;</span> <span class="ow">and</span> <span class="n">document</span><span class="p">[</span><span class="s2">&quot;version&quot;</span><span class="p">]</span> <span class="o">==</span> <span class="mi">4</span>
+<span class="k">assert</span> <span class="n">commit</span><span class="p">(</span><span class="n">proposal</span><span class="p">,</span> <span class="n">record</span><span class="p">,</span> <span class="n">document</span><span class="p">,</span> <span class="n">t0</span> <span class="o">+</span> <span class="n">timedelta</span><span class="p">(</span><span class="n">hours</span><span class="o">=</span><span class="mi">1</span><span class="p">),</span> <span class="n">writes</span><span class="p">)</span> <span class="o">==</span> <span class="n">receipt</span>
+<span class="k">assert</span> <span class="n">writes</span> <span class="o">==</span> <span class="p">[</span><span class="s2">&quot;task-1&quot;</span><span class="p">]</span>
+<span class="k">try</span><span class="p">:</span>
+    <span class="n">commit</span><span class="p">({</span><span class="o">**</span><span class="n">proposal</span><span class="p">,</span> <span class="s2">&quot;new_title&quot;</span><span class="p">:</span> <span class="s2">&quot;Other&quot;</span><span class="p">},</span> <span class="n">record</span><span class="p">,</span> <span class="n">document</span><span class="p">,</span> <span class="n">t0</span><span class="p">,</span> <span class="n">writes</span><span class="p">)</span>
+<span class="k">except</span> <span class="ne">PermissionError</span><span class="p">:</span>
+    <span class="k">pass</span>
+<span class="k">else</span><span class="p">:</span>
+    <span class="k">raise</span> <span class="ne">AssertionError</span><span class="p">(</span><span class="s2">&quot;different proposal reused completion&quot;</span><span class="p">)</span>
+<span class="k">assert</span> <span class="n">writes</span> <span class="o">==</span> <span class="p">[</span><span class="s2">&quot;task-1&quot;</span><span class="p">]</span>
+<span class="nb">print</span><span class="p">(</span><span class="s2">&quot;approval gate checks passed&quot;</span><span class="p">)</span>
+</code></pre>
+</div>
+
+<p>② python gate_demo.py를 실행해요. pending·rejected·cancelled에서 원본과 writes가 그대로여야 해요. 예외만 발생하고 이미 문서가 바뀐 구현은 이 조건을 통과할 수 없어요.</p>
+
+<p>③ 정확한 만료 시각에서 실행이 차단되는지 확인해요. 유효시간 경계를 넘었는데 상태 문자열이 approved라는 이유만으로 적용하면 안 돼요. 실제 시계는 실행 환경에서 얻고 테스트 입력과 구분해야 해요.</p>
+
+<p>④ 정상 승인으로 제목이 New, 버전이 4가 되는지 확인해요. 쓰기 기록은 task-1 한 건이어야 해요. 이 변경은 Python 딕셔너리 안에서만 일어났으며 실제 문서 적용 결과가 아니에요.</p>
+
+<p>⑤ 같은 요청을 다시 호출해 기존 영수증이 반환되고 쓰기 수가 1인지 확인해요. 이후 new<em>title을 Other로 바꾼 요청은 완료된 기록을 재사용할 수 없어야 해요. 같은 task</em>id만 비교하면 놓칠 수 있는 반례예요.</p>
+
+<p>⑥ 실제 적용 전 남은 검증을 적어요. 승인자 인증, 기록 보호, 입력 스키마, 저장 실패, 동시 요청, 외부 결과 불명 처리가 필요해요. 산출물은 로컬 게이트와 실행 차단 검사이며 운영 배포용 승인 시스템은 아니에요.</p>
+
+<p>코드가 문서를 바꾼 뒤 영수증을 남기기 전에 중단되면 메모리 상태가 불완전해질 수 있어요. 실제 서비스에서는 이 경계를 저장 트랜잭션이나 서비스의 조건부 처리와 결과 조회로 다뤄야 해요. 또한 완료 영수증의 조회 권한도 별도 확인해야 해요. 짧은 코드의 통과 범위를 넘어선 보장을 붙이지 않는 것이 중요해요.</p>
+
+<h2>Q&amp;A</h2>
+
+<h3>Q1. 이 코드를 실제 승인 API로 바로 써도 되나요?</h3>
+
+<p>신원과 권한을 검증하지 않는 교육용 모형이에요.<br />
+승인 기록도 테스트 함수가 직접 만들어요.<br />
+실제 서비스에는 신뢰할 수 있는 승인 경로가 필요해요.<br />
+영속 저장과 동시 실행의 보호도 추가해야 해요.<br />
+로컬 분기 검증과 운영 보장을 구분하세요.</p>
+
+<h3>Q2. 만료 후에도 완료 결과를 돌려주는 이유는요?</h3>
+
+<p>이미 끝난 동일 작업의 기록을 조회하는 동작이기 때문이에요.<br />
+새로운 쓰기를 허용하는 것이 아니에요.<br />
+현재 문서가 그 뒤 바뀌었는지는 별도 조회가 필요해요.<br />
+완료 영수증과 최신 상태를 구분해 표시하세요.<br />
+실서비스에서는 영수증 접근 권한도 확인해야 해요.</p>
+
+<h3>Q3. 쓰기 횟수를 왜 따로 검사하나요?</h3>
+
+<p>같은 결과가 나와도 여러 번 적용됐을 수 있어요.<br />
+중복 실행은 외부 알림이나 부가 효과를 반복할 수 있어요.<br />
+원본 상태와 호출 횟수를 함께 검사하면 의미가 분명해져요.<br />
+실제 서비스에서는 작업 식별자와 영수증으로 확인하세요.<br />
+최종 문자열만 같은지 보는 검사는 부족할 수 있어요.</p>
+
+<h2>정리: 차단 결과와 실제 쓰기 여부를 함께 확인해요</h2>
+
+<ul>
+<li>모든 필수 검사는 변경 전에 수행해요.</li>
+<li>미승인·거절·취소·만료에서는 원본을 유지해요.</li>
+<li>동일 완료 요청은 새로 실행하지 않고 결과를 복원해요.</li>
+</ul>
+
+<p>다음 글에서는 검토 부담을 줄이는 변경 요약의 조건을 다룰 예정이에요. 이 글이 도움이 됐다면 북마크해두세요!</p>
+
+<p>출처: <a href="https://docs.python.org/3/library/hashlib.html">Python hashlib</a>, <a href="https://docs.python.org/3/library/datetime.html">Python datetime</a>, <a href="https://cheatsheetseries.owasp.org/cheatsheets/Transaction_Authorization_Cheat_Sheet.html">OWASP의 실행 승인 검사</a>. 예제는 실제 사람 승인이나 외부 실행을 수행하지 않아요.</p>
+
+<h2>참고 자료</h2>
+
+<ul>
+<li><a href="https://docs.python.org/3/library/hashlib.html">Python hashlib</a></li>
+<li><a href="https://docs.python.org/3/library/datetime.html">Python datetime</a></li>
+<li><a href="https://cheatsheetseries.owasp.org/cheatsheets/Transaction_Authorization_Cheat_Sheet.html">OWASP의 실행 승인 검사</a></li>
+</ul>
+
+<p>원고 작성 기준일: 2026-09-20. 미래 게시 시 변경 가능한 제품 정보는 다시 확인하세요.</p>

@@ -1,0 +1,223 @@
+{
+  "hub": {
+    "id": "3e1ae940-8624-810a-8949-c798392d070d",
+    "url": "https://app.notion.com/p/3e1ae9408624810a8949c798392d070d?pvs=204",
+    "properties": {
+      "title": "W14 본문 원고 · Day92~98 · 티스토리 14편"
+    }
+  },
+  "pages": [
+    {
+      "id": "3e1ae940-8624-819d-98e4-f8dd1c9bea9e",
+      "url": "https://app.notion.com/p/3e1ae9408624819d98e4f8dd1c9bea9e?pvs=204",
+      "properties": {
+        "title": "AI-D092-1 | 에이전트 입력과 출력 정의하기: 실행 전에 계약을 만드는 방법"
+      }
+    },
+    {
+      "id": "3e1ae940-8624-812a-8f71-c2a0381ec991",
+      "url": "https://app.notion.com/p/3e1ae9408624812a8f71c2a0381ec991?pvs=204",
+      "properties": {
+        "title": "AI-D092-2 | 자유로운 AI 대화가 자동화에서 불안정한 이유: 응답 경계 정하기"
+      }
+    },
+    {
+      "id": "3e1ae940-8624-818c-a215-e3b2f8ffaef2",
+      "url": "https://app.notion.com/p/3e1ae9408624818ca215e3b2f8ffaef2?pvs=204",
+      "properties": {
+        "title": "AI-D093-1 | 작업 요청을 JSON Schema로 정의하기: 필드와 허용 범위 검사"
+      }
+    },
+    {
+      "id": "3e1ae940-8624-815f-921e-caee0f8624b2",
+      "url": "https://app.notion.com/p/3e1ae9408624815f921ecaee0f8624b2?pvs=204",
+      "properties": {
+        "title": "AI-D093-2 | 필수 필드와 선택 필드 나누기: 생략·null·기본값의 차이"
+      }
+    },
+    {
+      "id": "3e1ae940-8624-8130-8026-fbf9a9b53ff7",
+      "url": "https://app.notion.com/p/3e1ae940862481308026fbf9a9b53ff7?pvs=204",
+      "properties": {
+        "title": "AI-D094-1 | 도구 실행 결과를 공통 형식으로 감싸기: 상태·데이터·오류 분리"
+      }
+    },
+    {
+      "id": "3e1ae940-8624-815f-887f-cc493e69965e",
+      "url": "https://app.notion.com/p/3e1ae9408624815f887fcc493e69965e?pvs=204",
+      "properties": {
+        "title": "AI-D094-2 | 빈 결과와 실행 실패 구분하기: 자동화 상태를 정확하게 해석하는 법"
+      }
+    },
+    {
+      "id": "3e1ae940-8624-815c-8c9d-dd725e4a5cbc",
+      "url": "https://app.notion.com/p/3e1ae9408624815c8c9ddd725e4a5cbc?pvs=204",
+      "properties": {
+        "title": "AI-D095-1 | 잘못된 입력을 차단하는 계약 테스트 만들기: 경계와 호출 여부 확인"
+      }
+    },
+    {
+      "id": "3e1ae940-8624-81ea-9382-c708307ad6c1",
+      "url": "https://app.notion.com/p/3e1ae940862481ea9382c708307ad6c1?pvs=204",
+      "properties": {
+        "title": "AI-D095-2 | JSON 파싱 성공이 업무 성공은 아닌 이유: 검증을 네 단계로 나누기"
+      }
+    },
+    {
+      "id": "3e1ae940-8624-81d9-a3f5-c7d212a20864",
+      "url": "https://app.notion.com/p/3e1ae940862481d9a3f5c7d212a20864?pvs=204",
+      "properties": {
+        "title": "AI-D096-1 | 작업 상태와 오류 코드 문서화하기: 다음 행동까지 연결하는 계약 표"
+      }
+    },
+    {
+      "id": "3e1ae940-8624-81b7-9a03-f50748fbe582",
+      "url": "https://app.notion.com/p/3e1ae940862481b79a03f50748fbe582?pvs=204",
+      "properties": {
+        "title": "AI-D096-2 | 오류 메시지에 담을 정보 정하기: 사용자 안내와 진단 기록 분리"
+      }
+    },
+    {
+      "id": "3e1ae940-8624-81ef-b800-d39fbd61b07c",
+      "url": "https://app.notion.com/p/3e1ae940862481efb800d39fbd61b07c?pvs=204",
+      "properties": {
+        "title": "AI-D097-1 | 단일 에이전트 실행기 예제 묶기: JSON 입력부터 결과 반환까지"
+      }
+    },
+    {
+      "id": "3e1ae940-8624-81ec-9401-f20e23a5870e",
+      "url": "https://app.notion.com/p/3e1ae940862481ec9401f20e23a5870e?pvs=204",
+      "properties": {
+        "title": "AI-D097-2 | 에이전트 없이 함수 호출로 충분한 작업: 복잡도를 늘리기 전 판단하기"
+      }
+    },
+    {
+      "id": "3e1ae940-8624-8174-90cc-fb2ad24de480",
+      "url": "https://app.notion.com/p/3e1ae9408624817490ccfb2ad24de480?pvs=204",
+      "properties": {
+        "title": "AI-D098-1 | W14 프로젝트 정리: 에이전트 계약 예제의 산출물과 검증 범위"
+      }
+    },
+    {
+      "id": "3e1ae940-8624-8114-846e-d4f4ec26e26c",
+      "url": "https://app.notion.com/p/3e1ae94086248114846ed4f4ec26e26c?pvs=204",
+      "properties": {
+        "title": "AI-D098-2 | W14 정리 퀴즈: 에이전트 계약의 다섯 상황을 판단해보기"
+      }
+    }
+  ],
+  "readback": [
+    {
+      "id": "3e1ae940-8624-819d-98e4-f8dd1c9bea9e",
+      "qa": 3,
+      "exercise": true,
+      "settings": true,
+      "conclusion": true,
+      "truncated": false
+    },
+    {
+      "id": "3e1ae940-8624-812a-8f71-c2a0381ec991",
+      "qa": 3,
+      "exercise": true,
+      "settings": true,
+      "conclusion": true,
+      "truncated": false
+    },
+    {
+      "id": "3e1ae940-8624-818c-a215-e3b2f8ffaef2",
+      "qa": 3,
+      "exercise": true,
+      "settings": true,
+      "conclusion": true,
+      "truncated": false
+    },
+    {
+      "id": "3e1ae940-8624-815f-921e-caee0f8624b2",
+      "qa": 3,
+      "exercise": true,
+      "settings": true,
+      "conclusion": true,
+      "truncated": false
+    },
+    {
+      "id": "3e1ae940-8624-8130-8026-fbf9a9b53ff7",
+      "qa": 3,
+      "exercise": true,
+      "settings": true,
+      "conclusion": true,
+      "truncated": false
+    },
+    {
+      "id": "3e1ae940-8624-815f-887f-cc493e69965e",
+      "qa": 3,
+      "exercise": true,
+      "settings": true,
+      "conclusion": true,
+      "truncated": false
+    },
+    {
+      "id": "3e1ae940-8624-815c-8c9d-dd725e4a5cbc",
+      "qa": 3,
+      "exercise": true,
+      "settings": true,
+      "conclusion": true,
+      "truncated": false
+    },
+    {
+      "id": "3e1ae940-8624-81ea-9382-c708307ad6c1",
+      "qa": 3,
+      "exercise": true,
+      "settings": true,
+      "conclusion": true,
+      "truncated": false
+    },
+    {
+      "id": "3e1ae940-8624-81d9-a3f5-c7d212a20864",
+      "qa": 3,
+      "exercise": true,
+      "settings": true,
+      "conclusion": true,
+      "truncated": false
+    },
+    {
+      "id": "3e1ae940-8624-81b7-9a03-f50748fbe582",
+      "qa": 3,
+      "exercise": true,
+      "settings": true,
+      "conclusion": true,
+      "truncated": false
+    },
+    {
+      "id": "3e1ae940-8624-81ef-b800-d39fbd61b07c",
+      "qa": 3,
+      "exercise": true,
+      "settings": true,
+      "conclusion": true,
+      "truncated": false
+    },
+    {
+      "id": "3e1ae940-8624-81ec-9401-f20e23a5870e",
+      "qa": 3,
+      "exercise": true,
+      "settings": true,
+      "conclusion": true,
+      "truncated": false
+    },
+    {
+      "id": "3e1ae940-8624-8174-90cc-fb2ad24de480",
+      "qa": 3,
+      "exercise": true,
+      "settings": true,
+      "conclusion": true,
+      "truncated": false
+    },
+    {
+      "id": "3e1ae940-8624-8114-846e-d4f4ec26e26c",
+      "qa": 3,
+      "exercise": true,
+      "settings": true,
+      "conclusion": true,
+      "truncated": false
+    }
+  ]
+}

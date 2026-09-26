@@ -1,0 +1,292 @@
+[
+  {
+    "id": "AI-D029-1",
+    "title": "ChatGPT 시작하기: 계정 확인부터 첫 질문을 다듬는 방법까지",
+    "tags": [
+      "ChatGPT",
+      "첫대화",
+      "질문작성",
+      "초보자",
+      "답변검토"
+    ],
+    "description": "ChatGPT 첫 질문에 대상과 목적을 담고 후속 요청으로 수정한 답변을 원자료와 대조하는 방법을 설명합니다.",
+    "sources": [
+      {
+        "title": "OpenAI ChatGPT 시작 안내",
+        "url": "https://learn.chatgpt.com/docs/quickstart"
+      }
+    ],
+    "execution_status": "공식 문서 2026-09-20 확인. 본문 구조·규칙 검사 통과. 계정 설정·대화·파일 분석·GPT 생성·공유·구매 실습은 미실행. 산술 기준값은 예시 입력의 직접 계산 기준."
+  },
+  {
+    "id": "AI-D029-2",
+    "title": "ChatGPT 대화 히스토리 관리: 같은 대화를 이어 갈 때와 새로 시작할 때",
+    "tags": [
+      "ChatGPT",
+      "대화히스토리",
+      "인계요약",
+      "프로젝트",
+      "작업기록"
+    ],
+    "description": "대화를 이어 갈 때와 새로 시작할 때를 구분하고 인계 요약으로 확정 정보와 미정 사항을 전달합니다.",
+    "sources": [
+      {
+        "title": "OpenAI ChatGPT 시작 안내: 대화와 프로젝트",
+        "url": "https://learn.chatgpt.com/docs/quickstart"
+      },
+      {
+        "title": "OpenAI ChatGPT 개인화 안내",
+        "url": "https://learn.chatgpt.com/docs/personalize"
+      }
+    ],
+    "execution_status": "공식 문서 2026-09-20 확인. 본문 구조·규칙 검사 통과. 계정 설정·대화·파일 분석·GPT 생성·공유·구매 실습은 미실행. 산술 기준값은 예시 입력의 직접 계산 기준."
+  },
+  {
+    "id": "AI-D030-1",
+    "title": "ChatGPT 맞춤 지침 설정법: 매번 반복하는 설명을 줄이는 방법",
+    "tags": [
+      "ChatGPT",
+      "맞춤지침",
+      "CustomInstructions",
+      "개인화",
+      "프롬프트"
+    ],
+    "description": "반복 선호와 일회성 조건을 구분해 짧은 맞춤 지침을 만들고 서로 다른 질문으로 적용 상태를 점검합니다.",
+    "sources": [
+      {
+        "title": "OpenAI ChatGPT 개인화와 맞춤 지침",
+        "url": "https://learn.chatgpt.com/docs/personalize"
+      }
+    ],
+    "execution_status": "공식 문서 2026-09-20 확인. 본문 구조·규칙 검사 통과. 계정 설정·대화·파일 분석·GPT 생성·공유·구매 실습은 미실행. 산술 기준값은 예시 입력의 직접 계산 기준."
+  },
+  {
+    "id": "AI-D030-2",
+    "title": "ChatGPT 메모리와 맞춤 지침 차이: 기억할 정보와 직접 정할 기준",
+    "tags": [
+      "ChatGPT",
+      "메모리",
+      "맞춤지침",
+      "개인화",
+      "정보관리"
+    ],
+    "description": "메모리와 맞춤 지침의 역할을 구분하고 오래된 배경을 수정하며 중요한 사실을 원자료로 확인합니다.",
+    "sources": [
+      {
+        "title": "OpenAI 개인화: 맞춤 지침과 메모리",
+        "url": "https://learn.chatgpt.com/docs/personalize"
+      }
+    ],
+    "execution_status": "공식 문서 2026-09-20 확인. 본문 구조·규칙 검사 통과. 계정 설정·대화·파일 분석·GPT 생성·공유·구매 실습은 미실행. 산술 기준값은 예시 입력의 직접 계산 기준."
+  },
+  {
+    "id": "AI-D031-1",
+    "title": "ChatGPT PDF 요약 방법: 세 줄 요약에서도 조건과 근거를 남기기",
+    "tags": [
+      "ChatGPT",
+      "PDF요약",
+      "문서요약",
+      "출처검증",
+      "조건보존"
+    ],
+    "description": "PDF를 짧게 요약할 때 날짜와 예외를 보존하고 근거 문구와 원문을 대조하는 실습을 제공합니다.",
+    "sources": [
+      {
+        "title": "OpenAI ChatGPT 사용 안내: 파일을 맥락으로 제공하고 결과 검토하기",
+        "url": "https://learn.chatgpt.com/docs/use-chatgpt"
+      }
+    ],
+    "execution_status": "공식 문서 2026-09-20 확인. 본문 구조·규칙 검사 통과. 계정 설정·대화·파일 분석·GPT 생성·공유·구매 실습은 미실행. 산술 기준값은 예시 입력의 직접 계산 기준."
+  },
+  {
+    "id": "AI-D031-2",
+    "title": "ChatGPT 회의록 정리 방법: 녹취록에서 결정 사항과 할 일을 구분하기",
+    "tags": [
+      "ChatGPT",
+      "회의록",
+      "녹취록",
+      "할일목록",
+      "결정사항"
+    ],
+    "description": "회의 발언에서 결정과 제안을 구분하고 담당자·기한·완료 기준을 가진 할 일 목록을 만듭니다.",
+    "sources": [
+      {
+        "title": "OpenAI ChatGPT 사용 안내: 자료 제공과 결과 검토",
+        "url": "https://learn.chatgpt.com/docs/use-chatgpt"
+      }
+    ],
+    "execution_status": "공식 문서 2026-09-20 확인. 본문 구조·규칙 검사 통과. 계정 설정·대화·파일 분석·GPT 생성·공유·구매 실습은 미실행. 산술 기준값은 예시 입력의 직접 계산 기준."
+  },
+  {
+    "id": "AI-D032-1",
+    "title": "ChatGPT 엑셀 데이터 분석: 파일을 올린 뒤 합계부터 검증하는 순서",
+    "tags": [
+      "ChatGPT",
+      "엑셀분석",
+      "데이터분석",
+      "합계검증",
+      "가상데이터"
+    ],
+    "description": "가상 판매표로 행의 의미와 계산식을 정하고 ChatGPT 분석 결과를 직접 계산한 합계와 비교합니다.",
+    "sources": [
+      {
+        "title": "OpenAI ChatGPT 사용 안내: 파일 분석과 결과 검토",
+        "url": "https://learn.chatgpt.com/docs/use-chatgpt"
+      }
+    ],
+    "execution_status": "공식 문서 2026-09-20 확인. 본문 구조·규칙 검사 통과. 계정 설정·대화·파일 분석·GPT 생성·공유·구매 실습은 미실행. 산술 기준값은 예시 입력의 직접 계산 기준."
+  },
+  {
+    "id": "AI-D032-2",
+    "title": "ChatGPT로 엑셀 차트 만들기: 코드보다 먼저 정할 축과 집계 기준",
+    "tags": [
+      "ChatGPT",
+      "엑셀차트",
+      "막대그래프",
+      "데이터시각화",
+      "집계검증"
+    ],
+    "description": "상품별 판매액 집계표와 차트를 함께 검토하고 축·단위·한글 표시가 정확한지 확인합니다.",
+    "sources": [
+      {
+        "title": "OpenAI ChatGPT 사용 안내: 분석과 시각적 산출물",
+        "url": "https://learn.chatgpt.com/docs/use-chatgpt"
+      }
+    ],
+    "execution_status": "공식 문서 2026-09-20 확인. 본문 구조·규칙 검사 통과. 계정 설정·대화·파일 분석·GPT 생성·공유·구매 실습은 미실행. 산술 기준값은 예시 입력의 직접 계산 기준."
+  },
+  {
+    "id": "AI-D033-1",
+    "title": "맞춤 GPT 만들기 준비: 지침·지식 자료·확인 질문부터 설계하기",
+    "tags": [
+      "GPTs",
+      "맞춤GPT",
+      "지침설계",
+      "지식자료",
+      "테스트케이스"
+    ],
+    "description": "맞춤 GPT를 위한 지침과 지식 자료를 설계하고 모르는 정보와 실행 요청에 대한 확인 질문을 만듭니다.",
+    "sources": [
+      {
+        "title": "OpenAI 조직 내 GPT 생성과 공유 관리",
+        "url": "https://learn.chatgpt.com/docs/enterprise/gpts-and-sharing"
+      }
+    ],
+    "execution_status": "공식 문서 2026-09-20 확인. 본문 구조·규칙 검사 통과. 계정 설정·대화·파일 분석·GPT 생성·공유·구매 실습은 미실행. 산술 기준값은 예시 입력의 직접 계산 기준."
+  },
+  {
+    "id": "AI-D033-2",
+    "title": "맞춤 GPT 팀 공유 전 확인할 것: 접근 범위와 자료 공개 범위 정하기",
+    "tags": [
+      "GPTs",
+      "팀공유",
+      "접근권한",
+      "자료관리",
+      "공유점검"
+    ],
+    "description": "GPT 팀 공유 전에 대상과 자료 범위·관리 책임을 정하고 실제 접근 여부를 구분해 기록합니다.",
+    "sources": [
+      {
+        "title": "OpenAI GPT 공유·소유권·작업 공간 관리",
+        "url": "https://learn.chatgpt.com/docs/enterprise/gpts-and-sharing"
+      }
+    ],
+    "execution_status": "공식 문서 2026-09-20 확인. 본문 구조·규칙 검사 통과. 계정 설정·대화·파일 분석·GPT 생성·공유·구매 실습은 미실행. 산술 기준값은 예시 입력의 직접 계산 기준."
+  },
+  {
+    "id": "AI-D034-1",
+    "title": "ChatGPT 검색과 연결 기능 활용법: 최신 정보를 근거와 함께 가져오기",
+    "tags": [
+      "ChatGPT검색",
+      "웹검색",
+      "플러그인",
+      "출처표",
+      "최신정보"
+    ],
+    "description": "웹 검색과 연결 기능을 구분하고 기준일·공식 출처·적용 범위를 가진 근거표로 정보를 검토합니다.",
+    "sources": [
+      {
+        "title": "OpenAI ChatGPT 사용 안내: 웹 검색과 연결 도구",
+        "url": "https://learn.chatgpt.com/docs/use-chatgpt"
+      },
+      {
+        "title": "OpenAI 공식 시작 안내",
+        "url": "https://learn.chatgpt.com/docs/quickstart"
+      }
+    ],
+    "execution_status": "공식 문서 2026-09-20 확인. 본문 구조·규칙 검사 통과. 계정 설정·대화·파일 분석·GPT 생성·공유·구매 실습은 미실행. 산술 기준값은 예시 입력의 직접 계산 기준."
+  },
+  {
+    "id": "AI-D034-2",
+    "title": "ChatGPT 검색 결과가 항상 최신은 아닌 이유: 날짜와 적용 범위 확인하기",
+    "tags": [
+      "ChatGPT검색",
+      "최신성",
+      "날짜검증",
+      "적용범위",
+      "공식문서"
+    ],
+    "description": "검색한 날짜와 정보 적용일을 구분하고 공식 문서의 대상과 변경 관계를 비교해 최신성을 확인합니다.",
+    "sources": [
+      {
+        "title": "OpenAI ChatGPT 사용 안내: 기능 제공 조건",
+        "url": "https://learn.chatgpt.com/docs/use-chatgpt"
+      },
+      {
+        "title": "OpenAI ChatGPT 시작 안내",
+        "url": "https://learn.chatgpt.com/docs/quickstart"
+      }
+    ],
+    "execution_status": "공식 문서 2026-09-20 확인. 본문 구조·규칙 검사 통과. 계정 설정·대화·파일 분석·GPT 생성·공유·구매 실습은 미실행. 산술 기준값은 예시 입력의 직접 계산 기준."
+  },
+  {
+    "id": "AI-D035-1",
+    "title": "ChatGPT 무료와 Plus 비교 기준: 요금보다 먼저 확인할 작업과 한도",
+    "tags": [
+      "ChatGPT",
+      "Plus",
+      "무료요금제",
+      "요금제비교",
+      "사용기록"
+    ],
+    "description": "무료와 Plus를 실제 작업·한도·검토 시간으로 비교하고 시험 결과와 공식 안내를 구분하는 방법입니다.",
+    "sources": [
+      {
+        "title": "OpenAI ChatGPT Work·Codex 요금과 사용량 안내",
+        "url": "https://learn.chatgpt.com/docs/pricing"
+      },
+      {
+        "title": "OpenAI ChatGPT 기능 제공 조건",
+        "url": "https://learn.chatgpt.com/docs/use-chatgpt"
+      }
+    ],
+    "execution_status": "공식 문서 2026-09-20 확인. 본문 구조·규칙 검사 통과. 계정 설정·대화·파일 분석·GPT 생성·공유·구매 실습은 미실행. 산술 기준값은 예시 입력의 직접 계산 기준."
+  },
+  {
+    "id": "AI-D035-2",
+    "title": "ChatGPT 요금제 셀프 진단: 5주차 복습으로 필요한 기능 정리하기",
+    "tags": [
+      "ChatGPT",
+      "셀프진단",
+      "요금제",
+      "복습퀴즈",
+      "요구사항"
+    ],
+    "description": "5주차 복습 질문으로 작업 절차를 점검하고 필요한 기능과 아직 확인하지 않은 이용 조건을 정리합니다.",
+    "sources": [
+      {
+        "title": "OpenAI 요금과 사용량 안내",
+        "url": "https://learn.chatgpt.com/docs/pricing"
+      },
+      {
+        "title": "OpenAI GPT 공유와 관리",
+        "url": "https://learn.chatgpt.com/docs/enterprise/gpts-and-sharing"
+      },
+      {
+        "title": "OpenAI 개인화 안내",
+        "url": "https://learn.chatgpt.com/docs/personalize"
+      }
+    ],
+    "execution_status": "공식 문서 2026-09-20 확인. 본문 구조·규칙 검사 통과. 계정 설정·대화·파일 분석·GPT 생성·공유·구매 실습은 미실행. 산술 기준값은 예시 입력의 직접 계산 기준."
+  }
+]

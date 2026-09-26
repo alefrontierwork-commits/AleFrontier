@@ -1,0 +1,223 @@
+{
+  "hub": {
+    "id": "3e1ae940-8624-81d7-9a64-e68f3b346d58",
+    "url": "https://app.notion.com/p/3e1ae940862481d79a64e68f3b346d58?pvs=204",
+    "properties": {
+      "title": "W49 본문 원고 · Day337~343 · 티스토리 14편"
+    }
+  },
+  "pages": [
+    {
+      "id": "3e1ae940-8624-816c-9166-ec870107cb1a",
+      "url": "https://app.notion.com/p/3e1ae9408624816c9166ec870107cb1a?pvs=204",
+      "properties": {
+        "title": "AI-D337-1 | AI 자동화 템플릿 설계: 다른 사람이 실행할 수 있는 단위로 나누기"
+      }
+    },
+    {
+      "id": "3e1ae940-8624-81ae-ae17-cca7bd110852",
+      "url": "https://app.notion.com/p/3e1ae940862481aeae17cca7bd110852?pvs=204",
+      "properties": {
+        "title": "AI-D337-2 | 개인용 스크립트와 판매용 템플릿: 코드 밖에서 달라지는 준비"
+      }
+    },
+    {
+      "id": "3e1ae940-8624-81aa-a64c-e414c1e4ccec",
+      "url": "https://app.notion.com/p/3e1ae940862481aaa64ce414c1e4ccec?pvs=204",
+      "properties": {
+        "title": "AI-D338-1 | Python 템플릿 설정 관리: 변경할 값과 검증 규칙을 한곳에 모으기"
+      }
+    },
+    {
+      "id": "3e1ae940-8624-81e1-925f-e2f6bc1aeb86",
+      "url": "https://app.notion.com/p/3e1ae940862481e1925fe2f6bc1aeb86?pvs=204",
+      "properties": {
+        "title": "AI-D338-2 | 템플릿 설정이 많아질 때: 선택권과 지원 범위를 함께 설계하기"
+      }
+    },
+    {
+      "id": "3e1ae940-8624-81d5-ad1d-e72bbb930523",
+      "url": "https://app.notion.com/p/3e1ae940862481d5ad1de72bbb930523?pvs=204",
+      "properties": {
+        "title": "AI-D339-1 | 자동화 템플릿 예제 구성: 합성 입력과 기대 출력을 시작 안내에 연결하기"
+      }
+    },
+    {
+      "id": "3e1ae940-8624-813d-bb34-e510540d5f27",
+      "url": "https://app.notion.com/p/3e1ae9408624813dbb34e510540d5f27?pvs=204",
+      "properties": {
+        "title": "AI-D339-2 | 배포용 합성 샘플 만들기: 실제 업무 자료 대신 오류 구조를 재현하기"
+      }
+    },
+    {
+      "id": "3e1ae940-8624-81b9-8a64-d2798d18986e",
+      "url": "https://app.notion.com/p/3e1ae940862481b98a64d2798d18986e?pvs=204",
+      "properties": {
+        "title": "AI-D340-1 | 처음 쓰는 템플릿 테스트: 초기 상태와 오류 복구 경로 확인하기"
+      }
+    },
+    {
+      "id": "3e1ae940-8624-81df-b07e-fdc542fd72d8",
+      "url": "https://app.notion.com/p/3e1ae940862481dfb07efdc542fd72d8?pvs=204",
+      "properties": {
+        "title": "AI-D340-2 | 설치 안내의 빠진 전제 찾기: 개발자에게만 익숙한 준비 사항 점검"
+      }
+    },
+    {
+      "id": "3e1ae940-8624-81c3-975f-ef020701a766",
+      "url": "https://app.notion.com/p/3e1ae940862481c3975fef020701a766?pvs=204",
+      "properties": {
+        "title": "AI-D341-1 | 자동화 템플릿 지원 문서: 확인 환경과 알려진 제한을 구분해 적기"
+      }
+    },
+    {
+      "id": "3e1ae940-8624-8119-b7b2-cdbf989028dd",
+      "url": "https://app.notion.com/p/3e1ae94086248119b7b2cdbf989028dd?pvs=204",
+      "properties": {
+        "title": "AI-D341-2 | 완전 자동이라고 쓰기 전에: 사람의 작업과 예외 경로까지 확인하기"
+      }
+    },
+    {
+      "id": "3e1ae940-8624-817a-bcfa-e3bcd8af03ba",
+      "url": "https://app.notion.com/p/3e1ae9408624817abcfae3bcd8af03ba?pvs=204",
+      "properties": {
+        "title": "AI-D342-1 | 재사용 템플릿 묶기: 파일 목록과 품질 점검 근거 연결하기"
+      }
+    },
+    {
+      "id": "3e1ae940-8624-812f-b70a-c0a75ab78561",
+      "url": "https://app.notion.com/p/3e1ae9408624812fb70ac0a75ab78561?pvs=204",
+      "properties": {
+        "title": "AI-D342-2 | 템플릿 기능 추가 판단: 사용자 문제를 먼저 확인하는 기록법"
+      }
+    },
+    {
+      "id": "3e1ae940-8624-817b-9cd5-ede00ced2b56",
+      "url": "https://app.notion.com/p/3e1ae9408624817b9cd5ede00ced2b56?pvs=204",
+      "properties": {
+        "title": "AI-D343-1 | W49 프로젝트 정리: 재사용 템플릿 초안의 산출물과 남은 검증 연결하기"
+      }
+    },
+    {
+      "id": "3e1ae940-8624-8172-b3e7-dd4dd228c444",
+      "url": "https://app.notion.com/p/3e1ae94086248172b3e7dd4dd228c444?pvs=204",
+      "properties": {
+        "title": "AI-D343-2 | W49 셀프 점검: 재사용 템플릿의 준비 상태를 다섯 상황으로 판단하기"
+      }
+    }
+  ],
+  "readback": [
+    {
+      "id": "3e1ae940-8624-816c-9166-ec870107cb1a",
+      "qa": 3,
+      "exercise": true,
+      "settings": true,
+      "conclusion": true,
+      "truncated": false
+    },
+    {
+      "id": "3e1ae940-8624-81ae-ae17-cca7bd110852",
+      "qa": 3,
+      "exercise": true,
+      "settings": true,
+      "conclusion": true,
+      "truncated": false
+    },
+    {
+      "id": "3e1ae940-8624-81aa-a64c-e414c1e4ccec",
+      "qa": 3,
+      "exercise": true,
+      "settings": true,
+      "conclusion": true,
+      "truncated": false
+    },
+    {
+      "id": "3e1ae940-8624-81e1-925f-e2f6bc1aeb86",
+      "qa": 3,
+      "exercise": true,
+      "settings": true,
+      "conclusion": true,
+      "truncated": false
+    },
+    {
+      "id": "3e1ae940-8624-81d5-ad1d-e72bbb930523",
+      "qa": 3,
+      "exercise": true,
+      "settings": true,
+      "conclusion": true,
+      "truncated": false
+    },
+    {
+      "id": "3e1ae940-8624-813d-bb34-e510540d5f27",
+      "qa": 3,
+      "exercise": true,
+      "settings": true,
+      "conclusion": true,
+      "truncated": false
+    },
+    {
+      "id": "3e1ae940-8624-81b9-8a64-d2798d18986e",
+      "qa": 3,
+      "exercise": true,
+      "settings": true,
+      "conclusion": true,
+      "truncated": false
+    },
+    {
+      "id": "3e1ae940-8624-81df-b07e-fdc542fd72d8",
+      "qa": 3,
+      "exercise": true,
+      "settings": true,
+      "conclusion": true,
+      "truncated": false
+    },
+    {
+      "id": "3e1ae940-8624-81c3-975f-ef020701a766",
+      "qa": 3,
+      "exercise": true,
+      "settings": true,
+      "conclusion": true,
+      "truncated": false
+    },
+    {
+      "id": "3e1ae940-8624-8119-b7b2-cdbf989028dd",
+      "qa": 3,
+      "exercise": true,
+      "settings": true,
+      "conclusion": true,
+      "truncated": false
+    },
+    {
+      "id": "3e1ae940-8624-817a-bcfa-e3bcd8af03ba",
+      "qa": 3,
+      "exercise": true,
+      "settings": true,
+      "conclusion": true,
+      "truncated": false
+    },
+    {
+      "id": "3e1ae940-8624-812f-b70a-c0a75ab78561",
+      "qa": 3,
+      "exercise": true,
+      "settings": true,
+      "conclusion": true,
+      "truncated": false
+    },
+    {
+      "id": "3e1ae940-8624-817b-9cd5-ede00ced2b56",
+      "qa": 3,
+      "exercise": true,
+      "settings": true,
+      "conclusion": true,
+      "truncated": false
+    },
+    {
+      "id": "3e1ae940-8624-8172-b3e7-dd4dd228c444",
+      "qa": 3,
+      "exercise": true,
+      "settings": true,
+      "conclusion": true,
+      "truncated": false
+    }
+  ]
+}

@@ -1,0 +1,265 @@
+{
+  "hub": {
+    "id": "3e1ae940-8624-814a-9c14-c0036d42f7d7",
+    "url": "https://app.notion.com/p/3e1ae9408624814a9c14c0036d42f7d7?pvs=204",
+    "properties": {
+      "title": "W1 본문 원고 · Day1~7 · 티스토리 14편"
+    }
+  },
+  "pages": [
+    {
+      "id": "3e1ae940-8624-81ea-852f-e62046349034",
+      "url": "https://app.notion.com/p/3e1ae940862481ea852fe62046349034?pvs=204",
+      "properties": {
+        "title": "AI-D001-1 | AI란 무엇인가? 추천·내비게이션·챗봇으로 이해하는 인공지능 기초"
+      }
+    },
+    {
+      "id": "3e1ae940-8624-816b-91ad-de2ee3a806b3",
+      "url": "https://app.notion.com/p/3e1ae9408624816b91adde2ee3a806b3?pvs=204",
+      "properties": {
+        "title": "AI-D001-2 | 전통적 AI와 생성형 AI의 차이: 스팸 필터·지도·번역기로 비교하기"
+      }
+    },
+    {
+      "id": "3e1ae940-8624-81f1-912d-d1212d0d239b",
+      "url": "https://app.notion.com/p/3e1ae940862481f1912dd1212d0d239b?pvs=204",
+      "properties": {
+        "title": "AI-D002-1 | LLM이란 무엇인가? GPT·Claude·Gemini를 이해하는 기본 원리"
+      }
+    },
+    {
+      "id": "3e1ae940-8624-81ea-9bd4-e7a371bf6702",
+      "url": "https://app.notion.com/p/3e1ae940862481ea9bd4e7a371bf6702?pvs=204",
+      "properties": {
+        "title": "AI-D002-2 | AI 모델 이름 읽는 법: 버전·성능 등급·서비스 요금제 구분하기"
+      }
+    },
+    {
+      "id": "3e1ae940-8624-8170-aba4-d1dfb6616fed",
+      "url": "https://app.notion.com/p/3e1ae94086248170aba4d1dfb6616fed?pvs=204",
+      "properties": {
+        "title": "AI-D003-1 | 토큰이란 무엇인가? tiktoken으로 글자 수와 토큰 수 세어보기"
+      }
+    },
+    {
+      "id": "3e1ae940-8624-812f-aacd-f75e4354fa8a",
+      "url": "https://app.notion.com/p/3e1ae9408624812faacdf75e4354fa8a?pvs=204",
+      "properties": {
+        "title": "AI-D003-2 | 한글과 영어의 토큰 수 비교: 글자가 짧아도 토큰은 많을 수 있어요"
+      }
+    },
+    {
+      "id": "3e1ae940-8624-814e-95eb-d27081754641",
+      "url": "https://app.notion.com/p/3e1ae9408624814e95ebd27081754641?pvs=204",
+      "properties": {
+        "title": "AI-D004-1 | 컨텍스트 윈도우란? 입력과 답변의 토큰 예산을 계산하는 방법"
+      }
+    },
+    {
+      "id": "3e1ae940-8624-8110-8be2-d776ec7328cb",
+      "url": "https://app.notion.com/p/3e1ae940862481108be2d776ec7328cb?pvs=204",
+      "properties": {
+        "title": "AI-D004-2 | 대화가 길어지면 AI가 앞의 내용을 잊는 이유와 조건 정리법"
+      }
+    },
+    {
+      "id": "3e1ae940-8624-81c4-8ce5-da0fc8158fa2",
+      "url": "https://app.notion.com/p/3e1ae940862481c48ce5da0fc8158fa2?pvs=204",
+      "properties": {
+        "title": "AI-D005-1 | AI 모델 파라미터 수란? 7B·70B와 토큰 수가 다른 이유"
+      }
+    },
+    {
+      "id": "3e1ae940-8624-81ca-90aa-f527b5d0cfc0",
+      "url": "https://app.notion.com/p/3e1ae940862481ca90aaf527b5d0cfc0?pvs=204",
+      "properties": {
+        "title": "AI-D005-2 | 모델이 크면 무조건 좋을까? 품질·속도·비용으로 고르는 방법"
+      }
+    },
+    {
+      "id": "3e1ae940-8624-81f0-a8d5-e9fbf387fb52",
+      "url": "https://app.notion.com/p/3e1ae940862481f0a8d5e9fbf387fb52?pvs=204",
+      "properties": {
+        "title": "AI-D006-1 | LLM의 예측 원리와 프롬프트·파인튜닝의 차이 이해하기"
+      }
+    },
+    {
+      "id": "3e1ae940-8624-8186-a2f6-e8cb7ee3d577",
+      "url": "https://app.notion.com/p/3e1ae94086248186a2f6e8cb7ee3d577?pvs=204",
+      "properties": {
+        "title": "AI-D006-2 | 프롬프트 엔지니어링이란? 재학습 없이 요청을 구체화하는 방법"
+      }
+    },
+    {
+      "id": "3e1ae940-8624-81cc-97ab-f261ed3465c9",
+      "url": "https://app.notion.com/p/3e1ae940862481cc97abf261ed3465c9?pvs=204",
+      "properties": {
+        "title": "AI-D007-1 | 1주차 프로젝트 정리: 토큰 계산기 실행 결과와 검증 범위"
+      }
+    },
+    {
+      "id": "3e1ae940-8624-8122-b7f9-fb14f674a378",
+      "url": "https://app.notion.com/p/3e1ae94086248122b7f9fb14f674a378?pvs=204",
+      "properties": {
+        "title": "AI-D007-2 | AI 기초 용어 셀프 점검: LLM·토큰·컨텍스트·파라미터·프롬프트"
+      }
+    }
+  ],
+  "readback": [
+    {
+      "status": "fulfilled",
+      "value": {
+        "id": "3e1ae940-8624-81ea-852f-e62046349034",
+        "title": "AI-D001-1 | AI란 무엇인가? 추천·내비게이션·챗봇으로 이해하는 인공지능 기초",
+        "qa": 3,
+        "hasSettings": true,
+        "length": 4438,
+        "ok": true
+      }
+    },
+    {
+      "status": "fulfilled",
+      "value": {
+        "id": "3e1ae940-8624-816b-91ad-de2ee3a806b3",
+        "title": "AI-D001-2 | 전통적 AI와 생성형 AI의 차이: 스팸 필터·지도·번역기로 비교하기",
+        "qa": 3,
+        "hasSettings": true,
+        "length": 4560,
+        "ok": true
+      }
+    },
+    {
+      "status": "fulfilled",
+      "value": {
+        "id": "3e1ae940-8624-81f1-912d-d1212d0d239b",
+        "title": "AI-D002-1 | LLM이란 무엇인가? GPT·Claude·Gemini를 이해하는 기본 원리",
+        "qa": 3,
+        "hasSettings": true,
+        "length": 4542,
+        "ok": true
+      }
+    },
+    {
+      "status": "fulfilled",
+      "value": {
+        "id": "3e1ae940-8624-81ea-9bd4-e7a371bf6702",
+        "title": "AI-D002-2 | AI 모델 이름 읽는 법: 버전·성능 등급·서비스 요금제 구분하기",
+        "qa": 3,
+        "hasSettings": true,
+        "length": 4622,
+        "ok": true
+      }
+    },
+    {
+      "status": "fulfilled",
+      "value": {
+        "id": "3e1ae940-8624-8170-aba4-d1dfb6616fed",
+        "title": "AI-D003-1 | 토큰이란 무엇인가? tiktoken으로 글자 수와 토큰 수 세어보기",
+        "qa": 3,
+        "hasSettings": true,
+        "length": 4620,
+        "ok": true
+      }
+    },
+    {
+      "status": "fulfilled",
+      "value": {
+        "id": "3e1ae940-8624-812f-aacd-f75e4354fa8a",
+        "title": "AI-D003-2 | 한글과 영어의 토큰 수 비교: 글자가 짧아도 토큰은 많을 수 있어요",
+        "qa": 3,
+        "hasSettings": true,
+        "length": 4686,
+        "ok": true
+      }
+    },
+    {
+      "status": "fulfilled",
+      "value": {
+        "id": "3e1ae940-8624-814e-95eb-d27081754641",
+        "title": "AI-D004-1 | 컨텍스트 윈도우란? 입력과 답변의 토큰 예산을 계산하는 방법",
+        "qa": 3,
+        "hasSettings": true,
+        "length": 4747,
+        "ok": true
+      }
+    },
+    {
+      "status": "fulfilled",
+      "value": {
+        "id": "3e1ae940-8624-8110-8be2-d776ec7328cb",
+        "title": "AI-D004-2 | 대화가 길어지면 AI가 앞의 내용을 잊는 이유와 조건 정리법",
+        "qa": 3,
+        "hasSettings": true,
+        "length": 4202,
+        "ok": true
+      }
+    },
+    {
+      "status": "fulfilled",
+      "value": {
+        "id": "3e1ae940-8624-81c4-8ce5-da0fc8158fa2",
+        "title": "AI-D005-1 | AI 모델 파라미터 수란? 7B·70B와 토큰 수가 다른 이유",
+        "qa": 3,
+        "hasSettings": true,
+        "length": 4373,
+        "ok": true
+      }
+    },
+    {
+      "status": "fulfilled",
+      "value": {
+        "id": "3e1ae940-8624-81ca-90aa-f527b5d0cfc0",
+        "title": "AI-D005-2 | 모델이 크면 무조건 좋을까? 품질·속도·비용으로 고르는 방법",
+        "qa": 3,
+        "hasSettings": true,
+        "length": 4215,
+        "ok": true
+      }
+    },
+    {
+      "status": "fulfilled",
+      "value": {
+        "id": "3e1ae940-8624-81f0-a8d5-e9fbf387fb52",
+        "title": "AI-D006-1 | LLM의 예측 원리와 프롬프트·파인튜닝의 차이 이해하기",
+        "qa": 3,
+        "hasSettings": true,
+        "length": 4302,
+        "ok": true
+      }
+    },
+    {
+      "status": "fulfilled",
+      "value": {
+        "id": "3e1ae940-8624-8186-a2f6-e8cb7ee3d577",
+        "title": "AI-D006-2 | 프롬프트 엔지니어링이란? 재학습 없이 요청을 구체화하는 방법",
+        "qa": 3,
+        "hasSettings": true,
+        "length": 4175,
+        "ok": true
+      }
+    },
+    {
+      "status": "fulfilled",
+      "value": {
+        "id": "3e1ae940-8624-81cc-97ab-f261ed3465c9",
+        "title": "AI-D007-1 | 1주차 프로젝트 정리: 토큰 계산기 실행 결과와 검증 범위",
+        "qa": 3,
+        "hasSettings": true,
+        "length": 4519,
+        "ok": true
+      }
+    },
+    {
+      "status": "fulfilled",
+      "value": {
+        "id": "3e1ae940-8624-8122-b7f9-fb14f674a378",
+        "title": "AI-D007-2 | AI 기초 용어 셀프 점검: LLM·토큰·컨텍스트·파라미터·프롬프트",
+        "qa": 3,
+        "hasSettings": true,
+        "length": 4656,
+        "ok": true
+      }
+    }
+  ]
+}

@@ -1,0 +1,223 @@
+{
+  "hub": {
+    "id": "3e1ae940-8624-8174-8e41-cd0037e45999",
+    "url": "https://app.notion.com/p/3e1ae940862481748e41cd0037e45999?pvs=204",
+    "properties": {
+      "title": "W2 본문 원고 · Day8~14 · 티스토리 14편"
+    }
+  },
+  "pages": [
+    {
+      "id": "3e1ae940-8624-8185-83f6-ca879d9c8aec",
+      "url": "https://app.notion.com/p/3e1ae9408624818583f6ca879d9c8aec?pvs=204",
+      "properties": {
+        "title": "AI-D008-1 | 좋은 프롬프트 작성법: 역할·맥락·출력 형식으로 요청 정리하기"
+      }
+    },
+    {
+      "id": "3e1ae940-8624-8121-8f67-d8204512f4e0",
+      "url": "https://app.notion.com/p/3e1ae940862481218f67d8204512f4e0?pvs=204",
+      "properties": {
+        "title": "AI-D008-2 | 모호한 프롬프트 고치는 방법: 같은 입력으로 A/B 비교하기"
+      }
+    },
+    {
+      "id": "3e1ae940-8624-8132-9b19-cab2760e7e01",
+      "url": "https://app.notion.com/p/3e1ae940862481329b19cab2760e7e01?pvs=204",
+      "properties": {
+        "title": "AI-D009-1 | Few-shot 프롬프트 만들기: 예시 슬롯과 새 입력을 분리하는 방법"
+      }
+    },
+    {
+      "id": "3e1ae940-8624-810d-b10a-d67db1fc80f6",
+      "url": "https://app.notion.com/p/3e1ae9408624810db10ad67db1fc80f6?pvs=204",
+      "properties": {
+        "title": "AI-D009-2 | Zero-shot과 Few-shot 비교: 예시가 필요한 작업을 구분하는 기준"
+      }
+    },
+    {
+      "id": "3e1ae940-8624-817b-8c13-d1512e2466be",
+      "url": "https://app.notion.com/p/3e1ae9408624817b8c13d1512e2466be?pvs=204",
+      "properties": {
+        "title": "AI-D010-1 | Chain of Thought 프롬프트 이해하기: 풀이 요청과 정답 검증 구분"
+      }
+    },
+    {
+      "id": "3e1ae940-8624-81b3-95a2-f2c6fd641eef",
+      "url": "https://app.notion.com/p/3e1ae940862481b395a2f2c6fd641eef?pvs=204",
+      "properties": {
+        "title": "AI-D010-2 | 단계별로 생각해 프롬프트 효과를 비교하는 방법"
+      }
+    },
+    {
+      "id": "3e1ae940-8624-812a-a61a-e155fb4d7100",
+      "url": "https://app.notion.com/p/3e1ae9408624812aa61ae155fb4d7100?pvs=204",
+      "properties": {
+        "title": "AI-D011-1 | 시스템 프롬프트와 유저 프롬프트 차이: 고정 규칙과 입력 분리"
+      }
+    },
+    {
+      "id": "3e1ae940-8624-81cb-bf96-ff05e28964f1",
+      "url": "https://app.notion.com/p/3e1ae940862481cbbf96ff05e28964f1?pvs=204",
+      "properties": {
+        "title": "AI-D011-2 | 페르소나 프롬프트 사용법: 전문가 역할보다 검토 기준이 중요한 이유"
+      }
+    },
+    {
+      "id": "3e1ae940-8624-81f7-8255-f13e724b5798",
+      "url": "https://app.notion.com/p/3e1ae940862481f78255f13e724b5798?pvs=204",
+      "properties": {
+        "title": "AI-D012-1 | Few-shot 예시 작성 실수 5가지와 README 문서화 방법"
+      }
+    },
+    {
+      "id": "3e1ae940-8624-81a4-abd0-c83605482f99",
+      "url": "https://app.notion.com/p/3e1ae940862481a4abd0c83605482f99?pvs=204",
+      "properties": {
+        "title": "AI-D012-2 | 프롬프트는 길수록 좋을까: 중복·충돌·누락을 구분하는 수정법"
+      }
+    },
+    {
+      "id": "3e1ae940-8624-8168-ae55-cd1b9937c4c7",
+      "url": "https://app.notion.com/p/3e1ae94086248168ae55cd1b9937c4c7?pvs=204",
+      "properties": {
+        "title": "AI-D013-1 | Temperature 설정 이해하기: 같은 질문의 응답 차이 기록하기"
+      }
+    },
+    {
+      "id": "3e1ae940-8624-819e-a746-c96331f825f0",
+      "url": "https://app.notion.com/p/3e1ae9408624819ea746c96331f825f0?pvs=204",
+      "properties": {
+        "title": "AI-D013-2 | Top-p와 출력 토큰 한도 차이: 답변이 잘리는 원인 구분하기"
+      }
+    },
+    {
+      "id": "3e1ae940-8624-819a-a2a3-cd39994e37aa",
+      "url": "https://app.notion.com/p/3e1ae9408624819aa2a3cd39994e37aa?pvs=204",
+      "properties": {
+        "title": "AI-D014-1 | 2주차 프롬프트 템플릿 프로젝트 정리: 비교 기록과 검증 범위"
+      }
+    },
+    {
+      "id": "3e1ae940-8624-817d-968a-c26134d3733f",
+      "url": "https://app.notion.com/p/3e1ae9408624817d968ac26134d3733f?pvs=204",
+      "properties": {
+        "title": "AI-D014-2 | 좋은 프롬프트 셀프 진단: 2주차 핵심 개념 5문항 점검"
+      }
+    }
+  ],
+  "readback": [
+    {
+      "id": "3e1ae940-8624-8185-83f6-ca879d9c8aec",
+      "qa": 3,
+      "exercise": true,
+      "settings": true,
+      "conclusion": true,
+      "truncated": false
+    },
+    {
+      "id": "3e1ae940-8624-8121-8f67-d8204512f4e0",
+      "qa": 3,
+      "exercise": true,
+      "settings": true,
+      "conclusion": true,
+      "truncated": false
+    },
+    {
+      "id": "3e1ae940-8624-8132-9b19-cab2760e7e01",
+      "qa": 3,
+      "exercise": true,
+      "settings": true,
+      "conclusion": true,
+      "truncated": false
+    },
+    {
+      "id": "3e1ae940-8624-810d-b10a-d67db1fc80f6",
+      "qa": 3,
+      "exercise": true,
+      "settings": true,
+      "conclusion": true,
+      "truncated": false
+    },
+    {
+      "id": "3e1ae940-8624-817b-8c13-d1512e2466be",
+      "qa": 3,
+      "exercise": true,
+      "settings": true,
+      "conclusion": true,
+      "truncated": false
+    },
+    {
+      "id": "3e1ae940-8624-81b3-95a2-f2c6fd641eef",
+      "qa": 3,
+      "exercise": true,
+      "settings": true,
+      "conclusion": true,
+      "truncated": false
+    },
+    {
+      "id": "3e1ae940-8624-812a-a61a-e155fb4d7100",
+      "qa": 3,
+      "exercise": true,
+      "settings": true,
+      "conclusion": true,
+      "truncated": false
+    },
+    {
+      "id": "3e1ae940-8624-81cb-bf96-ff05e28964f1",
+      "qa": 3,
+      "exercise": true,
+      "settings": true,
+      "conclusion": true,
+      "truncated": false
+    },
+    {
+      "id": "3e1ae940-8624-81f7-8255-f13e724b5798",
+      "qa": 3,
+      "exercise": true,
+      "settings": true,
+      "conclusion": true,
+      "truncated": false
+    },
+    {
+      "id": "3e1ae940-8624-81a4-abd0-c83605482f99",
+      "qa": 3,
+      "exercise": true,
+      "settings": true,
+      "conclusion": true,
+      "truncated": false
+    },
+    {
+      "id": "3e1ae940-8624-8168-ae55-cd1b9937c4c7",
+      "qa": 3,
+      "exercise": true,
+      "settings": true,
+      "conclusion": true,
+      "truncated": false
+    },
+    {
+      "id": "3e1ae940-8624-819e-a746-c96331f825f0",
+      "qa": 3,
+      "exercise": true,
+      "settings": true,
+      "conclusion": true,
+      "truncated": false
+    },
+    {
+      "id": "3e1ae940-8624-819a-a2a3-cd39994e37aa",
+      "qa": 3,
+      "exercise": true,
+      "settings": true,
+      "conclusion": true,
+      "truncated": false
+    },
+    {
+      "id": "3e1ae940-8624-817d-968a-c26134d3733f",
+      "qa": 3,
+      "exercise": true,
+      "settings": true,
+      "conclusion": true,
+      "truncated": false
+    }
+  ]
+}

@@ -1,0 +1,14 @@
+{
+  "compiled_python_blocks": 3,
+  "label_demo": {
+    "checks_passed": 7,
+    "stdout": "7 checks passed",
+    "strip_mutation_detected": true
+  },
+  "approval_gate_checks": 9,
+  "mcp_pure_function_checks": 8,
+  "sdk_import_or_server_execution": false,
+  "claude_code_calls": 0,
+  "external_calls": 0,
+  "scope": "All three blocks compiled; standard-library blocks executed; count_codepoints AST extracted and executed without MCP SDK. No server, protocol or product integration execution."
+}

@@ -1,0 +1,223 @@
+{
+  "hub": {
+    "id": "3e1ae940-8624-813e-a2a8-d9695d10038a",
+    "url": "https://app.notion.com/p/3e1ae9408624813ea2a8d9695d10038a?pvs=204",
+    "properties": {
+      "title": "W6 본문 원고 · Day36~42 · 티스토리 14편"
+    }
+  },
+  "pages": [
+    {
+      "id": "3e1ae940-8624-8112-a6f4-f313d406b9c0",
+      "url": "https://app.notion.com/p/3e1ae94086248112a6f4f313d406b9c0?pvs=204",
+      "properties": {
+        "title": "AI-D036-1 | Claude 시작하기: 공식 로그인 안내와 첫 대화 연습"
+      }
+    },
+    {
+      "id": "3e1ae940-8624-81f3-a91d-d60e0b93dc48",
+      "url": "https://app.notion.com/p/3e1ae940862481f3a91dd60e0b93dc48?pvs=204",
+      "properties": {
+        "title": "AI-D036-2 | Claude와 ChatGPT 처음 사용할 때 비교할 것: 가입 화면보다 작업 흐름 보기"
+      }
+    },
+    {
+      "id": "3e1ae940-8624-8176-ad1a-d516639c778b",
+      "url": "https://app.notion.com/p/3e1ae94086248176ad1ad516639c778b?pvs=204",
+      "properties": {
+        "title": "AI-D037-1 | Claude Projects 사용법: 문서와 공통 지침을 모아 답변 기준 맞추기"
+      }
+    },
+    {
+      "id": "3e1ae940-8624-8145-9c1f-e1dfc93d888b",
+      "url": "https://app.notion.com/p/3e1ae940862481459c1fe1dfc93d888b?pvs=204",
+      "properties": {
+        "title": "AI-D037-2 | Claude Projects 문서 선택 기준: 많이 넣기보다 필요한 근거 남기기"
+      }
+    },
+    {
+      "id": "3e1ae940-8624-81c3-81a5-e27800d77af9",
+      "url": "https://app.notion.com/p/3e1ae940862481c381a5e27800d77af9?pvs=204",
+      "properties": {
+        "title": "AI-D038-1 | Claude Artifacts 사용법: 문서와 코드를 별도 화면에서 확인하고 수정하기"
+      }
+    },
+    {
+      "id": "3e1ae940-8624-81e9-b67b-e75cdc258619",
+      "url": "https://app.notion.com/p/3e1ae940862481e9b67be75cdc258619?pvs=204",
+      "properties": {
+        "title": "AI-D038-2 | Claude Artifacts 저장·공유 방법: 버전과 공개 범위를 먼저 확인하기"
+      }
+    },
+    {
+      "id": "3e1ae940-8624-8152-ab3b-da8a2e9c8fe5",
+      "url": "https://app.notion.com/p/3e1ae94086248152ab3bda8a2e9c8fe5?pvs=204",
+      "properties": {
+        "title": "AI-D039-1 | Claude 긴 문서 분석 방법: 전체 요약보다 질문과 근거표부터 만들기"
+      }
+    },
+    {
+      "id": "3e1ae940-8624-8174-b4f9-d735ca6e5967",
+      "url": "https://app.notion.com/p/3e1ae94086248174b4f9d735ca6e5967?pvs=204",
+      "properties": {
+        "title": "AI-D039-2 | 책 한 권을 Claude에 넣으면 어떻게 될까: 입력 가능과 정확한 독해 구분하기"
+      }
+    },
+    {
+      "id": "3e1ae940-8624-8168-aa8f-d857fb445f32",
+      "url": "https://app.notion.com/p/3e1ae94086248168aa8fd857fb445f32?pvs=204",
+      "properties": {
+        "title": "AI-D040-1 | Claude와 ChatGPT 비교 방법: 코딩·글쓰기·분석을 같은 기준으로 시험하기"
+      }
+    },
+    {
+      "id": "3e1ae940-8624-81a6-813c-e937772d04be",
+      "url": "https://app.notion.com/p/3e1ae940862481a6813ce937772d04be?pvs=204",
+      "properties": {
+        "title": "AI-D040-2 | 같은 질문에 다른 글: Claude와 ChatGPT 문체를 비교하는 네 가지 기준"
+      }
+    },
+    {
+      "id": "3e1ae940-8624-815a-90c8-ef109954cd59",
+      "url": "https://app.notion.com/p/3e1ae9408624815a90c8ef109954cd59?pvs=204",
+      "properties": {
+        "title": "AI-D041-1 | Claude Desktop과 MCP 입문: 파일과 도구를 연결하면 무엇이 달라질까"
+      }
+    },
+    {
+      "id": "3e1ae940-8624-81c1-9576-f532411d110e",
+      "url": "https://app.notion.com/p/3e1ae940862481c19576f532411d110e?pvs=204",
+      "properties": {
+        "title": "AI-D041-2 | MCP 연결 전 권한 점검: 읽을 자료와 실행할 동작을 나누기"
+      }
+    },
+    {
+      "id": "3e1ae940-8624-8198-8ec4-f26a6f9b7f74",
+      "url": "https://app.notion.com/p/3e1ae940862481988ec4f26a6f9b7f74?pvs=204",
+      "properties": {
+        "title": "AI-D042-1 | Claude 활용 체크리스트: 문서 준비부터 결과 저장까지 한 번에 점검하기"
+      }
+    },
+    {
+      "id": "3e1ae940-8624-81ea-8023-cd5b15eec8d6",
+      "url": "https://app.notion.com/p/3e1ae940862481ea8023cd5b15eec8d6?pvs=204",
+      "properties": {
+        "title": "AI-D042-2 | Claude 기능 복습 퀴즈: Projects·Artifacts·MCP를 언제 사용할까"
+      }
+    }
+  ],
+  "readback": [
+    {
+      "id": "3e1ae940-8624-8112-a6f4-f313d406b9c0",
+      "qa": 3,
+      "exercise": true,
+      "settings": true,
+      "conclusion": true,
+      "truncated": false
+    },
+    {
+      "id": "3e1ae940-8624-81f3-a91d-d60e0b93dc48",
+      "qa": 3,
+      "exercise": true,
+      "settings": true,
+      "conclusion": true,
+      "truncated": false
+    },
+    {
+      "id": "3e1ae940-8624-8176-ad1a-d516639c778b",
+      "qa": 3,
+      "exercise": true,
+      "settings": true,
+      "conclusion": true,
+      "truncated": false
+    },
+    {
+      "id": "3e1ae940-8624-8145-9c1f-e1dfc93d888b",
+      "qa": 3,
+      "exercise": true,
+      "settings": true,
+      "conclusion": true,
+      "truncated": false
+    },
+    {
+      "id": "3e1ae940-8624-81c3-81a5-e27800d77af9",
+      "qa": 3,
+      "exercise": true,
+      "settings": true,
+      "conclusion": true,
+      "truncated": false
+    },
+    {
+      "id": "3e1ae940-8624-81e9-b67b-e75cdc258619",
+      "qa": 3,
+      "exercise": true,
+      "settings": true,
+      "conclusion": true,
+      "truncated": false
+    },
+    {
+      "id": "3e1ae940-8624-8152-ab3b-da8a2e9c8fe5",
+      "qa": 3,
+      "exercise": true,
+      "settings": true,
+      "conclusion": true,
+      "truncated": false
+    },
+    {
+      "id": "3e1ae940-8624-8174-b4f9-d735ca6e5967",
+      "qa": 3,
+      "exercise": true,
+      "settings": true,
+      "conclusion": true,
+      "truncated": false
+    },
+    {
+      "id": "3e1ae940-8624-8168-aa8f-d857fb445f32",
+      "qa": 3,
+      "exercise": true,
+      "settings": true,
+      "conclusion": true,
+      "truncated": false
+    },
+    {
+      "id": "3e1ae940-8624-81a6-813c-e937772d04be",
+      "qa": 3,
+      "exercise": true,
+      "settings": true,
+      "conclusion": true,
+      "truncated": false
+    },
+    {
+      "id": "3e1ae940-8624-815a-90c8-ef109954cd59",
+      "qa": 3,
+      "exercise": true,
+      "settings": true,
+      "conclusion": true,
+      "truncated": false
+    },
+    {
+      "id": "3e1ae940-8624-81c1-9576-f532411d110e",
+      "qa": 3,
+      "exercise": true,
+      "settings": true,
+      "conclusion": true,
+      "truncated": false
+    },
+    {
+      "id": "3e1ae940-8624-8198-8ec4-f26a6f9b7f74",
+      "qa": 3,
+      "exercise": true,
+      "settings": true,
+      "conclusion": true,
+      "truncated": false
+    },
+    {
+      "id": "3e1ae940-8624-81ea-8023-cd5b15eec8d6",
+      "qa": 3,
+      "exercise": true,
+      "settings": true,
+      "conclusion": true,
+      "truncated": false
+    }
+  ]
+}

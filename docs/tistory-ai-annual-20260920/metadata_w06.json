@@ -1,0 +1,336 @@
+[
+  {
+    "id": "AI-D036-1",
+    "title": "Claude 시작하기: 공식 로그인 안내와 첫 대화 연습",
+    "tags": [
+      "Claude",
+      "첫대화",
+      "로그인",
+      "학습계획",
+      "초보자"
+    ],
+    "description": "Claude 공식 로그인 흐름을 확인하고 20분 학습 계획을 요청해 조건과 답변을 대조합니다.",
+    "sources": [
+      {
+        "title": "Claude 공식 시작 안내",
+        "url": "https://support.claude.com/en/articles/8114491-get-started-with-claude"
+      },
+      {
+        "title": "Claude 로그인 안내",
+        "url": "https://support.claude.com/en/articles/13189465-log-in-to-your-claude-account"
+      },
+      {
+        "title": "Claude Academy 첫 대화 안내",
+        "url": "https://academy.claude.com/tutorials/getting-started-with-claude"
+      }
+    ],
+    "execution_status": "공식 문서 2026-09-20 확인. 구조·규칙 검사 통과. Claude/ChatGPT 실제 계정 대화·설정·업로드·공유·MCP 설치 및 도구 호출·생성 코드 실행 미수행. 비교 결과와 완료 경험을 주장하지 않는 재현 절차."
+  },
+  {
+    "id": "AI-D036-2",
+    "title": "Claude와 ChatGPT 처음 사용할 때 비교할 것: 가입 화면보다 작업 흐름 보기",
+    "tags": [
+      "Claude",
+      "ChatGPT",
+      "도구비교",
+      "첫작업",
+      "관찰기록"
+    ],
+    "description": "가입 화면의 인상 대신 같은 입력의 결과·수정·보관 흐름으로 두 서비스의 첫 작업을 비교합니다.",
+    "sources": [
+      {
+        "title": "Claude 로그인 방식 안내",
+        "url": "https://support.claude.com/en/articles/13189465-log-in-to-your-claude-account"
+      },
+      {
+        "title": "Claude Academy 시작 안내",
+        "url": "https://academy.claude.com/tutorials/getting-started-with-claude"
+      },
+      {
+        "title": "OpenAI ChatGPT 시작 안내",
+        "url": "https://learn.chatgpt.com/docs/quickstart"
+      }
+    ],
+    "execution_status": "공식 문서 2026-09-20 확인. 구조·규칙 검사 통과. Claude/ChatGPT 실제 계정 대화·설정·업로드·공유·MCP 설치 및 도구 호출·생성 코드 실행 미수행. 비교 결과와 완료 경험을 주장하지 않는 재현 절차."
+  },
+  {
+    "id": "AI-D037-1",
+    "title": "Claude Projects 사용법: 문서와 공통 지침을 모아 답변 기준 맞추기",
+    "tags": [
+      "Claude",
+      "Projects",
+      "프로젝트지식",
+      "공통지침",
+      "일관성"
+    ],
+    "description": "Claude Projects에 공통 자료와 지침을 분리하고 두 대화의 핵심 사실을 대조하는 방법입니다.",
+    "sources": [
+      {
+        "title": "Claude Projects 생성과 관리 공식 안내",
+        "url": "https://support.claude.com/en/articles/9519177-how-can-i-create-and-manage-projects"
+      }
+    ],
+    "execution_status": "공식 문서 2026-09-20 확인. 구조·규칙 검사 통과. Claude/ChatGPT 실제 계정 대화·설정·업로드·공유·MCP 설치 및 도구 호출·생성 코드 실행 미수행. 비교 결과와 완료 경험을 주장하지 않는 재현 절차."
+  },
+  {
+    "id": "AI-D037-2",
+    "title": "Claude Projects 문서 선택 기준: 많이 넣기보다 필요한 근거 남기기",
+    "tags": [
+      "Claude",
+      "Projects",
+      "문서선택",
+      "버전관리",
+      "자료목록"
+    ],
+    "description": "프로젝트 자료를 질문·버전·읽힌 상태·접근 범위로 선별하고 갱신 목록을 만듭니다.",
+    "sources": [
+      {
+        "title": "Claude Projects 자료 관리 안내",
+        "url": "https://support.claude.com/en/articles/9519177-how-can-i-create-and-manage-projects"
+      },
+      {
+        "title": "Claude 파일 업로드와 처리 방식",
+        "url": "https://support.claude.com/en/articles/8241126-upload-files-to-claude"
+      }
+    ],
+    "execution_status": "공식 문서 2026-09-20 확인. 구조·규칙 검사 통과. Claude/ChatGPT 실제 계정 대화·설정·업로드·공유·MCP 설치 및 도구 호출·생성 코드 실행 미수행. 비교 결과와 완료 경험을 주장하지 않는 재현 절차."
+  },
+  {
+    "id": "AI-D038-1",
+    "title": "Claude Artifacts 사용법: 문서와 코드를 별도 화면에서 확인하고 수정하기",
+    "tags": [
+      "Claude",
+      "Artifacts",
+      "문서편집",
+      "수정검토",
+      "체크리스트"
+    ],
+    "description": "Artifacts로 독립 문서를 만들고 수정 대상과 유지 조건을 지정해 결과를 검토합니다.",
+    "sources": [
+      {
+        "title": "Claude Artifacts 생성·수정·오류 확인 안내",
+        "url": "https://support.claude.com/en/articles/9487310-what-are-artifacts-and-how-do-i-use-them"
+      }
+    ],
+    "execution_status": "공식 문서 2026-09-20 확인. 구조·규칙 검사 통과. Claude/ChatGPT 실제 계정 대화·설정·업로드·공유·MCP 설치 및 도구 호출·생성 코드 실행 미수행. 비교 결과와 완료 경험을 주장하지 않는 재현 절차."
+  },
+  {
+    "id": "AI-D038-2",
+    "title": "Claude Artifacts 저장·공유 방법: 버전과 공개 범위를 먼저 확인하기",
+    "tags": [
+      "Claude",
+      "Artifacts",
+      "파일저장",
+      "공유권한",
+      "버전확인"
+    ],
+    "description": "Artifacts 저장과 공유를 구분하고 파일 내용·공유 버전·첨부 자료·접근 조건을 확인합니다.",
+    "sources": [
+      {
+        "title": "Claude Artifacts 보기와 내보내기",
+        "url": "https://support.claude.com/en/articles/9487310-what-are-artifacts-and-how-do-i-use-them"
+      },
+      {
+        "title": "Claude Artifacts 게시와 공유 공식 안내",
+        "url": "https://support.claude.com/en/articles/9547008-publish-and-share-artifacts"
+      }
+    ],
+    "execution_status": "공식 문서 2026-09-20 확인. 구조·규칙 검사 통과. Claude/ChatGPT 실제 계정 대화·설정·업로드·공유·MCP 설치 및 도구 호출·생성 코드 실행 미수행. 비교 결과와 완료 경험을 주장하지 않는 재현 절차."
+  },
+  {
+    "id": "AI-D039-1",
+    "title": "Claude 긴 문서 분석 방법: 전체 요약보다 질문과 근거표부터 만들기",
+    "tags": [
+      "Claude",
+      "긴문서분석",
+      "근거표",
+      "문서구조",
+      "사실검증"
+    ],
+    "description": "긴 문서에서 질문과 근거 위치를 연결하고 사실 추출과 해석을 구분하는 방법입니다.",
+    "sources": [
+      {
+        "title": "Claude 파일 업로드와 PDF 처리 안내",
+        "url": "https://support.claude.com/en/articles/8241126-upload-files-to-claude"
+      },
+      {
+        "title": "Claude 유료 플랜 컨텍스트와 자동 관리 안내",
+        "url": "https://support.claude.com/en/articles/8606394-how-large-is-the-context-window-on-paid-claude-plans"
+      }
+    ],
+    "execution_status": "공식 문서 2026-09-20 확인. 구조·규칙 검사 통과. Claude/ChatGPT 실제 계정 대화·설정·업로드·공유·MCP 설치 및 도구 호출·생성 코드 실행 미수행. 비교 결과와 완료 경험을 주장하지 않는 재현 절차."
+  },
+  {
+    "id": "AI-D039-2",
+    "title": "책 한 권을 Claude에 넣으면 어떻게 될까: 입력 가능과 정확한 독해 구분하기",
+    "tags": [
+      "Claude",
+      "컨텍스트",
+      "PDF분석",
+      "독해검증",
+      "표본점검"
+    ],
+    "description": "책 분량의 입력 가능성과 정확한 독해를 구분하고 처리 조건과 장별 근거를 점검합니다.",
+    "sources": [
+      {
+        "title": "Claude 파일 한도와 PDF 처리 방식",
+        "url": "https://support.claude.com/en/articles/8241126-upload-files-to-claude"
+      },
+      {
+        "title": "Claude 컨텍스트 범위 공식 안내",
+        "url": "https://support.claude.com/en/articles/8606394-how-large-is-the-context-window-on-paid-claude-plans"
+      }
+    ],
+    "execution_status": "공식 문서 2026-09-20 확인. 구조·규칙 검사 통과. Claude/ChatGPT 실제 계정 대화·설정·업로드·공유·MCP 설치 및 도구 호출·생성 코드 실행 미수행. 비교 결과와 완료 경험을 주장하지 않는 재현 절차."
+  },
+  {
+    "id": "AI-D040-1",
+    "title": "Claude와 ChatGPT 비교 방법: 코딩·글쓰기·분석을 같은 기준으로 시험하기",
+    "tags": [
+      "Claude",
+      "ChatGPT",
+      "성능비교",
+      "코딩검증",
+      "분석검증"
+    ],
+    "description": "코딩·글쓰기·분석을 같은 입력과 성공 기준으로 비교하고 실행 여부와 수정 부담을 기록합니다.",
+    "sources": [
+      {
+        "title": "Claude Academy 작업과 산출물 안내",
+        "url": "https://academy.claude.com/tutorials/getting-started-with-claude"
+      },
+      {
+        "title": "OpenAI ChatGPT 작업 방식 안내",
+        "url": "https://learn.chatgpt.com/docs/use-chatgpt"
+      }
+    ],
+    "execution_status": "공식 문서 2026-09-20 확인. 구조·규칙 검사 통과. Claude/ChatGPT 실제 계정 대화·설정·업로드·공유·MCP 설치 및 도구 호출·생성 코드 실행 미수행. 비교 결과와 완료 경험을 주장하지 않는 재현 절차."
+  },
+  {
+    "id": "AI-D040-2",
+    "title": "같은 질문에 다른 글: Claude와 ChatGPT 문체를 비교하는 네 가지 기준",
+    "tags": [
+      "Claude",
+      "ChatGPT",
+      "문체비교",
+      "글쓰기",
+      "편집기록"
+    ],
+    "description": "문장 길이·정보 순서·말투·사실 보존으로 글쓰기 결과를 비교하고 동일 조건으로 수정합니다.",
+    "sources": [
+      {
+        "title": "Claude Academy 자연어 요청과 수정 안내",
+        "url": "https://academy.claude.com/tutorials/getting-started-with-claude"
+      },
+      {
+        "title": "OpenAI ChatGPT 요청과 결과 수정 안내",
+        "url": "https://learn.chatgpt.com/docs/use-chatgpt"
+      }
+    ],
+    "execution_status": "공식 문서 2026-09-20 확인. 구조·규칙 검사 통과. Claude/ChatGPT 실제 계정 대화·설정·업로드·공유·MCP 설치 및 도구 호출·생성 코드 실행 미수행. 비교 결과와 완료 경험을 주장하지 않는 재현 절차."
+  },
+  {
+    "id": "AI-D041-1",
+    "title": "Claude Desktop과 MCP 입문: 파일과 도구를 연결하면 무엇이 달라질까",
+    "tags": [
+      "ClaudeDesktop",
+      "MCP",
+      "로컬도구",
+      "파일조회",
+      "연결점검"
+    ],
+    "description": "Claude Desktop과 MCP의 역할을 이해하고 작은 폴더의 읽기 연결 범위와 확인 절차를 설계합니다.",
+    "sources": [
+      {
+        "title": "Claude Desktop 로컬 MCP 서버 시작 안내",
+        "url": "https://support.claude.com/en/articles/10949351-getting-started-with-local-mcp-servers-on-claude-desktop"
+      },
+      {
+        "title": "Claude 원격 MCP 커넥터 안내",
+        "url": "https://support.claude.com/en/articles/11175166-get-started-with-custom-connectors-using-remote-mcp"
+      }
+    ],
+    "execution_status": "공식 문서 2026-09-20 확인. 구조·규칙 검사 통과. Claude/ChatGPT 실제 계정 대화·설정·업로드·공유·MCP 설치 및 도구 호출·생성 코드 실행 미수행. 비교 결과와 완료 경험을 주장하지 않는 재현 절차."
+  },
+  {
+    "id": "AI-D041-2",
+    "title": "MCP 연결 전 권한 점검: 읽을 자료와 실행할 동작을 나누기",
+    "tags": [
+      "MCP",
+      "권한설정",
+      "최소권한",
+      "로컬보안",
+      "연결해제"
+    ],
+    "description": "MCP 연결 전 필요한 동작과 실제 권한을 대조하고 인증 정보와 해제 범위를 확인합니다.",
+    "sources": [
+      {
+        "title": "Claude Desktop 로컬 MCP와 민감한 설정 안내",
+        "url": "https://support.claude.com/en/articles/10949351-getting-started-with-local-mcp-servers-on-claude-desktop"
+      },
+      {
+        "title": "Claude 원격 커넥터 권한 안내",
+        "url": "https://support.claude.com/en/articles/11175166-get-started-with-custom-connectors-using-remote-mcp"
+      },
+      {
+        "title": "Claude Cowork 안전 사용: 로컬 프로그램 권한",
+        "url": "https://support.claude.com/en/articles/13364135-use-claude-cowork-safely"
+      }
+    ],
+    "execution_status": "공식 문서 2026-09-20 확인. 구조·규칙 검사 통과. Claude/ChatGPT 실제 계정 대화·설정·업로드·공유·MCP 설치 및 도구 호출·생성 코드 실행 미수행. 비교 결과와 완료 경험을 주장하지 않는 재현 절차."
+  },
+  {
+    "id": "AI-D042-1",
+    "title": "Claude 활용 체크리스트: 문서 준비부터 결과 저장까지 한 번에 점검하기",
+    "tags": [
+      "Claude",
+      "활용체크리스트",
+      "문서정리",
+      "재현절차",
+      "검증기록"
+    ],
+    "description": "자료·지침·요청·결과·검증의 다섯 파일로 Claude 문서 정리 흐름을 재현할 기준을 만듭니다.",
+    "sources": [
+      {
+        "title": "Claude Projects 자료와 지침 관리",
+        "url": "https://support.claude.com/en/articles/9519177-how-can-i-create-and-manage-projects"
+      },
+      {
+        "title": "Claude Artifacts 수정과 저장",
+        "url": "https://support.claude.com/en/articles/9487310-what-are-artifacts-and-how-do-i-use-them"
+      },
+      {
+        "title": "Claude Desktop MCP 시작 안내",
+        "url": "https://support.claude.com/en/articles/10949351-getting-started-with-local-mcp-servers-on-claude-desktop"
+      }
+    ],
+    "execution_status": "공식 문서 2026-09-20 확인. 구조·규칙 검사 통과. Claude/ChatGPT 실제 계정 대화·설정·업로드·공유·MCP 설치 및 도구 호출·생성 코드 실행 미수행. 비교 결과와 완료 경험을 주장하지 않는 재현 절차."
+  },
+  {
+    "id": "AI-D042-2",
+    "title": "Claude 기능 복습 퀴즈: Projects·Artifacts·MCP를 언제 사용할까",
+    "tags": [
+      "Claude",
+      "복습퀴즈",
+      "Projects",
+      "Artifacts",
+      "MCP"
+    ],
+    "description": "여섯 상황으로 Projects·Artifacts·MCP의 역할과 실제 확인할 증거를 연결해 복습합니다.",
+    "sources": [
+      {
+        "title": "Claude Projects 공식 관리 안내",
+        "url": "https://support.claude.com/en/articles/9519177-how-can-i-create-and-manage-projects"
+      },
+      {
+        "title": "Claude Artifacts 공식 안내",
+        "url": "https://support.claude.com/en/articles/9487310-what-are-artifacts-and-how-do-i-use-them"
+      },
+      {
+        "title": "Claude MCP 연결 공식 안내",
+        "url": "https://support.claude.com/en/articles/10949351-getting-started-with-local-mcp-servers-on-claude-desktop"
+      }
+    ],
+    "execution_status": "공식 문서 2026-09-20 확인. 구조·규칙 검사 통과. Claude/ChatGPT 실제 계정 대화·설정·업로드·공유·MCP 설치 및 도구 호출·생성 코드 실행 미수행. 비교 결과와 완료 경험을 주장하지 않는 재현 절차."
+  }
+]

@@ -1,0 +1,104 @@
+﻿<p>API가 실패할 때마다 다른 모양의 응답을 주면 클라이언트는 오류 문장을 분석해야 해요. 내부 문구가 바뀌었을 뿐인데 재시도나 화면 표시가 달라질 수도 있어요. 이번 글에서는 입력·출력·상태·오류를 하나의 계약 카드로 정리하고, 고정 오류 코드와 사용자 설명을 분리하는 합성 변환기를 만들어요.</p>
+
+<blockquote>
+  <p>이 글에서 배울 내용: 요청·응답 스키마, HTTP 상태와 업무 코드, 재시도 조건, 오류 계약의 버전 관리.</p>
+</blockquote>
+
+<h2>API 문서에서 분리할 세 가지 약속</h2>
+
+<h3>성공 입력만 예시로 보여주지 않아요</h3>
+
+<p>문서에는 필수 필드와 자료형, 길이 제한, 추가 필드 처리, 빈 값의 의미를 적어야 해요. 정상 예제만 있으면 클라이언트가 잘못된 요청을 보냈을 때 무엇을 기대할지 알기 어려워요. 실패 예제와 응답을 함께 두면 구현과 문서의 차이를 검사할 수 있어요. 인증과 작업 소유자 조건도 단순 설명이 아니라 계약의 일부예요. 실제 구현하지 않은 항목은 예정된 설계로 표시해야 해요.</p>
+
+<h3>HTTP 상태와 업무 오류 코드는 역할이 달라요</h3>
+
+<p>HTTP 상태는 일반적인 요청 결과를 설명하고 업무 코드는 서비스 안의 구체적인 원인을 구분해요. 같은 400이라도 JSON 문법 오류와 텍스트 계약 위반을 다른 코드로 표현할 수 있어요. 사람이 읽는 메시지는 안내를 위한 것으로 클라이언트 분기 기준에 적합하지 않을 수 있어요. 상태 의미는 HTTP 표준과 맞추되 세부 코드는 서비스 계약으로 정해요. 아래 표와 변환기는 이 글의 자체 설계 예시예요.</p>
+
+<h3>재시도 가능 여부는 오류 코드만으로 단정하지 않아요</h3>
+
+<p>일시적인 서버 오류라도 같은 변경 요청을 다시 보내면 중복 효과가 생길 수 있어요. 요청의 성격과 중복 방지 계약을 함께 확인해야 해요. 따라서 문서에 상태 조회를 먼저 할지, 입력을 고칠지, 일정 시간 뒤 재시도할지 조건을 적어요. 모든 오류에 재시도 버튼 하나를 제공하는 방식은 구체적인 실패 의미를 가릴 수 있어요. 실제 외부 서비스의 동작은 별도 계약과 시험으로 확인해야 해요.</p>
+
+<h2>실습: 고정 코드와 안전한 메시지를 가진 오류 계약 만들기</h2>
+
+<p>① 가상의 작업 API에 네 오류 유형을 정의해요. 잘못된 입력, 찾을 수 없는 작업, 현재 상태 충돌, 내부 실패예요. 실제 엔드포인트를 배포하는 실습은 아니에요.</p>
+
+<div class="codehilite">
+<pre><span></span><code><span class="n">ERRORS</span> <span class="o">=</span> <span class="p">{</span>
+    <span class="s2">&quot;INVALID_INPUT&quot;</span><span class="p">:</span> <span class="p">(</span><span class="mi">400</span><span class="p">,</span> <span class="s2">&quot;입력 형식을 확인해주세요.&quot;</span><span class="p">),</span>
+    <span class="s2">&quot;JOB_NOT_FOUND&quot;</span><span class="p">:</span> <span class="p">(</span><span class="mi">404</span><span class="p">,</span> <span class="s2">&quot;작업을 찾을 수 없습니다.&quot;</span><span class="p">),</span>
+    <span class="s2">&quot;STATE_CONFLICT&quot;</span><span class="p">:</span> <span class="p">(</span><span class="mi">409</span><span class="p">,</span> <span class="s2">&quot;현재 상태에서는 처리할 수 없습니다.&quot;</span><span class="p">),</span>
+    <span class="s2">&quot;INTERNAL_ERROR&quot;</span><span class="p">:</span> <span class="p">(</span><span class="mi">500</span><span class="p">,</span> <span class="s2">&quot;처리를 완료하지 못했습니다.&quot;</span><span class="p">),</span>
+<span class="p">}</span>
+
+<span class="k">def</span><span class="w"> </span><span class="nf">error_response</span><span class="p">(</span><span class="n">code</span><span class="p">,</span> <span class="n">trace_id</span><span class="p">):</span>
+    <span class="k">if</span> <span class="ow">not</span> <span class="nb">isinstance</span><span class="p">(</span><span class="n">trace_id</span><span class="p">,</span> <span class="nb">str</span><span class="p">)</span> <span class="ow">or</span> <span class="ow">not</span> <span class="n">trace_id</span><span class="o">.</span><span class="n">startswith</span><span class="p">(</span><span class="s2">&quot;trace-&quot;</span><span class="p">):</span>
+        <span class="k">raise</span> <span class="ne">ValueError</span><span class="p">(</span><span class="s2">&quot;controlled trace reference required&quot;</span><span class="p">)</span>
+    <span class="k">if</span> <span class="n">code</span> <span class="ow">not</span> <span class="ow">in</span> <span class="n">ERRORS</span><span class="p">:</span>
+        <span class="n">code</span> <span class="o">=</span> <span class="s2">&quot;INTERNAL_ERROR&quot;</span>
+    <span class="n">status</span><span class="p">,</span> <span class="n">message</span> <span class="o">=</span> <span class="n">ERRORS</span><span class="p">[</span><span class="n">code</span><span class="p">]</span>
+    <span class="k">return</span> <span class="n">status</span><span class="p">,</span> <span class="p">{</span><span class="s2">&quot;error&quot;</span><span class="p">:</span> <span class="p">{</span><span class="s2">&quot;code&quot;</span><span class="p">:</span> <span class="n">code</span><span class="p">,</span> <span class="s2">&quot;message&quot;</span><span class="p">:</span> <span class="n">message</span><span class="p">,</span> <span class="s2">&quot;trace_id&quot;</span><span class="p">:</span> <span class="n">trace_id</span><span class="p">}}</span>
+
+<span class="n">status</span><span class="p">,</span> <span class="n">body</span> <span class="o">=</span> <span class="n">error_response</span><span class="p">(</span><span class="s2">&quot;INVALID_INPUT&quot;</span><span class="p">,</span> <span class="s2">&quot;trace-17&quot;</span><span class="p">)</span>
+<span class="k">assert</span> <span class="n">status</span> <span class="o">==</span> <span class="mi">400</span> <span class="ow">and</span> <span class="n">body</span><span class="p">[</span><span class="s2">&quot;error&quot;</span><span class="p">][</span><span class="s2">&quot;code&quot;</span><span class="p">]</span> <span class="o">==</span> <span class="s2">&quot;INVALID_INPUT&quot;</span>
+<span class="n">status</span><span class="p">,</span> <span class="n">body</span> <span class="o">=</span> <span class="n">error_response</span><span class="p">(</span><span class="s2">&quot;SYNTHETIC_INTERNAL_DETAIL&quot;</span><span class="p">,</span> <span class="s2">&quot;trace-18&quot;</span><span class="p">)</span>
+<span class="k">assert</span> <span class="n">status</span> <span class="o">==</span> <span class="mi">500</span> <span class="ow">and</span> <span class="n">body</span><span class="p">[</span><span class="s2">&quot;error&quot;</span><span class="p">][</span><span class="s2">&quot;code&quot;</span><span class="p">]</span> <span class="o">==</span> <span class="s2">&quot;INTERNAL_ERROR&quot;</span>
+<span class="k">assert</span> <span class="s2">&quot;SYNTHETIC_INTERNAL_DETAIL&quot;</span> <span class="ow">not</span> <span class="ow">in</span> <span class="nb">str</span><span class="p">(</span><span class="n">body</span><span class="p">)</span>
+<span class="nb">print</span><span class="p">({</span><span class="s2">&quot;status&quot;</span><span class="p">:</span> <span class="n">status</span><span class="p">,</span> <span class="s2">&quot;code&quot;</span><span class="p">:</span> <span class="n">body</span><span class="p">[</span><span class="s2">&quot;error&quot;</span><span class="p">][</span><span class="s2">&quot;code&quot;</span><span class="p">]})</span>
+</code></pre>
+</div>
+
+<p>② 정상 변환은 알려진 업무 코드의 고정 상태와 메시지예요. 실패 방어 사례는 알 수 없는 내부 코드를 외부에 그대로 노출하지 않고 일반 내부 오류로 바꾸는 것이에요. 실제 예외를 자동 분류하는 기능은 이 함수에 없어요.</p>
+
+<p>③ 계약 표에 클라이언트 행동을 적어요. 잘못된 입력은 수정하고, 상태 충돌은 현재 상태를 조회하며, 내부 실패는 중복 처리 조건을 확인한다고 정할 수 있어요. 코드만 보고 무조건 재시도해도 된다고 문서화하지 않아요.</p>
+
+<p>④ 추적 참조의 출처를 명시해요. 이 예제의 접두사 검사는 모양을 일부 확인할 뿐 안전한 ID 생성이나 실제 로그 연결을 보장하지 않아요. 서버가 만든 통제된 참조를 전달한다는 전제를 유지해야 해요.</p>
+
+<p>⑤ 계약 변경 기준을 적어요. 오류 코드의 의미를 바꾸거나 필드를 제거하면 기존 클라이언트에 영향을 줄 수 있어요. 메시지 수정과 의미 변경을 구분하고 정상·실패 예제를 회귀 검사로 유지해요.</p>
+
+<p>⑥ 재사용 산출물은 요청·응답 카드와 오류 변환기예요. 로컬 실행은 두 합성 코드의 변환만 확인하며 실제 HTTP 서버, 인증, 상태 조회, 로그 연결은 검증하지 않아요. 구현한 항목과 설계만 있는 항목을 문서에서 구분해요.</p>
+
+<h2>Q&amp;A</h2>
+
+<h3>Q1. 클라이언트가 메시지 문자열로 분기하면 안 되나요?</h3>
+
+<p>문구나 언어가 바뀌면 분기가 깨질 수 있어요.<br />
+안정된 업무 코드를 기준으로 처리하는 편이 좋아요.<br />
+메시지는 사용자가 다음 행동을 이해하도록 작성해요.<br />
+코드 의미가 바뀌면 계약 변경으로 관리해요.<br />
+사람용 설명과 프로그램용 구분값을 나눠요.</p>
+
+<h3>Q2. 모든 오류를 200 응답 안에 넣으면 간단하지 않나요?</h3>
+
+<p>HTTP 결과와 업무 실패의 관계를 클라이언트가 이해할 수 있어야 해요.<br />
+일반적인 상태 의미를 활용하면 도구와 관측에도 도움이 돼요.<br />
+실제 계약에 맞는 상태를 선택해야 해요.<br />
+구체적인 오류 코드는 본문에서 더 나눌 수 있어요.<br />
+단순함을 위해 실패 의미를 숨기지 않아요.</p>
+
+<h3>Q3. trace 접두사가 있으면 안전한 추적 ID인가요?</h3>
+
+<p>이 예제는 제한된 형식만 검사해요.<br />
+임의의 민감한 문자열을 뒤에 붙이면 여전히 문제가 될 수 있어요.<br />
+서버가 생성한 통제된 참조를 사용해야 해요.<br />
+실제 로그 연결과 접근 권한은 별도 검증이에요.<br />
+형식 검사와 신뢰할 수 있는 생성 과정을 구분해요.</p>
+
+<h2>정리: 오류도 API의 공개 계약이에요</h2>
+
+<ul>
+<li>입력 조건과 실패 예제를 문서에 포함해요.</li>
+<li>상태·업무 코드·안내 메시지의 역할을 나눠요.</li>
+<li>재시도와 추적 참조는 실제 작업 조건과 연결해요.</li>
+</ul>
+
+<p>이 글이 도움이 됐다면 북마크해두세요! 다음 글에서는 내부 오류를 외부에 그대로 보여주지 않는 이유를 살펴봐요.</p>
+
+<p>참고 자료: <a href="https://www.rfc-editor.org/rfc/rfc9110.html">RFC 9110 HTTP Semantics</a>.</p>
+
+<h2>참고 자료</h2>
+
+<ul>
+<li><a href="https://www.rfc-editor.org/rfc/rfc9110.html">RFC 9110 HTTP Semantics</a></li>
+</ul>
+
+<p>원고 작성 기준일: 2026-09-20. 미래 게시 시 변경 가능한 제품 정보는 다시 확인하세요.</p>

@@ -1,0 +1,399 @@
+{
+  "week": 47,
+  "week_complete": true,
+  "article_count": 14,
+  "structure": "passed",
+  "inline_blocks_executed": 5,
+  "checks": [
+    {
+      "id": "AI-D323-1",
+      "sha256": "db5733ca4b4ce93a92e1d14307bdc3f69f226886e7b105c46102aa5a34d2fa40",
+      "rule_check_passed": true,
+      "pre_qa_chars": 2240,
+      "exercise_count": 1,
+      "qa_count": 3,
+      "answer_lines": [
+        5,
+        5,
+        5
+      ],
+      "concept_count": 3,
+      "concept_sentence_counts": [
+        5,
+        5,
+        5
+      ],
+      "steps_present": true,
+      "advisories": [
+        "'2026년' 기준 표기 없음",
+        "'[메뉴] → [옵션]' 형식 경로 없음"
+      ],
+      "inline_execution": []
+    },
+    {
+      "id": "AI-D323-2",
+      "sha256": "0e3089aedcdac3dc25b1d09789f83e436ba20c115f7cec08e574bdb9c42c84cd",
+      "rule_check_passed": true,
+      "pre_qa_chars": 2194,
+      "exercise_count": 1,
+      "qa_count": 3,
+      "answer_lines": [
+        5,
+        5,
+        5
+      ],
+      "concept_count": 3,
+      "concept_sentence_counts": [
+        5,
+        5,
+        5
+      ],
+      "steps_present": true,
+      "advisories": [
+        "'2026년' 기준 표기 없음",
+        "'[메뉴] → [옵션]' 형식 경로 없음"
+      ],
+      "inline_execution": []
+    },
+    {
+      "id": "AI-D324-1",
+      "sha256": "b30a5393df36a77abfd83d0dc94eeacca8a8d6979cd52bd61f6fbb2cade61859",
+      "rule_check_passed": true,
+      "pre_qa_chars": 3579,
+      "exercise_count": 1,
+      "qa_count": 3,
+      "answer_lines": [
+        5,
+        5,
+        5
+      ],
+      "concept_count": 3,
+      "concept_sentence_counts": [
+        5,
+        5,
+        5
+      ],
+      "steps_present": true,
+      "advisories": [
+        "'2026년' 기준 표기 없음",
+        "'[메뉴] → [옵션]' 형식 경로 없음"
+      ],
+      "inline_execution": [
+        {
+          "block": 1,
+          "status": "passed",
+          "python": "3.12.10",
+          "stdout": "flow registry passed: three declarations; five omissions rejected"
+        }
+      ]
+    },
+    {
+      "id": "AI-D324-2",
+      "sha256": "3012f7d4d5fd11d7f178f49999f18d41e81c1d0fbad9d05eceae35898cd4d901",
+      "rule_check_passed": true,
+      "pre_qa_chars": 2157,
+      "exercise_count": 1,
+      "qa_count": 3,
+      "answer_lines": [
+        5,
+        5,
+        5
+      ],
+      "concept_count": 3,
+      "concept_sentence_counts": [
+        5,
+        5,
+        5
+      ],
+      "steps_present": true,
+      "advisories": [
+        "'2026년' 기준 표기 없음",
+        "'[메뉴] → [옵션]' 형식 경로 없음"
+      ],
+      "inline_execution": []
+    },
+    {
+      "id": "AI-D325-1",
+      "sha256": "0700181e576470a4e5b773763dc34cefa7916902783167ac357c8d11b3c4e297",
+      "rule_check_passed": true,
+      "pre_qa_chars": 3349,
+      "exercise_count": 1,
+      "qa_count": 3,
+      "answer_lines": [
+        5,
+        5,
+        5
+      ],
+      "concept_count": 3,
+      "concept_sentence_counts": [
+        5,
+        5,
+        5
+      ],
+      "steps_present": true,
+      "advisories": [
+        "'2026년' 기준 표기 없음",
+        "'[메뉴] → [옵션]' 형식 경로 없음"
+      ],
+      "inline_execution": [
+        {
+          "block": 1,
+          "status": "passed",
+          "python": "3.12.10",
+          "stdout": "decision links passed: three records; four invalid histories rejected"
+        }
+      ]
+    },
+    {
+      "id": "AI-D325-2",
+      "sha256": "bdb241c1052f07c748a09ecbdab5d09dc80de54fa48a5781a9abebe4b736018b",
+      "rule_check_passed": true,
+      "pre_qa_chars": 2159,
+      "exercise_count": 1,
+      "qa_count": 3,
+      "answer_lines": [
+        5,
+        5,
+        5
+      ],
+      "concept_count": 3,
+      "concept_sentence_counts": [
+        5,
+        5,
+        5
+      ],
+      "steps_present": true,
+      "advisories": [
+        "'2026년' 기준 표기 없음",
+        "'[메뉴] → [옵션]' 형식 경로 없음"
+      ],
+      "inline_execution": []
+    },
+    {
+      "id": "AI-D326-1",
+      "sha256": "d562fb18cbcf870b0dfaf66d41b873ace7764c6a8f37d87dc3052181f0cc4ef6",
+      "rule_check_passed": true,
+      "pre_qa_chars": 3587,
+      "exercise_count": 1,
+      "qa_count": 3,
+      "answer_lines": [
+        5,
+        5,
+        5
+      ],
+      "concept_count": 3,
+      "concept_sentence_counts": [
+        5,
+        5,
+        5
+      ],
+      "steps_present": true,
+      "advisories": [
+        "'2026년' 기준 표기 없음",
+        "'[메뉴] → [옵션]' 형식 경로 없음"
+      ],
+      "inline_execution": [
+        {
+          "block": 1,
+          "status": "passed",
+          "python": "3.12.10",
+          "stdout": "runbook routes passed: nine scenarios; three invalid counts rejected"
+        }
+      ]
+    },
+    {
+      "id": "AI-D326-2",
+      "sha256": "01368253f21f8c0d7bb5469267989c5861f4acd95f82d7119b5afb0ddb65bd4d",
+      "rule_check_passed": true,
+      "pre_qa_chars": 2181,
+      "exercise_count": 1,
+      "qa_count": 3,
+      "answer_lines": [
+        5,
+        5,
+        5
+      ],
+      "concept_count": 3,
+      "concept_sentence_counts": [
+        5,
+        5,
+        5
+      ],
+      "steps_present": true,
+      "advisories": [
+        "'2026년' 기준 표기 없음",
+        "'[메뉴] → [옵션]' 형식 경로 없음"
+      ],
+      "inline_execution": []
+    },
+    {
+      "id": "AI-D327-1",
+      "sha256": "b21da6b25269cad42b454b7b93f07f29ed8219285cb1a1260dec8b463216381e",
+      "rule_check_passed": true,
+      "pre_qa_chars": 3650,
+      "exercise_count": 1,
+      "qa_count": 3,
+      "answer_lines": [
+        5,
+        5,
+        5
+      ],
+      "concept_count": 3,
+      "concept_sentence_counts": [
+        5,
+        5,
+        5
+      ],
+      "steps_present": true,
+      "advisories": [
+        "'2026년' 기준 표기 없음",
+        "'[메뉴] → [옵션]' 형식 경로 없음"
+      ],
+      "inline_execution": [
+        {
+          "block": 1,
+          "status": "passed",
+          "python": "3.12.10",
+          "stdout": "recovery references passed: one match; four mismatches rejected"
+        }
+      ]
+    },
+    {
+      "id": "AI-D327-2",
+      "sha256": "4b5cbcf0acdbecf2475869116e72d67378e977ff9583ffa88e068fef79c1c9d0",
+      "rule_check_passed": true,
+      "pre_qa_chars": 2174,
+      "exercise_count": 1,
+      "qa_count": 3,
+      "answer_lines": [
+        5,
+        5,
+        5
+      ],
+      "concept_count": 3,
+      "concept_sentence_counts": [
+        5,
+        5,
+        5
+      ],
+      "steps_present": true,
+      "advisories": [
+        "'2026년' 기준 표기 없음",
+        "'[메뉴] → [옵션]' 형식 경로 없음"
+      ],
+      "inline_execution": []
+    },
+    {
+      "id": "AI-D328-1",
+      "sha256": "e9bd336fbe65b4b845682dfd7a26f8504d6a6f1877157c78238fccde0391c505",
+      "rule_check_passed": true,
+      "pre_qa_chars": 3511,
+      "exercise_count": 1,
+      "qa_count": 3,
+      "answer_lines": [
+        5,
+        5,
+        5
+      ],
+      "concept_count": 3,
+      "concept_sentence_counts": [
+        5,
+        5,
+        5
+      ],
+      "steps_present": true,
+      "advisories": [
+        "'2026년' 기준 표기 없음",
+        "'[메뉴] → [옵션]' 형식 경로 없음"
+      ],
+      "inline_execution": [
+        {
+          "block": 1,
+          "status": "passed",
+          "python": "3.12.10",
+          "stdout": "handoff registry passed: five roles; five broken packages rejected"
+        }
+      ]
+    },
+    {
+      "id": "AI-D328-2",
+      "sha256": "cb19eeda0eb9438210aa48f223858b4486d540f39de31f7e5497d562d91e446f",
+      "rule_check_passed": true,
+      "pre_qa_chars": 2197,
+      "exercise_count": 1,
+      "qa_count": 3,
+      "answer_lines": [
+        5,
+        5,
+        5
+      ],
+      "concept_count": 3,
+      "concept_sentence_counts": [
+        5,
+        5,
+        5
+      ],
+      "steps_present": true,
+      "advisories": [
+        "'2026년' 기준 표기 없음",
+        "'[메뉴] → [옵션]' 형식 경로 없음"
+      ],
+      "inline_execution": []
+    },
+    {
+      "id": "AI-D329-1",
+      "sha256": "16884f0e73fc5743bf1c2b16cadfe43c7e9d7ae21f79961fbb8645a532b2553d",
+      "rule_check_passed": true,
+      "pre_qa_chars": 2197,
+      "exercise_count": 1,
+      "qa_count": 3,
+      "answer_lines": [
+        5,
+        5,
+        5
+      ],
+      "concept_count": 3,
+      "concept_sentence_counts": [
+        5,
+        5,
+        5
+      ],
+      "steps_present": true,
+      "advisories": [
+        "'2026년' 기준 표기 없음",
+        "'[메뉴] → [옵션]' 형식 경로 없음"
+      ],
+      "inline_execution": []
+    },
+    {
+      "id": "AI-D329-2",
+      "sha256": "15b7886f8314b8ae4f20f5dc3ba8dd0f42b60cf06a0a44224dfb053f5d36fa7e",
+      "rule_check_passed": true,
+      "pre_qa_chars": 2177,
+      "exercise_count": 1,
+      "qa_count": 3,
+      "answer_lines": [
+        5,
+        5,
+        5
+      ],
+      "concept_count": 3,
+      "concept_sentence_counts": [
+        5,
+        5,
+        5
+      ],
+      "steps_present": true,
+      "advisories": [
+        "'2026년' 기준 표기 없음",
+        "'[메뉴] → [옵션]' 형식 경로 없음"
+      ],
+      "inline_execution": []
+    }
+  ],
+  "limitations": [
+    "Five Python snippets executed locally using in-memory synthetic registries and routing policies only.",
+    "Declared controls, decision references, recovery references and handoff document roles do not prove actual authorization enforcement, file existence, deployment or independent user handoff.",
+    "No external services, production restart, actual restoration, model API, customer data or publication performed; operational performance, cost and recovery time remain unmeasured."
+  ]
+}

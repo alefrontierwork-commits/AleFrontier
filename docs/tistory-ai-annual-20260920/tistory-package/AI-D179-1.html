@@ -1,0 +1,141 @@
+﻿<p>초안을 만든 뒤 중단되었다가 다시 시작했을 때 같은 초안을 불필요하게 다시 만들거나 오래된 승인으로 진행할 수 있어요. 정상 완료만 보는 테스트로는 이런 상태 연결 문제를 놓치기 쉬워요. 이번에는 메모리 안의 합성 흐름에서 중단·재개·거절·만료·중복 완료를 실제로 검사해요.</p>
+
+<blockquote>
+  <p>이 글에서 배울 내용: 재개 가능한 초안 상태, 내용에 연결된 승인, 로컬 중복 처리 검사의 한계를 배워요.</p>
+</blockquote>
+
+<h2>개념: 재개할 때 상태와 근거를 다시 확인해요</h2>
+
+<h3>1. 중단은 완료와 다른 상태예요</h3>
+
+<p>초안이 만들어졌지만 사람이 검토하지 않았다면 업무 전체가 끝난 상태는 아니에요.<br />
+중단 기록에는 현재 단계와 초안 내용, 검토 결과, 요청 ID가 남아 있어야 해요.<br />
+재개할 때 이미 만들어진 초안을 유지할지 다시 생성할지 정책을 정해요.<br />
+이번 예제는 중단 전 초안을 그대로 복원하고 생성 횟수가 늘지 않는지 확인해요.<br />
+실제 디스크 저장과 프로세스 재시작은 포함하지 않으므로 메모리 상태 직렬화 검사로 범위를 제한해요.</p>
+
+<h3>2. 승인에는 대상 내용과 유효 조건이 있어요</h3>
+
+<p>요청 ID가 같더라도 초안 내용이 바뀌면 이전 승인이 새 내용까지 허용한다고 볼 수 없어요.<br />
+승인 기록에 요청 ID와 초안 해시, 허용 행동, 만료 시각을 연결할 수 있어요.<br />
+거절 상태나 만료된 승인에서는 다음 행동을 수행하지 않아야 해요.<br />
+합성 입력의 승인 필드가 맞다는 사실은 실제 승인자의 권한을 증명하지 않아요.<br />
+운영에서는 신뢰할 수 있는 승인 경로와 실행 주체 확인이 추가로 필요해요.</p>
+
+<h3>3. 중복 완료와 외부 중복 실행은 달라요</h3>
+
+<p>같은 로컬 상태에서 완료 함수를 다시 호출했을 때 결과를 재사용하는 검사를 할 수 있어요.<br />
+이것이 외부 서비스의 재시도까지 정확히 한 번 실행된다는 보장은 아니에요.<br />
+실제 외부 호출에서는 응답을 받기 전에 중단되거나 서버만 실행을 마친 상태가 생길 수 있어요.<br />
+요청 식별자와 원격 실행 결과 확인, 원자적 기록 같은 추가 설계가 필요해요.<br />
+이번 예제의 완료 결과는 메모리 안의 내부 영수증 문자열이며 외부 게시나 전송은 일어나지 않아요.</p>
+
+<h2>실습: 합성 초안 흐름의 상태 경계를 실행해요</h2>
+
+<p>① 아래 코드를 <code>integrated_resume_approval.py</code>로 저장해요. <code>prepare</code>는 합성 문서로 초안을 만들고 <code>finish</code>는 유효한 합성 승인 아래 내부 결과를 반환해요. 시각도 고정된 정수로 사용하여 경계 조건을 재현해요.</p>
+
+<div class="codehilite">
+<pre><span></span><code><span class="kn">import</span><span class="w"> </span><span class="nn">hashlib</span>
+<span class="kn">import</span><span class="w"> </span><span class="nn">json</span>
+
+<span class="k">def</span><span class="w"> </span><span class="nf">text_hash</span><span class="p">(</span><span class="n">text</span><span class="p">):</span>
+    <span class="k">return</span> <span class="n">hashlib</span><span class="o">.</span><span class="n">sha256</span><span class="p">(</span><span class="n">text</span><span class="o">.</span><span class="n">encode</span><span class="p">())</span><span class="o">.</span><span class="n">hexdigest</span><span class="p">()</span>
+
+<span class="k">def</span><span class="w"> </span><span class="nf">prepare</span><span class="p">(</span><span class="n">request_id</span><span class="p">,</span> <span class="n">source</span><span class="p">):</span>
+    <span class="k">return</span> <span class="p">{</span><span class="s2">&quot;request_id&quot;</span><span class="p">:</span> <span class="n">request_id</span><span class="p">,</span> <span class="s2">&quot;stage&quot;</span><span class="p">:</span> <span class="s2">&quot;await_review&quot;</span><span class="p">,</span>
+            <span class="s2">&quot;draft&quot;</span><span class="p">:</span> <span class="s2">&quot;Internal draft: &quot;</span> <span class="o">+</span> <span class="n">source</span><span class="p">,</span> <span class="s2">&quot;generations&quot;</span><span class="p">:</span> <span class="mi">1</span><span class="p">,</span>
+            <span class="s2">&quot;review_passed&quot;</span><span class="p">:</span> <span class="kc">True</span><span class="p">,</span> <span class="s2">&quot;receipt&quot;</span><span class="p">:</span> <span class="kc">None</span><span class="p">,</span> <span class="s2">&quot;local_writes&quot;</span><span class="p">:</span> <span class="mi">0</span><span class="p">}</span>
+
+<span class="k">def</span><span class="w"> </span><span class="nf">finish</span><span class="p">(</span><span class="n">state</span><span class="p">,</span> <span class="n">approval</span><span class="p">,</span> <span class="n">now</span><span class="p">):</span>
+    <span class="k">if</span> <span class="n">state</span><span class="p">[</span><span class="s2">&quot;stage&quot;</span><span class="p">]</span> <span class="o">==</span> <span class="s2">&quot;completed&quot;</span><span class="p">:</span>
+        <span class="k">return</span> <span class="n">state</span><span class="p">[</span><span class="s2">&quot;receipt&quot;</span><span class="p">]</span>
+    <span class="k">if</span> <span class="n">state</span><span class="p">[</span><span class="s2">&quot;stage&quot;</span><span class="p">]</span> <span class="o">!=</span> <span class="s2">&quot;await_review&quot;</span> <span class="ow">or</span> <span class="n">state</span><span class="p">[</span><span class="s2">&quot;review_passed&quot;</span><span class="p">]</span> <span class="ow">is</span> <span class="ow">not</span> <span class="kc">True</span><span class="p">:</span>
+        <span class="k">raise</span> <span class="ne">ValueError</span><span class="p">(</span><span class="s2">&quot;draft is not ready&quot;</span><span class="p">)</span>
+    <span class="k">if</span> <span class="n">approval</span><span class="p">[</span><span class="s2">&quot;decision&quot;</span><span class="p">]</span> <span class="o">!=</span> <span class="s2">&quot;approve&quot;</span><span class="p">:</span>
+        <span class="k">return</span> <span class="s2">&quot;blocked_decision&quot;</span>
+    <span class="k">if</span> <span class="n">now</span> <span class="o">&gt;=</span> <span class="n">approval</span><span class="p">[</span><span class="s2">&quot;expires&quot;</span><span class="p">]:</span>
+        <span class="k">return</span> <span class="s2">&quot;blocked_expired&quot;</span>
+    <span class="k">if</span> <span class="p">(</span><span class="n">approval</span><span class="p">[</span><span class="s2">&quot;request_id&quot;</span><span class="p">]</span> <span class="o">!=</span> <span class="n">state</span><span class="p">[</span><span class="s2">&quot;request_id&quot;</span><span class="p">]</span>
+        <span class="ow">or</span> <span class="n">approval</span><span class="p">[</span><span class="s2">&quot;draft_hash&quot;</span><span class="p">]</span> <span class="o">!=</span> <span class="n">text_hash</span><span class="p">(</span><span class="n">state</span><span class="p">[</span><span class="s2">&quot;draft&quot;</span><span class="p">])</span>
+        <span class="ow">or</span> <span class="n">approval</span><span class="p">[</span><span class="s2">&quot;action&quot;</span><span class="p">]</span> <span class="o">!=</span> <span class="s2">&quot;accept_internal_draft&quot;</span><span class="p">):</span>
+        <span class="k">return</span> <span class="s2">&quot;blocked_scope&quot;</span>
+    <span class="n">state</span><span class="p">[</span><span class="s2">&quot;local_writes&quot;</span><span class="p">]</span> <span class="o">+=</span> <span class="mi">1</span>
+    <span class="n">state</span><span class="p">[</span><span class="s2">&quot;receipt&quot;</span><span class="p">]</span> <span class="o">=</span> <span class="s2">&quot;local-receipt:&quot;</span> <span class="o">+</span> <span class="n">state</span><span class="p">[</span><span class="s2">&quot;request_id&quot;</span><span class="p">]</span>
+    <span class="n">state</span><span class="p">[</span><span class="s2">&quot;stage&quot;</span><span class="p">]</span> <span class="o">=</span> <span class="s2">&quot;completed&quot;</span>
+    <span class="k">return</span> <span class="n">state</span><span class="p">[</span><span class="s2">&quot;receipt&quot;</span><span class="p">]</span>
+
+<span class="n">initial</span> <span class="o">=</span> <span class="n">prepare</span><span class="p">(</span><span class="s2">&quot;r1&quot;</span><span class="p">,</span> <span class="s2">&quot;Store drafts in the internal folder.&quot;</span><span class="p">)</span>
+<span class="n">paused</span> <span class="o">=</span> <span class="n">json</span><span class="o">.</span><span class="n">dumps</span><span class="p">(</span><span class="n">initial</span><span class="p">)</span>
+<span class="n">resumed</span> <span class="o">=</span> <span class="n">json</span><span class="o">.</span><span class="n">loads</span><span class="p">(</span><span class="n">paused</span><span class="p">)</span>
+<span class="k">assert</span> <span class="n">resumed</span><span class="p">[</span><span class="s2">&quot;generations&quot;</span><span class="p">]</span> <span class="o">==</span> <span class="mi">1</span> <span class="ow">and</span> <span class="n">resumed</span><span class="p">[</span><span class="s2">&quot;draft&quot;</span><span class="p">]</span> <span class="o">==</span> <span class="n">initial</span><span class="p">[</span><span class="s2">&quot;draft&quot;</span><span class="p">]</span>
+<span class="n">approval</span> <span class="o">=</span> <span class="p">{</span><span class="s2">&quot;decision&quot;</span><span class="p">:</span> <span class="s2">&quot;approve&quot;</span><span class="p">,</span> <span class="s2">&quot;expires&quot;</span><span class="p">:</span> <span class="mi">200</span><span class="p">,</span> <span class="s2">&quot;request_id&quot;</span><span class="p">:</span> <span class="s2">&quot;r1&quot;</span><span class="p">,</span>
+            <span class="s2">&quot;draft_hash&quot;</span><span class="p">:</span> <span class="n">text_hash</span><span class="p">(</span><span class="n">resumed</span><span class="p">[</span><span class="s2">&quot;draft&quot;</span><span class="p">]),</span> <span class="s2">&quot;action&quot;</span><span class="p">:</span> <span class="s2">&quot;accept_internal_draft&quot;</span><span class="p">}</span>
+<span class="k">assert</span> <span class="n">finish</span><span class="p">(</span><span class="n">resumed</span><span class="p">,</span> <span class="nb">dict</span><span class="p">(</span><span class="n">approval</span><span class="p">,</span> <span class="n">decision</span><span class="o">=</span><span class="s2">&quot;reject&quot;</span><span class="p">),</span> <span class="mi">100</span><span class="p">)</span> <span class="o">==</span> <span class="s2">&quot;blocked_decision&quot;</span>
+<span class="k">assert</span> <span class="n">finish</span><span class="p">(</span><span class="n">resumed</span><span class="p">,</span> <span class="n">approval</span><span class="p">,</span> <span class="mi">200</span><span class="p">)</span> <span class="o">==</span> <span class="s2">&quot;blocked_expired&quot;</span>
+<span class="k">assert</span> <span class="n">finish</span><span class="p">(</span><span class="n">resumed</span><span class="p">,</span> <span class="nb">dict</span><span class="p">(</span><span class="n">approval</span><span class="p">,</span> <span class="n">draft_hash</span><span class="o">=</span><span class="s2">&quot;stale&quot;</span><span class="p">),</span> <span class="mi">100</span><span class="p">)</span> <span class="o">==</span> <span class="s2">&quot;blocked_scope&quot;</span>
+<span class="k">assert</span> <span class="n">resumed</span><span class="p">[</span><span class="s2">&quot;local_writes&quot;</span><span class="p">]</span> <span class="o">==</span> <span class="mi">0</span>
+<span class="n">receipt</span> <span class="o">=</span> <span class="n">finish</span><span class="p">(</span><span class="n">resumed</span><span class="p">,</span> <span class="n">approval</span><span class="p">,</span> <span class="mi">100</span><span class="p">)</span>
+<span class="k">assert</span> <span class="n">receipt</span> <span class="o">==</span> <span class="s2">&quot;local-receipt:r1&quot;</span>
+<span class="k">assert</span> <span class="n">finish</span><span class="p">(</span><span class="n">resumed</span><span class="p">,</span> <span class="n">approval</span><span class="p">,</span> <span class="mi">100</span><span class="p">)</span> <span class="o">==</span> <span class="n">receipt</span>
+<span class="k">assert</span> <span class="n">resumed</span><span class="p">[</span><span class="s2">&quot;local_writes&quot;</span><span class="p">]</span> <span class="o">==</span> <span class="mi">1</span> <span class="ow">and</span> <span class="n">resumed</span><span class="p">[</span><span class="s2">&quot;generations&quot;</span><span class="p">]</span> <span class="o">==</span> <span class="mi">1</span>
+<span class="nb">print</span><span class="p">(</span><span class="s2">&quot;integrated local checks passed: resume, reject, expiry, stale content, duplicate completion&quot;</span><span class="p">)</span>
+</code></pre>
+</div>
+
+<p>② <code>python integrated_resume_approval.py</code>로 실행해요. JSON으로 중단 상태를 복원한 뒤 생성 횟수는 하나로 유지되어야 해요. 거절, 만료 경계, 다른 내용 해시는 내부 쓰기 횟수를 늘리지 않아야 해요.</p>
+
+<p>③ 승인 내용이 바뀐 오류를 확인해요. 요청 ID만 대조하면 같은 요청의 수정된 초안에 과거 승인이 적용될 수 있어요. 원인은 승인 범위를 요청 이름에만 묶은 것이며, 해결은 현재 초안 해시와 허용 행동을 함께 확인하는 거예요.</p>
+
+<p>④ 정상 완료를 두 번 호출해요. 두 번째 호출은 이미 기록한 내부 영수증을 반환하고 쓰기 횟수는 하나로 남아요. 이것은 같은 상태 객체에서의 중복 완료 처리이며 동시 요청이나 프로세스 장애를 포함하지 않아요.</p>
+
+<p>⑤ 합성 검토의 한계를 적어요. <code>review_passed</code>는 준비 함수가 넣은 고정값이므로 실제 의미 검토가 이루어진 것은 아니에요. 승인도 사람이 실제로 내린 것이 아닌 검사 입력이며 승인자 권한과 외부 서비스 응답은 확인하지 않아요.</p>
+
+<p>⑥ 코드와 상태 전후 값, 차단 경로, 운영 추가 과제를 저장해요. 로컬 검증 기준은 재개 후 초안을 보존하고 유효하지 않은 승인에서 내부 쓰기를 하지 않으며 반복 완료가 추가 쓰기를 만들지 않는 것이에요. 실제 영구 저장·동시성·외부 실행의 멱등성은 다음 통합 검증 대상으로 남겨요.</p>
+
+<h2>Q&amp;A</h2>
+
+<h3>Q1. 중단 상태를 JSON으로 바꾸면 복구가 끝나나요?</h3>
+
+<p>직렬화와 복원 가능성을 확인한 거예요.<br />
+디스크 저장 실패나 프로세스 재시작은 달라요.<br />
+영구 저장과 읽기 검사가 더 필요해요.<br />
+상태 버전 변경도 검토하세요.<br />
+현재 검증 범위를 정확히 적어요.</p>
+
+<h3>Q2. 내부 쓰기 한 번이면 외부 중복도 없나요?</h3>
+
+<p>이 예제는 외부 호출이 없어요.<br />
+원격 서비스의 실행 상태는 별도예요.<br />
+동시 요청과 응답 유실을 검사해야 해요.<br />
+원격 결과 확인 경로도 필요해요.<br />
+로컬 결과를 외부 보장으로 확대하지 않아요.</p>
+
+<h3>Q3. 승인이 거절되면 초안을 지우나요?</h3>
+
+<p>이 예제는 상태와 초안을 유지해요.<br />
+거절 이유에 따른 수정 정책은 별도예요.<br />
+보존 범위와 접근 권한을 정하세요.<br />
+새 내용에는 새 승인 연결이 필요해요.<br />
+거절을 자동 통과로 바꾸지 않아요.</p>
+
+<h2>정리: 재개 상태와 승인 범위를 함께 검사해요</h2>
+
+<ul>
+<li>중단 전 초안과 생성 상태를 보존해요.</li>
+<li>거절·만료·내용 불일치에서 진행을 막아요.</li>
+<li>로컬 중복 처리와 외부 실행 보장을 구분해요.</li>
+</ul>
+
+<p>다음 글에서는 외부 서비스를 모사한 통합 테스트의 한계를 살펴봐요. 이 상태 경계 예제를 통합 검사 자료로 저장해두세요.</p>
+
+<p>참고 자료: <a href="https://docs.python.org/3/library/json.html">Python JSON</a>, <a href="https://cheatsheetseries.owasp.org/cheatsheets/Transaction_Authorization_Cheat_Sheet.html">OWASP 트랜잭션 승인</a>, <a href="https://www.w3.org/TR/scxml/">W3C 상태 기계</a>.</p>
+
+<h2>참고 자료</h2>
+
+<ul>
+<li><a href="https://docs.python.org/3/library/json.html">Python JSON</a></li>
+<li><a href="https://cheatsheetseries.owasp.org/cheatsheets/Transaction_Authorization_Cheat_Sheet.html">OWASP 트랜잭션 승인</a></li>
+<li><a href="https://www.w3.org/TR/scxml/">W3C 상태 기계</a></li>
+</ul>
+
+<p>원고 작성 기준일: 2026-09-20. 미래 게시 시 변경 가능한 제품 정보는 다시 확인하세요.</p>

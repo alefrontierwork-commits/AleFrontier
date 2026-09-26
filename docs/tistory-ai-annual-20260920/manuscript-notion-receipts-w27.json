@@ -1,0 +1,223 @@
+{
+  "hub": {
+    "id": "3e2ae940-8624-8136-af4d-ce106f377c42",
+    "url": "https://app.notion.com/p/3e2ae94086248136af4dce106f377c42?pvs=204",
+    "properties": {
+      "title": "W27 본문 원고 · Day183~189 · 티스토리 14편"
+    }
+  },
+  "pages": [
+    {
+      "id": "3e2ae940-8624-81c3-9b5c-e0a5cf35983c",
+      "url": "https://app.notion.com/p/3e2ae940862481c39b5ce0a5cf35983c?pvs=204",
+      "properties": {
+        "title": "AI-D183-1 | LLM 요청 비용의 기록 단위 정하기: 사용자 요청과 호출 시도를 나누어요"
+      }
+    },
+    {
+      "id": "3e2ae940-8624-816f-97d2-c594055d3fd6",
+      "url": "https://app.notion.com/p/3e2ae9408624816f97d2c594055d3fd6?pvs=204",
+      "properties": {
+        "title": "AI-D183-2 | 구독료와 API 사용료 구분하기: 요청별 비용에 무엇을 배분했는지 밝혀요"
+      }
+    },
+    {
+      "id": "3e2ae940-8624-819b-9e96-dc015dc20242",
+      "url": "https://app.notion.com/p/3e2ae9408624819b9e96dc015dc20242?pvs=204",
+      "properties": {
+        "title": "AI-D184-1 | 입력·출력 사용량 수집하기: 같은 호출의 중복 기록과 미확인을 구분해요"
+      }
+    },
+    {
+      "id": "3e2ae940-8624-811e-b55c-ee196b11f263",
+      "url": "https://app.notion.com/p/3e2ae9408624811eb55cee196b11f263?pvs=204",
+      "properties": {
+        "title": "AI-D184-2 | 추정 토큰과 청구 사용량 구분하기: 같은 요청인데 숫자가 다른 이유"
+      }
+    },
+    {
+      "id": "3e2ae940-8624-8182-9fd1-c3198903129a",
+      "url": "https://app.notion.com/p/3e2ae940862481829fd1c3198903129a?pvs=204",
+      "properties": {
+        "title": "AI-D185-1 | 대기·검색·생성 시간 나누어 측정하기: 경과 시간과 벽시계를 구분해요"
+      }
+    },
+    {
+      "id": "3e2ae940-8624-81f9-bdae-f5235e6857c4",
+      "url": "https://app.notion.com/p/3e2ae940862481f9bdaef5235e6857c4?pvs=204",
+      "properties": {
+        "title": "AI-D185-2 | 평균 응답시간이 느린 요청을 숨기는 이유: 분포와 실패 상태를 함께 읽어요"
+      }
+    },
+    {
+      "id": "3e2ae940-8624-8105-a443-fa88a9b75a17",
+      "url": "https://app.notion.com/p/3e2ae94086248105a443fa88a9b75a17?pvs=204",
+      "properties": {
+        "title": "AI-D186-1 | 오류와 재시도 비용 포함하기: 알려진 사용량을 Decimal로 합산해요"
+      }
+    },
+    {
+      "id": "3e2ae940-8624-81f5-8b73-f1a852b2ce9d",
+      "url": "https://app.notion.com/p/3e2ae940862481f58b73f1a852b2ce9d?pvs=204",
+      "properties": {
+        "title": "AI-D186-2 | 성공 요청만 집계하면 비용이 작게 보이는 이유: 분자와 분모를 함께 정해요"
+      }
+    },
+    {
+      "id": "3e2ae940-8624-8190-ab03-f90e28a3a481",
+      "url": "https://app.notion.com/p/3e2ae94086248190ab03f90e28a3a481?pvs=204",
+      "properties": {
+        "title": "AI-D187-1 | 비용 추정의 가격 기준일 기록하기: 단가표와 누락 범위를 함께 보관해요"
+      }
+    },
+    {
+      "id": "3e2ae940-8624-8167-b10c-e57cacb3bc31",
+      "url": "https://app.notion.com/p/3e2ae94086248167b10ce57cacb3bc31?pvs=204",
+      "properties": {
+        "title": "AI-D187-2 | 모델 가격 변경 후 과거 비용 다루기: 당시 기록과 현재 기준 재계산을 나누어요"
+      }
+    },
+    {
+      "id": "3e2ae940-8624-8129-b2ae-e6e879e58f28",
+      "url": "https://app.notion.com/p/3e2ae94086248129b2aee6e879e58f28?pvs=204",
+      "properties": {
+        "title": "AI-D188-1 | 요청별 비용·지연시간 보고서 만들기: 시도 합계와 전체 시간을 한 행에 연결해요"
+      }
+    },
+    {
+      "id": "3e2ae940-8624-8154-a022-de4d763f35c1",
+      "url": "https://app.notion.com/p/3e2ae94086248154a022de4d763f35c1?pvs=204",
+      "properties": {
+        "title": "AI-D188-2 | 먼저 줄일 LLM 비용 고르기: 가장 비싼 호출보다 불필요한 반복을 확인해요"
+      }
+    },
+    {
+      "id": "3e2ae940-8624-81d8-9d8d-fe4e9a15d706",
+      "url": "https://app.notion.com/p/3e2ae940862481d89d8dfe4e9a15d706?pvs=204",
+      "properties": {
+        "title": "AI-D189-1 | 비용과 지연시간 계측 주간 정리: 부분 값과 실제 측정을 구분한 보고서 만들기"
+      }
+    },
+    {
+      "id": "3e2ae940-8624-8109-b21d-c4775283cb65",
+      "url": "https://app.notion.com/p/3e2ae94086248109b21dc4775283cb65?pvs=204",
+      "properties": {
+        "title": "AI-D189-2 | 비용·지연시간 계측 셀프 점검: 0과 미확인, 평균과 실제 비용을 구분해요"
+      }
+    }
+  ],
+  "readback": [
+    {
+      "id": "3e2ae940-8624-81c3-9b5c-e0a5cf35983c",
+      "qa": 3,
+      "exercise": true,
+      "settings": true,
+      "conclusion": true,
+      "truncated": false
+    },
+    {
+      "id": "3e2ae940-8624-816f-97d2-c594055d3fd6",
+      "qa": 3,
+      "exercise": true,
+      "settings": true,
+      "conclusion": true,
+      "truncated": false
+    },
+    {
+      "id": "3e2ae940-8624-819b-9e96-dc015dc20242",
+      "qa": 3,
+      "exercise": true,
+      "settings": true,
+      "conclusion": true,
+      "truncated": false
+    },
+    {
+      "id": "3e2ae940-8624-811e-b55c-ee196b11f263",
+      "qa": 3,
+      "exercise": true,
+      "settings": true,
+      "conclusion": true,
+      "truncated": false
+    },
+    {
+      "id": "3e2ae940-8624-8182-9fd1-c3198903129a",
+      "qa": 3,
+      "exercise": true,
+      "settings": true,
+      "conclusion": true,
+      "truncated": false
+    },
+    {
+      "id": "3e2ae940-8624-81f9-bdae-f5235e6857c4",
+      "qa": 3,
+      "exercise": true,
+      "settings": true,
+      "conclusion": true,
+      "truncated": false
+    },
+    {
+      "id": "3e2ae940-8624-8105-a443-fa88a9b75a17",
+      "qa": 3,
+      "exercise": true,
+      "settings": true,
+      "conclusion": true,
+      "truncated": false
+    },
+    {
+      "id": "3e2ae940-8624-81f5-8b73-f1a852b2ce9d",
+      "qa": 3,
+      "exercise": true,
+      "settings": true,
+      "conclusion": true,
+      "truncated": false
+    },
+    {
+      "id": "3e2ae940-8624-8190-ab03-f90e28a3a481",
+      "qa": 3,
+      "exercise": true,
+      "settings": true,
+      "conclusion": true,
+      "truncated": false
+    },
+    {
+      "id": "3e2ae940-8624-8167-b10c-e57cacb3bc31",
+      "qa": 3,
+      "exercise": true,
+      "settings": true,
+      "conclusion": true,
+      "truncated": false
+    },
+    {
+      "id": "3e2ae940-8624-8129-b2ae-e6e879e58f28",
+      "qa": 3,
+      "exercise": true,
+      "settings": true,
+      "conclusion": true,
+      "truncated": false
+    },
+    {
+      "id": "3e2ae940-8624-8154-a022-de4d763f35c1",
+      "qa": 3,
+      "exercise": true,
+      "settings": true,
+      "conclusion": true,
+      "truncated": false
+    },
+    {
+      "id": "3e2ae940-8624-81d8-9d8d-fe4e9a15d706",
+      "qa": 3,
+      "exercise": true,
+      "settings": true,
+      "conclusion": true,
+      "truncated": false
+    },
+    {
+      "id": "3e2ae940-8624-8109-b21d-c4775283cb65",
+      "qa": 3,
+      "exercise": true,
+      "settings": true,
+      "conclusion": true,
+      "truncated": false
+    }
+  ]
+}

@@ -1,0 +1,114 @@
+﻿<p>주제는 전달했는데 대상 독자가 빠지면 초안의 난이도가 달라질 수 있어요. 검수 의견이 있어도 어느 버전의 원고에 대한 것인지 모르면 수정 결과를 잘못 연결할 수 있어요. 단계마다 입력과 종료 산출물을 정하면 이런 누락을 초안 생성 전에 찾을 수 있어요. 이번에는 원고 제작의 전달 자료를 검사하는 작은 계약을 만들어요.</p>
+
+<blockquote>
+  <p>이 글에서 배울 내용: 기획·초안·검수 자료의 필드, 원고 버전 연결, 구조 검사와 내용 품질 판단의 차이를 배워요.</p>
+</blockquote>
+
+<h2>개념 1. 기획 자료에는 독자와 해결할 문제가 필요해요</h2>
+
+<p>키워드 하나만 있으면 어떤 질문에 답해야 하는지 여러 해석이 가능해요. 대상 독자·해결할 문제·제외 범위·예상 산출물을 적으면 작성 범위가 좁혀져요. 자료가 필요한 주장에는 확인할 근거 참조를 연결해요. 참조가 존재한다는 사실과 실제로 주장을 뒷받침한다는 판단은 구분해요. 기획 입력의 품질은 이후 수정 비용과 직접 연결될 수 있으므로 빠진 조건을 일찍 확인해요.</p>
+
+<h2>개념 2. 초안과 검수는 같은 버전을 가리켜야 해요</h2>
+
+<p>검수자가 원고 V1을 읽었는데 작성자가 V2에 승인 표시를 붙이면 확인하지 않은 변경이 통과할 수 있어요. 원고 식별자와 버전을 검수 자료에 함께 남겨요. 수정된 본문이 있다면 어떤 항목을 다시 확인해야 하는지 정해요. 모든 문장 변경에 전체 검수를 반복할지는 작업 정책에 따라 달라질 수 있어요. 중요한 것은 검수 결과가 실제로 읽은 대상과 연결돼야 한다는 점이에요.</p>
+
+<h2>개념 3. 구조 검사는 다음 단계의 문을 좁게 열어요</h2>
+
+<p>필수 필드와 버전 일치를 코드로 확인하면 단순 누락을 반복해서 찾는 시간을 줄일 수 있어요. 하지만 독자가 이해하기 쉬운지와 사실이 정확한지는 이 검사만으로 알 수 없어요. 따라서 출력은 게시 승인 대신 전달 자료가 일관됐다는 제한된 상태로 정해요. 외부 게시 대상과 권한은 별도 절차로 남겨요. 원문 대신 식별자와 검수 상태를 검사할 수 있는 범위에서는 필요한 자료 노출도 줄일 수 있어요.</p>
+
+<h2>실습: 기획·초안·검수의 연결 상태 검사하기</h2>
+
+<p>① <code>article_handoff.py</code>에 코드를 저장해요. 입력은 합성 기획·초안·검수 사전이에요. ID와 버전은 임의 예시이며 실제 게시 시스템과 연결하지 않아요. 출력은 전달 계약의 일치 여부와 공개 실행이 없다는 표시예요.</p>
+
+<p>② 검수 결과가 <code>accepted</code>여도 차단 사유가 남아 있으면 거절해요. 완성 원고를 판단하는 모델이나 사람이 아니라 필드 일관성 검사라는 범위를 유지해요.</p>
+
+<div class="codehilite">
+<pre><span></span><code><span class="k">def</span><span class="w"> </span><span class="nf">check_handoff</span><span class="p">(</span><span class="n">plan</span><span class="p">,</span> <span class="n">draft</span><span class="p">,</span> <span class="n">review</span><span class="p">):</span>
+    <span class="k">for</span> <span class="n">value</span><span class="p">,</span> <span class="n">fields</span> <span class="ow">in</span> <span class="p">((</span><span class="n">plan</span><span class="p">,</span> <span class="p">{</span><span class="s2">&quot;id&quot;</span><span class="p">,</span> <span class="s2">&quot;audience&quot;</span><span class="p">,</span> <span class="s2">&quot;problem&quot;</span><span class="p">}),</span>
+                          <span class="p">(</span><span class="n">draft</span><span class="p">,</span> <span class="p">{</span><span class="s2">&quot;id&quot;</span><span class="p">,</span> <span class="s2">&quot;version&quot;</span><span class="p">,</span> <span class="s2">&quot;body&quot;</span><span class="p">}),</span>
+                          <span class="p">(</span><span class="n">review</span><span class="p">,</span> <span class="p">{</span><span class="s2">&quot;id&quot;</span><span class="p">,</span> <span class="s2">&quot;version&quot;</span><span class="p">,</span> <span class="s2">&quot;decision&quot;</span><span class="p">,</span> <span class="s2">&quot;blocking_issues&quot;</span><span class="p">})):</span>
+        <span class="k">if</span> <span class="ow">not</span> <span class="nb">isinstance</span><span class="p">(</span><span class="n">value</span><span class="p">,</span> <span class="nb">dict</span><span class="p">)</span> <span class="ow">or</span> <span class="nb">set</span><span class="p">(</span><span class="n">value</span><span class="p">)</span> <span class="o">!=</span> <span class="n">fields</span><span class="p">:</span>
+            <span class="k">raise</span> <span class="ne">ValueError</span><span class="p">(</span><span class="s2">&quot;handoff fields&quot;</span><span class="p">)</span>
+    <span class="k">for</span> <span class="n">value</span><span class="p">,</span> <span class="n">fields</span> <span class="ow">in</span> <span class="p">((</span><span class="n">plan</span><span class="p">,</span> <span class="p">(</span><span class="s2">&quot;id&quot;</span><span class="p">,</span> <span class="s2">&quot;audience&quot;</span><span class="p">,</span> <span class="s2">&quot;problem&quot;</span><span class="p">)),</span>
+                          <span class="p">(</span><span class="n">draft</span><span class="p">,</span> <span class="p">(</span><span class="s2">&quot;id&quot;</span><span class="p">,</span> <span class="s2">&quot;version&quot;</span><span class="p">,</span> <span class="s2">&quot;body&quot;</span><span class="p">)),</span>
+                          <span class="p">(</span><span class="n">review</span><span class="p">,</span> <span class="p">(</span><span class="s2">&quot;id&quot;</span><span class="p">,</span> <span class="s2">&quot;version&quot;</span><span class="p">))):</span>
+        <span class="k">if</span> <span class="nb">any</span><span class="p">(</span><span class="ow">not</span> <span class="nb">isinstance</span><span class="p">(</span><span class="n">value</span><span class="p">[</span><span class="n">k</span><span class="p">],</span> <span class="nb">str</span><span class="p">)</span> <span class="ow">or</span> <span class="ow">not</span> <span class="n">value</span><span class="p">[</span><span class="n">k</span><span class="p">]</span><span class="o">.</span><span class="n">strip</span><span class="p">()</span> <span class="k">for</span> <span class="n">k</span> <span class="ow">in</span> <span class="n">fields</span><span class="p">):</span>
+            <span class="k">raise</span> <span class="ne">ValueError</span><span class="p">(</span><span class="s2">&quot;empty handoff value&quot;</span><span class="p">)</span>
+    <span class="k">if</span> <span class="ow">not</span> <span class="n">plan</span><span class="p">[</span><span class="s2">&quot;id&quot;</span><span class="p">]</span> <span class="o">==</span> <span class="n">draft</span><span class="p">[</span><span class="s2">&quot;id&quot;</span><span class="p">]</span> <span class="o">==</span> <span class="n">review</span><span class="p">[</span><span class="s2">&quot;id&quot;</span><span class="p">]:</span>
+        <span class="k">raise</span> <span class="ne">ValueError</span><span class="p">(</span><span class="s2">&quot;article mismatch&quot;</span><span class="p">)</span>
+    <span class="k">if</span> <span class="n">draft</span><span class="p">[</span><span class="s2">&quot;version&quot;</span><span class="p">]</span> <span class="o">!=</span> <span class="n">review</span><span class="p">[</span><span class="s2">&quot;version&quot;</span><span class="p">]:</span>
+        <span class="k">raise</span> <span class="ne">ValueError</span><span class="p">(</span><span class="s2">&quot;review version mismatch&quot;</span><span class="p">)</span>
+    <span class="n">issues</span> <span class="o">=</span> <span class="n">review</span><span class="p">[</span><span class="s2">&quot;blocking_issues&quot;</span><span class="p">]</span>
+    <span class="k">if</span> <span class="ow">not</span> <span class="nb">isinstance</span><span class="p">(</span><span class="n">issues</span><span class="p">,</span> <span class="nb">list</span><span class="p">)</span> <span class="ow">or</span> <span class="nb">any</span><span class="p">(</span><span class="ow">not</span> <span class="nb">isinstance</span><span class="p">(</span><span class="n">x</span><span class="p">,</span> <span class="nb">str</span><span class="p">)</span> <span class="ow">or</span> <span class="ow">not</span> <span class="n">x</span><span class="o">.</span><span class="n">strip</span><span class="p">()</span> <span class="k">for</span> <span class="n">x</span> <span class="ow">in</span> <span class="n">issues</span><span class="p">):</span>
+        <span class="k">raise</span> <span class="ne">ValueError</span><span class="p">(</span><span class="s2">&quot;issues&quot;</span><span class="p">)</span>
+    <span class="k">if</span> <span class="n">review</span><span class="p">[</span><span class="s2">&quot;decision&quot;</span><span class="p">]</span> <span class="ow">not</span> <span class="ow">in</span> <span class="p">(</span><span class="s2">&quot;accepted&quot;</span><span class="p">,</span> <span class="s2">&quot;revise&quot;</span><span class="p">):</span>
+        <span class="k">raise</span> <span class="ne">ValueError</span><span class="p">(</span><span class="s2">&quot;decision&quot;</span><span class="p">)</span>
+    <span class="k">if</span> <span class="n">review</span><span class="p">[</span><span class="s2">&quot;decision&quot;</span><span class="p">]</span> <span class="o">==</span> <span class="s2">&quot;accepted&quot;</span> <span class="ow">and</span> <span class="n">issues</span><span class="p">:</span>
+        <span class="k">raise</span> <span class="ne">ValueError</span><span class="p">(</span><span class="s2">&quot;accepted with blocking issues&quot;</span><span class="p">)</span>
+    <span class="k">return</span> <span class="p">{</span><span class="s2">&quot;handoff_valid&quot;</span><span class="p">:</span> <span class="kc">True</span><span class="p">,</span> <span class="s2">&quot;review_decision&quot;</span><span class="p">:</span> <span class="n">review</span><span class="p">[</span><span class="s2">&quot;decision&quot;</span><span class="p">],</span> <span class="s2">&quot;publish&quot;</span><span class="p">:</span> <span class="kc">False</span><span class="p">}</span>
+
+<span class="n">plan</span> <span class="o">=</span> <span class="p">{</span><span class="s2">&quot;id&quot;</span><span class="p">:</span> <span class="s2">&quot;article-a&quot;</span><span class="p">,</span> <span class="s2">&quot;audience&quot;</span><span class="p">:</span> <span class="s2">&quot;Python beginners&quot;</span><span class="p">,</span> <span class="s2">&quot;problem&quot;</span><span class="p">:</span> <span class="s2">&quot;empty input&quot;</span><span class="p">}</span>
+<span class="n">draft</span> <span class="o">=</span> <span class="p">{</span><span class="s2">&quot;id&quot;</span><span class="p">:</span> <span class="s2">&quot;article-a&quot;</span><span class="p">,</span> <span class="s2">&quot;version&quot;</span><span class="p">:</span> <span class="s2">&quot;v1&quot;</span><span class="p">,</span> <span class="s2">&quot;body&quot;</span><span class="p">:</span> <span class="s2">&quot;Synthetic draft only&quot;</span><span class="p">}</span>
+<span class="n">review</span> <span class="o">=</span> <span class="p">{</span><span class="s2">&quot;id&quot;</span><span class="p">:</span> <span class="s2">&quot;article-a&quot;</span><span class="p">,</span> <span class="s2">&quot;version&quot;</span><span class="p">:</span> <span class="s2">&quot;v1&quot;</span><span class="p">,</span> <span class="s2">&quot;decision&quot;</span><span class="p">:</span> <span class="s2">&quot;accepted&quot;</span><span class="p">,</span> <span class="s2">&quot;blocking_issues&quot;</span><span class="p">:</span> <span class="p">[]}</span>
+<span class="k">assert</span> <span class="n">check_handoff</span><span class="p">(</span><span class="n">plan</span><span class="p">,</span> <span class="n">draft</span><span class="p">,</span> <span class="n">review</span><span class="p">)[</span><span class="s2">&quot;publish&quot;</span><span class="p">]</span> <span class="ow">is</span> <span class="kc">False</span>
+<span class="k">for</span> <span class="n">bad</span> <span class="ow">in</span> <span class="p">({</span><span class="o">**</span><span class="n">review</span><span class="p">,</span> <span class="s2">&quot;version&quot;</span><span class="p">:</span> <span class="s2">&quot;v0&quot;</span><span class="p">},</span> <span class="p">{</span><span class="o">**</span><span class="n">review</span><span class="p">,</span> <span class="s2">&quot;blocking_issues&quot;</span><span class="p">:</span> <span class="p">[</span><span class="s2">&quot;missing source&quot;</span><span class="p">]}):</span>
+    <span class="k">try</span><span class="p">:</span>
+        <span class="n">check_handoff</span><span class="p">(</span><span class="n">plan</span><span class="p">,</span> <span class="n">draft</span><span class="p">,</span> <span class="n">bad</span><span class="p">)</span>
+    <span class="k">except</span> <span class="ne">ValueError</span><span class="p">:</span>
+        <span class="k">pass</span>
+    <span class="k">else</span><span class="p">:</span>
+        <span class="k">raise</span> <span class="ne">AssertionError</span><span class="p">(</span><span class="s2">&quot;inconsistent review accepted&quot;</span><span class="p">)</span>
+<span class="k">assert</span> <span class="n">check_handoff</span><span class="p">(</span><span class="n">plan</span><span class="p">,</span> <span class="n">draft</span><span class="p">,</span> <span class="p">{</span><span class="o">**</span><span class="n">review</span><span class="p">,</span> <span class="s2">&quot;decision&quot;</span><span class="p">:</span> <span class="s2">&quot;revise&quot;</span><span class="p">})[</span><span class="s2">&quot;review_decision&quot;</span><span class="p">]</span> <span class="o">==</span> <span class="s2">&quot;revise&quot;</span>
+<span class="nb">print</span><span class="p">(</span><span class="s2">&quot;article handoff checks passed&quot;</span><span class="p">)</span>
+</code></pre>
+</div>
+
+<p>③ 정상 입력이 전달 계약 검사를 통과하지만 <code>publish</code>는 거짓인지 확인해요. <code>Synthetic draft only</code>라는 짧은 본문도 구조 검사에는 통과해요. 이것은 검사 범위가 글의 완성도와 다르다는 의도적인 예시예요. 구조 통과를 게시 가능으로 번역하지 않아요.</p>
+
+<p>④ 실패 입력은 검수 버전 <code>v0</code>과 차단 사유가 남은 승인 상태예요. 둘 다 일관성 오류로 거절돼야 해요. 잘못된 버전 검수는 현재 원고를 다시 확인하거나 검수 대상을 바로잡아 해결해요. 차단 사유는 실제로 수정하고 검토한 뒤 해제해요.</p>
+
+<p>⑤ <code>revise</code> 결정은 전달 자료로 유효할 수 있어요. 문서가 수정 단계로 정상 전달된다는 뜻이며 원고가 완성됐다는 뜻이 아니에요. 검수 이유의 구체성이나 사실 확인의 타당성은 별도 확인이 필요해요. 코드가 허용하는 값과 업무 완료 상태를 구분해요.</p>
+
+<p>⑥ <code>article-handoff-contract.md</code>에 실제로 필요한 추가 필드와 책임을 적어요. 자료 출처·메타 설명·태그·실습 결과는 제작 범위에 맞게 확장할 수 있어요. 이번 검증은 합성 필드와 버전의 연결만 확인해요. 실제 원고 품질이나 외부 게시를 검증하지 않았어요.</p>
+
+<h2>Q&amp;A</h2>
+
+<h3>Q1. accepted인데 왜 게시하지 않나요?</h3>
+
+<p>검수 상태와 외부 실행 권한은 다른 조건이에요.<br />
+게시 대상과 본문 버전도 확인해야 해요.<br />
+이 함수는 전달 계약만 검사해요.<br />
+실제 게시 기능은 포함하지 않았어요.<br />
+출력 이름으로 범위를 분명히 해요.</p>
+
+<h3>Q2. 짧은 합성 본문도 통과하면 검사가 쓸모없지 않나요?</h3>
+
+<p>필드와 버전 누락을 찾는 목적은 달성할 수 있어요.<br />
+본문 품질은 다른 검사가 필요해요.<br />
+작은 검사들의 책임을 분리하는 것이에요.<br />
+통과 의미를 과장하지 않으면 유용해요.<br />
+실제 품질 기준을 별도로 연결해요.</p>
+
+<h3>Q3. 원고를 조금만 고쳐도 버전을 바꿔야 하나요?</h3>
+
+<p>검수 대상의 변화를 추적할 규칙이 필요해요.<br />
+작업 방식에 맞는 버전 정책을 정할 수 있어요.<br />
+중요한 변경이 기존 검수에 숨지 않아야 해요.<br />
+변경 범위에 따라 재검수 항목을 정해요.<br />
+이 예제의 문자열 버전만으로 내용 동일성을 증명하지는 않아요.</p>
+
+<h2>정리: 전달 계약과 글의 품질을 나눠 확인해요</h2>
+
+<ul>
+<li>기획의 독자·문제와 초안·검수의 대상을 연결해요.</li>
+<li>검수 버전 불일치와 남은 차단 사유를 거절해요.</li>
+<li>구조 통과를 원고 완성이나 게시 권한으로 확대하지 않아요.</li>
+</ul>
+
+<p>이 글이 도움이 됐다면 북마크해두세요! 다음 글에서는 사용자가 원하는 품질과 자동 검사 점수의 차이를 살펴봐요.</p>
+
+<h2>참고 자료</h2>
+
+<p>예제 코드·정책표·판단 사례는 설명을 위한 자체 설계입니다. 외부 운영 성과나 공식 제품 구현으로 제시하지 않습니다.</p>
+
+<p>원고 작성 기준일: 2026-09-20. 미래 게시 시 변경 가능한 제품 정보는 다시 확인하세요.</p>

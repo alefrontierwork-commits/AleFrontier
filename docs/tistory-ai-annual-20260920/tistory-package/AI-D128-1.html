@@ -1,0 +1,128 @@
+﻿<p>노드가 끝났다는 표시만 저장하고 결과를 메모리에 두면 프로그램을 다시 켰을 때 이어갈 재료가 없어요. 결과와 완료 목록을 같은 체크포인트로 저장하면 이런 불일치를 줄일 수 있어요. 이번에는 임시 폴더에서 JSON 파일을 쓰고 다시 읽는 최소 예제를 확인해요.</p>
+
+<blockquote>
+  <p>이 글에서 배울 내용: 저장할 상태 묶음, 임시 파일 교체, 읽기 검증, 파일 저장의 한계.</p>
+</blockquote>
+
+<h2>노드 완료를 기록하는 세 가지 원칙</h2>
+
+<h3>결과를 만든 다음 완료 상태를 구성해요</h3>
+
+<p>정규화 노드는 입력 문자열을 정리하고 결과를 반환해요. 이 결과를 상태에 넣은 뒤 완료 목록에 노드를 추가해요. 노드 시작 시점에 완료를 기록하면 중간 오류를 성공으로 오해할 수 있어요. 예제에서는 결과와 완료 표시가 함께 들어 있는 새 사전을 만들어요. 기존 상태를 먼저 덮어쓰지 않으면 저장 실패 때 판단할 근거가 남아요.</p>
+
+<h3>대상 파일에 직접 쓰는 위험을 줄여요</h3>
+
+<p>대상 JSON을 열어 덮어쓰다가 중단되면 반쪽짜리 문서가 남을 수 있어요. 여기서는 같은 폴더의 임시 파일에 전체 내용을 쓰고 닫은 뒤 대상 경로로 교체해요. 교체 전 오류가 나면 기존 체크포인트를 보존하려는 구조예요. 임시 파일의 위치와 교체 동작은 운영체제와 파일시스템 조건을 고려해야 해요. 이 짧은 예제가 정전 내구성과 여러 작성자의 충돌까지 해결하는 것은 아니에요.</p>
+
+<h3>읽은 값도 실행 전에 검사해요</h3>
+
+<p>JSON 파싱이 성공했다고 올바른 체크포인트인 것은 아니에요. 작업 식별자와 스키마 버전이 예상한 값인지 확인해야 해요. 완료한 노드에 필요한 출력이 있는지도 살펴요. 파일이 손상됐으면 빈 상태로 조용히 대체하지 말고 복구 경로로 보내요. 이번 코드는 저장과 읽기 일치를 확인하는 데 집중하며 일반적인 스키마 검증기는 후속 구현으로 남겨요.</p>
+
+<h2>실습: 정규화 노드 완료를 임시 폴더에 저장하고 다시 읽기</h2>
+
+<p>입력은 공백이 섞인 합성 문자열이며 외부 API는 사용하지 않아요. 아래 코드를 checkpoint_save.py로 저장하고 Python으로 실행해요. 작업 파일은 임시 폴더 안에서만 생성되고 실습 종료 시 정리돼요.</p>
+
+<p>① 상태에 schema<em>version, run</em>id, completed, outputs를 정의해요. 입력 문자열의 공백을 정리한 결과는 normalize 키에 저장해요. 이 예제의 완료 노드는 정규화 하나예요.</p>
+
+<p>② 임시 파일을 대상 파일과 같은 폴더에 만들어 JSON을 먼저 완성해요. 쓰기가 끝난 뒤 flush와 fsync를 호출하고 파일을 닫아요. 이 순서로 파일 내용의 기록을 요청하되 모든 장치의 정전 동작을 검증했다고 해석하지 않아요.</p>
+
+<div class="codehilite">
+<pre><span></span><code><span class="kn">import</span><span class="w"> </span><span class="nn">json</span>
+<span class="kn">import</span><span class="w"> </span><span class="nn">os</span>
+<span class="kn">from</span><span class="w"> </span><span class="nn">pathlib</span><span class="w"> </span><span class="kn">import</span> <span class="n">Path</span>
+<span class="kn">from</span><span class="w"> </span><span class="nn">tempfile</span><span class="w"> </span><span class="kn">import</span> <span class="n">TemporaryDirectory</span><span class="p">,</span> <span class="n">NamedTemporaryFile</span>
+
+<span class="k">def</span><span class="w"> </span><span class="nf">save_checkpoint</span><span class="p">(</span><span class="n">path</span><span class="p">,</span> <span class="n">state</span><span class="p">):</span>
+    <span class="n">temp_path</span> <span class="o">=</span> <span class="kc">None</span>
+    <span class="k">try</span><span class="p">:</span>
+        <span class="k">with</span> <span class="n">NamedTemporaryFile</span><span class="p">(</span><span class="n">mode</span><span class="o">=</span><span class="s2">&quot;w&quot;</span><span class="p">,</span> <span class="n">encoding</span><span class="o">=</span><span class="s2">&quot;utf-8&quot;</span><span class="p">,</span>
+                                <span class="nb">dir</span><span class="o">=</span><span class="n">path</span><span class="o">.</span><span class="n">parent</span><span class="p">,</span> <span class="n">delete</span><span class="o">=</span><span class="kc">False</span><span class="p">)</span> <span class="k">as</span> <span class="n">f</span><span class="p">:</span>
+            <span class="n">temp_path</span> <span class="o">=</span> <span class="n">Path</span><span class="p">(</span><span class="n">f</span><span class="o">.</span><span class="n">name</span><span class="p">)</span>
+            <span class="n">json</span><span class="o">.</span><span class="n">dump</span><span class="p">(</span><span class="n">state</span><span class="p">,</span> <span class="n">f</span><span class="p">,</span> <span class="n">ensure_ascii</span><span class="o">=</span><span class="kc">False</span><span class="p">,</span> <span class="n">allow_nan</span><span class="o">=</span><span class="kc">False</span><span class="p">)</span>
+            <span class="n">f</span><span class="o">.</span><span class="n">flush</span><span class="p">()</span>
+            <span class="n">os</span><span class="o">.</span><span class="n">fsync</span><span class="p">(</span><span class="n">f</span><span class="o">.</span><span class="n">fileno</span><span class="p">())</span>
+        <span class="n">os</span><span class="o">.</span><span class="n">replace</span><span class="p">(</span><span class="n">temp_path</span><span class="p">,</span> <span class="n">path</span><span class="p">)</span>
+    <span class="k">finally</span><span class="p">:</span>
+        <span class="k">if</span> <span class="n">temp_path</span> <span class="ow">is</span> <span class="ow">not</span> <span class="kc">None</span> <span class="ow">and</span> <span class="n">temp_path</span><span class="o">.</span><span class="n">exists</span><span class="p">():</span>
+            <span class="n">temp_path</span><span class="o">.</span><span class="n">unlink</span><span class="p">()</span>
+
+<span class="k">with</span> <span class="n">TemporaryDirectory</span><span class="p">()</span> <span class="k">as</span> <span class="n">folder</span><span class="p">:</span>
+    <span class="n">path</span> <span class="o">=</span> <span class="n">Path</span><span class="p">(</span><span class="n">folder</span><span class="p">)</span> <span class="o">/</span> <span class="s2">&quot;state.json&quot;</span>
+    <span class="n">initial</span> <span class="o">=</span> <span class="p">{</span><span class="s2">&quot;schema_version&quot;</span><span class="p">:</span> <span class="mi">1</span><span class="p">,</span> <span class="s2">&quot;run_id&quot;</span><span class="p">:</span> <span class="s2">&quot;run-32&quot;</span><span class="p">,</span>
+               <span class="s2">&quot;completed&quot;</span><span class="p">:</span> <span class="p">[],</span> <span class="s2">&quot;outputs&quot;</span><span class="p">:</span> <span class="p">{}}</span>
+    <span class="n">save_checkpoint</span><span class="p">(</span><span class="n">path</span><span class="p">,</span> <span class="n">initial</span><span class="p">)</span>
+    <span class="n">result</span> <span class="o">=</span> <span class="s2">&quot; &quot;</span><span class="o">.</span><span class="n">join</span><span class="p">(</span><span class="s2">&quot;  alpha   beta  &quot;</span><span class="o">.</span><span class="n">split</span><span class="p">())</span>
+    <span class="n">completed</span> <span class="o">=</span> <span class="p">{</span><span class="o">**</span><span class="n">initial</span><span class="p">,</span> <span class="s2">&quot;completed&quot;</span><span class="p">:</span> <span class="p">[</span><span class="s2">&quot;normalize&quot;</span><span class="p">],</span>
+                 <span class="s2">&quot;outputs&quot;</span><span class="p">:</span> <span class="p">{</span><span class="s2">&quot;normalize&quot;</span><span class="p">:</span> <span class="n">result</span><span class="p">}}</span>
+    <span class="n">save_checkpoint</span><span class="p">(</span><span class="n">path</span><span class="p">,</span> <span class="n">completed</span><span class="p">)</span>
+    <span class="n">restored</span> <span class="o">=</span> <span class="n">json</span><span class="o">.</span><span class="n">loads</span><span class="p">(</span><span class="n">path</span><span class="o">.</span><span class="n">read_text</span><span class="p">(</span><span class="n">encoding</span><span class="o">=</span><span class="s2">&quot;utf-8&quot;</span><span class="p">))</span>
+    <span class="k">assert</span> <span class="n">restored</span> <span class="o">==</span> <span class="n">completed</span>
+    <span class="k">assert</span> <span class="n">restored</span><span class="p">[</span><span class="s2">&quot;outputs&quot;</span><span class="p">][</span><span class="s2">&quot;normalize&quot;</span><span class="p">]</span> <span class="o">==</span> <span class="s2">&quot;alpha beta&quot;</span>
+    <span class="k">assert</span> <span class="n">initial</span><span class="p">[</span><span class="s2">&quot;completed&quot;</span><span class="p">]</span> <span class="o">==</span> <span class="p">[]</span>
+    <span class="k">try</span><span class="p">:</span>
+        <span class="n">save_checkpoint</span><span class="p">(</span><span class="n">path</span><span class="p">,</span> <span class="p">{</span><span class="s2">&quot;bad&quot;</span><span class="p">:</span> <span class="nb">object</span><span class="p">()})</span>
+    <span class="k">except</span> <span class="ne">TypeError</span><span class="p">:</span>
+        <span class="k">pass</span>
+    <span class="k">else</span><span class="p">:</span>
+        <span class="k">raise</span> <span class="ne">AssertionError</span><span class="p">(</span><span class="s2">&quot;serialization should fail&quot;</span><span class="p">)</span>
+    <span class="k">assert</span> <span class="n">json</span><span class="o">.</span><span class="n">loads</span><span class="p">(</span><span class="n">path</span><span class="o">.</span><span class="n">read_text</span><span class="p">(</span><span class="n">encoding</span><span class="o">=</span><span class="s2">&quot;utf-8&quot;</span><span class="p">))</span> <span class="o">==</span> <span class="n">completed</span>
+    <span class="k">assert</span> <span class="nb">len</span><span class="p">(</span><span class="nb">list</span><span class="p">(</span><span class="n">Path</span><span class="p">(</span><span class="n">folder</span><span class="p">)</span><span class="o">.</span><span class="n">iterdir</span><span class="p">()))</span> <span class="o">==</span> <span class="mi">1</span>
+<span class="nb">print</span><span class="p">(</span><span class="s2">&quot;save and reload checks passed&quot;</span><span class="p">)</span>
+</code></pre>
+</div>
+
+<p>③ 재읽기 결과가 저장 직전 사전과 같은지 확인해요. normalize 출력은 alpha beta이고 완료 목록에는 normalize가 있어야 해요. 파일의 존재 여부만 확인하는 검사는 이 조건보다 약해요.</p>
+
+<p>④ 직렬화할 수 없는 object 값을 넣어 실패를 재현해요. TypeError가 나면 대상 파일을 교체하지 않아야 해요. 코드가 기존 체크포인트와 임시 파일 정리를 함께 검사해요.</p>
+
+<p>⑤ 원래 initial 사전이 바뀌지 않았는지 확인해요. 상태 구성과 저장 성공을 구분하면 저장 전후의 변화를 설명하기 쉬워요. 사전의 얕은 복사만으로 모든 중첩 변경이 격리되는 것은 아니므로 예제처럼 변경할 중첩 값도 새로 만들어요.</p>
+
+<p>⑥ 검사 문구가 출력되면 파일 저장·읽기 일치와 직렬화 실패 시 보존 범위를 기록해요. 강제 종료나 정전, 동시 실행은 이 실습의 검증 항목이 아니에요. 다른 저장소에 적용할 때는 해당 조건을 별도 테스트에 추가해요.</p>
+
+<h2>Q&amp;A</h2>
+
+<h3>Q1. fsync를 쓰면 정전에도 완벽한가요?</h3>
+
+<p>이 예제는 그런 보장을 검증하지 않아요.<br />
+파일시스템과 장치의 동작도 영향을 줘요.<br />
+디렉터리 항목의 내구성도 별도로 고려해야 해요.<br />
+중요한 상태는 적절한 저장소와 복구 정책을 사용하세요.<br />
+로컬 예제 통과를 운영 내구성 증명으로 확대하지 않아요.</p>
+
+<h3>Q2. 두 프로세스가 같은 파일을 쓰면 어떻게 되나요?</h3>
+
+<p>각자 만든 상태로 다른 결과를 덮어쓸 수 있어요.<br />
+파일 교체만으로 경쟁을 해결하지 못해요.<br />
+단일 작성자를 유지하거나 잠금 전략이 필요해요.<br />
+충돌 검사가 있는 데이터베이스도 검토할 수 있어요.<br />
+이번 예제는 한 프로세스의 순차 저장만 다뤄요.</p>
+
+<h3>Q3. 직렬화 오류가 나면 처음부터 다시 하나요?</h3>
+
+<p>기존 파일이 유효하면 그 상태가 복구 기준이에요.<br />
+먼저 잘못된 자료형이 들어온 원인을 고쳐요.<br />
+실패한 새 상태를 완료로 보고하지 않아요.<br />
+외부 작업이 포함됐다면 실제 결과도 조사해요.<br />
+저장 실패와 작업 실패를 같은 사건으로 단정하지 마세요.</p>
+
+<h2>정리: 결과와 완료 표시를 같은 체크포인트로 저장해요</h2>
+
+<ul>
+<li>임시 파일을 완성한 뒤 대상 경로로 교체해요.</li>
+<li>읽기 일치와 저장 실패 시 기존 상태 보존을 확인해요.</li>
+<li>동시 실행과 정전 내구성은 별도 문제로 검증해요.</li>
+</ul>
+
+<p>다음 글에서는 저장 시점을 바꾸면 복구 범위가 어떻게 달라지는지 살펴봐요. 예제의 검사 항목을 자신의 저장 함수에도 적용해보세요.</p>
+
+<p>참고 자료: <a href="https://docs.python.org/3/library/os.html#os.replace">Python os.replace</a>, <a href="https://docs.python.org/3/library/json.html">Python JSON</a>, <a href="https://docs.python.org/3/library/tempfile.html">Python tempfile</a>.</p>
+
+<h2>참고 자료</h2>
+
+<ul>
+<li><a href="https://docs.python.org/3/library/os.html#os.replace">Python os.replace</a></li>
+<li><a href="https://docs.python.org/3/library/json.html">Python JSON</a></li>
+<li><a href="https://docs.python.org/3/library/tempfile.html">Python tempfile</a></li>
+</ul>
+
+<p>원고 작성 기준일: 2026-09-20. 미래 게시 시 변경 가능한 제품 정보는 다시 확인하세요.</p>

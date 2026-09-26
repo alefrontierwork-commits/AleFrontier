@@ -1,0 +1,40 @@
+const {chromium}=require('C:/Users/ahnse/.cache/codex-runtimes/codex-primary-runtime/dependencies/node/node_modules/playwright');
+const assert=require('assert/strict');
+const fs=require('fs');const path=require('path');
+(async()=>{
+ const browser=await chromium.launch({headless:true,executablePath:'C:/Program Files (x86)/Microsoft/Edge/Application/msedge.exe'});
+ try{
+  const page=await browser.newPage({viewport:{width:1500,height:1050}});const errors=[];page.on('pageerror',e=>errors.push(e.message));
+  await page.goto('http://127.0.0.1:8778/');await page.waitForSelector('#priority-now .priority-card');
+  const actual=await page.request.get('http://127.0.0.1:8778/api/status').then(r=>r.json());
+  assert.equal(actual.notion.total,167);
+  assert.match(await page.locator('#notion-status').innerText(),/자동 동기화 꺼짐/);
+  assert.equal(await page.locator('#priority-review .priority-card').count(),actual.notion.review.length);
+  assert.match(await page.locator('#priority-review .priority-card').first().innerText(),/World Bank|HF_TOKEN|무료 개발 환경|3개 프로젝트/);
+  await page.locator('[data-view="priority"]').click();assert.equal(await page.locator('h1').innerText(),'노션 우선순위');
+  assert.equal(await page.locator('.metrics').isVisible(),false);
+  await page.locator('#priority-search').fill('HF_TOKEN');assert.equal(await page.locator('#priority-review .priority-card').count(),1);
+  assert.match(await page.locator('#priority-review .priority-link').first().getAttribute('href'),/^https:\/\/app.notion.com\/p\/[a-f0-9]{32}$/);
+  await page.locator('#priority-search').fill('');await page.locator('#priority-category').selectOption('90일 DE·QA');
+  assert.equal(await page.locator('#priority-now .priority-card').count(),0);
+  assert.ok(await page.locator('#priority-deferred .priority-card').count()>0);
+  await page.locator('#priority-category').selectOption('');await page.locator('#priority-period').selectOption('overdue');
+  assert.equal(await page.locator('#priority-now .priority-card').count(),0);
+  await page.locator('#priority-period').selectOption('all');
+  fs.mkdirSync(path.join(__dirname,'qa'),{recursive:true});
+  await page.screenshot({path:path.join(__dirname,'qa','notion-priorities-desktop.png'),fullPage:true});
+  const mock=structuredClone(actual);mock.notion.now[0].title='<img src=x onerror=alert(1)>';mock.notion.now[0].url='javascript:alert(1)';mock.notion.now[0].evidence=mock.notion.now[0].url;
+  await page.route('**/api/status',r=>r.fulfill({json:mock}));await page.locator('#refresh').click();
+  await page.waitForFunction(()=>document.querySelector('#priority-now').textContent.includes('<img'));
+  assert.equal(await page.locator('#priority-now img').count(),0);
+  assert.equal(await page.locator('#priority-now a[href^="javascript:"]').count(),0);
+  mock.notion.status='invalid';await page.locator('#refresh').click();await page.waitForFunction(()=>document.querySelector('#notion-status').textContent.includes('읽을 수 없습니다'));
+  await page.unroute('**/api/status');await page.locator('#refresh').click();await page.waitForSelector('#priority-now .priority-card');
+  await page.setViewportSize({width:390,height:844});
+  assert.ok(await page.evaluate(()=>document.documentElement.scrollWidth<=innerWidth+1));
+  await page.screenshot({path:path.join(__dirname,'qa','notion-priorities-mobile.png'),fullPage:true});
+  assert.deepEqual(errors,[]);
+  const report={passed:12,checks:['actual 167 records','snapshot notice','review count','review evidence ordering','priority navigation','search','safe source URL','DEQA deferral filter','overdue filter','XSS and URL rejection','corrupt cache recovery','mobile overflow and console'],at:new Date().toISOString()};
+  fs.writeFileSync(path.join(__dirname,'qa','notion-priorities-report.json'),JSON.stringify(report,null,2));console.log(JSON.stringify(report));
+ }finally{await browser.close();}
+})().catch(e=>{console.error(e);process.exitCode=1;});

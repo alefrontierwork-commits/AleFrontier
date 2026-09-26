@@ -1,0 +1,105 @@
+﻿<p>평소 쓰던 환경에서만 실행하면 이미 설치된 패키지에 기대고 있는지 알기 어려워요. 새로운 가상환경에서 대표 예제를 실행하면 일부 숨은 의존을 찾는 데 도움이 됩니다. 다만 가상환경이 운영체제와 네트워크까지 격리하는 것은 아니에요. 이번 글은 표준 라이브러리만 사용하는 합성 예제를 새 환경에서 실행하고 그 범위를 명확히 기록합니다.</p>
+
+<blockquote>
+  <p>이 글에서 배울 내용: 새 가상환경, 대표 입력, 별도 프로세스, 재현과 격리의 차이.</p>
+</blockquote>
+
+<h2>재실행 전에 정할 네 가지</h2>
+
+<h3>1. 무엇을 비운 환경인지 설명해요</h3>
+
+<p>새 가상환경은 Python 패키지 환경을 분리하는 데 사용할 수 있어요. 같은 컴퓨터의 운영체제와 설치된 기반 Python까지 새것이 되는 것은 아닙니다. 파일 권한이나 외부 서비스의 상태도 그대로 영향을 줄 수 있어요. 이번 예제는 추가 패키지를 설치하지 않고 표준 라이브러리 코드만 실행합니다. 결과를 모든 운영 환경에서의 재현 성공으로 확대하지 않아요.</p>
+
+<h3>2. 대표 입력에는 정상과 실패가 있어야 해요</h3>
+
+<p>프로그램이 시작되는 것만 확인하면 중요한 처리 경로가 빠질 수 있어요. 필수 필드가 있는 입력과 없는 입력처럼 작은 경계 사례를 함께 넣을 수 있습니다. 대표 사례를 골랐다는 이유와 제외한 조건도 적어두세요. 모든 프로젝트를 실행한 것이 아니라면 대표 한 건의 결과라고 표시합니다. 검사 범위는 실제로 넣은 입력과 연결되어야 해요.</p>
+
+<h3>3. 새 환경의 실행기를 직접 사용해요</h3>
+
+<p>환경을 만들었어도 기존 Python 명령을 그대로 쓰면 원래 환경에서 실행할 수 있어요. 생성된 환경의 실행 파일 경로를 지정하면 어느 실행기를 사용했는지 분명해집니다. 운영체제에 따라 실행 파일 위치가 다를 수 있으므로 코드를 그 조건에 맞춰 구성해요. 출력에서 비밀 환경 변수를 모두 노출할 필요는 없습니다. 실행기와 검사 결과를 확인할 최소 정보만 남기세요.</p>
+
+<h3>4. 실패한 경우는 단계별로 나누어요</h3>
+
+<p>환경 생성이 실패한 것과 예제의 assertion이 실패한 것은 다른 문제예요. 파일 권한이나 기반 Python의 기능 때문에 시작하지 못할 수도 있습니다. 결과 기록에 어느 명령이 어떤 종료 상태를 냈는지 적으면 조사에 도움이 됩니다. 실패했다고 실행 예제를 통과한 것으로 표시하지 않아요. 원인을 확인한 수정 이후에는 관련 검사를 다시 실행해야 합니다.</p>
+
+<h2>실습: 추가 설치 없는 새 가상환경에서 합성 계약 검사하기</h2>
+
+<p>① 아래 코드를 <code>fresh_env_check.py</code>로 저장합니다. 쓰기가 허용된 연습 폴더에서 실행하세요. 임시 가상환경을 해당 폴더 아래에 만들고 종료 시 정리하며 인터넷이나 실제 고객 파일을 사용하지 않습니다.</p>
+
+<div class="codehilite">
+<pre><span></span><code><span class="kn">from</span><span class="w"> </span><span class="nn">pathlib</span><span class="w"> </span><span class="kn">import</span> <span class="n">Path</span>
+<span class="kn">from</span><span class="w"> </span><span class="nn">tempfile</span><span class="w"> </span><span class="kn">import</span> <span class="n">TemporaryDirectory</span>
+<span class="kn">import</span><span class="w"> </span><span class="nn">os</span>
+<span class="kn">import</span><span class="w"> </span><span class="nn">subprocess</span>
+<span class="kn">import</span><span class="w"> </span><span class="nn">venv</span>
+
+<span class="n">demo</span> <span class="o">=</span> <span class="s1">&#39;&#39;&#39;</span>
+<span class="s1">import sys</span>
+<span class="s1">assert sys.prefix != sys.base_prefix</span>
+<span class="s1">def valid(data):</span>
+<span class="s1">    return isinstance(data, dict) and isinstance(data.get(&quot;title&quot;), str) and bool(data[&quot;title&quot;].strip())</span>
+<span class="s1">assert valid({&quot;title&quot;: &quot;synthetic&quot;})</span>
+<span class="s1">assert not valid(</span><span class="si">{}</span><span class="s1">)</span>
+<span class="s1">assert not valid({&quot;title&quot;: &quot; &quot;})</span>
+<span class="s1">print(&quot;fresh venv: three synthetic cases passed&quot;)</span>
+<span class="s1">&#39;&#39;&#39;</span>
+<span class="k">with</span> <span class="n">TemporaryDirectory</span><span class="p">(</span><span class="n">prefix</span><span class="o">=</span><span class="s2">&quot;reproduce-demo-&quot;</span><span class="p">,</span> <span class="nb">dir</span><span class="o">=</span><span class="n">Path</span><span class="o">.</span><span class="n">cwd</span><span class="p">())</span> <span class="k">as</span> <span class="n">folder</span><span class="p">:</span>
+    <span class="n">root</span> <span class="o">=</span> <span class="n">Path</span><span class="p">(</span><span class="n">folder</span><span class="p">)</span>
+    <span class="n">venv</span><span class="o">.</span><span class="n">EnvBuilder</span><span class="p">(</span><span class="n">with_pip</span><span class="o">=</span><span class="kc">False</span><span class="p">)</span><span class="o">.</span><span class="n">create</span><span class="p">(</span><span class="n">root</span><span class="p">)</span>
+    <span class="n">executable</span> <span class="o">=</span> <span class="n">root</span> <span class="o">/</span> <span class="p">(</span><span class="s2">&quot;Scripts/python.exe&quot;</span> <span class="k">if</span> <span class="n">os</span><span class="o">.</span><span class="n">name</span> <span class="o">==</span> <span class="s2">&quot;nt&quot;</span> <span class="k">else</span> <span class="s2">&quot;bin/python&quot;</span><span class="p">)</span>
+    <span class="n">run</span> <span class="o">=</span> <span class="n">subprocess</span><span class="o">.</span><span class="n">run</span><span class="p">([</span><span class="nb">str</span><span class="p">(</span><span class="n">executable</span><span class="p">),</span> <span class="s2">&quot;-I&quot;</span><span class="p">,</span> <span class="s2">&quot;-c&quot;</span><span class="p">,</span> <span class="n">demo</span><span class="p">],</span>
+                         <span class="n">capture_output</span><span class="o">=</span><span class="kc">True</span><span class="p">,</span> <span class="n">text</span><span class="o">=</span><span class="kc">True</span><span class="p">,</span> <span class="n">timeout</span><span class="o">=</span><span class="mi">30</span><span class="p">)</span>
+    <span class="k">if</span> <span class="n">run</span><span class="o">.</span><span class="n">returncode</span> <span class="o">!=</span> <span class="mi">0</span><span class="p">:</span>
+        <span class="k">raise</span> <span class="ne">RuntimeError</span><span class="p">(</span><span class="n">run</span><span class="o">.</span><span class="n">stderr</span> <span class="ow">or</span> <span class="s2">&quot;child process failed&quot;</span><span class="p">)</span>
+    <span class="nb">print</span><span class="p">(</span><span class="n">run</span><span class="o">.</span><span class="n">stdout</span><span class="o">.</span><span class="n">strip</span><span class="p">())</span>
+</code></pre>
+</div>
+
+<p>② <code>python fresh_env_check.py</code>를 실행하고 실제 출력과 종료 상태를 남깁니다. 생성된 환경의 Python이 사용됐는지 내부 검사로 확인하고 세 합성 입력을 검사해요. 생성이나 실행이 실패하면 통과라고 기록하지 않습니다.</p>
+
+<p>③ <code>with_pip=False</code>는 이번 표준 라이브러리 예제에 패키지 설치가 필요 없다는 선택입니다. 다른 프로젝트가 외부 패키지를 사용하면 해당 요구와 설치 절차를 별도로 준비해야 해요. 이 예제는 그 설치를 검증하지 않습니다.</p>
+
+<p>④ 빈 제목 입력이 거절되는지 코드의 기대 결과를 읽어 보세요. 프로그램 시작 성공만 검사한 안내라면 필수 입력 경계를 빠뜨린 것입니다. 정상·실패 결과를 함께 기록하도록 수정해요.</p>
+
+<p>⑤ 파일 권한 때문에 환경을 만들지 못했다면 생성 단계 실패로 기록하세요. 운영체제 보호를 임의로 끄는 방식으로 해결하지 말고 허용된 작업 위치와 필요한 실행 조건을 확인합니다. 실패 원인을 모르면 추측 대신 실제 오류를 남겨요.</p>
+
+<p>⑥ <code>reproduction-record.md</code>에 기반 Python 정보, 실행 명령, 결과, 새 환경 생성 여부, 미검증 범위를 적습니다. 가상환경과 <code>-I</code> 옵션은 OS 보안 샌드박스가 아니라는 점을 명시하세요. 실제 외부 연결과 전체 저장소 재현은 별도 과제로 남깁니다.</p>
+
+<h2>Q&amp;A</h2>
+
+<h3>Q1. 가상환경이면 컴퓨터 전체가 격리되나요?</h3>
+
+<p>그렇지 않아요.<br />
+Python 패키지 환경의 분리에 사용하는 도구입니다.<br />
+파일 권한과 운영체제, 네트워크는 별도 조건이에요.<br />
+실행하는 코드의 동작 범위도 확인해야 합니다.<br />
+보안 샌드박스와 같은 의미로 설명하지 않아요.</p>
+
+<h3>Q2. 패키지를 설치하지 않았는데 재현 검사인가요?</h3>
+
+<p>표준 라이브러리 예제의 제한된 재실행 검사예요.<br />
+외부 패키지 설치를 검증한 것은 아닙니다.<br />
+실제 프로젝트에 필요한 의존성이 있으면 추가해야 해요.<br />
+대표 예제와 전체 저장소의 범위를 구분하세요.<br />
+확인한 조건을 정확히 이름 붙이면 됩니다.</p>
+
+<h3>Q3. 환경 생성이 실패하면 코드가 잘못된 건가요?</h3>
+
+<p>권한이나 기반 환경 조건이 원인일 수도 있어요.<br />
+실패한 단계를 먼저 구분하세요.<br />
+실제 오류와 명령을 기록하면 도움이 됩니다.<br />
+예제 검사가 실행됐는지도 별도 확인해야 해요.<br />
+생성 실패를 코드 검사 통과로 바꾸지 않습니다.</p>
+
+<h2>정리: 새 환경의 범위와 실제 결과를 함께 남겨요</h2>
+
+<p>새 가상환경에서 대표 코드를 실행하면 일부 숨은 의존을 점검할 수 있습니다. 운영체제와 외부 연결까지 확인한 것은 아니라는 한계를 유지하세요. 다음 글에서는 재현 실패를 숨기지 않고 기록하는 방법을 다룹니다. 이 글이 도움이 됐다면 북마크해두세요!</p>
+
+<h2>참고 자료</h2>
+
+<ul>
+<li><a href="https://docs.python.org/3/library/venv.html">Python venv 공식 문서</a></li>
+<li><a href="https://docs.python.org/3/using/cmdline.html#cmdoption-I">Python -I 옵션 공식 문서</a></li>
+</ul>
+
+<p>원고 작성 기준일: 2026-09-20. 미래 게시 시 변경 가능한 제품 정보는 다시 확인하세요.</p>

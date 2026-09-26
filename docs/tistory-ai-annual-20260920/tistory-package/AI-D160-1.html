@@ -1,0 +1,132 @@
+﻿<p>복잡한 에이전트가 좋은지 판단하려면 더 단순한 방법으로 같은 일을 처리했을 때와 비교해야 해요. 규칙으로 충분한 업무라면 여러 번의 모델 호출이 반드시 이익을 만들지는 않아요. 작은 합성 분류 문제에서 규칙 기준선을 실제로 실행하고, 단일 모델 비교는 별도의 실행 계획으로 만들어볼게요.</p>
+
+<blockquote>
+  <p>이 글에서 배울 내용: 기준선의 역할, 공정한 비교 조건, 실행된 규칙 결과와 미실행 모델 계획의 구분을 배워요.</p>
+</blockquote>
+
+<h2>개념: 비교의 출발점을 먼저 마련해요</h2>
+
+<h3>1. 기준선은 현재 문제를 풀어야 해요</h3>
+
+<p>기준선은 복잡한 시스템의 가치를 설명하기 위한 비교 대상이에요.<br />
+너무 약하거나 다른 일을 하는 방법을 고르면 개선이 실제보다 커 보일 수 있어요.<br />
+간단한 키워드 규칙도 업무가 명확하면 유용한 출발점이 될 수 있어요.<br />
+다만 규칙을 만든 사례에서만 평가하면 그 규칙의 일반적인 성능을 알기 어려워요.<br />
+이번 실습은 실행과 집계 절차를 확인하는 작은 예제이며 실제 업무 정확도를 추정하는 평가셋은 아니에요.</p>
+
+<h3>2. 입력과 출력의 계약을 맞추어요</h3>
+
+<p>규칙과 모델을 비교할 때는 같은 사례 입력과 같은 출력 범주를 사용해야 해요.<br />
+한쪽에는 정답을 암시하는 문서를 주고 다른 쪽에는 질문만 주면 조건이 달라져요.<br />
+출력 형식 오류를 실패로 볼지 다시 요청할지 정하고 두 방법에 같은 정책을 적용해요.<br />
+실행 시간과 비용을 비교한다면 포함하는 단계와 측정 방법도 같아야 해요.<br />
+비교 조건을 먼저 적으면 결과를 본 뒤 유리한 기준을 고르는 위험을 줄일 수 있어요.</p>
+
+<h3>3. 미실행 계획은 결과와 다른 자료예요</h3>
+
+<p>단일 모델을 호출할 권한이나 환경이 없더라도 실행에 필요한 설정을 미리 정할 수 있어요.<br />
+모델 식별자, 프롬프트, 출력 범주, 반복 횟수, 평가셋 버전을 계획에 넣어요.<br />
+모델 이름을 아직 선택하지 않았다면 임의의 최신 이름을 쓰지 말고 미정으로 표시해요.<br />
+실제 응답과 호출 기록이 생기기 전에는 정확도나 비용 수치를 결과로 채우지 않아요.<br />
+규칙의 로컬 실행이 성공했다는 사실과 모델 비교가 완료되었다는 주장은 분명히 구분해야 해요.</p>
+
+<h2>실습: 키워드 기준선을 실행하고 모델 비교표를 준비해요</h2>
+
+<p>① 아래 코드를 <code>baseline_demo.py</code>로 저장해요. 업무는 메시지를 <code>review</code>, <code>storage</code>, <code>unknown</code>으로 분류하는 것이에요. 단어를 단순 비교하므로 자연어의 부정이나 동의어를 이해하지 못하는 규칙을 의도적으로 사용해요.</p>
+
+<div class="codehilite">
+<pre><span></span><code><span class="k">def</span><span class="w"> </span><span class="nf">classify</span><span class="p">(</span><span class="n">text</span><span class="p">):</span>
+    <span class="n">words</span> <span class="o">=</span> <span class="nb">set</span><span class="p">(</span><span class="n">text</span><span class="o">.</span><span class="n">casefold</span><span class="p">()</span><span class="o">.</span><span class="n">split</span><span class="p">())</span>
+    <span class="k">if</span> <span class="s2">&quot;review&quot;</span> <span class="ow">in</span> <span class="n">words</span><span class="p">:</span>
+        <span class="k">return</span> <span class="s2">&quot;review&quot;</span>
+    <span class="k">if</span> <span class="s2">&quot;folder&quot;</span> <span class="ow">in</span> <span class="n">words</span><span class="p">:</span>
+        <span class="k">return</span> <span class="s2">&quot;storage&quot;</span>
+    <span class="k">return</span> <span class="s2">&quot;unknown&quot;</span>
+
+<span class="k">def</span><span class="w"> </span><span class="nf">evaluate</span><span class="p">(</span><span class="n">cases</span><span class="p">):</span>
+    <span class="k">if</span> <span class="ow">not</span> <span class="n">cases</span><span class="p">:</span>
+        <span class="k">return</span> <span class="p">{</span><span class="s2">&quot;count&quot;</span><span class="p">:</span> <span class="mi">0</span><span class="p">,</span> <span class="s2">&quot;accuracy&quot;</span><span class="p">:</span> <span class="kc">None</span><span class="p">,</span> <span class="s2">&quot;failures&quot;</span><span class="p">:</span> <span class="p">[]}</span>
+    <span class="n">ids</span> <span class="o">=</span> <span class="p">[</span><span class="n">row</span><span class="p">[</span><span class="s2">&quot;id&quot;</span><span class="p">]</span> <span class="k">for</span> <span class="n">row</span> <span class="ow">in</span> <span class="n">cases</span><span class="p">]</span>
+    <span class="k">if</span> <span class="nb">len</span><span class="p">(</span><span class="n">ids</span><span class="p">)</span> <span class="o">!=</span> <span class="nb">len</span><span class="p">(</span><span class="nb">set</span><span class="p">(</span><span class="n">ids</span><span class="p">)):</span>
+        <span class="k">raise</span> <span class="ne">ValueError</span><span class="p">(</span><span class="s2">&quot;duplicate case ID&quot;</span><span class="p">)</span>
+    <span class="n">failures</span> <span class="o">=</span> <span class="p">[]</span>
+    <span class="k">for</span> <span class="n">row</span> <span class="ow">in</span> <span class="n">cases</span><span class="p">:</span>
+        <span class="n">predicted</span> <span class="o">=</span> <span class="n">classify</span><span class="p">(</span><span class="n">row</span><span class="p">[</span><span class="s2">&quot;input&quot;</span><span class="p">])</span>
+        <span class="k">if</span> <span class="n">predicted</span> <span class="o">!=</span> <span class="n">row</span><span class="p">[</span><span class="s2">&quot;expected&quot;</span><span class="p">]:</span>
+            <span class="n">failures</span><span class="o">.</span><span class="n">append</span><span class="p">({</span><span class="s2">&quot;id&quot;</span><span class="p">:</span> <span class="n">row</span><span class="p">[</span><span class="s2">&quot;id&quot;</span><span class="p">],</span> <span class="s2">&quot;predicted&quot;</span><span class="p">:</span> <span class="n">predicted</span><span class="p">,</span>
+                             <span class="s2">&quot;expected&quot;</span><span class="p">:</span> <span class="n">row</span><span class="p">[</span><span class="s2">&quot;expected&quot;</span><span class="p">]})</span>
+    <span class="k">return</span> <span class="p">{</span><span class="s2">&quot;count&quot;</span><span class="p">:</span> <span class="nb">len</span><span class="p">(</span><span class="n">cases</span><span class="p">),</span>
+            <span class="s2">&quot;accuracy&quot;</span><span class="p">:</span> <span class="p">(</span><span class="nb">len</span><span class="p">(</span><span class="n">cases</span><span class="p">)</span> <span class="o">-</span> <span class="nb">len</span><span class="p">(</span><span class="n">failures</span><span class="p">))</span> <span class="o">/</span> <span class="nb">len</span><span class="p">(</span><span class="n">cases</span><span class="p">),</span>
+            <span class="s2">&quot;failures&quot;</span><span class="p">:</span> <span class="n">failures</span><span class="p">}</span>
+
+<span class="n">cases</span> <span class="o">=</span> <span class="p">[{</span><span class="s2">&quot;id&quot;</span><span class="p">:</span> <span class="s2">&quot;b1&quot;</span><span class="p">,</span> <span class="s2">&quot;input&quot;</span><span class="p">:</span> <span class="s2">&quot;please review&quot;</span><span class="p">,</span> <span class="s2">&quot;expected&quot;</span><span class="p">:</span> <span class="s2">&quot;review&quot;</span><span class="p">},</span>
+         <span class="p">{</span><span class="s2">&quot;id&quot;</span><span class="p">:</span> <span class="s2">&quot;b2&quot;</span><span class="p">,</span> <span class="s2">&quot;input&quot;</span><span class="p">:</span> <span class="s2">&quot;open folder&quot;</span><span class="p">,</span> <span class="s2">&quot;expected&quot;</span><span class="p">:</span> <span class="s2">&quot;storage&quot;</span><span class="p">},</span>
+         <span class="p">{</span><span class="s2">&quot;id&quot;</span><span class="p">:</span> <span class="s2">&quot;b3&quot;</span><span class="p">,</span> <span class="s2">&quot;input&quot;</span><span class="p">:</span> <span class="s2">&quot;hello&quot;</span><span class="p">,</span> <span class="s2">&quot;expected&quot;</span><span class="p">:</span> <span class="s2">&quot;unknown&quot;</span><span class="p">},</span>
+         <span class="p">{</span><span class="s2">&quot;id&quot;</span><span class="p">:</span> <span class="s2">&quot;b4&quot;</span><span class="p">,</span> <span class="s2">&quot;input&quot;</span><span class="p">:</span> <span class="s2">&quot;please check this&quot;</span><span class="p">,</span> <span class="s2">&quot;expected&quot;</span><span class="p">:</span> <span class="s2">&quot;review&quot;</span><span class="p">},</span>
+         <span class="p">{</span><span class="s2">&quot;id&quot;</span><span class="p">:</span> <span class="s2">&quot;b5&quot;</span><span class="p">,</span> <span class="s2">&quot;input&quot;</span><span class="p">:</span> <span class="s2">&quot;do not review&quot;</span><span class="p">,</span> <span class="s2">&quot;expected&quot;</span><span class="p">:</span> <span class="s2">&quot;unknown&quot;</span><span class="p">}]</span>
+<span class="n">result</span> <span class="o">=</span> <span class="n">evaluate</span><span class="p">(</span><span class="n">cases</span><span class="p">)</span>
+<span class="k">assert</span> <span class="n">result</span><span class="p">[</span><span class="s2">&quot;count&quot;</span><span class="p">]</span> <span class="o">==</span> <span class="mi">5</span> <span class="ow">and</span> <span class="n">result</span><span class="p">[</span><span class="s2">&quot;accuracy&quot;</span><span class="p">]</span> <span class="o">==</span> <span class="mf">0.6</span>
+<span class="k">assert</span> <span class="p">[</span><span class="n">row</span><span class="p">[</span><span class="s2">&quot;id&quot;</span><span class="p">]</span> <span class="k">for</span> <span class="n">row</span> <span class="ow">in</span> <span class="n">result</span><span class="p">[</span><span class="s2">&quot;failures&quot;</span><span class="p">]]</span> <span class="o">==</span> <span class="p">[</span><span class="s2">&quot;b4&quot;</span><span class="p">,</span> <span class="s2">&quot;b5&quot;</span><span class="p">]</span>
+<span class="k">assert</span> <span class="n">evaluate</span><span class="p">([])[</span><span class="s2">&quot;accuracy&quot;</span><span class="p">]</span> <span class="ow">is</span> <span class="kc">None</span>
+<span class="k">assert</span> <span class="n">classify</span><span class="p">(</span><span class="s2">&quot;REVIEW&quot;</span><span class="p">)</span> <span class="o">==</span> <span class="s2">&quot;review&quot;</span>
+<span class="nb">print</span><span class="p">(</span><span class="s2">&quot;synthetic rule baseline: 3/5 correct; failures b4,b5; no model API called&quot;</span><span class="p">)</span>
+</code></pre>
+</div>
+
+<p>② <code>python baseline_demo.py</code>로 실행해요. 합성 다섯 사례에서 세 사례가 맞고 <code>b4</code>, <code>b5</code>가 실패하는지 단정문으로 확인해요. 이 수치는 해당 예제의 규칙 동작을 보여주며 실제 사용자 메시지 분포에 대한 성능 수치가 아니에요.</p>
+
+<p>③ 실패 이유를 각각 적어요. <code>b4</code>는 같은 요청을 다른 표현으로 썼기 때문에 키워드가 없고, <code>b5</code>는 부정을 고려하지 않아 잘못 분류해요. 해결 후보는 규칙 확장이나 모델 도입이지만 이 다섯 사례만 맞추는 수정으로 일반화 성능이 좋아졌다고 주장하지 않아요.</p>
+
+<p>④ 단일 모델 실행 계획을 별도로 작성해요. 같은 입력과 세 출력 범주를 사용하고, 모델 식별자와 실제 호출 환경은 선택 전까지 미정으로 두어요. 출력 형식 위반 처리, 호출 실패 처리, 반복 횟수도 실행 전에 결정해요.</p>
+
+<p>⑤ 비교 결과 표에는 규칙 행만 로컬 실행으로 표시해요. 모델 행의 상태는 미실행이며 정확도, 시간, 비용은 빈칸으로 남겨요. 규칙 실행 시간을 측정하지 않았으므로 빠르다는 인상만으로 시간 수치를 만들어 넣지 않아요.</p>
+
+<p>⑥ 산출물로 규칙 코드, 사례 원문, 실패 목록, 모델 실행 계획을 저장해요. 이후 독립적인 개발·평가 사례를 준비하고 같은 계약으로 비교하는 것이 다음 검증 단계예요. 모델 호출을 추가할 때는 해당 공급자의 공식 문서에서 실제 사용할 API와 모델 정보를 확인해요.</p>
+
+<h2>Q&amp;A</h2>
+
+<h3>Q1. 규칙이 약하면 비교할 가치가 없나요?</h3>
+
+<p>어디까지 단순하게 해결되는지 알 수 있어요.<br />
+하지만 일부러 약한 규칙을 만들면 안 돼요.<br />
+업무에 합리적인 출발점을 선택하세요.<br />
+규칙의 실패 이유를 함께 기록해요.<br />
+다른 단순한 방법도 비교할 수 있어요.</p>
+
+<h3>Q2. 예제의 60퍼센트를 블로그 성능으로 써도 되나요?</h3>
+
+<p>합성 다섯 사례의 결과라고 명시해야 해요.<br />
+실제 업무 정확도처럼 소개하면 안 돼요.<br />
+사례가 작고 규칙 설명용으로 구성되었어요.<br />
+일반화 여부는 별도 자료로 검증해요.<br />
+분모와 실패 사례를 함께 보여주세요.</p>
+
+<h3>Q3. 모델 계획에 가상 응답을 넣어도 되나요?</h3>
+
+<p>예상 형식 예시는 넣을 수 있어요.<br />
+실제 실행 응답과 분명히 구분해야 해요.<br />
+가상 응답으로 점수를 계산하지 않아요.<br />
+호출 후 원본 응답과 설정을 기록해요.<br />
+실패한 호출도 실행 범위에 포함해요.</p>
+
+<h2>정리: 실행된 비교 자료부터 차근차근 쌓아요</h2>
+
+<ul>
+<li>같은 입력과 출력 계약을 사용해요.</li>
+<li>실패 목록을 남겨 규칙의 한계를 설명해요.</li>
+<li>미실행 모델 계획을 성능 결과로 바꾸지 않아요.</li>
+</ul>
+
+<p>다음 글에서는 복잡한 시스템이 기준선을 넘지 못했을 때의 판단을 정리해요. 코드와 비교표를 저장해두고 실제 평가 환경을 만들 때 확장해보세요.</p>
+
+<p>참고 자료: <a href="https://docs.python.org/3/library/unittest.html">Python unittest</a>, <a href="https://www.anthropic.com/engineering/building-effective-agents">Anthropic 효과적인 에이전트 구축</a>, <a href="https://www.anthropic.com/engineering/demystifying-evals-for-ai-agents">Anthropic 에이전트 평가</a>.</p>
+
+<h2>참고 자료</h2>
+
+<ul>
+<li><a href="https://docs.python.org/3/library/unittest.html">Python unittest</a></li>
+<li><a href="https://www.anthropic.com/engineering/building-effective-agents">Anthropic 효과적인 에이전트 구축</a></li>
+<li><a href="https://www.anthropic.com/engineering/demystifying-evals-for-ai-agents">Anthropic 에이전트 평가</a></li>
+</ul>
+
+<p>원고 작성 기준일: 2026-09-20. 미래 게시 시 변경 가능한 제품 정보는 다시 확인하세요.</p>

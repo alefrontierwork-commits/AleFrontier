@@ -1,0 +1,223 @@
+{
+  "hub": {
+    "id": "3e2ae940-8624-81bc-b0be-d5a3f384f9cf",
+    "url": "https://app.notion.com/p/3e2ae940862481bcb0bed5a3f384f9cf?pvs=204",
+    "properties": {
+      "title": "W47 본문 원고 · Day323~329 · 티스토리 14편"
+    }
+  },
+  "pages": [
+    {
+      "id": "3e2ae940-8624-81eb-8e88-e35791959de9",
+      "url": "https://app.notion.com/p/3e2ae940862481eb8e88e35791959de9?pvs=204",
+      "properties": {
+        "title": "AI-D323-1 | AI 시스템 구성도를 코드 경계에 맞춰 그리기: 실행 위치와 책임을 먼저 표시해요"
+      }
+    },
+    {
+      "id": "3e2ae940-8624-819a-8c8d-e24053ecc7cf",
+      "url": "https://app.notion.com/p/3e2ae9408624819a8c8de24053ecc7cf?pvs=204",
+      "properties": {
+        "title": "AI-D323-2 | 화려한 AI 구성도가 복잡성을 숨기는 경우: 상자보다 실패 경로를 읽어요"
+      }
+    },
+    {
+      "id": "3e2ae940-8624-81ec-967b-cf06487dcf86",
+      "url": "https://app.notion.com/p/3e2ae940862481ec967bcf06487dcf86?pvs=204",
+      "properties": {
+        "title": "AI-D324-1 | AI 데이터 흐름과 신뢰 경계 연결하기: 출처·수신자·검증 책임을 문서로 남겨요"
+      }
+    },
+    {
+      "id": "3e2ae940-8624-8183-8324-fd774e3dc28a",
+      "url": "https://app.notion.com/p/3e2ae940862481838324fd774e3dc28a?pvs=204",
+      "properties": {
+        "title": "AI-D324-2 | 요청·데이터·승인을 같은 화살표로 그리지 않기: AI 워크플로의 의미를 구분해요"
+      }
+    },
+    {
+      "id": "3e2ae940-8624-81fc-b6a6-dfe895b0cb86",
+      "url": "https://app.notion.com/p/3e2ae940862481fcb6a6dfe895b0cb86?pvs=204",
+      "properties": {
+        "title": "AI-D325-1 | AI 설계 결정과 변경 이유 기록하기: 선택·근거·대체 관계를 함께 남겨요"
+      }
+    },
+    {
+      "id": "3e2ae940-8624-81d7-ad0f-fb6f994032b3",
+      "url": "https://app.notion.com/p/3e2ae940862481d7ad0ffb6f994032b3?pvs=204",
+      "properties": {
+        "title": "AI-D325-2 | 문서가 코드와 달라지는 이유: 변경 영향과 확인 책임을 함께 관리해요"
+      }
+    },
+    {
+      "id": "3e2ae940-8624-81a4-923f-ca6d5793c407",
+      "url": "https://app.notion.com/p/3e2ae940862481a4923fca6d5793c407?pvs=204",
+      "properties": {
+        "title": "AI-D326-1 | 운영 안내만 보고 AI 장애 대응 경로 점검하기: 증상·확인·조치·복구 기준을 나누어요"
+      }
+    },
+    {
+      "id": "3e2ae940-8624-81fd-95d0-f08d38d05ecb",
+      "url": "https://app.notion.com/p/3e2ae940862481fd95d0f08d38d05ecb?pvs=204",
+      "properties": {
+        "title": "AI-D326-2 | 작성자만 이해하는 실행 안내 찾기: 처음 보는 운영자의 질문으로 검토해요"
+      }
+    },
+    {
+      "id": "3e2ae940-8624-8158-bdec-f5447423ca0b",
+      "url": "https://app.notion.com/p/3e2ae94086248158bdecf5447423ca0b?pvs=204",
+      "properties": {
+        "title": "AI-D327-1 | AI 설정·로그·복구 절차를 연결하기: 실행 식별자와 구성 해시로 같은 상태를 찾아요"
+      }
+    },
+    {
+      "id": "3e2ae940-8624-81c6-8139-e08fa686abf9",
+      "url": "https://app.notion.com/p/3e2ae940862481c68139e08fa686abf9?pvs=204",
+      "properties": {
+        "title": "AI-D327-2 | 유지할 수 있는 AI 운영 문서 만들기: 문서 수보다 갱신 경로를 설계해요"
+      }
+    },
+    {
+      "id": "3e2ae940-8624-81f6-8d25-d4c687c61ba4",
+      "url": "https://app.notion.com/p/3e2ae940862481f68d25d4c687c61ba4?pvs=204",
+      "properties": {
+        "title": "AI-D328-1 | 혼자 운영하는 AI 시스템의 인계 패키지 만들기: 시작·검증·중단·복구 경로를 묶어요"
+      }
+    },
+    {
+      "id": "3e2ae940-8624-81d7-a767-fb36f6b3e2eb",
+      "url": "https://app.notion.com/p/3e2ae940862481d7a767fb36f6b3e2eb?pvs=204",
+      "properties": {
+        "title": "AI-D328-2 | 미래의 자신에게 AI 시스템 인계하기: 기억 대신 문서로 시작하는 습관을 만들어요"
+      }
+    },
+    {
+      "id": "3e2ae940-8624-8176-b059-e7b8529caf33",
+      "url": "https://app.notion.com/p/3e2ae94086248176b059e7b8529caf33?pvs=204",
+      "properties": {
+        "title": "AI-D329-1 | W47 프로젝트 정리: AI 시스템 문서와 운영 인계의 산출물·검증 기록·남은 한계"
+      }
+    },
+    {
+      "id": "3e2ae940-8624-81e6-86c6-c55690d456d8",
+      "url": "https://app.notion.com/p/3e2ae940862481e686c6c55690d456d8?pvs=204",
+      "properties": {
+        "title": "AI-D329-2 | W47 정리 퀴즈: AI 시스템 문서와 운영 인계의 판단 기준을 점검해요"
+      }
+    }
+  ],
+  "readback": [
+    {
+      "id": "3e2ae940-8624-81eb-8e88-e35791959de9",
+      "qa": 3,
+      "exercise": true,
+      "settings": true,
+      "conclusion": true,
+      "truncated": false
+    },
+    {
+      "id": "3e2ae940-8624-819a-8c8d-e24053ecc7cf",
+      "qa": 3,
+      "exercise": true,
+      "settings": true,
+      "conclusion": true,
+      "truncated": false
+    },
+    {
+      "id": "3e2ae940-8624-81ec-967b-cf06487dcf86",
+      "qa": 3,
+      "exercise": true,
+      "settings": true,
+      "conclusion": true,
+      "truncated": false
+    },
+    {
+      "id": "3e2ae940-8624-8183-8324-fd774e3dc28a",
+      "qa": 3,
+      "exercise": true,
+      "settings": true,
+      "conclusion": true,
+      "truncated": false
+    },
+    {
+      "id": "3e2ae940-8624-81fc-b6a6-dfe895b0cb86",
+      "qa": 3,
+      "exercise": true,
+      "settings": true,
+      "conclusion": true,
+      "truncated": false
+    },
+    {
+      "id": "3e2ae940-8624-81d7-ad0f-fb6f994032b3",
+      "qa": 3,
+      "exercise": true,
+      "settings": true,
+      "conclusion": true,
+      "truncated": false
+    },
+    {
+      "id": "3e2ae940-8624-81a4-923f-ca6d5793c407",
+      "qa": 3,
+      "exercise": true,
+      "settings": true,
+      "conclusion": true,
+      "truncated": false
+    },
+    {
+      "id": "3e2ae940-8624-81fd-95d0-f08d38d05ecb",
+      "qa": 3,
+      "exercise": true,
+      "settings": true,
+      "conclusion": true,
+      "truncated": false
+    },
+    {
+      "id": "3e2ae940-8624-8158-bdec-f5447423ca0b",
+      "qa": 3,
+      "exercise": true,
+      "settings": true,
+      "conclusion": true,
+      "truncated": false
+    },
+    {
+      "id": "3e2ae940-8624-81c6-8139-e08fa686abf9",
+      "qa": 3,
+      "exercise": true,
+      "settings": true,
+      "conclusion": true,
+      "truncated": false
+    },
+    {
+      "id": "3e2ae940-8624-81f6-8d25-d4c687c61ba4",
+      "qa": 3,
+      "exercise": true,
+      "settings": true,
+      "conclusion": true,
+      "truncated": false
+    },
+    {
+      "id": "3e2ae940-8624-81d7-a767-fb36f6b3e2eb",
+      "qa": 3,
+      "exercise": true,
+      "settings": true,
+      "conclusion": true,
+      "truncated": false
+    },
+    {
+      "id": "3e2ae940-8624-8176-b059-e7b8529caf33",
+      "qa": 3,
+      "exercise": true,
+      "settings": true,
+      "conclusion": true,
+      "truncated": false
+    },
+    {
+      "id": "3e2ae940-8624-81e6-86c6-c55690d456d8",
+      "qa": 3,
+      "exercise": true,
+      "settings": true,
+      "conclusion": true,
+      "truncated": false
+    }
+  ]
+}

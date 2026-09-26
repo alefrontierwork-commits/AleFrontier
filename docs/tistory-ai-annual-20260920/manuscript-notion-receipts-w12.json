@@ -1,0 +1,223 @@
+{
+  "hub": {
+    "id": "3e1ae940-8624-819d-b458-c98cfa115769",
+    "url": "https://app.notion.com/p/3e1ae9408624819db458c98cfa115769?pvs=204",
+    "properties": {
+      "title": "W12 본문 원고 · Day78~84 · 티스토리 14편"
+    }
+  },
+  "pages": [
+    {
+      "id": "3e1ae940-8624-815b-93b6-f055281a687e",
+      "url": "https://app.notion.com/p/3e1ae9408624815b93b6f055281a687e?pvs=204",
+      "properties": {
+        "title": "AI-D078-1 | Claude Code란 무엇인가: 터미널에서 코드와 도구를 함께 다루는 AI 에이전트"
+      }
+    },
+    {
+      "id": "3e1ae940-8624-814d-ad93-dc2b5a679687",
+      "url": "https://app.notion.com/p/3e1ae9408624814dad93dc2b5a679687?pvs=204",
+      "properties": {
+        "title": "AI-D078-2 | Claude Code 첫 명령 순서: 버전·작업 폴더·도움말부터 확인하기"
+      }
+    },
+    {
+      "id": "3e1ae940-8624-8108-acc6-d0ac680aa1cc",
+      "url": "https://app.notion.com/p/3e1ae94086248108acc6d0ac680aa1cc?pvs=204",
+      "properties": {
+        "title": "AI-D079-1 | Claude Code에 버그 수정을 맡기는 법: 재현 입력과 검증 기준부터 준비하기"
+      }
+    },
+    {
+      "id": "3e1ae940-8624-8129-a064-d929ab944d7f",
+      "url": "https://app.notion.com/p/3e1ae94086248129a064d929ab944d7f?pvs=204",
+      "properties": {
+        "title": "AI-D079-2 | AI가 고친 코드를 커밋하기 전 확인할 순서: 변경 범위와 테스트 근거"
+      }
+    },
+    {
+      "id": "3e1ae940-8624-8121-bb46-dad5d836206e",
+      "url": "https://app.notion.com/p/3e1ae94086248121bb46dad5d836206e?pvs=204",
+      "properties": {
+        "title": "AI-D080-1 | Claude Code 서브에이전트 활용: 독립적인 검토를 병렬로 나누는 방법"
+      }
+    },
+    {
+      "id": "3e1ae940-8624-81d6-bc0b-d1afb0fe5bfb",
+      "url": "https://app.notion.com/p/3e1ae940862481d6bc0bd1afb0fe5bfb?pvs=204",
+      "properties": {
+        "title": "AI-D080-2 | 서브에이전트는 언제 쓸까: 독립성·작업 크기·통합 비용으로 판단하기"
+      }
+    },
+    {
+      "id": "3e1ae940-8624-814a-87db-c9e6a600703b",
+      "url": "https://app.notion.com/p/3e1ae9408624814a87dbc9e6a600703b?pvs=204",
+      "properties": {
+        "title": "AI-D081-1 | AI 검수 파이프라인 설계: 초안·계약 검토·실행 검증을 순서대로 연결하기"
+      }
+    },
+    {
+      "id": "3e1ae940-8624-8115-af09-f905bd83d5ca",
+      "url": "https://app.notion.com/p/3e1ae94086248115af09f905bd83d5ca?pvs=204",
+      "properties": {
+        "title": "AI-D081-2 | 검수 AI의 의견이 다를 때: 다수결 대신 재현 가능한 질문 만들기"
+      }
+    },
+    {
+      "id": "3e1ae940-8624-8128-9a12-e37bb946579f",
+      "url": "https://app.notion.com/p/3e1ae940862481289a12e37bb946579f?pvs=204",
+      "properties": {
+        "title": "AI-D082-1 | AI 작업 승인 게이트 만들기: 검증한 파일과 승인한 파일이 같은지 확인하기"
+      }
+    },
+    {
+      "id": "3e1ae940-8624-8118-b0c3-c4a149bc3ab5",
+      "url": "https://app.notion.com/p/3e1ae94086248118b0c3c4a149bc3ab5?pvs=204",
+      "properties": {
+        "title": "AI-D082-2 | 승인 게이트를 어디에 둘까: 반복 확인을 줄이고 중요한 결정에 집중하기"
+      }
+    },
+    {
+      "id": "3e1ae940-8624-8119-9789-fa2f795adb73",
+      "url": "https://app.notion.com/p/3e1ae940862481199789fa2f795adb73?pvs=204",
+      "properties": {
+        "title": "AI-D083-1 | MCP 서버·클라이언트 심화: 도구 발견부터 호출 결과까지 메시지 흐름 읽기"
+      }
+    },
+    {
+      "id": "3e1ae940-8624-81e2-b3ec-fef82aa8a447",
+      "url": "https://app.notion.com/p/3e1ae940862481e2b3ecfef82aa8a447?pvs=204",
+      "properties": {
+        "title": "AI-D083-2 | 직접 만든 도구를 MCP 서버로 노출하기: 글자 수 계산 예제로 보는 최소 구성"
+      }
+    },
+    {
+      "id": "3e1ae940-8624-8150-b5ee-e5c782505208",
+      "url": "https://app.notion.com/p/3e1ae94086248150b5eee5c782505208?pvs=204",
+      "properties": {
+        "title": "AI-D084-1 | CLI 에이전트 오케스트레이션 정리: 검증 기록과 토큰 사용량을 함께 관리하기"
+      }
+    },
+    {
+      "id": "3e1ae940-8624-8141-93cd-e3380e19d660",
+      "url": "https://app.notion.com/p/3e1ae9408624814193cde3380e19d660?pvs=204",
+      "properties": {
+        "title": "AI-D084-2 | 10~12주차 복습: 멀티에이전트·노코드·CLI 자동화의 공통 원칙 점검하기"
+      }
+    }
+  ],
+  "readback": [
+    {
+      "id": "3e1ae940-8624-815b-93b6-f055281a687e",
+      "qa": 3,
+      "exercise": true,
+      "settings": true,
+      "conclusion": true,
+      "truncated": false
+    },
+    {
+      "id": "3e1ae940-8624-814d-ad93-dc2b5a679687",
+      "qa": 3,
+      "exercise": true,
+      "settings": true,
+      "conclusion": true,
+      "truncated": false
+    },
+    {
+      "id": "3e1ae940-8624-8108-acc6-d0ac680aa1cc",
+      "qa": 3,
+      "exercise": true,
+      "settings": true,
+      "conclusion": true,
+      "truncated": false
+    },
+    {
+      "id": "3e1ae940-8624-8129-a064-d929ab944d7f",
+      "qa": 3,
+      "exercise": true,
+      "settings": true,
+      "conclusion": true,
+      "truncated": false
+    },
+    {
+      "id": "3e1ae940-8624-8121-bb46-dad5d836206e",
+      "qa": 3,
+      "exercise": true,
+      "settings": true,
+      "conclusion": true,
+      "truncated": false
+    },
+    {
+      "id": "3e1ae940-8624-81d6-bc0b-d1afb0fe5bfb",
+      "qa": 3,
+      "exercise": true,
+      "settings": true,
+      "conclusion": true,
+      "truncated": false
+    },
+    {
+      "id": "3e1ae940-8624-814a-87db-c9e6a600703b",
+      "qa": 3,
+      "exercise": true,
+      "settings": true,
+      "conclusion": true,
+      "truncated": false
+    },
+    {
+      "id": "3e1ae940-8624-8115-af09-f905bd83d5ca",
+      "qa": 3,
+      "exercise": true,
+      "settings": true,
+      "conclusion": true,
+      "truncated": false
+    },
+    {
+      "id": "3e1ae940-8624-8128-9a12-e37bb946579f",
+      "qa": 3,
+      "exercise": true,
+      "settings": true,
+      "conclusion": true,
+      "truncated": false
+    },
+    {
+      "id": "3e1ae940-8624-8118-b0c3-c4a149bc3ab5",
+      "qa": 3,
+      "exercise": true,
+      "settings": true,
+      "conclusion": true,
+      "truncated": false
+    },
+    {
+      "id": "3e1ae940-8624-8119-9789-fa2f795adb73",
+      "qa": 3,
+      "exercise": true,
+      "settings": true,
+      "conclusion": true,
+      "truncated": false
+    },
+    {
+      "id": "3e1ae940-8624-81e2-b3ec-fef82aa8a447",
+      "qa": 3,
+      "exercise": true,
+      "settings": true,
+      "conclusion": true,
+      "truncated": false
+    },
+    {
+      "id": "3e1ae940-8624-8150-b5ee-e5c782505208",
+      "qa": 3,
+      "exercise": true,
+      "settings": true,
+      "conclusion": true,
+      "truncated": false
+    },
+    {
+      "id": "3e1ae940-8624-8141-93cd-e3380e19d660",
+      "qa": 3,
+      "exercise": true,
+      "settings": true,
+      "conclusion": true,
+      "truncated": false
+    }
+  ]
+}

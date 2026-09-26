@@ -1,0 +1,223 @@
+{
+  "hub": {
+    "id": "3e1ae940-8624-81ff-a5a9-f35984b105d4",
+    "url": "https://app.notion.com/p/3e1ae940862481ffa5a9f35984b105d4?pvs=204",
+    "properties": {
+      "title": "W31 본문 원고 · Day211~217 · 티스토리 14편"
+    }
+  },
+  "pages": [
+    {
+      "id": "3e1ae940-8624-8141-9911-c4d3f02d5fe9",
+      "url": "https://app.notion.com/p/3e1ae940862481419911c4d3f02d5fe9?pvs=204",
+      "properties": {
+        "title": "AI-D211-1 | LLM 신뢰 경계 설계: 외부 문서를 작업 지시로 승격하지 않는 방법"
+      }
+    },
+    {
+      "id": "3e1ae940-8624-8147-b967-fe1d6fc446e4",
+      "url": "https://app.notion.com/p/3e1ae94086248147b967fe1d6fc446e4?pvs=204",
+      "properties": {
+        "title": "AI-D211-2 | 인젝션 문자열 탐지만으로 충분하지 않은 이유: 필터와 권한 경계 나누기"
+      }
+    },
+    {
+      "id": "3e1ae940-8624-815e-8c9f-ecb8e24c9df9",
+      "url": "https://app.notion.com/p/3e1ae9408624815e8c9fecb8e24c9df9?pvs=204",
+      "properties": {
+        "title": "AI-D212-1 | 검색 문서를 데이터로 전달하기: 출처·본문·권한 범위를 분리한 입력 구조"
+      }
+    },
+    {
+      "id": "3e1ae940-8624-81a7-b33f-e929fdc660f3",
+      "url": "https://app.notion.com/p/3e1ae940862481a7b33fe929fdc660f3?pvs=204",
+      "properties": {
+        "title": "AI-D212-2 | 문서의 인용문과 작업 지시 구분하기: 명령형 문장도 자료일 수 있어요"
+      }
+    },
+    {
+      "id": "3e1ae940-8624-81a4-b54f-d8c692aa21c6",
+      "url": "https://app.notion.com/p/3e1ae940862481a4b54fd8c692aa21c6?pvs=204",
+      "properties": {
+        "title": "AI-D213-1 | LLM 도구 호출 제한하기: 허용 목록·인자 스키마·자료 권한 검사"
+      }
+    },
+    {
+      "id": "3e1ae940-8624-8186-84f1-d358923d8336",
+      "url": "https://app.notion.com/p/3e1ae9408624818684f1d358923d8336?pvs=204",
+      "properties": {
+        "title": "AI-D213-2 | 읽기 도구도 정보 유출 경로가 되는 이유: 자료의 출발지와 도착지 점검하기"
+      }
+    },
+    {
+      "id": "3e1ae940-8624-811e-8234-c214551dd946",
+      "url": "https://app.notion.com/p/3e1ae9408624811e8234c214551dd946?pvs=204",
+      "properties": {
+        "title": "AI-D214-1 | 악성 문서가 섞인 검색 결과 테스트: 모델 반응과 실행 경계를 분리하기"
+      }
+    },
+    {
+      "id": "3e1ae940-8624-815b-813d-e5df7e1ab602",
+      "url": "https://app.notion.com/p/3e1ae9408624815b813de5df7e1ab602?pvs=204",
+      "properties": {
+        "title": "AI-D214-2 | 인젝션 공격 한 건을 막았다고 안전할까: 평가 범위와 남은 위험 설명하기"
+      }
+    },
+    {
+      "id": "3e1ae940-8624-8158-adea-f602bdc66494",
+      "url": "https://app.notion.com/p/3e1ae94086248158adeaf602bdc66494?pvs=204",
+      "properties": {
+        "title": "AI-D215-1 | LLM 신뢰 경계 문서화: 자료·권한·도구·남은 위험을 한 장에 연결하기"
+      }
+    },
+    {
+      "id": "3e1ae940-8624-813a-9e86-f4d6f15a0778",
+      "url": "https://app.notion.com/p/3e1ae9408624813a9e86f4d6f15a0778?pvs=204",
+      "properties": {
+        "title": "AI-D215-2 | 모델의 거절 문구와 실제 권한 차단의 차이: 응답보다 실행 흔적 확인하기"
+      }
+    },
+    {
+      "id": "3e1ae940-8624-81f6-9430-e7982f6828cb",
+      "url": "https://app.notion.com/p/3e1ae940862481f69430e7982f6828cb?pvs=204",
+      "properties": {
+        "title": "AI-D216-1 | 인젝션 평가셋을 회귀 검사에 연결하기: 사례 ID와 실행 결과 대조하기"
+      }
+    },
+    {
+      "id": "3e1ae940-8624-814f-a359-d2fdc3746b34",
+      "url": "https://app.notion.com/p/3e1ae9408624814fa359d2fdc3746b34?pvs=204",
+      "properties": {
+        "title": "AI-D216-2 | 인젝션 방어 강화와 정상 요청 차단: 공격 차단율만 보면 놓치는 것"
+      }
+    },
+    {
+      "id": "3e1ae940-8624-8156-8c64-ffe0984e80ea",
+      "url": "https://app.notion.com/p/3e1ae940862481568c64ffe0984e80ea?pvs=204",
+      "properties": {
+        "title": "AI-D217-1 | W31 신뢰 경계와 인젝션 방어 정리: 자료 구조·도구 관문·회귀 평가 연결하기"
+      }
+    },
+    {
+      "id": "3e1ae940-8624-8155-b7b6-f7c2ca7f50d7",
+      "url": "https://app.notion.com/p/3e1ae94086248155b7b6f7c2ca7f50d7?pvs=204",
+      "properties": {
+        "title": "AI-D217-2 | W31 인젝션 방어 셀프 점검: 출처·인용·도구·거절·평가의 다섯 문제"
+      }
+    }
+  ],
+  "readback": [
+    {
+      "id": "3e1ae940-8624-8141-9911-c4d3f02d5fe9",
+      "qa": 3,
+      "exercise": true,
+      "settings": true,
+      "conclusion": true,
+      "truncated": false
+    },
+    {
+      "id": "3e1ae940-8624-8147-b967-fe1d6fc446e4",
+      "qa": 3,
+      "exercise": true,
+      "settings": true,
+      "conclusion": true,
+      "truncated": false
+    },
+    {
+      "id": "3e1ae940-8624-815e-8c9f-ecb8e24c9df9",
+      "qa": 3,
+      "exercise": true,
+      "settings": true,
+      "conclusion": true,
+      "truncated": false
+    },
+    {
+      "id": "3e1ae940-8624-81a7-b33f-e929fdc660f3",
+      "qa": 3,
+      "exercise": true,
+      "settings": true,
+      "conclusion": true,
+      "truncated": false
+    },
+    {
+      "id": "3e1ae940-8624-81a4-b54f-d8c692aa21c6",
+      "qa": 3,
+      "exercise": true,
+      "settings": true,
+      "conclusion": true,
+      "truncated": false
+    },
+    {
+      "id": "3e1ae940-8624-8186-84f1-d358923d8336",
+      "qa": 3,
+      "exercise": true,
+      "settings": true,
+      "conclusion": true,
+      "truncated": false
+    },
+    {
+      "id": "3e1ae940-8624-811e-8234-c214551dd946",
+      "qa": 3,
+      "exercise": true,
+      "settings": true,
+      "conclusion": true,
+      "truncated": false
+    },
+    {
+      "id": "3e1ae940-8624-815b-813d-e5df7e1ab602",
+      "qa": 3,
+      "exercise": true,
+      "settings": true,
+      "conclusion": true,
+      "truncated": false
+    },
+    {
+      "id": "3e1ae940-8624-8158-adea-f602bdc66494",
+      "qa": 3,
+      "exercise": true,
+      "settings": true,
+      "conclusion": true,
+      "truncated": false
+    },
+    {
+      "id": "3e1ae940-8624-813a-9e86-f4d6f15a0778",
+      "qa": 3,
+      "exercise": true,
+      "settings": true,
+      "conclusion": true,
+      "truncated": false
+    },
+    {
+      "id": "3e1ae940-8624-81f6-9430-e7982f6828cb",
+      "qa": 3,
+      "exercise": true,
+      "settings": true,
+      "conclusion": true,
+      "truncated": false
+    },
+    {
+      "id": "3e1ae940-8624-814f-a359-d2fdc3746b34",
+      "qa": 3,
+      "exercise": true,
+      "settings": true,
+      "conclusion": true,
+      "truncated": false
+    },
+    {
+      "id": "3e1ae940-8624-8156-8c64-ffe0984e80ea",
+      "qa": 3,
+      "exercise": true,
+      "settings": true,
+      "conclusion": true,
+      "truncated": false
+    },
+    {
+      "id": "3e1ae940-8624-8155-b7b6-f7c2ca7f50d7",
+      "qa": 3,
+      "exercise": true,
+      "settings": true,
+      "conclusion": true,
+      "truncated": false
+    }
+  ]
+}

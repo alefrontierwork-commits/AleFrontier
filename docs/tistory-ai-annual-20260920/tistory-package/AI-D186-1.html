@@ -1,0 +1,142 @@
+﻿<p>두 번 실패하고 세 번째 호출에서 성공했다면 마지막 호출의 사용량만으로 요청 비용을 계산할 수 없어요. 실패한 시도에도 확인된 사용량이 있을 수 있고, 시간 초과 시도의 사용량은 모를 수 있어요. 합성 단가로 알려진 부분을 계산하되 미확인 비용은 별도로 남기는 예제를 만들어볼게요.</p>
+
+<blockquote>
+  <p>이 글에서 배울 내용: 시도별 비용 합산, Decimal 계산, 미확인 사용량과 부분 비용의 표시를 배워요.</p>
+</blockquote>
+
+<h2>개념: 성공 상태가 비용 포함 여부를 결정하지 않아요</h2>
+
+<h3>1. 모든 시도의 기록을 모아요</h3>
+
+<p>요청의 최종 상태가 성공이어도 앞선 오류와 재시도는 별개의 호출 기록이에요.<br />
+확인된 사용량이 있다면 상태와 관계없이 정해진 단가 규칙으로 계산할 수 있어요.<br />
+다만 실패 호출에 실제 어떤 요금이 적용되는지는 공급자의 계약과 청구 자료로 확인해야 해요.<br />
+이번 예제는 모든 알려진 합성 사용량에 같은 가상 단가를 적용한다는 정책을 사용해요.<br />
+따라서 계산 결과는 로직 검증용이며 특정 서비스의 실제 청구액을 뜻하지 않아요.</p>
+
+<h3>2. 금액 단위와 반올림을 명시해요</h3>
+
+<p>입력과 출력 단가가 다르면 각각 계산한 뒤 합쳐야 해요.<br />
+단가가 천 단위인지 백만 단위인지 잘못 읽으면 금액이 크게 달라질 수 있어요.<br />
+십진수 금액 계산에는 문자열로 만든 Decimal을 사용하여 의도한 소수 값을 표현할 수 있어요.<br />
+표시 단계의 반올림과 내부 합산의 정밀도를 나누고 공급자의 실제 청구 규칙은 별도로 확인해요.<br />
+정확한 산술을 사용해도 단가나 사용량의 근거가 잘못되면 결과는 올바른 비용이 아니에요.</p>
+
+<h3>3. 부분 비용을 전체 비용으로 부르지 않아요</h3>
+
+<p>입력 사용량만 알려진 시도에서는 입력 부분 비용은 계산할 수 있지만 총비용은 미확인이에요.<br />
+각 시도의 알려진 부분을 더한 값은 확보한 자료에 대한 계산값으로 표시해요.<br />
+미확인 시도 수와 누락된 필드를 함께 보고해야 값이 작아 보이는 이유를 알 수 있어요.<br />
+할인이나 환불이 있는 실제 청구에서는 부분 합계를 무조건 최종 청구의 하한이라고 단정하지 않아요.<br />
+청구 자료가 생기면 추정 계산과 실제 항목을 대조하는 과정이 필요해요.</p>
+
+<h2>실습: 실패·성공·시간 초과의 합성 비용을 계산해요</h2>
+
+<p>① 아래 코드를 <code>retry_costs.py</code>로 저장해요. 단가는 실제 통화가 아닌 가상 크레딧이며 입력 1,000단위당 0.2, 출력 1,000단위당 0.4를 사용해요. 실제 모델 가격이나 추천 예산으로 해석하지 않아요.</p>
+
+<div class="codehilite">
+<pre><span></span><code><span class="kn">from</span><span class="w"> </span><span class="nn">decimal</span><span class="w"> </span><span class="kn">import</span> <span class="n">Decimal</span>
+
+<span class="k">def</span><span class="w"> </span><span class="nf">summarize_cost</span><span class="p">(</span><span class="n">rows</span><span class="p">,</span> <span class="n">input_rate</span><span class="p">,</span> <span class="n">output_rate</span><span class="p">,</span> <span class="n">unit</span><span class="p">):</span>
+    <span class="k">if</span> <span class="nb">any</span><span class="p">(</span><span class="ow">not</span> <span class="nb">isinstance</span><span class="p">(</span><span class="n">x</span><span class="p">,</span> <span class="n">Decimal</span><span class="p">)</span> <span class="ow">or</span> <span class="ow">not</span> <span class="n">x</span><span class="o">.</span><span class="n">is_finite</span><span class="p">()</span> <span class="ow">or</span> <span class="n">x</span> <span class="o">&lt;</span> <span class="mi">0</span>
+           <span class="k">for</span> <span class="n">x</span> <span class="ow">in</span> <span class="p">(</span><span class="n">input_rate</span><span class="p">,</span> <span class="n">output_rate</span><span class="p">)):</span>
+        <span class="k">raise</span> <span class="ne">ValueError</span><span class="p">(</span><span class="s2">&quot;rates must be finite nonnegative Decimals&quot;</span><span class="p">)</span>
+    <span class="k">if</span> <span class="nb">type</span><span class="p">(</span><span class="n">unit</span><span class="p">)</span> <span class="ow">is</span> <span class="ow">not</span> <span class="nb">int</span> <span class="ow">or</span> <span class="n">unit</span> <span class="o">&lt;=</span> <span class="mi">0</span><span class="p">:</span>
+        <span class="k">raise</span> <span class="ne">ValueError</span><span class="p">(</span><span class="s2">&quot;unit must be positive integer&quot;</span><span class="p">)</span>
+    <span class="n">ids</span> <span class="o">=</span> <span class="p">[</span><span class="n">row</span><span class="p">[</span><span class="s2">&quot;attempt_id&quot;</span><span class="p">]</span> <span class="k">for</span> <span class="n">row</span> <span class="ow">in</span> <span class="n">rows</span><span class="p">]</span>
+    <span class="k">if</span> <span class="nb">len</span><span class="p">(</span><span class="n">ids</span><span class="p">)</span> <span class="o">!=</span> <span class="nb">len</span><span class="p">(</span><span class="nb">set</span><span class="p">(</span><span class="n">ids</span><span class="p">)):</span>
+        <span class="k">raise</span> <span class="ne">ValueError</span><span class="p">(</span><span class="s2">&quot;duplicate attempt&quot;</span><span class="p">)</span>
+    <span class="n">known</span> <span class="o">=</span> <span class="n">Decimal</span><span class="p">(</span><span class="s2">&quot;0&quot;</span><span class="p">)</span>
+    <span class="n">unknown</span> <span class="o">=</span> <span class="p">[]</span>
+    <span class="n">by_status</span> <span class="o">=</span> <span class="p">{}</span>
+    <span class="k">for</span> <span class="n">row</span> <span class="ow">in</span> <span class="n">rows</span><span class="p">:</span>
+        <span class="n">subtotal</span> <span class="o">=</span> <span class="n">Decimal</span><span class="p">(</span><span class="s2">&quot;0&quot;</span><span class="p">)</span>
+        <span class="n">missing</span> <span class="o">=</span> <span class="kc">False</span>
+        <span class="k">for</span> <span class="n">field</span><span class="p">,</span> <span class="n">rate</span> <span class="ow">in</span> <span class="p">((</span><span class="s2">&quot;input_units&quot;</span><span class="p">,</span> <span class="n">input_rate</span><span class="p">),</span> <span class="p">(</span><span class="s2">&quot;output_units&quot;</span><span class="p">,</span> <span class="n">output_rate</span><span class="p">)):</span>
+            <span class="n">value</span> <span class="o">=</span> <span class="n">row</span><span class="p">[</span><span class="n">field</span><span class="p">]</span>
+            <span class="k">if</span> <span class="n">value</span> <span class="ow">is</span> <span class="kc">None</span><span class="p">:</span>
+                <span class="n">missing</span> <span class="o">=</span> <span class="kc">True</span>
+            <span class="k">elif</span> <span class="nb">type</span><span class="p">(</span><span class="n">value</span><span class="p">)</span> <span class="ow">is</span> <span class="ow">not</span> <span class="nb">int</span> <span class="ow">or</span> <span class="n">value</span> <span class="o">&lt;</span> <span class="mi">0</span><span class="p">:</span>
+                <span class="k">raise</span> <span class="ne">ValueError</span><span class="p">(</span><span class="s2">&quot;invalid usage&quot;</span><span class="p">)</span>
+            <span class="k">else</span><span class="p">:</span>
+                <span class="n">subtotal</span> <span class="o">+=</span> <span class="n">Decimal</span><span class="p">(</span><span class="n">value</span><span class="p">)</span> <span class="o">*</span> <span class="n">rate</span> <span class="o">/</span> <span class="n">Decimal</span><span class="p">(</span><span class="n">unit</span><span class="p">)</span>
+        <span class="n">known</span> <span class="o">+=</span> <span class="n">subtotal</span>
+        <span class="n">by_status</span><span class="p">[</span><span class="n">row</span><span class="p">[</span><span class="s2">&quot;status&quot;</span><span class="p">]]</span> <span class="o">=</span> <span class="n">by_status</span><span class="o">.</span><span class="n">get</span><span class="p">(</span><span class="n">row</span><span class="p">[</span><span class="s2">&quot;status&quot;</span><span class="p">],</span> <span class="n">Decimal</span><span class="p">(</span><span class="s2">&quot;0&quot;</span><span class="p">))</span> <span class="o">+</span> <span class="n">subtotal</span>
+        <span class="k">if</span> <span class="n">missing</span><span class="p">:</span>
+            <span class="n">unknown</span><span class="o">.</span><span class="n">append</span><span class="p">(</span><span class="n">row</span><span class="p">[</span><span class="s2">&quot;attempt_id&quot;</span><span class="p">])</span>
+    <span class="k">return</span> <span class="p">{</span><span class="s2">&quot;known_component_cost&quot;</span><span class="p">:</span> <span class="n">known</span><span class="p">,</span> <span class="s2">&quot;unknown_attempts&quot;</span><span class="p">:</span> <span class="n">unknown</span><span class="p">,</span> <span class="s2">&quot;by_status&quot;</span><span class="p">:</span> <span class="n">by_status</span><span class="p">}</span>
+
+<span class="n">rows</span> <span class="o">=</span> <span class="p">[{</span><span class="s2">&quot;attempt_id&quot;</span><span class="p">:</span> <span class="s2">&quot;a1&quot;</span><span class="p">,</span> <span class="s2">&quot;status&quot;</span><span class="p">:</span> <span class="s2">&quot;error&quot;</span><span class="p">,</span> <span class="s2">&quot;input_units&quot;</span><span class="p">:</span> <span class="mi">100</span><span class="p">,</span> <span class="s2">&quot;output_units&quot;</span><span class="p">:</span> <span class="mi">0</span><span class="p">},</span>
+        <span class="p">{</span><span class="s2">&quot;attempt_id&quot;</span><span class="p">:</span> <span class="s2">&quot;a2&quot;</span><span class="p">,</span> <span class="s2">&quot;status&quot;</span><span class="p">:</span> <span class="s2">&quot;success&quot;</span><span class="p">,</span> <span class="s2">&quot;input_units&quot;</span><span class="p">:</span> <span class="mi">100</span><span class="p">,</span> <span class="s2">&quot;output_units&quot;</span><span class="p">:</span> <span class="mi">50</span><span class="p">},</span>
+        <span class="p">{</span><span class="s2">&quot;attempt_id&quot;</span><span class="p">:</span> <span class="s2">&quot;a3&quot;</span><span class="p">,</span> <span class="s2">&quot;status&quot;</span><span class="p">:</span> <span class="s2">&quot;timeout&quot;</span><span class="p">,</span> <span class="s2">&quot;input_units&quot;</span><span class="p">:</span> <span class="mi">40</span><span class="p">,</span> <span class="s2">&quot;output_units&quot;</span><span class="p">:</span> <span class="kc">None</span><span class="p">}]</span>
+<span class="n">result</span> <span class="o">=</span> <span class="n">summarize_cost</span><span class="p">(</span><span class="n">rows</span><span class="p">,</span> <span class="n">Decimal</span><span class="p">(</span><span class="s2">&quot;0.2&quot;</span><span class="p">),</span> <span class="n">Decimal</span><span class="p">(</span><span class="s2">&quot;0.4&quot;</span><span class="p">),</span> <span class="mi">1000</span><span class="p">)</span>
+<span class="k">assert</span> <span class="n">result</span><span class="p">[</span><span class="s2">&quot;known_component_cost&quot;</span><span class="p">]</span> <span class="o">==</span> <span class="n">Decimal</span><span class="p">(</span><span class="s2">&quot;0.068&quot;</span><span class="p">)</span>
+<span class="k">assert</span> <span class="n">result</span><span class="p">[</span><span class="s2">&quot;by_status&quot;</span><span class="p">]</span> <span class="o">==</span> <span class="p">{</span><span class="s2">&quot;error&quot;</span><span class="p">:</span> <span class="n">Decimal</span><span class="p">(</span><span class="s2">&quot;0.02&quot;</span><span class="p">),</span> <span class="s2">&quot;success&quot;</span><span class="p">:</span> <span class="n">Decimal</span><span class="p">(</span><span class="s2">&quot;0.04&quot;</span><span class="p">),</span> <span class="s2">&quot;timeout&quot;</span><span class="p">:</span> <span class="n">Decimal</span><span class="p">(</span><span class="s2">&quot;0.008&quot;</span><span class="p">)}</span>
+<span class="k">assert</span> <span class="n">result</span><span class="p">[</span><span class="s2">&quot;unknown_attempts&quot;</span><span class="p">]</span> <span class="o">==</span> <span class="p">[</span><span class="s2">&quot;a3&quot;</span><span class="p">]</span>
+<span class="k">assert</span> <span class="n">summarize_cost</span><span class="p">([],</span> <span class="n">Decimal</span><span class="p">(</span><span class="s2">&quot;0.2&quot;</span><span class="p">),</span> <span class="n">Decimal</span><span class="p">(</span><span class="s2">&quot;0.4&quot;</span><span class="p">),</span> <span class="mi">1000</span><span class="p">)[</span><span class="s2">&quot;known_component_cost&quot;</span><span class="p">]</span> <span class="o">==</span> <span class="mi">0</span>
+<span class="k">try</span><span class="p">:</span>
+    <span class="n">summarize_cost</span><span class="p">(</span><span class="n">rows</span> <span class="o">+</span> <span class="p">[</span><span class="n">rows</span><span class="p">[</span><span class="mi">0</span><span class="p">]],</span> <span class="n">Decimal</span><span class="p">(</span><span class="s2">&quot;0.2&quot;</span><span class="p">),</span> <span class="n">Decimal</span><span class="p">(</span><span class="s2">&quot;0.4&quot;</span><span class="p">),</span> <span class="mi">1000</span><span class="p">)</span>
+<span class="k">except</span> <span class="ne">ValueError</span><span class="p">:</span>
+    <span class="k">pass</span>
+<span class="k">else</span><span class="p">:</span>
+    <span class="k">raise</span> <span class="ne">AssertionError</span><span class="p">(</span><span class="s2">&quot;duplicate billing attempt must fail&quot;</span><span class="p">)</span>
+<span class="nb">print</span><span class="p">(</span><span class="s2">&quot;synthetic cost checks passed: known components 0.068 credits; a3 output remains unknown&quot;</span><span class="p">)</span>
+</code></pre>
+</div>
+
+<p>② <code>python retry_costs.py</code>로 실행해요. 알려진 부분의 합계는 가상 크레딧 0.068이고 a3의 출력 비용은 미확인으로 남아야 해요. 성공 시도만 계산한 0.04와 다른 이유가 오류와 시간 초과의 알려진 입력 사용량 때문인지 확인해요.</p>
+
+<p>③ 실패 기록을 제외하는 오류를 재현해요. 성공 행만 남기면 합계는 작아지지만 같은 요청에 사용한 모든 자원을 반영하지 못해요. 원인은 업무 성공 여부를 비용 수집 조건으로 사용한 것이며, 해결은 모든 시도를 모으고 상태별로 나누어 보여주는 거예요.</p>
+
+<p>④ 중복 시도 기록을 추가해 거절되는지 확인해요. 같은 호출을 두 번 계산하면 실패 비용을 포함하는 것과 별개의 과대 집계 문제가 생겨요. 재시도에는 새 ID를 사용하고 동일 결과 재전달은 수집 단계에서 중복 처리해야 해요.</p>
+
+<p>⑤ 누락 범위를 보고서에 적어요. 이 계산에는 캐시 구분, 별도 도구 요금, 구독료, 세금, 할인과 실제 청구 반올림이 없어요. 단가와 자료가 모두 합성이라는 조건을 결과 옆에 유지해요.</p>
+
+<p>⑥ 코드와 입력 시도 목록, 가상 가격표, 계산 결과를 저장해요. 검증 기준은 오류 사용량을 포함하고 미확인을 보존하며 중복을 거절하는 것이에요. 실제 비용으로 전환할 때는 모델·가격 기준일·단가 단위와 공식 청구 규칙을 연결하여 다시 검증해요.</p>
+
+<h2>Q&amp;A</h2>
+
+<h3>Q1. 오류가 나도 항상 요금이 붙나요?</h3>
+
+<p>서비스와 오류 발생 단계에 따라 확인해야 해요.<br />
+이 예제는 합성 계산 정책을 사용해요.<br />
+실제 계약과 사용 기록을 대조하세요.<br />
+모르면 미확인으로 남겨요.<br />
+실패를 자동으로 무료 처리하지 않아요.</p>
+
+<h3>Q2. Decimal이면 청구액이 정확한가요?</h3>
+
+<p>십진 산술을 명확히 표현하는 데 도움이 돼요.<br />
+단가와 사용량의 정확성은 별도예요.<br />
+단위와 반올림 정책도 확인하세요.<br />
+누락 항목이 있으면 전체 금액은 달라져요.<br />
+계산 정확성과 자료 정확성을 구분해요.</p>
+
+<h3>Q3. 부분 합계를 총액으로 표시해도 되나요?</h3>
+
+<p>누락이 있으면 전체로 부르지 않아요.<br />
+알려진 부분 비용이라고 표시하세요.<br />
+미확인 시도와 필드를 함께 적어요.<br />
+추정 보완값은 출처를 구분해요.<br />
+청구 자료가 생기면 다시 대조해요.</p>
+
+<h2>정리: 실패와 재시도를 포함하되 미확인은 남겨요</h2>
+
+<ul>
+<li>모든 시도를 상태와 함께 기록해요.</li>
+<li>단가 단위와 십진 계산 정책을 명시해요.</li>
+<li>부분 비용을 실제 총청구액으로 확대하지 않아요.</li>
+</ul>
+
+<p>다음 글에서는 성공 요청만 집계할 때 비용이 작게 보이는 이유를 살펴봐요. 이 계산 예제를 계측 검증 자료로 저장해두세요.</p>
+
+<p>참고 자료: <a href="https://docs.python.org/3/library/decimal.html">Python Decimal</a>, <a href="https://sre.google/sre-book/monitoring-distributed-systems/">Google SRE 모니터링</a>.</p>
+
+<h2>참고 자료</h2>
+
+<ul>
+<li><a href="https://docs.python.org/3/library/decimal.html">Python Decimal</a></li>
+<li><a href="https://sre.google/sre-book/monitoring-distributed-systems/">Google SRE 모니터링</a></li>
+</ul>
+
+<p>원고 작성 기준일: 2026-09-20. 미래 게시 시 변경 가능한 제품 정보는 다시 확인하세요.</p>

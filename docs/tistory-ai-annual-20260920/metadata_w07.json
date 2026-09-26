@@ -1,0 +1,328 @@
+[
+  {
+    "id": "AI-D043-1",
+    "title": "GitHub Copilot VS Code 설정: 로그인부터 첫 코드 제안 확인까지",
+    "tags": [
+      "GitHubCopilot",
+      "VSCode",
+      "설정",
+      "자동완성",
+      "코드검증"
+    ],
+    "description": "현재 VS Code의 Copilot 설정 흐름을 확인하고 첫 인라인 제안과 실제 코드 검증을 구분합니다.",
+    "sources": [
+      {
+        "title": "VS Code GitHub Copilot 설정 안내",
+        "url": "https://code.visualstudio.com/docs/setup/copilot"
+      },
+      {
+        "title": "VS Code Copilot 인라인 제안 안내",
+        "url": "https://code.visualstudio.com/docs/editing/ai-powered-suggestions"
+      }
+    ],
+    "execution_status": "공식 문서 2026-09-20 확인. 구조·규칙 검사 통과. Copilot/Codex/Claude Code 계정 연결·모델 호출·실제 저장소 커밋 미수행. 본문 실습은 재현 절차이며 미실행."
+  },
+  {
+    "id": "AI-D043-2",
+    "title": "Copilot 자동완성이 안 나올 때: 계정·언어 설정·사용량 순서로 점검하기",
+    "tags": [
+      "GitHubCopilot",
+      "자동완성",
+      "문제해결",
+      "언어설정",
+      "로그"
+    ],
+    "description": "Copilot 제안이 안 보일 때 파일 범위·계정·한도·언어 설정·로그를 차례로 점검합니다.",
+    "sources": [
+      {
+        "title": "VS Code Copilot 인라인 제안 설정",
+        "url": "https://code.visualstudio.com/docs/editing/ai-powered-suggestions"
+      },
+      {
+        "title": "VS Code Copilot 문제 해결 안내",
+        "url": "https://code.visualstudio.com/docs/agents/agent-troubleshooting/faq"
+      },
+      {
+        "title": "GitHub Copilot 일반 문제 해결",
+        "url": "https://docs.github.com/en/copilot/how-tos/troubleshoot-copilot/troubleshoot-common-issues"
+      }
+    ],
+    "execution_status": "공식 문서 2026-09-20 확인. 구조·규칙 검사 통과. Copilot/Codex/Claude Code 계정 연결·모델 호출·실제 저장소 커밋 미수행. 본문 실습은 재현 절차이며 미실행."
+  },
+  {
+    "id": "AI-D044-1",
+    "title": "Copilot 자동완성이 엉뚱할 때: 함수 이름·주석·예시로 맥락 고치기",
+    "tags": [
+      "GitHubCopilot",
+      "프롬프트",
+      "함수계약",
+      "주석",
+      "경계조건"
+    ],
+    "description": "모호한 자동완성을 함수 이름과 입력·출력·예시로 보완하고 평균 함수의 경계 조건을 검토합니다.",
+    "sources": [
+      {
+        "title": "VS Code Copilot 주석과 맥락 활용 안내",
+        "url": "https://code.visualstudio.com/docs/editing/ai-powered-suggestions"
+      },
+      {
+        "title": "Python 예외 정의: ValueError",
+        "url": "https://docs.python.org/3/library/exceptions.html#ValueError"
+      }
+    ],
+    "execution_status": "공식 문서 2026-09-20 확인. 구조·규칙 검사 통과. Copilot/Codex/Claude Code 계정 연결·모델 호출·실제 저장소 커밋 미수행. 본문 실습은 재현 절차이며 미실행."
+  },
+  {
+    "id": "AI-D044-2",
+    "title": "Copilot 제안을 거절하는 기준: 이해한 코드만 받아들이는 습관",
+    "tags": [
+      "GitHubCopilot",
+      "코드리뷰",
+      "제안거절",
+      "부작용",
+      "의존성"
+    ],
+    "description": "제안 수락 전에 요구와 경계·부작용·의존성을 확인하고 보류 이유를 다음 요청에 반영합니다.",
+    "sources": [
+      {
+        "title": "VS Code Copilot 인라인 제안과 부분 수락",
+        "url": "https://code.visualstudio.com/docs/editing/ai-powered-suggestions"
+      },
+      {
+        "title": "GitHub Copilot Chat 질문과 코드 수정 안내",
+        "url": "https://docs.github.com/en/copilot/how-tos/chat-with-copilot/chat-in-ide"
+      }
+    ],
+    "execution_status": "공식 문서 2026-09-20 확인. 구조·규칙 검사 통과. Copilot/Codex/Claude Code 계정 연결·모델 호출·실제 저장소 커밋 미수행. 본문 실습은 재현 절차이며 미실행."
+  },
+  {
+    "id": "AI-D045-1",
+    "title": "Copilot Chat으로 버그 찾기: 오류 메시지와 기대 동작을 함께 전달하기",
+    "tags": [
+      "CopilotChat",
+      "디버깅",
+      "오류재현",
+      "Python",
+      "예외처리"
+    ],
+    "description": "빈 목록 평균 오류를 최소 코드와 기대 동작으로 설명하고 정상 입력까지 재검증합니다.",
+    "sources": [
+      {
+        "title": "GitHub Copilot Chat 코드 설명과 수정 안내",
+        "url": "https://docs.github.com/en/copilot/how-tos/chat-with-copilot/chat-in-ide"
+      },
+      {
+        "title": "Python 내장 예외 공식 문서",
+        "url": "https://docs.python.org/3/library/exceptions.html"
+      }
+    ],
+    "execution_status": "공식 문서 2026-09-20 확인. 구조·규칙 검사 통과. Copilot/Codex/Claude Code 계정 연결·모델 호출·실제 저장소 커밋 미수행. 본문 실습은 재현 절차이며 미실행."
+  },
+  {
+    "id": "AI-D045-2",
+    "title": "AI에게 오류를 질문할 때 필요한 정보: 명령·환경·입력·기대 결과 정리하기",
+    "tags": [
+      "오류질문",
+      "재현정보",
+      "실행환경",
+      "디버깅",
+      "민감정보"
+    ],
+    "description": "AI 오류 질문에 목적·입력·명령·환경·기대와 실제 결과를 담는 재현 양식을 만듭니다.",
+    "sources": [
+      {
+        "title": "GitHub Copilot Chat에 코드 질문하기",
+        "url": "https://docs.github.com/en/copilot/how-tos/chat-with-copilot/chat-in-ide"
+      },
+      {
+        "title": "Python 예외와 오류 정보",
+        "url": "https://docs.python.org/3/library/exceptions.html"
+      }
+    ],
+    "execution_status": "공식 문서 2026-09-20 확인. 구조·규칙 검사 통과. Copilot/Codex/Claude Code 계정 연결·모델 호출·실제 저장소 커밋 미수행. 본문 실습은 재현 절차이며 미실행."
+  },
+  {
+    "id": "AI-D046-1",
+    "title": "Codex CLI 시작하기: 터미널에서 작은 코드 변경 요청하고 확인하기",
+    "tags": [
+      "CodexCLI",
+      "터미널",
+      "코드생성",
+      "권한",
+      "검증기록"
+    ],
+    "description": "Codex CLI의 공식 설치와 시작 흐름을 확인하고 작은 파일 변경과 실행 결과를 검토합니다.",
+    "sources": [
+      {
+        "title": "OpenAI Codex CLI 공식 시작 안내",
+        "url": "https://learn.chatgpt.com/docs/codex/cli"
+      }
+    ],
+    "execution_status": "공식 문서 2026-09-20 확인. 구조·규칙 검사 통과. Copilot/Codex/Claude Code 계정 연결·모델 호출·실제 저장소 커밋 미수행. 본문 실습은 재현 절차이며 미실행."
+  },
+  {
+    "id": "AI-D046-2",
+    "title": "Codex CLI와 Copilot 비교: 터미널과 에디터에서 달라지는 작업 흐름",
+    "tags": [
+      "CodexCLI",
+      "Copilot",
+      "에디터",
+      "작업흐름",
+      "도구비교"
+    ],
+    "description": "CLI와 VS Code 작업을 변경 확인 위치와 테스트 환경·권한·검토 부담으로 비교합니다.",
+    "sources": [
+      {
+        "title": "OpenAI Codex CLI 기능과 검토 흐름",
+        "url": "https://learn.chatgpt.com/docs/codex/cli"
+      },
+      {
+        "title": "VS Code Copilot과 에이전트 개요",
+        "url": "https://code.visualstudio.com/docs/agents/overview"
+      }
+    ],
+    "execution_status": "공식 문서 2026-09-20 확인. 구조·규칙 검사 통과. Copilot/Codex/Claude Code 계정 연결·모델 호출·실제 저장소 커밋 미수행. 본문 실습은 재현 절차이며 미실행."
+  },
+  {
+    "id": "AI-D047-1",
+    "title": "Codex로 Python 테스트 만들기: 요구사항에서 unittest 사례 뽑아내기",
+    "tags": [
+      "Codex",
+      "unittest",
+      "테스트생성",
+      "Python",
+      "경계검사"
+    ],
+    "description": "평균 함수의 독립적인 기대값과 예외·입력 보존 검사를 만들고 실제 검사 수를 확인합니다.",
+    "sources": [
+      {
+        "title": "Python unittest 공식 문서",
+        "url": "https://docs.python.org/3/library/unittest.html"
+      },
+      {
+        "title": "OpenAI Codex CLI 작업과 명령 실행",
+        "url": "https://learn.chatgpt.com/docs/codex/cli"
+      }
+    ],
+    "execution_status": "원고의 Python 두 코드 블록을 메모리에서 실제 실행: 기준 구현 4/4 통과, 합계 반환과 빈목록 0 반환 변형 각각 1개 검사 실패로 탐지. execution_w07.json 증거. Codex 호출·CLI 설정·저장소 수정복원은 미실행."
+  },
+  {
+    "id": "AI-D047-2",
+    "title": "AI가 만든 테스트 검증법: 일부러 틀린 코드를 잡아내는지 확인하기",
+    "tags": [
+      "AI테스트",
+      "테스트검증",
+      "오류주입",
+      "unittest",
+      "기대값"
+    ],
+    "description": "잘못된 합계와 빈 목록 반환 변형을 테스트가 잡는지 확인해 생성 테스트의 탐지력을 검토합니다.",
+    "sources": [
+      {
+        "title": "Python unittest 검사와 실행 공식 문서",
+        "url": "https://docs.python.org/3/library/unittest.html"
+      }
+    ],
+    "execution_status": "원고의 Python 두 코드 블록을 메모리에서 실제 실행: 기준 구현 4/4 통과, 합계 반환과 빈목록 0 반환 변형 각각 1개 검사 실패로 탐지. execution_w07.json 증거. Codex 호출·CLI 설정·저장소 수정복원은 미실행."
+  },
+  {
+    "id": "AI-D048-1",
+    "title": "AI가 만든 코드를 바로 커밋하기 전: 변경 범위와 검증 결과 확인하기",
+    "tags": [
+      "AI코딩",
+      "Git",
+      "커밋검토",
+      "스테이징",
+      "실행검증"
+    ],
+    "description": "AI 생성 코드 커밋 전 변경 범위·실제 테스트·스테이징된 내용을 연결해 확인합니다.",
+    "sources": [
+      {
+        "title": "Git 공식 안내: 변경 상태와 스테이징·커밋",
+        "url": "https://git-scm.com/book/en/v2/Git-Basics-Recording-Changes-to-the-Repository"
+      }
+    ],
+    "execution_status": "공식 문서 2026-09-20 확인. 구조·규칙 검사 통과. Copilot/Codex/Claude Code 계정 연결·모델 호출·실제 저장소 커밋 미수행. 본문 실습은 재현 절차이며 미실행."
+  },
+  {
+    "id": "AI-D048-2",
+    "title": "AI 생성 코드 리뷰의 세 가지 질문: 요구·경계·부작용 확인하기",
+    "tags": [
+      "코드리뷰",
+      "AI생성코드",
+      "요구사항",
+      "경계조건",
+      "부작용"
+    ],
+    "description": "원하는 동작·경계와 실패·주변 상태의 세 질문으로 AI 코드를 검토하고 근거 있는 메모를 만듭니다.",
+    "sources": [
+      {
+        "title": "Git 공식 변경 내용 검토 안내",
+        "url": "https://git-scm.com/book/en/v2/Git-Basics-Recording-Changes-to-the-Repository"
+      },
+      {
+        "title": "Python unittest 동작 검증",
+        "url": "https://docs.python.org/3/library/unittest.html"
+      }
+    ],
+    "execution_status": "공식 문서 2026-09-20 확인. 구조·규칙 검사 통과. Copilot/Codex/Claude Code 계정 연결·모델 호출·실제 저장소 커밋 미수행. 본문 실습은 재현 절차이며 미실행."
+  },
+  {
+    "id": "AI-D049-1",
+    "title": "코딩 AI 3종 비교 기준: Copilot·Codex·Claude Code를 작업 흐름으로 보기",
+    "tags": [
+      "Copilot",
+      "Codex",
+      "ClaudeCode",
+      "도구비교",
+      "검증기준"
+    ],
+    "description": "세 코딩 AI를 동일 과제와 권한·변경·테스트·수정 부담으로 비교할 기록표를 설계합니다.",
+    "sources": [
+      {
+        "title": "VS Code Copilot과 에이전트 개요",
+        "url": "https://code.visualstudio.com/docs/agents/overview"
+      },
+      {
+        "title": "OpenAI Codex CLI 공식 안내",
+        "url": "https://learn.chatgpt.com/docs/codex/cli"
+      },
+      {
+        "title": "Claude Code 공식 개요",
+        "url": "https://code.claude.com/docs/en/overview"
+      }
+    ],
+    "execution_status": "공식 문서 2026-09-20 확인. 구조·규칙 검사 통과. Copilot/Codex/Claude Code 계정 연결·모델 호출·실제 저장소 커밋 미수행. 본문 실습은 재현 절차이며 미실행."
+  },
+  {
+    "id": "AI-D049-2",
+    "title": "내 작업에 맞는 코딩 AI 고르기: 7주차 상황별 복습 퀴즈",
+    "tags": [
+      "코딩AI",
+      "복습퀴즈",
+      "테스트",
+      "도구선택",
+      "변경검토"
+    ],
+    "description": "여섯 상황으로 코딩 AI 작업 방식과 오류 재현·테스트·스테이징 검증 기준을 복습합니다.",
+    "sources": [
+      {
+        "title": "VS Code Copilot 작업 방식 안내",
+        "url": "https://code.visualstudio.com/docs/agents/overview"
+      },
+      {
+        "title": "OpenAI Codex CLI 작업 안내",
+        "url": "https://learn.chatgpt.com/docs/codex/cli"
+      },
+      {
+        "title": "Python unittest 실행과 검사",
+        "url": "https://docs.python.org/3/library/unittest.html"
+      },
+      {
+        "title": "Git 변경 기록 공식 안내",
+        "url": "https://git-scm.com/book/en/v2/Git-Basics-Recording-Changes-to-the-Repository"
+      }
+    ],
+    "execution_status": "공식 문서 2026-09-20 확인. 구조·규칙 검사 통과. Copilot/Codex/Claude Code 계정 연결·모델 호출·실제 저장소 커밋 미수행. 본문 실습은 재현 절차이며 미실행."
+  }
+]

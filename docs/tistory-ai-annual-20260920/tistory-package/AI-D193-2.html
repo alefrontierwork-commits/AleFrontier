@@ -1,0 +1,99 @@
+﻿<p>캐시 적중률이 90%라는 숫자는 요청 열 번 중 아홉 번을 저장된 결과로 처리했다는 뜻이에요. 그 아홉 번이 올바른 사용자와 최신 자료에 맞는 응답이었다는 뜻까지 포함하지는 않아요. LLM 서비스에서는 비용 절감 지표와 답변의 유효성을 분리해서 봐야 잘못된 최적화를 피할 수 있어요.</p>
+
+<blockquote>
+  <p>이 글에서 배울 내용: 전체 적중률, 유효 적중률, 적중 답변의 오류율, 품질 제한을 둔 캐시 정책 비교.</p>
+</blockquote>
+
+<h2>캐시 품질 지표를 나누는 세 가지 방법</h2>
+
+<h3>적중률의 분모를 먼저 고정해요</h3>
+
+<p>전체 요청을 분모로 할지 캐시 후보 요청만 분모로 할지에 따라 숫자가 달라져요. 개인화 요청을 의도적으로 제외한 시스템은 전체 요청 기준 적중률이 낮아질 수 있어요. 그 결과를 캐시가 나쁘다고 해석하면 안전한 제외 정책을 없애는 방향으로 움직일 수 있어요. 전체 요청 수, 후보 수, 조회 수, 적중 수를 각각 남기는 편이 좋아요. 대시보드에 표시할 때는 지표 이름 옆에 분모를 명시해요.</p>
+
+<h3>적중의 유효성을 따로 평가해요</h3>
+
+<p>유효 적중은 단순히 값이 존재하는 것보다 좁은 개념이에요. 이 글에서는 권한 범위와 원본 개정판이 맞고 답변 검사까지 통과한 적중으로 정의할 거예요. 이 정의에 따라 전체 요청 중 유효 적중 비율과 적중 답변 중 오류 비율을 각각 계산할 수 있어요. 검사가 일부 표본에만 적용됐다면 전체 비율처럼 표현하지 말고 표본 크기를 함께 표시해야 해요. 평가 규칙이 바뀌면 이전 숫자와 직접 비교할 수 있는지도 확인해요.</p>
+
+<h3>품질 제한 아래에서 비용을 줄여요</h3>
+
+<p>캐시 허용 범위를 넓히면 저장 결과를 더 자주 쓸 수 있지만 오답 재사용도 늘어날 수 있어요. 따라서 비용이 가장 작은 정책을 바로 고르기보다 품질 기준을 통과한 정책끼리 비교하는 편이 합리적이에요. 권한 범위가 다른 결과를 반환한 사건처럼 허용할 수 없는 오류는 평균값 속에 숨기지 않아요. 응답시간과 비용은 조건을 지킨 뒤 개선할 대상이에요. 이 순서가 있어야 적중률을 높이기 위한 무리한 의미 합치기를 막을 수 있어요.</p>
+
+<h2>실습: 두 정책의 적중률과 유효성을 같은 표에서 비교하기</h2>
+
+<p>모든 요청을 검사할 수 있는 작은 합성 평가셋을 가정해요. 정책 A는 폭넓게 재사용하고 정책 B는 자료 개정판과 범위를 더 엄격히 구분해요. 아래 수치는 방법을 설명하기 위한 예제이며 실제 제품 성능 측정값이 아니에요.</p>
+
+<p>① <code>cache_metrics.py</code> 파일에 다음 코드를 저장해요. <code>invalid_hits</code>는 적중 중 유효성 검사를 통과하지 못한 건수예요.</p>
+
+<div class="codehilite">
+<pre><span></span><code><span class="k">def</span><span class="w"> </span><span class="nf">metrics</span><span class="p">(</span><span class="n">total</span><span class="p">,</span> <span class="n">hits</span><span class="p">,</span> <span class="n">invalid_hits</span><span class="p">):</span>
+    <span class="k">if</span> <span class="ow">not</span> <span class="p">(</span><span class="n">total</span> <span class="o">&gt;</span> <span class="mi">0</span> <span class="ow">and</span> <span class="mi">0</span> <span class="o">&lt;=</span> <span class="n">invalid_hits</span> <span class="o">&lt;=</span> <span class="n">hits</span> <span class="o">&lt;=</span> <span class="n">total</span><span class="p">):</span>
+        <span class="k">raise</span> <span class="ne">ValueError</span><span class="p">(</span><span class="s2">&quot;inconsistent counts&quot;</span><span class="p">)</span>
+    <span class="k">return</span> <span class="p">{</span>
+        <span class="s2">&quot;hit_rate&quot;</span><span class="p">:</span> <span class="n">hits</span> <span class="o">/</span> <span class="n">total</span><span class="p">,</span>
+        <span class="s2">&quot;valid_hit_rate&quot;</span><span class="p">:</span> <span class="p">(</span><span class="n">hits</span> <span class="o">-</span> <span class="n">invalid_hits</span><span class="p">)</span> <span class="o">/</span> <span class="n">total</span><span class="p">,</span>
+        <span class="s2">&quot;invalid_among_hits&quot;</span><span class="p">:</span> <span class="n">invalid_hits</span> <span class="o">/</span> <span class="n">hits</span> <span class="k">if</span> <span class="n">hits</span> <span class="k">else</span> <span class="kc">None</span><span class="p">,</span>
+    <span class="p">}</span>
+
+<span class="n">a</span> <span class="o">=</span> <span class="n">metrics</span><span class="p">(</span><span class="mi">100</span><span class="p">,</span> <span class="mi">90</span><span class="p">,</span> <span class="mi">18</span><span class="p">)</span>
+<span class="n">b</span> <span class="o">=</span> <span class="n">metrics</span><span class="p">(</span><span class="mi">100</span><span class="p">,</span> <span class="mi">75</span><span class="p">,</span> <span class="mi">1</span><span class="p">)</span>
+<span class="k">assert</span> <span class="n">a</span><span class="p">[</span><span class="s2">&quot;hit_rate&quot;</span><span class="p">]</span> <span class="o">&gt;</span> <span class="n">b</span><span class="p">[</span><span class="s2">&quot;hit_rate&quot;</span><span class="p">]</span>
+<span class="k">assert</span> <span class="n">a</span><span class="p">[</span><span class="s2">&quot;valid_hit_rate&quot;</span><span class="p">]</span> <span class="o">&lt;</span> <span class="n">b</span><span class="p">[</span><span class="s2">&quot;valid_hit_rate&quot;</span><span class="p">]</span>
+<span class="k">assert</span> <span class="n">metrics</span><span class="p">(</span><span class="mi">10</span><span class="p">,</span> <span class="mi">0</span><span class="p">,</span> <span class="mi">0</span><span class="p">)[</span><span class="s2">&quot;invalid_among_hits&quot;</span><span class="p">]</span> <span class="ow">is</span> <span class="kc">None</span>
+<span class="nb">print</span><span class="p">(</span><span class="n">a</span><span class="p">)</span>
+<span class="nb">print</span><span class="p">(</span><span class="n">b</span><span class="p">)</span>
+</code></pre>
+</div>
+
+<p>② <code>python cache_metrics.py</code>로 계산해요. 정책 A의 전체 적중률은 90%지만 유효 적중률은 72%예요. 정책 B의 전체 적중률은 75%이고 유효 적중률은 74%이므로 순서가 뒤집혀요.</p>
+
+<p>③ 적중 답변 중 오류 비율을 확인해요. A는 18/90으로 20%, B는 1/75로 약 1.33%예요. 이 숫자만으로 B가 운영에 적합하다는 결론을 내릴 수는 없고 업무의 허용 기준과 오류 성격이 더 필요해요.</p>
+
+<p>④ 실패 입력으로 <code>total=10, hits=12, invalid_hits=0</code>을 넣어봐요. 분자와 분모가 일치하지 않으면 계산 전에 오류가 나야 해요. 로그 집계 기간이나 필터가 다를 때도 이런 모순이 생길 수 있으므로 지표 코드에서 일관성을 검사해요.</p>
+
+<p>⑤ 적중이 없는 경우의 값을 검토해요. 오류 적중률의 분모가 0이므로 예제는 <code>None</code>을 반환해요. 이를 0%로 표시하면 검사가 이루어져서 오류가 없었던 것처럼 보일 수 있으므로 화면에는 “해당 없음”으로 표현하는 것이 더 정확해요.</p>
+
+<p>⑥ 정책 선택표에 비용과 지연 시간을 추가하되 먼저 품질 기준을 적어요. 예를 들어 권한 오류 0건이라는 제한과 문서 최신성 기준을 정한 뒤 통과한 정책끼리 비교해요. 결과물에는 합성 데이터라는 표시, 각 분모, 검사 범위, 선택 이유를 함께 남겨요.</p>
+
+<p>이 계산은 유효성 라벨이 정확하다는 전제에 기대고 있어요. 라벨을 모델 하나의 판단으로 자동 부여했다면 평가 오류가 섞일 수 있어요. 중요한 실패는 원본 개정판과 권한 기록으로 확인하고 답변 내용은 별도 표본 검토를 거치는 방식으로 평가 근거를 보강하세요.</p>
+
+<h2>Q&amp;A</h2>
+
+<h3>Q1. 유효 적중률이 높으면 캐시 정책이 항상 좋은가요?</h3>
+
+<p>유효 적중률도 전체 판단의 일부예요.<br />
+놓친 요청의 생성 비용과 저장소 비용이 남아 있어요.<br />
+오류 유형에 따라 심각도도 달라요.<br />
+권한 침해처럼 따로 다뤄야 할 사건은 평균 지표에 묻히지 않게 해요.<br />
+품질 제한과 비용·속도 비교를 함께 보세요.</p>
+
+<h3>Q2. 일부 응답만 검토해도 계산할 수 있나요?</h3>
+
+<p>표본 안에서의 비율은 계산할 수 있어요.<br />
+다만 검토한 건수와 표본 추출 방법을 같이 적어야 해요.<br />
+불만이 들어온 응답만 검사하면 전체 비율을 대표하지 못해요.<br />
+요청 유형별로 고르게 뽑는 등 평가 목적에 맞는 설계가 필요해요.<br />
+표본 결과와 전체 로그 집계를 섞지 마세요.</p>
+
+<h3>Q3. 유효하지 않은 적중은 모두 삭제하면 되나요?</h3>
+
+<p>삭제는 현재 항목을 제거하는 조치예요.<br />
+키 규칙이나 자료 연결이 잘못됐으면 같은 오류가 다시 생겨요.<br />
+오류를 권한·버전·출력 형식·내용으로 나누어 원인을 찾아요.<br />
+그다음 재발을 막는 검사와 수정안을 연결하세요.<br />
+삭제 건수만으로 품질 문제가 해결됐다고 판단하지 않아요.</p>
+
+<h2>정리: 적중률에 유효성이라는 조건을 붙여요</h2>
+
+<ul>
+<li>전체 요청과 후보 요청의 분모를 구분해요.</li>
+<li>유효 적중과 오류 적중을 따로 계산해요.</li>
+<li>품질 기준을 통과한 정책끼리 비용을 비교해요.</li>
+</ul>
+
+<p>이 글이 도움이 됐다면 북마크해두세요! 다음 글에서는 캐시 제외 조건과 운영 규칙을 재사용 가능한 문서로 묶어볼 거예요.</p>
+
+<h2>참고 자료</h2>
+
+<p>예제 코드·정책표·판단 사례는 설명을 위한 자체 설계입니다. 외부 운영 성과나 공식 제품 구현으로 제시하지 않습니다.</p>
+
+<p>원고 작성 기준일: 2026-09-20. 미래 게시 시 변경 가능한 제품 정보는 다시 확인하세요.</p>

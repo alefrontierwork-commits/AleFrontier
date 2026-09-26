@@ -1,0 +1,223 @@
+{
+  "hub": {
+    "id": "3e1ae940-8624-810f-a596-e48eef4857f3",
+    "url": "https://app.notion.com/p/3e1ae9408624810fa596e48eef4857f3?pvs=204",
+    "properties": {
+      "title": "W21 본문 원고 · Day141~147 · 티스토리 14편"
+    }
+  },
+  "pages": [
+    {
+      "id": "3e1ae940-8624-81b9-a068-fe987d1e50e8",
+      "url": "https://app.notion.com/p/3e1ae940862481b9a068fe987d1e50e8?pvs=204",
+      "properties": {
+        "title": "AI-D141-1 | 장기 메모리 설계: 무엇을 한 건으로 저장하고 어떤 조건으로 검색할까"
+      }
+    },
+    {
+      "id": "3e1ae940-8624-81b5-83cc-e0c9011a4009",
+      "url": "https://app.notion.com/p/3e1ae940862481b583cce0c9011a4009?pvs=204",
+      "properties": {
+        "title": "AI-D141-2 | 장기 기억과 문서 검색의 경계: 저장한 선호와 원문 규정을 다르게 다루기"
+      }
+    },
+    {
+      "id": "3e1ae940-8624-81b8-84dd-d562dfe866bb",
+      "url": "https://app.notion.com/p/3e1ae940862481b884ddd562dfe866bb?pvs=204",
+      "properties": {
+        "title": "AI-D142-1 | 장기 메모리 유효기간 검사: 출처와 시간대를 함께 저장하기"
+      }
+    },
+    {
+      "id": "3e1ae940-8624-813c-86bd-efbadf5e64f0",
+      "url": "https://app.notion.com/p/3e1ae9408624813c86bdefbadf5e64f0?pvs=204",
+      "properties": {
+        "title": "AI-D142-2 | 메모리 중요도 판단: 자주 나온 정보가 반드시 중요한 것은 아니에요"
+      }
+    },
+    {
+      "id": "3e1ae940-8624-81f5-9d47-dd935c2e81a9",
+      "url": "https://app.notion.com/p/3e1ae940862481f59d47dd935c2e81a9?pvs=204",
+      "properties": {
+        "title": "AI-D143-1 | 필요한 장기 기억만 검색하기: 자격 필터와 관련성 순위를 분리한 Python 예제"
+      }
+    },
+    {
+      "id": "3e1ae940-8624-81a7-a62c-c85c19231932",
+      "url": "https://app.notion.com/p/3e1ae940862481a7a62cc85c19231932?pvs=204",
+      "properties": {
+        "title": "AI-D143-2 | 비슷한 문장과 관련 있는 기억의 차이: 검색 결과를 그대로 쓰면 안 되는 이유"
+      }
+    },
+    {
+      "id": "3e1ae940-8624-81b1-9443-c38712acd5dc",
+      "url": "https://app.notion.com/p/3e1ae940862481b19443c38712acd5dc?pvs=204",
+      "properties": {
+        "title": "AI-D144-1 | 삭제·만료 반영 테스트: 캐시된 검색 후보를 다시 검증하는 방법"
+      }
+    },
+    {
+      "id": "3e1ae940-8624-818c-b83d-f362d5ba8dbd",
+      "url": "https://app.notion.com/p/3e1ae9408624818cb83df362d5ba8dbd?pvs=204",
+      "properties": {
+        "title": "AI-D144-2 | 기억을 수정했는데 옛 답이 나오는 이유: 원장·검색·문맥을 차례로 확인하기"
+      }
+    },
+    {
+      "id": "3e1ae940-8624-81ff-a827-c09b8e99be4a",
+      "url": "https://app.notion.com/p/3e1ae940862481ffa827c09b8e99be4a?pvs=204",
+      "properties": {
+        "title": "AI-D145-1 | 메모리 충돌 해결 규칙: 같은 항목의 다른 값을 임의로 합치지 않기"
+      }
+    },
+    {
+      "id": "3e1ae940-8624-8156-9519-c3908fe975b9",
+      "url": "https://app.notion.com/p/3e1ae940862481569519c3908fe975b9?pvs=204",
+      "properties": {
+        "title": "AI-D145-2 | 확인된 기억과 추출된 기억의 차이: 출처가 있어도 확정값은 아닐 수 있어요"
+      }
+    },
+    {
+      "id": "3e1ae940-8624-8192-9627-dadf1ad20c2f",
+      "url": "https://app.notion.com/p/3e1ae940862481929627dadf1ad20c2f?pvs=204",
+      "properties": {
+        "title": "AI-D146-1 | 장기 메모리와 실행기 연결: 현재 유효한 근거가 있을 때만 로컬 초안 만들기"
+      }
+    },
+    {
+      "id": "3e1ae940-8624-811d-921b-e196bcd16dd1",
+      "url": "https://app.notion.com/p/3e1ae9408624811d921be196bcd16dd1?pvs=204",
+      "properties": {
+        "title": "AI-D146-2 | 메모리가 답변 품질을 낮추는 상황: 오래된 정보와 불필요한 문맥을 점검하기"
+      }
+    },
+    {
+      "id": "3e1ae940-8624-81f2-bc8c-d1e4377af88e",
+      "url": "https://app.notion.com/p/3e1ae940862481f2bc8cd1e4377af88e?pvs=204",
+      "properties": {
+        "title": "AI-D147-1 | 장기 메모리 프로젝트 정리: 삭제·만료·출처 검사의 재현 범위"
+      }
+    },
+    {
+      "id": "3e1ae940-8624-8194-b637-cc4643f68307",
+      "url": "https://app.notion.com/p/3e1ae94086248194b637cc4643f68307?pvs=204",
+      "properties": {
+        "title": "AI-D147-2 | 장기 메모리 판단 퀴즈: 만료·삭제·충돌을 구분하는 다섯 상황"
+      }
+    }
+  ],
+  "readback": [
+    {
+      "id": "3e1ae940-8624-81b9-a068-fe987d1e50e8",
+      "qa": 3,
+      "exercise": true,
+      "settings": true,
+      "conclusion": true,
+      "truncated": false
+    },
+    {
+      "id": "3e1ae940-8624-81b5-83cc-e0c9011a4009",
+      "qa": 3,
+      "exercise": true,
+      "settings": true,
+      "conclusion": true,
+      "truncated": false
+    },
+    {
+      "id": "3e1ae940-8624-81b8-84dd-d562dfe866bb",
+      "qa": 3,
+      "exercise": true,
+      "settings": true,
+      "conclusion": true,
+      "truncated": false
+    },
+    {
+      "id": "3e1ae940-8624-813c-86bd-efbadf5e64f0",
+      "qa": 3,
+      "exercise": true,
+      "settings": true,
+      "conclusion": true,
+      "truncated": false
+    },
+    {
+      "id": "3e1ae940-8624-81f5-9d47-dd935c2e81a9",
+      "qa": 3,
+      "exercise": true,
+      "settings": true,
+      "conclusion": true,
+      "truncated": false
+    },
+    {
+      "id": "3e1ae940-8624-81a7-a62c-c85c19231932",
+      "qa": 3,
+      "exercise": true,
+      "settings": true,
+      "conclusion": true,
+      "truncated": false
+    },
+    {
+      "id": "3e1ae940-8624-81b1-9443-c38712acd5dc",
+      "qa": 3,
+      "exercise": true,
+      "settings": true,
+      "conclusion": true,
+      "truncated": false
+    },
+    {
+      "id": "3e1ae940-8624-818c-b83d-f362d5ba8dbd",
+      "qa": 3,
+      "exercise": true,
+      "settings": true,
+      "conclusion": true,
+      "truncated": false
+    },
+    {
+      "id": "3e1ae940-8624-81ff-a827-c09b8e99be4a",
+      "qa": 3,
+      "exercise": true,
+      "settings": true,
+      "conclusion": true,
+      "truncated": false
+    },
+    {
+      "id": "3e1ae940-8624-8156-9519-c3908fe975b9",
+      "qa": 3,
+      "exercise": true,
+      "settings": true,
+      "conclusion": true,
+      "truncated": false
+    },
+    {
+      "id": "3e1ae940-8624-8192-9627-dadf1ad20c2f",
+      "qa": 3,
+      "exercise": true,
+      "settings": true,
+      "conclusion": true,
+      "truncated": false
+    },
+    {
+      "id": "3e1ae940-8624-811d-921b-e196bcd16dd1",
+      "qa": 3,
+      "exercise": true,
+      "settings": true,
+      "conclusion": true,
+      "truncated": false
+    },
+    {
+      "id": "3e1ae940-8624-81f2-bc8c-d1e4377af88e",
+      "qa": 3,
+      "exercise": true,
+      "settings": true,
+      "conclusion": true,
+      "truncated": false
+    },
+    {
+      "id": "3e1ae940-8624-8194-b637-cc4643f68307",
+      "qa": 3,
+      "exercise": true,
+      "settings": true,
+      "conclusion": true,
+      "truncated": false
+    }
+  ]
+}

@@ -1,0 +1,223 @@
+{
+  "hub": {
+    "id": "3e1ae940-8624-814d-b7b8-c0a83e1c3579",
+    "url": "https://app.notion.com/p/3e1ae9408624814db7b8c0a83e1c3579?pvs=204",
+    "properties": {
+      "title": "W22 본문 원고 · Day148~154 · 티스토리 14편"
+    }
+  },
+  "pages": [
+    {
+      "id": "3e1ae940-8624-81ac-8b98-f3689c425de9",
+      "url": "https://app.notion.com/p/3e1ae940862481ac8b98f3689c425de9?pvs=204",
+      "properties": {
+        "title": "AI-D148-1 | RAG 검색 평가셋 만들기: 질문과 정답 문서와 근거 구간을 연결하기"
+      }
+    },
+    {
+      "id": "3e1ae940-8624-816b-9699-c82cd1666d45",
+      "url": "https://app.notion.com/p/3e1ae9408624816b9699c82cd1666d45?pvs=204",
+      "properties": {
+        "title": "AI-D148-2 | RAG 평가에서 검색과 답변을 나누는 이유: 정답 문서를 찾아도 답이 틀릴 수 있어요"
+      }
+    },
+    {
+      "id": "3e1ae940-8624-813f-a78d-e376de3f7785",
+      "url": "https://app.notion.com/p/3e1ae9408624813fa78de376de3f7785?pvs=204",
+      "properties": {
+        "title": "AI-D149-1 | 청크 크기와 중첩 비교: 근거 문장이 경계에서 잘리는지 검사하기"
+      }
+    },
+    {
+      "id": "3e1ae940-8624-81f2-8587-f63b06be2e55",
+      "url": "https://app.notion.com/p/3e1ae940862481f28587f63b06be2e55?pvs=204",
+      "properties": {
+        "title": "AI-D149-2 | 긴 청크가 항상 좋은 것은 아니에요: 근거 보존과 문맥 잡음 비교하기"
+      }
+    },
+    {
+      "id": "3e1ae940-8624-81af-a5b0-f1da9a1d7cc9",
+      "url": "https://app.notion.com/p/3e1ae940862481afa5b0f1da9a1d7cc9?pvs=204",
+      "properties": {
+        "title": "AI-D150-1 | 키워드와 벡터 검색 비교: 같은 문서 식별자로 순위와 근거를 기록하기"
+      }
+    },
+    {
+      "id": "3e1ae940-8624-818a-903a-fccefe6df703",
+      "url": "https://app.notion.com/p/3e1ae9408624818a903afccefe6df703?pvs=204",
+      "properties": {
+        "title": "AI-D150-2 | 검색 결과 개수 늘리기: 재현율과 잡음과 입력 비용을 함께 보기"
+      }
+    },
+    {
+      "id": "3e1ae940-8624-813d-a4ae-f25350866e98",
+      "url": "https://app.notion.com/p/3e1ae9408624813da4aef25350866e98?pvs=204",
+      "properties": {
+        "title": "AI-D151-1 | 정답 문서가 없는 질문 테스트: 근거 없는 답변을 평가에서 분리하기"
+      }
+    },
+    {
+      "id": "3e1ae940-8624-8133-b712-f3e086067f15",
+      "url": "https://app.notion.com/p/3e1ae94086248133b712f3e086067f15?pvs=204",
+      "properties": {
+        "title": "AI-D151-2 | 검색 점수는 사실 신뢰도가 아니에요: 유사도와 근거 검증을 구분하기"
+      }
+    },
+    {
+      "id": "3e1ae940-8624-81ac-8046-ea67ef6de211",
+      "url": "https://app.notion.com/p/3e1ae940862481ac8046ea67ef6de211?pvs=204",
+      "properties": {
+        "title": "AI-D152-1 | 검색 실험 기록 만들기: 데이터·설정·평가 단위를 해시로 연결하기"
+      }
+    },
+    {
+      "id": "3e1ae940-8624-8106-ba86-fa956bd5bb23",
+      "url": "https://app.notion.com/p/3e1ae94086248106ba86fa956bd5bb23?pvs=204",
+      "properties": {
+        "title": "AI-D152-2 | 검색 설정 과적합: 같은 질문으로 계속 고르면 생기는 문제"
+      }
+    },
+    {
+      "id": "3e1ae940-8624-810a-8eda-ea5de8d35023",
+      "url": "https://app.notion.com/p/3e1ae9408624810a8edaea5de8d35023?pvs=204",
+      "properties": {
+        "title": "AI-D153-1 | 검색 평가를 답변 단계에 연결하기: 찾은 근거가 실제 문맥에 들어갔는지 확인하기"
+      }
+    },
+    {
+      "id": "3e1ae940-8624-8191-8870-cd5396ed3187",
+      "url": "https://app.notion.com/p/3e1ae940862481918870cd5396ed3187?pvs=204",
+      "properties": {
+        "title": "AI-D153-2 | 검색 개선이 답변 개선으로 이어지지 않을 때: 근거 전달과 사용을 점검하기"
+      }
+    },
+    {
+      "id": "3e1ae940-8624-818d-8dda-c24eae7fe2a4",
+      "url": "https://app.notion.com/p/3e1ae9408624818d8ddac24eae7fe2a4?pvs=204",
+      "properties": {
+        "title": "AI-D154-1 | RAG 검색 평가 프로젝트 정리: 청킹·순위·근거 전달의 검증 기록"
+      }
+    },
+    {
+      "id": "3e1ae940-8624-814e-b447-c9f29aa76ce7",
+      "url": "https://app.notion.com/p/3e1ae9408624814eb447c9f29aa76ce7?pvs=204",
+      "properties": {
+        "title": "AI-D154-2 | RAG 검색 평가 퀴즈: 청킹·유사도·평가 누출을 구분하는 다섯 상황"
+      }
+    }
+  ],
+  "readback": [
+    {
+      "id": "3e1ae940-8624-81ac-8b98-f3689c425de9",
+      "qa": 3,
+      "exercise": true,
+      "settings": true,
+      "conclusion": true,
+      "truncated": false
+    },
+    {
+      "id": "3e1ae940-8624-816b-9699-c82cd1666d45",
+      "qa": 3,
+      "exercise": true,
+      "settings": true,
+      "conclusion": true,
+      "truncated": false
+    },
+    {
+      "id": "3e1ae940-8624-813f-a78d-e376de3f7785",
+      "qa": 3,
+      "exercise": true,
+      "settings": true,
+      "conclusion": true,
+      "truncated": false
+    },
+    {
+      "id": "3e1ae940-8624-81f2-8587-f63b06be2e55",
+      "qa": 3,
+      "exercise": true,
+      "settings": true,
+      "conclusion": true,
+      "truncated": false
+    },
+    {
+      "id": "3e1ae940-8624-81af-a5b0-f1da9a1d7cc9",
+      "qa": 3,
+      "exercise": true,
+      "settings": true,
+      "conclusion": true,
+      "truncated": false
+    },
+    {
+      "id": "3e1ae940-8624-818a-903a-fccefe6df703",
+      "qa": 3,
+      "exercise": true,
+      "settings": true,
+      "conclusion": true,
+      "truncated": false
+    },
+    {
+      "id": "3e1ae940-8624-813d-a4ae-f25350866e98",
+      "qa": 3,
+      "exercise": true,
+      "settings": true,
+      "conclusion": true,
+      "truncated": false
+    },
+    {
+      "id": "3e1ae940-8624-8133-b712-f3e086067f15",
+      "qa": 3,
+      "exercise": true,
+      "settings": true,
+      "conclusion": true,
+      "truncated": false
+    },
+    {
+      "id": "3e1ae940-8624-81ac-8046-ea67ef6de211",
+      "qa": 3,
+      "exercise": true,
+      "settings": true,
+      "conclusion": true,
+      "truncated": false
+    },
+    {
+      "id": "3e1ae940-8624-8106-ba86-fa956bd5bb23",
+      "qa": 3,
+      "exercise": true,
+      "settings": true,
+      "conclusion": true,
+      "truncated": false
+    },
+    {
+      "id": "3e1ae940-8624-810a-8eda-ea5de8d35023",
+      "qa": 3,
+      "exercise": true,
+      "settings": true,
+      "conclusion": true,
+      "truncated": false
+    },
+    {
+      "id": "3e1ae940-8624-8191-8870-cd5396ed3187",
+      "qa": 3,
+      "exercise": true,
+      "settings": true,
+      "conclusion": true,
+      "truncated": false
+    },
+    {
+      "id": "3e1ae940-8624-818d-8dda-c24eae7fe2a4",
+      "qa": 3,
+      "exercise": true,
+      "settings": true,
+      "conclusion": true,
+      "truncated": false
+    },
+    {
+      "id": "3e1ae940-8624-814e-b447-c9f29aa76ce7",
+      "qa": 3,
+      "exercise": true,
+      "settings": true,
+      "conclusion": true,
+      "truncated": false
+    }
+  ]
+}

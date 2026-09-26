@@ -1,0 +1,344 @@
+[
+  {
+    "id": "AI-D127-1",
+    "title": "에이전트 실행 상태 설계: 중단 후 재개하려면 무엇을 저장해야 할까",
+    "tags": [
+      "AI에이전트",
+      "LLM",
+      "체크포인트",
+      "실행상태",
+      "복구설계"
+    ],
+    "description": "체크포인트에 작업·입력·완료 결과를 연결하고 재개에 필요한 최소 필드를 설계합니다.",
+    "sources": [
+      {
+        "title": "W3C SCXML 데이터 모델",
+        "url": "https://www.w3.org/TR/scxml/#data-module"
+      },
+      {
+        "title": "Python JSON 문서",
+        "url": "https://docs.python.org/3/library/json.html"
+      }
+    ],
+    "execution_status": "document_exercise; external_operations_not_performed; structure_checks_passed"
+  },
+  {
+    "id": "AI-D127-2",
+    "title": "대화 기록과 실행 상태의 차이: “완료했어요”만으로 재개하면 안 되는 이유",
+    "tags": [
+      "AI에이전트",
+      "LLM",
+      "대화기록",
+      "실행증거",
+      "상태관리"
+    ],
+    "description": "대화의 완료 주장과 실행 증거를 구분하고 기록이 어긋날 때의 복구 판단을 비교합니다.",
+    "sources": [
+      {
+        "title": "W3C SCXML 상태 전이",
+        "url": "https://www.w3.org/TR/scxml/#transition"
+      },
+      {
+        "title": "Python JSON 문서",
+        "url": "https://docs.python.org/3/library/json.html"
+      }
+    ],
+    "execution_status": "document_exercise; external_operations_not_performed; structure_checks_passed"
+  },
+  {
+    "id": "AI-D128-1",
+    "title": "Python 체크포인트 저장: 노드 결과와 완료 표시를 한 파일에 기록하기",
+    "tags": [
+      "AI에이전트",
+      "LLM",
+      "Python",
+      "JSON저장",
+      "체크포인트"
+    ],
+    "description": "Python으로 결과와 완료 상태를 JSON에 저장하고 재읽기와 저장 실패 시 기존 파일 보존을 검사합니다.",
+    "sources": [
+      {
+        "title": "Python os.replace",
+        "url": "https://docs.python.org/3/library/os.html#os.replace"
+      },
+      {
+        "title": "Python JSON",
+        "url": "https://docs.python.org/3/library/json.html"
+      },
+      {
+        "title": "Python tempfile",
+        "url": "https://docs.python.org/3/library/tempfile.html"
+      }
+    ],
+    "execution_status": "inline_python_executed_passed; Python 3.12; local synthetic fixtures only; see verification_w19.json"
+  },
+  {
+    "id": "AI-D128-2",
+    "title": "체크포인트 저장 시점: 복구할 때 다시 해야 하는 일을 계산하는 방법",
+    "tags": [
+      "AI에이전트",
+      "LLM",
+      "저장시점",
+      "복구비용",
+      "장애대응"
+    ],
+    "description": "노드별 저장 시점에 따른 재계산 범위를 비교하고 외부 변경의 불확실성을 구분합니다.",
+    "sources": [
+      {
+        "title": "SQLite 원자적 커밋 설명",
+        "url": "https://sqlite.org/atomiccommit.html"
+      },
+      {
+        "title": "HTTP 멱등 메서드",
+        "url": "https://www.rfc-editor.org/rfc/rfc9110.html#name-idempotent-methods"
+      }
+    ],
+    "execution_status": "document_exercise; external_operations_not_performed; structure_checks_passed"
+  },
+  {
+    "id": "AI-D129-1",
+    "title": "Python 작업 재개: 완료한 노드를 건너뛰고 다음 단계부터 실행하기",
+    "tags": [
+      "AI에이전트",
+      "LLM",
+      "Python",
+      "작업재개",
+      "중복실행"
+    ],
+    "description": "저장된 완료 결과를 읽고 미완료 노드만 실행하며 호출 기록으로 중복 계산 방지를 검사합니다.",
+    "sources": [
+      {
+        "title": "Python JSON",
+        "url": "https://docs.python.org/3/library/json.html"
+      },
+      {
+        "title": "Python copy",
+        "url": "https://docs.python.org/3/library/copy.html"
+      }
+    ],
+    "execution_status": "inline_python_executed_passed; Python 3.12; local synthetic fixtures only; see verification_w19.json"
+  },
+  {
+    "id": "AI-D129-2",
+    "title": "오래된 체크포인트 문제: 입력과 처리 규칙이 바뀌었을 때 재개 판단하기",
+    "tags": [
+      "AI에이전트",
+      "LLM",
+      "입력해시",
+      "버전관리",
+      "상태복구"
+    ],
+    "description": "입력 해시·처리 규칙·저장 스키마를 나눠 오래된 체크포인트의 재사용 여부를 판단합니다.",
+    "sources": [
+      {
+        "title": "Python hashlib",
+        "url": "https://docs.python.org/3/library/hashlib.html"
+      },
+      {
+        "title": "Python JSON",
+        "url": "https://docs.python.org/3/library/json.html"
+      }
+    ],
+    "execution_status": "document_exercise; external_operations_not_performed; structure_checks_passed"
+  },
+  {
+    "id": "AI-D130-1",
+    "title": "Python 강제 종료 테스트: 체크포인트를 새 프로세스에서 읽어보기",
+    "tags": [
+      "AI에이전트",
+      "LLM",
+      "Python",
+      "프로세스복구",
+      "장애테스트"
+    ],
+    "description": "테스트 자식 프로세스를 저장 후 종료하고 새 프로세스의 재개 결과와 호출 횟수를 확인합니다.",
+    "sources": [
+      {
+        "title": "Python subprocess",
+        "url": "https://docs.python.org/3/library/subprocess.html"
+      },
+      {
+        "title": "Python os._exit",
+        "url": "https://docs.python.org/3/library/os.html#os._exit"
+      }
+    ],
+    "execution_status": "inline_python_executed_passed; Python 3.12; local synthetic fixtures only; see verification_w19.json"
+  },
+  {
+    "id": "AI-D130-2",
+    "title": "체크포인트 복구 판단: 재개할 오류와 다시 계산할 오류를 나누는 법",
+    "tags": [
+      "AI에이전트",
+      "LLM",
+      "오류분류",
+      "부분복구",
+      "재시도"
+    ],
+    "description": "결과 유효성과 외부 실행의 불확실성을 기준으로 재개·부분 재계산·조회 순서를 정합니다.",
+    "sources": [
+      {
+        "title": "HTTP 멱등 메서드",
+        "url": "https://www.rfc-editor.org/rfc/rfc9110.html#name-idempotent-methods"
+      },
+      {
+        "title": "W3C SCXML 상태 전이",
+        "url": "https://www.w3.org/TR/scxml/#transition"
+      }
+    ],
+    "execution_status": "document_exercise; external_operations_not_performed; structure_checks_passed"
+  },
+  {
+    "id": "AI-D131-1",
+    "title": "체크포인트 스키마 버전 관리: 이전 상태를 검증하고 변환하는 방법",
+    "tags": [
+      "AI에이전트",
+      "LLM",
+      "스키마변환",
+      "Python",
+      "데이터검증"
+    ],
+    "description": "명시적 스키마 변환으로 이전 상태의 의미를 보존하고 알 수 없는 버전과 모순된 값을 차단합니다.",
+    "sources": [
+      {
+        "title": "Python JSON",
+        "url": "https://docs.python.org/3/library/json.html"
+      },
+      {
+        "title": "Python copy",
+        "url": "https://docs.python.org/3/library/copy.html"
+      }
+    ],
+    "execution_status": "inline_python_executed_passed; Python 3.12; local synthetic fixtures only; see verification_w19.json"
+  },
+  {
+    "id": "AI-D131-2",
+    "title": "체크포인트 보관 정책: 오래된 실행 상태를 계속 쌓아두면 생기는 문제",
+    "tags": [
+      "AI에이전트",
+      "LLM",
+      "보관정책",
+      "산출물관리",
+      "상태정리"
+    ],
+    "description": "실행 상태와 완료 이력을 구분하고 참조 관계를 고려한 보관 정책과 정리 후보표를 만듭니다.",
+    "sources": [
+      {
+        "title": "W3C SCXML 데이터 모델",
+        "url": "https://www.w3.org/TR/scxml/#data-module"
+      },
+      {
+        "title": "Python pathlib",
+        "url": "https://docs.python.org/3/library/pathlib.html"
+      }
+    ],
+    "execution_status": "document_exercise; external_operations_not_performed; structure_checks_passed"
+  },
+  {
+    "id": "AI-D132-1",
+    "title": "체크포인트 실행기 만들기: SQLite에 저장하고 완료 노드 재실행 막기",
+    "tags": [
+      "AI에이전트",
+      "LLM",
+      "SQLite",
+      "Python",
+      "작업실행기"
+    ],
+    "description": "SQLite에 노드 완료 상태를 저장하고 중단 후 재개·완료 재호출·입력 변경 차단을 검증합니다.",
+    "sources": [
+      {
+        "title": "Python sqlite3",
+        "url": "https://docs.python.org/3/library/sqlite3.html"
+      },
+      {
+        "title": "SQLite 원자적 커밋",
+        "url": "https://sqlite.org/atomiccommit.html"
+      },
+      {
+        "title": "Python hashlib",
+        "url": "https://docs.python.org/3/library/hashlib.html"
+      }
+    ],
+    "execution_status": "inline_python_executed_passed; Python 3.12; local synthetic fixtures only; see verification_w19.json"
+  },
+  {
+    "id": "AI-D132-2",
+    "title": "체크포인트 저장소 선택: JSON 파일과 SQLite를 비교하는 기준",
+    "tags": [
+      "AI에이전트",
+      "LLM",
+      "JSON",
+      "SQLite",
+      "저장소설계"
+    ],
+    "description": "작성자 수·일관성 단위·조회 요구를 기준으로 JSON 파일과 SQLite 저장 방식을 비교합니다.",
+    "sources": [
+      {
+        "title": "Python sqlite3",
+        "url": "https://docs.python.org/3/library/sqlite3.html"
+      },
+      {
+        "title": "SQLite 원자적 커밋",
+        "url": "https://sqlite.org/atomiccommit.html"
+      },
+      {
+        "title": "Python JSON",
+        "url": "https://docs.python.org/3/library/json.html"
+      }
+    ],
+    "execution_status": "document_exercise; external_operations_not_performed; structure_checks_passed"
+  },
+  {
+    "id": "AI-D133-1",
+    "title": "체크포인트 프로젝트 정리: 저장·재개 검증 기록과 아직 남은 한계",
+    "tags": [
+      "AI에이전트",
+      "LLM",
+      "프로젝트정리",
+      "검증기록",
+      "체크포인트"
+    ],
+    "description": "다섯 로컬 예제의 산출물과 관찰 근거를 연결하고 프로세스 복구와 운영 내구성의 범위를 나눕니다.",
+    "sources": [
+      {
+        "title": "Python unittest 검사 개념",
+        "url": "https://docs.python.org/3/library/unittest.html"
+      },
+      {
+        "title": "Python subprocess",
+        "url": "https://docs.python.org/3/library/subprocess.html"
+      },
+      {
+        "title": "Python sqlite3",
+        "url": "https://docs.python.org/3/library/sqlite3.html"
+      }
+    ],
+    "execution_status": "document_exercise; external_operations_not_performed; structure_checks_passed"
+  },
+  {
+    "id": "AI-D133-2",
+    "title": "체크포인트 판단 퀴즈: 저장·변경·중복 실행을 구분하는 다섯 상황",
+    "tags": [
+      "AI에이전트",
+      "LLM",
+      "체크포인트퀴즈",
+      "실행상태",
+      "복구판단"
+    ],
+    "description": "완료 결과 누락·입력 규칙 변경·외부 응답 단절 등 다섯 상황으로 체크포인트 판단을 점검합니다.",
+    "sources": [
+      {
+        "title": "W3C SCXML 상태 전이",
+        "url": "https://www.w3.org/TR/scxml/#transition"
+      },
+      {
+        "title": "Python subprocess",
+        "url": "https://docs.python.org/3/library/subprocess.html"
+      },
+      {
+        "title": "HTTP 멱등 메서드",
+        "url": "https://www.rfc-editor.org/rfc/rfc9110.html#name-idempotent-methods"
+      }
+    ],
+    "execution_status": "document_exercise; external_operations_not_performed; structure_checks_passed"
+  }
+]

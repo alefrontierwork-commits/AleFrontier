@@ -1,0 +1,324 @@
+[
+  {
+    "id": "AI-D162-1",
+    "title": "LLM 판정기 채점 기준 만들기: 좋은 답변이라는 말부터 구체화해요",
+    "tags": [
+      "AI에이전트",
+      "LLM",
+      "채점기준",
+      "판정설계",
+      "루브릭"
+    ],
+    "description": "좋은 답변이라는 추상적 지시를 관찰 가능한 채점 항목과 점수 수준, 보류 조건으로 바꾸어요.",
+    "sources": [
+      {
+        "title": "Anthropic 에이전트 평가",
+        "url": "https://www.anthropic.com/engineering/demystifying-evals-for-ai-agents"
+      }
+    ],
+    "execution_status": "document_exercise; judge_model_and_production_execution_not_performed; structure_checks_passed"
+  },
+  {
+    "id": "AI-D162-2",
+    "title": "LLM 판정 점수 검증하기: 평가 결과도 확인이 필요한 출력이에요",
+    "tags": [
+      "AI에이전트",
+      "LLM",
+      "판정검증",
+      "일치도",
+      "평가한계"
+    ],
+    "description": "판정 모델의 출력도 검증 대상임을 이해하고 형식 검사와 사람 기준 대조로 사용 범위를 정해요.",
+    "sources": [
+      {
+        "title": "Anthropic 에이전트 평가",
+        "url": "https://www.anthropic.com/engineering/demystifying-evals-for-ai-agents"
+      },
+      {
+        "title": "LLM 판정기 연구",
+        "url": "https://arxiv.org/abs/2306.05685"
+      }
+    ],
+    "execution_status": "document_exercise; judge_model_and_production_execution_not_performed; structure_checks_passed"
+  },
+  {
+    "id": "AI-D163-1",
+    "title": "LLM 판정 출력 형식 만들기: 점수와 근거 인용을 로컬 코드로 검사해요",
+    "tags": [
+      "AI에이전트",
+      "LLM",
+      "출력계약",
+      "근거인용",
+      "파이썬"
+    ],
+    "description": "상태·점수·근거 인용을 검사하는 Python 예제로 판정 출력 계약과 의미 검토의 차이를 확인해요.",
+    "sources": [
+      {
+        "title": "Python 기본 자료형",
+        "url": "https://docs.python.org/3/library/stdtypes.html"
+      },
+      {
+        "title": "Anthropic 에이전트 평가",
+        "url": "https://www.anthropic.com/engineering/demystifying-evals-for-ai-agents"
+      }
+    ],
+    "execution_status": "inline_python_executed_passed; Python 3.12; synthetic local checks only; see verification_w24.json"
+  },
+  {
+    "id": "AI-D163-2",
+    "title": "긴 답변을 더 좋게 평가하는 편향: 분량과 정보 가치를 나누어 확인해요",
+    "tags": [
+      "AI에이전트",
+      "LLM",
+      "길이편향",
+      "쌍대비교",
+      "실험설계"
+    ],
+    "description": "긴 답변의 정보 가치와 반복을 나누고 내용이 같은 답안 쌍으로 분량 편향 점검을 설계해요.",
+    "sources": [
+      {
+        "title": "LLM 판정기의 길이·순서 편향 연구",
+        "url": "https://arxiv.org/abs/2306.05685"
+      }
+    ],
+    "execution_status": "document_exercise; judge_model_and_production_execution_not_performed; structure_checks_passed"
+  },
+  {
+    "id": "AI-D164-1",
+    "title": "답변 순서를 바꾸어 LLM 판정 비교하기: 표시 위치를 원래 후보로 되돌려요",
+    "tags": [
+      "AI에이전트",
+      "LLM",
+      "순서편향",
+      "후보매핑",
+      "파이썬"
+    ],
+    "description": "순서를 바꾼 A·B 선택을 원래 후보로 변환하고 승자 충돌·동률·보류를 로컬 코드로 분류해요.",
+    "sources": [
+      {
+        "title": "LLM 판정기의 순서 편향 연구",
+        "url": "https://arxiv.org/abs/2306.05685"
+      },
+      {
+        "title": "Python 기본 자료형",
+        "url": "https://docs.python.org/3/library/stdtypes.html"
+      }
+    ],
+    "execution_status": "inline_python_executed_passed; Python 3.12; synthetic local checks only; see verification_w24.json"
+  },
+  {
+    "id": "AI-D164-2",
+    "title": "판정 모델의 자기 답변 선호 점검하기: 작성자 정보를 숨긴 비교 설계",
+    "tags": [
+      "AI에이전트",
+      "LLM",
+      "자기선호",
+      "교차판정",
+      "블라인드평가"
+    ],
+    "description": "작성자 정보를 숨긴 교차 판정 계획으로 자기 답변 선호와 실제 품질 차이를 구분해요.",
+    "sources": [
+      {
+        "title": "LLM 판정기의 자기 선호 연구",
+        "url": "https://arxiv.org/abs/2306.05685"
+      }
+    ],
+    "execution_status": "document_exercise; judge_model_and_production_execution_not_performed; structure_checks_passed"
+  },
+  {
+    "id": "AI-D165-1",
+    "title": "사람과 LLM 판정 불일치 분석하기: 과대 통과와 과대 탈락을 나누어요",
+    "tags": [
+      "AI에이전트",
+      "LLM",
+      "불일치분석",
+      "보류집계",
+      "파이썬"
+    ],
+    "description": "사람과 모델의 불일치를 과대 통과·과대 탈락·보류로 나누고 비교 가능한 분모를 명시해요.",
+    "sources": [
+      {
+        "title": "Python 기본 자료형",
+        "url": "https://docs.python.org/3/library/stdtypes.html"
+      },
+      {
+        "title": "Anthropic 에이전트 평가",
+        "url": "https://www.anthropic.com/engineering/demystifying-evals-for-ai-agents"
+      }
+    ],
+    "execution_status": "inline_python_executed_passed; Python 3.12; synthetic local checks only; see verification_w24.json"
+  },
+  {
+    "id": "AI-D165-2",
+    "title": "LLM 판정 보류 기준 정하기: 모르는 상태를 낮은 점수로 바꾸지 않아요",
+    "tags": [
+      "AI에이전트",
+      "LLM",
+      "보류정책",
+      "재판정",
+      "검토기록"
+    ],
+    "description": "정보 부족을 낮은 점수와 구분하고 보류 사유에 맞는 자료 확보와 재판정 조건을 정해요.",
+    "sources": [
+      {
+        "title": "Anthropic 에이전트 평가",
+        "url": "https://www.anthropic.com/engineering/demystifying-evals-for-ai-agents"
+      },
+      {
+        "title": "W3C 데이터 출처 모델",
+        "url": "https://www.w3.org/TR/prov-dm/"
+      }
+    ],
+    "execution_status": "document_exercise; judge_model_and_production_execution_not_performed; structure_checks_passed"
+  },
+  {
+    "id": "AI-D166-1",
+    "title": "판정 모델과 프롬프트 버전 기록하기: 같은 답안의 점수가 달라진 이유 찾기",
+    "tags": [
+      "AI에이전트",
+      "LLM",
+      "버전관리",
+      "프롬프트해시",
+      "실행기록"
+    ],
+    "description": "모델·프롬프트·기준 설정과 후보 답안의 지문을 나누어 기록하고 계획과 실제 실행을 구분해요.",
+    "sources": [
+      {
+        "title": "Python JSON",
+        "url": "https://docs.python.org/3/library/json.html"
+      },
+      {
+        "title": "Python hashlib",
+        "url": "https://docs.python.org/3/library/hashlib.html"
+      },
+      {
+        "title": "W3C 데이터 출처 모델",
+        "url": "https://www.w3.org/TR/prov-dm/"
+      }
+    ],
+    "execution_status": "inline_python_executed_passed; Python 3.12; synthetic local checks only; see verification_w24.json"
+  },
+  {
+    "id": "AI-D166-2",
+    "title": "LLM 판정 비용 줄이기 전에 확인할 것: 중요한 실패를 표본 밖에 두지 않아요",
+    "tags": [
+      "AI에이전트",
+      "LLM",
+      "검토비용",
+      "표본검사",
+      "오류탐지"
+    ],
+    "description": "판정 비용을 줄일 때 중요한 실패가 표본 밖에 남지 않도록 검토 배분과 재확대 조건을 설계해요.",
+    "sources": [
+      {
+        "title": "Anthropic 에이전트 평가",
+        "url": "https://www.anthropic.com/engineering/demystifying-evals-for-ai-agents"
+      },
+      {
+        "title": "Google SRE 모니터링",
+        "url": "https://sre.google/sre-book/monitoring-distributed-systems/"
+      }
+    ],
+    "execution_status": "document_exercise; judge_model_and_production_execution_not_performed; structure_checks_passed"
+  },
+  {
+    "id": "AI-D167-1",
+    "title": "규칙 검사·LLM 판정·사람 검토 연결하기: 통과 점수보다 처리 상태를 먼저 정해요",
+    "tags": [
+      "AI에이전트",
+      "LLM",
+      "검토분기",
+      "규칙검사",
+      "권한경계"
+    ],
+    "description": "규칙 검사·모델 판정·사람 검토의 상태를 연결하는 로컬 분기를 만들고 실행 권한과 구분해요.",
+    "sources": [
+      {
+        "title": "Python 기본 자료형",
+        "url": "https://docs.python.org/3/library/stdtypes.html"
+      },
+      {
+        "title": "Anthropic 에이전트 평가",
+        "url": "https://www.anthropic.com/engineering/demystifying-evals-for-ai-agents"
+      },
+      {
+        "title": "OWASP 권한 검사",
+        "url": "https://cheatsheetseries.owasp.org/cheatsheets/Authorization_Cheat_Sheet.html"
+      }
+    ],
+    "execution_status": "inline_python_executed_passed; Python 3.12; synthetic local checks only; see verification_w24.json"
+  },
+  {
+    "id": "AI-D167-2",
+    "title": "자동 평가 점수와 배포 판단 나누기: 높은 평균 뒤의 필수 실패 확인하기",
+    "tags": [
+      "AI에이전트",
+      "LLM",
+      "배포판단",
+      "필수조건",
+      "검증범위"
+    ],
+    "description": "자동 평가 점수의 범위를 확인하고 필수 조건·미검증 환경·실행 승인을 별도 배포 판단 자료로 정리해요.",
+    "sources": [
+      {
+        "title": "Anthropic 에이전트 평가",
+        "url": "https://www.anthropic.com/engineering/demystifying-evals-for-ai-agents"
+      },
+      {
+        "title": "OWASP 권한 검사",
+        "url": "https://cheatsheetseries.owasp.org/cheatsheets/Authorization_Cheat_Sheet.html"
+      }
+    ],
+    "execution_status": "document_exercise; judge_model_and_production_execution_not_performed; structure_checks_passed"
+  },
+  {
+    "id": "AI-D168-1",
+    "title": "LLM 판정과 사람 검토 주간 정리: 판정표와 불일치 기록을 연결해요",
+    "tags": [
+      "AI에이전트",
+      "LLM",
+      "주간프로젝트",
+      "인수검사",
+      "판정기록"
+    ],
+    "description": "판정 기준·원문·불일치·실행 기록을 연결하고 다섯 로컬 검사와 미실행 모델 실험의 범위를 정리해요.",
+    "sources": [
+      {
+        "title": "Anthropic 에이전트 평가",
+        "url": "https://www.anthropic.com/engineering/demystifying-evals-for-ai-agents"
+      },
+      {
+        "title": "W3C 데이터 출처 모델",
+        "url": "https://www.w3.org/TR/prov-dm/"
+      }
+    ],
+    "execution_status": "document_exercise; judge_model_and_production_execution_not_performed; structure_checks_passed"
+  },
+  {
+    "id": "AI-D168-2",
+    "title": "LLM 판정 셀프 점검: 근거·순서·보류를 다섯 상황으로 확인해요",
+    "tags": [
+      "AI에이전트",
+      "LLM",
+      "셀프점검",
+      "판정해석",
+      "학습퀴즈"
+    ],
+    "description": "근거 존재와 의미, 표시 위치와 후보, 보류와 점수, 검토와 권한을 다섯 상황으로 점검해요.",
+    "sources": [
+      {
+        "title": "Python 기본 자료형",
+        "url": "https://docs.python.org/3/library/stdtypes.html"
+      },
+      {
+        "title": "Anthropic 에이전트 평가",
+        "url": "https://www.anthropic.com/engineering/demystifying-evals-for-ai-agents"
+      },
+      {
+        "title": "OWASP 권한 검사",
+        "url": "https://cheatsheetseries.owasp.org/cheatsheets/Authorization_Cheat_Sheet.html"
+      }
+    ],
+    "execution_status": "document_exercise; judge_model_and_production_execution_not_performed; structure_checks_passed"
+  }
+]

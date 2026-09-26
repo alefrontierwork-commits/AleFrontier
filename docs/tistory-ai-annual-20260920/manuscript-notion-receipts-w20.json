@@ -1,0 +1,223 @@
+{
+  "hub": {
+    "id": "3e1ae940-8624-8196-ae9a-dd8e0a90009d",
+    "url": "https://app.notion.com/p/3e1ae94086248196ae9add8e0a90009d?pvs=204",
+    "properties": {
+      "title": "W20 본문 원고 · Day134~140 · 티스토리 14편"
+    }
+  },
+  "pages": [
+    {
+      "id": "3e1ae940-8624-81f9-83a2-e996e6d0911a",
+      "url": "https://app.notion.com/p/3e1ae940862481f983a2e996e6d0911a?pvs=204",
+      "properties": {
+        "title": "AI-D134-1 | 에이전트 작업 메모리 설계: 다음 판단에 필요한 사실을 고르는 방법"
+      }
+    },
+    {
+      "id": "3e1ae940-8624-81f4-a953-fe6edea98d7b",
+      "url": "https://app.notion.com/p/3e1ae940862481f4a953fe6edea98d7b?pvs=204",
+      "properties": {
+        "title": "AI-D134-2 | 대화를 모두 기억해야 할까: 원문 보관과 모델 입력을 나누는 이유"
+      }
+    },
+    {
+      "id": "3e1ae940-8624-8148-a272-dcba9b307ea1",
+      "url": "https://app.notion.com/p/3e1ae94086248148a272dcba9b307ea1?pvs=204",
+      "properties": {
+        "title": "AI-D135-1 | 대화 문맥 조합기 만들기: 확정 메모리와 최근 메시지를 함께 전달하기"
+      }
+    },
+    {
+      "id": "3e1ae940-8624-8116-8826-dc460aa2df4c",
+      "url": "https://app.notion.com/p/3e1ae940862481168826dc460aa2df4c?pvs=204",
+      "properties": {
+        "title": "AI-D135-2 | 대화 요약에서 사라지는 제약: 부정·숫자·예외 조건을 보존하는 법"
+      }
+    },
+    {
+      "id": "3e1ae940-8624-81ba-b9bd-ec287eaeaf51",
+      "url": "https://app.notion.com/p/3e1ae940862481bab9bdec287eaeaf51?pvs=204",
+      "properties": {
+        "title": "AI-D136-1 | 출처가 있는 작업 메모리: 사실에서 원문 메시지로 되돌아가기"
+      }
+    },
+    {
+      "id": "3e1ae940-8624-813e-a685-c58419a48c9c",
+      "url": "https://app.notion.com/p/3e1ae9408624813ea685c58419a48c9c?pvs=204",
+      "properties": {
+        "title": "AI-D136-2 | AI 메모리의 추측 관리: 가능성을 확정 사실로 저장하지 않는 방법"
+      }
+    },
+    {
+      "id": "3e1ae940-8624-81db-80e8-e68b4034795d",
+      "url": "https://app.notion.com/p/3e1ae940862481db80e8e68b4034795d?pvs=204",
+      "properties": {
+        "title": "AI-D137-1 | 문맥 압축 정보 손실 테스트: 필수 제약의 누락과 변경을 따로 찾기"
+      }
+    },
+    {
+      "id": "3e1ae940-8624-81de-a428-c23b65a570ed",
+      "url": "https://app.notion.com/p/3e1ae940862481dea428c23b65a570ed?pvs=204",
+      "properties": {
+        "title": "AI-D137-2 | 요약 평가 기준: 토큰 절약률보다 먼저 확인할 세 가지 품질 조건"
+      }
+    },
+    {
+      "id": "3e1ae940-8624-8173-ac53-e1016dcd0a8d",
+      "url": "https://app.notion.com/p/3e1ae94086248173ac53e1016dcd0a8d?pvs=204",
+      "properties": {
+        "title": "AI-D138-1 | 작업 메모리 갱신 규칙: 현재 값과 대체된 값을 구분해 보관하기"
+      }
+    },
+    {
+      "id": "3e1ae940-8624-81c8-a6d0-cbf64123d162",
+      "url": "https://app.notion.com/p/3e1ae940862481c8a6d0cbf64123d162?pvs=204",
+      "properties": {
+        "title": "AI-D138-2 | 사용자 수정 지시와 오래된 기억의 충돌: 바뀐 항목만 갱신하는 방법"
+      }
+    },
+    {
+      "id": "3e1ae940-8624-8127-b27a-d299d5a0ea24",
+      "url": "https://app.notion.com/p/3e1ae94086248127b27ad299d5a0ea24?pvs=204",
+      "properties": {
+        "title": "AI-D139-1 | 제약 보존형 메모리 모듈: 출처·프로젝트·필수 사실을 함께 검사하기"
+      }
+    },
+    {
+      "id": "3e1ae940-8624-8145-8695-f8231f4a9eac",
+      "url": "https://app.notion.com/p/3e1ae940862481458695f8231f4a9eac?pvs=204",
+      "properties": {
+        "title": "AI-D139-2 | 프로젝트별 AI 메모리 분리: 같은 사용자의 기억도 섞으면 안 되는 이유"
+      }
+    },
+    {
+      "id": "3e1ae940-8624-81aa-8bda-c8453a346398",
+      "url": "https://app.notion.com/p/3e1ae940862481aa8bdac8453a346398?pvs=204",
+      "properties": {
+        "title": "AI-D140-1 | 대화 메모리 프로젝트 정리: 제약 보존과 출처 검증의 확인 범위"
+      }
+    },
+    {
+      "id": "3e1ae940-8624-8166-9018-e83f1f57979c",
+      "url": "https://app.notion.com/p/3e1ae940862481669018e83f1f57979c?pvs=204",
+      "properties": {
+        "title": "AI-D140-2 | 대화 메모리 판단 퀴즈: 제약 누락과 오래된 기억을 찾는 다섯 상황"
+      }
+    }
+  ],
+  "readback": [
+    {
+      "id": "3e1ae940-8624-81f9-83a2-e996e6d0911a",
+      "qa": 3,
+      "exercise": true,
+      "settings": true,
+      "conclusion": true,
+      "truncated": false
+    },
+    {
+      "id": "3e1ae940-8624-81f4-a953-fe6edea98d7b",
+      "qa": 3,
+      "exercise": true,
+      "settings": true,
+      "conclusion": true,
+      "truncated": false
+    },
+    {
+      "id": "3e1ae940-8624-8148-a272-dcba9b307ea1",
+      "qa": 3,
+      "exercise": true,
+      "settings": true,
+      "conclusion": true,
+      "truncated": false
+    },
+    {
+      "id": "3e1ae940-8624-8116-8826-dc460aa2df4c",
+      "qa": 3,
+      "exercise": true,
+      "settings": true,
+      "conclusion": true,
+      "truncated": false
+    },
+    {
+      "id": "3e1ae940-8624-81ba-b9bd-ec287eaeaf51",
+      "qa": 3,
+      "exercise": true,
+      "settings": true,
+      "conclusion": true,
+      "truncated": false
+    },
+    {
+      "id": "3e1ae940-8624-813e-a685-c58419a48c9c",
+      "qa": 3,
+      "exercise": true,
+      "settings": true,
+      "conclusion": true,
+      "truncated": false
+    },
+    {
+      "id": "3e1ae940-8624-81db-80e8-e68b4034795d",
+      "qa": 3,
+      "exercise": true,
+      "settings": true,
+      "conclusion": true,
+      "truncated": false
+    },
+    {
+      "id": "3e1ae940-8624-81de-a428-c23b65a570ed",
+      "qa": 3,
+      "exercise": true,
+      "settings": true,
+      "conclusion": true,
+      "truncated": false
+    },
+    {
+      "id": "3e1ae940-8624-8173-ac53-e1016dcd0a8d",
+      "qa": 3,
+      "exercise": true,
+      "settings": true,
+      "conclusion": true,
+      "truncated": false
+    },
+    {
+      "id": "3e1ae940-8624-81c8-a6d0-cbf64123d162",
+      "qa": 3,
+      "exercise": true,
+      "settings": true,
+      "conclusion": true,
+      "truncated": false
+    },
+    {
+      "id": "3e1ae940-8624-8127-b27a-d299d5a0ea24",
+      "qa": 3,
+      "exercise": true,
+      "settings": true,
+      "conclusion": true,
+      "truncated": false
+    },
+    {
+      "id": "3e1ae940-8624-8145-8695-f8231f4a9eac",
+      "qa": 3,
+      "exercise": true,
+      "settings": true,
+      "conclusion": true,
+      "truncated": false
+    },
+    {
+      "id": "3e1ae940-8624-81aa-8bda-c8453a346398",
+      "qa": 3,
+      "exercise": true,
+      "settings": true,
+      "conclusion": true,
+      "truncated": false
+    },
+    {
+      "id": "3e1ae940-8624-8166-9018-e83f1f57979c",
+      "qa": 3,
+      "exercise": true,
+      "settings": true,
+      "conclusion": true,
+      "truncated": false
+    }
+  ]
+}

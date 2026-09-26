@@ -1,0 +1,223 @@
+{
+  "hub": {
+    "id": "3e1ae940-8624-81a7-b2dc-ff00379a98d9",
+    "url": "https://app.notion.com/p/3e1ae940862481a7b2dcff00379a98d9?pvs=204",
+    "properties": {
+      "title": "W7 본문 원고 · Day43~49 · 티스토리 14편"
+    }
+  },
+  "pages": [
+    {
+      "id": "3e1ae940-8624-8132-b728-d9d8dec142dd",
+      "url": "https://app.notion.com/p/3e1ae94086248132b728d9d8dec142dd?pvs=204",
+      "properties": {
+        "title": "AI-D043-1 | GitHub Copilot VS Code 설정: 로그인부터 첫 코드 제안 확인까지"
+      }
+    },
+    {
+      "id": "3e1ae940-8624-8163-9dcc-e180c4ae7878",
+      "url": "https://app.notion.com/p/3e1ae940862481639dcce180c4ae7878?pvs=204",
+      "properties": {
+        "title": "AI-D043-2 | Copilot 자동완성이 안 나올 때: 계정·언어 설정·사용량 순서로 점검하기"
+      }
+    },
+    {
+      "id": "3e1ae940-8624-8142-8b70-f2248a8bffa1",
+      "url": "https://app.notion.com/p/3e1ae940862481428b70f2248a8bffa1?pvs=204",
+      "properties": {
+        "title": "AI-D044-1 | Copilot 자동완성이 엉뚱할 때: 함수 이름·주석·예시로 맥락 고치기"
+      }
+    },
+    {
+      "id": "3e1ae940-8624-8134-a35e-f7489fa8a932",
+      "url": "https://app.notion.com/p/3e1ae94086248134a35ef7489fa8a932?pvs=204",
+      "properties": {
+        "title": "AI-D044-2 | Copilot 제안을 거절하는 기준: 이해한 코드만 받아들이는 습관"
+      }
+    },
+    {
+      "id": "3e1ae940-8624-816f-bd64-f6bcad2d2fc0",
+      "url": "https://app.notion.com/p/3e1ae9408624816fbd64f6bcad2d2fc0?pvs=204",
+      "properties": {
+        "title": "AI-D045-1 | Copilot Chat으로 버그 찾기: 오류 메시지와 기대 동작을 함께 전달하기"
+      }
+    },
+    {
+      "id": "3e1ae940-8624-818a-bd64-d839e5197b1b",
+      "url": "https://app.notion.com/p/3e1ae9408624818abd64d839e5197b1b?pvs=204",
+      "properties": {
+        "title": "AI-D045-2 | AI에게 오류를 질문할 때 필요한 정보: 명령·환경·입력·기대 결과 정리하기"
+      }
+    },
+    {
+      "id": "3e1ae940-8624-81f2-a34a-fe8a1c7cbf6b",
+      "url": "https://app.notion.com/p/3e1ae940862481f2a34afe8a1c7cbf6b?pvs=204",
+      "properties": {
+        "title": "AI-D046-1 | Codex CLI 시작하기: 터미널에서 작은 코드 변경 요청하고 확인하기"
+      }
+    },
+    {
+      "id": "3e1ae940-8624-81d1-9c88-dc8286de3eb8",
+      "url": "https://app.notion.com/p/3e1ae940862481d19c88dc8286de3eb8?pvs=204",
+      "properties": {
+        "title": "AI-D046-2 | Codex CLI와 Copilot 비교: 터미널과 에디터에서 달라지는 작업 흐름"
+      }
+    },
+    {
+      "id": "3e1ae940-8624-815e-8d00-ddde7deba9c6",
+      "url": "https://app.notion.com/p/3e1ae9408624815e8d00ddde7deba9c6?pvs=204",
+      "properties": {
+        "title": "AI-D047-1 | Codex로 Python 테스트 만들기: 요구사항에서 unittest 사례 뽑아내기"
+      }
+    },
+    {
+      "id": "3e1ae940-8624-810a-acc1-ec6e1061069b",
+      "url": "https://app.notion.com/p/3e1ae9408624810aacc1ec6e1061069b?pvs=204",
+      "properties": {
+        "title": "AI-D047-2 | AI가 만든 테스트 검증법: 일부러 틀린 코드를 잡아내는지 확인하기"
+      }
+    },
+    {
+      "id": "3e1ae940-8624-81e8-92d3-caf81e74972f",
+      "url": "https://app.notion.com/p/3e1ae940862481e892d3caf81e74972f?pvs=204",
+      "properties": {
+        "title": "AI-D048-1 | AI가 만든 코드를 바로 커밋하기 전: 변경 범위와 검증 결과 확인하기"
+      }
+    },
+    {
+      "id": "3e1ae940-8624-81a5-8fd7-cb3578f9528e",
+      "url": "https://app.notion.com/p/3e1ae940862481a58fd7cb3578f9528e?pvs=204",
+      "properties": {
+        "title": "AI-D048-2 | AI 생성 코드 리뷰의 세 가지 질문: 요구·경계·부작용 확인하기"
+      }
+    },
+    {
+      "id": "3e1ae940-8624-8176-be06-f143903ddbb4",
+      "url": "https://app.notion.com/p/3e1ae94086248176be06f143903ddbb4?pvs=204",
+      "properties": {
+        "title": "AI-D049-1 | 코딩 AI 3종 비교 기준: Copilot·Codex·Claude Code를 작업 흐름으로 보기"
+      }
+    },
+    {
+      "id": "3e1ae940-8624-814b-8802-fed78061bb70",
+      "url": "https://app.notion.com/p/3e1ae9408624814b8802fed78061bb70?pvs=204",
+      "properties": {
+        "title": "AI-D049-2 | 내 작업에 맞는 코딩 AI 고르기: 7주차 상황별 복습 퀴즈"
+      }
+    }
+  ],
+  "readback": [
+    {
+      "id": "3e1ae940-8624-8132-b728-d9d8dec142dd",
+      "qa": 3,
+      "exercise": true,
+      "settings": true,
+      "conclusion": true,
+      "truncated": false
+    },
+    {
+      "id": "3e1ae940-8624-8163-9dcc-e180c4ae7878",
+      "qa": 3,
+      "exercise": true,
+      "settings": true,
+      "conclusion": true,
+      "truncated": false
+    },
+    {
+      "id": "3e1ae940-8624-8142-8b70-f2248a8bffa1",
+      "qa": 3,
+      "exercise": true,
+      "settings": true,
+      "conclusion": true,
+      "truncated": false
+    },
+    {
+      "id": "3e1ae940-8624-8134-a35e-f7489fa8a932",
+      "qa": 3,
+      "exercise": true,
+      "settings": true,
+      "conclusion": true,
+      "truncated": false
+    },
+    {
+      "id": "3e1ae940-8624-816f-bd64-f6bcad2d2fc0",
+      "qa": 3,
+      "exercise": true,
+      "settings": true,
+      "conclusion": true,
+      "truncated": false
+    },
+    {
+      "id": "3e1ae940-8624-818a-bd64-d839e5197b1b",
+      "qa": 3,
+      "exercise": true,
+      "settings": true,
+      "conclusion": true,
+      "truncated": false
+    },
+    {
+      "id": "3e1ae940-8624-81f2-a34a-fe8a1c7cbf6b",
+      "qa": 3,
+      "exercise": true,
+      "settings": true,
+      "conclusion": true,
+      "truncated": false
+    },
+    {
+      "id": "3e1ae940-8624-81d1-9c88-dc8286de3eb8",
+      "qa": 3,
+      "exercise": true,
+      "settings": true,
+      "conclusion": true,
+      "truncated": false
+    },
+    {
+      "id": "3e1ae940-8624-815e-8d00-ddde7deba9c6",
+      "qa": 3,
+      "exercise": true,
+      "settings": true,
+      "conclusion": true,
+      "truncated": false
+    },
+    {
+      "id": "3e1ae940-8624-810a-acc1-ec6e1061069b",
+      "qa": 3,
+      "exercise": true,
+      "settings": true,
+      "conclusion": true,
+      "truncated": false
+    },
+    {
+      "id": "3e1ae940-8624-81e8-92d3-caf81e74972f",
+      "qa": 3,
+      "exercise": true,
+      "settings": true,
+      "conclusion": true,
+      "truncated": false
+    },
+    {
+      "id": "3e1ae940-8624-81a5-8fd7-cb3578f9528e",
+      "qa": 3,
+      "exercise": true,
+      "settings": true,
+      "conclusion": true,
+      "truncated": false
+    },
+    {
+      "id": "3e1ae940-8624-8176-be06-f143903ddbb4",
+      "qa": 3,
+      "exercise": true,
+      "settings": true,
+      "conclusion": true,
+      "truncated": false
+    },
+    {
+      "id": "3e1ae940-8624-814b-8802-fed78061bb70",
+      "qa": 3,
+      "exercise": true,
+      "settings": true,
+      "conclusion": true,
+      "truncated": false
+    }
+  ]
+}

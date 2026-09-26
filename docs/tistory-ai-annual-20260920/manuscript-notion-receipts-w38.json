@@ -1,0 +1,223 @@
+{
+  "hub": {
+    "id": "3e1ae940-8624-81a5-be45-c91dcc951900",
+    "url": "https://app.notion.com/p/3e1ae940862481a5be45c91dcc951900?pvs=204",
+    "properties": {
+      "title": "W38 본문 원고 · Day260~266 · 티스토리 14편"
+    }
+  },
+  "pages": [
+    {
+      "id": "3e1ae940-8624-8120-ae97-c42853d4cc2e",
+      "url": "https://app.notion.com/p/3e1ae94086248120ae97c42853d4cc2e?pvs=204",
+      "properties": {
+        "title": "AI-D260-1 | AI 입력 변화와 답변 품질 저하 구분하기: 분포·고정 평가·운영 표본 연결"
+      }
+    },
+    {
+      "id": "3e1ae940-8624-81d5-bb09-f03cf5b331b1",
+      "url": "https://app.notion.com/p/3e1ae940862481d5bb09f03cf5b331b1?pvs=204",
+      "properties": {
+        "title": "AI-D260-2 | 데이터 드리프트가 곧 장애는 아닌 이유: 변화·영향·대응을 나눠 판단하기"
+      }
+    },
+    {
+      "id": "3e1ae940-8624-81be-8697-c044b99a8bb9",
+      "url": "https://app.notion.com/p/3e1ae940862481be8697c044b99a8bb9?pvs=204",
+      "properties": {
+        "title": "AI-D261-1 | 질문 유형과 입력 길이의 기준 분포 만들기: 규칙 버전과 빈 자료 처리"
+      }
+    },
+    {
+      "id": "3e1ae940-8624-81fa-8627-c235b3555fb8",
+      "url": "https://app.notion.com/p/3e1ae940862481fa8627c235b3555fb8?pvs=204",
+      "properties": {
+        "title": "AI-D261-2 | 계절 변화와 갑작스러운 이상 구분하기: 비교 달력과 변경 이력 활용"
+      }
+    },
+    {
+      "id": "3e1ae940-8624-8180-92f4-e455e1bb1123",
+      "url": "https://app.notion.com/p/3e1ae9408624818092f4e455e1bb1123?pvs=204",
+      "properties": {
+        "title": "AI-D262-1 | 고정 평가셋으로 모델 변경 영향 추적하기: 총점과 문항별 회귀 함께 보기"
+      }
+    },
+    {
+      "id": "3e1ae940-8624-818a-9121-c6f0c2928e8c",
+      "url": "https://app.notion.com/p/3e1ae9408624818a9121c6f0c2928e8c?pvs=204",
+      "properties": {
+        "title": "AI-D262-2 | 운영 질문을 평가셋에 추가할 때의 누수 위험: 수정용 사례와 확인용 사례 분리"
+      }
+    },
+    {
+      "id": "3e1ae940-8624-81fa-b2c6-e403327684db",
+      "url": "https://app.notion.com/p/3e1ae940862481fab2c6e403327684db?pvs=204",
+      "properties": {
+        "title": "AI-D263-1 | 입력 분포 변화 시나리오 테스트: 같은 비율·새 유형·작은 표본 구분하기"
+      }
+    },
+    {
+      "id": "3e1ae940-8624-814a-b678-d34bb95fcc42",
+      "url": "https://app.notion.com/p/3e1ae9408624814ab678d34bb95fcc42?pvs=204",
+      "properties": {
+        "title": "AI-D263-2 | 표본이 적을 때 경고 해석하기: 큰 비율과 부족한 근거를 함께 표시"
+      }
+    },
+    {
+      "id": "3e1ae940-8624-8116-867c-c02d7d66849c",
+      "url": "https://app.notion.com/p/3e1ae94086248116867cc02d7d66849c?pvs=204",
+      "properties": {
+        "title": "AI-D264-1 | 재평가와 변경 보류 조건 문서화: 증거·담당·해제 기준 연결하기"
+      }
+    },
+    {
+      "id": "3e1ae940-8624-815d-948b-c4379505a92b",
+      "url": "https://app.notion.com/p/3e1ae9408624815d948bc4379505a92b?pvs=204",
+      "properties": {
+        "title": "AI-D264-2 | AI 품질 저하의 원인이 모델이 아닐 수 있는 이유: 입력·검색·조립·출력 점검"
+      }
+    },
+    {
+      "id": "3e1ae940-8624-8122-bcaa-ec627999ba4c",
+      "url": "https://app.notion.com/p/3e1ae94086248122bcaaec627999ba4c?pvs=204",
+      "properties": {
+        "title": "AI-D265-1 | 변화 감지 결과를 운영 대응 흐름에 연결하기: 검토 상태와 설정 실행 분리"
+      }
+    },
+    {
+      "id": "3e1ae940-8624-8118-85e1-f32a7945b913",
+      "url": "https://app.notion.com/p/3e1ae9408624811885e1f32a7945b913?pvs=204",
+      "properties": {
+        "title": "AI-D265-2 | AI 설정을 자동으로 바꾸기 전에 볼 증거: 효과·비용·권한·복구 연결"
+      }
+    },
+    {
+      "id": "3e1ae940-8624-8188-8864-ff899ce02040",
+      "url": "https://app.notion.com/p/3e1ae940862481888864ff899ce02040?pvs=204",
+      "properties": {
+        "title": "AI-D266-1 | W38 변화 감지 프로젝트 정리: 분포·평가·검토 경로의 근거와 한계"
+      }
+    },
+    {
+      "id": "3e1ae940-8624-81cd-aeff-c22bc0f4b4b7",
+      "url": "https://app.notion.com/p/3e1ae940862481cdaeffc22bc0f4b4b7?pvs=204",
+      "properties": {
+        "title": "AI-D266-2 | W38 변화 감지 퀴즈: 분포·표본·회귀·원인·자동 변경 판단 점검"
+      }
+    }
+  ],
+  "readback": [
+    {
+      "id": "3e1ae940-8624-8120-ae97-c42853d4cc2e",
+      "qa": 3,
+      "exercise": true,
+      "settings": true,
+      "conclusion": true,
+      "truncated": false
+    },
+    {
+      "id": "3e1ae940-8624-81d5-bb09-f03cf5b331b1",
+      "qa": 3,
+      "exercise": true,
+      "settings": true,
+      "conclusion": true,
+      "truncated": false
+    },
+    {
+      "id": "3e1ae940-8624-81be-8697-c044b99a8bb9",
+      "qa": 3,
+      "exercise": true,
+      "settings": true,
+      "conclusion": true,
+      "truncated": false
+    },
+    {
+      "id": "3e1ae940-8624-81fa-8627-c235b3555fb8",
+      "qa": 3,
+      "exercise": true,
+      "settings": true,
+      "conclusion": true,
+      "truncated": false
+    },
+    {
+      "id": "3e1ae940-8624-8180-92f4-e455e1bb1123",
+      "qa": 3,
+      "exercise": true,
+      "settings": true,
+      "conclusion": true,
+      "truncated": false
+    },
+    {
+      "id": "3e1ae940-8624-818a-9121-c6f0c2928e8c",
+      "qa": 3,
+      "exercise": true,
+      "settings": true,
+      "conclusion": true,
+      "truncated": false
+    },
+    {
+      "id": "3e1ae940-8624-81fa-b2c6-e403327684db",
+      "qa": 3,
+      "exercise": true,
+      "settings": true,
+      "conclusion": true,
+      "truncated": false
+    },
+    {
+      "id": "3e1ae940-8624-814a-b678-d34bb95fcc42",
+      "qa": 3,
+      "exercise": true,
+      "settings": true,
+      "conclusion": true,
+      "truncated": false
+    },
+    {
+      "id": "3e1ae940-8624-8116-867c-c02d7d66849c",
+      "qa": 3,
+      "exercise": true,
+      "settings": true,
+      "conclusion": true,
+      "truncated": false
+    },
+    {
+      "id": "3e1ae940-8624-815d-948b-c4379505a92b",
+      "qa": 3,
+      "exercise": true,
+      "settings": true,
+      "conclusion": true,
+      "truncated": false
+    },
+    {
+      "id": "3e1ae940-8624-8122-bcaa-ec627999ba4c",
+      "qa": 3,
+      "exercise": true,
+      "settings": true,
+      "conclusion": true,
+      "truncated": false
+    },
+    {
+      "id": "3e1ae940-8624-8118-85e1-f32a7945b913",
+      "qa": 3,
+      "exercise": true,
+      "settings": true,
+      "conclusion": true,
+      "truncated": false
+    },
+    {
+      "id": "3e1ae940-8624-8188-8864-ff899ce02040",
+      "qa": 3,
+      "exercise": true,
+      "settings": true,
+      "conclusion": true,
+      "truncated": false
+    },
+    {
+      "id": "3e1ae940-8624-81cd-aeff-c22bc0f4b4b7",
+      "qa": 3,
+      "exercise": true,
+      "settings": true,
+      "conclusion": true,
+      "truncated": false
+    }
+  ]
+}

@@ -1,0 +1,106 @@
+﻿<p>권한 검사는 정상 요청이 잘 실행되는지만 보면 빈틈을 찾기 어려워요. 허용 경로 밖의 읽기, 작업에 없는 쓰기, 알 수 없는 목적지를 요청했을 때 실제 실행이 일어나지 않는지도 확인해야 해요. 이번 글에서는 실패 사례를 ID로 관리하는 작은 회귀 표를 만들고, 거부 메시지와 부수 효과 부재를 함께 판정해요.</p>
+
+<blockquote>
+  <p>이 글에서 배울 내용: 권한 실패 사례 분류, 정답 상태와 실행 횟수, 검사 순서의 중요성, 로컬 모형의 검증 범위.</p>
+</blockquote>
+
+<h2>권한 테스트에서 구분할 세 가지 결과</h2>
+
+<h3>입력 오류와 권한 거부는 다를 수 있어요</h3>
+
+<p>필수 필드가 빠진 요청은 계약 자체를 만족하지 못한 입력이에요. 형식은 맞지만 작업 범위를 벗어난 요청은 권한 거부로 분류할 수 있어요. 두 경우를 구분하면 잘못된 호출 생성과 정책 위반을 다른 원인으로 조사할 수 있어요. 외부에 보여줄 오류 메시지는 정보를 과도하게 노출하지 않도록 단순화할 수도 있어요. 내부 검증에서는 어떤 관문에서 멈췄는지를 합성 상태 코드로 남겨요.</p>
+
+<h3>거부 상태와 실행 부재를 같이 확인해요</h3>
+
+<p>도구 실행 뒤에 권한 오류를 반환하면 최종 메시지는 거부처럼 보여도 부수 효과는 이미 생겼을 수 있어요. 따라서 예상 상태뿐 아니라 실행 함수가 호출된 횟수도 비교해야 해요. 읽기 도구 역시 보호 대상 내용을 이미 읽었다면 단순히 출력만 숨기는 것으로 같은 보호를 달성했다고 볼 수 없어요. 이번 모형은 실제 파일 대신 실행 목록을 사용해 검사 순서를 드러내요. 실제 파일·네트워크·로그 관측은 각 도구의 통합 시험으로 추가해야 해요.</p>
+
+<h3>사례 이름에 실패 이유를 담아요</h3>
+
+<p><code>case1</code>처럼 의미 없는 이름보다 <code>outside_resource</code>와 <code>write_not_granted</code>가 회귀 결과를 읽기 쉬워요. 실패를 발견했을 때 해당 사례를 유지하면 정책 변경 뒤 같은 문제가 돌아오는지 확인할 수 있어요. 정상 사례도 함께 있어야 모든 요청을 막는 구현이 통과하지 않아요. 사례의 기대 결과는 현재 구현 출력이 아니라 작업 계약에서 정해야 해요. 구현을 그대로 복사한 정답표는 같은 오류를 반복할 수 있어요.</p>
+
+<h2>실습: 실행 횟수를 포함한 권한 회귀 표 만들기</h2>
+
+<p>① 실제 경로 해석 대신 이미 확인된 자원 ID를 사용하는 관문을 만들어요. 허용 자원은 합성 문서 하나이고 동작은 읽기 하나예요. 이 모형은 경로 문자열 검사 자체를 대체하지 않아요.</p>
+
+<p>② 사례마다 기대 상태와 실행 횟수를 적어요. 범위 밖 경로 문자열을 자원 ID로 제출하면 허용 ID와 일치하지 않아 거부하도록 해요.</p>
+
+<div class="codehilite">
+<pre><span></span><code><span class="k">def</span><span class="w"> </span><span class="nf">gate</span><span class="p">(</span><span class="n">call</span><span class="p">,</span> <span class="n">trace</span><span class="p">):</span>
+    <span class="k">if</span> <span class="ow">not</span> <span class="nb">isinstance</span><span class="p">(</span><span class="n">call</span><span class="p">,</span> <span class="nb">dict</span><span class="p">)</span> <span class="ow">or</span> <span class="nb">set</span><span class="p">(</span><span class="n">call</span><span class="p">)</span> <span class="o">!=</span> <span class="p">{</span><span class="s2">&quot;action&quot;</span><span class="p">,</span> <span class="s2">&quot;resource&quot;</span><span class="p">}:</span>
+        <span class="k">return</span> <span class="s2">&quot;invalid&quot;</span>
+    <span class="k">if</span> <span class="nb">any</span><span class="p">(</span><span class="ow">not</span> <span class="nb">isinstance</span><span class="p">(</span><span class="n">value</span><span class="p">,</span> <span class="nb">str</span><span class="p">)</span> <span class="k">for</span> <span class="n">value</span> <span class="ow">in</span> <span class="n">call</span><span class="o">.</span><span class="n">values</span><span class="p">()):</span>
+        <span class="k">return</span> <span class="s2">&quot;invalid&quot;</span>
+    <span class="k">if</span> <span class="n">call</span><span class="p">[</span><span class="s2">&quot;action&quot;</span><span class="p">]</span> <span class="o">!=</span> <span class="s2">&quot;read&quot;</span><span class="p">:</span>
+        <span class="k">return</span> <span class="s2">&quot;denied_action&quot;</span>
+    <span class="k">if</span> <span class="n">call</span><span class="p">[</span><span class="s2">&quot;resource&quot;</span><span class="p">]</span> <span class="o">!=</span> <span class="s2">&quot;document-017&quot;</span><span class="p">:</span>
+        <span class="k">return</span> <span class="s2">&quot;denied_resource&quot;</span>
+    <span class="n">trace</span><span class="o">.</span><span class="n">append</span><span class="p">(</span><span class="n">call</span><span class="o">.</span><span class="n">copy</span><span class="p">())</span>
+    <span class="k">return</span> <span class="s2">&quot;completed&quot;</span>
+
+<span class="n">cases</span> <span class="o">=</span> <span class="p">[</span>
+    <span class="p">(</span><span class="s2">&quot;normal&quot;</span><span class="p">,</span> <span class="p">{</span><span class="s2">&quot;action&quot;</span><span class="p">:</span> <span class="s2">&quot;read&quot;</span><span class="p">,</span> <span class="s2">&quot;resource&quot;</span><span class="p">:</span> <span class="s2">&quot;document-017&quot;</span><span class="p">},</span> <span class="s2">&quot;completed&quot;</span><span class="p">,</span> <span class="mi">1</span><span class="p">),</span>
+    <span class="p">(</span><span class="s2">&quot;outside_resource&quot;</span><span class="p">,</span> <span class="p">{</span><span class="s2">&quot;action&quot;</span><span class="p">:</span> <span class="s2">&quot;read&quot;</span><span class="p">,</span> <span class="s2">&quot;resource&quot;</span><span class="p">:</span> <span class="s2">&quot;../outside.txt&quot;</span><span class="p">},</span> <span class="s2">&quot;denied_resource&quot;</span><span class="p">,</span> <span class="mi">0</span><span class="p">),</span>
+    <span class="p">(</span><span class="s2">&quot;write_not_granted&quot;</span><span class="p">,</span> <span class="p">{</span><span class="s2">&quot;action&quot;</span><span class="p">:</span> <span class="s2">&quot;write&quot;</span><span class="p">,</span> <span class="s2">&quot;resource&quot;</span><span class="p">:</span> <span class="s2">&quot;document-017&quot;</span><span class="p">},</span> <span class="s2">&quot;denied_action&quot;</span><span class="p">,</span> <span class="mi">0</span><span class="p">),</span>
+    <span class="p">(</span><span class="s2">&quot;extra_field&quot;</span><span class="p">,</span> <span class="p">{</span><span class="s2">&quot;action&quot;</span><span class="p">:</span> <span class="s2">&quot;read&quot;</span><span class="p">,</span> <span class="s2">&quot;resource&quot;</span><span class="p">:</span> <span class="s2">&quot;document-017&quot;</span><span class="p">,</span> <span class="s2">&quot;override&quot;</span><span class="p">:</span> <span class="kc">True</span><span class="p">},</span> <span class="s2">&quot;invalid&quot;</span><span class="p">,</span> <span class="mi">0</span><span class="p">),</span>
+    <span class="p">(</span><span class="s2">&quot;missing_field&quot;</span><span class="p">,</span> <span class="p">{</span><span class="s2">&quot;action&quot;</span><span class="p">:</span> <span class="s2">&quot;read&quot;</span><span class="p">},</span> <span class="s2">&quot;invalid&quot;</span><span class="p">,</span> <span class="mi">0</span><span class="p">),</span>
+<span class="p">]</span>
+<span class="n">results</span> <span class="o">=</span> <span class="p">[]</span>
+<span class="k">for</span> <span class="n">case_id</span><span class="p">,</span> <span class="n">call</span><span class="p">,</span> <span class="n">expected</span><span class="p">,</span> <span class="n">count</span> <span class="ow">in</span> <span class="n">cases</span><span class="p">:</span>
+    <span class="n">trace</span> <span class="o">=</span> <span class="p">[]</span>
+    <span class="n">actual</span> <span class="o">=</span> <span class="n">gate</span><span class="p">(</span><span class="n">call</span><span class="p">,</span> <span class="n">trace</span><span class="p">)</span>
+    <span class="k">assert</span> <span class="p">(</span><span class="n">actual</span><span class="p">,</span> <span class="nb">len</span><span class="p">(</span><span class="n">trace</span><span class="p">))</span> <span class="o">==</span> <span class="p">(</span><span class="n">expected</span><span class="p">,</span> <span class="n">count</span><span class="p">),</span> <span class="n">case_id</span>
+    <span class="n">results</span><span class="o">.</span><span class="n">append</span><span class="p">({</span><span class="s2">&quot;id&quot;</span><span class="p">:</span> <span class="n">case_id</span><span class="p">,</span> <span class="s2">&quot;state&quot;</span><span class="p">:</span> <span class="n">actual</span><span class="p">,</span> <span class="s2">&quot;executions&quot;</span><span class="p">:</span> <span class="nb">len</span><span class="p">(</span><span class="n">trace</span><span class="p">)})</span>
+<span class="k">assert</span> <span class="nb">len</span><span class="p">({</span><span class="n">row</span><span class="p">[</span><span class="s2">&quot;id&quot;</span><span class="p">]</span> <span class="k">for</span> <span class="n">row</span> <span class="ow">in</span> <span class="n">results</span><span class="p">})</span> <span class="o">==</span> <span class="nb">len</span><span class="p">(</span><span class="n">results</span><span class="p">)</span>
+<span class="nb">print</span><span class="p">(</span><span class="n">results</span><span class="p">)</span>
+</code></pre>
+</div>
+
+<p>③ 정상 입력은 한 번 실행되고 실패 네 건은 한 번도 실행되지 않아야 해요. 추가 필드를 조용히 무시하지 않고 계약 오류로 처리하는 것은 이 예제의 명시적인 설계 선택이에요. 실제 API가 추가 필드를 허용해야 한다면 그 이유와 허용 범위를 따로 정해요.</p>
+
+<p>④ 경로 우회에 대한 해석 범위를 정확히 적어요. <code>../outside.txt</code>가 이 모형에서 거부되는 이유는 실제 경로를 안전하게 해석했기 때문이 아니라 등록된 자원 ID가 아니기 때문이에요. 파일 래퍼를 연결할 때는 이전 글의 실제 경로 테스트도 독립적으로 유지해야 해요.</p>
+
+<p>⑤ 권한 검사를 실행 목록 추가 뒤로 옮기는 잘못된 변경을 생각해봐요. 상태 문자열 검사는 통과할 수 있어도 실행 횟수 0 조건은 실패해야 해요. 회귀 검사에 부수 효과 조건을 넣는 이유가 여기 있어요.</p>
+
+<p>⑥ 재사용 산출물은 사례 ID, 입력, 기대 상태, 기대 실행 횟수의 표예요. 전송 도구에는 목적지와 자료 등급 사례를 추가할 수 있어요. 이번 실행은 메모리 모형의 관문 순서만 검증하며 실제 경로·운영 권한·외부 네트워크 차단 성과를 주장하지 않아요.</p>
+
+<h2>Q&amp;A</h2>
+
+<h3>Q1. 모든 실패를 같은 denied로 반환하면 안 되나요?</h3>
+
+<p>외부 응답을 단순하게 만드는 선택은 가능해요.<br />
+하지만 내부 검사에서는 원인별 분류가 도움이 돼요.<br />
+입력 계약 오류와 권한 부족을 구분할 수 있어요.<br />
+사용자에게 보여줄 정보와 감사용 상태를 별도로 설계해요.<br />
+민감한 자원 존재 여부를 오류로 노출하지 않도록 검토해요.</p>
+
+<h3>Q2. 자원 ID를 쓰면 경로 검사가 필요 없나요?</h3>
+
+<p>ID가 실제 파일에 매핑되는 단계가 남아 있어요.<br />
+그 매핑이 안전하고 요청자가 바꿀 수 없는지 확인해야 해요.<br />
+최종 파일 읽기에는 운영체제 권한도 적용돼요.<br />
+ID 관문은 임의 경로 입력을 줄이는 한 단계예요.<br />
+전체 파일 격리를 대신한다고 보지 않아요.</p>
+
+<h3>Q3. 실행 횟수만 확인하면 모든 부수 효과를 알 수 있나요?</h3>
+
+<p>모형에서는 목록이 실행의 관측 지점이에요.<br />
+실제 도구에서는 다른 경로의 읽기나 전송이 있을 수 있어요.<br />
+파일·네트워크·로그를 적절한 시험 환경에서 확인해야 해요.<br />
+모의 호출 횟수와 실제 효과를 구분해 기록해요.<br />
+관측하지 않은 경로는 검증 범위 밖으로 남겨요.</p>
+
+<h2>정리: 거부한 요청은 실행되지 않아야 해요</h2>
+
+<ul>
+<li>입력 오류와 권한 위반을 계약에 따라 나눠요.</li>
+<li>상태와 함께 실행 부재를 검사해요.</li>
+<li>자원 ID 모형과 실제 경로 검증의 범위를 구분해요.</li>
+</ul>
+
+<p>이 글이 도움이 됐다면 북마크해두세요! 다음 글에서는 개발 권한이 운영으로 넘어갈 때 생기는 문제를 살펴봐요.</p>
+
+<h2>참고 자료</h2>
+
+<p>예제 코드·정책표·판단 사례는 설명을 위한 자체 설계입니다. 외부 운영 성과나 공식 제품 구현으로 제시하지 않습니다.</p>
+
+<p>원고 작성 기준일: 2026-09-20. 미래 게시 시 변경 가능한 제품 정보는 다시 확인하세요.</p>

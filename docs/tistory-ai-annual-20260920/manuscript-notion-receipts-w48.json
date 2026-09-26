@@ -1,0 +1,223 @@
+{
+  "hub": {
+    "id": "3e2ae940-8624-81e8-a5e8-f714119447c6",
+    "url": "https://app.notion.com/p/3e2ae940862481e8a5e8f714119447c6?pvs=204",
+    "properties": {
+      "title": "W48 본문 원고 · Day330~336 · 티스토리 14편"
+    }
+  },
+  "pages": [
+    {
+      "id": "3e2ae940-8624-81d2-b1c7-d6b1ee4242a2",
+      "url": "https://app.notion.com/p/3e2ae940862481d2b1c7d6b1ee4242a2?pvs=204",
+      "properties": {
+        "title": "AI-D330-1 | 5분 AI 프로젝트 시연 구성: 문제 하나와 확인 가능한 해결 흐름 고르기"
+      }
+    },
+    {
+      "id": "3e2ae940-8624-8194-a656-ea72ac464630",
+      "url": "https://app.notion.com/p/3e2ae94086248194a656ea72ac464630?pvs=204",
+      "properties": {
+        "title": "AI-D330-2 | 기능을 모두 보여주는 데모의 문제: 핵심 흐름과 부록 나누기"
+      }
+    },
+    {
+      "id": "3e2ae940-8624-814f-8f4c-cc59d36986a7",
+      "url": "https://app.notion.com/p/3e2ae9408624814f8f4ccc59d36986a7?pvs=204",
+      "properties": {
+        "title": "AI-D331-1 | 정상·실패 시나리오 시연 준비: 입력과 기대 상태를 한 쌍으로 만들기"
+      }
+    },
+    {
+      "id": "3e2ae940-8624-81ec-ac70-f5cecdc2c8a9",
+      "url": "https://app.notion.com/p/3e2ae940862481ecac70f5cecdc2c8a9?pvs=204",
+      "properties": {
+        "title": "AI-D331-2 | 성공 화면만 보여주는 AI 데모의 한계: 신뢰 근거를 함께 제시하기"
+      }
+    },
+    {
+      "id": "3e2ae940-8624-814f-95e3-f85244a5ee0a",
+      "url": "https://app.notion.com/p/3e2ae9408624814f95e3f85244a5ee0a?pvs=204",
+      "properties": {
+        "title": "AI-D332-1 | 설계 선택을 설명하는 예상 질문 만들기: 대안과 근거까지 준비하기"
+      }
+    },
+    {
+      "id": "3e2ae940-8624-814d-9fa3-c9e574ee4f56",
+      "url": "https://app.notion.com/p/3e2ae9408624814d9fa3c9e574ee4f56?pvs=204",
+      "properties": {
+        "title": "AI-D332-2 | 사용 도구와 설계 판단 설명의 차이: 기술 목록을 선택 근거로 바꾸기"
+      }
+    },
+    {
+      "id": "3e2ae940-8624-8129-8652-f5dde8223ffe",
+      "url": "https://app.notion.com/p/3e2ae940862481298652f5dde8223ffe?pvs=204",
+      "properties": {
+        "title": "AI-D333-1 | 초기화부터 결과까지 시연 점검: 이전 실행의 흔적을 분리하기"
+      }
+    },
+    {
+      "id": "3e2ae940-8624-811c-8336-e2f6b746f2fb",
+      "url": "https://app.notion.com/p/3e2ae9408624811c8336e2f6b746f2fb?pvs=204",
+      "properties": {
+        "title": "AI-D333-2 | 네트워크 장애 시 AI 데모 대처: 라이브 중단과 대체 설명 준비"
+      }
+    },
+    {
+      "id": "3e2ae940-8624-8139-a380-c0875fd18956",
+      "url": "https://app.notion.com/p/3e2ae94086248139a380c0875fd18956?pvs=204",
+      "properties": {
+        "title": "AI-D334-1 | 화면·발표 문장·증거 자료 연결하기: 시연 주장 추적표 만들기"
+      }
+    },
+    {
+      "id": "3e2ae940-8624-8107-8752-ca9825f5e79b",
+      "url": "https://app.notion.com/p/3e2ae940862481078752ca9825f5e79b?pvs=204",
+      "properties": {
+        "title": "AI-D334-2 | 미구현 기능을 시연에서 표시하는 방법: 설계·모의 동작·실제 실행 구분"
+      }
+    },
+    {
+      "id": "3e2ae940-8624-8134-b257-e09ff9f162ec",
+      "url": "https://app.notion.com/p/3e2ae94086248134b257e09ff9f162ec?pvs=204",
+      "properties": {
+        "title": "AI-D335-1 | 대표 프로젝트 시연 패키지 만들기: 절차·근거·대체 경로 연결 검사"
+      }
+    },
+    {
+      "id": "3e2ae940-8624-81d1-a209-caae04a26f2a",
+      "url": "https://app.notion.com/p/3e2ae940862481d1a209caae04a26f2a?pvs=204",
+      "properties": {
+        "title": "AI-D335-2 | 시연 질문에 모른다고 답하는 방법: 확인 범위와 다음 경로 제시하기"
+      }
+    },
+    {
+      "id": "3e2ae940-8624-8116-8dbc-ecbef468274f",
+      "url": "https://app.notion.com/p/3e2ae940862481168dbcecbef468274f?pvs=204",
+      "properties": {
+        "title": "AI-D336-1 | W48 프로젝트 정리: 재현 가능한 시연 자료와 검증 범위 연결하기"
+      }
+    },
+    {
+      "id": "3e2ae940-8624-811c-9dd1-c7fe23c23c94",
+      "url": "https://app.notion.com/p/3e2ae9408624811c9dd1c7fe23c23c94?pvs=204",
+      "properties": {
+        "title": "AI-D336-2 | W48 정리 퀴즈: 시연과 설명의 다섯 경계 판단하기"
+      }
+    }
+  ],
+  "readback": [
+    {
+      "id": "3e2ae940-8624-81d2-b1c7-d6b1ee4242a2",
+      "qa": 3,
+      "exercise": true,
+      "settings": true,
+      "conclusion": true,
+      "truncated": false
+    },
+    {
+      "id": "3e2ae940-8624-8194-a656-ea72ac464630",
+      "qa": 3,
+      "exercise": true,
+      "settings": true,
+      "conclusion": true,
+      "truncated": false
+    },
+    {
+      "id": "3e2ae940-8624-814f-8f4c-cc59d36986a7",
+      "qa": 3,
+      "exercise": true,
+      "settings": true,
+      "conclusion": true,
+      "truncated": false
+    },
+    {
+      "id": "3e2ae940-8624-81ec-ac70-f5cecdc2c8a9",
+      "qa": 3,
+      "exercise": true,
+      "settings": true,
+      "conclusion": true,
+      "truncated": false
+    },
+    {
+      "id": "3e2ae940-8624-814f-95e3-f85244a5ee0a",
+      "qa": 3,
+      "exercise": true,
+      "settings": true,
+      "conclusion": true,
+      "truncated": false
+    },
+    {
+      "id": "3e2ae940-8624-814d-9fa3-c9e574ee4f56",
+      "qa": 3,
+      "exercise": true,
+      "settings": true,
+      "conclusion": true,
+      "truncated": false
+    },
+    {
+      "id": "3e2ae940-8624-8129-8652-f5dde8223ffe",
+      "qa": 3,
+      "exercise": true,
+      "settings": true,
+      "conclusion": true,
+      "truncated": false
+    },
+    {
+      "id": "3e2ae940-8624-811c-8336-e2f6b746f2fb",
+      "qa": 3,
+      "exercise": true,
+      "settings": true,
+      "conclusion": true,
+      "truncated": false
+    },
+    {
+      "id": "3e2ae940-8624-8139-a380-c0875fd18956",
+      "qa": 3,
+      "exercise": true,
+      "settings": true,
+      "conclusion": true,
+      "truncated": false
+    },
+    {
+      "id": "3e2ae940-8624-8107-8752-ca9825f5e79b",
+      "qa": 3,
+      "exercise": true,
+      "settings": true,
+      "conclusion": true,
+      "truncated": false
+    },
+    {
+      "id": "3e2ae940-8624-8134-b257-e09ff9f162ec",
+      "qa": 3,
+      "exercise": true,
+      "settings": true,
+      "conclusion": true,
+      "truncated": false
+    },
+    {
+      "id": "3e2ae940-8624-81d1-a209-caae04a26f2a",
+      "qa": 3,
+      "exercise": true,
+      "settings": true,
+      "conclusion": true,
+      "truncated": false
+    },
+    {
+      "id": "3e2ae940-8624-8116-8dbc-ecbef468274f",
+      "qa": 3,
+      "exercise": true,
+      "settings": true,
+      "conclusion": true,
+      "truncated": false
+    },
+    {
+      "id": "3e2ae940-8624-811c-9dd1-c7fe23c23c94",
+      "qa": 3,
+      "exercise": true,
+      "settings": true,
+      "conclusion": true,
+      "truncated": false
+    }
+  ]
+}

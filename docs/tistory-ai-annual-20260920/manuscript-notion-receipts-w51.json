@@ -1,0 +1,223 @@
+{
+  "hub": {
+    "id": "3e2ae940-8624-8151-9db0-dbf18decf8ce",
+    "url": "https://app.notion.com/p/3e2ae940862481519db0dbf18decf8ce?pvs=204",
+    "properties": {
+      "title": "W51 본문 원고 · Day351~357 · 티스토리 14편"
+    }
+  },
+  "pages": [
+    {
+      "id": "3e2ae940-8624-81e5-b692-ccecdb37f6e3",
+      "url": "https://app.notion.com/p/3e2ae940862481e5b692ccecdb37f6e3?pvs=204",
+      "properties": {
+        "title": "AI-D351-1 | 1년 계획과 실제 산출물 대조하기: 누락·추가·단계 상태를 나눠 집계"
+      }
+    },
+    {
+      "id": "3e2ae940-8624-8134-9f23-f17a065270cf",
+      "url": "https://app.notion.com/p/3e2ae940862481349f23f17a065270cf?pvs=204",
+      "properties": {
+        "title": "AI-D351-2 | 글 편수와 학습 성과가 같은 지표는 아닌 이유: 설명·재현·전이 근거 보기"
+      }
+    },
+    {
+      "id": "3e2ae940-8624-8123-bba4-fd072599e2df",
+      "url": "https://app.notion.com/p/3e2ae94086248123bba4fd072599e2df?pvs=204",
+      "properties": {
+        "title": "AI-D352-1 | 반복 오류와 개선된 작업 습관 정리하기: 사건 수보다 원인·방지·재검사 연결"
+      }
+    },
+    {
+      "id": "3e2ae940-8624-81c1-ae1f-c9fd3d3c14a3",
+      "url": "https://app.notion.com/p/3e2ae940862481c1ae1fc9fd3d3c14a3?pvs=204",
+      "properties": {
+        "title": "AI-D352-2 | 기억에 남는 사건만으로 회고하지 않기: 기간·분모·누락 기록 함께 보기"
+      }
+    },
+    {
+      "id": "3e2ae940-8624-815c-9500-f0bea2c70ae2",
+      "url": "https://app.notion.com/p/3e2ae9408624815c9500f0bea2c70ae2?pvs=204",
+      "properties": {
+        "title": "AI-D353-1 | 재사용 코드와 종료한 실험 분류하기: 사용 근거·현재 검증·의존성 확인"
+      }
+    },
+    {
+      "id": "3e2ae940-8624-81e4-b1e7-fab724a8a7d1",
+      "url": "https://app.notion.com/p/3e2ae940862481e4b1e7fab724a8a7d1?pvs=204",
+      "properties": {
+        "title": "AI-D353-2 | 안 쓰게 된 도구에서도 남길 수 있는 학습: 선택 가정과 종료 이유 기록"
+      }
+    },
+    {
+      "id": "3e2ae940-8624-816a-b755-d0108746a9a3",
+      "url": "https://app.notion.com/p/3e2ae9408624816ab755d0108746a9a3?pvs=204",
+      "properties": {
+        "title": "AI-D354-1 | 연간 성과 수치와 근거 다시 확인하기: 분모·중복·단위·자료 상태 점검"
+      }
+    },
+    {
+      "id": "3e2ae940-8624-8183-98f0-c52904ccd0be",
+      "url": "https://app.notion.com/p/3e2ae9408624818398f0c52904ccd0be?pvs=204",
+      "properties": {
+        "title": "AI-D354-2 | 계획·초안·검증·발행 상태를 섞어 집계하는 실수: 같은 글을 여러 번 세지 않기"
+      }
+    },
+    {
+      "id": "3e2ae940-8624-81a4-a3ef-c8da677803e2",
+      "url": "https://app.notion.com/p/3e2ae940862481a4a3efc8da677803e2?pvs=204",
+      "properties": {
+        "title": "AI-D355-1 | 미완료 항목과 기술 부채 처리 방향 정하기: 영향·필요·의존성·다음 증거"
+      }
+    },
+    {
+      "id": "3e2ae940-8624-8163-8d7e-c5f6e6d2106b",
+      "url": "https://app.notion.com/p/3e2ae940862481638d7ec5f6e6d2106b?pvs=204",
+      "properties": {
+        "title": "AI-D355-2 | 모든 미완료를 다음 해로 넘기지 않기: 필요와 비용을 다시 묻는 기준"
+      }
+    },
+    {
+      "id": "3e2ae940-8624-810c-aba9-fffc428a7314",
+      "url": "https://app.notion.com/p/3e2ae9408624810caba9fffc428a7314?pvs=204",
+      "properties": {
+        "title": "AI-D356-1 | 근거 있는 성과와 남은 과제를 회고로 묶기: 주장·범위·변화·다음 행동"
+      }
+    },
+    {
+      "id": "3e2ae940-8624-8131-80d0-fefa657b6a7b",
+      "url": "https://app.notion.com/p/3e2ae9408624813180d0fefa657b6a7b?pvs=204",
+      "properties": {
+        "title": "AI-D356-2 | 더 많이 하는 목표보다 반복 오류 줄이기: 행동·분모·품질 조건으로 목표 세우기"
+      }
+    },
+    {
+      "id": "3e2ae940-8624-8107-8eca-cf4d9cf291a3",
+      "url": "https://app.notion.com/p/3e2ae940862481078ecacf4d9cf291a3?pvs=204",
+      "properties": {
+        "title": "AI-D357-1 | W51 연간 회고 프로젝트 정리: 계획 대조·수치 검토·자산·다음 과제"
+      }
+    },
+    {
+      "id": "3e2ae940-8624-8140-9c68-fcfc00927a5c",
+      "url": "https://app.notion.com/p/3e2ae940862481409c68fcfc00927a5c?pvs=204",
+      "properties": {
+        "title": "AI-D357-2 | W51 연간 회고 퀴즈: 편수·상태·분모·기억·미완료 판단 점검"
+      }
+    }
+  ],
+  "readback": [
+    {
+      "id": "3e2ae940-8624-81e5-b692-ccecdb37f6e3",
+      "qa": 3,
+      "exercise": true,
+      "settings": true,
+      "conclusion": true,
+      "truncated": false
+    },
+    {
+      "id": "3e2ae940-8624-8134-9f23-f17a065270cf",
+      "qa": 3,
+      "exercise": true,
+      "settings": true,
+      "conclusion": true,
+      "truncated": false
+    },
+    {
+      "id": "3e2ae940-8624-8123-bba4-fd072599e2df",
+      "qa": 3,
+      "exercise": true,
+      "settings": true,
+      "conclusion": true,
+      "truncated": false
+    },
+    {
+      "id": "3e2ae940-8624-81c1-ae1f-c9fd3d3c14a3",
+      "qa": 3,
+      "exercise": true,
+      "settings": true,
+      "conclusion": true,
+      "truncated": false
+    },
+    {
+      "id": "3e2ae940-8624-815c-9500-f0bea2c70ae2",
+      "qa": 3,
+      "exercise": true,
+      "settings": true,
+      "conclusion": true,
+      "truncated": false
+    },
+    {
+      "id": "3e2ae940-8624-81e4-b1e7-fab724a8a7d1",
+      "qa": 3,
+      "exercise": true,
+      "settings": true,
+      "conclusion": true,
+      "truncated": false
+    },
+    {
+      "id": "3e2ae940-8624-816a-b755-d0108746a9a3",
+      "qa": 3,
+      "exercise": true,
+      "settings": true,
+      "conclusion": true,
+      "truncated": false
+    },
+    {
+      "id": "3e2ae940-8624-8183-98f0-c52904ccd0be",
+      "qa": 3,
+      "exercise": true,
+      "settings": true,
+      "conclusion": true,
+      "truncated": false
+    },
+    {
+      "id": "3e2ae940-8624-81a4-a3ef-c8da677803e2",
+      "qa": 3,
+      "exercise": true,
+      "settings": true,
+      "conclusion": true,
+      "truncated": false
+    },
+    {
+      "id": "3e2ae940-8624-8163-8d7e-c5f6e6d2106b",
+      "qa": 3,
+      "exercise": true,
+      "settings": true,
+      "conclusion": true,
+      "truncated": false
+    },
+    {
+      "id": "3e2ae940-8624-810c-aba9-fffc428a7314",
+      "qa": 3,
+      "exercise": true,
+      "settings": true,
+      "conclusion": true,
+      "truncated": false
+    },
+    {
+      "id": "3e2ae940-8624-8131-80d0-fefa657b6a7b",
+      "qa": 3,
+      "exercise": true,
+      "settings": true,
+      "conclusion": true,
+      "truncated": false
+    },
+    {
+      "id": "3e2ae940-8624-8107-8eca-cf4d9cf291a3",
+      "qa": 3,
+      "exercise": true,
+      "settings": true,
+      "conclusion": true,
+      "truncated": false
+    },
+    {
+      "id": "3e2ae940-8624-8140-9c68-fcfc00927a5c",
+      "qa": 3,
+      "exercise": true,
+      "settings": true,
+      "conclusion": true,
+      "truncated": false
+    }
+  ]
+}

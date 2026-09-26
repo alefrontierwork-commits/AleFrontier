@@ -1,0 +1,340 @@
+[
+  {
+    "id": "AI-D141-1",
+    "title": "장기 메모리 설계: 무엇을 한 건으로 저장하고 어떤 조건으로 검색할까",
+    "tags": [
+      "AI에이전트",
+      "LLM",
+      "장기메모리",
+      "저장스키마",
+      "검색설계"
+    ],
+    "description": "독립적으로 갱신할 사실 단위와 프로젝트·삭제·만료를 확인하는 검색 자격을 설계합니다.",
+    "sources": [
+      {
+        "title": "W3C PROV 데이터 모델",
+        "url": "https://www.w3.org/TR/prov-dm/"
+      },
+      {
+        "title": "Python datetime",
+        "url": "https://docs.python.org/3/library/datetime.html"
+      }
+    ],
+    "execution_status": "document_exercise; external_search_and_model_evaluation_not_performed; structure_checks_passed"
+  },
+  {
+    "id": "AI-D141-2",
+    "title": "장기 기억과 문서 검색의 경계: 저장한 선호와 원문 규정을 다르게 다루기",
+    "tags": [
+      "AI에이전트",
+      "LLM",
+      "문서검색",
+      "사용자선호",
+      "출처관리"
+    ],
+    "description": "사용자 선호와 관리 문서의 사실을 구분하고 원문 버전과 갱신 주체에 맞춰 활용합니다.",
+    "sources": [
+      {
+        "title": "W3C PROV 데이터 모델",
+        "url": "https://www.w3.org/TR/prov-dm/"
+      },
+      {
+        "title": "Anthropic 문맥 엔지니어링",
+        "url": "https://www.anthropic.com/engineering/effective-context-engineering-for-ai-agents"
+      }
+    ],
+    "execution_status": "document_exercise; external_search_and_model_evaluation_not_performed; structure_checks_passed"
+  },
+  {
+    "id": "AI-D142-1",
+    "title": "장기 메모리 유효기간 검사: 출처와 시간대를 함께 저장하기",
+    "tags": [
+      "AI에이전트",
+      "LLM",
+      "Python",
+      "유효기간",
+      "시간대"
+    ],
+    "description": "시간대가 있는 시각으로 시작 포함·만료 제외 규칙과 출처·프로젝트 조건을 검사합니다.",
+    "sources": [
+      {
+        "title": "Python datetime",
+        "url": "https://docs.python.org/3/library/datetime.html"
+      },
+      {
+        "title": "W3C PROV 데이터 모델",
+        "url": "https://www.w3.org/TR/prov-dm/"
+      }
+    ],
+    "execution_status": "inline_python_executed_passed; Python 3.12; synthetic dictionaries and fixed clock; see verification_w21.json"
+  },
+  {
+    "id": "AI-D142-2",
+    "title": "메모리 중요도 판단: 자주 나온 정보가 반드시 중요한 것은 아니에요",
+    "tags": [
+      "AI에이전트",
+      "LLM",
+      "기억중요도",
+      "제약보존",
+      "관련성"
+    ],
+    "description": "언급 횟수와 중요도를 구분하고 한 번 나온 필수 제약도 보존하는 기억 선정표를 만듭니다.",
+    "sources": [
+      {
+        "title": "Anthropic 문맥 엔지니어링",
+        "url": "https://www.anthropic.com/engineering/effective-context-engineering-for-ai-agents"
+      },
+      {
+        "title": "W3C PROV 데이터 모델",
+        "url": "https://www.w3.org/TR/prov-dm/"
+      }
+    ],
+    "execution_status": "document_exercise; external_search_and_model_evaluation_not_performed; structure_checks_passed"
+  },
+  {
+    "id": "AI-D143-1",
+    "title": "필요한 장기 기억만 검색하기: 자격 필터와 관련성 순위를 분리한 Python 예제",
+    "tags": [
+      "AI에이전트",
+      "LLM",
+      "Python",
+      "메모리검색",
+      "검색필터"
+    ],
+    "description": "프로젝트·삭제·만료 필터를 통과한 기억에서 단어 겹침 순위를 계산하고 출처를 반환합니다.",
+    "sources": [
+      {
+        "title": "Python re",
+        "url": "https://docs.python.org/3/library/re.html"
+      },
+      {
+        "title": "Python datetime",
+        "url": "https://docs.python.org/3/library/datetime.html"
+      },
+      {
+        "title": "Python 정렬",
+        "url": "https://docs.python.org/3/howto/sorting.html"
+      }
+    ],
+    "execution_status": "inline_python_executed_passed; Python 3.12; synthetic dictionaries and fixed clock; see verification_w21.json"
+  },
+  {
+    "id": "AI-D143-2",
+    "title": "비슷한 문장과 관련 있는 기억의 차이: 검색 결과를 그대로 쓰면 안 되는 이유",
+    "tags": [
+      "AI에이전트",
+      "LLM",
+      "검색관련성",
+      "유사도",
+      "조건검토"
+    ],
+    "description": "비슷한 표현의 후보라도 현재 대상·조건·버전이 맞는지 확인해 답의 근거를 선택합니다.",
+    "sources": [
+      {
+        "title": "W3C PROV 데이터 모델",
+        "url": "https://www.w3.org/TR/prov-dm/"
+      },
+      {
+        "title": "Anthropic 문맥 엔지니어링",
+        "url": "https://www.anthropic.com/engineering/effective-context-engineering-for-ai-agents"
+      }
+    ],
+    "execution_status": "document_exercise; external_search_and_model_evaluation_not_performed; structure_checks_passed"
+  },
+  {
+    "id": "AI-D144-1",
+    "title": "삭제·만료 반영 테스트: 캐시된 검색 후보를 다시 검증하는 방법",
+    "tags": [
+      "AI에이전트",
+      "LLM",
+      "Python",
+      "캐시재검증",
+      "삭제반영"
+    ],
+    "description": "캐시 후보를 현재 원장과 다시 대조해 본문 수정·삭제·정확한 만료 경계를 검사합니다.",
+    "sources": [
+      {
+        "title": "Python datetime",
+        "url": "https://docs.python.org/3/library/datetime.html"
+      },
+      {
+        "title": "Python copy",
+        "url": "https://docs.python.org/3/library/copy.html"
+      },
+      {
+        "title": "W3C PROV 데이터 모델",
+        "url": "https://www.w3.org/TR/prov-dm/"
+      }
+    ],
+    "execution_status": "inline_python_executed_passed; Python 3.12; synthetic dictionaries and fixed clock; see verification_w21.json"
+  },
+  {
+    "id": "AI-D144-2",
+    "title": "기억을 수정했는데 옛 답이 나오는 이유: 원장·검색·문맥을 차례로 확인하기",
+    "tags": [
+      "AI에이전트",
+      "LLM",
+      "오래된기억",
+      "갱신추적",
+      "문맥검증"
+    ],
+    "description": "메모리 수정 후 옛 답이 나올 때 원장·색인·최종 문맥·답변 캐시를 나눠 원인을 찾습니다.",
+    "sources": [
+      {
+        "title": "W3C PROV 데이터 모델",
+        "url": "https://www.w3.org/TR/prov-dm/"
+      },
+      {
+        "title": "Anthropic 문맥 엔지니어링",
+        "url": "https://www.anthropic.com/engineering/effective-context-engineering-for-ai-agents"
+      }
+    ],
+    "execution_status": "document_exercise; external_search_and_model_evaluation_not_performed; structure_checks_passed"
+  },
+  {
+    "id": "AI-D145-1",
+    "title": "메모리 충돌 해결 규칙: 같은 항목의 다른 값을 임의로 합치지 않기",
+    "tags": [
+      "AI에이전트",
+      "LLM",
+      "Python",
+      "메모리충돌",
+      "확인상태"
+    ],
+    "description": "확인된 수정 순서로 같은 항목을 판단하고 동점의 다른 값은 충돌로 반환합니다.",
+    "sources": [
+      {
+        "title": "Python 내장 함수",
+        "url": "https://docs.python.org/3/library/functions.html"
+      },
+      {
+        "title": "W3C PROV 데이터 모델",
+        "url": "https://www.w3.org/TR/prov-dm/"
+      }
+    ],
+    "execution_status": "inline_python_executed_passed; Python 3.12; synthetic dictionaries and fixed clock; see verification_w21.json"
+  },
+  {
+    "id": "AI-D145-2",
+    "title": "확인된 기억과 추출된 기억의 차이: 출처가 있어도 확정값은 아닐 수 있어요",
+    "tags": [
+      "AI에이전트",
+      "LLM",
+      "추출검수",
+      "신뢰상태",
+      "사실확인"
+    ],
+    "description": "출처 연결·의미 검수·사용자 결정을 구분하고 추출 후보를 확정 사실로 승격하지 않습니다.",
+    "sources": [
+      {
+        "title": "W3C PROV 데이터 모델",
+        "url": "https://www.w3.org/TR/prov-dm/"
+      },
+      {
+        "title": "W3C PROV 개요",
+        "url": "https://www.w3.org/TR/2013/NOTE-prov-overview-20130430/"
+      }
+    ],
+    "execution_status": "document_exercise; external_search_and_model_evaluation_not_performed; structure_checks_passed"
+  },
+  {
+    "id": "AI-D146-1",
+    "title": "장기 메모리와 실행기 연결: 현재 유효한 근거가 있을 때만 로컬 초안 만들기",
+    "tags": [
+      "AI에이전트",
+      "LLM",
+      "Python",
+      "실행게이트",
+      "장기메모리"
+    ],
+    "description": "현재 유효한 필수 기억이 있을 때만 로컬 초안을 만들고 삭제·만료·충돌 시 호출을 차단합니다.",
+    "sources": [
+      {
+        "title": "Python datetime",
+        "url": "https://docs.python.org/3/library/datetime.html"
+      },
+      {
+        "title": "Python 사전 자료형",
+        "url": "https://docs.python.org/3/library/stdtypes.html"
+      },
+      {
+        "title": "W3C PROV 데이터 모델",
+        "url": "https://www.w3.org/TR/prov-dm/"
+      }
+    ],
+    "execution_status": "inline_python_executed_passed; Python 3.12; synthetic dictionaries and fixed clock; see verification_w21.json"
+  },
+  {
+    "id": "AI-D146-2",
+    "title": "메모리가 답변 품질을 낮추는 상황: 오래된 정보와 불필요한 문맥을 점검하기",
+    "tags": [
+      "AI에이전트",
+      "LLM",
+      "메모리평가",
+      "문맥품질",
+      "정보선별"
+    ],
+    "description": "오래된 제약과 무관한 기억이 답변에 미치는 영향을 같은 질문의 비교 평가로 설계합니다.",
+    "sources": [
+      {
+        "title": "Anthropic 문맥 엔지니어링",
+        "url": "https://www.anthropic.com/engineering/effective-context-engineering-for-ai-agents"
+      },
+      {
+        "title": "W3C PROV 데이터 모델",
+        "url": "https://www.w3.org/TR/prov-dm/"
+      }
+    ],
+    "execution_status": "document_exercise; external_search_and_model_evaluation_not_performed; structure_checks_passed"
+  },
+  {
+    "id": "AI-D147-1",
+    "title": "장기 메모리 프로젝트 정리: 삭제·만료·출처 검사의 재현 범위",
+    "tags": [
+      "AI에이전트",
+      "LLM",
+      "프로젝트정리",
+      "검증기록",
+      "검색메모리"
+    ],
+    "description": "장기 메모리 다섯 예제의 검증 근거와 검색 제외·완전 삭제·실제 실행의 범위를 구분합니다.",
+    "sources": [
+      {
+        "title": "Python unittest",
+        "url": "https://docs.python.org/3/library/unittest.html"
+      },
+      {
+        "title": "Python datetime",
+        "url": "https://docs.python.org/3/library/datetime.html"
+      },
+      {
+        "title": "W3C PROV 데이터 모델",
+        "url": "https://www.w3.org/TR/prov-dm/"
+      }
+    ],
+    "execution_status": "document_exercise; external_search_and_model_evaluation_not_performed; structure_checks_passed"
+  },
+  {
+    "id": "AI-D147-2",
+    "title": "장기 메모리 판단 퀴즈: 만료·삭제·충돌을 구분하는 다섯 상황",
+    "tags": [
+      "AI에이전트",
+      "LLM",
+      "장기메모리퀴즈",
+      "만료검사",
+      "충돌판단"
+    ],
+    "description": "정확한 만료·삭제 캐시·프로젝트 불일치·추출 후보·동점 충돌의 다섯 상황을 점검합니다.",
+    "sources": [
+      {
+        "title": "Python datetime",
+        "url": "https://docs.python.org/3/library/datetime.html"
+      },
+      {
+        "title": "W3C PROV 데이터 모델",
+        "url": "https://www.w3.org/TR/prov-dm/"
+      }
+    ],
+    "execution_status": "document_exercise; external_search_and_model_evaluation_not_performed; structure_checks_passed"
+  }
+]

@@ -1,0 +1,332 @@
+[
+  {
+    "id": "AI-D155-1",
+    "title": "에이전트 성공 기준 만들기: 완료 문장 대신 관찰할 결과를 정하기",
+    "tags": [
+      "AI에이전트",
+      "LLM",
+      "성공기준",
+      "평가설계",
+      "검증근거"
+    ],
+    "description": "완료 문장 대신 관찰 가능한 결과로 에이전트의 성공 기준을 정하고 필수 조건과 품질 평가를 분리해요.",
+    "sources": [
+      {
+        "title": "Anthropic 에이전트 평가",
+        "url": "https://www.anthropic.com/engineering/demystifying-evals-for-ai-agents"
+      },
+      {
+        "title": "Python unittest",
+        "url": "https://docs.python.org/3/library/unittest.html"
+      }
+    ],
+    "execution_status": "document_exercise; model_api_and_production_evaluation_not_performed; structure_checks_passed"
+  },
+  {
+    "id": "AI-D155-2",
+    "title": "에이전트 품질 점수 읽기: 평균 하나로 중요한 실패를 가리지 않기",
+    "tags": [
+      "AI에이전트",
+      "LLM",
+      "품질지표",
+      "평균점수",
+      "실패분석"
+    ],
+    "description": "평균 점수가 숨길 수 있는 중요한 실패를 확인하고 품질 항목과 필수 조건을 나누어 평가해요.",
+    "sources": [
+      {
+        "title": "Anthropic 에이전트 평가",
+        "url": "https://www.anthropic.com/engineering/demystifying-evals-for-ai-agents"
+      },
+      {
+        "title": "Stanford 정보 검색 평가",
+        "url": "https://nlp.stanford.edu/IR-book/html/htmledition/information-retrieval-system-evaluation-1.html"
+      }
+    ],
+    "execution_status": "document_exercise; model_api_and_production_evaluation_not_performed; structure_checks_passed"
+  },
+  {
+    "id": "AI-D156-1",
+    "title": "평가셋 구성하기: 정상·실패·경계 입력을 한 계약으로 검사하기",
+    "tags": [
+      "AI에이전트",
+      "LLM",
+      "평가셋",
+      "경계검사",
+      "파이썬"
+    ],
+    "description": "정상·실패·경계 사례로 입력 계약을 검사하는 Python 예제를 만들고 평가 범위를 명확히 해요.",
+    "sources": [
+      {
+        "title": "Python 내장 자료형",
+        "url": "https://docs.python.org/3/library/stdtypes.html"
+      },
+      {
+        "title": "Python unittest",
+        "url": "https://docs.python.org/3/library/unittest.html"
+      },
+      {
+        "title": "Anthropic 에이전트 평가",
+        "url": "https://www.anthropic.com/engineering/demystifying-evals-for-ai-agents"
+      }
+    ],
+    "execution_status": "inline_python_executed_passed; Python 3.12; synthetic local checks only; see verification_w23.json"
+  },
+  {
+    "id": "AI-D156-2",
+    "title": "쉬운 평가셋의 함정: 높은 성공률이 실제 업무를 대표하는지 확인하기",
+    "tags": [
+      "AI에이전트",
+      "LLM",
+      "평가편향",
+      "사례구성",
+      "성공률"
+    ],
+    "description": "쉬운 사례의 비중이 성공률을 바꾸는 이유를 살펴보고 대표성 평가와 스트레스 검사를 구분해요.",
+    "sources": [
+      {
+        "title": "Anthropic 에이전트 평가",
+        "url": "https://www.anthropic.com/engineering/demystifying-evals-for-ai-agents"
+      },
+      {
+        "title": "Stanford 정보 검색 평가",
+        "url": "https://nlp.stanford.edu/IR-book/html/htmledition/information-retrieval-system-evaluation-1.html"
+      }
+    ],
+    "execution_status": "document_exercise; model_api_and_production_evaluation_not_performed; structure_checks_passed"
+  },
+  {
+    "id": "AI-D157-1",
+    "title": "사람 판정용 채점 기준 만들기: 관찰 예시와 불일치 처리 규칙 정하기",
+    "tags": [
+      "AI에이전트",
+      "LLM",
+      "채점기준",
+      "사람평가",
+      "판정불일치"
+    ],
+    "description": "사람 채점 기준에 관찰 예시를 붙이고 두 평가자의 불일치를 찾는 로컬 비교기를 만들어요.",
+    "sources": [
+      {
+        "title": "Anthropic 에이전트 평가",
+        "url": "https://www.anthropic.com/engineering/demystifying-evals-for-ai-agents"
+      },
+      {
+        "title": "Python unittest",
+        "url": "https://docs.python.org/3/library/unittest.html"
+      }
+    ],
+    "execution_status": "inline_python_executed_passed; Python 3.12; synthetic local checks only; see verification_w23.json"
+  },
+  {
+    "id": "AI-D157-2",
+    "title": "정답이 여러 개인 AI 작업 평가하기: 문장 일치보다 요구사항 충족을 확인해요",
+    "tags": [
+      "AI에이전트",
+      "LLM",
+      "열린평가",
+      "요구사항",
+      "사실성"
+    ],
+    "description": "정답이 여러 개인 작업에서 필수 사실과 자유로운 표현을 분리하고 요구사항 중심의 판정표를 만들어요.",
+    "sources": [
+      {
+        "title": "Anthropic 에이전트 평가",
+        "url": "https://www.anthropic.com/engineering/demystifying-evals-for-ai-agents"
+      }
+    ],
+    "execution_status": "document_exercise; model_api_and_production_evaluation_not_performed; structure_checks_passed"
+  },
+  {
+    "id": "AI-D158-1",
+    "title": "평가 데이터 중복 검사: 정규화한 입력으로 개발셋과 평가셋의 겹침 찾기",
+    "tags": [
+      "AI에이전트",
+      "LLM",
+      "데이터중복",
+      "분할검사",
+      "파이썬"
+    ],
+    "description": "정규화한 질문으로 개발셋과 평가셋의 중복 후보를 찾고 문자열 검사의 한계를 확인해요.",
+    "sources": [
+      {
+        "title": "Python 문자열 메서드",
+        "url": "https://docs.python.org/3/library/stdtypes.html"
+      },
+      {
+        "title": "Anthropic 에이전트 평가",
+        "url": "https://www.anthropic.com/engineering/demystifying-evals-for-ai-agents"
+      }
+    ],
+    "execution_status": "inline_python_executed_passed; Python 3.12; synthetic local checks only; see verification_w23.json"
+  },
+  {
+    "id": "AI-D158-2",
+    "title": "평가 정답 누수 경로 점검하기: 프롬프트와 검색 결과에 무엇이 들어갔나요",
+    "tags": [
+      "AI에이전트",
+      "LLM",
+      "정답누수",
+      "프롬프트",
+      "검색경로"
+    ],
+    "description": "프롬프트와 검색 경로에 정답이 섞이는 상황을 점검하고 허용 정보와 평가 운영 자료를 분리해요.",
+    "sources": [
+      {
+        "title": "Anthropic 에이전트 평가",
+        "url": "https://www.anthropic.com/engineering/demystifying-evals-for-ai-agents"
+      },
+      {
+        "title": "W3C 데이터 출처 모델",
+        "url": "https://www.w3.org/TR/prov-dm/"
+      }
+    ],
+    "execution_status": "document_exercise; model_api_and_production_evaluation_not_performed; structure_checks_passed"
+  },
+  {
+    "id": "AI-D159-1",
+    "title": "평가셋 버전 관리: 내용 해시와 변경 사유를 함께 남기는 방법",
+    "tags": [
+      "AI에이전트",
+      "LLM",
+      "버전관리",
+      "데이터해시",
+      "변경기록"
+    ],
+    "description": "평가셋의 내용 해시와 변경 사유를 기록하고 사례 순서와 기대 결과 변경을 로컬 코드로 검사해요.",
+    "sources": [
+      {
+        "title": "Python hashlib",
+        "url": "https://docs.python.org/3/library/hashlib.html"
+      },
+      {
+        "title": "Python JSON",
+        "url": "https://docs.python.org/3/library/json.html"
+      },
+      {
+        "title": "W3C 데이터 출처 모델",
+        "url": "https://www.w3.org/TR/prov-dm/"
+      }
+    ],
+    "execution_status": "inline_python_executed_passed; Python 3.12; synthetic local checks only; see verification_w23.json"
+  },
+  {
+    "id": "AI-D159-2",
+    "title": "평가셋을 바꾼 뒤 점수 비교하기: 시스템 변화와 문제 구성 변화를 분리해요",
+    "tags": [
+      "AI에이전트",
+      "LLM",
+      "점수비교",
+      "공통사례",
+      "교차평가"
+    ],
+    "description": "평가셋 변경 후 점수를 비교할 때 공통 사례와 교차 실행으로 시스템 변화와 문제 구성 변화를 분리해요.",
+    "sources": [
+      {
+        "title": "Stanford 정보 검색 평가",
+        "url": "https://nlp.stanford.edu/IR-book/html/htmledition/information-retrieval-system-evaluation-1.html"
+      },
+      {
+        "title": "Anthropic 에이전트 평가",
+        "url": "https://www.anthropic.com/engineering/demystifying-evals-for-ai-agents"
+      }
+    ],
+    "execution_status": "document_exercise; model_api_and_production_evaluation_not_performed; structure_checks_passed"
+  },
+  {
+    "id": "AI-D160-1",
+    "title": "AI 에이전트 기준선 만들기: 단순 규칙은 실행하고 단일 모델은 조건을 고정해요",
+    "tags": [
+      "AI에이전트",
+      "LLM",
+      "기준선",
+      "규칙분류",
+      "실행기록"
+    ],
+    "description": "합성 다섯 사례의 규칙 기준선을 실행하고 미실행 단일 모델 계획과 구분하여 비교 자료를 준비해요.",
+    "sources": [
+      {
+        "title": "Python unittest",
+        "url": "https://docs.python.org/3/library/unittest.html"
+      },
+      {
+        "title": "Anthropic 효과적인 에이전트 구축",
+        "url": "https://www.anthropic.com/engineering/building-effective-agents"
+      },
+      {
+        "title": "Anthropic 에이전트 평가",
+        "url": "https://www.anthropic.com/engineering/demystifying-evals-for-ai-agents"
+      }
+    ],
+    "execution_status": "inline_python_executed_passed; Python 3.12; synthetic local checks only; see verification_w23.json"
+  },
+  {
+    "id": "AI-D160-2",
+    "title": "AI 에이전트가 기준선을 못 이길 때: 복잡도를 늘리기 전에 실패를 비교해요",
+    "tags": [
+      "AI에이전트",
+      "LLM",
+      "구조비교",
+      "실패진단",
+      "복잡도"
+    ],
+    "description": "복잡한 시스템이 기준선을 못 이길 때 비교 조건과 사례별 실패를 검토하고 다음 수정 하나를 선택해요.",
+    "sources": [
+      {
+        "title": "Anthropic 효과적인 에이전트 구축",
+        "url": "https://www.anthropic.com/engineering/building-effective-agents"
+      },
+      {
+        "title": "Anthropic 에이전트 평가",
+        "url": "https://www.anthropic.com/engineering/demystifying-evals-for-ai-agents"
+      }
+    ],
+    "execution_status": "document_exercise; model_api_and_production_evaluation_not_performed; structure_checks_passed"
+  },
+  {
+    "id": "AI-D161-1",
+    "title": "평가 데이터와 기준선 주간 프로젝트 정리: 점수를 설명할 수 있는 자료 묶음 만들기",
+    "tags": [
+      "AI에이전트",
+      "LLM",
+      "주간프로젝트",
+      "평가자료",
+      "인수검사"
+    ],
+    "description": "평가 계약·사례·채점표·실행 기록을 연결하고 로컬 검사의 근거와 남은 한계를 주간 인수표로 정리해요.",
+    "sources": [
+      {
+        "title": "Anthropic 에이전트 평가",
+        "url": "https://www.anthropic.com/engineering/demystifying-evals-for-ai-agents"
+      },
+      {
+        "title": "W3C 데이터 출처 모델",
+        "url": "https://www.w3.org/TR/prov-dm/"
+      }
+    ],
+    "execution_status": "document_exercise; model_api_and_production_evaluation_not_performed; structure_checks_passed"
+  },
+  {
+    "id": "AI-D161-2",
+    "title": "평가 데이터와 기준선 셀프 점검: 다섯 상황에서 점수의 의미 판단하기",
+    "tags": [
+      "AI에이전트",
+      "LLM",
+      "셀프점검",
+      "평가해석",
+      "학습퀴즈"
+    ],
+    "description": "다섯 가지 평가 상황을 통해 중복·정답 누수·점수 비교·미실행 주장의 판단 근거를 점검해요.",
+    "sources": [
+      {
+        "title": "Anthropic 에이전트 평가",
+        "url": "https://www.anthropic.com/engineering/demystifying-evals-for-ai-agents"
+      },
+      {
+        "title": "Stanford 정보 검색 평가",
+        "url": "https://nlp.stanford.edu/IR-book/html/htmledition/information-retrieval-system-evaluation-1.html"
+      }
+    ],
+    "execution_status": "document_exercise; model_api_and_production_evaluation_not_performed; structure_checks_passed"
+  }
+]

@@ -1,0 +1,131 @@
+﻿<p>요청 한도 오류가 났을 때 즉시 다시 호출하면 같은 제한에 다시 걸릴 수 있어요. 재시도 사이에 기다리는 백오프를 두더라도 사용자가 취소했거나 전체 시간 예산이 끝났다면 더는 호출하지 않아야 해요. Python 비동기 코드에서 제한된 재시도와 취소 전달을 연결하는 로컬 모형을 만들어볼게요.</p>
+
+<blockquote>
+  <p>이 글에서 배울 내용: 재시도 가능한 실패 구분, 기다릴 시간과 남은 예산, 취소 전파, 실제 서버 처리와 로컬 태스크의 차이.</p>
+</blockquote>
+
+<h2>재시도 흐름의 세 가지 계약</h2>
+
+<h3>모든 오류가 재시도 대상은 아니에요</h3>
+
+<p>요청 내용이 잘못됐거나 권한이 없는 경우에는 기다렸다가 같은 요청을 보내도 해결되지 않을 수 있어요. 일시적 한도나 통신 실패 중 재시도가 허용된 유형만 별도로 분류해야 해요. 예제는 <code>RetryLater</code>라는 가짜 오류에 기다릴 초가 담겼다고 가정해요. 실제 HTTP 상태와 헤더를 이 오류로 바꾸는 어댑터는 제공자 문서에 맞춰 작성해야 해요. 오류 분류를 생략하고 모든 예외를 반복 호출로 처리하지 않아요.</p>
+
+<h3>개별 대기와 전체 제한을 함께 적용해요</h3>
+
+<p>각 호출이 제한 시간 안에 끝나도 재시도를 여러 번 하면 전체 요청은 너무 오래 걸릴 수 있어요. 요청 시작 시 마감 시각을 정하고 호출과 대기 전에 남은 시간을 확인해요. 서버가 요구한 대기보다 남은 시간이 짧으면 대기를 임의로 줄여 즉시 호출하지 않고 종료해야 해요. 여러 작업이 같은 시점에 재시도하는 것을 줄이려면 무작위 지연을 추가하는 정책도 검토할 수 있어요. 이 글은 제어 흐름을 재현하기 위해 결정적인 가짜 대기값을 사용해요.</p>
+
+<h3>취소는 일반 실패로 삼키지 않아요</h3>
+
+<p>사용자가 작업을 취소하면 기다리는 재시도도 중단돼야 해요. 취소 예외를 잡아서 다시 호출하면 취소 버튼이 있어도 작업이 계속되는 문제가 생겨요. 정리할 자원은 정리하되 취소 상태는 바깥 호출자에게 전달해요. 로컬 태스크가 취소됐다고 원격 서버의 계산과 과금까지 중지됐다는 보장은 없어요. 그 범위는 실제 제공자의 취소 동작과 영수증으로 별도로 확인해야 해요.</p>
+
+<h2>실습: 두 번 이내 재시도와 전체 마감 확인하기</h2>
+
+<p>실제 API 대신 한 번은 기다리라는 오류, 다음에는 성공을 반환하는 함수를 사용해요. Python 표준 라이브러리만 필요해요. 정상 성공과 예산 부족을 같은 함수로 확인할 수 있어요.</p>
+
+<p>① <code>retry_deadline.py</code>에 저장해요.</p>
+
+<div class="codehilite">
+<pre><span></span><code><span class="kn">import</span><span class="w"> </span><span class="nn">asyncio</span>
+
+<span class="k">class</span><span class="w"> </span><span class="nc">RetryLater</span><span class="p">(</span><span class="ne">Exception</span><span class="p">):</span>
+    <span class="k">def</span><span class="w"> </span><span class="fm">__init__</span><span class="p">(</span><span class="bp">self</span><span class="p">,</span> <span class="n">delay</span><span class="p">):</span>
+        <span class="bp">self</span><span class="o">.</span><span class="n">delay</span> <span class="o">=</span> <span class="n">delay</span>
+
+<span class="k">async</span> <span class="k">def</span><span class="w"> </span><span class="nf">bounded_call</span><span class="p">(</span><span class="n">call</span><span class="p">,</span> <span class="n">budget</span><span class="p">,</span> <span class="n">attempts</span><span class="o">=</span><span class="mi">2</span><span class="p">):</span>
+    <span class="k">if</span> <span class="n">budget</span> <span class="o">&lt;=</span> <span class="mi">0</span> <span class="ow">or</span> <span class="nb">type</span><span class="p">(</span><span class="n">attempts</span><span class="p">)</span> <span class="ow">is</span> <span class="ow">not</span> <span class="nb">int</span> <span class="ow">or</span> <span class="n">attempts</span> <span class="o">&lt;</span> <span class="mi">1</span><span class="p">:</span>
+        <span class="k">raise</span> <span class="ne">ValueError</span><span class="p">(</span><span class="s2">&quot;positive budget and attempts required&quot;</span><span class="p">)</span>
+    <span class="n">loop</span> <span class="o">=</span> <span class="n">asyncio</span><span class="o">.</span><span class="n">get_running_loop</span><span class="p">()</span>
+    <span class="n">deadline</span> <span class="o">=</span> <span class="n">loop</span><span class="o">.</span><span class="n">time</span><span class="p">()</span> <span class="o">+</span> <span class="n">budget</span>
+    <span class="k">for</span> <span class="n">index</span> <span class="ow">in</span> <span class="nb">range</span><span class="p">(</span><span class="n">attempts</span><span class="p">):</span>
+        <span class="n">remaining</span> <span class="o">=</span> <span class="n">deadline</span> <span class="o">-</span> <span class="n">loop</span><span class="o">.</span><span class="n">time</span><span class="p">()</span>
+        <span class="k">if</span> <span class="n">remaining</span> <span class="o">&lt;=</span> <span class="mi">0</span><span class="p">:</span>
+            <span class="k">raise</span> <span class="ne">TimeoutError</span><span class="p">(</span><span class="s2">&quot;deadline reached&quot;</span><span class="p">)</span>
+        <span class="k">try</span><span class="p">:</span>
+            <span class="k">return</span> <span class="k">await</span> <span class="n">asyncio</span><span class="o">.</span><span class="n">wait_for</span><span class="p">(</span><span class="n">call</span><span class="p">(),</span> <span class="n">remaining</span><span class="p">)</span>
+        <span class="k">except</span> <span class="n">RetryLater</span> <span class="k">as</span> <span class="n">error</span><span class="p">:</span>
+            <span class="k">if</span> <span class="n">index</span> <span class="o">+</span> <span class="mi">1</span> <span class="o">==</span> <span class="n">attempts</span><span class="p">:</span>
+                <span class="k">raise</span>
+            <span class="k">if</span> <span class="n">error</span><span class="o">.</span><span class="n">delay</span> <span class="o">&lt;</span> <span class="mi">0</span><span class="p">:</span>
+                <span class="k">raise</span> <span class="ne">ValueError</span><span class="p">(</span><span class="s2">&quot;negative retry delay&quot;</span><span class="p">)</span>
+            <span class="k">if</span> <span class="n">error</span><span class="o">.</span><span class="n">delay</span> <span class="o">&gt;=</span> <span class="n">deadline</span> <span class="o">-</span> <span class="n">loop</span><span class="o">.</span><span class="n">time</span><span class="p">():</span>
+                <span class="k">raise</span> <span class="ne">TimeoutError</span><span class="p">(</span><span class="s2">&quot;retry would exceed deadline&quot;</span><span class="p">)</span>
+            <span class="k">await</span> <span class="n">asyncio</span><span class="o">.</span><span class="n">sleep</span><span class="p">(</span><span class="n">error</span><span class="o">.</span><span class="n">delay</span><span class="p">)</span>
+
+<span class="k">async</span> <span class="k">def</span><span class="w"> </span><span class="nf">main</span><span class="p">():</span>
+    <span class="n">calls</span> <span class="o">=</span> <span class="mi">0</span>
+    <span class="k">async</span> <span class="k">def</span><span class="w"> </span><span class="nf">fake</span><span class="p">():</span>
+        <span class="k">nonlocal</span> <span class="n">calls</span>
+        <span class="n">calls</span> <span class="o">+=</span> <span class="mi">1</span>
+        <span class="k">if</span> <span class="n">calls</span> <span class="o">==</span> <span class="mi">1</span><span class="p">:</span>
+            <span class="k">raise</span> <span class="n">RetryLater</span><span class="p">(</span><span class="mf">0.01</span><span class="p">)</span>
+        <span class="k">return</span> <span class="s2">&quot;ok&quot;</span>
+    <span class="k">assert</span> <span class="k">await</span> <span class="n">bounded_call</span><span class="p">(</span><span class="n">fake</span><span class="p">,</span> <span class="n">budget</span><span class="o">=</span><span class="mi">1</span><span class="p">)</span> <span class="o">==</span> <span class="s2">&quot;ok&quot;</span> <span class="ow">and</span> <span class="n">calls</span> <span class="o">==</span> <span class="mi">2</span>
+    <span class="k">async</span> <span class="k">def</span><span class="w"> </span><span class="nf">too_long</span><span class="p">():</span>
+        <span class="k">raise</span> <span class="n">RetryLater</span><span class="p">(</span><span class="mi">2</span><span class="p">)</span>
+    <span class="k">try</span><span class="p">:</span>
+        <span class="k">await</span> <span class="n">bounded_call</span><span class="p">(</span><span class="n">too_long</span><span class="p">,</span> <span class="n">budget</span><span class="o">=</span><span class="mf">0.1</span><span class="p">)</span>
+    <span class="k">except</span> <span class="ne">TimeoutError</span><span class="p">:</span>
+        <span class="k">pass</span>
+    <span class="k">else</span><span class="p">:</span>
+        <span class="k">raise</span> <span class="ne">AssertionError</span><span class="p">(</span><span class="s2">&quot;deadline was ignored&quot;</span><span class="p">)</span>
+    <span class="nb">print</span><span class="p">(</span><span class="s2">&quot;bounded retry and budget checks passed&quot;</span><span class="p">)</span>
+
+<span class="n">asyncio</span><span class="o">.</span><span class="n">run</span><span class="p">(</span><span class="n">main</span><span class="p">())</span>
+</code></pre>
+</div>
+
+<p>② <code>python retry_deadline.py</code>로 실행해요. 첫 상황은 두 번 호출 후 성공하고 두 번째는 재시도 대기가 예산을 넘기 때문에 종료돼요. 기다릴 시간을 줄여 강제로 성공시킨 결과가 아니에요.</p>
+
+<p>③ 취소 경로를 검토해요. 함수는 <code>RetryLater</code>만 잡으므로 외부에서 전달된 취소를 일반 재시도로 바꾸지 않아요. 실제 취소 검증은 대기 중 태스크를 취소하고 다음 호출 횟수가 늘지 않는지 확인하는 별도 단언문으로 연결할 수 있어요.</p>
+
+<p>④ 실제 어댑터의 입력 계약을 작성해요. 재시도 가능 상태, 서버가 알려준 대기, 잘못된 헤더 값, 인가 실패를 각각 어떻게 처리할지 적어요. 이 코드가 실제 HTTP 응답을 파싱한다고 설명하지 않아요.</p>
+
+<p>⑤ 로그에 시도 번호, 이유 코드, 대기 계획, 남은 예산, 종료 상태를 남겨요. 인증 토큰이나 전체 프롬프트를 재시도 로그에 넣지 않아요. 원래 요청 ID와 시도 ID를 분리하면 하나의 요청이 몇 번 호출됐는지 집계하기 쉬워져요.</p>
+
+<p>⑥ 운영 한계를 기록해요. <code>wait_for</code>는 취소 처리가 완료될 때까지 기다릴 수 있어 실제 경과 시간이 설정값을 넘을 수 있어요. 협조하지 않는 원격 처리까지 강제로 멈추는 장치는 아니므로 전체 제한의 관찰과 실제 제공자 동작 검증이 추가로 필요해요.</p>
+
+<h2>Q&amp;A</h2>
+
+<h3>Q1. 모든 오류에 두 번 재시도하면 간단하지 않나요?</h3>
+
+<p>인가 실패나 잘못된 입력은 반복해도 해결되지 않을 수 있어요.<br />
+불필요한 호출이 비용과 부하를 늘려요.<br />
+재시도 가능한 유형을 먼저 분류해야 해요.<br />
+실제 행동이 있는 요청은 중복 실행 위험도 확인하세요.<br />
+오류 종류와 재시도 계약을 함께 정의하는 것이 중요해요.</p>
+
+<h3>Q2. 취소됐으면 과금도 멈추나요?</h3>
+
+<p>로컬 태스크 취소만으로 단정할 수 없어요.<br />
+이미 원격에서 처리 중인 요청은 계속 실행될 수 있어요.<br />
+제공자의 취소 지원과 사용량 기록을 확인해야 해요.<br />
+이 예제는 외부 호출이 없는 제어 흐름 모형이에요.<br />
+취소 성공을 비용 취소 영수증처럼 표현하지 마세요.</p>
+
+<h3>Q3. wait_for 시간은 절대적인 강제 종료 시각인가요?</h3>
+
+<p>취소 처리가 끝날 때까지 기다리는 동작이 있어요.<br />
+따라서 실제 경과 시간이 제한보다 길어질 수 있어요.<br />
+취소에 협조하는 코드와 자원 정리 설계가 필요해요.<br />
+전체 관찰 시간도 별도로 기록하세요.<br />
+시간 설정 하나로 외부 작업까지 강제 종료된다고 가정하지 않아요.</p>
+
+<h2>정리: 재시도는 남은 예산과 취소 상태를 따라야 해요</h2>
+
+<ul>
+<li>재시도 가능한 오류만 반복해요.</li>
+<li>서버 대기와 전체 마감이 충돌하면 종료해요.</li>
+<li>로컬 취소와 원격 처리 중단을 구분해요.</li>
+</ul>
+
+<p>이 글이 도움이 됐다면 북마크해두세요! 다음 글에서는 대기열을 무한히 늘렸을 때 실패가 늦게 드러나는 이유를 살펴볼 거예요.</p>
+
+<p>참고: <a href="https://docs.python.org/3/library/asyncio-task.html">Python asyncio의 wait_for와 취소</a>.</p>
+
+<h2>참고 자료</h2>
+
+<ul>
+<li><a href="https://docs.python.org/3/library/asyncio-task.html">Python asyncio의 wait_for와 취소</a></li>
+</ul>
+
+<p>원고 작성 기준일: 2026-09-20. 미래 게시 시 변경 가능한 제품 정보는 다시 확인하세요.</p>

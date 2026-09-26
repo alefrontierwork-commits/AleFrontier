@@ -1,0 +1,223 @@
+{
+  "hub": {
+    "id": "3e1ae940-8624-8199-8e05-cbc375b82e05",
+    "url": "https://app.notion.com/p/3e1ae940862481998e05cbc375b82e05?pvs=204",
+    "properties": {
+      "title": "W40 본문 원고 · Day274~280 · 티스토리 14편"
+    }
+  },
+  "pages": [
+    {
+      "id": "3e1ae940-8624-814e-ae85-d351e226571f",
+      "url": "https://app.notion.com/p/3e1ae9408624814eae85d351e226571f?pvs=204",
+      "properties": {
+        "title": "AI-D274-1 | 블로그 생성 업무를 단계별로 관찰하기: 작업·대기·판단·재작업 기록"
+      }
+    },
+    {
+      "id": "3e1ae940-8624-8114-9777-f20cfebaebd1",
+      "url": "https://app.notion.com/p/3e1ae940862481149777f20cfebaebd1?pvs=204",
+      "properties": {
+        "title": "AI-D274-2 | 반복 작업 중 자동화하지 않을 부분 고르기: 빈도보다 판단·위험·복구 비용 보기"
+      }
+    },
+    {
+      "id": "3e1ae940-8624-814c-9e01-dfe46353757f",
+      "url": "https://app.notion.com/p/3e1ae9408624814c9e01dfe46353757f?pvs=204",
+      "properties": {
+        "title": "AI-D275-1 | 주제 선정부터 검수까지 입출력 정의하기: 블로그 원고 전달 계약 만들기"
+      }
+    },
+    {
+      "id": "3e1ae940-8624-8120-b57b-fcc38bf06e62",
+      "url": "https://app.notion.com/p/3e1ae94086248120b57bfcc38bf06e62?pvs=204",
+      "properties": {
+        "title": "AI-D275-2 | 사용자가 바라는 글 품질과 검사 점수의 차이: 형식 통과 뒤 확인할 것"
+      }
+    },
+    {
+      "id": "3e1ae940-8624-8195-83de-f5fbf9ec8e5e",
+      "url": "https://app.notion.com/p/3e1ae9408624819583def5fbf9ec8e5e?pvs=204",
+      "properties": {
+        "title": "AI-D276-1 | 수작업 기준선과 소요시간 기록 양식: 작업·대기·재작업·미관찰 구간 계산"
+      }
+    },
+    {
+      "id": "3e1ae940-8624-8124-b312-dcb6b86b4701",
+      "url": "https://app.notion.com/p/3e1ae94086248124b312dcb6b86b4701?pvs=204",
+      "properties": {
+        "title": "AI-D276-2 | 예상 절약시간을 실제 성과처럼 쓰지 않기: 가정·측정·순효과 구분"
+      }
+    },
+    {
+      "id": "3e1ae940-8624-8105-bfcb-e1956143dc83",
+      "url": "https://app.notion.com/p/3e1ae94086248105bfcbe1956143dc83?pvs=204",
+      "properties": {
+        "title": "AI-D277-1 | 업무 실패를 재현 가능한 입력으로 바꾸기: 원고 문제의 최소 사례 만들기"
+      }
+    },
+    {
+      "id": "3e1ae940-8624-8167-8fa0-ec7c72249afa",
+      "url": "https://app.notion.com/p/3e1ae940862481678fa0ec7c72249afa?pvs=204",
+      "properties": {
+        "title": "AI-D277-2 | 사용자 수정 의견을 평가 데이터로 정리하기: 사실 오류·요구 누락·선호 구분"
+      }
+    },
+    {
+      "id": "3e1ae940-8624-8119-900d-cf7150d4aab5",
+      "url": "https://app.notion.com/p/3e1ae94086248119900dcf7150d4aab5?pvs=204",
+      "properties": {
+        "title": "AI-D278-1 | 블로그 자동화 적용 범위와 중단 조건 문서화: 채널·단계·분량·검수 상태 고정"
+      }
+    },
+    {
+      "id": "3e1ae940-8624-815a-acae-f5132afb3eb0",
+      "url": "https://app.notion.com/p/3e1ae9408624815aacaef5132afb3eb0?pvs=204",
+      "properties": {
+        "title": "AI-D278-2 | 사업 단계와 맞지 않는 자동화 줄이기: 지금 필요한 검증과 제작 우선순위"
+      }
+    },
+    {
+      "id": "3e1ae940-8624-81e2-82e9-de2e4fa6beb7",
+      "url": "https://app.notion.com/p/3e1ae940862481e282e9de2e4fa6beb7?pvs=204",
+      "properties": {
+        "title": "AI-D279-1 | 한 개 채널의 블로그 적용 설계 완성하기: 기획부터 게시용 검수 자료까지"
+      }
+    },
+    {
+      "id": "3e1ae940-8624-812f-b7d3-d3d5cc7e1697",
+      "url": "https://app.notion.com/p/3e1ae9408624812fb7d3d3d5cc7e1697?pvs=204",
+      "properties": {
+        "title": "AI-D279-2 | 여러 블로그 채널을 동시에 바꾸면 원인을 찾기 어려운 이유"
+      }
+    },
+    {
+      "id": "3e1ae940-8624-8172-8e64-d8c351b5881a",
+      "url": "https://app.notion.com/p/3e1ae940862481728e64d8c351b5881a?pvs=204",
+      "properties": {
+        "title": "AI-D280-1 | W40 실제 업무 분석 프로젝트 정리: 관찰 양식·기준선·전달 계약·적용 범위"
+      }
+    },
+    {
+      "id": "3e1ae940-8624-8147-9178-d3a04692e588",
+      "url": "https://app.notion.com/p/3e1ae940862481479178d3a04692e588?pvs=204",
+      "properties": {
+        "title": "AI-D280-2 | W40 업무 분석 퀴즈: 관찰·품질·시간·피드백·범위 판단 점검"
+      }
+    }
+  ],
+  "readback": [
+    {
+      "id": "3e1ae940-8624-814e-ae85-d351e226571f",
+      "qa": 3,
+      "exercise": true,
+      "settings": true,
+      "conclusion": true,
+      "truncated": false
+    },
+    {
+      "id": "3e1ae940-8624-8114-9777-f20cfebaebd1",
+      "qa": 3,
+      "exercise": true,
+      "settings": true,
+      "conclusion": true,
+      "truncated": false
+    },
+    {
+      "id": "3e1ae940-8624-814c-9e01-dfe46353757f",
+      "qa": 3,
+      "exercise": true,
+      "settings": true,
+      "conclusion": true,
+      "truncated": false
+    },
+    {
+      "id": "3e1ae940-8624-8120-b57b-fcc38bf06e62",
+      "qa": 3,
+      "exercise": true,
+      "settings": true,
+      "conclusion": true,
+      "truncated": false
+    },
+    {
+      "id": "3e1ae940-8624-8195-83de-f5fbf9ec8e5e",
+      "qa": 3,
+      "exercise": true,
+      "settings": true,
+      "conclusion": true,
+      "truncated": false
+    },
+    {
+      "id": "3e1ae940-8624-8124-b312-dcb6b86b4701",
+      "qa": 3,
+      "exercise": true,
+      "settings": true,
+      "conclusion": true,
+      "truncated": false
+    },
+    {
+      "id": "3e1ae940-8624-8105-bfcb-e1956143dc83",
+      "qa": 3,
+      "exercise": true,
+      "settings": true,
+      "conclusion": true,
+      "truncated": false
+    },
+    {
+      "id": "3e1ae940-8624-8167-8fa0-ec7c72249afa",
+      "qa": 3,
+      "exercise": true,
+      "settings": true,
+      "conclusion": true,
+      "truncated": false
+    },
+    {
+      "id": "3e1ae940-8624-8119-900d-cf7150d4aab5",
+      "qa": 3,
+      "exercise": true,
+      "settings": true,
+      "conclusion": true,
+      "truncated": false
+    },
+    {
+      "id": "3e1ae940-8624-815a-acae-f5132afb3eb0",
+      "qa": 3,
+      "exercise": true,
+      "settings": true,
+      "conclusion": true,
+      "truncated": false
+    },
+    {
+      "id": "3e1ae940-8624-81e2-82e9-de2e4fa6beb7",
+      "qa": 3,
+      "exercise": true,
+      "settings": true,
+      "conclusion": true,
+      "truncated": false
+    },
+    {
+      "id": "3e1ae940-8624-812f-b7d3-d3d5cc7e1697",
+      "qa": 3,
+      "exercise": true,
+      "settings": true,
+      "conclusion": true,
+      "truncated": false
+    },
+    {
+      "id": "3e1ae940-8624-8172-8e64-d8c351b5881a",
+      "qa": 3,
+      "exercise": true,
+      "settings": true,
+      "conclusion": true,
+      "truncated": false
+    },
+    {
+      "id": "3e1ae940-8624-8147-9178-d3a04692e588",
+      "qa": 3,
+      "exercise": true,
+      "settings": true,
+      "conclusion": true,
+      "truncated": false
+    }
+  ]
+}

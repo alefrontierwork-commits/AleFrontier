@@ -1,0 +1,127 @@
+﻿<p>시연 자료가 여러 파일에 흩어지면 대본의 화면 순서와 근거, 대체 자료가 서로 어긋날 수 있습니다. 패키지를 만든다는 것은 파일을 한 폴더에 모으는 것뿐 아니라 어떤 자료가 어느 주장에 쓰이는지 연결하는 작업입니다. 이번 글에서는 시연 순서표와 증거 목록의 메타데이터를 검사하는 작은 Python 예제를 만듭니다. 실제 파일의 존재나 주장 자체의 사실성을 자동 판정하는 도구는 아닙니다.</p>
+
+<blockquote>
+  <p>이 글에서 배울 내용: 시연 패키지 구성, 자료 종류와 버전, 라이브 대체 경로, 메타데이터 검사의 범위.</p>
+</blockquote>
+
+<h2>본문: 발표 자료의 연결을 실행 전에 확인합니다</h2>
+
+<h3>1. 패키지에는 보는 자료와 실행하는 절차가 함께 필요합니다</h3>
+
+<p>시연 범위와 실행 절차, 합성 입력, 결과 기록, 예상 질문, 주장 근거표를 인덱스로 연결할 수 있습니다. 실제 파일을 열 수 있는지와 기록된 버전이 맞는지는 사람이 확인해야 합니다. 대본의 단계마다 식별자를 붙이면 질문과 근거에서 같은 위치를 가리키기 쉽습니다. 파일을 정리했다는 사실과 재현 실행을 통과했다는 사실은 별도로 기록하세요. 공개 배포가 필요하다면 공유 가능한 자료인지 검토하는 단계도 패키지 작성과 구분해야 합니다.</p>
+
+<h3>2. 자료의 종류와 버전을 명시합니다</h3>
+
+<p>이 예제는 라이브 실행, 사전 기록, 모의 자료, 설계 설명의 네 방식을 구분합니다. 각 단계가 가리키는 자료 목록에는 종류와 버전을 적습니다. 라이브 단계의 근거는 검토용 실행 기록이며 현재 발표에서 새 실행이 성공했다는 증명은 별도로 남겨야 합니다. 사전 기록과 모의 자료는 종류가 다르므로 서로 같은 것으로 취급하지 않습니다. 예제에서는 자료 버전이 패키지 버전과 다르면 거부하지만 실제 운영에서는 차이를 설명하는 별도 검토 정책을 둘 수도 있습니다.</p>
+
+<h3>3. 라이브 단계에는 대체 자료를 연결합니다</h3>
+
+<p>라이브 실행을 계획했다면 응답을 확인하지 못할 때 이어갈 기록이나 모의 자료를 지정합니다. 대체 자료도 같은 버전인지와 어떤 종류인지 확인해야 합니다. 모의 자료로 전환했다면 그 표시가 발표 문장과 화면에 반영되어야 한다는 점은 자동 검사 밖의 편집 기준입니다. 단계별 시간 합계가 300초 이내인지도 계획 수준에서 검사할 수 있습니다. 합계가 맞아도 실제 발표가 그 시간 안에 끝난다는 뜻은 아니므로 리허설 측정은 별도로 필요합니다.</p>
+
+<h3>4. 자동 검사는 연결 오류를 줄이는 보조 수단입니다</h3>
+
+<p>아래 함수는 단계 식별자 중복과 잘못된 시간, 없는 자료 ID, 자료 종류와 버전 불일치를 거부합니다. 하지만 목록에 적힌 파일이 실제로 존재하는지 또는 실행 기록이 진짜인지 읽어 확인하지 않습니다. 따라서 검사 통과를 증거의 진위나 시연 성공 인증으로 표현해서는 안 됩니다. 검사를 통과한 뒤에는 실제 자료를 열어 화면과 주장, 실행 조건이 맞는지 검토하세요. 자동 확인과 사람 검토의 경계를 분명히 해야 패키지의 상태를 정확하게 보고할 수 있습니다.</p>
+
+<h2>실습: 시연 순서표의 메타데이터를 검사합니다</h2>
+
+<p>① <code>demo_check.py</code>에 아래 코드를 저장합니다. 외부 호출과 파일 변경 없이 전달된 사전과 목록만 확인합니다.</p>
+
+<div class="codehilite">
+<pre><span></span><code><span class="k">def</span><span class="w"> </span><span class="nf">check_demo</span><span class="p">(</span><span class="n">steps</span><span class="p">,</span> <span class="n">evidence</span><span class="p">,</span> <span class="n">version</span><span class="p">):</span>
+    <span class="k">if</span> <span class="nb">type</span><span class="p">(</span><span class="n">steps</span><span class="p">)</span> <span class="ow">is</span> <span class="ow">not</span> <span class="nb">list</span> <span class="ow">or</span> <span class="ow">not</span> <span class="n">steps</span><span class="p">:</span>
+        <span class="k">raise</span> <span class="ne">ValueError</span><span class="p">(</span><span class="s2">&quot;steps_required&quot;</span><span class="p">)</span>
+    <span class="k">if</span> <span class="nb">type</span><span class="p">(</span><span class="n">evidence</span><span class="p">)</span> <span class="ow">is</span> <span class="ow">not</span> <span class="nb">dict</span> <span class="ow">or</span> <span class="ow">not</span> <span class="nb">isinstance</span><span class="p">(</span><span class="n">version</span><span class="p">,</span> <span class="nb">str</span><span class="p">)</span> <span class="ow">or</span> <span class="ow">not</span> <span class="n">version</span><span class="o">.</span><span class="n">strip</span><span class="p">():</span>
+        <span class="k">raise</span> <span class="ne">ValueError</span><span class="p">(</span><span class="s2">&quot;invalid_catalog&quot;</span><span class="p">)</span>
+    <span class="n">kind_for</span> <span class="o">=</span> <span class="p">{</span><span class="s2">&quot;live&quot;</span><span class="p">:</span> <span class="s2">&quot;run&quot;</span><span class="p">,</span> <span class="s2">&quot;recorded&quot;</span><span class="p">:</span> <span class="s2">&quot;recording&quot;</span><span class="p">,</span> <span class="s2">&quot;mock&quot;</span><span class="p">:</span> <span class="s2">&quot;mock&quot;</span><span class="p">,</span> <span class="s2">&quot;design&quot;</span><span class="p">:</span> <span class="s2">&quot;spec&quot;</span><span class="p">}</span>
+    <span class="k">def</span><span class="w"> </span><span class="nf">record</span><span class="p">(</span><span class="n">ref</span><span class="p">):</span>
+        <span class="k">if</span> <span class="ow">not</span> <span class="nb">isinstance</span><span class="p">(</span><span class="n">ref</span><span class="p">,</span> <span class="nb">str</span><span class="p">)</span> <span class="ow">or</span> <span class="n">ref</span> <span class="ow">not</span> <span class="ow">in</span> <span class="n">evidence</span><span class="p">:</span>
+            <span class="k">raise</span> <span class="ne">ValueError</span><span class="p">(</span><span class="s2">&quot;missing_evidence&quot;</span><span class="p">)</span>
+        <span class="n">item</span> <span class="o">=</span> <span class="n">evidence</span><span class="p">[</span><span class="n">ref</span><span class="p">]</span>
+        <span class="k">if</span> <span class="nb">type</span><span class="p">(</span><span class="n">item</span><span class="p">)</span> <span class="ow">is</span> <span class="ow">not</span> <span class="nb">dict</span> <span class="ow">or</span> <span class="n">item</span><span class="o">.</span><span class="n">get</span><span class="p">(</span><span class="s2">&quot;version&quot;</span><span class="p">)</span> <span class="o">!=</span> <span class="n">version</span><span class="p">:</span>
+            <span class="k">raise</span> <span class="ne">ValueError</span><span class="p">(</span><span class="s2">&quot;evidence_version&quot;</span><span class="p">)</span>
+        <span class="k">return</span> <span class="n">item</span>
+    <span class="n">seen</span> <span class="o">=</span> <span class="nb">set</span><span class="p">()</span>
+    <span class="n">total</span> <span class="o">=</span> <span class="mi">0</span>
+    <span class="n">keys</span> <span class="o">=</span> <span class="p">{</span><span class="s2">&quot;id&quot;</span><span class="p">,</span> <span class="s2">&quot;seconds&quot;</span><span class="p">,</span> <span class="s2">&quot;mode&quot;</span><span class="p">,</span> <span class="s2">&quot;claim&quot;</span><span class="p">,</span> <span class="s2">&quot;evidence&quot;</span><span class="p">,</span> <span class="s2">&quot;fallback&quot;</span><span class="p">}</span>
+    <span class="k">for</span> <span class="n">step</span> <span class="ow">in</span> <span class="n">steps</span><span class="p">:</span>
+        <span class="k">if</span> <span class="nb">type</span><span class="p">(</span><span class="n">step</span><span class="p">)</span> <span class="ow">is</span> <span class="ow">not</span> <span class="nb">dict</span> <span class="ow">or</span> <span class="nb">set</span><span class="p">(</span><span class="n">step</span><span class="p">)</span> <span class="o">!=</span> <span class="n">keys</span><span class="p">:</span>
+            <span class="k">raise</span> <span class="ne">ValueError</span><span class="p">(</span><span class="s2">&quot;step_fields&quot;</span><span class="p">)</span>
+        <span class="n">sid</span><span class="p">,</span> <span class="n">seconds</span><span class="p">,</span> <span class="n">mode</span> <span class="o">=</span> <span class="n">step</span><span class="p">[</span><span class="s2">&quot;id&quot;</span><span class="p">],</span> <span class="n">step</span><span class="p">[</span><span class="s2">&quot;seconds&quot;</span><span class="p">],</span> <span class="n">step</span><span class="p">[</span><span class="s2">&quot;mode&quot;</span><span class="p">]</span>
+        <span class="k">if</span> <span class="ow">not</span> <span class="nb">isinstance</span><span class="p">(</span><span class="n">sid</span><span class="p">,</span> <span class="nb">str</span><span class="p">)</span> <span class="ow">or</span> <span class="ow">not</span> <span class="n">sid</span><span class="o">.</span><span class="n">strip</span><span class="p">()</span> <span class="ow">or</span> <span class="n">sid</span> <span class="o">!=</span> <span class="n">sid</span><span class="o">.</span><span class="n">strip</span><span class="p">()</span> <span class="ow">or</span> <span class="n">sid</span> <span class="ow">in</span> <span class="n">seen</span><span class="p">:</span>
+            <span class="k">raise</span> <span class="ne">ValueError</span><span class="p">(</span><span class="s2">&quot;step_id&quot;</span><span class="p">)</span>
+        <span class="k">if</span> <span class="nb">type</span><span class="p">(</span><span class="n">seconds</span><span class="p">)</span> <span class="ow">is</span> <span class="ow">not</span> <span class="nb">int</span> <span class="ow">or</span> <span class="n">seconds</span> <span class="o">&lt;=</span> <span class="mi">0</span><span class="p">:</span>
+            <span class="k">raise</span> <span class="ne">ValueError</span><span class="p">(</span><span class="s2">&quot;step_seconds&quot;</span><span class="p">)</span>
+        <span class="k">if</span> <span class="ow">not</span> <span class="nb">isinstance</span><span class="p">(</span><span class="n">mode</span><span class="p">,</span> <span class="nb">str</span><span class="p">)</span> <span class="ow">or</span> <span class="n">mode</span> <span class="ow">not</span> <span class="ow">in</span> <span class="n">kind_for</span><span class="p">:</span>
+            <span class="k">raise</span> <span class="ne">ValueError</span><span class="p">(</span><span class="s2">&quot;step_mode&quot;</span><span class="p">)</span>
+        <span class="k">if</span> <span class="ow">not</span> <span class="nb">isinstance</span><span class="p">(</span><span class="n">step</span><span class="p">[</span><span class="s2">&quot;claim&quot;</span><span class="p">],</span> <span class="nb">str</span><span class="p">)</span> <span class="ow">or</span> <span class="ow">not</span> <span class="n">step</span><span class="p">[</span><span class="s2">&quot;claim&quot;</span><span class="p">]</span><span class="o">.</span><span class="n">strip</span><span class="p">():</span>
+            <span class="k">raise</span> <span class="ne">ValueError</span><span class="p">(</span><span class="s2">&quot;claim_required&quot;</span><span class="p">)</span>
+        <span class="k">if</span> <span class="n">record</span><span class="p">(</span><span class="n">step</span><span class="p">[</span><span class="s2">&quot;evidence&quot;</span><span class="p">])</span><span class="o">.</span><span class="n">get</span><span class="p">(</span><span class="s2">&quot;kind&quot;</span><span class="p">)</span> <span class="o">!=</span> <span class="n">kind_for</span><span class="p">[</span><span class="n">mode</span><span class="p">]:</span>
+            <span class="k">raise</span> <span class="ne">ValueError</span><span class="p">(</span><span class="s2">&quot;evidence_kind&quot;</span><span class="p">)</span>
+        <span class="k">if</span> <span class="n">mode</span> <span class="o">==</span> <span class="s2">&quot;live&quot;</span><span class="p">:</span>
+            <span class="k">if</span> <span class="n">record</span><span class="p">(</span><span class="n">step</span><span class="p">[</span><span class="s2">&quot;fallback&quot;</span><span class="p">])</span><span class="o">.</span><span class="n">get</span><span class="p">(</span><span class="s2">&quot;kind&quot;</span><span class="p">)</span> <span class="ow">not</span> <span class="ow">in</span> <span class="p">(</span><span class="s2">&quot;recording&quot;</span><span class="p">,</span> <span class="s2">&quot;mock&quot;</span><span class="p">):</span>
+                <span class="k">raise</span> <span class="ne">ValueError</span><span class="p">(</span><span class="s2">&quot;fallback_kind&quot;</span><span class="p">)</span>
+        <span class="k">elif</span> <span class="n">step</span><span class="p">[</span><span class="s2">&quot;fallback&quot;</span><span class="p">]</span> <span class="ow">is</span> <span class="ow">not</span> <span class="kc">None</span><span class="p">:</span>
+            <span class="k">raise</span> <span class="ne">ValueError</span><span class="p">(</span><span class="s2">&quot;unexpected_fallback&quot;</span><span class="p">)</span>
+        <span class="n">seen</span><span class="o">.</span><span class="n">add</span><span class="p">(</span><span class="n">sid</span><span class="p">)</span>
+        <span class="n">total</span> <span class="o">+=</span> <span class="n">seconds</span>
+    <span class="k">if</span> <span class="n">total</span> <span class="o">&gt;</span> <span class="mi">300</span><span class="p">:</span>
+        <span class="k">raise</span> <span class="ne">ValueError</span><span class="p">(</span><span class="s2">&quot;time_budget&quot;</span><span class="p">)</span>
+    <span class="k">return</span> <span class="p">{</span><span class="s2">&quot;steps&quot;</span><span class="p">:</span> <span class="nb">len</span><span class="p">(</span><span class="n">steps</span><span class="p">),</span> <span class="s2">&quot;planned_seconds&quot;</span><span class="p">:</span> <span class="n">total</span><span class="p">}</span>
+</code></pre>
+</div>
+
+<p>② 자료 목록에 합성 메타데이터 <code>e1</code>은 종류 <code>run</code>, <code>e2</code>는 <code>recording</code>으로 적고 두 버전을 <code>v1</code>로 둡니다. 실제 실행 증거가 아니라 검사 연습용 값이라는 표시를 남깁니다.</p>
+
+<p>③ 단계 한 개에 ID <code>s1</code>, 시간 120, 방식 <code>live</code>, 주장 문장, 근거 <code>e1</code>, 대체 자료 <code>e2</code>를 넣습니다. <code>check_demo</code>의 세 번째 인자는 <code>v1</code>로 전달합니다.</p>
+
+<p>④ 대체 자료를 없는 ID로 바꿉니다. 연결 대상이 없는 것이 원인이므로 <code>missing_evidence</code>로 거부되어야 하며 실제 자료를 마련하기 전에는 임의의 성공 기록으로 채우지 않습니다.</p>
+
+<p>⑤ 시간에 불리언 참을 넣거나 합계를 300초보다 크게 만든 사례도 확인합니다. 각각 잘못된 시간과 시간 예산 초과로 거부되는지가 기준입니다.</p>
+
+<p>⑥ 검사 결과와 실제 자료 열람 결과를 별도 행으로 저장합니다. 메타데이터 통과만으로 라이브 시연이나 파일 존재가 검증되었다고 적지 않습니다.</p>
+
+<h2>Q&amp;A</h2>
+
+<h3>Q1. 근거 ID가 있으면 파일 검사도 끝난 것인가요?</h3>
+
+<p>이 함수는 전달된 목록에 ID가 있는지만 확인합니다.<br />
+파일 경로나 내용은 읽지 않습니다.<br />
+실제 자료가 열리고 맞는 내용을 담는지는 별도로 확인해야 합니다.<br />
+필요하다면 파일 존재 검사를 추가할 수 있지만 사실성 판단은 남습니다.<br />
+자동 검사의 범위를 결과 기록에 명시하세요.</p>
+
+<h3>Q2. 버전이 다르면 무조건 사용할 수 없나요?</h3>
+
+<p>이번 예제는 단순한 규칙을 위해 버전 일치를 요구합니다.<br />
+실제 프로젝트에서는 변경 영향을 검토해 이전 근거를 사용할 수 있습니다.<br />
+그 경우 어떤 범위가 유효한지 문서로 설명해야 합니다.<br />
+버전 표시를 현재 값으로 바꾸어 맞추면 안 됩니다.<br />
+비교와 검토 정책을 추가한 뒤 사용하는 것이 적절합니다.</p>
+
+<h3>Q3. 300초 이하면 5분 시연이 보장되나요?</h3>
+
+<p>계획에 적힌 숫자의 합계만 확인한 것입니다.<br />
+실제 대기와 설명, 화면 전환 시간은 측정해야 합니다.<br />
+리허설 결과가 길면 범위나 대체 경로를 조정하세요.<br />
+계획 시간과 관찰 시간을 별도 값으로 관리할 수 있습니다.<br />
+메타데이터 검사와 실제 발표 검증은 다른 단계입니다.</p>
+
+<h2>정리: 연결을 검사하고 실제 자료를 확인합니다</h2>
+
+<p>순서표와 증거 목록을 연결하면 빠진 근거와 대체 경로, 시간 계획의 오류를 찾을 수 있습니다. 다음 글에서는 답을 모르는 질문에 확인 범위를 밝히고 후속 경로를 제시하는 방법을 다룹니다.</p>
+
+<h2>참고 자료</h2>
+
+<ul>
+<li><a href="https://docs.python.org/3/tutorial/datastructures.html">Python: Data structures</a></li>
+<li><a href="https://docs.python.org/3/tutorial/errors.html">Python: Errors and exceptions</a></li>
+</ul>
+
+<h2>참고 자료</h2>
+
+<ul>
+<li><a href="https://docs.python.org/3/tutorial/datastructures.html">Python: Data structures</a></li>
+<li><a href="https://docs.python.org/3/tutorial/errors.html">Python: Errors and exceptions</a></li>
+</ul>
+
+<p>원고 작성 기준일: 2026-09-20. 미래 게시 시 변경 가능한 제품 정보는 다시 확인하세요.</p>

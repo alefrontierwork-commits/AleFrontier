@@ -1,0 +1,223 @@
+{
+  "hub": {
+    "id": "3e1ae940-8624-818a-bea2-e42d1c2db4b0",
+    "url": "https://app.notion.com/p/3e1ae9408624818abea2e42d1c2db4b0?pvs=204",
+    "properties": {
+      "title": "W33 본문 원고 · Day225~231 · 티스토리 14편"
+    }
+  },
+  "pages": [
+    {
+      "id": "3e1ae940-8624-81a4-b38e-c088139e1cc5",
+      "url": "https://app.notion.com/p/3e1ae940862481a4b38ec088139e1cc5?pvs=204",
+      "properties": {
+        "title": "AI-D225-1 | AI 도구 최소 권한 설계: 작업별로 필요한 동작만 허용하기"
+      }
+    },
+    {
+      "id": "3e1ae940-8624-8104-aaf8-dfc46be860b1",
+      "url": "https://app.notion.com/p/3e1ae94086248104aaf8dfc46be860b1?pvs=204",
+      "properties": {
+        "title": "AI-D225-2 | 모델 프롬프트에 비밀을 넣지 않는 이유: 판단과 인증을 분리하기"
+      }
+    },
+    {
+      "id": "3e1ae940-8624-81a4-bb18-d1d6621e6a86",
+      "url": "https://app.notion.com/p/3e1ae940862481a4bb18d1d6621e6a86?pvs=204",
+      "properties": {
+        "title": "AI-D226-1 | Python 파일 읽기 래퍼: 허용 폴더 내부 경로만 읽는 기본 검사"
+      }
+    },
+    {
+      "id": "3e1ae940-8624-81e8-ac98-e91579b267ab",
+      "url": "https://app.notion.com/p/3e1ae940862481e8ac98e91579b267ab?pvs=204",
+      "properties": {
+        "title": "AI-D226-2 | 상대 경로와 심볼릭 링크: 파일 권한 검사에서 문자열만 믿으면 안 되는 이유"
+      }
+    },
+    {
+      "id": "3e1ae940-8624-8150-9f99-dd0fb3f25af4",
+      "url": "https://app.notion.com/p/3e1ae940862481509f99dd0fb3f25af4?pvs=204",
+      "properties": {
+        "title": "AI-D227-1 | 외부 전송 대상 제한하기: 임의 URL 대신 승인된 목적지를 선택하는 경계"
+      }
+    },
+    {
+      "id": "3e1ae940-8624-81dd-bd52-d79a2b853b8f",
+      "url": "https://app.notion.com/p/3e1ae940862481ddbd52d79a2b853b8f?pvs=204",
+      "properties": {
+        "title": "AI-D227-2 | 도구 사용 허용과 데이터 전송 허용: 같은 승인으로 묶으면 생기는 빈틈"
+      }
+    },
+    {
+      "id": "3e1ae940-8624-81d8-b0d8-f89157fc1c2c",
+      "url": "https://app.notion.com/p/3e1ae940862481d8b0d8f89157fc1c2c?pvs=204",
+      "properties": {
+        "title": "AI-D228-1 | 도구 권한 실패 테스트: 경로 우회와 과도한 동작 요청을 실행 전에 잡기"
+      }
+    },
+    {
+      "id": "3e1ae940-8624-8131-b6b5-cba413ef0df1",
+      "url": "https://app.notion.com/p/3e1ae94086248131b6b5cba413ef0df1?pvs=204",
+      "properties": {
+        "title": "AI-D228-2 | 개발 환경 권한을 운영에 복사하는 실수: 편의 권한과 작업 권한 분리하기"
+      }
+    },
+    {
+      "id": "3e1ae940-8624-81c6-9d61-c8c5c3847eae",
+      "url": "https://app.notion.com/p/3e1ae940862481c69d61c8c5c3847eae?pvs=204",
+      "properties": {
+        "title": "AI-D229-1 | API 키 교체와 접근 철회 절차: 새 키 확인과 이전 키 종료를 분리하기"
+      }
+    },
+    {
+      "id": "3e1ae940-8624-81c6-a603-eba617ee58b6",
+      "url": "https://app.notion.com/p/3e1ae940862481c6a603eba617ee58b6?pvs=204",
+      "properties": {
+        "title": "AI-D229-2 | 환경 변수 비밀정보와 로그: 저장 위치를 바꿔도 출력 경로를 확인해야 하는 이유"
+      }
+    },
+    {
+      "id": "3e1ae940-8624-8170-9c58-dcac311a89c1",
+      "url": "https://app.notion.com/p/3e1ae940862481709c58dcac311a89c1?pvs=204",
+      "properties": {
+        "title": "AI-D230-1 | 도구 실행 전 권한 검사 연결하기: 계획 시점의 허용을 다시 확인하는 관문"
+      }
+    },
+    {
+      "id": "3e1ae940-8624-81d2-b7be-d8a4e20a34cc",
+      "url": "https://app.notion.com/p/3e1ae940862481d2b7bed8a4e20a34cc?pvs=204",
+      "properties": {
+        "title": "AI-D230-2 | 샌드박스와 최소 권한의 차이: 실행 환경과 작업 범위를 함께 제한하기"
+      }
+    },
+    {
+      "id": "3e1ae940-8624-8139-a1a2-d4398c11d277",
+      "url": "https://app.notion.com/p/3e1ae94086248139a1a2d4398c11d277?pvs=204",
+      "properties": {
+        "title": "AI-D231-1 | W33 최소 권한 도구 래퍼 정리: 경로·전송·비밀 경계와 검증 기록"
+      }
+    },
+    {
+      "id": "3e1ae940-8624-81a3-a8c8-c5d62e368b60",
+      "url": "https://app.notion.com/p/3e1ae940862481a3a8c8c5d62e368b60?pvs=204",
+      "properties": {
+        "title": "AI-D231-2 | W33 권한과 비밀정보 퀴즈: 경로·전송·키·샌드박스 판단 점검"
+      }
+    }
+  ],
+  "readback": [
+    {
+      "id": "3e1ae940-8624-81a4-b38e-c088139e1cc5",
+      "qa": 3,
+      "exercise": true,
+      "settings": true,
+      "conclusion": true,
+      "truncated": false
+    },
+    {
+      "id": "3e1ae940-8624-8104-aaf8-dfc46be860b1",
+      "qa": 3,
+      "exercise": true,
+      "settings": true,
+      "conclusion": true,
+      "truncated": false
+    },
+    {
+      "id": "3e1ae940-8624-81a4-bb18-d1d6621e6a86",
+      "qa": 3,
+      "exercise": true,
+      "settings": true,
+      "conclusion": true,
+      "truncated": false
+    },
+    {
+      "id": "3e1ae940-8624-81e8-ac98-e91579b267ab",
+      "qa": 3,
+      "exercise": true,
+      "settings": true,
+      "conclusion": true,
+      "truncated": false
+    },
+    {
+      "id": "3e1ae940-8624-8150-9f99-dd0fb3f25af4",
+      "qa": 3,
+      "exercise": true,
+      "settings": true,
+      "conclusion": true,
+      "truncated": false
+    },
+    {
+      "id": "3e1ae940-8624-81dd-bd52-d79a2b853b8f",
+      "qa": 3,
+      "exercise": true,
+      "settings": true,
+      "conclusion": true,
+      "truncated": false
+    },
+    {
+      "id": "3e1ae940-8624-81d8-b0d8-f89157fc1c2c",
+      "qa": 3,
+      "exercise": true,
+      "settings": true,
+      "conclusion": true,
+      "truncated": false
+    },
+    {
+      "id": "3e1ae940-8624-8131-b6b5-cba413ef0df1",
+      "qa": 3,
+      "exercise": true,
+      "settings": true,
+      "conclusion": true,
+      "truncated": false
+    },
+    {
+      "id": "3e1ae940-8624-81c6-9d61-c8c5c3847eae",
+      "qa": 3,
+      "exercise": true,
+      "settings": true,
+      "conclusion": true,
+      "truncated": false
+    },
+    {
+      "id": "3e1ae940-8624-81c6-a603-eba617ee58b6",
+      "qa": 3,
+      "exercise": true,
+      "settings": true,
+      "conclusion": true,
+      "truncated": false
+    },
+    {
+      "id": "3e1ae940-8624-8170-9c58-dcac311a89c1",
+      "qa": 3,
+      "exercise": true,
+      "settings": true,
+      "conclusion": true,
+      "truncated": false
+    },
+    {
+      "id": "3e1ae940-8624-81d2-b7be-d8a4e20a34cc",
+      "qa": 3,
+      "exercise": true,
+      "settings": true,
+      "conclusion": true,
+      "truncated": false
+    },
+    {
+      "id": "3e1ae940-8624-8139-a1a2-d4398c11d277",
+      "qa": 3,
+      "exercise": true,
+      "settings": true,
+      "conclusion": true,
+      "truncated": false
+    },
+    {
+      "id": "3e1ae940-8624-81a3-a8c8-c5d62e368b60",
+      "qa": 3,
+      "exercise": true,
+      "settings": true,
+      "conclusion": true,
+      "truncated": false
+    }
+  ]
+}

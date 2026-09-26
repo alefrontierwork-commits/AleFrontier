@@ -1,0 +1,223 @@
+{
+  "hub": {
+    "id": "3e1ae940-8624-81ad-829c-d637a50c8301",
+    "url": "https://app.notion.com/p/3e1ae940862481ad829cd637a50c8301?pvs=204",
+    "properties": {
+      "title": "W29 본문 원고 · Day197~203 · 티스토리 14편"
+    }
+  },
+  "pages": [
+    {
+      "id": "3e1ae940-8624-8129-9051-e85968657842",
+      "url": "https://app.notion.com/p/3e1ae940862481299051e85968657842?pvs=204",
+      "properties": {
+        "title": "AI-D197-1 | LLM 모델 라우팅 기준 만들기: 작업 난이도와 실패 영향을 분리하는 방법"
+      }
+    },
+    {
+      "id": "3e1ae940-8624-8183-8830-c9f630112043",
+      "url": "https://app.notion.com/p/3e1ae940862481838830c9f630112043?pvs=204",
+      "properties": {
+        "title": "AI-D197-2 | LLM 라우팅 비용 계산: 비싼 모델 호출 감소와 총비용 절감의 차이"
+      }
+    },
+    {
+      "id": "3e1ae940-8624-81f5-a7c9-d08751f47a1b",
+      "url": "https://app.notion.com/p/3e1ae940862481f5a7c9d08751f47a1b?pvs=204",
+      "properties": {
+        "title": "AI-D198-1 | 규칙 기반 LLM 라우터 만들기: 설명 가능한 기준선부터 시작하기"
+      }
+    },
+    {
+      "id": "3e1ae940-8624-8181-872d-f7b28ba2f859",
+      "url": "https://app.notion.com/p/3e1ae94086248181872df7b28ba2f859?pvs=204",
+      "properties": {
+        "title": "AI-D198-2 | 분류 모델 라우터의 추가 비용: 생성 전에 한 번 더 판단할 가치가 있을까"
+      }
+    },
+    {
+      "id": "3e1ae940-8624-8189-b6c1-c04b808a2985",
+      "url": "https://app.notion.com/p/3e1ae94086248189b6c1c04b808a2985?pvs=204",
+      "properties": {
+        "title": "AI-D199-1 | LLM 검수 실패 후 승격 구현: 최대 두 번으로 끝나는 대체 경로 만들기"
+      }
+    },
+    {
+      "id": "3e1ae940-8624-8184-af3c-ee9abb3c6c25",
+      "url": "https://app.notion.com/p/3e1ae94086248184af3cee9abb3c6c25?pvs=204",
+      "properties": {
+        "title": "AI-D199-2 | 실패 후 모델 승격이 느려지는 이유: 직렬 지연과 시간 예산 계산하기"
+      }
+    },
+    {
+      "id": "3e1ae940-8624-814a-818d-ece3264fdd1f",
+      "url": "https://app.notion.com/p/3e1ae9408624814a818dece3264fdd1f?pvs=204",
+      "properties": {
+        "title": "AI-D200-1 | LLM 라우팅 테스트 작성법: 잘못된 경로와 대체 실행을 함께 검증하기"
+      }
+    },
+    {
+      "id": "3e1ae940-8624-8167-a534-e52bcbffe68d",
+      "url": "https://app.notion.com/p/3e1ae94086248167a534e52bcbffe68d?pvs=204",
+      "properties": {
+        "title": "AI-D200-2 | 어려운 요청을 쉬운 작업으로 분류한 비용: 라우터 오류를 방향별로 보기"
+      }
+    },
+    {
+      "id": "3e1ae940-8624-81cf-b65f-f389bbabb437",
+      "url": "https://app.notion.com/p/3e1ae940862481cfb65ff389bbabb437?pvs=204",
+      "properties": {
+        "title": "AI-D201-1 | 모델별 허용 작업과 품질 하한 문서화: 라우팅 정책을 검증에 연결하기"
+      }
+    },
+    {
+      "id": "3e1ae940-8624-8137-985e-f0b4037f61b6",
+      "url": "https://app.notion.com/p/3e1ae94086248137985ef0b4037f61b6?pvs=204",
+      "properties": {
+        "title": "AI-D201-2 | LLM 모델 교체 체크리스트: 정확도 외에 다시 확인할 라우팅 항목"
+      }
+    },
+    {
+      "id": "3e1ae940-8624-810d-a037-f23e8d89ea94",
+      "url": "https://app.notion.com/p/3e1ae9408624810da037f23e8d89ea94?pvs=204",
+      "properties": {
+        "title": "AI-D202-1 | 고정 모델과 라우팅 전략 비교: 같은 평가셋에서 비용·품질 함께 보기"
+      }
+    },
+    {
+      "id": "3e1ae940-8624-814d-8dc4-c551a4e4dad6",
+      "url": "https://app.notion.com/p/3e1ae9408624814d8dc4c551a4e4dad6?pvs=204",
+      "properties": {
+        "title": "AI-D202-2 | 평균 비용 절약률의 함정: LLM 라우팅에서 실패 비용을 먼저 보는 이유"
+      }
+    },
+    {
+      "id": "3e1ae940-8624-8189-b609-f68f85657ea1",
+      "url": "https://app.notion.com/p/3e1ae94086248189b609f68f85657ea1?pvs=204",
+      "properties": {
+        "title": "AI-D203-1 | W29 모델 라우팅 프로젝트 정리: 선택기·대체 경로·평가 근거 연결하기"
+      }
+    },
+    {
+      "id": "3e1ae940-8624-819c-bd85-ffff4bcd022e",
+      "url": "https://app.notion.com/p/3e1ae9408624819cbd85ffff4bcd022e?pvs=204",
+      "properties": {
+        "title": "AI-D203-2 | W29 모델 라우팅 셀프 점검: 비용·품질·승격을 구분하는 다섯 상황"
+      }
+    }
+  ],
+  "readback": [
+    {
+      "id": "3e1ae940-8624-8129-9051-e85968657842",
+      "qa": 3,
+      "exercise": true,
+      "settings": true,
+      "conclusion": true,
+      "truncated": false
+    },
+    {
+      "id": "3e1ae940-8624-8183-8830-c9f630112043",
+      "qa": 3,
+      "exercise": true,
+      "settings": true,
+      "conclusion": true,
+      "truncated": false
+    },
+    {
+      "id": "3e1ae940-8624-81f5-a7c9-d08751f47a1b",
+      "qa": 3,
+      "exercise": true,
+      "settings": true,
+      "conclusion": true,
+      "truncated": false
+    },
+    {
+      "id": "3e1ae940-8624-8181-872d-f7b28ba2f859",
+      "qa": 3,
+      "exercise": true,
+      "settings": true,
+      "conclusion": true,
+      "truncated": false
+    },
+    {
+      "id": "3e1ae940-8624-8189-b6c1-c04b808a2985",
+      "qa": 3,
+      "exercise": true,
+      "settings": true,
+      "conclusion": true,
+      "truncated": false
+    },
+    {
+      "id": "3e1ae940-8624-8184-af3c-ee9abb3c6c25",
+      "qa": 3,
+      "exercise": true,
+      "settings": true,
+      "conclusion": true,
+      "truncated": false
+    },
+    {
+      "id": "3e1ae940-8624-814a-818d-ece3264fdd1f",
+      "qa": 3,
+      "exercise": true,
+      "settings": true,
+      "conclusion": true,
+      "truncated": false
+    },
+    {
+      "id": "3e1ae940-8624-8167-a534-e52bcbffe68d",
+      "qa": 3,
+      "exercise": true,
+      "settings": true,
+      "conclusion": true,
+      "truncated": false
+    },
+    {
+      "id": "3e1ae940-8624-81cf-b65f-f389bbabb437",
+      "qa": 3,
+      "exercise": true,
+      "settings": true,
+      "conclusion": true,
+      "truncated": false
+    },
+    {
+      "id": "3e1ae940-8624-8137-985e-f0b4037f61b6",
+      "qa": 3,
+      "exercise": true,
+      "settings": true,
+      "conclusion": true,
+      "truncated": false
+    },
+    {
+      "id": "3e1ae940-8624-810d-a037-f23e8d89ea94",
+      "qa": 3,
+      "exercise": true,
+      "settings": true,
+      "conclusion": true,
+      "truncated": false
+    },
+    {
+      "id": "3e1ae940-8624-814d-8dc4-c551a4e4dad6",
+      "qa": 3,
+      "exercise": true,
+      "settings": true,
+      "conclusion": true,
+      "truncated": false
+    },
+    {
+      "id": "3e1ae940-8624-8189-b609-f68f85657ea1",
+      "qa": 3,
+      "exercise": true,
+      "settings": true,
+      "conclusion": true,
+      "truncated": false
+    },
+    {
+      "id": "3e1ae940-8624-819c-bd85-ffff4bcd022e",
+      "qa": 3,
+      "exercise": true,
+      "settings": true,
+      "conclusion": true,
+      "truncated": false
+    }
+  ]
+}

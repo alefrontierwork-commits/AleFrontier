@@ -1,0 +1,61 @@
+<!doctype html>
+<html lang="ko">
+<head>
+  <meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>AleFrontier 운영 관제실</title><link rel="icon" href="/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="/style.css"><script src="/app.js" defer></script>
+</head>
+<body>
+  <aside class="sidebar">
+    <a class="brand" href="/"><span class="brand-mark">A<span>F</span></span><span>AleFrontier<small>OPERATIONS</small></span></a>
+    <div class="nav-label">WORKSPACE</div>
+    <nav aria-label="보기 선택">
+      <button class="nav active" data-view="all" aria-pressed="true"><span>▦</span> 전체 현황</button>
+      <button class="nav" data-view="priority" aria-pressed="false"><span>↗</span> 노션 우선순위</button>
+      <button class="nav" data-view="running" aria-pressed="false"><span>◉</span> 실행 중</button>
+      <button class="nav" data-view="attention" aria-pressed="false"><span>!</span> 확인 필요</button>
+      <button class="nav" data-view="blog" aria-pressed="false"><span>≡</span> 블로그</button>
+      <button class="nav" data-view="activity" aria-pressed="false"><span>↳</span> 활동 기록</button>
+    </nav>
+    <div class="sidebar-note"><span class="mini-dot"></span> LOCAL WORKSPACE<p>이 PC의 실행 상태와<br>작업 기록을 연결합니다.</p></div>
+  </aside>
+  <main>
+    <header>
+      <div><div class="eyebrow">ALEFRONTIER / CONTROL ROOM</div><h1 id="page-title">운영 관제실</h1><p class="subtitle">팀별 작업과 진행 상황을 한곳에서 확인하세요.</p></div>
+      <div class="header-tools"><span id="connection" class="connection connecting" role="status">연결 확인 중</span><button id="refresh" class="button">새로고침 <span aria-hidden="true">↻</span></button></div>
+    </header>
+    <div class="update-row"><span id="updated">첫 기록을 불러오고 있습니다.</span><label class="auto"><input type="checkbox" id="auto" checked> 2초마다 자동 갱신</label></div>
+    <div id="error" class="notice error hidden" role="alert"></div>
+    <div id="source-notice" class="notice hidden"></div>
+    <section id="priority-panel" class="priority-section" aria-labelledby="priority-heading">
+      <div class="section-heading"><div><div class="eyebrow">NOTION / NEXT ACTIONS</div><h2 id="priority-heading">오늘 무엇부터 할까요?</h2></div><a class="text-button" href="https://app.notion.com/p/129b80dd9d00470687ac961c7e7d4ad3" target="_blank" rel="noopener noreferrer">통합 일정 열기 ↗</a></div>
+      <p id="notion-status" class="notice" role="status">노션 기록 확인 중</p>
+      <div class="priority-controls"><label>일정 검색 <input id="priority-search" type="search" placeholder="제목 · 유형 검색"></label><label>유형 <select id="priority-category"><option value="">전체 유형</option></select></label><label>예정일 <select id="priority-period"><option value="all">전체 조회 범위</option><option value="today">오늘</option><option value="week">오늘부터 7일</option><option value="overdue">지난 일정</option><option value="undated">날짜 미지정</option></select></label></div>
+      <p class="tiny-note">노션에는 우선순위·승인 속성이 없어 일정과 확인한 기록으로 추천합니다. 팀 선택은 아래 실행·장부에만 적용됩니다. 미검토 본문의 선행 조건은 착수 전에 확인하세요.</p>
+      <div class="priority-grid">
+        <section class="panel"><div class="panel-heading"><div><h2>지금 할 일 <span id="priority-now-count" class="count">0</span></h2><p>오늘 일정의 실행 후보 · 자동 실행하지 않습니다.</p></div></div><div id="priority-now" class="priority-list"></div></section>
+        <section class="panel review-panel"><div class="panel-heading"><div><h2>대표 확인 필요 <span id="priority-review-count" class="count">0</span></h2><p>확인된 신청·선행 준비 → 기록 불일치 → 지난 일정·범위</p></div></div><div id="priority-review" class="priority-list"></div></section>
+      </div>
+      <details class="priority-more"><summary>이후 예정 · 보류 기록 <span id="priority-other-count"></span></summary><h3>이후 예정</h3><div id="priority-later" class="priority-list"></div><h3>보류·제외</h3><div id="priority-deferred" class="priority-list"></div></details>
+    </section>
+    <section class="metrics" aria-label="주요 상태">
+      <article><span>실시간 실행</span><strong id="metric-running">—</strong><small>연결된 명령 기준</small></article>
+      <article><span>확인 필요</span><strong id="metric-attention">—</strong><small>실패 · 보류 · 신호 끊김 기록</small></article>
+      <article><span>등록된 업무</span><strong id="metric-tasks">—</strong><small>기존 장부의 고유 작업</small></article>
+      <article><span>명령 정상 종료</span><strong id="metric-success">—</strong><small>실시간 실행 기록 · 종료 코드 0</small></article>
+    </section>
+    <section class="team-section" aria-labelledby="teams-heading"><div class="section-heading"><h2 id="teams-heading">팀 현황</h2><button id="clear-team" class="text-button hidden">팀 선택 해제</button></div><div id="teams" class="team-grid"></div></section>
+    <div class="workspace-grid">
+      <div class="main-column">
+        <section class="panel" id="live-panel"><div class="panel-heading"><h2>실시간 실행 <span id="live-count" class="count">0</span></h2><span class="tiny-note">5초 생존 신호</span></div><div id="live-runs" class="list"></div></section>
+        <section class="panel" id="ledger-panel"><div class="panel-heading"><div><h2>등록된 업무 <span id="ledger-count" class="count">0</span></h2><p>단계별 기록 · 완료 기록과 실제 실행을 구분합니다.</p></div><label class="search-label"><span class="sr-only">업무 검색</span><input id="search" type="search" placeholder="업무 유형 · 참조 검색"></label></div><div id="ledger-runs" class="list"></div></section>
+      </div>
+      <aside class="right-column">
+        <section class="panel detail-panel"><div class="panel-heading"><h2>작업 상세</h2></div><div id="detail" class="detail"><div class="empty small"><span class="empty-symbol">↖</span><p>작업을 선택하면 단계와<br>마지막 상태를 볼 수 있습니다.</p></div></div></section>
+        <section class="panel activity-panel" id="activity-panel"><div class="panel-heading"><h2>최근 활동</h2><span class="tiny-note">관찰된 작업 기록</span></div><div id="events" class="events"></div></section>
+      </aside>
+    </div>
+    <footer><span id="sources">원본 연결 확인 중</span><span>조회 전용 · 승인과 업무 실행은 별도</span></footer>
+  </main>
+</body>
+</html>

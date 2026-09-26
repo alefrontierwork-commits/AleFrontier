@@ -1,0 +1,110 @@
+﻿<p>최종 성공률이 95%라는 숫자만 보면 에이전트가 안정적으로 보일 수 있어요. 하지만 많은 요청이 여러 번 실패한 뒤 복구됐다면 사용자 대기와 호출 비용은 늘어났을 수 있어요. 최초 성공률과 복구 성공률과 최종 성공률을 같은 합성 기록으로 계산해볼게요.</p>
+
+<blockquote>
+  <p>이 글에서 배울 내용: 지표별 분모, 복구 대상 집합, 요청 수와 호출 수, 높은 최종 성공률의 해석.</p>
+</blockquote>
+
+<h2>성공률을 나누어 읽는 세 가지 기준</h2>
+
+<h3>최초 성공률은 처음 요청의 상태를 보여줘요</h3>
+
+<p>전체 논리 요청 중 첫 시도에 성공한 비율을 최초 성공률로 정의할 수 있어요. 재시도 정책을 바꾸어도 이 지표는 첫 시도의 품질과 가용성을 따로 관찰하게 해줘요. 최종 성공만 기록하면 초기 실패가 증가해도 가려질 수 있어요. 시험을 한 번에 통과한 사람과 재시험 후 통과한 사람을 구분하는 것과 비슷해요. 다만 최초 실패의 원인이 모델인지 네트워크인지까지 이 숫자만으로 확정할 수는 없어요.</p>
+
+<h3>복구 성공률은 최초 실패 요청을 분모로 삼아요</h3>
+
+<p>처음 실패한 요청 중 재시도로 성공한 비율을 복구 성공률로 정할 수 있어요. 전체 요청을 분모로 삼으면 다른 지표가 되므로 정의를 명시해야 해요. 복구 대상이 하나도 없으면 0%나 100%를 임의로 쓰지 말고 해당 없음으로 표시할 수 있어요. 어떤 실패를 재시도 대상으로 포함했는지도 결과에 영향을 줘요. 영구 오류를 제외한 복구율이라면 제외 조건을 함께 설명해야 해요.</p>
+
+<h3>최종 성공률과 추가 호출 비용을 함께 봐요</h3>
+
+<p>마지막에 성공한 요청 비율이 높아도 추가 호출이 많으면 비용이 늘 수 있어요. 논리 요청 수와 실제 시도 수를 구분해 집계하세요. 요청당 평균 호출 수는 같은 결과를 얻기 위해 얼마나 반복했는지 보여주는 한 지표예요. 평균만으로 긴 지연이나 일부 요청의 반복 집중을 모두 알 수는 없어요. 실제 운영에서는 지연 분포와 실패 유형도 함께 살펴봐야 해요.</p>
+
+<h2>실습: 합성 요청 20건의 세 성공률 계산하기</h2>
+
+<p>입력은 첫 시도 성공 16건, 두 번째 시도 성공 3건, 세 번 모두 실패 1건이에요. 이 숫자는 계산을 설명하기 위해 만든 합성 기록이며 서비스의 실측 성능이 아니에요. 각 항목은 총 시도 횟수와 최종 성공 여부를 담아요.</p>
+
+<p>① recovery_metrics.py를 만들고 아래 코드를 저장해요. 첫 시도에 성공한 요청과 최초 실패 후 복구한 요청을 따로 세어요. 이번 데이터에는 진행 중 요청이 없고 모든 결과가 확정됐다고 가정해요.</p>
+
+<div class="codehilite">
+<pre><span></span><code><span class="n">rows</span> <span class="o">=</span> <span class="p">[(</span><span class="mi">1</span><span class="p">,</span> <span class="kc">True</span><span class="p">)]</span> <span class="o">*</span> <span class="mi">16</span> <span class="o">+</span> <span class="p">[(</span><span class="mi">2</span><span class="p">,</span> <span class="kc">True</span><span class="p">)]</span> <span class="o">*</span> <span class="mi">3</span> <span class="o">+</span> <span class="p">[(</span><span class="mi">3</span><span class="p">,</span> <span class="kc">False</span><span class="p">)]</span>
+<span class="n">total</span> <span class="o">=</span> <span class="nb">len</span><span class="p">(</span><span class="n">rows</span><span class="p">)</span>
+<span class="n">first_success</span> <span class="o">=</span> <span class="nb">sum</span><span class="p">(</span><span class="n">attempts</span> <span class="o">==</span> <span class="mi">1</span> <span class="ow">and</span> <span class="n">ok</span> <span class="k">for</span> <span class="n">attempts</span><span class="p">,</span> <span class="n">ok</span> <span class="ow">in</span> <span class="n">rows</span><span class="p">)</span>
+<span class="n">initial_failed</span> <span class="o">=</span> <span class="n">total</span> <span class="o">-</span> <span class="n">first_success</span>
+<span class="n">recovered</span> <span class="o">=</span> <span class="nb">sum</span><span class="p">(</span><span class="n">attempts</span> <span class="o">&gt;</span> <span class="mi">1</span> <span class="ow">and</span> <span class="n">ok</span> <span class="k">for</span> <span class="n">attempts</span><span class="p">,</span> <span class="n">ok</span> <span class="ow">in</span> <span class="n">rows</span><span class="p">)</span>
+<span class="n">final_success</span> <span class="o">=</span> <span class="nb">sum</span><span class="p">(</span><span class="n">ok</span> <span class="k">for</span> <span class="n">_</span><span class="p">,</span> <span class="n">ok</span> <span class="ow">in</span> <span class="n">rows</span><span class="p">)</span>
+<span class="n">calls</span> <span class="o">=</span> <span class="nb">sum</span><span class="p">(</span><span class="n">attempts</span> <span class="k">for</span> <span class="n">attempts</span><span class="p">,</span> <span class="n">_</span> <span class="ow">in</span> <span class="n">rows</span><span class="p">)</span>
+<span class="n">metrics</span> <span class="o">=</span> <span class="p">{</span>
+    <span class="s2">&quot;first_success_rate&quot;</span><span class="p">:</span> <span class="n">first_success</span> <span class="o">/</span> <span class="n">total</span><span class="p">,</span>
+    <span class="s2">&quot;recovery_rate&quot;</span><span class="p">:</span> <span class="n">recovered</span> <span class="o">/</span> <span class="n">initial_failed</span> <span class="k">if</span> <span class="n">initial_failed</span> <span class="k">else</span> <span class="kc">None</span><span class="p">,</span>
+    <span class="s2">&quot;final_success_rate&quot;</span><span class="p">:</span> <span class="n">final_success</span> <span class="o">/</span> <span class="n">total</span><span class="p">,</span>
+    <span class="s2">&quot;calls_per_request&quot;</span><span class="p">:</span> <span class="n">calls</span> <span class="o">/</span> <span class="n">total</span><span class="p">,</span>
+<span class="p">}</span>
+<span class="k">assert</span> <span class="n">first_success</span> <span class="o">==</span> <span class="mi">16</span> <span class="ow">and</span> <span class="n">initial_failed</span> <span class="o">==</span> <span class="mi">4</span>
+<span class="k">assert</span> <span class="n">recovered</span> <span class="o">==</span> <span class="mi">3</span> <span class="ow">and</span> <span class="n">final_success</span> <span class="o">==</span> <span class="mi">19</span> <span class="ow">and</span> <span class="n">calls</span> <span class="o">==</span> <span class="mi">25</span>
+<span class="k">assert</span> <span class="n">metrics</span> <span class="o">==</span> <span class="p">{</span>
+    <span class="s2">&quot;first_success_rate&quot;</span><span class="p">:</span> <span class="mf">0.8</span><span class="p">,</span>
+    <span class="s2">&quot;recovery_rate&quot;</span><span class="p">:</span> <span class="mf">0.75</span><span class="p">,</span>
+    <span class="s2">&quot;final_success_rate&quot;</span><span class="p">:</span> <span class="mf">0.95</span><span class="p">,</span>
+    <span class="s2">&quot;calls_per_request&quot;</span><span class="p">:</span> <span class="mf">1.25</span><span class="p">,</span>
+<span class="p">}</span>
+<span class="nb">print</span><span class="p">(</span><span class="n">metrics</span><span class="p">)</span>
+</code></pre>
+</div>
+
+<p>② python recovery_metrics.py를 실행해요. 최초 성공률은 16/20=80%, 복구 성공률은 3/4=75%, 최종 성공률은 19/20=95%가 기대값이에요. 세 비율의 분모가 모두 같은 것은 아니라는 점을 결과표에 적어요.</p>
+
+<p>③ 전체 호출 수를 손으로 대조해요. 16×1+3×2+1×3=25회예요. 논리 요청은 20건이므로 요청당 평균 호출 수는 1.25회이며, 이것은 토큰 비용 자체와 같은 지표가 아니에요.</p>
+
+<p>④ “복구 덕분에 성공률이 75% 상승했다”라는 문장을 검토해요. 75%는 최초 실패 집합 안의 복구 비율이에요. 전체 최종 성공률은 최초 성공률보다 15%포인트 높아졌다고 이 합성 기록 안에서 설명할 수 있어요.</p>
+
+<p>⑤ 최초 실패가 0건인 별도 상황을 생각해요. 복구율의 분모가 0이므로 해당 없음으로 표시하는 것이 명확해요. 위 코드처럼 None을 사용하는 정책을 보고서의 표시 형식과 연결해요.</p>
+
+<p>⑥ 지표표 옆에 빠진 정보도 적어요. 각 호출의 사용량, 지연, 오류 유형, 업무 결과의 사실 정확성은 이 기록에 없어요. 산출물은 계산 스크립트와 지표 정의이며 실제 시스템 성과를 주장하는 보고서가 아니에요.</p>
+
+<p>높은 복구율은 복구 정책이 일부 실패를 처리했다는 단서가 될 수 있어요. 그러나 최초 실패가 늘어나도 복구만으로 가려질 수 있으므로 세 비율을 함께 추적해야 해요. 사용자에게 중요한 것은 마지막 성공뿐 아니라 허용 시간과 비용 안에 필요한 결과를 받았는지예요. 지표 정의가 달라졌다면 과거 숫자와 그대로 비교하지 않아요.</p>
+
+<h2>Q&amp;A</h2>
+
+<h3>Q1. 복구 성공률이 높으면 안정적인 시스템인가요?</h3>
+
+<p>일부 실패를 복구했다는 정보는 얻을 수 있어요.<br />
+하지만 최초 실패가 얼마나 자주 발생하는지도 봐야 해요.<br />
+전체 지연과 추가 비용도 함께 확인하세요.<br />
+최종 결과 품질이 별도로 검증됐는지도 중요해요.<br />
+지표 하나로 전체 안정성을 단정하지 않아요.</p>
+
+<h3>Q2. 진행 중 요청은 실패에 포함하나요?</h3>
+
+<p>집계 기준을 먼저 정해야 해요.<br />
+아직 결과가 없는 요청을 확정 실패와 섞지 않는 편이 명확해요.<br />
+마감이 지난 요청은 별도 정책 실패로 볼 수 있어요.<br />
+분모에 포함한 조건을 보고서에 적으세요.<br />
+시점이 다른 집계끼리 비교할 때도 주의가 필요해요.</p>
+
+<h3>Q3. 평균 호출 수로 비용을 계산할 수 있나요?</h3>
+
+<p>호출별 단가와 사용량이 같다면 단순 모형을 만들 수 있어요.<br />
+실제 모델은 입력과 출력 길이가 다를 수 있어요.<br />
+실패 호출의 과금 방식도 서비스마다 확인해야 해요.<br />
+실제 사용량과 해당 시점 가격으로 계산하세요.<br />
+이 예제의 1.25는 호출 횟수 지표예요.</p>
+
+<h2>정리: 분모와 관찰 범위를 명시해요</h2>
+
+<ul>
+<li>최초 성공과 복구 성공과 최종 성공을 분리해요.</li>
+<li>요청 수와 실제 호출 수를 다르게 집계해요.</li>
+<li>합성 계산과 운영 실측 성과를 구분해요.</li>
+</ul>
+
+<p>다음 글에서는 이번 주 재시도·복구 산출물을 검증 기록으로 묶을 예정이에요. 이 글이 도움이 됐다면 북마크해두세요!</p>
+
+<p>출처: <a href="https://docs.python.org/3/library/functions.html#sum">Python 내장 sum 함수</a>, <a href="https://sre.google/sre-book/monitoring-distributed-systems/">Google SRE의 오류와 지연 관찰</a>. 성공률 정의와 20건의 기록은 자체 합성 실습이에요.</p>
+
+<h2>참고 자료</h2>
+
+<ul>
+<li><a href="https://docs.python.org/3/library/functions.html#sum">Python 내장 sum 함수</a></li>
+<li><a href="https://sre.google/sre-book/monitoring-distributed-systems/">Google SRE의 오류와 지연 관찰</a></li>
+</ul>
+
+<p>원고 작성 기준일: 2026-09-20. 미래 게시 시 변경 가능한 제품 정보는 다시 확인하세요.</p>

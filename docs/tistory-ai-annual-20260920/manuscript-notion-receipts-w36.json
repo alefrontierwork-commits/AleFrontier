@@ -1,0 +1,223 @@
+{
+  "hub": {
+    "id": "3e1ae940-8624-819d-b72f-c0ba63b8f6a7",
+    "url": "https://app.notion.com/p/3e1ae9408624819db72fc0ba63b8f6a7?pvs=204",
+    "properties": {
+      "title": "W36 본문 원고 · Day246~252 · 티스토리 14편"
+    }
+  },
+  "pages": [
+    {
+      "id": "3e1ae940-8624-8197-bd8e-f4c23210788e",
+      "url": "https://app.notion.com/p/3e1ae94086248197bd8ef4c23210788e?pvs=204",
+      "properties": {
+        "title": "AI-D246-1 | 의존성과 설정을 분리한 배포 단위: 같은 코드가 다른 환경에서 실행되도록 준비하기"
+      }
+    },
+    {
+      "id": "3e1ae940-8624-81c8-a901-c894dcfe288d",
+      "url": "https://app.notion.com/p/3e1ae940862481c8a901c894dcfe288d?pvs=204",
+      "properties": {
+        "title": "AI-D246-2 | 내 컴퓨터에서만 실행되는 프로젝트: 숨은 경로·패키지·설정 의존성 찾기"
+      }
+    },
+    {
+      "id": "3e1ae940-8624-811f-8f3d-de044d51c8a9",
+      "url": "https://app.notion.com/p/3e1ae9408624811f8f3dde044d51c8a9?pvs=204",
+      "properties": {
+        "title": "AI-D247-1 | 환경별 설정과 시작 전 검사: 잘못된 값으로 서버가 뜨지 않게 하기"
+      }
+    },
+    {
+      "id": "3e1ae940-8624-812c-a597-c5d00d2aec35",
+      "url": "https://app.notion.com/p/3e1ae9408624812ca597c5d00d2aec35?pvs=204",
+      "properties": {
+        "title": "AI-D247-2 | 설정 기본값이 문제를 숨기는 경우: 안전한 편의와 필수 값 구분하기"
+      }
+    },
+    {
+      "id": "3e1ae940-8624-81b1-bb6f-f71b5fc758e6",
+      "url": "https://app.notion.com/p/3e1ae940862481b1bb6ff71b5fc758e6?pvs=204",
+      "properties": {
+        "title": "AI-D248-1 | 상태 검사와 준비 완료 검사 나누기: 프로세스 응답과 요청 처리 조건 구분"
+      }
+    },
+    {
+      "id": "3e1ae940-8624-81cb-b93f-e34f0683d6be",
+      "url": "https://app.notion.com/p/3e1ae940862481cbb93fe34f0683d6be?pvs=204",
+      "properties": {
+        "title": "AI-D248-2 | 서버가 켜진 것과 요청 처리가 가능한 것: 배포 확인의 세 단계"
+      }
+    },
+    {
+      "id": "3e1ae940-8624-818d-b46a-d1b9cb0e528f",
+      "url": "https://app.notion.com/p/3e1ae9408624818db46ad1b9cb0e528f?pvs=204",
+      "properties": {
+        "title": "AI-D249-1 | 새 버전 실패와 이전 버전 복구 연습: 전환 조건을 합성 상태로 검증하기"
+      }
+    },
+    {
+      "id": "3e1ae940-8624-81d1-819d-f088ace9ca7b",
+      "url": "https://app.notion.com/p/3e1ae940862481d1819df088ace9ca7b?pvs=204",
+      "properties": {
+        "title": "AI-D249-2 | 데이터 변경이 있으면 롤백이 어려운 이유: 코드 되돌림과 자료 복구 나누기"
+      }
+    },
+    {
+      "id": "3e1ae940-8624-8184-8ffd-c9d9dbd67929",
+      "url": "https://app.notion.com/p/3e1ae940862481848ffdc9d9dbd67929?pvs=204",
+      "properties": {
+        "title": "AI-D250-1 | 배포 체크리스트와 복구 순서 문서화: 조건·행동·증거를 연결하기"
+      }
+    },
+    {
+      "id": "3e1ae940-8624-8143-b976-db720dff0e52",
+      "url": "https://app.notion.com/p/3e1ae94086248143b976db720dff0e52?pvs=204",
+      "properties": {
+        "title": "AI-D250-2 | 모델 버전 변경도 배포로 다루기: 코드가 같아도 응답 조건은 달라져요"
+      }
+    },
+    {
+      "id": "3e1ae940-8624-81a4-8a8e-f28bf17d090e",
+      "url": "https://app.notion.com/p/3e1ae940862481a48a8ef28bf17d090e?pvs=204",
+      "properties": {
+        "title": "AI-D251-1 | 별도 Python 프로세스로 시작 절차 재현하기: 정상 설정과 실패 종료 확인"
+      }
+    },
+    {
+      "id": "3e1ae940-8624-8102-ad45-f2a55c524911",
+      "url": "https://app.notion.com/p/3e1ae94086248102ad45f2a55c524911?pvs=204",
+      "properties": {
+        "title": "AI-D251-2 | 테스트 배포를 정확하게 표현하기: 로컬 실행·시험 환경·운영 전환 구분"
+      }
+    },
+    {
+      "id": "3e1ae940-8624-8121-a167-f54d09b635a1",
+      "url": "https://app.notion.com/p/3e1ae94086248121a167f54d09b635a1?pvs=204",
+      "properties": {
+        "title": "AI-D252-1 | W36 배포와 되돌리기 프로젝트 정리: 구성·설정·준비·복구의 근거 묶기"
+      }
+    },
+    {
+      "id": "3e1ae940-8624-81e4-9bff-db7dbdd6c275",
+      "url": "https://app.notion.com/p/3e1ae940862481e49bffdb7dbdd6c275?pvs=204",
+      "properties": {
+        "title": "AI-D252-2 | W36 배포와 되돌리기 퀴즈: 설정·준비·자료·복구 범위 판단"
+      }
+    }
+  ],
+  "readback": [
+    {
+      "id": "3e1ae940-8624-8197-bd8e-f4c23210788e",
+      "qa": 3,
+      "exercise": true,
+      "settings": true,
+      "conclusion": true,
+      "truncated": false
+    },
+    {
+      "id": "3e1ae940-8624-81c8-a901-c894dcfe288d",
+      "qa": 3,
+      "exercise": true,
+      "settings": true,
+      "conclusion": true,
+      "truncated": false
+    },
+    {
+      "id": "3e1ae940-8624-811f-8f3d-de044d51c8a9",
+      "qa": 3,
+      "exercise": true,
+      "settings": true,
+      "conclusion": true,
+      "truncated": false
+    },
+    {
+      "id": "3e1ae940-8624-812c-a597-c5d00d2aec35",
+      "qa": 3,
+      "exercise": true,
+      "settings": true,
+      "conclusion": true,
+      "truncated": false
+    },
+    {
+      "id": "3e1ae940-8624-81b1-bb6f-f71b5fc758e6",
+      "qa": 3,
+      "exercise": true,
+      "settings": true,
+      "conclusion": true,
+      "truncated": false
+    },
+    {
+      "id": "3e1ae940-8624-81cb-b93f-e34f0683d6be",
+      "qa": 3,
+      "exercise": true,
+      "settings": true,
+      "conclusion": true,
+      "truncated": false
+    },
+    {
+      "id": "3e1ae940-8624-818d-b46a-d1b9cb0e528f",
+      "qa": 3,
+      "exercise": true,
+      "settings": true,
+      "conclusion": true,
+      "truncated": false
+    },
+    {
+      "id": "3e1ae940-8624-81d1-819d-f088ace9ca7b",
+      "qa": 3,
+      "exercise": true,
+      "settings": true,
+      "conclusion": true,
+      "truncated": false
+    },
+    {
+      "id": "3e1ae940-8624-8184-8ffd-c9d9dbd67929",
+      "qa": 3,
+      "exercise": true,
+      "settings": true,
+      "conclusion": true,
+      "truncated": false
+    },
+    {
+      "id": "3e1ae940-8624-8143-b976-db720dff0e52",
+      "qa": 3,
+      "exercise": true,
+      "settings": true,
+      "conclusion": true,
+      "truncated": false
+    },
+    {
+      "id": "3e1ae940-8624-81a4-8a8e-f28bf17d090e",
+      "qa": 3,
+      "exercise": true,
+      "settings": true,
+      "conclusion": true,
+      "truncated": false
+    },
+    {
+      "id": "3e1ae940-8624-8102-ad45-f2a55c524911",
+      "qa": 3,
+      "exercise": true,
+      "settings": true,
+      "conclusion": true,
+      "truncated": false
+    },
+    {
+      "id": "3e1ae940-8624-8121-a167-f54d09b635a1",
+      "qa": 3,
+      "exercise": true,
+      "settings": true,
+      "conclusion": true,
+      "truncated": false
+    },
+    {
+      "id": "3e1ae940-8624-81e4-9bff-db7dbdd6c275",
+      "qa": 3,
+      "exercise": true,
+      "settings": true,
+      "conclusion": true,
+      "truncated": false
+    }
+  ]
+}

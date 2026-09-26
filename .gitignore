@@ -8,6 +8,7 @@ __pycache__/
 .test-tmp/
 .studio/
 .orchestration/
+.dashboard/
 .test-tmp*/
 *.bak
 *.log

@@ -1,0 +1,3661 @@
+{
+  "target": 730,
+  "written": 730,
+  "written_definition": "본문 및 게시 정보가 함께 준비되어 필수 형식 검사를 통과한 패키지 편수",
+  "pending": 0,
+  "draft_files": 730,
+  "awaiting_package": 0,
+  "not_started": 0,
+  "articles": [
+    {
+      "id": "AI-D001-1",
+      "planned_date": "2026-09-14",
+      "status": "draft_written"
+    },
+    {
+      "id": "AI-D001-2",
+      "planned_date": "2026-09-14",
+      "status": "draft_written"
+    },
+    {
+      "id": "AI-D002-1",
+      "planned_date": "2026-09-15",
+      "status": "draft_written"
+    },
+    {
+      "id": "AI-D002-2",
+      "planned_date": "2026-09-15",
+      "status": "draft_written"
+    },
+    {
+      "id": "AI-D003-1",
+      "planned_date": "2026-09-16",
+      "status": "draft_written"
+    },
+    {
+      "id": "AI-D003-2",
+      "planned_date": "2026-09-16",
+      "status": "draft_written"
+    },
+    {
+      "id": "AI-D004-1",
+      "planned_date": "2026-09-17",
+      "status": "draft_written"
+    },
+    {
+      "id": "AI-D004-2",
+      "planned_date": "2026-09-17",
+      "status": "draft_written"
+    },
+    {
+      "id": "AI-D005-1",
+      "planned_date": "2026-09-18",
+      "status": "draft_written"
+    },
+    {
+      "id": "AI-D005-2",
+      "planned_date": "2026-09-18",
+      "status": "draft_written"
+    },
+    {
+      "id": "AI-D006-1",
+      "planned_date": "2026-09-19",
+      "status": "draft_written"
+    },
+    {
+      "id": "AI-D006-2",
+      "planned_date": "2026-09-19",
+      "status": "draft_written"
+    },
+    {
+      "id": "AI-D007-1",
+      "planned_date": "2026-09-20",
+      "status": "draft_written"
+    },
+    {
+      "id": "AI-D007-2",
+      "planned_date": "2026-09-20",
+      "status": "draft_written"
+    },
+    {
+      "id": "AI-D008-1",
+      "planned_date": "2026-09-21",
+      "status": "draft_written"
+    },
+    {
+      "id": "AI-D008-2",
+      "planned_date": "2026-09-21",
+      "status": "draft_written"
+    },
+    {
+      "id": "AI-D009-1",
+      "planned_date": "2026-09-22",
+      "status": "draft_written"
+    },
+    {
+      "id": "AI-D009-2",
+      "planned_date": "2026-09-22",
+      "status": "draft_written"
+    },
+    {
+      "id": "AI-D010-1",
+      "planned_date": "2026-09-23",
+      "status": "draft_written"
+    },
+    {
+      "id": "AI-D010-2",
+      "planned_date": "2026-09-23",
+      "status": "draft_written"
+    },
+    {
+      "id": "AI-D011-1",
+      "planned_date": "2026-09-24",
+      "status": "draft_written"
+    },
+    {
+      "id": "AI-D011-2",
+      "planned_date": "2026-09-24",
+      "status": "draft_written"
+    },
+    {
+      "id": "AI-D012-1",
+      "planned_date": "2026-09-25",
+      "status": "draft_written"
+    },
+    {
+      "id": "AI-D012-2",
+      "planned_date": "2026-09-25",
+      "status": "draft_written"
+    },
+    {
+      "id": "AI-D013-1",
+      "planned_date": "2026-09-26",
+      "status": "draft_written"
+    },
+    {
+      "id": "AI-D013-2",
+      "planned_date": "2026-09-26",
+      "status": "draft_written"
+    },
+    {
+      "id": "AI-D014-1",
+      "planned_date": "2026-09-27",
+      "status": "draft_written"
+    },
+    {
+      "id": "AI-D014-2",
+      "planned_date": "2026-09-27",
+      "status": "draft_written"
+    },
+    {
+      "id": "AI-D015-1",
+      "planned_date": "2026-09-28",
+      "status": "draft_written"
+    },
+    {
+      "id": "AI-D015-2",
+      "planned_date": "2026-09-28",
+      "status": "draft_written"
+    },
+    {
+      "id": "AI-D016-1",
+      "planned_date": "2026-09-29",
+      "status": "draft_written"
+    },
+    {
+      "id": "AI-D016-2",
+      "planned_date": "2026-09-29",
+      "status": "draft_written"
+    },
+    {
+      "id": "AI-D017-1",
+      "planned_date": "2026-09-30",
+      "status": "draft_written"
+    },
+    {
+      "id": "AI-D017-2",
+      "planned_date": "2026-09-30",
+      "status": "draft_written"
+    },
+    {
+      "id": "AI-D018-1",
+      "planned_date": "2026-10-01",
+      "status": "draft_written"
+    },
+    {
+      "id": "AI-D018-2",
+      "planned_date": "2026-10-01",
+      "status": "draft_written"
+    },
+    {
+      "id": "AI-D019-1",
+      "planned_date": "2026-10-02",
+      "status": "draft_written"
+    },
+    {
+      "id": "AI-D019-2",
+      "planned_date": "2026-10-02",
+      "status": "draft_written"
+    },
+    {
+      "id": "AI-D020-1",
+      "planned_date": "2026-10-03",
+      "status": "draft_written"
+    },
+    {
+      "id": "AI-D020-2",
+      "planned_date": "2026-10-03",
+      "status": "draft_written"
+    },
+    {
+      "id": "AI-D021-1",
+      "planned_date": "2026-10-04",
+      "status": "draft_written"
+    },
+    {
+      "id": "AI-D021-2",
+      "planned_date": "2026-10-04",
+      "status": "draft_written"
+    },
+    {
+      "id": "AI-D022-1",
+      "planned_date": "2026-10-05",
+      "status": "draft_written"
+    },
+    {
+      "id": "AI-D022-2",
+      "planned_date": "2026-10-05",
+      "status": "draft_written"
+    },
+    {
+      "id": "AI-D023-1",
+      "planned_date": "2026-10-06",
+      "status": "draft_written"
+    },
+    {
+      "id": "AI-D023-2",
+      "planned_date": "2026-10-06",
+      "status": "draft_written"
+    },
+    {
+      "id": "AI-D024-1",
+      "planned_date": "2026-10-07",
+      "status": "draft_written"
+    },
+    {
+      "id": "AI-D024-2",
+      "planned_date": "2026-10-07",
+      "status": "draft_written"
+    },
+    {
+      "id": "AI-D025-1",
+      "planned_date": "2026-10-08",
+      "status": "draft_written"
+    },
+    {
+      "id": "AI-D025-2",
+      "planned_date": "2026-10-08",
+      "status": "draft_written"
+    },
+    {
+      "id": "AI-D026-1",
+      "planned_date": "2026-10-09",
+      "status": "draft_written"
+    },
+    {
+      "id": "AI-D026-2",
+      "planned_date": "2026-10-09",
+      "status": "draft_written"
+    },
+    {
+      "id": "AI-D027-1",
+      "planned_date": "2026-10-10",
+      "status": "draft_written"
+    },
+    {
+      "id": "AI-D027-2",
+      "planned_date": "2026-10-10",
+      "status": "draft_written"
+    },
+    {
+      "id": "AI-D028-1",
+      "planned_date": "2026-10-11",
+      "status": "draft_written"
+    },
+    {
+      "id": "AI-D028-2",
+      "planned_date": "2026-10-11",
+      "status": "draft_written"
+    },
+    {
+      "id": "AI-D029-1",
+      "planned_date": "2026-10-12",
+      "status": "draft_written"
+    },
+    {
+      "id": "AI-D029-2",
+      "planned_date": "2026-10-12",
+      "status": "draft_written"
+    },
+    {
+      "id": "AI-D030-1",
+      "planned_date": "2026-10-13",
+      "status": "draft_written"
+    },
+    {
+      "id": "AI-D030-2",
+      "planned_date": "2026-10-13",
+      "status": "draft_written"
+    },
+    {
+      "id": "AI-D031-1",
+      "planned_date": "2026-10-14",
+      "status": "draft_written"
+    },
+    {
+      "id": "AI-D031-2",
+      "planned_date": "2026-10-14",
+      "status": "draft_written"
+    },
+    {
+      "id": "AI-D032-1",
+      "planned_date": "2026-10-15",
+      "status": "draft_written"
+    },
+    {
+      "id": "AI-D032-2",
+      "planned_date": "2026-10-15",
+      "status": "draft_written"
+    },
+    {
+      "id": "AI-D033-1",
+      "planned_date": "2026-10-16",
+      "status": "draft_written"
+    },
+    {
+      "id": "AI-D033-2",
+      "planned_date": "2026-10-16",
+      "status": "draft_written"
+    },
+    {
+      "id": "AI-D034-1",
+      "planned_date": "2026-10-17",
+      "status": "draft_written"
+    },
+    {
+      "id": "AI-D034-2",
+      "planned_date": "2026-10-17",
+      "status": "draft_written"
+    },
+    {
+      "id": "AI-D035-1",
+      "planned_date": "2026-10-18",
+      "status": "draft_written"
+    },
+    {
+      "id": "AI-D035-2",
+      "planned_date": "2026-10-18",
+      "status": "draft_written"
+    },
+    {
+      "id": "AI-D036-1",
+      "planned_date": "2026-10-19",
+      "status": "draft_written"
+    },
+    {
+      "id": "AI-D036-2",
+      "planned_date": "2026-10-19",
+      "status": "draft_written"
+    },
+    {
+      "id": "AI-D037-1",
+      "planned_date": "2026-10-20",
+      "status": "draft_written"
+    },
+    {
+      "id": "AI-D037-2",
+      "planned_date": "2026-10-20",
+      "status": "draft_written"
+    },
+    {
+      "id": "AI-D038-1",
+      "planned_date": "2026-10-21",
+      "status": "draft_written"
+    },
+    {
+      "id": "AI-D038-2",
+      "planned_date": "2026-10-21",
+      "status": "draft_written"
+    },
+    {
+      "id": "AI-D039-1",
+      "planned_date": "2026-10-22",
+      "status": "draft_written"
+    },
+    {
+      "id": "AI-D039-2",
+      "planned_date": "2026-10-22",
+      "status": "draft_written"
+    },
+    {
+      "id": "AI-D040-1",
+      "planned_date": "2026-10-23",
+      "status": "draft_written"
+    },
+    {
+      "id": "AI-D040-2",
+      "planned_date": "2026-10-23",
+      "status": "draft_written"
+    },
+    {
+      "id": "AI-D041-1",
+      "planned_date": "2026-10-24",
+      "status": "draft_written"
+    },
+    {
+      "id": "AI-D041-2",
+      "planned_date": "2026-10-24",
+      "status": "draft_written"
+    },
+    {
+      "id": "AI-D042-1",
+      "planned_date": "2026-10-25",
+      "status": "draft_written"
+    },
+    {
+      "id": "AI-D042-2",
+      "planned_date": "2026-10-25",
+      "status": "draft_written"
+    },
+    {
+      "id": "AI-D043-1",
+      "planned_date": "2026-10-26",
+      "status": "draft_written"
+    },
+    {
+      "id": "AI-D043-2",
+      "planned_date": "2026-10-26",
+      "status": "draft_written"
+    },
+    {
+      "id": "AI-D044-1",
+      "planned_date": "2026-10-27",
+      "status": "draft_written"
+    },
+    {
+      "id": "AI-D044-2",
+      "planned_date": "2026-10-27",
+      "status": "draft_written"
+    },
+    {
+      "id": "AI-D045-1",
+      "planned_date": "2026-10-28",
+      "status": "draft_written"
+    },
+    {
+      "id": "AI-D045-2",
+      "planned_date": "2026-10-28",
+      "status": "draft_written"
+    },
+    {
+      "id": "AI-D046-1",
+      "planned_date": "2026-10-29",
+      "status": "draft_written"
+    },
+    {
+      "id": "AI-D046-2",
+      "planned_date": "2026-10-29",
+      "status": "draft_written"
+    },
+    {
+      "id": "AI-D047-1",
+      "planned_date": "2026-10-30",
+      "status": "draft_written"
+    },
+    {
+      "id": "AI-D047-2",
+      "planned_date": "2026-10-30",
+      "status": "draft_written"
+    },
+    {
+      "id": "AI-D048-1",
+      "planned_date": "2026-10-31",
+      "status": "draft_written"
+    },
+    {
+      "id": "AI-D048-2",
+      "planned_date": "2026-10-31",
+      "status": "draft_written"
+    },
+    {
+      "id": "AI-D049-1",
+      "planned_date": "2026-11-01",
+      "status": "draft_written"
+    },
+    {
+      "id": "AI-D049-2",
+      "planned_date": "2026-11-01",
+      "status": "draft_written"
+    },
+    {
+      "id": "AI-D050-1",
+      "planned_date": "2026-11-02",
+      "status": "draft_written"
+    },
+    {
+      "id": "AI-D050-2",
+      "planned_date": "2026-11-02",
+      "status": "draft_written"
+    },
+    {
+      "id": "AI-D051-1",
+      "planned_date": "2026-11-03",
+      "status": "draft_written"
+    },
+    {
+      "id": "AI-D051-2",
+      "planned_date": "2026-11-03",
+      "status": "draft_written"
+    },
+    {
+      "id": "AI-D052-1",
+      "planned_date": "2026-11-04",
+      "status": "draft_written"
+    },
+    {
+      "id": "AI-D052-2",
+      "planned_date": "2026-11-04",
+      "status": "draft_written"
+    },
+    {
+      "id": "AI-D053-1",
+      "planned_date": "2026-11-05",
+      "status": "draft_written"
+    },
+    {
+      "id": "AI-D053-2",
+      "planned_date": "2026-11-05",
+      "status": "draft_written"
+    },
+    {
+      "id": "AI-D054-1",
+      "planned_date": "2026-11-06",
+      "status": "draft_written"
+    },
+    {
+      "id": "AI-D054-2",
+      "planned_date": "2026-11-06",
+      "status": "draft_written"
+    },
+    {
+      "id": "AI-D055-1",
+      "planned_date": "2026-11-07",
+      "status": "draft_written"
+    },
+    {
+      "id": "AI-D055-2",
+      "planned_date": "2026-11-07",
+      "status": "draft_written"
+    },
+    {
+      "id": "AI-D056-1",
+      "planned_date": "2026-11-08",
+      "status": "draft_written"
+    },
+    {
+      "id": "AI-D056-2",
+      "planned_date": "2026-11-08",
+      "status": "draft_written"
+    },
+    {
+      "id": "AI-D057-1",
+      "planned_date": "2026-11-09",
+      "status": "draft_written"
+    },
+    {
+      "id": "AI-D057-2",
+      "planned_date": "2026-11-09",
+      "status": "draft_written"
+    },
+    {
+      "id": "AI-D058-1",
+      "planned_date": "2026-11-10",
+      "status": "draft_written"
+    },
+    {
+      "id": "AI-D058-2",
+      "planned_date": "2026-11-10",
+      "status": "draft_written"
+    },
+    {
+      "id": "AI-D059-1",
+      "planned_date": "2026-11-11",
+      "status": "draft_written"
+    },
+    {
+      "id": "AI-D059-2",
+      "planned_date": "2026-11-11",
+      "status": "draft_written"
+    },
+    {
+      "id": "AI-D060-1",
+      "planned_date": "2026-11-12",
+      "status": "draft_written"
+    },
+    {
+      "id": "AI-D060-2",
+      "planned_date": "2026-11-12",
+      "status": "draft_written"
+    },
+    {
+      "id": "AI-D061-1",
+      "planned_date": "2026-11-13",
+      "status": "draft_written"
+    },
+    {
+      "id": "AI-D061-2",
+      "planned_date": "2026-11-13",
+      "status": "draft_written"
+    },
+    {
+      "id": "AI-D062-1",
+      "planned_date": "2026-11-14",
+      "status": "draft_written"
+    },
+    {
+      "id": "AI-D062-2",
+      "planned_date": "2026-11-14",
+      "status": "draft_written"
+    },
+    {
+      "id": "AI-D063-1",
+      "planned_date": "2026-11-15",
+      "status": "draft_written"
+    },
+    {
+      "id": "AI-D063-2",
+      "planned_date": "2026-11-15",
+      "status": "draft_written"
+    },
+    {
+      "id": "AI-D064-1",
+      "planned_date": "2026-11-16",
+      "status": "draft_written"
+    },
+    {
+      "id": "AI-D064-2",
+      "planned_date": "2026-11-16",
+      "status": "draft_written"
+    },
+    {
+      "id": "AI-D065-1",
+      "planned_date": "2026-11-17",
+      "status": "draft_written"
+    },
+    {
+      "id": "AI-D065-2",
+      "planned_date": "2026-11-17",
+      "status": "draft_written"
+    },
+    {
+      "id": "AI-D066-1",
+      "planned_date": "2026-11-18",
+      "status": "draft_written"
+    },
+    {
+      "id": "AI-D066-2",
+      "planned_date": "2026-11-18",
+      "status": "draft_written"
+    },
+    {
+      "id": "AI-D067-1",
+      "planned_date": "2026-11-19",
+      "status": "draft_written"
+    },
+    {
+      "id": "AI-D067-2",
+      "planned_date": "2026-11-19",
+      "status": "draft_written"
+    },
+    {
+      "id": "AI-D068-1",
+      "planned_date": "2026-11-20",
+      "status": "draft_written"
+    },
+    {
+      "id": "AI-D068-2",
+      "planned_date": "2026-11-20",
+      "status": "draft_written"
+    },
+    {
+      "id": "AI-D069-1",
+      "planned_date": "2026-11-21",
+      "status": "draft_written"
+    },
+    {
+      "id": "AI-D069-2",
+      "planned_date": "2026-11-21",
+      "status": "draft_written"
+    },
+    {
+      "id": "AI-D070-1",
+      "planned_date": "2026-11-22",
+      "status": "draft_written"
+    },
+    {
+      "id": "AI-D070-2",
+      "planned_date": "2026-11-22",
+      "status": "draft_written"
+    },
+    {
+      "id": "AI-D071-1",
+      "planned_date": "2026-11-23",
+      "status": "draft_written"
+    },
+    {
+      "id": "AI-D071-2",
+      "planned_date": "2026-11-23",
+      "status": "draft_written"
+    },
+    {
+      "id": "AI-D072-1",
+      "planned_date": "2026-11-24",
+      "status": "draft_written"
+    },
+    {
+      "id": "AI-D072-2",
+      "planned_date": "2026-11-24",
+      "status": "draft_written"
+    },
+    {
+      "id": "AI-D073-1",
+      "planned_date": "2026-11-25",
+      "status": "draft_written"
+    },
+    {
+      "id": "AI-D073-2",
+      "planned_date": "2026-11-25",
+      "status": "draft_written"
+    },
+    {
+      "id": "AI-D074-1",
+      "planned_date": "2026-11-26",
+      "status": "draft_written"
+    },
+    {
+      "id": "AI-D074-2",
+      "planned_date": "2026-11-26",
+      "status": "draft_written"
+    },
+    {
+      "id": "AI-D075-1",
+      "planned_date": "2026-11-27",
+      "status": "draft_written"
+    },
+    {
+      "id": "AI-D075-2",
+      "planned_date": "2026-11-27",
+      "status": "draft_written"
+    },
+    {
+      "id": "AI-D076-1",
+      "planned_date": "2026-11-28",
+      "status": "draft_written"
+    },
+    {
+      "id": "AI-D076-2",
+      "planned_date": "2026-11-28",
+      "status": "draft_written"
+    },
+    {
+      "id": "AI-D077-1",
+      "planned_date": "2026-11-29",
+      "status": "draft_written"
+    },
+    {
+      "id": "AI-D077-2",
+      "planned_date": "2026-11-29",
+      "status": "draft_written"
+    },
+    {
+      "id": "AI-D078-1",
+      "planned_date": "2026-11-30",
+      "status": "draft_written"
+    },
+    {
+      "id": "AI-D078-2",
+      "planned_date": "2026-11-30",
+      "status": "draft_written"
+    },
+    {
+      "id": "AI-D079-1",
+      "planned_date": "2026-12-01",
+      "status": "draft_written"
+    },
+    {
+      "id": "AI-D079-2",
+      "planned_date": "2026-12-01",
+      "status": "draft_written"
+    },
+    {
+      "id": "AI-D080-1",
+      "planned_date": "2026-12-02",
+      "status": "draft_written"
+    },
+    {
+      "id": "AI-D080-2",
+      "planned_date": "2026-12-02",
+      "status": "draft_written"
+    },
+    {
+      "id": "AI-D081-1",
+      "planned_date": "2026-12-03",
+      "status": "draft_written"
+    },
+    {
+      "id": "AI-D081-2",
+      "planned_date": "2026-12-03",
+      "status": "draft_written"
+    },
+    {
+      "id": "AI-D082-1",
+      "planned_date": "2026-12-04",
+      "status": "draft_written"
+    },
+    {
+      "id": "AI-D082-2",
+      "planned_date": "2026-12-04",
+      "status": "draft_written"
+    },
+    {
+      "id": "AI-D083-1",
+      "planned_date": "2026-12-05",
+      "status": "draft_written"
+    },
+    {
+      "id": "AI-D083-2",
+      "planned_date": "2026-12-05",
+      "status": "draft_written"
+    },
+    {
+      "id": "AI-D084-1",
+      "planned_date": "2026-12-06",
+      "status": "draft_written"
+    },
+    {
+      "id": "AI-D084-2",
+      "planned_date": "2026-12-06",
+      "status": "draft_written"
+    },
+    {
+      "id": "AI-D085-1",
+      "planned_date": "2026-12-07",
+      "status": "draft_written"
+    },
+    {
+      "id": "AI-D085-2",
+      "planned_date": "2026-12-07",
+      "status": "draft_written"
+    },
+    {
+      "id": "AI-D086-1",
+      "planned_date": "2026-12-08",
+      "status": "draft_written"
+    },
+    {
+      "id": "AI-D086-2",
+      "planned_date": "2026-12-08",
+      "status": "draft_written"
+    },
+    {
+      "id": "AI-D087-1",
+      "planned_date": "2026-12-09",
+      "status": "draft_written"
+    },
+    {
+      "id": "AI-D087-2",
+      "planned_date": "2026-12-09",
+      "status": "draft_written"
+    },
+    {
+      "id": "AI-D088-1",
+      "planned_date": "2026-12-10",
+      "status": "draft_written"
+    },
+    {
+      "id": "AI-D088-2",
+      "planned_date": "2026-12-10",
+      "status": "draft_written"
+    },
+    {
+      "id": "AI-D089-1",
+      "planned_date": "2026-12-11",
+      "status": "draft_written"
+    },
+    {
+      "id": "AI-D089-2",
+      "planned_date": "2026-12-11",
+      "status": "draft_written"
+    },
+    {
+      "id": "AI-D090-1",
+      "planned_date": "2026-12-12",
+      "status": "draft_written"
+    },
+    {
+      "id": "AI-D090-2",
+      "planned_date": "2026-12-12",
+      "status": "draft_written"
+    },
+    {
+      "id": "AI-D091-1",
+      "planned_date": "2026-12-13",
+      "status": "draft_written"
+    },
+    {
+      "id": "AI-D091-2",
+      "planned_date": "2026-12-13",
+      "status": "draft_written"
+    },
+    {
+      "id": "AI-D092-1",
+      "planned_date": "2026-12-14",
+      "status": "draft_written"
+    },
+    {
+      "id": "AI-D092-2",
+      "planned_date": "2026-12-14",
+      "status": "draft_written"
+    },
+    {
+      "id": "AI-D093-1",
+      "planned_date": "2026-12-15",
+      "status": "draft_written"
+    },
+    {
+      "id": "AI-D093-2",
+      "planned_date": "2026-12-15",
+      "status": "draft_written"
+    },
+    {
+      "id": "AI-D094-1",
+      "planned_date": "2026-12-16",
+      "status": "draft_written"
+    },
+    {
+      "id": "AI-D094-2",
+      "planned_date": "2026-12-16",
+      "status": "draft_written"
+    },
+    {
+      "id": "AI-D095-1",
+      "planned_date": "2026-12-17",
+      "status": "draft_written"
+    },
+    {
+      "id": "AI-D095-2",
+      "planned_date": "2026-12-17",
+      "status": "draft_written"
+    },
+    {
+      "id": "AI-D096-1",
+      "planned_date": "2026-12-18",
+      "status": "draft_written"
+    },
+    {
+      "id": "AI-D096-2",
+      "planned_date": "2026-12-18",
+      "status": "draft_written"
+    },
+    {
+      "id": "AI-D097-1",
+      "planned_date": "2026-12-19",
+      "status": "draft_written"
+    },
+    {
+      "id": "AI-D097-2",
+      "planned_date": "2026-12-19",
+      "status": "draft_written"
+    },
+    {
+      "id": "AI-D098-1",
+      "planned_date": "2026-12-20",
+      "status": "draft_written"
+    },
+    {
+      "id": "AI-D098-2",
+      "planned_date": "2026-12-20",
+      "status": "draft_written"
+    },
+    {
+      "id": "AI-D099-1",
+      "planned_date": "2026-12-21",
+      "status": "draft_written"
+    },
+    {
+      "id": "AI-D099-2",
+      "planned_date": "2026-12-21",
+      "status": "draft_written"
+    },
+    {
+      "id": "AI-D100-1",
+      "planned_date": "2026-12-22",
+      "status": "draft_written"
+    },
+    {
+      "id": "AI-D100-2",
+      "planned_date": "2026-12-22",
+      "status": "draft_written"
+    },
+    {
+      "id": "AI-D101-1",
+      "planned_date": "2026-12-23",
+      "status": "draft_written"
+    },
+    {
+      "id": "AI-D101-2",
+      "planned_date": "2026-12-23",
+      "status": "draft_written"
+    },
+    {
+      "id": "AI-D102-1",
+      "planned_date": "2026-12-24",
+      "status": "draft_written"
+    },
+    {
+      "id": "AI-D102-2",
+      "planned_date": "2026-12-24",
+      "status": "draft_written"
+    },
+    {
+      "id": "AI-D103-1",
+      "planned_date": "2026-12-25",
+      "status": "draft_written"
+    },
+    {
+      "id": "AI-D103-2",
+      "planned_date": "2026-12-25",
+      "status": "draft_written"
+    },
+    {
+      "id": "AI-D104-1",
+      "planned_date": "2026-12-26",
+      "status": "draft_written"
+    },
+    {
+      "id": "AI-D104-2",
+      "planned_date": "2026-12-26",
+      "status": "draft_written"
+    },
+    {
+      "id": "AI-D105-1",
+      "planned_date": "2026-12-27",
+      "status": "draft_written"
+    },
+    {
+      "id": "AI-D105-2",
+      "planned_date": "2026-12-27",
+      "status": "draft_written"
+    },
+    {
+      "id": "AI-D106-1",
+      "planned_date": "2026-12-28",
+      "status": "draft_written"
+    },
+    {
+      "id": "AI-D106-2",
+      "planned_date": "2026-12-28",
+      "status": "draft_written"
+    },
+    {
+      "id": "AI-D107-1",
+      "planned_date": "2026-12-29",
+      "status": "draft_written"
+    },
+    {
+      "id": "AI-D107-2",
+      "planned_date": "2026-12-29",
+      "status": "draft_written"
+    },
+    {
+      "id": "AI-D108-1",
+      "planned_date": "2026-12-30",
+      "status": "draft_written"
+    },
+    {
+      "id": "AI-D108-2",
+      "planned_date": "2026-12-30",
+      "status": "draft_written"
+    },
+    {
+      "id": "AI-D109-1",
+      "planned_date": "2026-12-31",
+      "status": "draft_written"
+    },
+    {
+      "id": "AI-D109-2",
+      "planned_date": "2026-12-31",
+      "status": "draft_written"
+    },
+    {
+      "id": "AI-D110-1",
+      "planned_date": "2027-01-01",
+      "status": "draft_written"
+    },
+    {
+      "id": "AI-D110-2",
+      "planned_date": "2027-01-01",
+      "status": "draft_written"
+    },
+    {
+      "id": "AI-D111-1",
+      "planned_date": "2027-01-02",
+      "status": "draft_written"
+    },
+    {
+      "id": "AI-D111-2",
+      "planned_date": "2027-01-02",
+      "status": "draft_written"
+    },
+    {
+      "id": "AI-D112-1",
+      "planned_date": "2027-01-03",
+      "status": "draft_written"
+    },
+    {
+      "id": "AI-D112-2",
+      "planned_date": "2027-01-03",
+      "status": "draft_written"
+    },
+    {
+      "id": "AI-D113-1",
+      "planned_date": "2027-01-04",
+      "status": "draft_written"
+    },
+    {
+      "id": "AI-D113-2",
+      "planned_date": "2027-01-04",
+      "status": "draft_written"
+    },
+    {
+      "id": "AI-D114-1",
+      "planned_date": "2027-01-05",
+      "status": "draft_written"
+    },
+    {
+      "id": "AI-D114-2",
+      "planned_date": "2027-01-05",
+      "status": "draft_written"
+    },
+    {
+      "id": "AI-D115-1",
+      "planned_date": "2027-01-06",
+      "status": "draft_written"
+    },
+    {
+      "id": "AI-D115-2",
+      "planned_date": "2027-01-06",
+      "status": "draft_written"
+    },
+    {
+      "id": "AI-D116-1",
+      "planned_date": "2027-01-07",
+      "status": "draft_written"
+    },
+    {
+      "id": "AI-D116-2",
+      "planned_date": "2027-01-07",
+      "status": "draft_written"
+    },
+    {
+      "id": "AI-D117-1",
+      "planned_date": "2027-01-08",
+      "status": "draft_written"
+    },
+    {
+      "id": "AI-D117-2",
+      "planned_date": "2027-01-08",
+      "status": "draft_written"
+    },
+    {
+      "id": "AI-D118-1",
+      "planned_date": "2027-01-09",
+      "status": "draft_written"
+    },
+    {
+      "id": "AI-D118-2",
+      "planned_date": "2027-01-09",
+      "status": "draft_written"
+    },
+    {
+      "id": "AI-D119-1",
+      "planned_date": "2027-01-10",
+      "status": "draft_written"
+    },
+    {
+      "id": "AI-D119-2",
+      "planned_date": "2027-01-10",
+      "status": "draft_written"
+    },
+    {
+      "id": "AI-D120-1",
+      "planned_date": "2027-01-11",
+      "status": "draft_written"
+    },
+    {
+      "id": "AI-D120-2",
+      "planned_date": "2027-01-11",
+      "status": "draft_written"
+    },
+    {
+      "id": "AI-D121-1",
+      "planned_date": "2027-01-12",
+      "status": "draft_written"
+    },
+    {
+      "id": "AI-D121-2",
+      "planned_date": "2027-01-12",
+      "status": "draft_written"
+    },
+    {
+      "id": "AI-D122-1",
+      "planned_date": "2027-01-13",
+      "status": "draft_written"
+    },
+    {
+      "id": "AI-D122-2",
+      "planned_date": "2027-01-13",
+      "status": "draft_written"
+    },
+    {
+      "id": "AI-D123-1",
+      "planned_date": "2027-01-14",
+      "status": "draft_written"
+    },
+    {
+      "id": "AI-D123-2",
+      "planned_date": "2027-01-14",
+      "status": "draft_written"
+    },
+    {
+      "id": "AI-D124-1",
+      "planned_date": "2027-01-15",
+      "status": "draft_written"
+    },
+    {
+      "id": "AI-D124-2",
+      "planned_date": "2027-01-15",
+      "status": "draft_written"
+    },
+    {
+      "id": "AI-D125-1",
+      "planned_date": "2027-01-16",
+      "status": "draft_written"
+    },
+    {
+      "id": "AI-D125-2",
+      "planned_date": "2027-01-16",
+      "status": "draft_written"
+    },
+    {
+      "id": "AI-D126-1",
+      "planned_date": "2027-01-17",
+      "status": "draft_written"
+    },
+    {
+      "id": "AI-D126-2",
+      "planned_date": "2027-01-17",
+      "status": "draft_written"
+    },
+    {
+      "id": "AI-D127-1",
+      "planned_date": "2027-01-18",
+      "status": "draft_written"
+    },
+    {
+      "id": "AI-D127-2",
+      "planned_date": "2027-01-18",
+      "status": "draft_written"
+    },
+    {
+      "id": "AI-D128-1",
+      "planned_date": "2027-01-19",
+      "status": "draft_written"
+    },
+    {
+      "id": "AI-D128-2",
+      "planned_date": "2027-01-19",
+      "status": "draft_written"
+    },
+    {
+      "id": "AI-D129-1",
+      "planned_date": "2027-01-20",
+      "status": "draft_written"
+    },
+    {
+      "id": "AI-D129-2",
+      "planned_date": "2027-01-20",
+      "status": "draft_written"
+    },
+    {
+      "id": "AI-D130-1",
+      "planned_date": "2027-01-21",
+      "status": "draft_written"
+    },
+    {
+      "id": "AI-D130-2",
+      "planned_date": "2027-01-21",
+      "status": "draft_written"
+    },
+    {
+      "id": "AI-D131-1",
+      "planned_date": "2027-01-22",
+      "status": "draft_written"
+    },
+    {
+      "id": "AI-D131-2",
+      "planned_date": "2027-01-22",
+      "status": "draft_written"
+    },
+    {
+      "id": "AI-D132-1",
+      "planned_date": "2027-01-23",
+      "status": "draft_written"
+    },
+    {
+      "id": "AI-D132-2",
+      "planned_date": "2027-01-23",
+      "status": "draft_written"
+    },
+    {
+      "id": "AI-D133-1",
+      "planned_date": "2027-01-24",
+      "status": "draft_written"
+    },
+    {
+      "id": "AI-D133-2",
+      "planned_date": "2027-01-24",
+      "status": "draft_written"
+    },
+    {
+      "id": "AI-D134-1",
+      "planned_date": "2027-01-25",
+      "status": "draft_written"
+    },
+    {
+      "id": "AI-D134-2",
+      "planned_date": "2027-01-25",
+      "status": "draft_written"
+    },
+    {
+      "id": "AI-D135-1",
+      "planned_date": "2027-01-26",
+      "status": "draft_written"
+    },
+    {
+      "id": "AI-D135-2",
+      "planned_date": "2027-01-26",
+      "status": "draft_written"
+    },
+    {
+      "id": "AI-D136-1",
+      "planned_date": "2027-01-27",
+      "status": "draft_written"
+    },
+    {
+      "id": "AI-D136-2",
+      "planned_date": "2027-01-27",
+      "status": "draft_written"
+    },
+    {
+      "id": "AI-D137-1",
+      "planned_date": "2027-01-28",
+      "status": "draft_written"
+    },
+    {
+      "id": "AI-D137-2",
+      "planned_date": "2027-01-28",
+      "status": "draft_written"
+    },
+    {
+      "id": "AI-D138-1",
+      "planned_date": "2027-01-29",
+      "status": "draft_written"
+    },
+    {
+      "id": "AI-D138-2",
+      "planned_date": "2027-01-29",
+      "status": "draft_written"
+    },
+    {
+      "id": "AI-D139-1",
+      "planned_date": "2027-01-30",
+      "status": "draft_written"
+    },
+    {
+      "id": "AI-D139-2",
+      "planned_date": "2027-01-30",
+      "status": "draft_written"
+    },
+    {
+      "id": "AI-D140-1",
+      "planned_date": "2027-01-31",
+      "status": "draft_written"
+    },
+    {
+      "id": "AI-D140-2",
+      "planned_date": "2027-01-31",
+      "status": "draft_written"
+    },
+    {
+      "id": "AI-D141-1",
+      "planned_date": "2027-02-01",
+      "status": "draft_written"
+    },
+    {
+      "id": "AI-D141-2",
+      "planned_date": "2027-02-01",
+      "status": "draft_written"
+    },
+    {
+      "id": "AI-D142-1",
+      "planned_date": "2027-02-02",
+      "status": "draft_written"
+    },
+    {
+      "id": "AI-D142-2",
+      "planned_date": "2027-02-02",
+      "status": "draft_written"
+    },
+    {
+      "id": "AI-D143-1",
+      "planned_date": "2027-02-03",
+      "status": "draft_written"
+    },
+    {
+      "id": "AI-D143-2",
+      "planned_date": "2027-02-03",
+      "status": "draft_written"
+    },
+    {
+      "id": "AI-D144-1",
+      "planned_date": "2027-02-04",
+      "status": "draft_written"
+    },
+    {
+      "id": "AI-D144-2",
+      "planned_date": "2027-02-04",
+      "status": "draft_written"
+    },
+    {
+      "id": "AI-D145-1",
+      "planned_date": "2027-02-05",
+      "status": "draft_written"
+    },
+    {
+      "id": "AI-D145-2",
+      "planned_date": "2027-02-05",
+      "status": "draft_written"
+    },
+    {
+      "id": "AI-D146-1",
+      "planned_date": "2027-02-06",
+      "status": "draft_written"
+    },
+    {
+      "id": "AI-D146-2",
+      "planned_date": "2027-02-06",
+      "status": "draft_written"
+    },
+    {
+      "id": "AI-D147-1",
+      "planned_date": "2027-02-07",
+      "status": "draft_written"
+    },
+    {
+      "id": "AI-D147-2",
+      "planned_date": "2027-02-07",
+      "status": "draft_written"
+    },
+    {
+      "id": "AI-D148-1",
+      "planned_date": "2027-02-08",
+      "status": "draft_written"
+    },
+    {
+      "id": "AI-D148-2",
+      "planned_date": "2027-02-08",
+      "status": "draft_written"
+    },
+    {
+      "id": "AI-D149-1",
+      "planned_date": "2027-02-09",
+      "status": "draft_written"
+    },
+    {
+      "id": "AI-D149-2",
+      "planned_date": "2027-02-09",
+      "status": "draft_written"
+    },
+    {
+      "id": "AI-D150-1",
+      "planned_date": "2027-02-10",
+      "status": "draft_written"
+    },
+    {
+      "id": "AI-D150-2",
+      "planned_date": "2027-02-10",
+      "status": "draft_written"
+    },
+    {
+      "id": "AI-D151-1",
+      "planned_date": "2027-02-11",
+      "status": "draft_written"
+    },
+    {
+      "id": "AI-D151-2",
+      "planned_date": "2027-02-11",
+      "status": "draft_written"
+    },
+    {
+      "id": "AI-D152-1",
+      "planned_date": "2027-02-12",
+      "status": "draft_written"
+    },
+    {
+      "id": "AI-D152-2",
+      "planned_date": "2027-02-12",
+      "status": "draft_written"
+    },
+    {
+      "id": "AI-D153-1",
+      "planned_date": "2027-02-13",
+      "status": "draft_written"
+    },
+    {
+      "id": "AI-D153-2",
+      "planned_date": "2027-02-13",
+      "status": "draft_written"
+    },
+    {
+      "id": "AI-D154-1",
+      "planned_date": "2027-02-14",
+      "status": "draft_written"
+    },
+    {
+      "id": "AI-D154-2",
+      "planned_date": "2027-02-14",
+      "status": "draft_written"
+    },
+    {
+      "id": "AI-D155-1",
+      "planned_date": "2027-02-15",
+      "status": "draft_written"
+    },
+    {
+      "id": "AI-D155-2",
+      "planned_date": "2027-02-15",
+      "status": "draft_written"
+    },
+    {
+      "id": "AI-D156-1",
+      "planned_date": "2027-02-16",
+      "status": "draft_written"
+    },
+    {
+      "id": "AI-D156-2",
+      "planned_date": "2027-02-16",
+      "status": "draft_written"
+    },
+    {
+      "id": "AI-D157-1",
+      "planned_date": "2027-02-17",
+      "status": "draft_written"
+    },
+    {
+      "id": "AI-D157-2",
+      "planned_date": "2027-02-17",
+      "status": "draft_written"
+    },
+    {
+      "id": "AI-D158-1",
+      "planned_date": "2027-02-18",
+      "status": "draft_written"
+    },
+    {
+      "id": "AI-D158-2",
+      "planned_date": "2027-02-18",
+      "status": "draft_written"
+    },
+    {
+      "id": "AI-D159-1",
+      "planned_date": "2027-02-19",
+      "status": "draft_written"
+    },
+    {
+      "id": "AI-D159-2",
+      "planned_date": "2027-02-19",
+      "status": "draft_written"
+    },
+    {
+      "id": "AI-D160-1",
+      "planned_date": "2027-02-20",
+      "status": "draft_written"
+    },
+    {
+      "id": "AI-D160-2",
+      "planned_date": "2027-02-20",
+      "status": "draft_written"
+    },
+    {
+      "id": "AI-D161-1",
+      "planned_date": "2027-02-21",
+      "status": "draft_written"
+    },
+    {
+      "id": "AI-D161-2",
+      "planned_date": "2027-02-21",
+      "status": "draft_written"
+    },
+    {
+      "id": "AI-D162-1",
+      "planned_date": "2027-02-22",
+      "status": "draft_written"
+    },
+    {
+      "id": "AI-D162-2",
+      "planned_date": "2027-02-22",
+      "status": "draft_written"
+    },
+    {
+      "id": "AI-D163-1",
+      "planned_date": "2027-02-23",
+      "status": "draft_written"
+    },
+    {
+      "id": "AI-D163-2",
+      "planned_date": "2027-02-23",
+      "status": "draft_written"
+    },
+    {
+      "id": "AI-D164-1",
+      "planned_date": "2027-02-24",
+      "status": "draft_written"
+    },
+    {
+      "id": "AI-D164-2",
+      "planned_date": "2027-02-24",
+      "status": "draft_written"
+    },
+    {
+      "id": "AI-D165-1",
+      "planned_date": "2027-02-25",
+      "status": "draft_written"
+    },
+    {
+      "id": "AI-D165-2",
+      "planned_date": "2027-02-25",
+      "status": "draft_written"
+    },
+    {
+      "id": "AI-D166-1",
+      "planned_date": "2027-02-26",
+      "status": "draft_written"
+    },
+    {
+      "id": "AI-D166-2",
+      "planned_date": "2027-02-26",
+      "status": "draft_written"
+    },
+    {
+      "id": "AI-D167-1",
+      "planned_date": "2027-02-27",
+      "status": "draft_written"
+    },
+    {
+      "id": "AI-D167-2",
+      "planned_date": "2027-02-27",
+      "status": "draft_written"
+    },
+    {
+      "id": "AI-D168-1",
+      "planned_date": "2027-02-28",
+      "status": "draft_written"
+    },
+    {
+      "id": "AI-D168-2",
+      "planned_date": "2027-02-28",
+      "status": "draft_written"
+    },
+    {
+      "id": "AI-D169-1",
+      "planned_date": "2027-03-01",
+      "status": "draft_written"
+    },
+    {
+      "id": "AI-D169-2",
+      "planned_date": "2027-03-01",
+      "status": "draft_written"
+    },
+    {
+      "id": "AI-D170-1",
+      "planned_date": "2027-03-02",
+      "status": "draft_written"
+    },
+    {
+      "id": "AI-D170-2",
+      "planned_date": "2027-03-02",
+      "status": "draft_written"
+    },
+    {
+      "id": "AI-D171-1",
+      "planned_date": "2027-03-03",
+      "status": "draft_written"
+    },
+    {
+      "id": "AI-D171-2",
+      "planned_date": "2027-03-03",
+      "status": "draft_written"
+    },
+    {
+      "id": "AI-D172-1",
+      "planned_date": "2027-03-04",
+      "status": "draft_written"
+    },
+    {
+      "id": "AI-D172-2",
+      "planned_date": "2027-03-04",
+      "status": "draft_written"
+    },
+    {
+      "id": "AI-D173-1",
+      "planned_date": "2027-03-05",
+      "status": "draft_written"
+    },
+    {
+      "id": "AI-D173-2",
+      "planned_date": "2027-03-05",
+      "status": "draft_written"
+    },
+    {
+      "id": "AI-D174-1",
+      "planned_date": "2027-03-06",
+      "status": "draft_written"
+    },
+    {
+      "id": "AI-D174-2",
+      "planned_date": "2027-03-06",
+      "status": "draft_written"
+    },
+    {
+      "id": "AI-D175-1",
+      "planned_date": "2027-03-07",
+      "status": "draft_written"
+    },
+    {
+      "id": "AI-D175-2",
+      "planned_date": "2027-03-07",
+      "status": "draft_written"
+    },
+    {
+      "id": "AI-D176-1",
+      "planned_date": "2027-03-08",
+      "status": "draft_written"
+    },
+    {
+      "id": "AI-D176-2",
+      "planned_date": "2027-03-08",
+      "status": "draft_written"
+    },
+    {
+      "id": "AI-D177-1",
+      "planned_date": "2027-03-09",
+      "status": "draft_written"
+    },
+    {
+      "id": "AI-D177-2",
+      "planned_date": "2027-03-09",
+      "status": "draft_written"
+    },
+    {
+      "id": "AI-D178-1",
+      "planned_date": "2027-03-10",
+      "status": "draft_written"
+    },
+    {
+      "id": "AI-D178-2",
+      "planned_date": "2027-03-10",
+      "status": "draft_written"
+    },
+    {
+      "id": "AI-D179-1",
+      "planned_date": "2027-03-11",
+      "status": "draft_written"
+    },
+    {
+      "id": "AI-D179-2",
+      "planned_date": "2027-03-11",
+      "status": "draft_written"
+    },
+    {
+      "id": "AI-D180-1",
+      "planned_date": "2027-03-12",
+      "status": "draft_written"
+    },
+    {
+      "id": "AI-D180-2",
+      "planned_date": "2027-03-12",
+      "status": "draft_written"
+    },
+    {
+      "id": "AI-D181-1",
+      "planned_date": "2027-03-13",
+      "status": "draft_written"
+    },
+    {
+      "id": "AI-D181-2",
+      "planned_date": "2027-03-13",
+      "status": "draft_written"
+    },
+    {
+      "id": "AI-D182-1",
+      "planned_date": "2027-03-14",
+      "status": "draft_written"
+    },
+    {
+      "id": "AI-D182-2",
+      "planned_date": "2027-03-14",
+      "status": "draft_written"
+    },
+    {
+      "id": "AI-D183-1",
+      "planned_date": "2027-03-15",
+      "status": "draft_written"
+    },
+    {
+      "id": "AI-D183-2",
+      "planned_date": "2027-03-15",
+      "status": "draft_written"
+    },
+    {
+      "id": "AI-D184-1",
+      "planned_date": "2027-03-16",
+      "status": "draft_written"
+    },
+    {
+      "id": "AI-D184-2",
+      "planned_date": "2027-03-16",
+      "status": "draft_written"
+    },
+    {
+      "id": "AI-D185-1",
+      "planned_date": "2027-03-17",
+      "status": "draft_written"
+    },
+    {
+      "id": "AI-D185-2",
+      "planned_date": "2027-03-17",
+      "status": "draft_written"
+    },
+    {
+      "id": "AI-D186-1",
+      "planned_date": "2027-03-18",
+      "status": "draft_written"
+    },
+    {
+      "id": "AI-D186-2",
+      "planned_date": "2027-03-18",
+      "status": "draft_written"
+    },
+    {
+      "id": "AI-D187-1",
+      "planned_date": "2027-03-19",
+      "status": "draft_written"
+    },
+    {
+      "id": "AI-D187-2",
+      "planned_date": "2027-03-19",
+      "status": "draft_written"
+    },
+    {
+      "id": "AI-D188-1",
+      "planned_date": "2027-03-20",
+      "status": "draft_written"
+    },
+    {
+      "id": "AI-D188-2",
+      "planned_date": "2027-03-20",
+      "status": "draft_written"
+    },
+    {
+      "id": "AI-D189-1",
+      "planned_date": "2027-03-21",
+      "status": "draft_written"
+    },
+    {
+      "id": "AI-D189-2",
+      "planned_date": "2027-03-21",
+      "status": "draft_written"
+    },
+    {
+      "id": "AI-D190-1",
+      "planned_date": "2027-03-22",
+      "status": "draft_written"
+    },
+    {
+      "id": "AI-D190-2",
+      "planned_date": "2027-03-22",
+      "status": "draft_written"
+    },
+    {
+      "id": "AI-D191-1",
+      "planned_date": "2027-03-23",
+      "status": "draft_written"
+    },
+    {
+      "id": "AI-D191-2",
+      "planned_date": "2027-03-23",
+      "status": "draft_written"
+    },
+    {
+      "id": "AI-D192-1",
+      "planned_date": "2027-03-24",
+      "status": "draft_written"
+    },
+    {
+      "id": "AI-D192-2",
+      "planned_date": "2027-03-24",
+      "status": "draft_written"
+    },
+    {
+      "id": "AI-D193-1",
+      "planned_date": "2027-03-25",
+      "status": "draft_written"
+    },
+    {
+      "id": "AI-D193-2",
+      "planned_date": "2027-03-25",
+      "status": "draft_written"
+    },
+    {
+      "id": "AI-D194-1",
+      "planned_date": "2027-03-26",
+      "status": "draft_written"
+    },
+    {
+      "id": "AI-D194-2",
+      "planned_date": "2027-03-26",
+      "status": "draft_written"
+    },
+    {
+      "id": "AI-D195-1",
+      "planned_date": "2027-03-27",
+      "status": "draft_written"
+    },
+    {
+      "id": "AI-D195-2",
+      "planned_date": "2027-03-27",
+      "status": "draft_written"
+    },
+    {
+      "id": "AI-D196-1",
+      "planned_date": "2027-03-28",
+      "status": "draft_written"
+    },
+    {
+      "id": "AI-D196-2",
+      "planned_date": "2027-03-28",
+      "status": "draft_written"
+    },
+    {
+      "id": "AI-D197-1",
+      "planned_date": "2027-03-29",
+      "status": "draft_written"
+    },
+    {
+      "id": "AI-D197-2",
+      "planned_date": "2027-03-29",
+      "status": "draft_written"
+    },
+    {
+      "id": "AI-D198-1",
+      "planned_date": "2027-03-30",
+      "status": "draft_written"
+    },
+    {
+      "id": "AI-D198-2",
+      "planned_date": "2027-03-30",
+      "status": "draft_written"
+    },
+    {
+      "id": "AI-D199-1",
+      "planned_date": "2027-03-31",
+      "status": "draft_written"
+    },
+    {
+      "id": "AI-D199-2",
+      "planned_date": "2027-03-31",
+      "status": "draft_written"
+    },
+    {
+      "id": "AI-D200-1",
+      "planned_date": "2027-04-01",
+      "status": "draft_written"
+    },
+    {
+      "id": "AI-D200-2",
+      "planned_date": "2027-04-01",
+      "status": "draft_written"
+    },
+    {
+      "id": "AI-D201-1",
+      "planned_date": "2027-04-02",
+      "status": "draft_written"
+    },
+    {
+      "id": "AI-D201-2",
+      "planned_date": "2027-04-02",
+      "status": "draft_written"
+    },
+    {
+      "id": "AI-D202-1",
+      "planned_date": "2027-04-03",
+      "status": "draft_written"
+    },
+    {
+      "id": "AI-D202-2",
+      "planned_date": "2027-04-03",
+      "status": "draft_written"
+    },
+    {
+      "id": "AI-D203-1",
+      "planned_date": "2027-04-04",
+      "status": "draft_written"
+    },
+    {
+      "id": "AI-D203-2",
+      "planned_date": "2027-04-04",
+      "status": "draft_written"
+    },
+    {
+      "id": "AI-D204-1",
+      "planned_date": "2027-04-05",
+      "status": "draft_written"
+    },
+    {
+      "id": "AI-D204-2",
+      "planned_date": "2027-04-05",
+      "status": "draft_written"
+    },
+    {
+      "id": "AI-D205-1",
+      "planned_date": "2027-04-06",
+      "status": "draft_written"
+    },
+    {
+      "id": "AI-D205-2",
+      "planned_date": "2027-04-06",
+      "status": "draft_written"
+    },
+    {
+      "id": "AI-D206-1",
+      "planned_date": "2027-04-07",
+      "status": "draft_written"
+    },
+    {
+      "id": "AI-D206-2",
+      "planned_date": "2027-04-07",
+      "status": "draft_written"
+    },
+    {
+      "id": "AI-D207-1",
+      "planned_date": "2027-04-08",
+      "status": "draft_written"
+    },
+    {
+      "id": "AI-D207-2",
+      "planned_date": "2027-04-08",
+      "status": "draft_written"
+    },
+    {
+      "id": "AI-D208-1",
+      "planned_date": "2027-04-09",
+      "status": "draft_written"
+    },
+    {
+      "id": "AI-D208-2",
+      "planned_date": "2027-04-09",
+      "status": "draft_written"
+    },
+    {
+      "id": "AI-D209-1",
+      "planned_date": "2027-04-10",
+      "status": "draft_written"
+    },
+    {
+      "id": "AI-D209-2",
+      "planned_date": "2027-04-10",
+      "status": "draft_written"
+    },
+    {
+      "id": "AI-D210-1",
+      "planned_date": "2027-04-11",
+      "status": "draft_written"
+    },
+    {
+      "id": "AI-D210-2",
+      "planned_date": "2027-04-11",
+      "status": "draft_written"
+    },
+    {
+      "id": "AI-D211-1",
+      "planned_date": "2027-04-12",
+      "status": "draft_written"
+    },
+    {
+      "id": "AI-D211-2",
+      "planned_date": "2027-04-12",
+      "status": "draft_written"
+    },
+    {
+      "id": "AI-D212-1",
+      "planned_date": "2027-04-13",
+      "status": "draft_written"
+    },
+    {
+      "id": "AI-D212-2",
+      "planned_date": "2027-04-13",
+      "status": "draft_written"
+    },
+    {
+      "id": "AI-D213-1",
+      "planned_date": "2027-04-14",
+      "status": "draft_written"
+    },
+    {
+      "id": "AI-D213-2",
+      "planned_date": "2027-04-14",
+      "status": "draft_written"
+    },
+    {
+      "id": "AI-D214-1",
+      "planned_date": "2027-04-15",
+      "status": "draft_written"
+    },
+    {
+      "id": "AI-D214-2",
+      "planned_date": "2027-04-15",
+      "status": "draft_written"
+    },
+    {
+      "id": "AI-D215-1",
+      "planned_date": "2027-04-16",
+      "status": "draft_written"
+    },
+    {
+      "id": "AI-D215-2",
+      "planned_date": "2027-04-16",
+      "status": "draft_written"
+    },
+    {
+      "id": "AI-D216-1",
+      "planned_date": "2027-04-17",
+      "status": "draft_written"
+    },
+    {
+      "id": "AI-D216-2",
+      "planned_date": "2027-04-17",
+      "status": "draft_written"
+    },
+    {
+      "id": "AI-D217-1",
+      "planned_date": "2027-04-18",
+      "status": "draft_written"
+    },
+    {
+      "id": "AI-D217-2",
+      "planned_date": "2027-04-18",
+      "status": "draft_written"
+    },
+    {
+      "id": "AI-D218-1",
+      "planned_date": "2027-04-19",
+      "status": "draft_written"
+    },
+    {
+      "id": "AI-D218-2",
+      "planned_date": "2027-04-19",
+      "status": "draft_written"
+    },
+    {
+      "id": "AI-D219-1",
+      "planned_date": "2027-04-20",
+      "status": "draft_written"
+    },
+    {
+      "id": "AI-D219-2",
+      "planned_date": "2027-04-20",
+      "status": "draft_written"
+    },
+    {
+      "id": "AI-D220-1",
+      "planned_date": "2027-04-21",
+      "status": "draft_written"
+    },
+    {
+      "id": "AI-D220-2",
+      "planned_date": "2027-04-21",
+      "status": "draft_written"
+    },
+    {
+      "id": "AI-D221-1",
+      "planned_date": "2027-04-22",
+      "status": "draft_written"
+    },
+    {
+      "id": "AI-D221-2",
+      "planned_date": "2027-04-22",
+      "status": "draft_written"
+    },
+    {
+      "id": "AI-D222-1",
+      "planned_date": "2027-04-23",
+      "status": "draft_written"
+    },
+    {
+      "id": "AI-D222-2",
+      "planned_date": "2027-04-23",
+      "status": "draft_written"
+    },
+    {
+      "id": "AI-D223-1",
+      "planned_date": "2027-04-24",
+      "status": "draft_written"
+    },
+    {
+      "id": "AI-D223-2",
+      "planned_date": "2027-04-24",
+      "status": "draft_written"
+    },
+    {
+      "id": "AI-D224-1",
+      "planned_date": "2027-04-25",
+      "status": "draft_written"
+    },
+    {
+      "id": "AI-D224-2",
+      "planned_date": "2027-04-25",
+      "status": "draft_written"
+    },
+    {
+      "id": "AI-D225-1",
+      "planned_date": "2027-04-26",
+      "status": "draft_written"
+    },
+    {
+      "id": "AI-D225-2",
+      "planned_date": "2027-04-26",
+      "status": "draft_written"
+    },
+    {
+      "id": "AI-D226-1",
+      "planned_date": "2027-04-27",
+      "status": "draft_written"
+    },
+    {
+      "id": "AI-D226-2",
+      "planned_date": "2027-04-27",
+      "status": "draft_written"
+    },
+    {
+      "id": "AI-D227-1",
+      "planned_date": "2027-04-28",
+      "status": "draft_written"
+    },
+    {
+      "id": "AI-D227-2",
+      "planned_date": "2027-04-28",
+      "status": "draft_written"
+    },
+    {
+      "id": "AI-D228-1",
+      "planned_date": "2027-04-29",
+      "status": "draft_written"
+    },
+    {
+      "id": "AI-D228-2",
+      "planned_date": "2027-04-29",
+      "status": "draft_written"
+    },
+    {
+      "id": "AI-D229-1",
+      "planned_date": "2027-04-30",
+      "status": "draft_written"
+    },
+    {
+      "id": "AI-D229-2",
+      "planned_date": "2027-04-30",
+      "status": "draft_written"
+    },
+    {
+      "id": "AI-D230-1",
+      "planned_date": "2027-05-01",
+      "status": "draft_written"
+    },
+    {
+      "id": "AI-D230-2",
+      "planned_date": "2027-05-01",
+      "status": "draft_written"
+    },
+    {
+      "id": "AI-D231-1",
+      "planned_date": "2027-05-02",
+      "status": "draft_written"
+    },
+    {
+      "id": "AI-D231-2",
+      "planned_date": "2027-05-02",
+      "status": "draft_written"
+    },
+    {
+      "id": "AI-D232-1",
+      "planned_date": "2027-05-03",
+      "status": "draft_written"
+    },
+    {
+      "id": "AI-D232-2",
+      "planned_date": "2027-05-03",
+      "status": "draft_written"
+    },
+    {
+      "id": "AI-D233-1",
+      "planned_date": "2027-05-04",
+      "status": "draft_written"
+    },
+    {
+      "id": "AI-D233-2",
+      "planned_date": "2027-05-04",
+      "status": "draft_written"
+    },
+    {
+      "id": "AI-D234-1",
+      "planned_date": "2027-05-05",
+      "status": "draft_written"
+    },
+    {
+      "id": "AI-D234-2",
+      "planned_date": "2027-05-05",
+      "status": "draft_written"
+    },
+    {
+      "id": "AI-D235-1",
+      "planned_date": "2027-05-06",
+      "status": "draft_written"
+    },
+    {
+      "id": "AI-D235-2",
+      "planned_date": "2027-05-06",
+      "status": "draft_written"
+    },
+    {
+      "id": "AI-D236-1",
+      "planned_date": "2027-05-07",
+      "status": "draft_written"
+    },
+    {
+      "id": "AI-D236-2",
+      "planned_date": "2027-05-07",
+      "status": "draft_written"
+    },
+    {
+      "id": "AI-D237-1",
+      "planned_date": "2027-05-08",
+      "status": "draft_written"
+    },
+    {
+      "id": "AI-D237-2",
+      "planned_date": "2027-05-08",
+      "status": "draft_written"
+    },
+    {
+      "id": "AI-D238-1",
+      "planned_date": "2027-05-09",
+      "status": "draft_written"
+    },
+    {
+      "id": "AI-D238-2",
+      "planned_date": "2027-05-09",
+      "status": "draft_written"
+    },
+    {
+      "id": "AI-D239-1",
+      "planned_date": "2027-05-10",
+      "status": "draft_written"
+    },
+    {
+      "id": "AI-D239-2",
+      "planned_date": "2027-05-10",
+      "status": "draft_written"
+    },
+    {
+      "id": "AI-D240-1",
+      "planned_date": "2027-05-11",
+      "status": "draft_written"
+    },
+    {
+      "id": "AI-D240-2",
+      "planned_date": "2027-05-11",
+      "status": "draft_written"
+    },
+    {
+      "id": "AI-D241-1",
+      "planned_date": "2027-05-12",
+      "status": "draft_written"
+    },
+    {
+      "id": "AI-D241-2",
+      "planned_date": "2027-05-12",
+      "status": "draft_written"
+    },
+    {
+      "id": "AI-D242-1",
+      "planned_date": "2027-05-13",
+      "status": "draft_written"
+    },
+    {
+      "id": "AI-D242-2",
+      "planned_date": "2027-05-13",
+      "status": "draft_written"
+    },
+    {
+      "id": "AI-D243-1",
+      "planned_date": "2027-05-14",
+      "status": "draft_written"
+    },
+    {
+      "id": "AI-D243-2",
+      "planned_date": "2027-05-14",
+      "status": "draft_written"
+    },
+    {
+      "id": "AI-D244-1",
+      "planned_date": "2027-05-15",
+      "status": "draft_written"
+    },
+    {
+      "id": "AI-D244-2",
+      "planned_date": "2027-05-15",
+      "status": "draft_written"
+    },
+    {
+      "id": "AI-D245-1",
+      "planned_date": "2027-05-16",
+      "status": "draft_written"
+    },
+    {
+      "id": "AI-D245-2",
+      "planned_date": "2027-05-16",
+      "status": "draft_written"
+    },
+    {
+      "id": "AI-D246-1",
+      "planned_date": "2027-05-17",
+      "status": "draft_written"
+    },
+    {
+      "id": "AI-D246-2",
+      "planned_date": "2027-05-17",
+      "status": "draft_written"
+    },
+    {
+      "id": "AI-D247-1",
+      "planned_date": "2027-05-18",
+      "status": "draft_written"
+    },
+    {
+      "id": "AI-D247-2",
+      "planned_date": "2027-05-18",
+      "status": "draft_written"
+    },
+    {
+      "id": "AI-D248-1",
+      "planned_date": "2027-05-19",
+      "status": "draft_written"
+    },
+    {
+      "id": "AI-D248-2",
+      "planned_date": "2027-05-19",
+      "status": "draft_written"
+    },
+    {
+      "id": "AI-D249-1",
+      "planned_date": "2027-05-20",
+      "status": "draft_written"
+    },
+    {
+      "id": "AI-D249-2",
+      "planned_date": "2027-05-20",
+      "status": "draft_written"
+    },
+    {
+      "id": "AI-D250-1",
+      "planned_date": "2027-05-21",
+      "status": "draft_written"
+    },
+    {
+      "id": "AI-D250-2",
+      "planned_date": "2027-05-21",
+      "status": "draft_written"
+    },
+    {
+      "id": "AI-D251-1",
+      "planned_date": "2027-05-22",
+      "status": "draft_written"
+    },
+    {
+      "id": "AI-D251-2",
+      "planned_date": "2027-05-22",
+      "status": "draft_written"
+    },
+    {
+      "id": "AI-D252-1",
+      "planned_date": "2027-05-23",
+      "status": "draft_written"
+    },
+    {
+      "id": "AI-D252-2",
+      "planned_date": "2027-05-23",
+      "status": "draft_written"
+    },
+    {
+      "id": "AI-D253-1",
+      "planned_date": "2027-05-24",
+      "status": "draft_written"
+    },
+    {
+      "id": "AI-D253-2",
+      "planned_date": "2027-05-24",
+      "status": "draft_written"
+    },
+    {
+      "id": "AI-D254-1",
+      "planned_date": "2027-05-25",
+      "status": "draft_written"
+    },
+    {
+      "id": "AI-D254-2",
+      "planned_date": "2027-05-25",
+      "status": "draft_written"
+    },
+    {
+      "id": "AI-D255-1",
+      "planned_date": "2027-05-26",
+      "status": "draft_written"
+    },
+    {
+      "id": "AI-D255-2",
+      "planned_date": "2027-05-26",
+      "status": "draft_written"
+    },
+    {
+      "id": "AI-D256-1",
+      "planned_date": "2027-05-27",
+      "status": "draft_written"
+    },
+    {
+      "id": "AI-D256-2",
+      "planned_date": "2027-05-27",
+      "status": "draft_written"
+    },
+    {
+      "id": "AI-D257-1",
+      "planned_date": "2027-05-28",
+      "status": "draft_written"
+    },
+    {
+      "id": "AI-D257-2",
+      "planned_date": "2027-05-28",
+      "status": "draft_written"
+    },
+    {
+      "id": "AI-D258-1",
+      "planned_date": "2027-05-29",
+      "status": "draft_written"
+    },
+    {
+      "id": "AI-D258-2",
+      "planned_date": "2027-05-29",
+      "status": "draft_written"
+    },
+    {
+      "id": "AI-D259-1",
+      "planned_date": "2027-05-30",
+      "status": "draft_written"
+    },
+    {
+      "id": "AI-D259-2",
+      "planned_date": "2027-05-30",
+      "status": "draft_written"
+    },
+    {
+      "id": "AI-D260-1",
+      "planned_date": "2027-05-31",
+      "status": "draft_written"
+    },
+    {
+      "id": "AI-D260-2",
+      "planned_date": "2027-05-31",
+      "status": "draft_written"
+    },
+    {
+      "id": "AI-D261-1",
+      "planned_date": "2027-06-01",
+      "status": "draft_written"
+    },
+    {
+      "id": "AI-D261-2",
+      "planned_date": "2027-06-01",
+      "status": "draft_written"
+    },
+    {
+      "id": "AI-D262-1",
+      "planned_date": "2027-06-02",
+      "status": "draft_written"
+    },
+    {
+      "id": "AI-D262-2",
+      "planned_date": "2027-06-02",
+      "status": "draft_written"
+    },
+    {
+      "id": "AI-D263-1",
+      "planned_date": "2027-06-03",
+      "status": "draft_written"
+    },
+    {
+      "id": "AI-D263-2",
+      "planned_date": "2027-06-03",
+      "status": "draft_written"
+    },
+    {
+      "id": "AI-D264-1",
+      "planned_date": "2027-06-04",
+      "status": "draft_written"
+    },
+    {
+      "id": "AI-D264-2",
+      "planned_date": "2027-06-04",
+      "status": "draft_written"
+    },
+    {
+      "id": "AI-D265-1",
+      "planned_date": "2027-06-05",
+      "status": "draft_written"
+    },
+    {
+      "id": "AI-D265-2",
+      "planned_date": "2027-06-05",
+      "status": "draft_written"
+    },
+    {
+      "id": "AI-D266-1",
+      "planned_date": "2027-06-06",
+      "status": "draft_written"
+    },
+    {
+      "id": "AI-D266-2",
+      "planned_date": "2027-06-06",
+      "status": "draft_written"
+    },
+    {
+      "id": "AI-D267-1",
+      "planned_date": "2027-06-07",
+      "status": "draft_written"
+    },
+    {
+      "id": "AI-D267-2",
+      "planned_date": "2027-06-07",
+      "status": "draft_written"
+    },
+    {
+      "id": "AI-D268-1",
+      "planned_date": "2027-06-08",
+      "status": "draft_written"
+    },
+    {
+      "id": "AI-D268-2",
+      "planned_date": "2027-06-08",
+      "status": "draft_written"
+    },
+    {
+      "id": "AI-D269-1",
+      "planned_date": "2027-06-09",
+      "status": "draft_written"
+    },
+    {
+      "id": "AI-D269-2",
+      "planned_date": "2027-06-09",
+      "status": "draft_written"
+    },
+    {
+      "id": "AI-D270-1",
+      "planned_date": "2027-06-10",
+      "status": "draft_written"
+    },
+    {
+      "id": "AI-D270-2",
+      "planned_date": "2027-06-10",
+      "status": "draft_written"
+    },
+    {
+      "id": "AI-D271-1",
+      "planned_date": "2027-06-11",
+      "status": "draft_written"
+    },
+    {
+      "id": "AI-D271-2",
+      "planned_date": "2027-06-11",
+      "status": "draft_written"
+    },
+    {
+      "id": "AI-D272-1",
+      "planned_date": "2027-06-12",
+      "status": "draft_written"
+    },
+    {
+      "id": "AI-D272-2",
+      "planned_date": "2027-06-12",
+      "status": "draft_written"
+    },
+    {
+      "id": "AI-D273-1",
+      "planned_date": "2027-06-13",
+      "status": "draft_written"
+    },
+    {
+      "id": "AI-D273-2",
+      "planned_date": "2027-06-13",
+      "status": "draft_written"
+    },
+    {
+      "id": "AI-D274-1",
+      "planned_date": "2027-06-14",
+      "status": "draft_written"
+    },
+    {
+      "id": "AI-D274-2",
+      "planned_date": "2027-06-14",
+      "status": "draft_written"
+    },
+    {
+      "id": "AI-D275-1",
+      "planned_date": "2027-06-15",
+      "status": "draft_written"
+    },
+    {
+      "id": "AI-D275-2",
+      "planned_date": "2027-06-15",
+      "status": "draft_written"
+    },
+    {
+      "id": "AI-D276-1",
+      "planned_date": "2027-06-16",
+      "status": "draft_written"
+    },
+    {
+      "id": "AI-D276-2",
+      "planned_date": "2027-06-16",
+      "status": "draft_written"
+    },
+    {
+      "id": "AI-D277-1",
+      "planned_date": "2027-06-17",
+      "status": "draft_written"
+    },
+    {
+      "id": "AI-D277-2",
+      "planned_date": "2027-06-17",
+      "status": "draft_written"
+    },
+    {
+      "id": "AI-D278-1",
+      "planned_date": "2027-06-18",
+      "status": "draft_written"
+    },
+    {
+      "id": "AI-D278-2",
+      "planned_date": "2027-06-18",
+      "status": "draft_written"
+    },
+    {
+      "id": "AI-D279-1",
+      "planned_date": "2027-06-19",
+      "status": "draft_written"
+    },
+    {
+      "id": "AI-D279-2",
+      "planned_date": "2027-06-19",
+      "status": "draft_written"
+    },
+    {
+      "id": "AI-D280-1",
+      "planned_date": "2027-06-20",
+      "status": "draft_written"
+    },
+    {
+      "id": "AI-D280-2",
+      "planned_date": "2027-06-20",
+      "status": "draft_written"
+    },
+    {
+      "id": "AI-D281-1",
+      "planned_date": "2027-06-21",
+      "status": "draft_written"
+    },
+    {
+      "id": "AI-D281-2",
+      "planned_date": "2027-06-21",
+      "status": "draft_written"
+    },
+    {
+      "id": "AI-D282-1",
+      "planned_date": "2027-06-22",
+      "status": "draft_written"
+    },
+    {
+      "id": "AI-D282-2",
+      "planned_date": "2027-06-22",
+      "status": "draft_written"
+    },
+    {
+      "id": "AI-D283-1",
+      "planned_date": "2027-06-23",
+      "status": "draft_written"
+    },
+    {
+      "id": "AI-D283-2",
+      "planned_date": "2027-06-23",
+      "status": "draft_written"
+    },
+    {
+      "id": "AI-D284-1",
+      "planned_date": "2027-06-24",
+      "status": "draft_written"
+    },
+    {
+      "id": "AI-D284-2",
+      "planned_date": "2027-06-24",
+      "status": "draft_written"
+    },
+    {
+      "id": "AI-D285-1",
+      "planned_date": "2027-06-25",
+      "status": "draft_written"
+    },
+    {
+      "id": "AI-D285-2",
+      "planned_date": "2027-06-25",
+      "status": "draft_written"
+    },
+    {
+      "id": "AI-D286-1",
+      "planned_date": "2027-06-26",
+      "status": "draft_written"
+    },
+    {
+      "id": "AI-D286-2",
+      "planned_date": "2027-06-26",
+      "status": "draft_written"
+    },
+    {
+      "id": "AI-D287-1",
+      "planned_date": "2027-06-27",
+      "status": "draft_written"
+    },
+    {
+      "id": "AI-D287-2",
+      "planned_date": "2027-06-27",
+      "status": "draft_written"
+    },
+    {
+      "id": "AI-D288-1",
+      "planned_date": "2027-06-28",
+      "status": "draft_written"
+    },
+    {
+      "id": "AI-D288-2",
+      "planned_date": "2027-06-28",
+      "status": "draft_written"
+    },
+    {
+      "id": "AI-D289-1",
+      "planned_date": "2027-06-29",
+      "status": "draft_written"
+    },
+    {
+      "id": "AI-D289-2",
+      "planned_date": "2027-06-29",
+      "status": "draft_written"
+    },
+    {
+      "id": "AI-D290-1",
+      "planned_date": "2027-06-30",
+      "status": "draft_written"
+    },
+    {
+      "id": "AI-D290-2",
+      "planned_date": "2027-06-30",
+      "status": "draft_written"
+    },
+    {
+      "id": "AI-D291-1",
+      "planned_date": "2027-07-01",
+      "status": "draft_written"
+    },
+    {
+      "id": "AI-D291-2",
+      "planned_date": "2027-07-01",
+      "status": "draft_written"
+    },
+    {
+      "id": "AI-D292-1",
+      "planned_date": "2027-07-02",
+      "status": "draft_written"
+    },
+    {
+      "id": "AI-D292-2",
+      "planned_date": "2027-07-02",
+      "status": "draft_written"
+    },
+    {
+      "id": "AI-D293-1",
+      "planned_date": "2027-07-03",
+      "status": "draft_written"
+    },
+    {
+      "id": "AI-D293-2",
+      "planned_date": "2027-07-03",
+      "status": "draft_written"
+    },
+    {
+      "id": "AI-D294-1",
+      "planned_date": "2027-07-04",
+      "status": "draft_written"
+    },
+    {
+      "id": "AI-D294-2",
+      "planned_date": "2027-07-04",
+      "status": "draft_written"
+    },
+    {
+      "id": "AI-D295-1",
+      "planned_date": "2027-07-05",
+      "status": "draft_written"
+    },
+    {
+      "id": "AI-D295-2",
+      "planned_date": "2027-07-05",
+      "status": "draft_written"
+    },
+    {
+      "id": "AI-D296-1",
+      "planned_date": "2027-07-06",
+      "status": "draft_written"
+    },
+    {
+      "id": "AI-D296-2",
+      "planned_date": "2027-07-06",
+      "status": "draft_written"
+    },
+    {
+      "id": "AI-D297-1",
+      "planned_date": "2027-07-07",
+      "status": "draft_written"
+    },
+    {
+      "id": "AI-D297-2",
+      "planned_date": "2027-07-07",
+      "status": "draft_written"
+    },
+    {
+      "id": "AI-D298-1",
+      "planned_date": "2027-07-08",
+      "status": "draft_written"
+    },
+    {
+      "id": "AI-D298-2",
+      "planned_date": "2027-07-08",
+      "status": "draft_written"
+    },
+    {
+      "id": "AI-D299-1",
+      "planned_date": "2027-07-09",
+      "status": "draft_written"
+    },
+    {
+      "id": "AI-D299-2",
+      "planned_date": "2027-07-09",
+      "status": "draft_written"
+    },
+    {
+      "id": "AI-D300-1",
+      "planned_date": "2027-07-10",
+      "status": "draft_written"
+    },
+    {
+      "id": "AI-D300-2",
+      "planned_date": "2027-07-10",
+      "status": "draft_written"
+    },
+    {
+      "id": "AI-D301-1",
+      "planned_date": "2027-07-11",
+      "status": "draft_written"
+    },
+    {
+      "id": "AI-D301-2",
+      "planned_date": "2027-07-11",
+      "status": "draft_written"
+    },
+    {
+      "id": "AI-D302-1",
+      "planned_date": "2027-07-12",
+      "status": "draft_written"
+    },
+    {
+      "id": "AI-D302-2",
+      "planned_date": "2027-07-12",
+      "status": "draft_written"
+    },
+    {
+      "id": "AI-D303-1",
+      "planned_date": "2027-07-13",
+      "status": "draft_written"
+    },
+    {
+      "id": "AI-D303-2",
+      "planned_date": "2027-07-13",
+      "status": "draft_written"
+    },
+    {
+      "id": "AI-D304-1",
+      "planned_date": "2027-07-14",
+      "status": "draft_written"
+    },
+    {
+      "id": "AI-D304-2",
+      "planned_date": "2027-07-14",
+      "status": "draft_written"
+    },
+    {
+      "id": "AI-D305-1",
+      "planned_date": "2027-07-15",
+      "status": "draft_written"
+    },
+    {
+      "id": "AI-D305-2",
+      "planned_date": "2027-07-15",
+      "status": "draft_written"
+    },
+    {
+      "id": "AI-D306-1",
+      "planned_date": "2027-07-16",
+      "status": "draft_written"
+    },
+    {
+      "id": "AI-D306-2",
+      "planned_date": "2027-07-16",
+      "status": "draft_written"
+    },
+    {
+      "id": "AI-D307-1",
+      "planned_date": "2027-07-17",
+      "status": "draft_written"
+    },
+    {
+      "id": "AI-D307-2",
+      "planned_date": "2027-07-17",
+      "status": "draft_written"
+    },
+    {
+      "id": "AI-D308-1",
+      "planned_date": "2027-07-18",
+      "status": "draft_written"
+    },
+    {
+      "id": "AI-D308-2",
+      "planned_date": "2027-07-18",
+      "status": "draft_written"
+    },
+    {
+      "id": "AI-D309-1",
+      "planned_date": "2027-07-19",
+      "status": "draft_written"
+    },
+    {
+      "id": "AI-D309-2",
+      "planned_date": "2027-07-19",
+      "status": "draft_written"
+    },
+    {
+      "id": "AI-D310-1",
+      "planned_date": "2027-07-20",
+      "status": "draft_written"
+    },
+    {
+      "id": "AI-D310-2",
+      "planned_date": "2027-07-20",
+      "status": "draft_written"
+    },
+    {
+      "id": "AI-D311-1",
+      "planned_date": "2027-07-21",
+      "status": "draft_written"
+    },
+    {
+      "id": "AI-D311-2",
+      "planned_date": "2027-07-21",
+      "status": "draft_written"
+    },
+    {
+      "id": "AI-D312-1",
+      "planned_date": "2027-07-22",
+      "status": "draft_written"
+    },
+    {
+      "id": "AI-D312-2",
+      "planned_date": "2027-07-22",
+      "status": "draft_written"
+    },
+    {
+      "id": "AI-D313-1",
+      "planned_date": "2027-07-23",
+      "status": "draft_written"
+    },
+    {
+      "id": "AI-D313-2",
+      "planned_date": "2027-07-23",
+      "status": "draft_written"
+    },
+    {
+      "id": "AI-D314-1",
+      "planned_date": "2027-07-24",
+      "status": "draft_written"
+    },
+    {
+      "id": "AI-D314-2",
+      "planned_date": "2027-07-24",
+      "status": "draft_written"
+    },
+    {
+      "id": "AI-D315-1",
+      "planned_date": "2027-07-25",
+      "status": "draft_written"
+    },
+    {
+      "id": "AI-D315-2",
+      "planned_date": "2027-07-25",
+      "status": "draft_written"
+    },
+    {
+      "id": "AI-D316-1",
+      "planned_date": "2027-07-26",
+      "status": "draft_written"
+    },
+    {
+      "id": "AI-D316-2",
+      "planned_date": "2027-07-26",
+      "status": "draft_written"
+    },
+    {
+      "id": "AI-D317-1",
+      "planned_date": "2027-07-27",
+      "status": "draft_written"
+    },
+    {
+      "id": "AI-D317-2",
+      "planned_date": "2027-07-27",
+      "status": "draft_written"
+    },
+    {
+      "id": "AI-D318-1",
+      "planned_date": "2027-07-28",
+      "status": "draft_written"
+    },
+    {
+      "id": "AI-D318-2",
+      "planned_date": "2027-07-28",
+      "status": "draft_written"
+    },
+    {
+      "id": "AI-D319-1",
+      "planned_date": "2027-07-29",
+      "status": "draft_written"
+    },
+    {
+      "id": "AI-D319-2",
+      "planned_date": "2027-07-29",
+      "status": "draft_written"
+    },
+    {
+      "id": "AI-D320-1",
+      "planned_date": "2027-07-30",
+      "status": "draft_written"
+    },
+    {
+      "id": "AI-D320-2",
+      "planned_date": "2027-07-30",
+      "status": "draft_written"
+    },
+    {
+      "id": "AI-D321-1",
+      "planned_date": "2027-07-31",
+      "status": "draft_written"
+    },
+    {
+      "id": "AI-D321-2",
+      "planned_date": "2027-07-31",
+      "status": "draft_written"
+    },
+    {
+      "id": "AI-D322-1",
+      "planned_date": "2027-08-01",
+      "status": "draft_written"
+    },
+    {
+      "id": "AI-D322-2",
+      "planned_date": "2027-08-01",
+      "status": "draft_written"
+    },
+    {
+      "id": "AI-D323-1",
+      "planned_date": "2027-08-02",
+      "status": "draft_written"
+    },
+    {
+      "id": "AI-D323-2",
+      "planned_date": "2027-08-02",
+      "status": "draft_written"
+    },
+    {
+      "id": "AI-D324-1",
+      "planned_date": "2027-08-03",
+      "status": "draft_written"
+    },
+    {
+      "id": "AI-D324-2",
+      "planned_date": "2027-08-03",
+      "status": "draft_written"
+    },
+    {
+      "id": "AI-D325-1",
+      "planned_date": "2027-08-04",
+      "status": "draft_written"
+    },
+    {
+      "id": "AI-D325-2",
+      "planned_date": "2027-08-04",
+      "status": "draft_written"
+    },
+    {
+      "id": "AI-D326-1",
+      "planned_date": "2027-08-05",
+      "status": "draft_written"
+    },
+    {
+      "id": "AI-D326-2",
+      "planned_date": "2027-08-05",
+      "status": "draft_written"
+    },
+    {
+      "id": "AI-D327-1",
+      "planned_date": "2027-08-06",
+      "status": "draft_written"
+    },
+    {
+      "id": "AI-D327-2",
+      "planned_date": "2027-08-06",
+      "status": "draft_written"
+    },
+    {
+      "id": "AI-D328-1",
+      "planned_date": "2027-08-07",
+      "status": "draft_written"
+    },
+    {
+      "id": "AI-D328-2",
+      "planned_date": "2027-08-07",
+      "status": "draft_written"
+    },
+    {
+      "id": "AI-D329-1",
+      "planned_date": "2027-08-08",
+      "status": "draft_written"
+    },
+    {
+      "id": "AI-D329-2",
+      "planned_date": "2027-08-08",
+      "status": "draft_written"
+    },
+    {
+      "id": "AI-D330-1",
+      "planned_date": "2027-08-09",
+      "status": "draft_written"
+    },
+    {
+      "id": "AI-D330-2",
+      "planned_date": "2027-08-09",
+      "status": "draft_written"
+    },
+    {
+      "id": "AI-D331-1",
+      "planned_date": "2027-08-10",
+      "status": "draft_written"
+    },
+    {
+      "id": "AI-D331-2",
+      "planned_date": "2027-08-10",
+      "status": "draft_written"
+    },
+    {
+      "id": "AI-D332-1",
+      "planned_date": "2027-08-11",
+      "status": "draft_written"
+    },
+    {
+      "id": "AI-D332-2",
+      "planned_date": "2027-08-11",
+      "status": "draft_written"
+    },
+    {
+      "id": "AI-D333-1",
+      "planned_date": "2027-08-12",
+      "status": "draft_written"
+    },
+    {
+      "id": "AI-D333-2",
+      "planned_date": "2027-08-12",
+      "status": "draft_written"
+    },
+    {
+      "id": "AI-D334-1",
+      "planned_date": "2027-08-13",
+      "status": "draft_written"
+    },
+    {
+      "id": "AI-D334-2",
+      "planned_date": "2027-08-13",
+      "status": "draft_written"
+    },
+    {
+      "id": "AI-D335-1",
+      "planned_date": "2027-08-14",
+      "status": "draft_written"
+    },
+    {
+      "id": "AI-D335-2",
+      "planned_date": "2027-08-14",
+      "status": "draft_written"
+    },
+    {
+      "id": "AI-D336-1",
+      "planned_date": "2027-08-15",
+      "status": "draft_written"
+    },
+    {
+      "id": "AI-D336-2",
+      "planned_date": "2027-08-15",
+      "status": "draft_written"
+    },
+    {
+      "id": "AI-D337-1",
+      "planned_date": "2027-08-16",
+      "status": "draft_written"
+    },
+    {
+      "id": "AI-D337-2",
+      "planned_date": "2027-08-16",
+      "status": "draft_written"
+    },
+    {
+      "id": "AI-D338-1",
+      "planned_date": "2027-08-17",
+      "status": "draft_written"
+    },
+    {
+      "id": "AI-D338-2",
+      "planned_date": "2027-08-17",
+      "status": "draft_written"
+    },
+    {
+      "id": "AI-D339-1",
+      "planned_date": "2027-08-18",
+      "status": "draft_written"
+    },
+    {
+      "id": "AI-D339-2",
+      "planned_date": "2027-08-18",
+      "status": "draft_written"
+    },
+    {
+      "id": "AI-D340-1",
+      "planned_date": "2027-08-19",
+      "status": "draft_written"
+    },
+    {
+      "id": "AI-D340-2",
+      "planned_date": "2027-08-19",
+      "status": "draft_written"
+    },
+    {
+      "id": "AI-D341-1",
+      "planned_date": "2027-08-20",
+      "status": "draft_written"
+    },
+    {
+      "id": "AI-D341-2",
+      "planned_date": "2027-08-20",
+      "status": "draft_written"
+    },
+    {
+      "id": "AI-D342-1",
+      "planned_date": "2027-08-21",
+      "status": "draft_written"
+    },
+    {
+      "id": "AI-D342-2",
+      "planned_date": "2027-08-21",
+      "status": "draft_written"
+    },
+    {
+      "id": "AI-D343-1",
+      "planned_date": "2027-08-22",
+      "status": "draft_written"
+    },
+    {
+      "id": "AI-D343-2",
+      "planned_date": "2027-08-22",
+      "status": "draft_written"
+    },
+    {
+      "id": "AI-D344-1",
+      "planned_date": "2027-08-23",
+      "status": "draft_written"
+    },
+    {
+      "id": "AI-D344-2",
+      "planned_date": "2027-08-23",
+      "status": "draft_written"
+    },
+    {
+      "id": "AI-D345-1",
+      "planned_date": "2027-08-24",
+      "status": "draft_written"
+    },
+    {
+      "id": "AI-D345-2",
+      "planned_date": "2027-08-24",
+      "status": "draft_written"
+    },
+    {
+      "id": "AI-D346-1",
+      "planned_date": "2027-08-25",
+      "status": "draft_written"
+    },
+    {
+      "id": "AI-D346-2",
+      "planned_date": "2027-08-25",
+      "status": "draft_written"
+    },
+    {
+      "id": "AI-D347-1",
+      "planned_date": "2027-08-26",
+      "status": "draft_written"
+    },
+    {
+      "id": "AI-D347-2",
+      "planned_date": "2027-08-26",
+      "status": "draft_written"
+    },
+    {
+      "id": "AI-D348-1",
+      "planned_date": "2027-08-27",
+      "status": "draft_written"
+    },
+    {
+      "id": "AI-D348-2",
+      "planned_date": "2027-08-27",
+      "status": "draft_written"
+    },
+    {
+      "id": "AI-D349-1",
+      "planned_date": "2027-08-28",
+      "status": "draft_written"
+    },
+    {
+      "id": "AI-D349-2",
+      "planned_date": "2027-08-28",
+      "status": "draft_written"
+    },
+    {
+      "id": "AI-D350-1",
+      "planned_date": "2027-08-29",
+      "status": "draft_written"
+    },
+    {
+      "id": "AI-D350-2",
+      "planned_date": "2027-08-29",
+      "status": "draft_written"
+    },
+    {
+      "id": "AI-D351-1",
+      "planned_date": "2027-08-30",
+      "status": "draft_written"
+    },
+    {
+      "id": "AI-D351-2",
+      "planned_date": "2027-08-30",
+      "status": "draft_written"
+    },
+    {
+      "id": "AI-D352-1",
+      "planned_date": "2027-08-31",
+      "status": "draft_written"
+    },
+    {
+      "id": "AI-D352-2",
+      "planned_date": "2027-08-31",
+      "status": "draft_written"
+    },
+    {
+      "id": "AI-D353-1",
+      "planned_date": "2027-09-01",
+      "status": "draft_written"
+    },
+    {
+      "id": "AI-D353-2",
+      "planned_date": "2027-09-01",
+      "status": "draft_written"
+    },
+    {
+      "id": "AI-D354-1",
+      "planned_date": "2027-09-02",
+      "status": "draft_written"
+    },
+    {
+      "id": "AI-D354-2",
+      "planned_date": "2027-09-02",
+      "status": "draft_written"
+    },
+    {
+      "id": "AI-D355-1",
+      "planned_date": "2027-09-03",
+      "status": "draft_written"
+    },
+    {
+      "id": "AI-D355-2",
+      "planned_date": "2027-09-03",
+      "status": "draft_written"
+    },
+    {
+      "id": "AI-D356-1",
+      "planned_date": "2027-09-04",
+      "status": "draft_written"
+    },
+    {
+      "id": "AI-D356-2",
+      "planned_date": "2027-09-04",
+      "status": "draft_written"
+    },
+    {
+      "id": "AI-D357-1",
+      "planned_date": "2027-09-05",
+      "status": "draft_written"
+    },
+    {
+      "id": "AI-D357-2",
+      "planned_date": "2027-09-05",
+      "status": "draft_written"
+    },
+    {
+      "id": "AI-D358-1",
+      "planned_date": "2027-09-06",
+      "status": "draft_written"
+    },
+    {
+      "id": "AI-D358-2",
+      "planned_date": "2027-09-06",
+      "status": "draft_written"
+    },
+    {
+      "id": "AI-D359-1",
+      "planned_date": "2027-09-07",
+      "status": "draft_written"
+    },
+    {
+      "id": "AI-D359-2",
+      "planned_date": "2027-09-07",
+      "status": "draft_written"
+    },
+    {
+      "id": "AI-D360-1",
+      "planned_date": "2027-09-08",
+      "status": "draft_written"
+    },
+    {
+      "id": "AI-D360-2",
+      "planned_date": "2027-09-08",
+      "status": "draft_written"
+    },
+    {
+      "id": "AI-D361-1",
+      "planned_date": "2027-09-09",
+      "status": "draft_written"
+    },
+    {
+      "id": "AI-D361-2",
+      "planned_date": "2027-09-09",
+      "status": "draft_written"
+    },
+    {
+      "id": "AI-D362-1",
+      "planned_date": "2027-09-10",
+      "status": "draft_written"
+    },
+    {
+      "id": "AI-D362-2",
+      "planned_date": "2027-09-10",
+      "status": "draft_written"
+    },
+    {
+      "id": "AI-D363-1",
+      "planned_date": "2027-09-11",
+      "status": "draft_written"
+    },
+    {
+      "id": "AI-D363-2",
+      "planned_date": "2027-09-11",
+      "status": "draft_written"
+    },
+    {
+      "id": "AI-D364-1",
+      "planned_date": "2027-09-12",
+      "status": "draft_written"
+    },
+    {
+      "id": "AI-D364-2",
+      "planned_date": "2027-09-12",
+      "status": "draft_written"
+    },
+    {
+      "id": "AI-D365-1",
+      "planned_date": "2027-09-13",
+      "status": "draft_written"
+    },
+    {
+      "id": "AI-D365-2",
+      "planned_date": "2027-09-13",
+      "status": "draft_written"
+    }
+  ]
+}

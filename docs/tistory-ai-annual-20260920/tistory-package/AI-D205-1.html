@@ -1,0 +1,114 @@
+﻿<p>동시 실행 수만 제한하면 기다리는 작업이 계속 쌓여 메모리를 사용할 수 있어요. LLM 문서 처리처럼 입력이 한꺼번에 몰리는 작업에서는 활성 요청뿐 아니라 접수 대기 수에도 상한이 필요해요. 유한한 큐와 고정된 작업자를 연결해 생산 속도가 처리 속도를 넘을 때 어떻게 기다리게 할지 구현해볼게요.</p>
+
+<blockquote>
+  <p>이 글에서 배울 내용: 큐 용량과 작업자 수의 차이, 생산자 대기, 완료 확인, 정상 종료 신호.</p>
+</blockquote>
+
+<h2>유한 대기열의 세 가지 구성요소</h2>
+
+<h3>큐는 실행 전 작업을 보관해요</h3>
+
+<p>대기열 크기는 아직 작업자가 가져가지 않은 항목 수를 제한해요. 작업자가 이미 가져가 실행 중인 항목은 큐 크기에 포함되지 않아요. 작업자 두 개와 큐 용량 세 개라면 최대 다섯 작업이 실행 또는 큐 안에 있을 수 있어요. 생산자가 들고 있는 다음 항목과 외부 입력 버퍼까지 포함하면 시스템 전체 보관량은 더 클 수 있어요. 용량 숫자가 어느 영역을 제한하는지 명시해야 해요.</p>
+
+<h3>가득 찬 큐는 생산 속도에 압력을 줘요</h3>
+
+<p><code>asyncio.Queue</code>에서 양의 <code>maxsize</code>를 지정하면 큐가 찼을 때 <code>put</code>이 공간을 기다려요. 이 대기는 생산자가 처리 속도보다 앞서 나가지 않도록 만드는 한 방식이에요. 하지만 웹 요청에서는 무기한 기다리는 대신 제한 응답이나 시간 초과가 필요할 수 있어요. 큐를 만들었다는 사실만으로 접수 정책이 완성되지는 않아요. 이번 예제는 단일 생산자가 기다리는 배치 작업으로 범위를 정해요.</p>
+
+<h3>가져온 항목의 완료를 반드시 알려줘요</h3>
+
+<p>큐에서 꺼낸 항목을 처리한 뒤 <code>task_done</code>으로 해당 항목의 완료를 알려줄 수 있어요. <code>join</code>은 넣은 항목들의 완료 통지가 모두 이루어질 때까지 기다려요. 처리 중 예외가 생겼는데 완료 통지가 빠지면 종료 대기가 끝나지 않을 수 있어요. 그래서 정리 동작은 <code>finally</code>에 두되 실제 성공과 실패 결과는 별도 상태로 관리해야 해요. 완료 통지는 작업 성공을 뜻하는 품질 판정이 아니에요.</p>
+
+<h2>실습: 작업자 두 개와 용량 세 개의 큐 연결하기</h2>
+
+<p>입력 0부터 5까지 여섯 정수를 받아 제곱하는 모의 작업을 만들어요. 짧은 비동기 대기는 외부 응답을 기다리는 상황을 흉내 낸 것이며 LLM을 호출하지 않아요. 결과의 순서는 실행 순서와 다를 수 있으므로 검증에서는 정렬해 비교해요.</p>
+
+<p>① 아래를 <code>bounded_queue.py</code>에 저장해요.</p>
+
+<div class="codehilite">
+<pre><span></span><code><span class="kn">import</span><span class="w"> </span><span class="nn">asyncio</span>
+
+<span class="k">async</span> <span class="k">def</span><span class="w"> </span><span class="nf">main</span><span class="p">():</span>
+    <span class="n">queue</span> <span class="o">=</span> <span class="n">asyncio</span><span class="o">.</span><span class="n">Queue</span><span class="p">(</span><span class="n">maxsize</span><span class="o">=</span><span class="mi">3</span><span class="p">)</span>
+    <span class="n">results</span> <span class="o">=</span> <span class="p">[]</span>
+    <span class="k">async</span> <span class="k">def</span><span class="w"> </span><span class="nf">worker</span><span class="p">():</span>
+        <span class="k">while</span> <span class="kc">True</span><span class="p">:</span>
+            <span class="n">item</span> <span class="o">=</span> <span class="k">await</span> <span class="n">queue</span><span class="o">.</span><span class="n">get</span><span class="p">()</span>
+            <span class="k">try</span><span class="p">:</span>
+                <span class="k">if</span> <span class="n">item</span> <span class="ow">is</span> <span class="kc">None</span><span class="p">:</span>
+                    <span class="k">return</span>
+                <span class="k">await</span> <span class="n">asyncio</span><span class="o">.</span><span class="n">sleep</span><span class="p">(</span><span class="mf">0.01</span><span class="p">)</span>
+                <span class="n">results</span><span class="o">.</span><span class="n">append</span><span class="p">((</span><span class="n">item</span><span class="p">,</span> <span class="n">item</span> <span class="o">*</span> <span class="n">item</span><span class="p">))</span>
+            <span class="k">finally</span><span class="p">:</span>
+                <span class="n">queue</span><span class="o">.</span><span class="n">task_done</span><span class="p">()</span>
+
+    <span class="n">workers</span> <span class="o">=</span> <span class="p">[</span><span class="n">asyncio</span><span class="o">.</span><span class="n">create_task</span><span class="p">(</span><span class="n">worker</span><span class="p">())</span> <span class="k">for</span> <span class="n">_</span> <span class="ow">in</span> <span class="nb">range</span><span class="p">(</span><span class="mi">2</span><span class="p">)]</span>
+    <span class="k">for</span> <span class="n">item</span> <span class="ow">in</span> <span class="nb">range</span><span class="p">(</span><span class="mi">6</span><span class="p">):</span>
+        <span class="k">await</span> <span class="n">queue</span><span class="o">.</span><span class="n">put</span><span class="p">(</span><span class="n">item</span><span class="p">)</span>
+        <span class="k">assert</span> <span class="n">queue</span><span class="o">.</span><span class="n">qsize</span><span class="p">()</span> <span class="o">&lt;=</span> <span class="mi">3</span>
+    <span class="k">await</span> <span class="n">queue</span><span class="o">.</span><span class="n">join</span><span class="p">()</span>
+    <span class="k">for</span> <span class="n">_</span> <span class="ow">in</span> <span class="n">workers</span><span class="p">:</span>
+        <span class="k">await</span> <span class="n">queue</span><span class="o">.</span><span class="n">put</span><span class="p">(</span><span class="kc">None</span><span class="p">)</span>
+    <span class="k">await</span> <span class="n">queue</span><span class="o">.</span><span class="n">join</span><span class="p">()</span>
+    <span class="k">await</span> <span class="n">asyncio</span><span class="o">.</span><span class="n">gather</span><span class="p">(</span><span class="o">*</span><span class="n">workers</span><span class="p">)</span>
+    <span class="k">assert</span> <span class="nb">sorted</span><span class="p">(</span><span class="n">results</span><span class="p">)</span> <span class="o">==</span> <span class="p">[(</span><span class="n">i</span><span class="p">,</span> <span class="n">i</span> <span class="o">*</span> <span class="n">i</span><span class="p">)</span> <span class="k">for</span> <span class="n">i</span> <span class="ow">in</span> <span class="nb">range</span><span class="p">(</span><span class="mi">6</span><span class="p">)]</span>
+    <span class="nb">print</span><span class="p">(</span><span class="s2">&quot;six jobs completed; workers stopped&quot;</span><span class="p">)</span>
+
+<span class="n">asyncio</span><span class="o">.</span><span class="n">run</span><span class="p">(</span><span class="n">main</span><span class="p">())</span>
+</code></pre>
+</div>
+
+<p>② <code>python bounded_queue.py</code>로 실행해요. 여섯 결과가 중복이나 누락 없이 나오고 작업자 두 개가 종료되는지 확인해요. <code>None</code>은 종료 신호로 예약했으므로 이 예제에서 정상 작업 데이터로 사용하지 않아요.</p>
+
+<p>③ 큐가 가득 찰 때의 흐름을 적어요. 생산자의 <code>put</code>이 기다리고 작업자가 항목을 가져가면 다음 입력이 들어가요. 작업을 모두 먼저 만들어 세마포어 앞에서 기다리게 하는 구조와 보관 위치가 다르다는 점을 비교해요.</p>
+
+<p>④ 실패 상황을 검토해요. 제곱 연산 대신 실제 호출이 예외를 내면 작업자 태스크가 종료될 수 있어요. 현재 코드는 정상 작업의 완료와 종료를 보여주므로 운영에서는 항목별 예외를 결과 상태로 기록하고 작업자 감독을 추가해야 해요.</p>
+
+<p>⑤ <code>task_done</code>을 작업 성공 카운트로 사용하지 않아요. 예외가 났어도 큐의 회계상 처리를 끝내기 위해 호출할 수 있어요. 성공 수, 실패 수, 취소 수는 결과 저장소에서 별도로 집계해야 해요.</p>
+
+<p>⑥ 산출물에 입력 영역별 상한을 적어요. 큐 용량 3, 작업자 2, 생산자 한 개라는 조건과 외부 입력 버퍼 미구현을 명시해요. 실제 서비스에서는 큐 접수 시간 제한, 실패 항목 보관, 재시도 상한, 종료 중 신규 접수 정책을 추가로 검증해야 해요.</p>
+
+<h2>Q&amp;A</h2>
+
+<h3>Q1. maxsize가 0이면 작업을 하나도 받지 않나요?</h3>
+
+<p><code>asyncio.Queue</code>에서는 0 이하의 maxsize가 용량 무제한을 뜻해요.<br />
+큐를 막으려고 0을 넣으면 의도와 다른 동작이 돼요.<br />
+유한 큐를 원하면 양의 값을 지정해야 해요.<br />
+실행자 수와 큐 용량도 각각 정해야 해요.<br />
+라이브러리의 경계값 의미를 공식 문서로 확인하세요.</p>
+
+<h3>Q2. join이 끝났으면 모든 작업이 성공한 건가요?</h3>
+
+<p>큐에 넣은 항목들의 완료 통지가 끝났다는 뜻이에요.<br />
+결과가 정확하거나 성공했다는 판정은 아니에요.<br />
+실패한 항목도 회계상 완료 처리할 수 있어요.<br />
+성공·실패 결과를 별도로 보관하고 집계하세요.<br />
+큐 상태와 업무 상태를 같은 것으로 보지 마세요.</p>
+
+<h3>Q3. 서버를 끄면 큐 내용이 보존되나요?</h3>
+
+<p>이 예제는 프로세스 메모리의 큐예요.<br />
+프로세스가 종료되면 보존을 보장하지 않아요.<br />
+내구성이 필요하면 외부 작업 저장소와 복구 설계가 필요해요.<br />
+중복 실행과 완료 기록도 함께 고려해야 해요.<br />
+로컬 큐 예제를 영속 작업 시스템으로 설명하지 마세요.</p>
+
+<h2>정리: 실행 슬롯과 대기 공간을 함께 제한해요</h2>
+
+<ul>
+<li>큐 용량과 작업자 수는 다른 영역을 제한해요.</li>
+<li>생산 대기와 접수 거부 정책을 구분해요.</li>
+<li>큐 완료와 업무 성공을 별도로 기록해요.</li>
+</ul>
+
+<p>이 글이 도움이 됐다면 북마크해두세요! 다음 글에서는 긴 작업이 짧은 작업의 시작을 늦추는 상황을 비교해볼 거예요.</p>
+
+<p>참고: <a href="https://docs.python.org/3/library/asyncio-queue.html">Python asyncio Queue의 용량·완료 관리</a>.</p>
+
+<h2>참고 자료</h2>
+
+<ul>
+<li><a href="https://docs.python.org/3/library/asyncio-queue.html">Python asyncio Queue의 용량·완료 관리</a></li>
+</ul>
+
+<p>원고 작성 기준일: 2026-09-20. 미래 게시 시 변경 가능한 제품 정보는 다시 확인하세요.</p>

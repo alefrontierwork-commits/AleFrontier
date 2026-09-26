@@ -1,0 +1,223 @@
+{
+  "hub": {
+    "id": "3e1ae940-8624-81ae-be5d-d60ab4567dbf",
+    "url": "https://app.notion.com/p/3e1ae940862481aebe5dd60ab4567dbf?pvs=204",
+    "properties": {
+      "title": "W3 본문 원고 · Day15~21 · 티스토리 14편"
+    }
+  },
+  "pages": [
+    {
+      "id": "3e1ae940-8624-81a5-b562-c7af4cbbce78",
+      "url": "https://app.notion.com/p/3e1ae940862481a5b562c7af4cbbce78?pvs=204",
+      "properties": {
+        "title": "AI-D015-1 | AI 환각이란? 답변 신뢰성 체크 도구의 확인 범위 정하기"
+      }
+    },
+    {
+      "id": "3e1ae940-8624-8173-8159-f6ab11f214a3",
+      "url": "https://app.notion.com/p/3e1ae940862481738159f6ab11f214a3?pvs=204",
+      "properties": {
+        "title": "AI-D015-2 | AI는 왜 없는 사실도 자신 있게 말할까? 유창함과 정확성 구분"
+      }
+    },
+    {
+      "id": "3e1ae940-8624-817d-a7eb-f221afbc8f75",
+      "url": "https://app.notion.com/p/3e1ae9408624817da7ebf221afbc8f75?pvs=204",
+      "properties": {
+        "title": "AI-D016-1 | AI 답변 검증 3단계: 주장·근거·판정을 Python으로 기록하기"
+      }
+    },
+    {
+      "id": "3e1ae940-8624-8101-b5d0-f0f67a89dae7",
+      "url": "https://app.notion.com/p/3e1ae94086248101b5d0f0f67a89dae7?pvs=204",
+      "properties": {
+        "title": "AI-D016-2 | AI 답변이 의심될 때 먼저 묻는 질문 3가지"
+      }
+    },
+    {
+      "id": "3e1ae940-8624-8157-ac63-e84a449e2c21",
+      "url": "https://app.notion.com/p/3e1ae94086248157ac63e84a449e2c21?pvs=204",
+      "properties": {
+        "title": "AI-D017-1 | AI가 만든 함수가 실제로 있는지 확인하기: Python 속성 점검"
+      }
+    },
+    {
+      "id": "3e1ae940-8624-8112-98cf-d1c7d4986e0b",
+      "url": "https://app.notion.com/p/3e1ae9408624811298cfd1c7d4986e0b?pvs=204",
+      "properties": {
+        "title": "AI-D017-2 | AI가 추천한 라이브러리 확인법: 설치 전에 이름·배포처·문서 대조"
+      }
+    },
+    {
+      "id": "3e1ae940-8624-811b-8583-fd2f8c3f3792",
+      "url": "https://app.notion.com/p/3e1ae9408624811b8583fd2f8c3f3792?pvs=204",
+      "properties": {
+        "title": "AI-D018-1 | 지식 컷오프란? AI 답변의 날짜와 최신성 확인하기"
+      }
+    },
+    {
+      "id": "3e1ae940-8624-817a-a9ae-f0eeb5e23548",
+      "url": "https://app.notion.com/p/3e1ae9408624817aa9aef0eeb5e23548?pvs=204",
+      "properties": {
+        "title": "AI-D018-2 | AI에게 오늘 날짜를 물을 때 확인할 것: 시계·시간대·상대 날짜"
+      }
+    },
+    {
+      "id": "3e1ae940-8624-812a-b8fa-c02749b9dc39",
+      "url": "https://app.notion.com/p/3e1ae9408624812ab8fac02749b9dc39?pvs=204",
+      "properties": {
+        "title": "AI-D019-1 | AI 계산 답변 검산하기: 숫자와 식을 Decimal로 대조하는 방법"
+      }
+    },
+    {
+      "id": "3e1ae940-8624-8164-96e5-cdf9abe137c0",
+      "url": "https://app.notion.com/p/3e1ae9408624816496e5cdf9abe137c0?pvs=204",
+      "properties": {
+        "title": "AI-D019-2 | 언어 모델과 계산기 차이: AI 숫자 오류를 확인하는 순서"
+      }
+    },
+    {
+      "id": "3e1ae940-8624-8138-84c3-e697a3062ab1",
+      "url": "https://app.notion.com/p/3e1ae9408624813884c3e697a3062ab1?pvs=204",
+      "properties": {
+        "title": "AI-D020-1 | AI 확신도와 검증 점수 차이: 신뢰성 체크 결과를 과장하지 않는 법"
+      }
+    },
+    {
+      "id": "3e1ae940-8624-8120-bcba-e8b0c20c54f3",
+      "url": "https://app.notion.com/p/3e1ae94086248120bcbae8b0c20c54f3?pvs=204",
+      "properties": {
+        "title": "AI-D020-2 | AI에게 모른다고 답할 여지 주기: 추정과 확인 필요를 분리하는 요청법"
+      }
+    },
+    {
+      "id": "3e1ae940-8624-8138-8553-e2f399998087",
+      "url": "https://app.notion.com/p/3e1ae940862481388553e2f399998087?pvs=204",
+      "properties": {
+        "title": "AI-D021-1 | 3주차 신뢰성 체크 도구 정리: 테스트와 한계를 보고하는 방법"
+      }
+    },
+    {
+      "id": "3e1ae940-8624-8153-ae4e-ea2bafdf3f80",
+      "url": "https://app.notion.com/p/3e1ae94086248153ae4eea2bafdf3f80?pvs=204",
+      "properties": {
+        "title": "AI-D021-2 | AI 답변 믿어도 될까? 근거·날짜·숫자 셀프 체크리스트"
+      }
+    }
+  ],
+  "readback": [
+    {
+      "id": "3e1ae940-8624-81a5-b562-c7af4cbbce78",
+      "qa": 3,
+      "exercise": true,
+      "settings": true,
+      "conclusion": true,
+      "truncated": false
+    },
+    {
+      "id": "3e1ae940-8624-8173-8159-f6ab11f214a3",
+      "qa": 3,
+      "exercise": true,
+      "settings": true,
+      "conclusion": true,
+      "truncated": false
+    },
+    {
+      "id": "3e1ae940-8624-817d-a7eb-f221afbc8f75",
+      "qa": 3,
+      "exercise": true,
+      "settings": true,
+      "conclusion": true,
+      "truncated": false
+    },
+    {
+      "id": "3e1ae940-8624-8101-b5d0-f0f67a89dae7",
+      "qa": 3,
+      "exercise": true,
+      "settings": true,
+      "conclusion": true,
+      "truncated": false
+    },
+    {
+      "id": "3e1ae940-8624-8157-ac63-e84a449e2c21",
+      "qa": 3,
+      "exercise": true,
+      "settings": true,
+      "conclusion": true,
+      "truncated": false
+    },
+    {
+      "id": "3e1ae940-8624-8112-98cf-d1c7d4986e0b",
+      "qa": 3,
+      "exercise": true,
+      "settings": true,
+      "conclusion": true,
+      "truncated": false
+    },
+    {
+      "id": "3e1ae940-8624-811b-8583-fd2f8c3f3792",
+      "qa": 3,
+      "exercise": true,
+      "settings": true,
+      "conclusion": true,
+      "truncated": false
+    },
+    {
+      "id": "3e1ae940-8624-817a-a9ae-f0eeb5e23548",
+      "qa": 3,
+      "exercise": true,
+      "settings": true,
+      "conclusion": true,
+      "truncated": false
+    },
+    {
+      "id": "3e1ae940-8624-812a-b8fa-c02749b9dc39",
+      "qa": 3,
+      "exercise": true,
+      "settings": true,
+      "conclusion": true,
+      "truncated": false
+    },
+    {
+      "id": "3e1ae940-8624-8164-96e5-cdf9abe137c0",
+      "qa": 3,
+      "exercise": true,
+      "settings": true,
+      "conclusion": true,
+      "truncated": false
+    },
+    {
+      "id": "3e1ae940-8624-8138-84c3-e697a3062ab1",
+      "qa": 3,
+      "exercise": true,
+      "settings": true,
+      "conclusion": true,
+      "truncated": false
+    },
+    {
+      "id": "3e1ae940-8624-8120-bcba-e8b0c20c54f3",
+      "qa": 3,
+      "exercise": true,
+      "settings": true,
+      "conclusion": true,
+      "truncated": false
+    },
+    {
+      "id": "3e1ae940-8624-8138-8553-e2f399998087",
+      "qa": 3,
+      "exercise": true,
+      "settings": true,
+      "conclusion": true,
+      "truncated": false
+    },
+    {
+      "id": "3e1ae940-8624-8153-ae4e-ea2bafdf3f80",
+      "qa": 3,
+      "exercise": true,
+      "settings": true,
+      "conclusion": true,
+      "truncated": false
+    }
+  ]
+}

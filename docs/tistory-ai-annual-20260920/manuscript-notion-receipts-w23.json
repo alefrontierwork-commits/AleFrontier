@@ -1,0 +1,223 @@
+{
+  "hub": {
+    "id": "3e1ae940-8624-81d1-8ab9-f17171f5d6cd",
+    "url": "https://app.notion.com/p/3e1ae940862481d18ab9f17171f5d6cd?pvs=204",
+    "properties": {
+      "title": "W23 본문 원고 · Day155~161 · 티스토리 14편"
+    }
+  },
+  "pages": [
+    {
+      "id": "3e1ae940-8624-8133-b21f-e654dbedd83e",
+      "url": "https://app.notion.com/p/3e1ae94086248133b21fe654dbedd83e?pvs=204",
+      "properties": {
+        "title": "AI-D155-1 | 에이전트 성공 기준 만들기: 완료 문장 대신 관찰할 결과를 정하기"
+      }
+    },
+    {
+      "id": "3e1ae940-8624-8122-9d41-deb5c81c8487",
+      "url": "https://app.notion.com/p/3e1ae940862481229d41deb5c81c8487?pvs=204",
+      "properties": {
+        "title": "AI-D155-2 | 에이전트 품질 점수 읽기: 평균 하나로 중요한 실패를 가리지 않기"
+      }
+    },
+    {
+      "id": "3e1ae940-8624-818f-88e2-c09fbbd3968d",
+      "url": "https://app.notion.com/p/3e1ae9408624818f88e2c09fbbd3968d?pvs=204",
+      "properties": {
+        "title": "AI-D156-1 | 평가셋 구성하기: 정상·실패·경계 입력을 한 계약으로 검사하기"
+      }
+    },
+    {
+      "id": "3e1ae940-8624-81ca-81e4-c5a0ba393b9a",
+      "url": "https://app.notion.com/p/3e1ae940862481ca81e4c5a0ba393b9a?pvs=204",
+      "properties": {
+        "title": "AI-D156-2 | 쉬운 평가셋의 함정: 높은 성공률이 실제 업무를 대표하는지 확인하기"
+      }
+    },
+    {
+      "id": "3e1ae940-8624-81f8-b221-e75fe576a9f7",
+      "url": "https://app.notion.com/p/3e1ae940862481f8b221e75fe576a9f7?pvs=204",
+      "properties": {
+        "title": "AI-D157-1 | 사람 판정용 채점 기준 만들기: 관찰 예시와 불일치 처리 규칙 정하기"
+      }
+    },
+    {
+      "id": "3e1ae940-8624-8181-8c8a-df73f91dca3e",
+      "url": "https://app.notion.com/p/3e1ae940862481818c8adf73f91dca3e?pvs=204",
+      "properties": {
+        "title": "AI-D157-2 | 정답이 여러 개인 AI 작업 평가하기: 문장 일치보다 요구사항 충족을 확인해요"
+      }
+    },
+    {
+      "id": "3e1ae940-8624-81ef-98a1-ea96227d398c",
+      "url": "https://app.notion.com/p/3e1ae940862481ef98a1ea96227d398c?pvs=204",
+      "properties": {
+        "title": "AI-D158-1 | 평가 데이터 중복 검사: 정규화한 입력으로 개발셋과 평가셋의 겹침 찾기"
+      }
+    },
+    {
+      "id": "3e1ae940-8624-8112-9307-cad1dd353c54",
+      "url": "https://app.notion.com/p/3e1ae940862481129307cad1dd353c54?pvs=204",
+      "properties": {
+        "title": "AI-D158-2 | 평가 정답 누수 경로 점검하기: 프롬프트와 검색 결과에 무엇이 들어갔나요"
+      }
+    },
+    {
+      "id": "3e1ae940-8624-8189-804d-de8b72aaa337",
+      "url": "https://app.notion.com/p/3e1ae94086248189804dde8b72aaa337?pvs=204",
+      "properties": {
+        "title": "AI-D159-1 | 평가셋 버전 관리: 내용 해시와 변경 사유를 함께 남기는 방법"
+      }
+    },
+    {
+      "id": "3e1ae940-8624-8147-be30-cf5a7e3fa2b6",
+      "url": "https://app.notion.com/p/3e1ae94086248147be30cf5a7e3fa2b6?pvs=204",
+      "properties": {
+        "title": "AI-D159-2 | 평가셋을 바꾼 뒤 점수 비교하기: 시스템 변화와 문제 구성 변화를 분리해요"
+      }
+    },
+    {
+      "id": "3e1ae940-8624-8105-90a1-fd00b87de17d",
+      "url": "https://app.notion.com/p/3e1ae9408624810590a1fd00b87de17d?pvs=204",
+      "properties": {
+        "title": "AI-D160-1 | AI 에이전트 기준선 만들기: 단순 규칙은 실행하고 단일 모델은 조건을 고정해요"
+      }
+    },
+    {
+      "id": "3e1ae940-8624-8160-ad97-f91730804574",
+      "url": "https://app.notion.com/p/3e1ae94086248160ad97f91730804574?pvs=204",
+      "properties": {
+        "title": "AI-D160-2 | AI 에이전트가 기준선을 못 이길 때: 복잡도를 늘리기 전에 실패를 비교해요"
+      }
+    },
+    {
+      "id": "3e1ae940-8624-8164-a03c-e4f566667343",
+      "url": "https://app.notion.com/p/3e1ae94086248164a03ce4f566667343?pvs=204",
+      "properties": {
+        "title": "AI-D161-1 | 평가 데이터와 기준선 주간 프로젝트 정리: 점수를 설명할 수 있는 자료 묶음 만들기"
+      }
+    },
+    {
+      "id": "3e1ae940-8624-8137-91de-d77457144852",
+      "url": "https://app.notion.com/p/3e1ae9408624813791ded77457144852?pvs=204",
+      "properties": {
+        "title": "AI-D161-2 | 평가 데이터와 기준선 셀프 점검: 다섯 상황에서 점수의 의미 판단하기"
+      }
+    }
+  ],
+  "readback": [
+    {
+      "id": "3e1ae940-8624-8133-b21f-e654dbedd83e",
+      "qa": 3,
+      "exercise": true,
+      "settings": true,
+      "conclusion": true,
+      "truncated": false
+    },
+    {
+      "id": "3e1ae940-8624-8122-9d41-deb5c81c8487",
+      "qa": 3,
+      "exercise": true,
+      "settings": true,
+      "conclusion": true,
+      "truncated": false
+    },
+    {
+      "id": "3e1ae940-8624-818f-88e2-c09fbbd3968d",
+      "qa": 3,
+      "exercise": true,
+      "settings": true,
+      "conclusion": true,
+      "truncated": false
+    },
+    {
+      "id": "3e1ae940-8624-81ca-81e4-c5a0ba393b9a",
+      "qa": 3,
+      "exercise": true,
+      "settings": true,
+      "conclusion": true,
+      "truncated": false
+    },
+    {
+      "id": "3e1ae940-8624-81f8-b221-e75fe576a9f7",
+      "qa": 3,
+      "exercise": true,
+      "settings": true,
+      "conclusion": true,
+      "truncated": false
+    },
+    {
+      "id": "3e1ae940-8624-8181-8c8a-df73f91dca3e",
+      "qa": 3,
+      "exercise": true,
+      "settings": true,
+      "conclusion": true,
+      "truncated": false
+    },
+    {
+      "id": "3e1ae940-8624-81ef-98a1-ea96227d398c",
+      "qa": 3,
+      "exercise": true,
+      "settings": true,
+      "conclusion": true,
+      "truncated": false
+    },
+    {
+      "id": "3e1ae940-8624-8112-9307-cad1dd353c54",
+      "qa": 3,
+      "exercise": true,
+      "settings": true,
+      "conclusion": true,
+      "truncated": false
+    },
+    {
+      "id": "3e1ae940-8624-8189-804d-de8b72aaa337",
+      "qa": 3,
+      "exercise": true,
+      "settings": true,
+      "conclusion": true,
+      "truncated": false
+    },
+    {
+      "id": "3e1ae940-8624-8147-be30-cf5a7e3fa2b6",
+      "qa": 3,
+      "exercise": true,
+      "settings": true,
+      "conclusion": true,
+      "truncated": false
+    },
+    {
+      "id": "3e1ae940-8624-8105-90a1-fd00b87de17d",
+      "qa": 3,
+      "exercise": true,
+      "settings": true,
+      "conclusion": true,
+      "truncated": false
+    },
+    {
+      "id": "3e1ae940-8624-8160-ad97-f91730804574",
+      "qa": 3,
+      "exercise": true,
+      "settings": true,
+      "conclusion": true,
+      "truncated": false
+    },
+    {
+      "id": "3e1ae940-8624-8164-a03c-e4f566667343",
+      "qa": 3,
+      "exercise": true,
+      "settings": true,
+      "conclusion": true,
+      "truncated": false
+    },
+    {
+      "id": "3e1ae940-8624-8137-91de-d77457144852",
+      "qa": 3,
+      "exercise": true,
+      "settings": true,
+      "conclusion": true,
+      "truncated": false
+    }
+  ]
+}

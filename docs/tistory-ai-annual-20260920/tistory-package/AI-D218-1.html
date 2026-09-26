@@ -1,0 +1,100 @@
+﻿<p>문의 내용을 분류하는 데 고객 이름과 연락처가 꼭 필요할까요? 전체 기록을 모델에 보낸 뒤 마스킹하려고 하기보다 작업에 필요한 필드만 입력으로 구성하면 노출 범위를 줄일 수 있어요. 개인정보 최소화는 단어를 가리는 단계뿐 아니라 수집·전달·저장 범위를 정하는 설계에서 시작해요.</p>
+
+<blockquote>
+  <p>이 글에서 배울 내용: 작업 목적과 필드의 연결, 허용 필드 입력 구성, 자유 텍스트의 잔여 정보, 입력·로그 경로 분리.</p>
+</blockquote>
+
+<h2>최소 입력을 만드는 세 가지 기준</h2>
+
+<h3>필드마다 필요한 이유를 적어요</h3>
+
+<p>문의 유형 분류에는 제품 종류와 문제 설명이 필요할 수 있어요. 답변 발송에는 연락처가 필요할 수 있지만 분류 모델이 그 연락처를 볼 이유는 별개예요. 한 시스템의 어떤 단계에서 필요하다는 이유로 모든 단계에 전달하지 않아요. 필드별 사용 목적과 처리 위치를 적으면 모델 입력에서 제외할 항목이 보여요. 최소화는 무조건 정보를 없애는 것이 아니라 작업에 필요한 범위를 설명하는 과정이에요.</p>
+
+<h3>제외 목록보다 허용 목록으로 조립해요</h3>
+
+<p>전체 객체에서 이름과 이메일만 빼면 나중에 추가된 필드가 모델 입력에 자동 포함될 수 있어요. 필요한 필드만 새 객체로 만드는 방식은 예상하지 않은 항목이 흘러가는 것을 줄여줘요. 스키마가 바뀔 때 모델에 보낼 항목도 명시적으로 검토해야 해요. 다만 허용된 설명 필드 안에 개인정보가 들어갈 수 있으므로 필드 선택만으로 처리가 끝나지는 않아요. 구조 최소화와 내용 검토를 별도 책임으로 둬요.</p>
+
+<h3>내부 연결 ID도 보낼 필요를 확인해요</h3>
+
+<p>결과를 원래 요청에 연결하려면 내부 ID가 필요할 수 있어요. 그 ID를 모델이 직접 알아야 하는지, 서버가 호출 밖에서 연결할 수 있는지 검토해요. 모델 입력에는 임시 순번을 쓰고 실제 고객 연결은 내부에서 유지하는 구조도 가능해요. 임시 ID도 다른 자료와 연결되면 추적 정보가 될 수 있으므로 보관과 로그 범위를 정해야 해요. 식별자를 바꿨다는 사실만으로 익명화됐다고 표현하지 않아요.</p>
+
+<h2>실습: 문의 분류용 입력을 필요한 필드만으로 만들기</h2>
+
+<p>모든 자료는 합성 예시예요. <code>person@example.invalid</code>는 실습용 문자열이며 실제 연락처를 넣지 않아요. 외부 모델을 호출하지 않고 모델 입력 객체를 만드는 단계만 검증해요.</p>
+
+<p>① <code>minimal_payload.py</code>로 저장해요.</p>
+
+<div class="codehilite">
+<pre><span></span><code><span class="k">def</span><span class="w"> </span><span class="nf">classification_input</span><span class="p">(</span><span class="n">record</span><span class="p">):</span>
+    <span class="n">required</span> <span class="o">=</span> <span class="p">(</span><span class="s2">&quot;product_type&quot;</span><span class="p">,</span> <span class="s2">&quot;issue_text&quot;</span><span class="p">)</span>
+    <span class="k">if</span> <span class="nb">any</span><span class="p">(</span><span class="ow">not</span> <span class="nb">isinstance</span><span class="p">(</span><span class="n">record</span><span class="o">.</span><span class="n">get</span><span class="p">(</span><span class="n">key</span><span class="p">),</span> <span class="nb">str</span><span class="p">)</span> <span class="ow">or</span> <span class="ow">not</span> <span class="n">record</span><span class="p">[</span><span class="n">key</span><span class="p">]</span><span class="o">.</span><span class="n">strip</span><span class="p">()</span> <span class="k">for</span> <span class="n">key</span> <span class="ow">in</span> <span class="n">required</span><span class="p">):</span>
+        <span class="k">raise</span> <span class="ne">ValueError</span><span class="p">(</span><span class="s2">&quot;classification fields missing&quot;</span><span class="p">)</span>
+    <span class="k">return</span> <span class="p">{</span><span class="n">key</span><span class="p">:</span> <span class="n">record</span><span class="p">[</span><span class="n">key</span><span class="p">]</span> <span class="k">for</span> <span class="n">key</span> <span class="ow">in</span> <span class="n">required</span><span class="p">}</span>
+
+<span class="n">record</span> <span class="o">=</span> <span class="p">{</span>
+    <span class="s2">&quot;customer_name&quot;</span><span class="p">:</span> <span class="s2">&quot;SYNTHETIC_PERSON&quot;</span><span class="p">,</span>
+    <span class="s2">&quot;email&quot;</span><span class="p">:</span> <span class="s2">&quot;person@example.invalid&quot;</span><span class="p">,</span>
+    <span class="s2">&quot;internal_id&quot;</span><span class="p">:</span> <span class="s2">&quot;synthetic-001&quot;</span><span class="p">,</span>
+    <span class="s2">&quot;product_type&quot;</span><span class="p">:</span> <span class="s2">&quot;template&quot;</span><span class="p">,</span>
+    <span class="s2">&quot;issue_text&quot;</span><span class="p">:</span> <span class="s2">&quot;수식 결과가 표시되지 않습니다.&quot;</span><span class="p">,</span>
+    <span class="s2">&quot;new_private_field&quot;</span><span class="p">:</span> <span class="s2">&quot;SYNTHETIC_PRIVATE_VALUE&quot;</span><span class="p">,</span>
+<span class="p">}</span>
+<span class="n">payload</span> <span class="o">=</span> <span class="n">classification_input</span><span class="p">(</span><span class="n">record</span><span class="p">)</span>
+<span class="k">assert</span> <span class="n">payload</span> <span class="o">==</span> <span class="p">{</span><span class="s2">&quot;product_type&quot;</span><span class="p">:</span> <span class="s2">&quot;template&quot;</span><span class="p">,</span> <span class="s2">&quot;issue_text&quot;</span><span class="p">:</span> <span class="s2">&quot;수식 결과가 표시되지 않습니다.&quot;</span><span class="p">}</span>
+<span class="k">assert</span> <span class="s2">&quot;email&quot;</span> <span class="ow">not</span> <span class="ow">in</span> <span class="n">payload</span> <span class="ow">and</span> <span class="s2">&quot;new_private_field&quot;</span> <span class="ow">not</span> <span class="ow">in</span> <span class="n">payload</span>
+<span class="k">assert</span> <span class="n">record</span><span class="p">[</span><span class="s2">&quot;internal_id&quot;</span><span class="p">]</span> <span class="o">==</span> <span class="s2">&quot;synthetic-001&quot;</span>
+<span class="nb">print</span><span class="p">(</span><span class="s2">&quot;only approved classification fields retained&quot;</span><span class="p">)</span>
+</code></pre>
+</div>
+
+<p>② <code>python minimal_payload.py</code>로 실행해요. 필요한 두 필드만 새 객체에 남고 원본의 내부 ID는 바뀌지 않는지 확인해요. 이 함수는 메모리 객체를 만드는 작업이며 실제 전송 차단까지 검사하지는 않아요.</p>
+
+<p>③ 제외 목록 방식의 실패를 설명해요. 이름과 이메일만 제거하는 코드라면 새로 생긴 <code>new_private_field</code>가 남을 수 있어요. 허용 목록은 새 항목을 검토 없이 전달하지 않는 구조라는 점을 기록해요.</p>
+
+<p>④ 자유 텍스트에 합성 연락처를 넣는 반례를 적어요. <code>issue_text</code>가 허용 필드여도 그 내용에 식별 정보가 있을 수 있어요. 이후 내용 탐지와 보류 정책이 필요하며 현재 함수가 개인정보 전체를 제거한다고 주장하지 않아요.</p>
+
+<p>⑤ 서버 연결 구조를 그려요. 내부 요청 ID는 모델 호출 바깥에서 결과와 매핑하고 모델에는 필요한 분류 자료만 전달할 수 있어요. 결과 저장소와 로그에 원본 객체가 자동으로 직렬화되지 않는지도 별도 검사해야 해요.</p>
+
+<p>⑥ 필드 목적표를 보관해요. 필드명, 모델에 필요한 이유, 제외 또는 전달 결정, 자유 텍스트 여부, 재검토 조건을 적어요. 새 기능이 추가되면 전체 원본 전달로 되돌리기보다 필요한 필드의 근거를 다시 검토해요.</p>
+
+<h2>Q&amp;A</h2>
+
+<h3>Q1. 모델이 더 많은 정보를 보면 분류가 좋아지지 않나요?</h3>
+
+<p>일부 정보는 도움이 될 수 있어요.<br />
+하지만 작업과 무관한 식별 정보는 불필요한 노출을 늘릴 수 있어요.<br />
+필드 추가의 품질 이득을 같은 평가셋에서 확인하세요.<br />
+필요한 정보와 단지 사용할 수 있는 정보를 구분해요.<br />
+모든 원본을 기본 입력으로 삼지 않는 것이 출발점이에요.</p>
+
+<h3>Q2. 이메일 필드를 빼면 개인정보 처리가 끝난 건가요?</h3>
+
+<p>자유 텍스트와 메타데이터에 정보가 남을 수 있어요.<br />
+이 함수는 지정된 필드 선택만 수행해요.<br />
+본문 내용 탐지와 로그·저장 경로 검토가 별도로 필요해요.<br />
+검증 범위를 필드 최소화라고 명확히 적으세요.<br />
+전체 익명화나 규정 충족으로 확대하지 않아요.</p>
+
+<h3>Q3. 내부 ID를 빼면 결과를 어떻게 연결하나요?</h3>
+
+<p>서버가 요청 문맥에서 입력과 결과의 관계를 유지할 수 있어요.<br />
+모델이 그 ID를 직접 볼 필요가 없는 작업도 있어요.<br />
+배치라면 임시 순번을 사용하고 내부 매핑을 분리할 수 있어요.<br />
+매핑표의 접근과 보관도 관리해야 해요.<br />
+식별자 변경과 연결 정보 제거는 다른 작업이에요.</p>
+
+<h2>정리: 모델이 필요한 정보만 입력으로 조립해요</h2>
+
+<ul>
+<li>필드별 목적과 처리 단계를 나누어요.</li>
+<li>허용 목록으로 새 입력 객체를 만들어요.</li>
+<li>자유 텍스트와 로그의 잔여 정보를 따로 확인해요.</li>
+</ul>
+
+<p>이 글이 도움이 됐다면 북마크해두세요! 다음 글에서는 마스킹과 익명화를 같은 말로 쓰면 안 되는 이유를 비교해볼 거예요.</p>
+
+<h2>참고 자료</h2>
+
+<p>예제 코드·정책표·판단 사례는 설명을 위한 자체 설계입니다. 외부 운영 성과나 공식 제품 구현으로 제시하지 않습니다.</p>
+
+<p>원고 작성 기준일: 2026-09-20. 미래 게시 시 변경 가능한 제품 정보는 다시 확인하세요.</p>

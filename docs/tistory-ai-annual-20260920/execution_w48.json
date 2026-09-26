@@ -1,0 +1,7 @@
+{
+  "compiled_python_blocks": 1,
+  "valid_metadata_cases_passed": 5,
+  "invalid_metadata_cases_rejected": 16,
+  "time_plan_arithmetic_seconds": 300,
+  "scope": "Synthetic in-memory metadata only; actual file existence, claim truth, live demo, network fallback and external calls not executed"
+}

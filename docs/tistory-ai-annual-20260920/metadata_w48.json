@@ -1,0 +1,332 @@
+[
+  {
+    "id": "AI-D330-1",
+    "title": "5분 AI 프로젝트 시연 구성: 문제 하나와 확인 가능한 해결 흐름 고르기",
+    "tags": [
+      "AI시연",
+      "발표구성",
+      "문제정의",
+      "프로젝트설명",
+      "데모설계"
+    ],
+    "description": "시연의 판단 질문, 한 입력의 흐름, 시간 배분, 성공과 중단 기준의 설계.",
+    "sources": [
+      {
+        "title": "Google Technical Writing: Audience",
+        "url": "https://developers.google.com/tech-writing/one/audience"
+      },
+      {
+        "title": "Diátaxis: Tutorials",
+        "url": "https://diataxis.fr/tutorials/"
+      }
+    ],
+    "execution_status": "합성 시나리오를 이용한 시연·설명 설계 안내. 실제 발표, 청중 질문 집계, 서비스 실행, 외부 전송이나 장애 전환을 수행했다고 주장하지 않음."
+  },
+  {
+    "id": "AI-D330-2",
+    "title": "기능을 모두 보여주는 데모의 문제: 핵심 흐름과 부록 나누기",
+    "tags": [
+      "AI시연",
+      "발표구성",
+      "문제정의",
+      "프로젝트설명",
+      "데모설계"
+    ],
+    "description": "기능 목록과 문제 흐름의 차이, 화면 전환 비용, 부록의 역할, 상세 시연이 필요한 예외.",
+    "sources": [
+      {
+        "title": "Google Technical Writing: Audience",
+        "url": "https://developers.google.com/tech-writing/one/audience"
+      },
+      {
+        "title": "Diátaxis: Explanation",
+        "url": "https://diataxis.fr/explanation/"
+      }
+    ],
+    "execution_status": "합성 시나리오를 이용한 시연·설명 설계 안내. 실제 발표, 청중 질문 집계, 서비스 실행, 외부 전송이나 장애 전환을 수행했다고 주장하지 않음."
+  },
+  {
+    "id": "AI-D331-1",
+    "title": "정상·실패 시나리오 시연 준비: 입력과 기대 상태를 한 쌍으로 만들기",
+    "tags": [
+      "실패시나리오",
+      "검증근거",
+      "AI시연",
+      "재현성",
+      "테스트설계"
+    ],
+    "description": "통제된 시나리오 쌍, 실패 지점 선택, 관찰 항목, 재실행과 대체 시연 준비.",
+    "sources": [
+      {
+        "title": "Google SRE: Testing for Reliability",
+        "url": "https://sre.google/sre-book/testing-reliability/"
+      },
+      {
+        "title": "pytest: Fixtures",
+        "url": "https://docs.pytest.org/en/stable/how-to/fixtures.html"
+      }
+    ],
+    "execution_status": "합성 시나리오를 이용한 시연·설명 설계 안내. 실제 발표, 청중 질문 집계, 서비스 실행, 외부 전송이나 장애 전환을 수행했다고 주장하지 않음."
+  },
+  {
+    "id": "AI-D331-2",
+    "title": "성공 화면만 보여주는 AI 데모의 한계: 신뢰 근거를 함께 제시하기",
+    "tags": [
+      "실패시나리오",
+      "검증근거",
+      "AI시연",
+      "재현성",
+      "테스트설계"
+    ],
+    "description": "결과 화면의 증명 범위, 실행 연결, 선택된 사례의 한계, 실패와 한계의 설명 방식.",
+    "sources": [
+      {
+        "title": "Google Technical Writing: Audience",
+        "url": "https://developers.google.com/tech-writing/one/audience"
+      },
+      {
+        "title": "Google SRE: Testing for Reliability",
+        "url": "https://sre.google/sre-book/testing-reliability/"
+      }
+    ],
+    "execution_status": "합성 시나리오를 이용한 시연·설명 설계 안내. 실제 발표, 청중 질문 집계, 서비스 실행, 외부 전송이나 장애 전환을 수행했다고 주장하지 않음."
+  },
+  {
+    "id": "AI-D332-1",
+    "title": "설계 선택을 설명하는 예상 질문 만들기: 대안과 근거까지 준비하기",
+    "tags": [
+      "설계판단",
+      "예상질문",
+      "기술설명",
+      "의사결정기록",
+      "AI프로젝트"
+    ],
+    "description": "선택의 이유, 대안 비교, 검증 범위, 판단을 바꿀 조건을 포함한 답변 준비.",
+    "sources": [
+      {
+        "title": "Microsoft: Architecture decision record",
+        "url": "https://learn.microsoft.com/en-us/azure/well-architected/architect-role/architecture-decision-record"
+      },
+      {
+        "title": "Diátaxis: Explanation",
+        "url": "https://diataxis.fr/explanation/"
+      }
+    ],
+    "execution_status": "합성 시나리오를 이용한 시연·설명 설계 안내. 실제 발표, 청중 질문 집계, 서비스 실행, 외부 전송이나 장애 전환을 수행했다고 주장하지 않음."
+  },
+  {
+    "id": "AI-D332-2",
+    "title": "사용 도구와 설계 판단 설명의 차이: 기술 목록을 선택 근거로 바꾸기",
+    "tags": [
+      "설계판단",
+      "예상질문",
+      "기술설명",
+      "의사결정기록",
+      "AI프로젝트"
+    ],
+    "description": "구현 사실과 판단의 차이, 선택의 대가, 검증 근거의 역할, 청중에 맞는 설명 순서.",
+    "sources": [
+      {
+        "title": "Microsoft: Architecture decision record",
+        "url": "https://learn.microsoft.com/en-us/azure/well-architected/architect-role/architecture-decision-record"
+      },
+      {
+        "title": "Google Technical Writing: Audience",
+        "url": "https://developers.google.com/tech-writing/one/audience"
+      }
+    ],
+    "execution_status": "합성 시나리오를 이용한 시연·설명 설계 안내. 실제 발표, 청중 질문 집계, 서비스 실행, 외부 전송이나 장애 전환을 수행했다고 주장하지 않음."
+  },
+  {
+    "id": "AI-D333-1",
+    "title": "초기화부터 결과까지 시연 점검: 이전 실행의 흔적을 분리하기",
+    "tags": [
+      "시연절차",
+      "초기화",
+      "장애대응",
+      "대체시연",
+      "재현성"
+    ],
+    "description": "시작 상태 명세, 전용 자료 범위, 단계별 관찰, 반복 실행의 차이 기록.",
+    "sources": [
+      {
+        "title": "pytest: Fixtures",
+        "url": "https://docs.pytest.org/en/stable/how-to/fixtures.html"
+      },
+      {
+        "title": "Google SRE: Testing for Reliability",
+        "url": "https://sre.google/sre-book/testing-reliability/"
+      }
+    ],
+    "execution_status": "합성 시나리오를 이용한 시연·설명 설계 안내. 실제 발표, 청중 질문 집계, 서비스 실행, 외부 전송이나 장애 전환을 수행했다고 주장하지 않음."
+  },
+  {
+    "id": "AI-D333-2",
+    "title": "네트워크 장애 시 AI 데모 대처: 라이브 중단과 대체 설명 준비",
+    "tags": [
+      "시연절차",
+      "초기화",
+      "장애대응",
+      "대체시연",
+      "재현성"
+    ],
+    "description": "중단 기준, 대체 자료의 종류, 외부 작업의 불명확한 상태, 장애 이후 확인 목록.",
+    "sources": [
+      {
+        "title": "Google SRE: Testing for Reliability",
+        "url": "https://sre.google/sre-book/testing-reliability/"
+      },
+      {
+        "title": "OWASP: Logging Cheat Sheet",
+        "url": "https://cheatsheetseries.owasp.org/cheatsheets/Logging_Cheat_Sheet.html"
+      }
+    ],
+    "execution_status": "합성 시나리오를 이용한 시연·설명 설계 안내. 실제 발표, 청중 질문 집계, 서비스 실행, 외부 전송이나 장애 전환을 수행했다고 주장하지 않음."
+  },
+  {
+    "id": "AI-D334-1",
+    "title": "화면·발표 문장·증거 자료 연결하기: 시연 주장 추적표 만들기",
+    "tags": [
+      "주장검증",
+      "근거추적",
+      "구현상태",
+      "모의시연",
+      "기술커뮤니케이션"
+    ],
+    "description": "주장 단위 분리, 근거 유형, 버전 연결, 표현과 증거의 일치 검사.",
+    "sources": [
+      {
+        "title": "Google Technical Writing: Audience",
+        "url": "https://developers.google.com/tech-writing/one/audience"
+      },
+      {
+        "title": "Microsoft: Architecture decision record",
+        "url": "https://learn.microsoft.com/en-us/azure/well-architected/architect-role/architecture-decision-record"
+      }
+    ],
+    "execution_status": "합성 시나리오를 이용한 시연·설명 설계 안내. 실제 발표, 청중 질문 집계, 서비스 실행, 외부 전송이나 장애 전환을 수행했다고 주장하지 않음."
+  },
+  {
+    "id": "AI-D334-2",
+    "title": "미구현 기능을 시연에서 표시하는 방법: 설계·모의 동작·실제 실행 구분",
+    "tags": [
+      "주장검증",
+      "근거추적",
+      "구현상태",
+      "모의시연",
+      "기술커뮤니케이션"
+    ],
+    "description": "구현 상태의 분류, 화면과 말의 일치, 모의 연결의 범위, 계획과 약속의 구분.",
+    "sources": [
+      {
+        "title": "Python: unittest.mock",
+        "url": "https://docs.python.org/3/library/unittest.mock.html"
+      },
+      {
+        "title": "Diátaxis: Explanation",
+        "url": "https://diataxis.fr/explanation/"
+      }
+    ],
+    "execution_status": "합성 시나리오를 이용한 시연·설명 설계 안내. 실제 발표, 청중 질문 집계, 서비스 실행, 외부 전송이나 장애 전환을 수행했다고 주장하지 않음."
+  },
+  {
+    "id": "AI-D335-1",
+    "title": "대표 프로젝트 시연 패키지 만들기: 절차·근거·대체 경로 연결 검사",
+    "tags": [
+      "시연패키지",
+      "Python",
+      "메타데이터검사",
+      "질의응답",
+      "검증범위"
+    ],
+    "description": "시연 패키지 구성, 자료 종류와 버전, 라이브 대체 경로, 메타데이터 검사의 범위.",
+    "sources": [
+      {
+        "title": "Python: Data structures",
+        "url": "https://docs.python.org/3/tutorial/datastructures.html"
+      },
+      {
+        "title": "Python: Errors and exceptions",
+        "url": "https://docs.python.org/3/tutorial/errors.html"
+      }
+    ],
+    "execution_status": "원고 Python 메타데이터 검사 실제 실행: 정상5·오류16사례 통과. 계획시간 합계300초 확인. 실제 파일 존재·주장 진위·라이브 시연·외부 호출 검증은 미수행."
+  },
+  {
+    "id": "AI-D335-2",
+    "title": "시연 질문에 모른다고 답하는 방법: 확인 범위와 다음 경로 제시하기",
+    "tags": [
+      "시연패키지",
+      "Python",
+      "메타데이터검사",
+      "질의응답",
+      "검증범위"
+    ],
+    "description": "지식의 경계, 질문 분해, 확인 방법과 담당, 후속 답변의 범위 관리.",
+    "sources": [
+      {
+        "title": "Google Technical Writing: Audience",
+        "url": "https://developers.google.com/tech-writing/one/audience"
+      },
+      {
+        "title": "Microsoft: Architecture decision record",
+        "url": "https://learn.microsoft.com/en-us/azure/well-architected/architect-role/architecture-decision-record"
+      }
+    ],
+    "execution_status": "합성 시나리오를 이용한 시연·설명 설계 안내. 실제 발표, 청중 질문 집계, 서비스 실행, 외부 전송이나 장애 전환을 수행했다고 주장하지 않음."
+  },
+  {
+    "id": "AI-D336-1",
+    "title": "W48 프로젝트 정리: 재현 가능한 시연 자료와 검증 범위 연결하기",
+    "tags": [
+      "프로젝트회고",
+      "자가테스트",
+      "시연검증",
+      "설명검증",
+      "AI학습"
+    ],
+    "description": "시연 자료의 구성, 메타데이터 검사 결과, 사람 검토 범위, 실제 리허설 전 확인 항목.",
+    "sources": [
+      {
+        "title": "Google Technical Writing: Audience",
+        "url": "https://developers.google.com/tech-writing/one/audience"
+      },
+      {
+        "title": "Google SRE: Testing for Reliability",
+        "url": "https://sre.google/sre-book/testing-reliability/"
+      },
+      {
+        "title": "Python: Errors and exceptions",
+        "url": "https://docs.python.org/3/tutorial/errors.html"
+      }
+    ],
+    "execution_status": "원고 Python 메타데이터 검사 실제 실행: 정상5·오류16사례 통과. 계획시간 합계300초 확인. 실제 파일 존재·주장 진위·라이브 시연·외부 호출 검증은 미수행."
+  },
+  {
+    "id": "AI-D336-2",
+    "title": "W48 정리 퀴즈: 시연과 설명의 다섯 경계 판단하기",
+    "tags": [
+      "프로젝트회고",
+      "자가테스트",
+      "시연검증",
+      "설명검증",
+      "AI학습"
+    ],
+    "description": "시연 자료의 증명 범위, 실행 방식 표시, 자동 검사의 한계, 미확인 질문의 처리.",
+    "sources": [
+      {
+        "title": "Google Technical Writing: Audience",
+        "url": "https://developers.google.com/tech-writing/one/audience"
+      },
+      {
+        "title": "Google SRE: Testing for Reliability",
+        "url": "https://sre.google/sre-book/testing-reliability/"
+      },
+      {
+        "title": "Python: unittest.mock",
+        "url": "https://docs.python.org/3/library/unittest.mock.html"
+      }
+    ],
+    "execution_status": "합성 시나리오를 이용한 시연·설명 설계 안내. 실제 발표, 청중 질문 집계, 서비스 실행, 외부 전송이나 장애 전환을 수행했다고 주장하지 않음."
+  }
+]

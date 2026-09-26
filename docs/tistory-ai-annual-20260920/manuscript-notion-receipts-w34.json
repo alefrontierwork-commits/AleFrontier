@@ -1,0 +1,223 @@
+{
+  "hub": {
+    "id": "3e1ae940-8624-8103-83c2-e447140126e5",
+    "url": "https://app.notion.com/p/3e1ae9408624810383c2e447140126e5?pvs=204",
+    "properties": {
+      "title": "W34 본문 원고 · Day232~238 · 티스토리 14편"
+    }
+  },
+  "pages": [
+    {
+      "id": "3e1ae940-8624-813c-b09a-d99f789dcb81",
+      "url": "https://app.notion.com/p/3e1ae9408624813cb09ad99f789dcb81?pvs=204",
+      "properties": {
+        "title": "AI-D232-1 | 운영 로그와 감사 로그 구분하기: 성능 관측과 변경 근거의 다른 목적"
+      }
+    },
+    {
+      "id": "3e1ae940-8624-815b-9afb-dfe4cd285ccb",
+      "url": "https://app.notion.com/p/3e1ae9408624815b9afbdfe4cd285ccb?pvs=204",
+      "properties": {
+        "title": "AI-D232-2 | 모든 내용을 기록하면 감사가 쉬워질까: 필요한 근거와 원문 복사를 구분하기"
+      }
+    },
+    {
+      "id": "3e1ae940-8624-81c9-86b6-ff25e775e9d6",
+      "url": "https://app.notion.com/p/3e1ae940862481c986b6ff25e775e9d6?pvs=204",
+      "properties": {
+        "title": "AI-D233-1 | 요청·승인·변경을 공통 ID로 연결하기: 사건별 연결 무결성 검사"
+      }
+    },
+    {
+      "id": "3e1ae940-8624-8156-9491-f45dfd3c6c6d",
+      "url": "https://app.notion.com/p/3e1ae940862481569491f45dfd3c6c6d?pvs=204",
+      "properties": {
+        "title": "AI-D233-2 | 승인 기록 설계: 누가 무엇을 허용했는지 잃지 않는 범위 표현"
+      }
+    },
+    {
+      "id": "3e1ae940-8624-811b-8e26-fda8afe9f5f4",
+      "url": "https://app.notion.com/p/3e1ae9408624811b8e26fda8afe9f5f4?pvs=204",
+      "properties": {
+        "title": "AI-D234-1 | 변경 전후 요약과 실행 증거 저장하기: 필드 차이와 확인 참조를 함께 남기기"
+      }
+    },
+    {
+      "id": "3e1ae940-8624-81be-9e95-c9d3780a412a",
+      "url": "https://app.notion.com/p/3e1ae940862481be9e95c9d3780a412a?pvs=204",
+      "properties": {
+        "title": "AI-D234-2 | 성공 메시지와 실제 변경 증거: 완료 표현을 확인 범위에 맞추기"
+      }
+    },
+    {
+      "id": "3e1ae940-8624-8102-9085-db0621ed9e29",
+      "url": "https://app.notion.com/p/3e1ae940862481029085db0621ed9e29?pvs=204",
+      "properties": {
+        "title": "AI-D235-1 | 감사 로그 누락과 중복 검사하기: 사건별 필수 이벤트 수 확인"
+      }
+    },
+    {
+      "id": "3e1ae940-8624-818d-b0d5-ff5c965d3ae7",
+      "url": "https://app.notion.com/p/3e1ae9408624818db0d5ff5c965d3ae7?pvs=204",
+      "properties": {
+        "title": "AI-D235-2 | 로그 시간이 어긋날 때: 표시 시각과 사건 순서를 구분하는 방법"
+      }
+    },
+    {
+      "id": "3e1ae940-8624-8133-bebe-e29f7dfb2791",
+      "url": "https://app.notion.com/p/3e1ae94086248133bebee29f7dfb2791?pvs=204",
+      "properties": {
+        "title": "AI-D236-1 | 감사 로그 접근과 보존 정책: 누가 무엇을 얼마나 오래 볼 수 있는지 정하기"
+      }
+    },
+    {
+      "id": "3e1ae940-8624-81a6-9695-f02fd36e1cdb",
+      "url": "https://app.notion.com/p/3e1ae940862481a69695f02fd36e1cdb?pvs=204",
+      "properties": {
+        "title": "AI-D236-2 | 감사 로그 변경 탐지: 해시 연결이 알려주는 것과 보장하지 못하는 것"
+      }
+    },
+    {
+      "id": "3e1ae940-8624-81d9-ba9a-eb5da2dc2f4b",
+      "url": "https://app.notion.com/p/3e1ae940862481d9ba9aeb5da2dc2f4b?pvs=204",
+      "properties": {
+        "title": "AI-D237-1 | 실패 작업을 로그로 재구성하기: 사실·미확인·가설을 나누는 사건표"
+      }
+    },
+    {
+      "id": "3e1ae940-8624-8158-840c-c9d9232b6fbb",
+      "url": "https://app.notion.com/p/3e1ae94086248158840cc9d9232b6fbb?pvs=204",
+      "properties": {
+        "title": "AI-D237-2 | AI 원인 분석을 검토하는 방법: 모델 설명을 증거와 가설로 나누기"
+      }
+    },
+    {
+      "id": "3e1ae940-8624-8164-a415-f23041e63b39",
+      "url": "https://app.notion.com/p/3e1ae94086248164a415f23041e63b39?pvs=204",
+      "properties": {
+        "title": "AI-D238-1 | W34 감사 로그 프로젝트 정리: 사건 연결과 확인 범위를 README로 남기기"
+      }
+    },
+    {
+      "id": "3e1ae940-8624-8165-a7aa-d0e512fe1c08",
+      "url": "https://app.notion.com/p/3e1ae94086248165a7aad0e512fe1c08?pvs=204",
+      "properties": {
+        "title": "AI-D238-2 | W34 감사 로그 퀴즈: 승인·중복·시각·해시·원인 판단 점검"
+      }
+    }
+  ],
+  "readback": [
+    {
+      "id": "3e1ae940-8624-813c-b09a-d99f789dcb81",
+      "qa": 3,
+      "exercise": true,
+      "settings": true,
+      "conclusion": true,
+      "truncated": false
+    },
+    {
+      "id": "3e1ae940-8624-815b-9afb-dfe4cd285ccb",
+      "qa": 3,
+      "exercise": true,
+      "settings": true,
+      "conclusion": true,
+      "truncated": false
+    },
+    {
+      "id": "3e1ae940-8624-81c9-86b6-ff25e775e9d6",
+      "qa": 3,
+      "exercise": true,
+      "settings": true,
+      "conclusion": true,
+      "truncated": false
+    },
+    {
+      "id": "3e1ae940-8624-8156-9491-f45dfd3c6c6d",
+      "qa": 3,
+      "exercise": true,
+      "settings": true,
+      "conclusion": true,
+      "truncated": false
+    },
+    {
+      "id": "3e1ae940-8624-811b-8e26-fda8afe9f5f4",
+      "qa": 3,
+      "exercise": true,
+      "settings": true,
+      "conclusion": true,
+      "truncated": false
+    },
+    {
+      "id": "3e1ae940-8624-81be-9e95-c9d3780a412a",
+      "qa": 3,
+      "exercise": true,
+      "settings": true,
+      "conclusion": true,
+      "truncated": false
+    },
+    {
+      "id": "3e1ae940-8624-8102-9085-db0621ed9e29",
+      "qa": 3,
+      "exercise": true,
+      "settings": true,
+      "conclusion": true,
+      "truncated": false
+    },
+    {
+      "id": "3e1ae940-8624-818d-b0d5-ff5c965d3ae7",
+      "qa": 3,
+      "exercise": true,
+      "settings": true,
+      "conclusion": true,
+      "truncated": false
+    },
+    {
+      "id": "3e1ae940-8624-8133-bebe-e29f7dfb2791",
+      "qa": 3,
+      "exercise": true,
+      "settings": true,
+      "conclusion": true,
+      "truncated": false
+    },
+    {
+      "id": "3e1ae940-8624-81a6-9695-f02fd36e1cdb",
+      "qa": 3,
+      "exercise": true,
+      "settings": true,
+      "conclusion": true,
+      "truncated": false
+    },
+    {
+      "id": "3e1ae940-8624-81d9-ba9a-eb5da2dc2f4b",
+      "qa": 3,
+      "exercise": true,
+      "settings": true,
+      "conclusion": true,
+      "truncated": false
+    },
+    {
+      "id": "3e1ae940-8624-8158-840c-c9d9232b6fbb",
+      "qa": 3,
+      "exercise": true,
+      "settings": true,
+      "conclusion": true,
+      "truncated": false
+    },
+    {
+      "id": "3e1ae940-8624-8164-a415-f23041e63b39",
+      "qa": 3,
+      "exercise": true,
+      "settings": true,
+      "conclusion": true,
+      "truncated": false
+    },
+    {
+      "id": "3e1ae940-8624-8165-a7aa-d0e512fe1c08",
+      "qa": 3,
+      "exercise": true,
+      "settings": true,
+      "conclusion": true,
+      "truncated": false
+    }
+  ]
+}

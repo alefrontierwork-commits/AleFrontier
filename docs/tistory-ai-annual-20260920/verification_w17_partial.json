@@ -1,0 +1,36 @@
+{
+  "week": 17,
+  "week_complete": false,
+  "articles_checked": 2,
+  "remaining_articles": 12,
+  "checks": [
+    {
+      "id": "AI-D113-1",
+      "rule_check_passed": true,
+      "pre_qa_chars": 2941,
+      "answer_lines": [
+        5,
+        5,
+        5
+      ],
+      "inline_execution": [
+        {
+          "status": "passed",
+          "stdout": "retry policy checks passed",
+          "python": "3.12.10"
+        }
+      ]
+    },
+    {
+      "id": "AI-D113-2",
+      "rule_check_passed": true,
+      "pre_qa_chars": 2204,
+      "answer_lines": [
+        5,
+        5,
+        5
+      ],
+      "inline_execution": []
+    }
+  ]
+}

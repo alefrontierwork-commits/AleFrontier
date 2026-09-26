@@ -1,0 +1,14 @@
+{
+  "compiled_python_blocks": 4,
+  "unittest_methods_passed": 7,
+  "boolean_acceptance_mutation": "detected by test_invalid_limits",
+  "external_calls": 0,
+  "execution_method": "in-memory modules; same manuscript code",
+  "standard_jsonschema_package": "not installed; dedicated validator executed",
+  "json_boundary_cases_passed": 13,
+  "stdio_main_cases_passed": 1,
+  "stdio_scope": "in-memory stdin/stdout; PowerShell pipeline not executed",
+  "formal_schema_declarations": 2,
+  "schema_check_scope": "Python construction and JSON roundtrip passed; standard validator not executed",
+  "post_output_schema_addition_unittest_methods_passed": 7
+}

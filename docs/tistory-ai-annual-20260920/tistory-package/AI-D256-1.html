@@ -1,0 +1,108 @@
+﻿<p>총사용량이 두 배가 됐다고 요청당 처리 비용이 두 배가 된 것은 아니에요. 요청 수가 늘었을 수도 있고 재시도나 입력 길이가 늘었을 수도 있어요. 이번 글에서는 합성 시간창을 만들어 오류율과 요청당 사용량, 총사용량을 따로 계산하고 경고가 서로 다른 원인을 섞지 않는지 검사해요.</p>
+
+<blockquote>
+  <p>이 글에서 배울 내용: 총량과 단위당 값, 합성 급증 시나리오, 독립된 경고 신호, 원인과 증상의 구분.</p>
+</blockquote>
+
+<h2>급증을 읽는 세 가지 비교</h2>
+
+<h3>총사용량은 요청량의 영향을 받아요</h3>
+
+<p>요청당 사용량이 같아도 요청 수가 늘면 총사용량이 증가해요. 이 증가는 예산 관점에서 중요할 수 있지만 처리 효율이 나빠졌다는 뜻은 아니에요. 그래서 총량과 요청당 평균을 함께 보여주는 편이 좋아요. 실제 금액에는 가격과 할인, 캐시 정책 등 다른 조건이 있을 수 있어요. 이번 예제는 합성 사용 단위만 다루며 청구 비용을 계산하지 않아요.</p>
+
+<h3>오류 급증과 사용량 급증은 함께 또는 따로 나타나요</h3>
+
+<p>오류가 빠르게 반환되면 사용량은 적지만 실패 비율은 높을 수 있어요. 반대로 재시도가 많아도 최종 응답은 성공해 사용량만 늘 수 있어요. 두 지표를 같은 경고 하나로 합치면 어떤 증상이 변했는지 놓칠 수 있어요. 각 신호를 분리하고 같은 시간창에서 함께 발생했는지 확인하는 편이 좋아요. 동시 발생이 곧 인과관계라는 뜻은 아니에요.</p>
+
+<h3>합성 자료는 경고 분기를 검증해요</h3>
+
+<p>원하는 실패 조건을 작은 숫자로 만들면 규칙이 어느 상황에 반응하는지 반복 확인할 수 있어요. 정상 변동과 요청량 증가도 넣어 잘못된 경고를 비교해요. 하지만 합성 숫자에서 잘 동작한다고 실제 트래픽의 오탐률을 알 수는 없어요. 실제 분포와 기준선이 추가로 필요해요. 실습 임계값은 운영 추천값이 아니라 분기 검증용 가정이에요.</p>
+
+<h2>실습: 네 시간창의 증상을 따로 판정하기</h2>
+
+<p>① 기준 창을 요청 100건, 오류 2건, 사용량 200단위로 정해요. 다음 창에서 요청당 사용량이 기준의 1.5배를 넘으면 사용량 이상으로 표시하고 오류율 10% 초과는 별도 신호로 정해요.</p>
+
+<div class="codehilite">
+<pre><span></span><code><span class="kn">from</span><span class="w"> </span><span class="nn">math</span><span class="w"> </span><span class="kn">import</span> <span class="n">isfinite</span>
+
+<span class="k">def</span><span class="w"> </span><span class="nf">symptoms</span><span class="p">(</span><span class="n">window</span><span class="p">,</span> <span class="n">baseline_mean</span><span class="p">):</span>
+    <span class="n">requests</span><span class="p">,</span> <span class="n">errors</span><span class="p">,</span> <span class="n">usage</span> <span class="o">=</span> <span class="p">(</span><span class="n">window</span><span class="p">[</span><span class="n">key</span><span class="p">]</span> <span class="k">for</span> <span class="n">key</span> <span class="ow">in</span> <span class="p">(</span><span class="s2">&quot;requests&quot;</span><span class="p">,</span> <span class="s2">&quot;errors&quot;</span><span class="p">,</span> <span class="s2">&quot;usage&quot;</span><span class="p">))</span>
+    <span class="k">if</span> <span class="nb">any</span><span class="p">(</span><span class="nb">type</span><span class="p">(</span><span class="n">value</span><span class="p">)</span> <span class="ow">is</span> <span class="ow">not</span> <span class="nb">int</span> <span class="k">for</span> <span class="n">value</span> <span class="ow">in</span> <span class="p">(</span><span class="n">requests</span><span class="p">,</span> <span class="n">errors</span><span class="p">,</span> <span class="n">usage</span><span class="p">)):</span>
+        <span class="k">raise</span> <span class="ne">ValueError</span><span class="p">(</span><span class="s2">&quot;integer window counts required&quot;</span><span class="p">)</span>
+    <span class="k">if</span> <span class="n">requests</span> <span class="o">&lt;=</span> <span class="mi">0</span> <span class="ow">or</span> <span class="ow">not</span> <span class="mi">0</span> <span class="o">&lt;=</span> <span class="n">errors</span> <span class="o">&lt;=</span> <span class="n">requests</span> <span class="ow">or</span> <span class="n">usage</span> <span class="o">&lt;</span> <span class="mi">0</span><span class="p">:</span>
+        <span class="k">raise</span> <span class="ne">ValueError</span><span class="p">(</span><span class="s2">&quot;invalid window&quot;</span><span class="p">)</span>
+    <span class="k">if</span> <span class="ow">not</span> <span class="nb">isinstance</span><span class="p">(</span><span class="n">baseline_mean</span><span class="p">,</span> <span class="p">(</span><span class="nb">int</span><span class="p">,</span> <span class="nb">float</span><span class="p">))</span> <span class="ow">or</span> <span class="nb">isinstance</span><span class="p">(</span><span class="n">baseline_mean</span><span class="p">,</span> <span class="nb">bool</span><span class="p">)</span> <span class="ow">or</span> <span class="ow">not</span> <span class="n">isfinite</span><span class="p">(</span><span class="n">baseline_mean</span><span class="p">)</span> <span class="ow">or</span> <span class="n">baseline_mean</span> <span class="o">&lt;=</span> <span class="mi">0</span><span class="p">:</span>
+        <span class="k">raise</span> <span class="ne">ValueError</span><span class="p">(</span><span class="s2">&quot;positive baseline required&quot;</span><span class="p">)</span>
+    <span class="n">mean</span> <span class="o">=</span> <span class="n">usage</span> <span class="o">/</span> <span class="n">requests</span>
+    <span class="k">return</span> <span class="p">{</span><span class="s2">&quot;error_spike&quot;</span><span class="p">:</span> <span class="n">errors</span> <span class="o">/</span> <span class="n">requests</span> <span class="o">&gt;</span> <span class="mf">0.10</span><span class="p">,</span>
+            <span class="s2">&quot;usage_per_request_spike&quot;</span><span class="p">:</span> <span class="n">mean</span> <span class="o">&gt;</span> <span class="n">baseline_mean</span> <span class="o">*</span> <span class="mf">1.5</span><span class="p">,</span>
+            <span class="s2">&quot;mean_usage&quot;</span><span class="p">:</span> <span class="n">mean</span><span class="p">,</span> <span class="s2">&quot;total_usage&quot;</span><span class="p">:</span> <span class="n">usage</span><span class="p">}</span>
+
+<span class="n">windows</span> <span class="o">=</span> <span class="p">{</span>
+    <span class="s2">&quot;normal&quot;</span><span class="p">:</span> <span class="p">{</span><span class="s2">&quot;requests&quot;</span><span class="p">:</span> <span class="mi">100</span><span class="p">,</span> <span class="s2">&quot;errors&quot;</span><span class="p">:</span> <span class="mi">2</span><span class="p">,</span> <span class="s2">&quot;usage&quot;</span><span class="p">:</span> <span class="mi">200</span><span class="p">},</span>
+    <span class="s2">&quot;traffic_growth&quot;</span><span class="p">:</span> <span class="p">{</span><span class="s2">&quot;requests&quot;</span><span class="p">:</span> <span class="mi">200</span><span class="p">,</span> <span class="s2">&quot;errors&quot;</span><span class="p">:</span> <span class="mi">4</span><span class="p">,</span> <span class="s2">&quot;usage&quot;</span><span class="p">:</span> <span class="mi">400</span><span class="p">},</span>
+    <span class="s2">&quot;error_spike&quot;</span><span class="p">:</span> <span class="p">{</span><span class="s2">&quot;requests&quot;</span><span class="p">:</span> <span class="mi">100</span><span class="p">,</span> <span class="s2">&quot;errors&quot;</span><span class="p">:</span> <span class="mi">20</span><span class="p">,</span> <span class="s2">&quot;usage&quot;</span><span class="p">:</span> <span class="mi">200</span><span class="p">},</span>
+    <span class="s2">&quot;usage_spike&quot;</span><span class="p">:</span> <span class="p">{</span><span class="s2">&quot;requests&quot;</span><span class="p">:</span> <span class="mi">100</span><span class="p">,</span> <span class="s2">&quot;errors&quot;</span><span class="p">:</span> <span class="mi">2</span><span class="p">,</span> <span class="s2">&quot;usage&quot;</span><span class="p">:</span> <span class="mi">400</span><span class="p">},</span>
+<span class="p">}</span>
+<span class="n">result</span> <span class="o">=</span> <span class="p">{</span><span class="n">name</span><span class="p">:</span> <span class="n">symptoms</span><span class="p">(</span><span class="n">window</span><span class="p">,</span> <span class="mi">2</span><span class="p">)</span> <span class="k">for</span> <span class="n">name</span><span class="p">,</span> <span class="n">window</span> <span class="ow">in</span> <span class="n">windows</span><span class="o">.</span><span class="n">items</span><span class="p">()}</span>
+<span class="k">assert</span> <span class="n">result</span><span class="p">[</span><span class="s2">&quot;traffic_growth&quot;</span><span class="p">][</span><span class="s2">&quot;total_usage&quot;</span><span class="p">]</span> <span class="o">==</span> <span class="mi">400</span>
+<span class="k">assert</span> <span class="n">result</span><span class="p">[</span><span class="s2">&quot;traffic_growth&quot;</span><span class="p">][</span><span class="s2">&quot;usage_per_request_spike&quot;</span><span class="p">]</span> <span class="ow">is</span> <span class="kc">False</span>
+<span class="k">assert</span> <span class="n">result</span><span class="p">[</span><span class="s2">&quot;error_spike&quot;</span><span class="p">][</span><span class="s2">&quot;error_spike&quot;</span><span class="p">]</span> <span class="ow">is</span> <span class="kc">True</span>
+<span class="k">assert</span> <span class="n">result</span><span class="p">[</span><span class="s2">&quot;error_spike&quot;</span><span class="p">][</span><span class="s2">&quot;usage_per_request_spike&quot;</span><span class="p">]</span> <span class="ow">is</span> <span class="kc">False</span>
+<span class="k">assert</span> <span class="n">result</span><span class="p">[</span><span class="s2">&quot;usage_spike&quot;</span><span class="p">][</span><span class="s2">&quot;error_spike&quot;</span><span class="p">]</span> <span class="ow">is</span> <span class="kc">False</span>
+<span class="k">assert</span> <span class="n">result</span><span class="p">[</span><span class="s2">&quot;usage_spike&quot;</span><span class="p">][</span><span class="s2">&quot;usage_per_request_spike&quot;</span><span class="p">]</span> <span class="ow">is</span> <span class="kc">True</span>
+<span class="nb">print</span><span class="p">(</span><span class="n">result</span><span class="p">)</span>
+</code></pre>
+</div>
+
+<p>② 정상 창과 요청량 증가 창은 요청당 사용량이 같아요. 총량만 보고 단위당 비용 이상이라고 판단하는 것이 실패 해석이에요. 예산 총량 경고가 필요하다면 이름과 기준을 별도로 정해요.</p>
+
+<p>③ 오류 급증 창은 오류 신호만 참이고 사용량 급증 창은 사용량 신호만 참이어야 해요. 두 신호가 함께 참인 추가 창도 만들어볼 수 있어요. 각각의 분기를 분리해 검사해야 한 규칙 수정이 다른 규칙에 영향을 주는지 알 수 있어요.</p>
+
+<p>④ 요청 0건이나 오류 수가 요청 수보다 큰 입력은 지표 계산의 유효 범위 밖이에요. 이 함수는 오류를 내고 수집 상태 판단에 맡겨요. 0건을 정상 사용량으로 보고하는 흐름과 구분해요.</p>
+
+<p>⑤ 원인 조사 질문을 붙여요. 사용량 증가에는 입력 길이·재시도·모델 설정을, 오류 증가에는 실행 단계와 최근 변경을 확인할 수 있어요. 자료에 없는 원인을 확정하지 않고 필요한 근거를 적어요.</p>
+
+<p>⑥ 재사용 산출물은 네 합성 시간창과 증상별 기대값이에요. 로컬 실행은 산술과 조건 분기를 확인하며 실제 오류 사고나 청구 비용 급증을 재현한 것은 아니에요. 실제 연결에서는 기준선 수명과 자료 누락도 별도로 검증해야 해요.</p>
+
+<h2>Q&amp;A</h2>
+
+<h3>Q1. 총사용량 경고는 필요 없나요?</h3>
+
+<p>예산과 용량 관점에서는 중요할 수 있어요.<br />
+다만 요청당 효율 지표와 다른 의미로 정의해요.<br />
+요청량 증가와 단위당 증가를 함께 보여줘요.<br />
+두 신호의 대응 행동도 다를 수 있어요.<br />
+하나를 없애기보다 역할을 구분하는 것이 좋아요.</p>
+
+<h3>Q2. 사용량 증가가 재시도 때문이라고 알 수 있나요?</h3>
+
+<p>이 집계만으로 원인을 확정할 수 없어요.<br />
+요청별 시도 수와 입력 길이 같은 추가 근거가 필요해요.<br />
+모델과 도구 설정 변화도 확인할 수 있어요.<br />
+지표는 조사할 증상을 보여주는 역할이에요.<br />
+가능한 설명을 관측 사실처럼 쓰지 않아요.</p>
+
+<h3>Q3. 기준선을 고정하면 오래 사용할 수 있나요?</h3>
+
+<p>요청 분포와 기능이 바뀌면 적절하지 않을 수 있어요.<br />
+기준선의 자료와 시점을 기록해야 해요.<br />
+갱신이 이상 상태를 정상으로 흡수하지 않도록 검토해요.<br />
+고정과 이동 기준선의 장단점이 달라요.<br />
+이 예제는 고정 합성 기준으로 분기만 검사해요.</p>
+
+<h2>정리: 총량과 단위당 변화를 나눠요</h2>
+
+<ul>
+<li>요청 증가와 요청당 사용량 증가를 구분해요.</li>
+<li>오류와 사용량 신호를 독립적으로 검사해요.</li>
+<li>증상 뒤의 원인은 추가 자료로 확인해요.</li>
+</ul>
+
+<p>이 글이 도움이 됐다면 북마크해두세요! 다음 글에서는 지표가 아예 들어오지 않는 상태를 어떻게 해석할지 살펴봐요.</p>
+
+<h2>참고 자료</h2>
+
+<p>예제 코드·정책표·판단 사례는 설명을 위한 자체 설계입니다. 외부 운영 성과나 공식 제품 구현으로 제시하지 않습니다.</p>
+
+<p>원고 작성 기준일: 2026-09-20. 미래 게시 시 변경 가능한 제품 정보는 다시 확인하세요.</p>

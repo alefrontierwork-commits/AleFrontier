@@ -1,0 +1,280 @@
+[
+  {
+    "id": "AI-D099-1",
+    "title": "에이전트 상태 그래프 설계: 작업 단계와 전이 조건을 나누는 방법",
+    "tags": [
+      "AI에이전트",
+      "LLM",
+      "상태그래프",
+      "전이조건",
+      "에이전트설계"
+    ],
+    "description": "에이전트 상태 그래프를 그렸는데 실행은 여전히 긴 조건문에 묶여 있나요? 상자에 도구 이름만 적으면 그림은 생겨도 작업의 현재 위치를 설명하기 어려워요. 문의 답변을 만드는 작은 업무를 예로 들어, 상태·노드·전이를 분리한 설계 문서를 만들어볼게요.",
+    "sources": [
+      {
+        "title": "W3C SCXML의 상태와 전이 정의",
+        "url": "https://www.w3.org/TR/scxml/#Basic"
+      }
+    ],
+    "execution_status": "document_exercise; production_workflow_not_executed; structure_checks_passed"
+  },
+  {
+    "id": "AI-D099-2",
+    "title": "순차 파이프라인과 상태 그래프 비교: 에이전트 구조를 고르는 기준",
+    "tags": [
+      "AI에이전트",
+      "LLM",
+      "순차파이프라인",
+      "그래프비교",
+      "구조선택"
+    ],
+    "description": "순차 파이프라인을 상태 그래프로 바꾸면 에이전트가 자동으로 좋아질까요? 요청을 읽고 초안을 쓰고 검사하는 고정 업무라면 함수 세 개를 순서대로 호출하는 방식이 더 명확할 수 있어요. 구조를 선택할 때는 도구의 인지도보다 실제로 갈라지고 되돌아가는 경로를 먼저 …",
+    "sources": [
+      {
+        "title": "W3C SCXML의 제어 흐름 개요",
+        "url": "https://www.w3.org/TR/scxml/#Overview"
+      }
+    ],
+    "execution_status": "document_exercise; production_workflow_not_executed; structure_checks_passed"
+  },
+  {
+    "id": "AI-D100-1",
+    "title": "에이전트 라우터 구현: 분류 결과를 다음 작업에 연결하는 방법",
+    "tags": [
+      "AI에이전트",
+      "LLM",
+      "라우터",
+      "허용목록",
+      "분류결과"
+    ],
+    "description": "에이전트 라우터는 요청의 분류 결과를 실제 처리 경로로 바꾸는 장치예요. 분류 모델이 “배송 관련 같아요”라고 답하는 것만으로는 어떤 함수를 실행해야 할지 확정할 수 없어요. 허용된 분류 값과 다음 작업을 연결하는 작은 규칙부터 만들면 잘못된 도구 호출을 줄일…",
+    "sources": [
+      {
+        "title": "Python 사전의 get 메서드",
+        "url": "https://docs.python.org/3/library/stdtypes.html#dict.get"
+      }
+    ],
+    "execution_status": "inline_python_executed_passed; Python 3.12; see verification_w15.json"
+  },
+  {
+    "id": "AI-D100-2",
+    "title": "에이전트 라우팅 오류 줄이기: 모호한 요청을 처리하는 기준",
+    "tags": [
+      "AI에이전트",
+      "LLM",
+      "모호한요청",
+      "추가질문",
+      "보류상태"
+    ],
+    "description": "“배송이 늦어서 반품하고 싶어요”라는 요청은 배송 문의일까요, 반품 문의일까요? 에이전트 라우터가 무조건 하나를 고르면 사용자가 원하지 않는 처리로 이어질 수 있어요. 모호한 요청을 처리할 때는 점수가 가장 높은 분류를 고르는 것과 실행할 만큼 충분한 정보가 …",
+    "sources": [
+      {
+        "title": "W3C SCXML의 조건부 전이",
+        "url": "https://www.w3.org/TR/scxml/#transition"
+      }
+    ],
+    "execution_status": "document_exercise; production_workflow_not_executed; structure_checks_passed"
+  },
+  {
+    "id": "AI-D101-1",
+    "title": "검수 실패 시 재작성하기: 에이전트 피드백 루프 설계 방법",
+    "tags": [
+      "AI에이전트",
+      "LLM",
+      "피드백루프",
+      "재작성계약",
+      "초안버전"
+    ],
+    "description": "검수에 실패한 초안을 다시 쓰게 했는데 같은 문제가 반복되나요? 에이전트 피드백 루프에는 실패 여부뿐 아니라 고칠 위치와 확인 기준이 필요해요. 짧은 상품 안내문을 예로 들어, 검수 결과가 재작성 입력으로 이어지는 계약을 만들어볼게요.",
+    "sources": [
+      {
+        "title": "W3C SCXML의 데이터 모델과 상태 전이",
+        "url": "https://www.w3.org/TR/scxml/#data-module"
+      }
+    ],
+    "execution_status": "document_exercise; production_workflow_not_executed; structure_checks_passed"
+  },
+  {
+    "id": "AI-D101-2",
+    "title": "에이전트 재작성 횟수와 품질: 무조건 반복하면 안 되는 이유",
+    "tags": [
+      "AI에이전트",
+      "LLM",
+      "품질퇴행",
+      "반복평가",
+      "검수기준"
+    ],
+    "description": "에이전트 재작성을 다섯 번 돌렸는데 첫 초안보다 사실이 줄어든 적이 있나요? 반복은 오류를 고칠 기회이지만 새로운 오류를 추가할 기회이기도 해요. 재작성 횟수를 성과로 보고하지 않고, 각 버전에서 무엇이 개선되고 무엇이 나빠졌는지 비교하는 기준을 만들어볼게요.",
+    "sources": [
+      {
+        "title": "W3C SCXML의 상태 전이 조건",
+        "url": "https://www.w3.org/TR/scxml/#SelectingTransitions"
+      }
+    ],
+    "execution_status": "document_exercise; production_workflow_not_executed; structure_checks_passed"
+  },
+  {
+    "id": "AI-D102-1",
+    "title": "에이전트 무한 반복 방지: 최대 시도 횟수와 종료 조건 테스트",
+    "tags": [
+      "AI에이전트",
+      "LLM",
+      "반복상한",
+      "종료조건",
+      "경계테스트"
+    ],
+    "description": "에이전트가 검수 실패 후 계속 재작성하면 비용과 대기시간이 늘어날 수 있어요. 최대 시도 횟수를 두더라도 첫 작성을 포함하는지 불명확하면 실제 호출 횟수가 예상과 달라져요. 작은 반복 함수로 경계 값을 확인해보면 종료 규칙의 빈틈을 찾기 쉬워요.",
+    "sources": [
+      {
+        "title": "Python 범위와 반복에 관한 공식 문서",
+        "url": "https://docs.python.org/3/tutorial/controlflow.html#the-range-function"
+      },
+      {
+        "title": "Python 테스트의 단언 개념",
+        "url": "https://docs.python.org/3/library/unittest.html"
+      }
+    ],
+    "execution_status": "inline_python_executed_passed; Python 3.12; see verification_w15.json"
+  },
+  {
+    "id": "AI-D102-2",
+    "title": "에이전트 작업 상태 설계: 완료와 중단을 구분하는 방법",
+    "tags": [
+      "AI에이전트",
+      "LLM",
+      "완료상태",
+      "중단상태",
+      "부분산출물"
+    ],
+    "description": "에이전트 화면에 “종료됨”이라고 표시됐는데 결과물을 써도 되는지 알 수 없나요? 종료 상태 하나에 성공, 횟수 초과, 취소를 합치면 작업자는 매번 로그를 뒤져야 해요. 실행이 멈췄다는 사실과 사용자의 목적을 달성했다는 사실을 분리하면 후속 자동화도 더 명확해져요.",
+    "sources": [
+      {
+        "title": "W3C SCXML의 최종 상태",
+        "url": "https://www.w3.org/TR/scxml/#final"
+      }
+    ],
+    "execution_status": "document_exercise; production_workflow_not_executed; structure_checks_passed"
+  },
+  {
+    "id": "AI-D103-1",
+    "title": "에이전트 실행 이력 기록: 노드 책임과 상태 변경을 추적하는 방법",
+    "tags": [
+      "AI에이전트",
+      "LLM",
+      "실행이력",
+      "필드책임",
+      "상태변경"
+    ],
+    "description": "에이전트 최종 답변이 틀렸는데 어느 단계에서 정보가 바뀌었는지 찾기 어렵나요? 노드 실행 이력에 문장 전체만 쌓으면 기록은 많아도 원인을 비교하기 어려워요. 누가 어떤 필드를 읽고 바꿨는지 중심으로 기록하면 상태 변경의 책임을 확인할 수 있어요.",
+    "sources": [
+      {
+        "title": "W3C SCXML의 데이터 할당",
+        "url": "https://www.w3.org/TR/scxml/#assign"
+      }
+    ],
+    "execution_status": "document_exercise; production_workflow_not_executed; structure_checks_passed"
+  },
+  {
+    "id": "AI-D103-2",
+    "title": "에이전트 공유 상태 줄이기: 노드 간 결합을 낮추는 설계 방법",
+    "tags": [
+      "AI에이전트",
+      "LLM",
+      "공유상태",
+      "노드결합",
+      "입력계약"
+    ],
+    "description": "에이전트 공유 상태에 대화, 검색 결과, 초안, 도구 설정을 모두 넣으면 처음에는 편해 보여요. 하지만 작은 필드 변경 때문에 관계없는 노드가 깨지기 시작하면 상태가 작업 간 숨은 연결이 된 것이에요. 노드가 실제로 읽는 정보와 수정하는 정보를 분리해 변경 영…",
+    "sources": [
+      {
+        "title": "Python dataclasses의 데이터 필드 정의",
+        "url": "https://docs.python.org/3/library/dataclasses.html"
+      }
+    ],
+    "execution_status": "document_exercise; production_workflow_not_executed; structure_checks_passed"
+  },
+  {
+    "id": "AI-D104-1",
+    "title": "그래프 실행기와 순차 코드 비교: 같은 입력으로 동작을 확인하는 방법",
+    "tags": [
+      "AI에이전트",
+      "LLM",
+      "실행기비교",
+      "동등성검사",
+      "순차코드"
+    ],
+    "description": "그래프 실행기를 도입한 뒤 결과가 달라졌다면 구조가 개선된 것일까요, 조건이 바뀐 것일까요? 같은 작업을 비교하려면 입력 처리와 검수 정책부터 맞춰야 해요. 외부 모델 없이 동작하는 작은 예제로 순차 함수와 전이표 실행기가 같은 결과와 경로를 만드는지 확인해볼게요.",
+    "sources": [
+      {
+        "title": "Python 제어 흐름",
+        "url": "https://docs.python.org/3/tutorial/controlflow.html"
+      },
+      {
+        "title": "W3C SCXML의 상태 머신 기본 개념",
+        "url": "https://www.w3.org/TR/scxml/#Basic"
+      }
+    ],
+    "execution_status": "inline_python_executed_passed; Python 3.12; see verification_w15.json"
+  },
+  {
+    "id": "AI-D104-2",
+    "title": "에이전트 프레임워크 도입 기준: 유지보수 비용을 비교하는 방법",
+    "tags": [
+      "AI에이전트",
+      "LLM",
+      "프레임워크도입",
+      "유지보수",
+      "비용평가"
+    ],
+    "description": "에이전트 프레임워크의 예제를 따라 했을 때는 짧았는데 실제 업무에 붙이자 설정과 변환 코드가 늘어났나요? 도입 비용은 첫 화면을 띄우는 시간으로 끝나지 않아요. 상태 형식, 오류 추적, 업그레이드, 다른 도구로 옮길 때의 부담까지 비교해야 선택 이유를 설명할 …",
+    "sources": [
+      {
+        "title": "Python unittest의 테스트 구성 개념",
+        "url": "https://docs.python.org/3/library/unittest.html"
+      }
+    ],
+    "execution_status": "document_exercise; production_workflow_not_executed; structure_checks_passed"
+  },
+  {
+    "id": "AI-D105-1",
+    "title": "상태 그래프 프로젝트 정리: 산출물과 검증 범위를 기록하는 방법",
+    "tags": [
+      "AI에이전트",
+      "LLM",
+      "프로젝트정리",
+      "검증기록",
+      "재현성"
+    ],
+    "description": "상태 그래프 프로젝트를 마무리할 때 “동작합니다” 한 줄만 남기면 무엇을 확인했는지 알기 어려워요. 이번 주에 만든 전이표, 라우터, 반복 제어 예제는 서로 다른 부분을 다루고 있어요. 설계로만 정리한 부분과 실제로 실행한 부분을 구분해 하나의 검증 기록으로 …",
+    "sources": [
+      {
+        "title": "Python unittest의 테스트 구성과 실행",
+        "url": "https://docs.python.org/3/library/unittest.html"
+      },
+      {
+        "title": "W3C SCXML의 상태 전이 개념",
+        "url": "https://www.w3.org/TR/scxml/#Basic"
+      }
+    ],
+    "execution_status": "document_exercise; production_workflow_not_executed; structure_checks_passed"
+  },
+  {
+    "id": "AI-D105-2",
+    "title": "상태 그래프 설계 퀴즈: 라우팅·재작성·완료 조건 판단하기",
+    "tags": [
+      "AI에이전트",
+      "LLM",
+      "설계퀴즈",
+      "라우팅판단",
+      "상태점검"
+    ],
+    "description": "상태 그래프 용어는 익숙한데 실제 오류를 보면 어디를 고칠지 망설여지나요? 상황별 판단 퀴즈는 함수 이름을 외웠는지보다 어떤 근거로 경로를 선택하는지 점검하는 데 도움이 돼요. 작은 업무 흐름 하나를 읽고 서로 다른 세 오류를 찾아보는 방식으로 이번 주 내용을…",
+    "sources": [
+      {
+        "title": "W3C SCXML의 전이 선택",
+        "url": "https://www.w3.org/TR/scxml/#SelectingTransitions"
+      }
+    ],
+    "execution_status": "document_exercise; production_workflow_not_executed; structure_checks_passed"
+  }
+]

@@ -1,0 +1,348 @@
+[
+  {
+    "id": "AI-D092-1",
+    "title": "에이전트 입력과 출력 정의하기: 실행 전에 계약을 만드는 방법",
+    "tags": [
+      "에이전트계약",
+      "입출력설계",
+      "자동화",
+      "검증",
+      "AI개발"
+    ],
+    "description": "작업 범위, 입력의 필수 조건, 출력의 의미, 계약과 실제 실행을 나누는 검증 기준.",
+    "sources": [
+      {
+        "title": "JSON Schema: Object",
+        "url": "https://json-schema.org/understanding-json-schema/reference/object"
+      },
+      {
+        "title": "JSON Schema: String",
+        "url": "https://json-schema.org/understanding-json-schema/reference/string"
+      },
+      {
+        "title": "Python: Text sequence type",
+        "url": "https://docs.python.org/3/library/stdtypes.html#text-sequence-type-str"
+      }
+    ],
+    "execution_status": "계약 설계와 재현 절차. 외부 도구 및 모델 호출 없음."
+  },
+  {
+    "id": "AI-D092-2",
+    "title": "자유로운 AI 대화가 자동화에서 불안정한 이유: 응답 경계 정하기",
+    "tags": [
+      "에이전트계약",
+      "입출력설계",
+      "자동화",
+      "검증",
+      "AI개발"
+    ],
+    "description": "출력 형태의 흔들림, 생략된 값의 모호함, 안내 문장과 데이터의 분리, 엄격한 경계의 적용 범위.",
+    "sources": [
+      {
+        "title": "JSON Schema: Object",
+        "url": "https://json-schema.org/understanding-json-schema/reference/object"
+      },
+      {
+        "title": "Python: JSON encoder and decoder",
+        "url": "https://docs.python.org/3/library/json.html"
+      },
+      {
+        "title": "Anthropic: Building effective agents",
+        "url": "https://www.anthropic.com/engineering/building-effective-agents"
+      }
+    ],
+    "execution_status": "계약 설계와 재현 절차. 외부 도구 및 모델 호출 없음."
+  },
+  {
+    "id": "AI-D093-1",
+    "title": "작업 요청을 JSON Schema로 정의하기: 필드와 허용 범위 검사",
+    "tags": [
+      "JSONSchema",
+      "필수필드",
+      "입력검증",
+      "Python",
+      "API설계"
+    ],
+    "description": "스키마 버전, 필수 필드, 문자열과 수치 제한, 스키마와 예제 검사 코드의 관계.",
+    "sources": [
+      {
+        "title": "JSON Schema: Object",
+        "url": "https://json-schema.org/understanding-json-schema/reference/object"
+      },
+      {
+        "title": "JSON Schema: String",
+        "url": "https://json-schema.org/understanding-json-schema/reference/string"
+      },
+      {
+        "title": "JSON Schema: Numeric types",
+        "url": "https://json-schema.org/understanding-json-schema/reference/numeric"
+      },
+      {
+        "title": "Python jsonschema: Schema validation",
+        "url": "https://python-jsonschema.readthedocs.io/en/stable/validate/"
+      }
+    ],
+    "execution_status": "원고 코드 메모리 모듈 실행: unittest 7메서드 통과, bool 허용 변이 탐지, JSON 경계13사례·메모리 표준입출력1사례 통과. 표준 jsonschema 검증기·PowerShell 파이프·외부 모델 호출 미실행."
+  },
+  {
+    "id": "AI-D093-2",
+    "title": "필수 필드와 선택 필드 나누기: 생략·null·기본값의 차이",
+    "tags": [
+      "JSONSchema",
+      "필수필드",
+      "입력검증",
+      "Python",
+      "API설계"
+    ],
+    "description": "실행에 필요한 값, 안전한 기본값, null과 누락의 차이, 필수 조건 변경의 영향.",
+    "sources": [
+      {
+        "title": "JSON Schema: Object",
+        "url": "https://json-schema.org/understanding-json-schema/reference/object"
+      },
+      {
+        "title": "JSON Schema: Annotations",
+        "url": "https://json-schema.org/understanding-json-schema/reference/annotations"
+      }
+    ],
+    "execution_status": "계약 설계와 재현 절차. 외부 도구 및 모델 호출 없음."
+  },
+  {
+    "id": "AI-D094-1",
+    "title": "도구 실행 결과를 공통 형식으로 감싸기: 상태·데이터·오류 분리",
+    "tags": [
+      "오류처리",
+      "출력검증",
+      "도구실행",
+      "Python",
+      "자동화"
+    ],
+    "description": "공통 결과 껍데기, 상태별 필드 의미, 예상 오류와 내부 오류, 처리 결과의 검증 범위.",
+    "sources": [
+      {
+        "title": "Python: Errors and exceptions",
+        "url": "https://docs.python.org/3/tutorial/errors.html"
+      },
+      {
+        "title": "OWASP: Error Handling Cheat Sheet",
+        "url": "https://cheatsheetseries.owasp.org/cheatsheets/Error_Handling_Cheat_Sheet.html"
+      }
+    ],
+    "execution_status": "원고 코드 메모리 모듈 실행: unittest 7메서드 통과, bool 허용 변이 탐지, JSON 경계13사례·메모리 표준입출력1사례 통과. 표준 jsonschema 검증기·PowerShell 파이프·외부 모델 호출 미실행."
+  },
+  {
+    "id": "AI-D094-2",
+    "title": "빈 결과와 실행 실패 구분하기: 자동화 상태를 정확하게 해석하는 법",
+    "tags": [
+      "오류처리",
+      "출력검증",
+      "도구실행",
+      "Python",
+      "자동화"
+    ],
+    "description": "정상 빈 결과, 입력 누락, 도구 실패, 상태별 다음 행동을 결정하는 기준.",
+    "sources": [
+      {
+        "title": "JSON Schema: Object",
+        "url": "https://json-schema.org/understanding-json-schema/reference/object"
+      },
+      {
+        "title": "Python: Truth value testing",
+        "url": "https://docs.python.org/3/library/stdtypes.html#truth-value-testing"
+      }
+    ],
+    "execution_status": "계약 설계와 재현 절차. 외부 도구 및 모델 호출 없음."
+  },
+  {
+    "id": "AI-D095-1",
+    "title": "잘못된 입력을 차단하는 계약 테스트 만들기: 경계와 호출 여부 확인",
+    "tags": [
+      "계약테스트",
+      "unittest",
+      "입력검증",
+      "품질검증",
+      "Python"
+    ],
+    "description": "경계 입력 선정, 오류 코드 확인, 도구 호출 차단, 테스트가 실제 결함을 찾는지 확인하는 방법.",
+    "sources": [
+      {
+        "title": "Python: unittest",
+        "url": "https://docs.python.org/3/library/unittest.html"
+      },
+      {
+        "title": "Python: unittest.mock",
+        "url": "https://docs.python.org/3/library/unittest.mock.html"
+      }
+    ],
+    "execution_status": "원고 코드 메모리 모듈 실행: unittest 7메서드 통과, bool 허용 변이 탐지, JSON 경계13사례·메모리 표준입출력1사례 통과. 표준 jsonschema 검증기·PowerShell 파이프·외부 모델 호출 미실행."
+  },
+  {
+    "id": "AI-D095-2",
+    "title": "JSON 파싱 성공이 업무 성공은 아닌 이유: 검증을 네 단계로 나누기",
+    "tags": [
+      "계약테스트",
+      "unittest",
+      "입력검증",
+      "품질검증",
+      "Python"
+    ],
+    "description": "문법과 구조의 차이, 업무 의미 검사, 외부 효과 확인, 성공 범위를 정확하게 기록하는 기준.",
+    "sources": [
+      {
+        "title": "Python: JSON encoder and decoder",
+        "url": "https://docs.python.org/3/library/json.html"
+      },
+      {
+        "title": "JSON Schema: Object",
+        "url": "https://json-schema.org/understanding-json-schema/reference/object"
+      }
+    ],
+    "execution_status": "계약 설계와 재현 절차. 외부 도구 및 모델 호출 없음."
+  },
+  {
+    "id": "AI-D096-1",
+    "title": "작업 상태와 오류 코드 문서화하기: 다음 행동까지 연결하는 계약 표",
+    "tags": [
+      "오류코드",
+      "실행상태",
+      "로그설계",
+      "오류메시지",
+      "계약문서"
+    ],
+    "description": "상태와 코드의 역할, 결과 조합, 재시도 판단, 계약 변경 기록의 작성법.",
+    "sources": [
+      {
+        "title": "OWASP: Error Handling Cheat Sheet",
+        "url": "https://cheatsheetseries.owasp.org/cheatsheets/Error_Handling_Cheat_Sheet.html"
+      },
+      {
+        "title": "Python: Errors and exceptions",
+        "url": "https://docs.python.org/3/tutorial/errors.html"
+      }
+    ],
+    "execution_status": "계약 설계와 재현 절차. 외부 도구 및 모델 호출 없음."
+  },
+  {
+    "id": "AI-D096-2",
+    "title": "오류 메시지에 담을 정보 정하기: 사용자 안내와 진단 기록 분리",
+    "tags": [
+      "오류코드",
+      "실행상태",
+      "로그설계",
+      "오류메시지",
+      "계약문서"
+    ],
+    "description": "수정 가능한 안내, 내부 정보의 범위, 상관관계 식별자, 로그의 내용과 보관 기준.",
+    "sources": [
+      {
+        "title": "OWASP: Error Handling Cheat Sheet",
+        "url": "https://cheatsheetseries.owasp.org/cheatsheets/Error_Handling_Cheat_Sheet.html"
+      },
+      {
+        "title": "OWASP: Logging Cheat Sheet",
+        "url": "https://cheatsheetseries.owasp.org/cheatsheets/Logging_Cheat_Sheet.html"
+      }
+    ],
+    "execution_status": "계약 설계와 재현 절차. 외부 도구 및 모델 호출 없음."
+  },
+  {
+    "id": "AI-D097-1",
+    "title": "단일 에이전트 실행기 예제 묶기: JSON 입력부터 결과 반환까지",
+    "tags": [
+      "JSON",
+      "실행기",
+      "함수설계",
+      "Python",
+      "워크플로"
+    ],
+    "description": "JSON 입출력 경계, 중복 필드 거부, 입력 크기 제한, 재현 가능한 파일과 명령 구성.",
+    "sources": [
+      {
+        "title": "Python: JSON encoder and decoder",
+        "url": "https://docs.python.org/3/library/json.html"
+      },
+      {
+        "title": "Python: sys",
+        "url": "https://docs.python.org/3/library/sys.html"
+      }
+    ],
+    "execution_status": "원고 코드 메모리 모듈 실행: unittest 7메서드 통과, bool 허용 변이 탐지, JSON 경계13사례·메모리 표준입출력1사례 통과. 표준 jsonschema 검증기·PowerShell 파이프·외부 모델 호출 미실행."
+  },
+  {
+    "id": "AI-D097-2",
+    "title": "에이전트 없이 함수 호출로 충분한 작업: 복잡도를 늘리기 전 판단하기",
+    "tags": [
+      "JSON",
+      "실행기",
+      "함수설계",
+      "Python",
+      "워크플로"
+    ],
+    "description": "결정적인 작업, 불확실한 판단의 위치, 함수와 모델의 조합, 단순한 기준선을 유지하는 이유.",
+    "sources": [
+      {
+        "title": "Anthropic: Building effective agents",
+        "url": "https://www.anthropic.com/engineering/building-effective-agents"
+      },
+      {
+        "title": "Python: Defining functions",
+        "url": "https://docs.python.org/3/tutorial/controlflow.html#defining-functions"
+      }
+    ],
+    "execution_status": "계약 설계와 재현 절차. 외부 도구 및 모델 호출 없음."
+  },
+  {
+    "id": "AI-D098-1",
+    "title": "W14 프로젝트 정리: 에이전트 계약 예제의 산출물과 검증 범위",
+    "tags": [
+      "프로젝트회고",
+      "자가테스트",
+      "에이전트계약",
+      "검증기록",
+      "AI학습"
+    ],
+    "description": "네 파일의 관계, 실제 검사 근거, 스키마와 업무 규칙의 차이, 다음 확장 전에 남길 한계.",
+    "sources": [
+      {
+        "title": "JSON Schema: Object",
+        "url": "https://json-schema.org/understanding-json-schema/reference/object"
+      },
+      {
+        "title": "Python: unittest",
+        "url": "https://docs.python.org/3/library/unittest.html"
+      },
+      {
+        "title": "Python: JSON encoder and decoder",
+        "url": "https://docs.python.org/3/library/json.html"
+      }
+    ],
+    "execution_status": "원고 코드 메모리 모듈 실행: unittest 7메서드 통과, bool 허용 변이 탐지, JSON 경계13사례·메모리 표준입출력1사례 통과. 표준 jsonschema 검증기·PowerShell 파이프·외부 모델 호출 미실행."
+  },
+  {
+    "id": "AI-D098-2",
+    "title": "W14 정리 퀴즈: 에이전트 계약의 다섯 상황을 판단해보기",
+    "tags": [
+      "프로젝트회고",
+      "자가테스트",
+      "에이전트계약",
+      "검증기록",
+      "AI학습"
+    ],
+    "description": "계약에 따른 입력 판정, 정상 빈 결과, 구조와 의미 검사, 실제 실행 근거를 나누는 방법.",
+    "sources": [
+      {
+        "title": "JSON Schema: Object",
+        "url": "https://json-schema.org/understanding-json-schema/reference/object"
+      },
+      {
+        "title": "JSON Schema: Numeric types",
+        "url": "https://json-schema.org/understanding-json-schema/reference/numeric"
+      },
+      {
+        "title": "Python: unittest",
+        "url": "https://docs.python.org/3/library/unittest.html"
+      }
+    ],
+    "execution_status": "계약 설계와 재현 절차. 외부 도구 및 모델 호출 없음."
+  }
+]

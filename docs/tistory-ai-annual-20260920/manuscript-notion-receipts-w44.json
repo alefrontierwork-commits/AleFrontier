@@ -1,0 +1,223 @@
+{
+  "hub": {
+    "id": "3e1ae940-8624-813a-99ff-c3a43f82ad0b",
+    "url": "https://app.notion.com/p/3e1ae9408624813a99ffc3a43f82ad0b?pvs=204",
+    "properties": {
+      "title": "W44 본문 원고 · Day302~308 · 티스토리 14편"
+    }
+  },
+  "pages": [
+    {
+      "id": "3e1ae940-8624-8103-92fd-cba72f086359",
+      "url": "https://app.notion.com/p/3e1ae9408624810392fdcba72f086359?pvs=204",
+      "properties": {
+        "title": "AI-D302-1 | AI 자동화 효과 측정: 먼저 비교할 작업 단위를 정하기"
+      }
+    },
+    {
+      "id": "3e1ae940-8624-814e-b70e-f89c7145e872",
+      "url": "https://app.notion.com/p/3e1ae9408624814eb70ef89c7145e872?pvs=204",
+      "properties": {
+        "title": "AI-D302-2 | 쉬운 작업만 자동화한 결과 해석하기: 대상 선택의 영향을 분리하기"
+      }
+    },
+    {
+      "id": "3e1ae940-8624-81af-ad9a-ef55d7d1420e",
+      "url": "https://app.notion.com/p/3e1ae940862481afad9aef55d7d1420e?pvs=204",
+      "properties": {
+        "title": "AI-D303-1 | 자동화 시간 비교를 난이도별로 나누기: 작업 구성 변화 확인하기"
+      }
+    },
+    {
+      "id": "3e1ae940-8624-8185-a4b1-db76558adc0e",
+      "url": "https://app.notion.com/p/3e1ae94086248185a4b1db76558adc0e?pvs=204",
+      "properties": {
+        "title": "AI-D303-2 | AI 자동화 비용 기록: 검수와 오류 대응 시간을 빠뜨리지 않기"
+      }
+    },
+    {
+      "id": "3e1ae940-8624-81ee-8dde-f4ce9fe72490",
+      "url": "https://app.notion.com/p/3e1ae940862481ee8ddef4ce9fe72490?pvs=204",
+      "properties": {
+        "title": "AI-D304-1 | 자동화 운영 비용과 사람 시간 함께 보기: 가정을 드러내는 비교표"
+      }
+    },
+    {
+      "id": "3e1ae940-8624-81d7-b178-d4fd24b6292c",
+      "url": "https://app.notion.com/p/3e1ae940862481d7b178d4fd24b6292c?pvs=204",
+      "properties": {
+        "title": "AI-D304-2 | API 비용이 줄어도 총부담이 늘 수 있는 이유: 재시도와 검수 확인하기"
+      }
+    },
+    {
+      "id": "3e1ae940-8624-811a-8ab1-fdab802a5109",
+      "url": "https://app.notion.com/p/3e1ae9408624811a8ab1fdab802a5109?pvs=204",
+      "properties": {
+        "title": "AI-D305-1 | 자동화 전후 비교 점검: 누락된 작업과 달라진 조건 찾기"
+      }
+    },
+    {
+      "id": "3e1ae940-8624-81f7-8c2f-f9f20e22fcfd",
+      "url": "https://app.notion.com/p/3e1ae940862481f78c2ff9f20e22fcfd?pvs=204",
+      "properties": {
+        "title": "AI-D305-2 | 자동화 효과와 숙련 효과 구분하기: 시간이 줄어든 이유를 단정하지 않기"
+      }
+    },
+    {
+      "id": "3e1ae940-8624-81ec-ac67-cf5c72f9415b",
+      "url": "https://app.notion.com/p/3e1ae940862481ecac67cf5c72f9415b?pvs=204",
+      "properties": {
+        "title": "AI-D306-1 | 자동화 효과 평가의 한계 쓰기: 다음 측정으로 연결하는 보고서"
+      }
+    },
+    {
+      "id": "3e1ae940-8624-811a-951a-e9eaf0d20bc8",
+      "url": "https://app.notion.com/p/3e1ae9408624811a951ae9eaf0d20bc8?pvs=204",
+      "properties": {
+        "title": "AI-D306-2 | 수익으로 이어지지 않은 자동화 개선을 표현하는 법"
+      }
+    },
+    {
+      "id": "3e1ae940-8624-81ff-b697-d4fb7716dcb8",
+      "url": "https://app.notion.com/p/3e1ae940862481ffb697d4fb7716dcb8?pvs=204",
+      "properties": {
+        "title": "AI-D307-1 | 자동화 적용 성과 보고서: 주장마다 측정 기록과 범위 연결하기"
+      }
+    },
+    {
+      "id": "3e1ae940-8624-8148-bfb4-edb4978c3433",
+      "url": "https://app.notion.com/p/3e1ae94086248148bfb4edb4978c3433?pvs=204",
+      "properties": {
+        "title": "AI-D307-2 | 자동화 평가에서 실패 기록 남기기: 좋은 결과만 고르면 놓치는 것"
+      }
+    },
+    {
+      "id": "3e1ae940-8624-8146-aaac-c6c49d6015f3",
+      "url": "https://app.notion.com/p/3e1ae94086248146aaacc6c49d6015f3?pvs=204",
+      "properties": {
+        "title": "AI-D308-1 | W44 프로젝트 정리: 자동화 효과 평가의 기록과 한계 연결하기"
+      }
+    },
+    {
+      "id": "3e1ae940-8624-8102-b66f-dc65c2c6995a",
+      "url": "https://app.notion.com/p/3e1ae94086248102b66fdc65c2c6995a?pvs=204",
+      "properties": {
+        "title": "AI-D308-2 | W44 셀프 점검: 자동화 효과의 숫자를 과장 없이 읽기"
+      }
+    }
+  ],
+  "readback": [
+    {
+      "id": "3e1ae940-8624-8103-92fd-cba72f086359",
+      "qa": 3,
+      "exercise": true,
+      "settings": true,
+      "conclusion": true,
+      "truncated": false
+    },
+    {
+      "id": "3e1ae940-8624-814e-b70e-f89c7145e872",
+      "qa": 3,
+      "exercise": true,
+      "settings": true,
+      "conclusion": true,
+      "truncated": false
+    },
+    {
+      "id": "3e1ae940-8624-81af-ad9a-ef55d7d1420e",
+      "qa": 3,
+      "exercise": true,
+      "settings": true,
+      "conclusion": true,
+      "truncated": false
+    },
+    {
+      "id": "3e1ae940-8624-8185-a4b1-db76558adc0e",
+      "qa": 3,
+      "exercise": true,
+      "settings": true,
+      "conclusion": true,
+      "truncated": false
+    },
+    {
+      "id": "3e1ae940-8624-81ee-8dde-f4ce9fe72490",
+      "qa": 3,
+      "exercise": true,
+      "settings": true,
+      "conclusion": true,
+      "truncated": false
+    },
+    {
+      "id": "3e1ae940-8624-81d7-b178-d4fd24b6292c",
+      "qa": 3,
+      "exercise": true,
+      "settings": true,
+      "conclusion": true,
+      "truncated": false
+    },
+    {
+      "id": "3e1ae940-8624-811a-8ab1-fdab802a5109",
+      "qa": 3,
+      "exercise": true,
+      "settings": true,
+      "conclusion": true,
+      "truncated": false
+    },
+    {
+      "id": "3e1ae940-8624-81f7-8c2f-f9f20e22fcfd",
+      "qa": 3,
+      "exercise": true,
+      "settings": true,
+      "conclusion": true,
+      "truncated": false
+    },
+    {
+      "id": "3e1ae940-8624-81ec-ac67-cf5c72f9415b",
+      "qa": 3,
+      "exercise": true,
+      "settings": true,
+      "conclusion": true,
+      "truncated": false
+    },
+    {
+      "id": "3e1ae940-8624-811a-951a-e9eaf0d20bc8",
+      "qa": 3,
+      "exercise": true,
+      "settings": true,
+      "conclusion": true,
+      "truncated": false
+    },
+    {
+      "id": "3e1ae940-8624-81ff-b697-d4fb7716dcb8",
+      "qa": 3,
+      "exercise": true,
+      "settings": true,
+      "conclusion": true,
+      "truncated": false
+    },
+    {
+      "id": "3e1ae940-8624-8148-bfb4-edb4978c3433",
+      "qa": 3,
+      "exercise": true,
+      "settings": true,
+      "conclusion": true,
+      "truncated": false
+    },
+    {
+      "id": "3e1ae940-8624-8146-aaac-c6c49d6015f3",
+      "qa": 3,
+      "exercise": true,
+      "settings": true,
+      "conclusion": true,
+      "truncated": false
+    },
+    {
+      "id": "3e1ae940-8624-8102-b66f-dc65c2c6995a",
+      "qa": 3,
+      "exercise": true,
+      "settings": true,
+      "conclusion": true,
+      "truncated": false
+    }
+  ]
+}

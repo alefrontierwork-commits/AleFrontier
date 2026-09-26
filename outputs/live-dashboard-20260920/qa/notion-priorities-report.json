@@ -1,0 +1,18 @@
+{
+  "passed": 12,
+  "checks": [
+    "actual 167 records",
+    "snapshot notice",
+    "review count",
+    "review evidence ordering",
+    "priority navigation",
+    "search",
+    "safe source URL",
+    "DEQA deferral filter",
+    "overdue filter",
+    "XSS and URL rejection",
+    "corrupt cache recovery",
+    "mobile overflow and console"
+  ],
+  "at": "2026-09-20T11:33:15.775Z"
+}

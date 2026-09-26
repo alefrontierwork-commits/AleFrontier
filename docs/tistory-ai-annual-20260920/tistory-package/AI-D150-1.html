@@ -1,0 +1,122 @@
+﻿<p>키워드 검색 점수와 벡터 유사도는 계산 방식이 달라 그대로 크기를 비교하기 어려워요. 먼저 같은 질문과 문서 묶음에서 각각 어떤 순위를 반환하는지 기록해보세요. 이번 예제는 손으로 만든 벡터로 비교 절차를 확인하며 실제 임베딩 모델의 검색 성능을 측정하지 않아요.</p>
+
+<blockquote>
+  <p>이 글에서 배울 내용: 공통 문서 식별자, 서로 다른 점수, 코사인 계산, 비교 실험의 한계.</p>
+</blockquote>
+
+<h2>두 검색 방식을 비교하는 세 가지 조건</h2>
+
+<h3>자료와 평가 기준을 같게 맞춰요</h3>
+
+<p>키워드 방식에는 짧은 문서를 주고 벡터 방식에는 자세한 문서를 주면 공정한 비교가 어려워요. 같은 원문과 청크와 질문을 사용해요. 관련 문서 라벨도 설정을 보기 전에 정해두는 편이 좋아요. 후보 식별자가 같아야 두 결과를 연결할 수 있어요. 자료 버전이나 필터가 다르면 그 차이를 별도로 기록해요.</p>
+
+<h3>점수의 숫자를 같은 척도로 보지 않아요</h3>
+
+<p>단어 겹침 개수와 코사인 유사도는 의미와 범위가 달라요. 코사인 값이 0에서 1 사이라고 정답 확률이 되는 것은 아니에요. 임의로 두 점수를 더하면 한쪽 척도가 결과를 지배할 수 있어요. 먼저 각 방식의 순위와 적중 여부를 따로 비교해요. 실제 결합을 하려면 순위 기반 결합이나 검증된 점수 보정 같은 별도 실험이 필요해요.</p>
+
+<h3>벡터의 출처가 결과 해석을 제한해요</h3>
+
+<p>실제 임베딩 모델은 텍스트를 벡터로 변환하지만 이번 예제의 값은 사람이 직접 지정해요. 따라서 벡터 순위가 어떻게 계산되는지만 확인할 수 있어요. 사람이 만든 값으로 동의어 검색이 좋아졌다는 성능 결론을 내릴 수 없어요. 실제 비교에는 모델 식별과 버전과 전처리와 벡터 생성 조건을 기록해야 해요. 외부 API를 호출하지 않았다는 사실을 분명히 남겨요.</p>
+
+<h2>실습: 단어 점수와 합성 벡터 점수의 순위를 나란히 출력하기</h2>
+
+<p>입력은 세 영문 문서와 질문 car repair예요. 모든 벡터는 계산 확인용 수동 값이에요. retrieval_compare.py로 저장해 두 방식의 정렬과 0 벡터 처리를 검사해요.</p>
+
+<p>① 문서 식별자를 d1, d2, d3으로 고정해요. 단어 점수는 공백으로 나눈 소문자 단어의 겹침 개수예요. BM25나 한국어 형태소 검색을 구현한 것은 아니에요.</p>
+
+<div class="codehilite">
+<pre><span></span><code><span class="kn">from</span><span class="w"> </span><span class="nn">math</span><span class="w"> </span><span class="kn">import</span> <span class="n">sqrt</span><span class="p">,</span> <span class="n">isclose</span>
+
+<span class="k">def</span><span class="w"> </span><span class="nf">cosine</span><span class="p">(</span><span class="n">a</span><span class="p">,</span> <span class="n">b</span><span class="p">):</span>
+    <span class="k">if</span> <span class="nb">len</span><span class="p">(</span><span class="n">a</span><span class="p">)</span> <span class="o">!=</span> <span class="nb">len</span><span class="p">(</span><span class="n">b</span><span class="p">)</span> <span class="ow">or</span> <span class="ow">not</span> <span class="n">a</span><span class="p">:</span>
+        <span class="k">raise</span> <span class="ne">ValueError</span><span class="p">(</span><span class="s2">&quot;dimension mismatch&quot;</span><span class="p">)</span>
+    <span class="n">norm_a</span> <span class="o">=</span> <span class="n">sqrt</span><span class="p">(</span><span class="nb">sum</span><span class="p">(</span><span class="n">x</span><span class="o">*</span><span class="n">x</span> <span class="k">for</span> <span class="n">x</span> <span class="ow">in</span> <span class="n">a</span><span class="p">))</span>
+    <span class="n">norm_b</span> <span class="o">=</span> <span class="n">sqrt</span><span class="p">(</span><span class="nb">sum</span><span class="p">(</span><span class="n">x</span><span class="o">*</span><span class="n">x</span> <span class="k">for</span> <span class="n">x</span> <span class="ow">in</span> <span class="n">b</span><span class="p">))</span>
+    <span class="k">if</span> <span class="n">norm_a</span> <span class="o">==</span> <span class="mi">0</span> <span class="ow">or</span> <span class="n">norm_b</span> <span class="o">==</span> <span class="mi">0</span><span class="p">:</span>
+        <span class="k">return</span> <span class="mf">0.0</span>
+    <span class="k">return</span> <span class="nb">sum</span><span class="p">(</span><span class="n">x</span><span class="o">*</span><span class="n">y</span> <span class="k">for</span> <span class="n">x</span><span class="p">,</span> <span class="n">y</span> <span class="ow">in</span> <span class="nb">zip</span><span class="p">(</span><span class="n">a</span><span class="p">,</span> <span class="n">b</span><span class="p">))</span> <span class="o">/</span> <span class="p">(</span><span class="n">norm_a</span> <span class="o">*</span> <span class="n">norm_b</span><span class="p">)</span>
+
+<span class="k">def</span><span class="w"> </span><span class="nf">rank</span><span class="p">(</span><span class="n">scores</span><span class="p">):</span>
+    <span class="k">return</span> <span class="nb">sorted</span><span class="p">(</span><span class="n">scores</span><span class="p">,</span> <span class="n">key</span><span class="o">=</span><span class="k">lambda</span> <span class="n">ident</span><span class="p">:</span> <span class="p">(</span><span class="o">-</span><span class="n">scores</span><span class="p">[</span><span class="n">ident</span><span class="p">],</span> <span class="n">ident</span><span class="p">))</span>
+
+<span class="n">docs</span> <span class="o">=</span> <span class="p">{</span><span class="s2">&quot;d1&quot;</span><span class="p">:</span> <span class="s2">&quot;automobile maintenance guide&quot;</span><span class="p">,</span> <span class="s2">&quot;d2&quot;</span><span class="p">:</span> <span class="s2">&quot;car repair discussion&quot;</span><span class="p">,</span>
+        <span class="s2">&quot;d3&quot;</span><span class="p">:</span> <span class="s2">&quot;meeting room reservation&quot;</span><span class="p">}</span>
+<span class="n">query</span> <span class="o">=</span> <span class="s2">&quot;car repair&quot;</span>
+<span class="n">query_words</span> <span class="o">=</span> <span class="nb">set</span><span class="p">(</span><span class="n">query</span><span class="o">.</span><span class="n">split</span><span class="p">())</span>
+<span class="n">keyword</span> <span class="o">=</span> <span class="p">{</span><span class="n">ident</span><span class="p">:</span> <span class="nb">len</span><span class="p">(</span><span class="n">query_words</span> <span class="o">&amp;</span> <span class="nb">set</span><span class="p">(</span><span class="n">text</span><span class="o">.</span><span class="n">split</span><span class="p">()))</span> <span class="k">for</span> <span class="n">ident</span><span class="p">,</span> <span class="n">text</span> <span class="ow">in</span> <span class="n">docs</span><span class="o">.</span><span class="n">items</span><span class="p">()}</span>
+<span class="n">vectors</span> <span class="o">=</span> <span class="p">{</span><span class="s2">&quot;d1&quot;</span><span class="p">:</span> <span class="p">[</span><span class="mf">1.0</span><span class="p">,</span> <span class="mf">0.0</span><span class="p">],</span> <span class="s2">&quot;d2&quot;</span><span class="p">:</span> <span class="p">[</span><span class="mf">0.8</span><span class="p">,</span> <span class="mf">0.6</span><span class="p">],</span> <span class="s2">&quot;d3&quot;</span><span class="p">:</span> <span class="p">[</span><span class="mf">0.0</span><span class="p">,</span> <span class="mf">1.0</span><span class="p">]}</span>
+<span class="n">query_vector</span> <span class="o">=</span> <span class="p">[</span><span class="mf">1.0</span><span class="p">,</span> <span class="mf">0.0</span><span class="p">]</span>
+<span class="n">vector</span> <span class="o">=</span> <span class="p">{</span><span class="n">ident</span><span class="p">:</span> <span class="n">cosine</span><span class="p">(</span><span class="n">query_vector</span><span class="p">,</span> <span class="n">value</span><span class="p">)</span> <span class="k">for</span> <span class="n">ident</span><span class="p">,</span> <span class="n">value</span> <span class="ow">in</span> <span class="n">vectors</span><span class="o">.</span><span class="n">items</span><span class="p">()}</span>
+<span class="k">assert</span> <span class="n">rank</span><span class="p">(</span><span class="n">keyword</span><span class="p">)</span> <span class="o">==</span> <span class="p">[</span><span class="s2">&quot;d2&quot;</span><span class="p">,</span> <span class="s2">&quot;d1&quot;</span><span class="p">,</span> <span class="s2">&quot;d3&quot;</span><span class="p">]</span>
+<span class="k">assert</span> <span class="n">rank</span><span class="p">(</span><span class="n">vector</span><span class="p">)</span> <span class="o">==</span> <span class="p">[</span><span class="s2">&quot;d1&quot;</span><span class="p">,</span> <span class="s2">&quot;d2&quot;</span><span class="p">,</span> <span class="s2">&quot;d3&quot;</span><span class="p">]</span>
+<span class="k">assert</span> <span class="n">isclose</span><span class="p">(</span><span class="n">vector</span><span class="p">[</span><span class="s2">&quot;d1&quot;</span><span class="p">],</span> <span class="mf">1.0</span><span class="p">)</span> <span class="ow">and</span> <span class="n">isclose</span><span class="p">(</span><span class="n">vector</span><span class="p">[</span><span class="s2">&quot;d2&quot;</span><span class="p">],</span> <span class="mf">0.8</span><span class="p">)</span>
+<span class="k">assert</span> <span class="n">cosine</span><span class="p">([</span><span class="mf">0.0</span><span class="p">,</span> <span class="mf">0.0</span><span class="p">],</span> <span class="n">query_vector</span><span class="p">)</span> <span class="o">==</span> <span class="mf">0.0</span>
+<span class="k">try</span><span class="p">:</span>
+    <span class="n">cosine</span><span class="p">([</span><span class="mf">1.0</span><span class="p">],</span> <span class="n">query_vector</span><span class="p">)</span>
+<span class="k">except</span> <span class="ne">ValueError</span><span class="p">:</span>
+    <span class="k">pass</span>
+<span class="k">else</span><span class="p">:</span>
+    <span class="k">raise</span> <span class="ne">AssertionError</span><span class="p">(</span><span class="s2">&quot;dimension mismatch accepted&quot;</span><span class="p">)</span>
+<span class="k">for</span> <span class="n">ident</span> <span class="ow">in</span> <span class="n">docs</span><span class="p">:</span>
+    <span class="nb">print</span><span class="p">(</span><span class="n">ident</span><span class="p">,</span> <span class="s2">&quot;keyword=&quot;</span><span class="p">,</span> <span class="n">keyword</span><span class="p">[</span><span class="n">ident</span><span class="p">],</span> <span class="s2">&quot;synthetic_cosine=&quot;</span><span class="p">,</span> <span class="nb">round</span><span class="p">(</span><span class="n">vector</span><span class="p">[</span><span class="n">ident</span><span class="p">],</span> <span class="mi">3</span><span class="p">))</span>
+<span class="nb">print</span><span class="p">(</span><span class="s2">&quot;ranking comparison mechanics passed; no embedding model evaluated&quot;</span><span class="p">)</span>
+</code></pre>
+</div>
+
+<p>② 단어 방식의 첫 결과가 d2인지 확인해요. 질문의 두 단어가 그대로 들어 있어 점수 2를 받아요. 점수 0인 문서도 정렬표에는 남지만 실제 반환 정책에서는 제외할 수 있어요.</p>
+
+<p>③ 합성 벡터 방식의 첫 결과가 d1인지 확인해요. query_vector와 같은 방향으로 지정했기 때문이에요. 이 결과는 텍스트 의미를 모델이 이해했다는 증거가 아니라 입력한 수치에 따른 계산이에요.</p>
+
+<p>④ 같은 문서 행에 두 점수를 나란히 적어요. d2의 단어 점수 2와 코사인 0.8을 우열로 비교하지 않아요. 각각의 방식 안에서 순위와 근거 포함 여부를 평가해야 해요.</p>
+
+<p>⑤ 0 벡터와 차원 불일치를 검사해요. 0 벡터는 이 예제의 규약대로 0점을 반환하고 다른 차원은 오류예요. 실제 임베딩 오류를 무조건 0점으로 숨길지 여부는 별도 정책으로 정해야 해요.</p>
+
+<p>⑥ 실제 실험의 빈칸을 작성해요. 임베딩 모델과 버전과 전처리와 관련 문서 라벨을 채운 뒤 동일한 평가셋으로 다시 비교해요. 이번 출력은 순위 계산의 실행 증거이며 검색 품질 개선 수치가 아니에요.</p>
+
+<h2>Q&amp;A</h2>
+
+<h3>Q1. 벡터 검색이 항상 더 좋은가요?</h3>
+
+<p>질문과 자료에 따라 달라요.<br />
+정확한 코드나 고유명사에는 키워드가 유리할 수 있어요.<br />
+표현이 다른 질문에서는 다른 결과가 나올 수 있어요.<br />
+같은 평가셋으로 직접 확인하세요.<br />
+이 수동 벡터 예제로 우열을 결론 내리지 않아요.</p>
+
+<h3>Q2. 두 결과를 바로 합쳐도 되나요?</h3>
+
+<p>문서 중복과 순위 결합 규칙을 정해야 해요.<br />
+서로 다른 점수를 단순 합산하지 마세요.<br />
+순위 기반 결합도 평가가 필요해요.<br />
+결합 후 입력량과 잡음이 늘 수 있어요.<br />
+각 방식과 결합 방식의 결과를 따로 기록하세요.</p>
+
+<h3>Q3. 코사인 1이면 사실이 맞나요?</h3>
+
+<p>벡터 방향이 같다는 의미예요.<br />
+원문 내용의 진실성을 보장하지 않아요.<br />
+출처와 적용 범위와 근거 문장을 확인해야 해요.<br />
+질문에 답할 수 있는지도 별도예요.<br />
+유사도를 정답 확률로 읽지 않아요.</p>
+
+<h2>정리: 공통 자료에서 서로 다른 순위를 비교해요</h2>
+
+<ul>
+<li>문서와 질문과 필터를 같은 조건으로 맞춰요.</li>
+<li>점수 척도를 섞지 말고 순위와 적중을 비교해요.</li>
+<li>합성 벡터 계산과 실제 임베딩 평가를 구분해요.</li>
+</ul>
+
+<p>다음 글에서는 검색 결과 개수를 늘릴 때 비용과 잡음이 어떻게 달라지는지 살펴봐요. 비교 코드를 저장해두고 실제 검색 결과를 같은 식별자로 정리해보세요.</p>
+
+<p>참고 자료: <a href="https://docs.python.org/3/library/math.html">Python math</a>, <a href="https://www.elastic.co/docs/reference/elasticsearch/rest-apis/reciprocal-rank-fusion">Elastic 순위 결합</a>, <a href="https://nlp.stanford.edu/IR-book/html/htmledition/evaluation-of-ranked-retrieval-results-1.html">Stanford 순위 검색 평가</a>.</p>
+
+<h2>참고 자료</h2>
+
+<ul>
+<li><a href="https://docs.python.org/3/library/math.html">Python math</a></li>
+<li><a href="https://www.elastic.co/docs/reference/elasticsearch/rest-apis/reciprocal-rank-fusion">Elastic 순위 결합</a></li>
+<li><a href="https://nlp.stanford.edu/IR-book/html/htmledition/evaluation-of-ranked-retrieval-results-1.html">Stanford 순위 검색 평가</a></li>
+</ul>
+
+<p>원고 작성 기준일: 2026-09-20. 미래 게시 시 변경 가능한 제품 정보는 다시 확인하세요.</p>

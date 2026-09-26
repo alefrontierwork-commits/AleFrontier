@@ -1,0 +1,135 @@
+﻿<p>사람과 모델의 판정이 80퍼센트 일치한다고 해도 나머지 20퍼센트의 의미는 서로 다를 수 있어요. 잘못된 답안을 통과시켰는지, 괜찮은 답안을 탈락시켰는지에 따라 조치가 달라져요. 이번에는 보류를 분모에서 어떻게 다룰지 명시하고 불일치 방향을 분류하는 코드를 만들어요.</p>
+
+<blockquote>
+  <p>이 글에서 배울 내용: 판정 일치율의 분모, 불일치 방향 분류, 보류와 오류의 구분을 배워요.</p>
+</blockquote>
+
+<h2>개념: 일치율 옆에 오류의 방향을 놓아요</h2>
+
+<h3>1. 비교 가능한 사례부터 정의해요</h3>
+
+<p>사람과 모델이 모두 통과 또는 실패로 판정한 사례는 이진 판정 비교에 사용할 수 있어요.<br />
+어느 한쪽이 보류했다면 같은 이진 비교에 억지로 넣지 않고 별도 집계해요.<br />
+이렇게 제외한 사례 수를 숨기면 일치율만 높아 보일 수 있으므로 전체 수와 비교 가능 수를 함께 보고해요.<br />
+비교 가능한 사례가 하나도 없으면 일치율은 계산하지 않고 값 없음으로 표시해요.<br />
+보류 정책이 달라지면 분모도 바뀌므로 다른 실행과 비교할 때 그 조건을 확인해야 해요.</p>
+
+<h3>2. 과대 통과와 과대 탈락을 나누어요</h3>
+
+<p>사람 기준이 실패인데 모델이 통과로 판정한 경우를 이 예제에서는 과대 통과로 분류해요.<br />
+사람 기준이 통과인데 모델이 실패로 판정하면 과대 탈락으로 분류해요.<br />
+두 표현은 사람 판정을 비교 기준으로 사용했다는 뜻이며 사람이 반드시 옳다는 보장은 아니에요.<br />
+실제 조치는 원문과 기준을 다시 읽고 어느 쪽의 해석이 타당한지 확인한 뒤 결정해요.<br />
+업무에 따라 두 오류의 영향이 다르므로 같은 개수의 불일치라도 우선순위가 달라질 수 있어요.</p>
+
+<h3>3. 집계 다음에 사례별 검토가 있어요</h3>
+
+<p>불일치 목록은 판정 프롬프트의 어떤 부분을 고칠지 찾는 출발점이에요.<br />
+예를 들어 근거 없는 날짜를 모델만 허용한다면 사실 추가 금지 기준이 충분히 구체적인지 검토해요.<br />
+하지만 결과를 본 뒤 모든 불일치를 모델 오류로 처리하면 사람 기준의 문제를 놓칠 수 있어요.<br />
+기준 수정과 판정 수정의 이유를 분리해서 남기고 이전 결과도 보존해요.<br />
+변경된 기준으로 재평가했다면 새로운 버전의 결과로 관리해야 비교의 의미가 유지돼요.</p>
+
+<h2>실습: 합성 판정 여섯 개의 불일치를 분류해요</h2>
+
+<p>① 아래 코드를 <code>judge_disagreements.py</code>로 저장해요. 상태는 <code>pass</code>, <code>fail</code>, <code>hold</code>만 허용하고, 사람 또는 모델의 보류가 있는 행은 이진 일치율에서 제외해요. 원본 사례 ID는 중복을 허용하지 않아요.</p>
+
+<div class="codehilite">
+<pre><span></span><code><span class="k">def</span><span class="w"> </span><span class="nf">summarize</span><span class="p">(</span><span class="n">rows</span><span class="p">):</span>
+    <span class="n">ids</span> <span class="o">=</span> <span class="p">[</span><span class="n">row</span><span class="p">[</span><span class="s2">&quot;id&quot;</span><span class="p">]</span> <span class="k">for</span> <span class="n">row</span> <span class="ow">in</span> <span class="n">rows</span><span class="p">]</span>
+    <span class="k">if</span> <span class="nb">len</span><span class="p">(</span><span class="n">ids</span><span class="p">)</span> <span class="o">!=</span> <span class="nb">len</span><span class="p">(</span><span class="nb">set</span><span class="p">(</span><span class="n">ids</span><span class="p">)):</span>
+        <span class="k">raise</span> <span class="ne">ValueError</span><span class="p">(</span><span class="s2">&quot;duplicate case ID&quot;</span><span class="p">)</span>
+    <span class="n">result</span> <span class="o">=</span> <span class="p">{</span><span class="s2">&quot;total&quot;</span><span class="p">:</span> <span class="nb">len</span><span class="p">(</span><span class="n">rows</span><span class="p">),</span> <span class="s2">&quot;comparable&quot;</span><span class="p">:</span> <span class="mi">0</span><span class="p">,</span> <span class="s2">&quot;agreements&quot;</span><span class="p">:</span> <span class="mi">0</span><span class="p">,</span>
+              <span class="s2">&quot;over_accept&quot;</span><span class="p">:</span> <span class="p">[],</span> <span class="s2">&quot;over_reject&quot;</span><span class="p">:</span> <span class="p">[],</span> <span class="s2">&quot;held&quot;</span><span class="p">:</span> <span class="p">[]}</span>
+    <span class="n">allowed</span> <span class="o">=</span> <span class="p">{</span><span class="s2">&quot;pass&quot;</span><span class="p">,</span> <span class="s2">&quot;fail&quot;</span><span class="p">,</span> <span class="s2">&quot;hold&quot;</span><span class="p">}</span>
+    <span class="k">for</span> <span class="n">row</span> <span class="ow">in</span> <span class="n">rows</span><span class="p">:</span>
+        <span class="n">human</span><span class="p">,</span> <span class="n">model</span> <span class="o">=</span> <span class="n">row</span><span class="p">[</span><span class="s2">&quot;human&quot;</span><span class="p">],</span> <span class="n">row</span><span class="p">[</span><span class="s2">&quot;model&quot;</span><span class="p">]</span>
+        <span class="k">if</span> <span class="n">human</span> <span class="ow">not</span> <span class="ow">in</span> <span class="n">allowed</span> <span class="ow">or</span> <span class="n">model</span> <span class="ow">not</span> <span class="ow">in</span> <span class="n">allowed</span><span class="p">:</span>
+            <span class="k">raise</span> <span class="ne">ValueError</span><span class="p">(</span><span class="s2">&quot;unknown judgment&quot;</span><span class="p">)</span>
+        <span class="k">if</span> <span class="s2">&quot;hold&quot;</span> <span class="ow">in</span> <span class="p">(</span><span class="n">human</span><span class="p">,</span> <span class="n">model</span><span class="p">):</span>
+            <span class="n">result</span><span class="p">[</span><span class="s2">&quot;held&quot;</span><span class="p">]</span><span class="o">.</span><span class="n">append</span><span class="p">(</span><span class="n">row</span><span class="p">[</span><span class="s2">&quot;id&quot;</span><span class="p">])</span>
+            <span class="k">continue</span>
+        <span class="n">result</span><span class="p">[</span><span class="s2">&quot;comparable&quot;</span><span class="p">]</span> <span class="o">+=</span> <span class="mi">1</span>
+        <span class="k">if</span> <span class="n">human</span> <span class="o">==</span> <span class="n">model</span><span class="p">:</span>
+            <span class="n">result</span><span class="p">[</span><span class="s2">&quot;agreements&quot;</span><span class="p">]</span> <span class="o">+=</span> <span class="mi">1</span>
+        <span class="k">elif</span> <span class="n">model</span> <span class="o">==</span> <span class="s2">&quot;pass&quot;</span><span class="p">:</span>
+            <span class="n">result</span><span class="p">[</span><span class="s2">&quot;over_accept&quot;</span><span class="p">]</span><span class="o">.</span><span class="n">append</span><span class="p">(</span><span class="n">row</span><span class="p">[</span><span class="s2">&quot;id&quot;</span><span class="p">])</span>
+        <span class="k">else</span><span class="p">:</span>
+            <span class="n">result</span><span class="p">[</span><span class="s2">&quot;over_reject&quot;</span><span class="p">]</span><span class="o">.</span><span class="n">append</span><span class="p">(</span><span class="n">row</span><span class="p">[</span><span class="s2">&quot;id&quot;</span><span class="p">])</span>
+    <span class="n">n</span> <span class="o">=</span> <span class="n">result</span><span class="p">[</span><span class="s2">&quot;comparable&quot;</span><span class="p">]</span>
+    <span class="n">result</span><span class="p">[</span><span class="s2">&quot;agreement_rate&quot;</span><span class="p">]</span> <span class="o">=</span> <span class="n">result</span><span class="p">[</span><span class="s2">&quot;agreements&quot;</span><span class="p">]</span> <span class="o">/</span> <span class="n">n</span> <span class="k">if</span> <span class="n">n</span> <span class="k">else</span> <span class="kc">None</span>
+    <span class="k">return</span> <span class="n">result</span>
+
+<span class="n">rows</span> <span class="o">=</span> <span class="p">[{</span><span class="s2">&quot;id&quot;</span><span class="p">:</span> <span class="s2">&quot;j1&quot;</span><span class="p">,</span> <span class="s2">&quot;human&quot;</span><span class="p">:</span> <span class="s2">&quot;pass&quot;</span><span class="p">,</span> <span class="s2">&quot;model&quot;</span><span class="p">:</span> <span class="s2">&quot;pass&quot;</span><span class="p">},</span>
+        <span class="p">{</span><span class="s2">&quot;id&quot;</span><span class="p">:</span> <span class="s2">&quot;j2&quot;</span><span class="p">,</span> <span class="s2">&quot;human&quot;</span><span class="p">:</span> <span class="s2">&quot;fail&quot;</span><span class="p">,</span> <span class="s2">&quot;model&quot;</span><span class="p">:</span> <span class="s2">&quot;fail&quot;</span><span class="p">},</span>
+        <span class="p">{</span><span class="s2">&quot;id&quot;</span><span class="p">:</span> <span class="s2">&quot;j3&quot;</span><span class="p">,</span> <span class="s2">&quot;human&quot;</span><span class="p">:</span> <span class="s2">&quot;fail&quot;</span><span class="p">,</span> <span class="s2">&quot;model&quot;</span><span class="p">:</span> <span class="s2">&quot;pass&quot;</span><span class="p">},</span>
+        <span class="p">{</span><span class="s2">&quot;id&quot;</span><span class="p">:</span> <span class="s2">&quot;j4&quot;</span><span class="p">,</span> <span class="s2">&quot;human&quot;</span><span class="p">:</span> <span class="s2">&quot;pass&quot;</span><span class="p">,</span> <span class="s2">&quot;model&quot;</span><span class="p">:</span> <span class="s2">&quot;fail&quot;</span><span class="p">},</span>
+        <span class="p">{</span><span class="s2">&quot;id&quot;</span><span class="p">:</span> <span class="s2">&quot;j5&quot;</span><span class="p">,</span> <span class="s2">&quot;human&quot;</span><span class="p">:</span> <span class="s2">&quot;hold&quot;</span><span class="p">,</span> <span class="s2">&quot;model&quot;</span><span class="p">:</span> <span class="s2">&quot;pass&quot;</span><span class="p">},</span>
+        <span class="p">{</span><span class="s2">&quot;id&quot;</span><span class="p">:</span> <span class="s2">&quot;j6&quot;</span><span class="p">,</span> <span class="s2">&quot;human&quot;</span><span class="p">:</span> <span class="s2">&quot;pass&quot;</span><span class="p">,</span> <span class="s2">&quot;model&quot;</span><span class="p">:</span> <span class="s2">&quot;hold&quot;</span><span class="p">}]</span>
+<span class="n">report</span> <span class="o">=</span> <span class="n">summarize</span><span class="p">(</span><span class="n">rows</span><span class="p">)</span>
+<span class="k">assert</span> <span class="n">report</span><span class="p">[</span><span class="s2">&quot;total&quot;</span><span class="p">]</span> <span class="o">==</span> <span class="mi">6</span> <span class="ow">and</span> <span class="n">report</span><span class="p">[</span><span class="s2">&quot;comparable&quot;</span><span class="p">]</span> <span class="o">==</span> <span class="mi">4</span>
+<span class="k">assert</span> <span class="n">report</span><span class="p">[</span><span class="s2">&quot;agreement_rate&quot;</span><span class="p">]</span> <span class="o">==</span> <span class="mf">0.5</span>
+<span class="k">assert</span> <span class="n">report</span><span class="p">[</span><span class="s2">&quot;over_accept&quot;</span><span class="p">]</span> <span class="o">==</span> <span class="p">[</span><span class="s2">&quot;j3&quot;</span><span class="p">]</span> <span class="ow">and</span> <span class="n">report</span><span class="p">[</span><span class="s2">&quot;over_reject&quot;</span><span class="p">]</span> <span class="o">==</span> <span class="p">[</span><span class="s2">&quot;j4&quot;</span><span class="p">]</span>
+<span class="k">assert</span> <span class="n">report</span><span class="p">[</span><span class="s2">&quot;held&quot;</span><span class="p">]</span> <span class="o">==</span> <span class="p">[</span><span class="s2">&quot;j5&quot;</span><span class="p">,</span> <span class="s2">&quot;j6&quot;</span><span class="p">]</span>
+<span class="k">assert</span> <span class="n">summarize</span><span class="p">([])[</span><span class="s2">&quot;agreement_rate&quot;</span><span class="p">]</span> <span class="ow">is</span> <span class="kc">None</span>
+<span class="k">assert</span> <span class="n">summarize</span><span class="p">(</span><span class="n">rows</span><span class="p">[</span><span class="mi">4</span><span class="p">:])[</span><span class="s2">&quot;agreement_rate&quot;</span><span class="p">]</span> <span class="ow">is</span> <span class="kc">None</span>
+<span class="nb">print</span><span class="p">(</span><span class="s2">&quot;synthetic agreement: 2/4 comparable; 2 held; over-accept j3; over-reject j4&quot;</span><span class="p">)</span>
+</code></pre>
+</div>
+
+<p>② <code>python judge_disagreements.py</code>를 실행해요. 전체 여섯 개 중 비교 가능한 네 개에서 두 개가 일치하고 보류 관련 사례 두 개가 분리되는지 확인해요. 이는 합성 입력의 집계 검증이며 실제 사람과 모델의 일치도를 측정한 결과는 아니에요.</p>
+
+<p>③ 전체 여섯 개를 분모로 사용해 일치율을 계산하는 다른 정책과 비교해요. 두 정책은 서로 다른 질문에 답하므로 숫자가 달라져도 단순 계산 오류라고 단정하지 않아요. 문제는 분모를 쓰지 않고 같은 지표인 것처럼 비교하는 것이며, 해결은 전체 수와 제외 수를 명시하는 거예요.</p>
+
+<p>④ <code>j3</code>과 <code>j4</code>의 원문 검토 칸을 만들어요. 사람 근거, 모델 근거, 적용 기준, 최종 조치가 필요해요. 합성 입력에는 원문이 없으므로 어느 판정이 옳았는지는 미확인으로 남겨요.</p>
+
+<p>⑤ 보류 사례의 이유를 별도로 수집할 계획을 세워요. 자료 부족인지 기준의 모호함인지 구분하면 다음 수정 작업이 달라져요. 보류를 없애려고 모델이 반드시 점수를 내게 하는 방식은 불확실성을 숨길 수 있어요.</p>
+
+<p>⑥ 코드와 집계 결과, 사례별 검토 틀을 저장해요. 검증 기준은 빈 입력과 전부 보류인 입력에서 나눗셈 오류 없이 값 없음을 반환하는 것이에요. 실제 데이터에 적용할 때는 사람 기준의 작성 과정과 모델·프롬프트 버전도 연결하세요.</p>
+
+<h2>Q&amp;A</h2>
+
+<h3>Q1. 보류를 빼면 일치율이 부풀지 않나요?</h3>
+
+<p>쉬운 사례만 남을 가능성이 있어요.<br />
+그래서 보류 수와 비율을 함께 보고해요.<br />
+전체 대비 비교 가능한 범위를 보여주세요.<br />
+보류 이유별 분포도 확인해요.<br />
+다른 실행과 같은 정책인지 대조해요.</p>
+
+<h3>Q2. 과대 통과는 무조건 모델 오류인가요?</h3>
+
+<p>현재 사람 기준과 다르다는 뜻이에요.<br />
+사람 기준이 틀렸을 수도 있어요.<br />
+원문과 기준을 다시 검토하세요.<br />
+최종 조치 이유를 기록해요.<br />
+단순 집계와 의미 판정을 구분해요.</p>
+
+<h3>Q3. 일치율만 보고 판정기를 고를 수 있나요?</h3>
+
+<p>업무에 중요한 오류 유형을 함께 봐야 해요.<br />
+보류가 많은지도 확인하세요.<br />
+사례 구성과 기준 품질도 중요해요.<br />
+비용과 시간은 실제로 측정해요.<br />
+사용 범위를 검증 자료에 맞추어요.</p>
+
+<h2>정리: 같은 불일치도 방향에 따라 조치가 달라요</h2>
+
+<ul>
+<li>전체 수와 비교 가능한 분모를 함께 적어요.</li>
+<li>과대 통과·과대 탈락·보류를 분리해요.</li>
+<li>집계 이후 원문 근거를 검토해요.</li>
+</ul>
+
+<p>다음 글에서는 판정하기 어려운 사례를 보류하는 규칙을 정리해요. 이 집계 코드와 검토 틀을 함께 저장해두세요.</p>
+
+<p>참고 자료: <a href="https://docs.python.org/3/library/stdtypes.html">Python 기본 자료형</a>, <a href="https://www.anthropic.com/engineering/demystifying-evals-for-ai-agents">Anthropic 에이전트 평가</a>.</p>
+
+<h2>참고 자료</h2>
+
+<ul>
+<li><a href="https://docs.python.org/3/library/stdtypes.html">Python 기본 자료형</a></li>
+<li><a href="https://www.anthropic.com/engineering/demystifying-evals-for-ai-agents">Anthropic 에이전트 평가</a></li>
+</ul>
+
+<p>원고 작성 기준일: 2026-09-20. 미래 게시 시 변경 가능한 제품 정보는 다시 확인하세요.</p>

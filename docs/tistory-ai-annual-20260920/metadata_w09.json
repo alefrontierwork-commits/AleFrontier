@@ -1,0 +1,352 @@
+[
+  {
+    "id": "AI-D057-1",
+    "title": "임베딩이란? 문장을 숫자로 바꾸어 검색하는 이유",
+    "tags": [
+      "임베딩",
+      "벡터",
+      "의미검색",
+      "RAG",
+      "AI입문"
+    ],
+    "description": "문장을 숫자 벡터로 표현하는 임베딩의 역할과 같은 모델·원문·버전 정보를 관리해야 하는 이유를 알아봅니다.",
+    "sources": [
+      {
+        "title": "Sentence Transformers 의미 유사도 안내",
+        "url": "https://www.sbert.net/docs/sentence_transformer/usage/semantic_textual_similarity.html"
+      },
+      {
+        "title": "Sentence Transformers 의미 검색 안내",
+        "url": "https://www.sbert.net/examples/sentence_transformer/applications/semantic-search/README.html"
+      }
+    ],
+    "execution_status": "공식 자료 확인 및 원고 구조·규칙 검사 완료. 실제 임베딩·생성 모델 호출과 앱 실습은 미실행."
+  },
+  {
+    "id": "AI-D057-2",
+    "title": "벡터 유사도 이해하기: 가까운 문장이 정답은 아닌 이유",
+    "tags": [
+      "코사인유사도",
+      "벡터거리",
+      "Python",
+      "임베딩",
+      "검색점수"
+    ],
+    "description": "두 차원 장난감 벡터로 코사인 유사도를 계산하고 영벡터·차원 불일치와 점수 해석의 한계를 확인합니다.",
+    "sources": [
+      {
+        "title": "Sentence Transformers 유사도 함수 안내",
+        "url": "https://www.sbert.net/docs/package_reference/util/similarity.html"
+      },
+      {
+        "title": "Python math 공식 문서",
+        "url": "https://docs.python.org/3/library/math.html"
+      }
+    ],
+    "execution_status": "원고 Python 블록 실행: 코사인 3개 수치와 빈 벡터·차원 불일치·영벡터·비유한값 4개 오류 검사 통과. 실제 임베딩 모델 호출 없음."
+  },
+  {
+    "id": "AI-D058-1",
+    "title": "벡터 데이터베이스란? 유사한 문서 후보를 찾는 저장소",
+    "tags": [
+      "벡터DB",
+      "검색인덱스",
+      "메타데이터",
+      "HNSW",
+      "RAG"
+    ],
+    "description": "벡터 저장소의 문서 ID·인덱스·근사 검색·메타데이터 역할을 가상 안내문으로 이해합니다.",
+    "sources": [
+      {
+        "title": "Chroma 질의와 필터 공식 안내",
+        "url": "https://docs.trychroma.com/docs/querying-collections/query-and-get"
+      },
+      {
+        "title": "HNSW 근사 최근접 이웃 검색 연구",
+        "url": "https://arxiv.org/abs/1603.09320"
+      }
+    ],
+    "execution_status": "공식 자료 확인 및 원고 구조·규칙 검사 완료. 실제 임베딩·생성 모델 호출과 앱 실습은 미실행."
+  },
+  {
+    "id": "AI-D058-2",
+    "title": "벡터DB 없이 파일 검색해도 될까? 작은 RAG의 시작 기준",
+    "tags": [
+      "파일검색",
+      "키워드검색",
+      "벡터검색",
+      "RAG",
+      "검색설계"
+    ],
+    "description": "벡터DB가 필수인지 판단하기 위해 작은 파일 검색 기준선과 운영 요구를 나누어 비교합니다.",
+    "sources": [
+      {
+        "title": "Sentence Transformers 직접 의미 검색 예제",
+        "url": "https://www.sbert.net/examples/sentence_transformer/applications/semantic-search/README.html"
+      },
+      {
+        "title": "Chroma 질의·메타데이터·문서 필터 안내",
+        "url": "https://docs.trychroma.com/docs/querying-collections/query-and-get"
+      }
+    ],
+    "execution_status": "공식 자료 확인 및 원고 구조·규칙 검사 완료. 실제 임베딩·생성 모델 호출과 앱 실습은 미실행."
+  },
+  {
+    "id": "AI-D059-1",
+    "title": "RAG란? 검색한 내 문서를 근거로 답변을 만드는 구조",
+    "tags": [
+      "RAG",
+      "검색증강생성",
+      "문서검색",
+      "근거인용",
+      "AI입문"
+    ],
+    "description": "문서 준비에서 검색·근거 전달·답변 생성·보류까지 RAG의 입력과 출력 흐름을 연결합니다.",
+    "sources": [
+      {
+        "title": "검색 증강 생성 원 논문",
+        "url": "https://arxiv.org/abs/2005.11401"
+      },
+      {
+        "title": "Sentence Transformers 의미 검색 흐름",
+        "url": "https://www.sbert.net/examples/sentence_transformer/applications/semantic-search/README.html"
+      }
+    ],
+    "execution_status": "공식 자료 확인 및 원고 구조·규칙 검사 완료. 실제 임베딩·생성 모델 호출과 앱 실습은 미실행."
+  },
+  {
+    "id": "AI-D059-2",
+    "title": "RAG의 한계: 문서를 연결해도 잘못된 답변이 생기는 이유",
+    "tags": [
+      "RAG한계",
+      "환각",
+      "프롬프트주입",
+      "근거검증",
+      "검색오류"
+    ],
+    "description": "RAG에서도 남는 자료 오류·검색 누락·과도한 해석·문서 안 지시문 문제를 사례로 분류합니다.",
+    "sources": [
+      {
+        "title": "검색 증강 생성 연구",
+        "url": "https://arxiv.org/abs/2005.11401"
+      },
+      {
+        "title": "OWASP 프롬프트 주입 설명",
+        "url": "https://genai.owasp.org/llmrisk/llm01-prompt-injection/"
+      }
+    ],
+    "execution_status": "공식 자료 확인 및 원고 구조·규칙 검사 완료. 실제 임베딩·생성 모델 호출과 앱 실습은 미실행."
+  },
+  {
+    "id": "AI-D060-1",
+    "title": "Python으로 작은 RAG 만들기: 텍스트 파일 검색과 답변 생성 연결",
+    "tags": [
+      "PythonRAG",
+      "Ollama",
+      "임베딩API",
+      "텍스트검색",
+      "로컬AI"
+    ],
+    "description": "짧은 텍스트 파일을 임베딩하고 후보 검색 후 사람이 근거를 확인하여 답변을 생성하는 예제를 구성합니다.",
+    "sources": [
+      {
+        "title": "Ollama 임베딩 API",
+        "url": "https://docs.ollama.com/api/embed"
+      },
+      {
+        "title": "Ollama 생성 API",
+        "url": "https://docs.ollama.com/api/generate"
+      },
+      {
+        "title": "Ollama embeddinggemma 모델 안내",
+        "url": "https://ollama.com/library/embeddinggemma"
+      }
+    ],
+    "execution_status": "원고 코드 구문 및 코사인 검사, 파일·사용자 입력·모델 호출을 모의한 9개 RAG 분기와 HTTP 직렬화 검사 통과. 실제 모델 검색·생성·성능은 미실행."
+  },
+  {
+    "id": "AI-D060-2",
+    "title": "RAG 청킹 방법: 문서를 나눌 때 조건과 예외를 지키기",
+    "tags": [
+      "청킹",
+      "RAG",
+      "문서분할",
+      "검색품질",
+      "근거추적"
+    ],
+    "description": "제목·조건·예외가 끊기지 않도록 문서를 나누고 겹침과 원문 위치, 버전 갱신을 설계합니다.",
+    "sources": [
+      {
+        "title": "Sentence Transformers 의미 검색과 문서 표현",
+        "url": "https://www.sbert.net/examples/sentence_transformer/applications/semantic-search/README.html"
+      },
+      {
+        "title": "Ollama 임베딩 입력 길이와 truncate 설정",
+        "url": "https://docs.ollama.com/api/embed"
+      },
+      {
+        "title": "Chroma 메타데이터 조건 질의",
+        "url": "https://docs.trychroma.com/docs/querying-collections/query-and-get"
+      }
+    ],
+    "execution_status": "공식 자료 확인 및 원고 구조·규칙 검사 완료. 실제 임베딩·생성 모델 호출과 앱 실습은 미실행."
+  },
+  {
+    "id": "AI-D061-1",
+    "title": "RAG 검색 오류 진단: 엉뚱한 문서가 나오는 원인 찾기",
+    "tags": [
+      "RAG검색",
+      "검색오류",
+      "메타데이터",
+      "재정렬",
+      "임베딩"
+    ],
+    "description": "기대 문서 존재 여부와 필터·임베딩 조건을 확인한 뒤 후보 포함과 순서 문제를 구분합니다.",
+    "sources": [
+      {
+        "title": "Chroma ID 조회와 조건 질의",
+        "url": "https://docs.trychroma.com/docs/querying-collections/query-and-get"
+      },
+      {
+        "title": "Sentence Transformers 검색 후 재정렬",
+        "url": "https://www.sbert.net/examples/sentence_transformer/applications/retrieve_rerank/README.html"
+      }
+    ],
+    "execution_status": "공식 자료 확인 및 원고 구조·규칙 검사 완료. 실제 임베딩·생성 모델 호출과 앱 실습은 미실행."
+  },
+  {
+    "id": "AI-D061-2",
+    "title": "RAG 검색은 맞았는데 답변이 틀릴 때 확인할 것",
+    "tags": [
+      "RAG답변",
+      "근거검증",
+      "인용검사",
+      "프롬프트",
+      "오류진단"
+    ],
+    "description": "검색 이후 실제 생성 입력과 조건 보존, 인용의 내용 지원 여부를 단계별로 대조합니다.",
+    "sources": [
+      {
+        "title": "Ollama 생성 API의 system·prompt 입력",
+        "url": "https://docs.ollama.com/api/generate"
+      },
+      {
+        "title": "검색 증강 생성 연구",
+        "url": "https://arxiv.org/abs/2005.11401"
+      }
+    ],
+    "execution_status": "공식 자료 확인 및 원고 구조·규칙 검사 완료. 실제 임베딩·생성 모델 호출과 앱 실습은 미실행."
+  },
+  {
+    "id": "AI-D062-1",
+    "title": "RAG와 파인튜닝 차이: 지식 검색과 모델 학습을 구분하기",
+    "tags": [
+      "RAG",
+      "파인튜닝",
+      "모델학습",
+      "지식갱신",
+      "AI설계"
+    ],
+    "description": "최신 근거 부족과 반복되는 행동 문제를 나누어 RAG·지시 개선·파인튜닝의 선택 순서를 정합니다.",
+    "sources": [
+      {
+        "title": "Hugging Face 사전 학습 모델 파인튜닝 안내",
+        "url": "https://huggingface.co/docs/transformers/training"
+      },
+      {
+        "title": "검색 증강 생성 연구",
+        "url": "https://arxiv.org/abs/2005.11401"
+      }
+    ],
+    "execution_status": "공식 자료 확인 및 원고 구조·규칙 검사 완료. 실제 임베딩·생성 모델 호출과 앱 실습은 미실행."
+  },
+  {
+    "id": "AI-D062-2",
+    "title": "RAG와 파인튜닝을 함께 쓰기: 역할과 검증을 나누는 방법",
+    "tags": [
+      "RAG",
+      "파인튜닝",
+      "평가설계",
+      "모델버전",
+      "검색학습"
+    ],
+    "description": "검색과 추가 학습의 역할을 나누고 같은 근거·평가 질문으로 조합 효과를 검토하는 설계표를 만듭니다.",
+    "sources": [
+      {
+        "title": "Hugging Face 파인튜닝 안내",
+        "url": "https://huggingface.co/docs/transformers/training"
+      },
+      {
+        "title": "Sentence Transformers 검색 후 재정렬 구조",
+        "url": "https://www.sbert.net/examples/sentence_transformer/applications/retrieve_rerank/README.html"
+      },
+      {
+        "title": "검색 증강 생성 원 논문",
+        "url": "https://arxiv.org/abs/2005.11401"
+      },
+      {
+        "title": "RAFT: 검색 자료를 활용하는 도메인 RAG 학습 연구",
+        "url": "https://arxiv.org/abs/2403.10131"
+      }
+    ],
+    "execution_status": "공식 자료 확인 및 원고 구조·규칙 검사 완료. 실제 임베딩·생성 모델 호출과 앱 실습은 미실행."
+  },
+  {
+    "id": "AI-D063-1",
+    "title": "RAG 미니 프로젝트 점검: 입력부터 근거와 답변까지 확인하기",
+    "tags": [
+      "RAG체크리스트",
+      "재현성",
+      "검색평가",
+      "답변평가",
+      "프로젝트정리"
+    ],
+    "description": "원문·모델·검색 ID·답변·오류를 연결해 RAG 미니 프로젝트의 실행 범위와 미구현 기능을 점검합니다.",
+    "sources": [
+      {
+        "title": "Ollama 임베딩 API 입력 검사 조건",
+        "url": "https://docs.ollama.com/api/embed"
+      },
+      {
+        "title": "Ollama 생성 API",
+        "url": "https://docs.ollama.com/api/generate"
+      },
+      {
+        "title": "Sentence Transformers 의미 검색",
+        "url": "https://www.sbert.net/examples/sentence_transformer/applications/semantic-search/README.html"
+      }
+    ],
+    "execution_status": "공식 자료 확인 및 원고 구조·규칙 검사 완료. 실제 임베딩·생성 모델 호출과 앱 실습은 미실행."
+  },
+  {
+    "id": "AI-D063-2",
+    "title": "AI 도구 활용 복습: 문서·코드·로컬·RAG를 상황에 맞게 고르기",
+    "tags": [
+      "AI도구복습",
+      "문서요약",
+      "코드검증",
+      "로컬AI",
+      "RAG"
+    ],
+    "description": "5~9주차를 문서·코드·로컬·반복 검색·형식 오류의 다섯 상황으로 복습하고 선택 이유를 설명합니다.",
+    "sources": [
+      {
+        "title": "ChatGPT 문서와 도구 활용 안내",
+        "url": "https://learn.chatgpt.com/docs/use-chatgpt"
+      },
+      {
+        "title": "VS Code AI 코드 제안 안내",
+        "url": "https://code.visualstudio.com/docs/editing/ai-powered-suggestions"
+      },
+      {
+        "title": "LM Studio 오프라인 동작 범위",
+        "url": "https://lmstudio.ai/docs/app/offline"
+      },
+      {
+        "title": "검색 증강 생성 연구",
+        "url": "https://arxiv.org/abs/2005.11401"
+      }
+    ],
+    "execution_status": "공식 자료 확인 및 원고 구조·규칙 검사 완료. 실제 임베딩·생성 모델 호출과 앱 실습은 미실행."
+  }
+]

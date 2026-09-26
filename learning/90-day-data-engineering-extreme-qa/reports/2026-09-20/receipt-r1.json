@@ -1,0 +1,11 @@
+{
+  "execution_key": "DEQA-2026-09-20",
+  "version": "r1",
+  "mail_status": "sent",
+  "message_id": "1a0bdcc3c46009c4",
+  "sent_confirmed_at": "2026-09-20T16:51:14+09:00",
+  "notion_page_id": "3e1ae940-8624-819b-b56e-cf236b0f49c7",
+  "status": "blocked",
+  "elapsed_to_send_seconds": 423,
+  "notion_delivery_readback": "pending"
+}

@@ -1,0 +1,223 @@
+{
+  "hub": {
+    "id": "3e1ae940-8624-8136-97ab-c5f743831e97",
+    "url": "https://app.notion.com/p/3e1ae9408624813697abc5f743831e97?pvs=204",
+    "properties": {
+      "title": "W45 본문 원고 · Day309~315 · 티스토리 14편"
+    }
+  },
+  "pages": [
+    {
+      "id": "3e1ae940-8624-818d-ba3d-d64523984a89",
+      "url": "https://app.notion.com/p/3e1ae9408624818dba3dd64523984a89?pvs=204",
+      "properties": {
+        "title": "AI-D309-1 | AI 프로젝트 저장소 정리: 학습 순서와 사용 목적을 함께 보여주기"
+      }
+    },
+    {
+      "id": "3e1ae940-8624-814f-9601-c973656df5b3",
+      "url": "https://app.notion.com/p/3e1ae9408624814f9601c973656df5b3?pvs=204",
+      "properties": {
+        "title": "AI-D309-2 | 프로젝트 폴더 구조 평가: 폴더 수보다 찾는 경로 확인하기"
+      }
+    },
+    {
+      "id": "3e1ae940-8624-811b-8c0c-e5bff8f8927c",
+      "url": "https://app.notion.com/p/3e1ae9408624811b8c0ce5bff8f8927c?pvs=204",
+      "properties": {
+        "title": "AI-D310-1 | 프로젝트 실행 안내 작성: 입력·출력·명령을 한 흐름으로 연결하기"
+      }
+    },
+    {
+      "id": "3e1ae940-8624-818e-b19c-c1933c8ede4a",
+      "url": "https://app.notion.com/p/3e1ae9408624818eb19cc1933c8ede4a?pvs=204",
+      "properties": {
+        "title": "AI-D310-2 | 설치 안내의 숨은 환경 가정 찾기: 내 컴퓨터에서만 되는 설명 고치기"
+      }
+    },
+    {
+      "id": "3e1ae940-8624-81de-b6b7-dd94671c3914",
+      "url": "https://app.notion.com/p/3e1ae940862481deb6b7dd94671c3914?pvs=204",
+      "properties": {
+        "title": "AI-D311-1 | 프로젝트 의존성 분리하기: 공통 패키지와 개별 요구 조건 정리"
+      }
+    },
+    {
+      "id": "3e1ae940-8624-8162-9c0c-c71d043481e4",
+      "url": "https://app.notion.com/p/3e1ae940862481629c0cc71d043481e4?pvs=204",
+      "properties": {
+        "title": "AI-D311-2 | 의존성 업데이트와 재현성: 최신 버전으로 바꾸기 전에 비교할 것"
+      }
+    },
+    {
+      "id": "3e1ae940-8624-814d-91e7-d15b08d27fe3",
+      "url": "https://app.notion.com/p/3e1ae9408624814d91e7d15b08d27fe3?pvs=204",
+      "properties": {
+        "title": "AI-D312-1 | 새 가상환경에서 대표 예제 재실행하기: 재현 범위를 확인하는 작은 검사"
+      }
+    },
+    {
+      "id": "3e1ae940-8624-813a-ae21-f1dffc3982d2",
+      "url": "https://app.notion.com/p/3e1ae9408624813aae21f1dffc3982d2?pvs=204",
+      "properties": {
+        "title": "AI-D312-2 | 프로젝트 재현 실패 기록법: 실패 단계와 미실행 검사를 구분하기"
+      }
+    },
+    {
+      "id": "3e1ae940-8624-81a2-b0cb-e94eb95ddb92",
+      "url": "https://app.notion.com/p/3e1ae940862481a2b0cbe94eb95ddb92?pvs=204",
+      "properties": {
+        "title": "AI-D313-1 | AI 프로젝트 유지 상태 표시하기: 실행 확인과 알려진 한계 구분"
+      }
+    },
+    {
+      "id": "3e1ae940-8624-81b4-932e-e4508bcd80ca",
+      "url": "https://app.notion.com/p/3e1ae940862481b4932ee4508bcd80ca?pvs=204",
+      "properties": {
+        "title": "AI-D313-2 | 오래된 AI 실험 정리 기준: 삭제와 보관을 판단하기 전에 확인할 것"
+      }
+    },
+    {
+      "id": "3e1ae940-8624-8138-b86e-e31d59613361",
+      "url": "https://app.notion.com/p/3e1ae94086248138b86ee31d59613361?pvs=204",
+      "properties": {
+        "title": "AI-D314-1 | 포트폴리오 저장소 인덱스 점검: 실행 가능한 항목을 찾게 만들기"
+      }
+    },
+    {
+      "id": "3e1ae940-8624-8103-b647-eef8195a264b",
+      "url": "https://app.notion.com/p/3e1ae94086248103b647eef8195a264b?pvs=204",
+      "properties": {
+        "title": "AI-D314-2 | 실행 증거와 스크린샷 연결하기: 화면만으로 확인할 수 없는 조건 남기기"
+      }
+    },
+    {
+      "id": "3e1ae940-8624-81dd-a354-f091eae652dc",
+      "url": "https://app.notion.com/p/3e1ae940862481dda354f091eae652dc?pvs=204",
+      "properties": {
+        "title": "AI-D315-1 | W45 프로젝트 정리: 다시 실행할 수 있는 저장소의 조건 점검하기"
+      }
+    },
+    {
+      "id": "3e1ae940-8624-8138-8456-e3e89ee8f6dd",
+      "url": "https://app.notion.com/p/3e1ae940862481388456e3e89ee8f6dd?pvs=204",
+      "properties": {
+        "title": "AI-D315-2 | W45 셀프 점검: 프로젝트 재현과 기록 상태 판단하기"
+      }
+    }
+  ],
+  "readback": [
+    {
+      "id": "3e1ae940-8624-818d-ba3d-d64523984a89",
+      "qa": 3,
+      "exercise": true,
+      "settings": true,
+      "conclusion": true,
+      "truncated": false
+    },
+    {
+      "id": "3e1ae940-8624-814f-9601-c973656df5b3",
+      "qa": 3,
+      "exercise": true,
+      "settings": true,
+      "conclusion": true,
+      "truncated": false
+    },
+    {
+      "id": "3e1ae940-8624-811b-8c0c-e5bff8f8927c",
+      "qa": 3,
+      "exercise": true,
+      "settings": true,
+      "conclusion": true,
+      "truncated": false
+    },
+    {
+      "id": "3e1ae940-8624-818e-b19c-c1933c8ede4a",
+      "qa": 3,
+      "exercise": true,
+      "settings": true,
+      "conclusion": true,
+      "truncated": false
+    },
+    {
+      "id": "3e1ae940-8624-81de-b6b7-dd94671c3914",
+      "qa": 3,
+      "exercise": true,
+      "settings": true,
+      "conclusion": true,
+      "truncated": false
+    },
+    {
+      "id": "3e1ae940-8624-8162-9c0c-c71d043481e4",
+      "qa": 3,
+      "exercise": true,
+      "settings": true,
+      "conclusion": true,
+      "truncated": false
+    },
+    {
+      "id": "3e1ae940-8624-814d-91e7-d15b08d27fe3",
+      "qa": 3,
+      "exercise": true,
+      "settings": true,
+      "conclusion": true,
+      "truncated": false
+    },
+    {
+      "id": "3e1ae940-8624-813a-ae21-f1dffc3982d2",
+      "qa": 3,
+      "exercise": true,
+      "settings": true,
+      "conclusion": true,
+      "truncated": false
+    },
+    {
+      "id": "3e1ae940-8624-81a2-b0cb-e94eb95ddb92",
+      "qa": 3,
+      "exercise": true,
+      "settings": true,
+      "conclusion": true,
+      "truncated": false
+    },
+    {
+      "id": "3e1ae940-8624-81b4-932e-e4508bcd80ca",
+      "qa": 3,
+      "exercise": true,
+      "settings": true,
+      "conclusion": true,
+      "truncated": false
+    },
+    {
+      "id": "3e1ae940-8624-8138-b86e-e31d59613361",
+      "qa": 3,
+      "exercise": true,
+      "settings": true,
+      "conclusion": true,
+      "truncated": false
+    },
+    {
+      "id": "3e1ae940-8624-8103-b647-eef8195a264b",
+      "qa": 3,
+      "exercise": true,
+      "settings": true,
+      "conclusion": true,
+      "truncated": false
+    },
+    {
+      "id": "3e1ae940-8624-81dd-a354-f091eae652dc",
+      "qa": 3,
+      "exercise": true,
+      "settings": true,
+      "conclusion": true,
+      "truncated": false
+    },
+    {
+      "id": "3e1ae940-8624-8138-8456-e3e89ee8f6dd",
+      "qa": 3,
+      "exercise": true,
+      "settings": true,
+      "conclusion": true,
+      "truncated": false
+    }
+  ]
+}

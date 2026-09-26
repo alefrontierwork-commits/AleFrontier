@@ -1,0 +1,254 @@
+[
+  {
+    "id": "AI-D330-1",
+    "pre_qa_chars": 1955,
+    "concept_count": 4,
+    "qa_count": 3,
+    "answer_lines": [
+      5,
+      5,
+      5
+    ],
+    "exercise_count": 1,
+    "steps_present": true,
+    "rule_check_passed": true,
+    "advisories": [
+      "연도 일관성: '2026년' 기준 표기 없음",
+      "UI 경로 표기: '[메뉴] → [옵션]' 형식 경로 없음"
+    ]
+  },
+  {
+    "id": "AI-D330-2",
+    "pre_qa_chars": 1935,
+    "concept_count": 4,
+    "qa_count": 3,
+    "answer_lines": [
+      5,
+      5,
+      5
+    ],
+    "exercise_count": 1,
+    "steps_present": true,
+    "rule_check_passed": true,
+    "advisories": [
+      "연도 일관성: '2026년' 기준 표기 없음",
+      "UI 경로 표기: '[메뉴] → [옵션]' 형식 경로 없음"
+    ]
+  },
+  {
+    "id": "AI-D331-1",
+    "pre_qa_chars": 1925,
+    "concept_count": 4,
+    "qa_count": 3,
+    "answer_lines": [
+      5,
+      5,
+      5
+    ],
+    "exercise_count": 1,
+    "steps_present": true,
+    "rule_check_passed": true,
+    "advisories": [
+      "연도 일관성: '2026년' 기준 표기 없음",
+      "UI 경로 표기: '[메뉴] → [옵션]' 형식 경로 없음"
+    ]
+  },
+  {
+    "id": "AI-D331-2",
+    "pre_qa_chars": 1893,
+    "concept_count": 4,
+    "qa_count": 3,
+    "answer_lines": [
+      5,
+      5,
+      5
+    ],
+    "exercise_count": 1,
+    "steps_present": true,
+    "rule_check_passed": true,
+    "advisories": [
+      "연도 일관성: '2026년' 기준 표기 없음",
+      "UI 경로 표기: '[메뉴] → [옵션]' 형식 경로 없음"
+    ]
+  },
+  {
+    "id": "AI-D332-1",
+    "pre_qa_chars": 1888,
+    "concept_count": 4,
+    "qa_count": 3,
+    "answer_lines": [
+      5,
+      5,
+      5
+    ],
+    "exercise_count": 1,
+    "steps_present": true,
+    "rule_check_passed": true,
+    "advisories": [
+      "연도 일관성: '2026년' 기준 표기 없음",
+      "UI 경로 표기: '[메뉴] → [옵션]' 형식 경로 없음"
+    ]
+  },
+  {
+    "id": "AI-D332-2",
+    "pre_qa_chars": 1905,
+    "concept_count": 4,
+    "qa_count": 3,
+    "answer_lines": [
+      5,
+      5,
+      5
+    ],
+    "exercise_count": 1,
+    "steps_present": true,
+    "rule_check_passed": true,
+    "advisories": [
+      "연도 일관성: '2026년' 기준 표기 없음",
+      "UI 경로 표기: '[메뉴] → [옵션]' 형식 경로 없음"
+    ]
+  },
+  {
+    "id": "AI-D333-1",
+    "pre_qa_chars": 1916,
+    "concept_count": 4,
+    "qa_count": 3,
+    "answer_lines": [
+      5,
+      5,
+      5
+    ],
+    "exercise_count": 1,
+    "steps_present": true,
+    "rule_check_passed": true,
+    "advisories": [
+      "연도 일관성: '2026년' 기준 표기 없음",
+      "UI 경로 표기: '[메뉴] → [옵션]' 형식 경로 없음"
+    ]
+  },
+  {
+    "id": "AI-D333-2",
+    "pre_qa_chars": 1921,
+    "concept_count": 4,
+    "qa_count": 3,
+    "answer_lines": [
+      5,
+      5,
+      5
+    ],
+    "exercise_count": 1,
+    "steps_present": true,
+    "rule_check_passed": true,
+    "advisories": [
+      "연도 일관성: '2026년' 기준 표기 없음",
+      "UI 경로 표기: '[메뉴] → [옵션]' 형식 경로 없음"
+    ]
+  },
+  {
+    "id": "AI-D334-1",
+    "pre_qa_chars": 1882,
+    "concept_count": 4,
+    "qa_count": 3,
+    "answer_lines": [
+      5,
+      5,
+      5
+    ],
+    "exercise_count": 1,
+    "steps_present": true,
+    "rule_check_passed": true,
+    "advisories": [
+      "연도 일관성: '2026년' 기준 표기 없음",
+      "UI 경로 표기: '[메뉴] → [옵션]' 형식 경로 없음"
+    ]
+  },
+  {
+    "id": "AI-D334-2",
+    "pre_qa_chars": 1920,
+    "concept_count": 4,
+    "qa_count": 3,
+    "answer_lines": [
+      5,
+      5,
+      5
+    ],
+    "exercise_count": 1,
+    "steps_present": true,
+    "rule_check_passed": true,
+    "advisories": [
+      "연도 일관성: '2026년' 기준 표기 없음",
+      "UI 경로 표기: '[메뉴] → [옵션]' 형식 경로 없음"
+    ]
+  },
+  {
+    "id": "AI-D335-1",
+    "pre_qa_chars": 3943,
+    "concept_count": 4,
+    "qa_count": 3,
+    "answer_lines": [
+      5,
+      5,
+      5
+    ],
+    "exercise_count": 1,
+    "steps_present": true,
+    "rule_check_passed": true,
+    "advisories": [
+      "연도 일관성: '2026년' 기준 표기 없음",
+      "UI 경로 표기: '[메뉴] → [옵션]' 형식 경로 없음"
+    ]
+  },
+  {
+    "id": "AI-D335-2",
+    "pre_qa_chars": 1861,
+    "concept_count": 4,
+    "qa_count": 3,
+    "answer_lines": [
+      5,
+      5,
+      5
+    ],
+    "exercise_count": 1,
+    "steps_present": true,
+    "rule_check_passed": true,
+    "advisories": [
+      "연도 일관성: '2026년' 기준 표기 없음",
+      "UI 경로 표기: '[메뉴] → [옵션]' 형식 경로 없음"
+    ]
+  },
+  {
+    "id": "AI-D336-1",
+    "pre_qa_chars": 2028,
+    "concept_count": 4,
+    "qa_count": 3,
+    "answer_lines": [
+      5,
+      5,
+      5
+    ],
+    "exercise_count": 1,
+    "steps_present": true,
+    "rule_check_passed": true,
+    "advisories": [
+      "연도 일관성: '2026년' 기준 표기 없음",
+      "UI 경로 표기: '[메뉴] → [옵션]' 형식 경로 없음"
+    ]
+  },
+  {
+    "id": "AI-D336-2",
+    "pre_qa_chars": 1984,
+    "concept_count": 4,
+    "qa_count": 3,
+    "answer_lines": [
+      5,
+      5,
+      5
+    ],
+    "exercise_count": 1,
+    "steps_present": true,
+    "rule_check_passed": true,
+    "advisories": [
+      "연도 일관성: '2026년' 기준 표기 없음",
+      "UI 경로 표기: '[메뉴] → [옵션]' 형식 경로 없음"
+    ]
+  }
+]

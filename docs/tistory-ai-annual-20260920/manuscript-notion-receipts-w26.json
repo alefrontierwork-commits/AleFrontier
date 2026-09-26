@@ -1,0 +1,223 @@
+{
+  "hub": {
+    "id": "3e1ae940-8624-8131-a14e-c43d7e2f2cd8",
+    "url": "https://app.notion.com/p/3e1ae94086248131a14ec43d7e2f2cd8?pvs=204",
+    "properties": {
+      "title": "W26 본문 원고 · Day176~182 · 티스토리 14편"
+    }
+  },
+  "pages": [
+    {
+      "id": "3e1ae940-8624-8102-a053-d4204572f6fe",
+      "url": "https://app.notion.com/p/3e1ae94086248102a053d4204572f6fe?pvs=204",
+      "properties": {
+        "title": "AI-D176-1 | AI 초안 파이프라인 통합하기: 구성요소보다 입출력 계약을 먼저 연결해요"
+      }
+    },
+    {
+      "id": "3e1ae940-8624-81dc-99be-f4f7e3b6a940",
+      "url": "https://app.notion.com/p/3e1ae940862481dc99bef4f7e3b6a940?pvs=204",
+      "properties": {
+        "title": "AI-D176-2 | 통합 전에 불필요한 에이전트 줄이기: 각 단계가 바꾸는 결과를 확인해요"
+      }
+    },
+    {
+      "id": "3e1ae940-8624-813e-8e42-cb6ebb5ab25a",
+      "url": "https://app.notion.com/p/3e1ae9408624813e8e42cb6ebb5ab25a?pvs=204",
+      "properties": {
+        "title": "AI-D177-1 | 입력부터 검수까지 실행 이력 연결하기: 요청 ID와 산출물 해시로 흐름 확인하기"
+      }
+    },
+    {
+      "id": "3e1ae940-8624-8192-92bb-c86b3ddb3356",
+      "url": "https://app.notion.com/p/3e1ae9408624819292bbc86b3ddb3356?pvs=204",
+      "properties": {
+        "title": "AI-D177-2 | 부분별 테스트가 전체 성공을 보장하지 않는 이유: 연결 지점의 실패를 확인해요"
+      }
+    },
+    {
+      "id": "3e1ae940-8624-8173-bf10-d96ee6fcef71",
+      "url": "https://app.notion.com/p/3e1ae94086248173bf10d96ee6fcef71?pvs=204",
+      "properties": {
+        "title": "AI-D178-1 | 메모리와 검색을 연결한 초안 파이프라인: 허용 문서가 없으면 보류해요"
+      }
+    },
+    {
+      "id": "3e1ae940-8624-812b-b1d5-e3a8ec3c905d",
+      "url": "https://app.notion.com/p/3e1ae9408624812bb1d5e3a8ec3c905d?pvs=204",
+      "properties": {
+        "title": "AI-D178-2 | AI 자동화 범위를 작게 시작하기: 초안 생성과 외부 실행을 나누는 이유"
+      }
+    },
+    {
+      "id": "3e1ae940-8624-81a8-9d47-c38092d95619",
+      "url": "https://app.notion.com/p/3e1ae940862481a89d47c38092d95619?pvs=204",
+      "properties": {
+        "title": "AI-D179-1 | 중단·재개·승인 거절 통합 검사: 초안 상태와 승인 대상을 함께 확인해요"
+      }
+    },
+    {
+      "id": "3e1ae940-8624-81cb-a45d-c7aece229318",
+      "url": "https://app.notion.com/p/3e1ae940862481cba45dc7aece229318?pvs=204",
+      "properties": {
+        "title": "AI-D179-2 | 외부 서비스를 모사한 통합 테스트의 한계: 가짜 성공 응답 뒤에 남는 조건"
+      }
+    },
+    {
+      "id": "3e1ae940-8624-81e1-a90e-fd7de6e95b67",
+      "url": "https://app.notion.com/p/3e1ae940862481e1a90efd7de6e95b67?pvs=204",
+      "properties": {
+        "title": "AI-D180-1 | 미니 시스템 재현 안내 만들기: 입력·설정·예상 결과를 한 묶음으로 남겨요"
+      }
+    },
+    {
+      "id": "3e1ae940-8624-8146-8bd4-e5b5de89ae5f",
+      "url": "https://app.notion.com/p/3e1ae940862481468bd4e5b5de89ae5f?pvs=204",
+      "properties": {
+        "title": "AI-D180-2 | 실행 로그가 없는 AI 성과를 포트폴리오에 쓰는 법: 구현과 관찰을 구분해요"
+      }
+    },
+    {
+      "id": "3e1ae940-8624-81f1-94e1-ccb7656c6f97",
+      "url": "https://app.notion.com/p/3e1ae940862481f194e1ccb7656c6f97?pvs=204",
+      "properties": {
+        "title": "AI-D181-1 | Q2 AI 시스템 검증 보고서 만들기: 품질·비용·실패의 측정 범위를 맞추어요"
+      }
+    },
+    {
+      "id": "3e1ae940-8624-8135-bc24-deaa941dad0a",
+      "url": "https://app.notion.com/p/3e1ae94086248135bc24deaa941dad0a?pvs=204",
+      "properties": {
+        "title": "AI-D181-2 | 다음 분기의 AI 최적화 병목 고르기: 느린 느낌보다 측정과 영향으로 정해요"
+      }
+    },
+    {
+      "id": "3e1ae940-8624-8132-a623-f0c1b9af899e",
+      "url": "https://app.notion.com/p/3e1ae94086248132a623f0c1b9af899e?pvs=204",
+      "properties": {
+        "title": "AI-D182-1 | Q2 통합 시스템 검증 주간 정리: 연결된 범위와 남은 외부 조건을 구분해요"
+      }
+    },
+    {
+      "id": "3e1ae940-8624-81d0-bfe2-d4e96c3f6beb",
+      "url": "https://app.notion.com/p/3e1ae940862481d0bfe2d4e96c3f6beb?pvs=204",
+      "properties": {
+        "title": "AI-D182-2 | Q2 통합 검증 셀프 점검: 로컬 성공과 전체 성공을 구분하는 다섯 질문"
+      }
+    }
+  ],
+  "readback": [
+    {
+      "id": "3e1ae940-8624-8102-a053-d4204572f6fe",
+      "qa": 3,
+      "exercise": true,
+      "settings": true,
+      "conclusion": true,
+      "truncated": false
+    },
+    {
+      "id": "3e1ae940-8624-81dc-99be-f4f7e3b6a940",
+      "qa": 3,
+      "exercise": true,
+      "settings": true,
+      "conclusion": true,
+      "truncated": false
+    },
+    {
+      "id": "3e1ae940-8624-813e-8e42-cb6ebb5ab25a",
+      "qa": 3,
+      "exercise": true,
+      "settings": true,
+      "conclusion": true,
+      "truncated": false
+    },
+    {
+      "id": "3e1ae940-8624-8192-92bb-c86b3ddb3356",
+      "qa": 3,
+      "exercise": true,
+      "settings": true,
+      "conclusion": true,
+      "truncated": false
+    },
+    {
+      "id": "3e1ae940-8624-8173-bf10-d96ee6fcef71",
+      "qa": 3,
+      "exercise": true,
+      "settings": true,
+      "conclusion": true,
+      "truncated": false
+    },
+    {
+      "id": "3e1ae940-8624-812b-b1d5-e3a8ec3c905d",
+      "qa": 3,
+      "exercise": true,
+      "settings": true,
+      "conclusion": true,
+      "truncated": false
+    },
+    {
+      "id": "3e1ae940-8624-81a8-9d47-c38092d95619",
+      "qa": 3,
+      "exercise": true,
+      "settings": true,
+      "conclusion": true,
+      "truncated": false
+    },
+    {
+      "id": "3e1ae940-8624-81cb-a45d-c7aece229318",
+      "qa": 3,
+      "exercise": true,
+      "settings": true,
+      "conclusion": true,
+      "truncated": false
+    },
+    {
+      "id": "3e1ae940-8624-81e1-a90e-fd7de6e95b67",
+      "qa": 3,
+      "exercise": true,
+      "settings": true,
+      "conclusion": true,
+      "truncated": false
+    },
+    {
+      "id": "3e1ae940-8624-8146-8bd4-e5b5de89ae5f",
+      "qa": 3,
+      "exercise": true,
+      "settings": true,
+      "conclusion": true,
+      "truncated": false
+    },
+    {
+      "id": "3e1ae940-8624-81f1-94e1-ccb7656c6f97",
+      "qa": 3,
+      "exercise": true,
+      "settings": true,
+      "conclusion": true,
+      "truncated": false
+    },
+    {
+      "id": "3e1ae940-8624-8135-bc24-deaa941dad0a",
+      "qa": 3,
+      "exercise": true,
+      "settings": true,
+      "conclusion": true,
+      "truncated": false
+    },
+    {
+      "id": "3e1ae940-8624-8132-a623-f0c1b9af899e",
+      "qa": 3,
+      "exercise": true,
+      "settings": true,
+      "conclusion": true,
+      "truncated": false
+    },
+    {
+      "id": "3e1ae940-8624-81d0-bfe2-d4e96c3f6beb",
+      "qa": 3,
+      "exercise": true,
+      "settings": true,
+      "conclusion": true,
+      "truncated": false
+    }
+  ]
+}

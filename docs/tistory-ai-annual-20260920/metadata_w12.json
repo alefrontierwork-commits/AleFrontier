@@ -1,0 +1,392 @@
+[
+  {
+    "id": "AI-D078-1",
+    "title": "Claude Code란 무엇인가: 터미널에서 코드와 도구를 함께 다루는 AI 에이전트",
+    "tags": [
+      "ClaudeCode",
+      "CLI",
+      "AI에이전트",
+      "작업범위",
+      "실행근거"
+    ],
+    "description": "Claude Code의 파일 탐색과 도구 사용을 이해하고 변경 없는 첫 작업의 범위와 확인 근거를 정합니다.",
+    "sources": [
+      {
+        "title": "Claude Code 공식 개요",
+        "url": "https://code.claude.com/docs/en/overview"
+      },
+      {
+        "title": "Claude Code 빠른 시작",
+        "url": "https://code.claude.com/docs/en/quickstart"
+      },
+      {
+        "title": "Claude Code 권한 설정",
+        "url": "https://code.claude.com/docs/en/permissions"
+      }
+    ],
+    "execution_status": "공식 자료 기반 원고와 구조 검사 완료. Claude Code·서브에이전트·Git 변경·MCP 연결·외부 작업은 실행하지 않음."
+  },
+  {
+    "id": "AI-D078-2",
+    "title": "Claude Code 첫 명령 순서: 버전·작업 폴더·도움말부터 확인하기",
+    "tags": [
+      "ClaudeCode",
+      "터미널",
+      "도움말",
+      "작업폴더",
+      "버전확인"
+    ],
+    "description": "셸 명령과 세션 명령을 구분하며 버전과 폴더, 도움말로 Claude Code 첫 세션을 점검합니다.",
+    "sources": [
+      {
+        "title": "Claude Code 빠른 시작과 기본 명령",
+        "url": "https://code.claude.com/docs/en/quickstart"
+      },
+      {
+        "title": "Claude Code CLI 명령 참조",
+        "url": "https://code.claude.com/docs/en/cli-reference"
+      },
+      {
+        "title": "Claude Code 권한 설정",
+        "url": "https://code.claude.com/docs/en/permissions"
+      }
+    ],
+    "execution_status": "공식 자료 기반 원고와 구조 검사 완료. Claude Code·서브에이전트·Git 변경·MCP 연결·외부 작업은 실행하지 않음."
+  },
+  {
+    "id": "AI-D079-1",
+    "title": "Claude Code에 버그 수정을 맡기는 법: 재현 입력과 검증 기준부터 준비하기",
+    "tags": [
+      "버그수정",
+      "Python",
+      "ClaudeCode",
+      "입력검증",
+      "재현테스트"
+    ],
+    "description": "공백 이름 버그를 입력 계약과 합성 사례로 재현하고 정상 입력을 포함한 일곱 검사로 수정 기준을 확인합니다.",
+    "sources": [
+      {
+        "title": "Claude Code 일반 작업 흐름",
+        "url": "https://code.claude.com/docs/en/common-workflows"
+      },
+      {
+        "title": "Python 문자열 메서드",
+        "url": "https://docs.python.org/3/library/stdtypes.html#string-methods"
+      },
+      {
+        "title": "Python 테스트 프레임워크",
+        "url": "https://docs.python.org/3/library/unittest.html"
+      }
+    ],
+    "execution_status": "원고 Python 7개 검사 실제 통과, strip 제거 변이 검출. Claude Code 호출·커밋은 미실행."
+  },
+  {
+    "id": "AI-D079-2",
+    "title": "AI가 고친 코드를 커밋하기 전 확인할 순서: 변경 범위와 테스트 근거",
+    "tags": [
+      "코드검토",
+      "Git",
+      "커밋",
+      "diff",
+      "AI코딩"
+    ],
+    "description": "기존 변경과 새 변경, 코드와 테스트, 스테이징 내용을 나누어 AI 수정 코드를 커밋 전에 검토합니다.",
+    "sources": [
+      {
+        "title": "Git 변경 기록 공식 안내",
+        "url": "https://git-scm.com/book/en/v2/Git-Basics-Recording-Changes-to-the-Repository"
+      },
+      {
+        "title": "Claude Code 일반 작업 흐름",
+        "url": "https://code.claude.com/docs/en/common-workflows"
+      },
+      {
+        "title": "Python unittest 공식 문서",
+        "url": "https://docs.python.org/3/library/unittest.html"
+      }
+    ],
+    "execution_status": "공식 자료 기반 원고와 구조 검사 완료. Claude Code·서브에이전트·Git 변경·MCP 연결·외부 작업은 실행하지 않음."
+  },
+  {
+    "id": "AI-D080-1",
+    "title": "Claude Code 서브에이전트 활용: 독립적인 검토를 병렬로 나누는 방법",
+    "tags": [
+      "서브에이전트",
+      "ClaudeCode",
+      "병렬검토",
+      "읽기전용",
+      "도구권한"
+    ],
+    "description": "입력 계약과 테스트 검토를 읽기 전용 서브에이전트에 나누고 근거 중심으로 결과를 통합합니다.",
+    "sources": [
+      {
+        "title": "Claude Code 서브에이전트 공식 문서",
+        "url": "https://code.claude.com/docs/en/sub-agents"
+      },
+      {
+        "title": "Claude Code 권한 설정",
+        "url": "https://code.claude.com/docs/en/permissions"
+      },
+      {
+        "title": "Claude Code 작업 분담 예시",
+        "url": "https://code.claude.com/docs/en/common-workflows"
+      }
+    ],
+    "execution_status": "공식 자료 기반 원고와 구조 검사 완료. Claude Code·서브에이전트·Git 변경·MCP 연결·외부 작업은 실행하지 않음."
+  },
+  {
+    "id": "AI-D080-2",
+    "title": "서브에이전트는 언제 쓸까: 독립성·작업 크기·통합 비용으로 판단하기",
+    "tags": [
+      "작업분담",
+      "서브에이전트",
+      "병렬작업",
+      "통합비용",
+      "worktree"
+    ],
+    "description": "의존성과 파일 충돌, 맥락 전달과 통합 비용으로 서브에이전트 사용 여부를 판단합니다.",
+    "sources": [
+      {
+        "title": "Claude Code 서브에이전트",
+        "url": "https://code.claude.com/docs/en/sub-agents"
+      },
+      {
+        "title": "Claude Code 병렬 작업과 worktree 안내",
+        "url": "https://code.claude.com/docs/en/common-workflows"
+      },
+      {
+        "title": "Anthropic의 에이전트 설계 원칙",
+        "url": "https://www.anthropic.com/engineering/building-effective-agents"
+      }
+    ],
+    "execution_status": "공식 자료 기반 원고와 구조 검사 완료. Claude Code·서브에이전트·Git 변경·MCP 연결·외부 작업은 실행하지 않음."
+  },
+  {
+    "id": "AI-D081-1",
+    "title": "AI 검수 파이프라인 설계: 초안·계약 검토·실행 검증을 순서대로 연결하기",
+    "tags": [
+      "검수파이프라인",
+      "AI검토",
+      "실행검증",
+      "버전관리",
+      "오케스트레이션"
+    ],
+    "description": "초안과 계약 검토, 테스트 검토, 실행 검증을 같은 버전에 연결하고 반복 상한을 정합니다.",
+    "sources": [
+      {
+        "title": "Claude Code 서브에이전트",
+        "url": "https://code.claude.com/docs/en/sub-agents"
+      },
+      {
+        "title": "Claude Code 검증 작업 흐름",
+        "url": "https://code.claude.com/docs/en/common-workflows"
+      },
+      {
+        "title": "Anthropic 에이전트 워크플로우 설계",
+        "url": "https://www.anthropic.com/engineering/building-effective-agents"
+      }
+    ],
+    "execution_status": "공식 자료 기반 원고와 구조 검사 완료. Claude Code·서브에이전트·Git 변경·MCP 연결·외부 작업은 실행하지 않음."
+  },
+  {
+    "id": "AI-D081-2",
+    "title": "검수 AI의 의견이 다를 때: 다수결 대신 재현 가능한 질문 만들기",
+    "tags": [
+      "AI검수",
+      "의견충돌",
+      "재현사례",
+      "입력계약",
+      "판단근거"
+    ],
+    "description": "검토 의견 차이를 결함과 요구 미정, 선택적 개선으로 나누고 실제 입력과 계약으로 판단합니다.",
+    "sources": [
+      {
+        "title": "Python 문자열과 참·거짓 판정",
+        "url": "https://docs.python.org/3/library/stdtypes.html"
+      },
+      {
+        "title": "Claude Code 검토와 테스트 흐름",
+        "url": "https://code.claude.com/docs/en/common-workflows"
+      },
+      {
+        "title": "Anthropic 에이전트 설계 원칙",
+        "url": "https://www.anthropic.com/engineering/building-effective-agents"
+      }
+    ],
+    "execution_status": "공식 자료 기반 원고와 구조 검사 완료. Claude Code·서브에이전트·Git 변경·MCP 연결·외부 작업은 실행하지 않음."
+  },
+  {
+    "id": "AI-D082-1",
+    "title": "AI 작업 승인 게이트 만들기: 검증한 파일과 승인한 파일이 같은지 확인하기",
+    "tags": [
+      "승인게이트",
+      "Python",
+      "SHA256",
+      "검증기록",
+      "버전일치"
+    ],
+    "description": "내용 해시로 검증한 결과와 승인한 결과가 같은지 확인하고 인증과 실행 통제의 한계를 구분합니다.",
+    "sources": [
+      {
+        "title": "Python hashlib 공식 문서",
+        "url": "https://docs.python.org/3/library/hashlib.html"
+      },
+      {
+        "title": "Claude Code 권한 설정",
+        "url": "https://code.claude.com/docs/en/permissions"
+      },
+      {
+        "title": "Git 변경 기록 안내",
+        "url": "https://git-scm.com/book/en/v2/Git-Basics-Recording-Changes-to-the-Repository"
+      }
+    ],
+    "execution_status": "원고 Python 승인 비교 함수 9개 정상·오류 경계 검사 통과. 실제 인증·배포 시스템은 미구현."
+  },
+  {
+    "id": "AI-D082-2",
+    "title": "승인 게이트를 어디에 둘까: 반복 확인을 줄이고 중요한 결정에 집중하기",
+    "tags": [
+      "승인설계",
+      "에이전트권한",
+      "자동화범위",
+      "검토자료",
+      "변경관리"
+    ],
+    "description": "사전 허용 범위와 외부 영향의 경계에 승인 지점을 두고 구체적인 결과로 중복 확인을 줄입니다.",
+    "sources": [
+      {
+        "title": "Claude Code 권한 모드와 규칙",
+        "url": "https://code.claude.com/docs/en/permissions"
+      },
+      {
+        "title": "Claude Code 작업 흐름",
+        "url": "https://code.claude.com/docs/en/common-workflows"
+      },
+      {
+        "title": "Anthropic 에이전트 설계 원칙",
+        "url": "https://www.anthropic.com/engineering/building-effective-agents"
+      }
+    ],
+    "execution_status": "공식 자료 기반 원고와 구조 검사 완료. Claude Code·서브에이전트·Git 변경·MCP 연결·외부 작업은 실행하지 않음."
+  },
+  {
+    "id": "AI-D083-1",
+    "title": "MCP 서버·클라이언트 심화: 도구 발견부터 호출 결과까지 메시지 흐름 읽기",
+    "tags": [
+      "MCP",
+      "서버클라이언트",
+      "도구호출",
+      "프로토콜버전",
+      "ClaudeCode"
+    ],
+    "description": "MCP의 호스트와 서버, 프로토콜 버전, 설정·연결·목록·호출 단계를 나누어 메시지 흐름을 읽습니다.",
+    "sources": [
+      {
+        "title": "MCP 2026-07-28 아키텍처",
+        "url": "https://modelcontextprotocol.io/docs/2026-07-28/learn/architecture"
+      },
+      {
+        "title": "MCP 2025-11-25 수명 주기",
+        "url": "https://modelcontextprotocol.io/specification/2025-11-25/basic/lifecycle"
+      },
+      {
+        "title": "MCP 서버 개발 안내",
+        "url": "https://modelcontextprotocol.io/docs/2026-07-28/develop/build-server"
+      },
+      {
+        "title": "Claude Code MCP 연결과 상태",
+        "url": "https://code.claude.com/docs/en/mcp"
+      }
+    ],
+    "execution_status": "공식 자료 기반 원고와 구조 검사 완료. Claude Code·서브에이전트·Git 변경·MCP 연결·외부 작업은 실행하지 않음."
+  },
+  {
+    "id": "AI-D083-2",
+    "title": "직접 만든 도구를 MCP 서버로 노출하기: 글자 수 계산 예제로 보는 최소 구성",
+    "tags": [
+      "MCP서버",
+      "PythonSDK",
+      "stdio",
+      "도구스키마",
+      "함수검증"
+    ],
+    "description": "Python SDK 2의 작은 글자 수 도구를 구성하고 순수 함수 검사와 실제 MCP 연결 검증을 분리합니다.",
+    "sources": [
+      {
+        "title": "MCP Python 서버 개발 공식 안내",
+        "url": "https://modelcontextprotocol.io/docs/2026-07-28/develop/build-server"
+      },
+      {
+        "title": "Python SDK 공식 저장소",
+        "url": "https://github.com/modelcontextprotocol/python-sdk"
+      },
+      {
+        "title": "Claude Code 로컬 MCP 연결",
+        "url": "https://code.claude.com/docs/en/mcp"
+      },
+      {
+        "title": "Python 문자열 공식 문서",
+        "url": "https://docs.python.org/3/library/stdtypes.html#text-sequence-type-str"
+      }
+    ],
+    "execution_status": "서버 코드 전체 Python 구문 검사 통과. AST로 추출한 순수 함수 8개 검사 통과. SDK import·서버 기동·MCP 연결은 미실행."
+  },
+  {
+    "id": "AI-D084-1",
+    "title": "CLI 에이전트 오케스트레이션 정리: 검증 기록과 토큰 사용량을 함께 관리하기",
+    "tags": [
+      "CLI오케스트레이션",
+      "토큰사용량",
+      "비용기록",
+      "검증인덱스",
+      "ClaudeCode"
+    ],
+    "description": "CLI 작업의 산출물과 검증 범위, 측정 출처가 있는 사용량을 같은 작업 단위로 정리합니다.",
+    "sources": [
+      {
+        "title": "Claude Code 사용량과 비용 관리",
+        "url": "https://code.claude.com/docs/en/costs"
+      },
+      {
+        "title": "Claude Code CLI 제한 옵션",
+        "url": "https://code.claude.com/docs/en/cli-reference"
+      },
+      {
+        "title": "Claude Code 서브에이전트",
+        "url": "https://code.claude.com/docs/en/sub-agents"
+      }
+    ],
+    "execution_status": "공식 자료 기반 원고와 구조 검사 완료. Claude Code·서브에이전트·Git 변경·MCP 연결·외부 작업은 실행하지 않음."
+  },
+  {
+    "id": "AI-D084-2",
+    "title": "10~12주차 복습: 멀티에이전트·노코드·CLI 자동화의 공통 원칙 점검하기",
+    "tags": [
+      "오케스트레이션복습",
+      "멀티에이전트",
+      "노코드",
+      "CLI",
+      "MCP"
+    ],
+    "description": "10~12주차의 역할 분담과 검증, 승인과 도구 연결을 잘못된 설명을 고치는 방식으로 복습합니다.",
+    "sources": [
+      {
+        "title": "Anthropic 에이전트 설계 원칙",
+        "url": "https://www.anthropic.com/engineering/building-effective-agents"
+      },
+      {
+        "title": "n8n 오류 처리",
+        "url": "https://docs.n8n.io/build/flow-logic/handle-errors-gracefully"
+      },
+      {
+        "title": "Claude Code 서브에이전트",
+        "url": "https://code.claude.com/docs/en/sub-agents"
+      },
+      {
+        "title": "Claude Code MCP 연결",
+        "url": "https://code.claude.com/docs/en/mcp"
+      }
+    ],
+    "execution_status": "공식 자료 기반 원고와 구조 검사 완료. Claude Code·서브에이전트·Git 변경·MCP 연결·외부 작업은 실행하지 않음."
+  }
+]

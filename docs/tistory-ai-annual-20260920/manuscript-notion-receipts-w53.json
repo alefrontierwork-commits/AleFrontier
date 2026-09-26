@@ -1,0 +1,43 @@
+{
+  "hub": {
+    "id": "3e2ae940-8624-81ff-a8e9-c6de9ae2305e",
+    "url": "https://app.notion.com/p/3e2ae940862481ffa8e9c6de9ae2305e?pvs=204",
+    "properties": {
+      "title": "W53 본문 원고 · Day365~365 · 티스토리 2편"
+    }
+  },
+  "pages": [
+    {
+      "id": "3e2ae940-8624-8163-b2da-c573877b8335",
+      "url": "https://app.notion.com/p/3e2ae94086248163b2dac573877b8335?pvs=204",
+      "properties": {
+        "title": "AI-D365-1 | 1년 AI 연재 결산: 730편 계획과 실제 학습·구현·검증 기록 대조하기"
+      }
+    },
+    {
+      "id": "3e2ae940-8624-81d0-93f4-e80173de936c",
+      "url": "https://app.notion.com/p/3e2ae940862481d093f4e80173de936c?pvs=204",
+      "properties": {
+        "title": "AI-D365-2 | 다음 365일의 첫걸음: 유지할 시스템과 첫 주에 해결할 한 가지 문제 정하기"
+      }
+    }
+  ],
+  "readback": [
+    {
+      "id": "3e2ae940-8624-8163-b2da-c573877b8335",
+      "qa": 3,
+      "exercise": true,
+      "settings": true,
+      "conclusion": true,
+      "truncated": false
+    },
+    {
+      "id": "3e2ae940-8624-81d0-93f4-e80173de936c",
+      "qa": 3,
+      "exercise": true,
+      "settings": true,
+      "conclusion": true,
+      "truncated": false
+    }
+  ]
+}

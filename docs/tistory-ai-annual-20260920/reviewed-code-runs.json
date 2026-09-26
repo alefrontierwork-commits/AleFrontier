@@ -1,0 +1,66 @@
+[
+  {
+    "id": "AI-D009-1",
+    "code_sha256": "4f66db97c5f2ef61e5d63c12c91f0f5ecf6a8aeee6774fea5835e479c0b0e0fb",
+    "passed": true,
+    "stdout": "문의의 핵심 문제를 배송, 결제, 기타로 분류하세요.\n답변에는 분류명 하나만 작성하세요.\n\n[예시]\n입력: 택배가 아직 안 왔어요\n출력: 배송\n\n입력: 카드가 두 번 결제됐어요\n출력: 결제\n\n입력: 상품 색상이 궁금해요\n출력: 기타\n\n[새 문의]\n운송장 조회가 안 돼요\n[답변]\n\n",
+    "additional_check": "empty question and unknown label rejected",
+    "scope": "offline local code only; no model/service accuracy measured"
+  },
+  {
+    "id": "AI-D016-1",
+    "code_sha256": "1132c93b67b736ca5b644bc0d118f52d0a4db4d17a3c36099c5d9f623984c9fd",
+    "passed": true,
+    "stdout": "['판정 근거 누락', '판정 이유 누락']\n",
+    "additional_check": "missing evidence and reason detected; unverified and invalid states distinguished",
+    "scope": "offline local code only; no model/service accuracy measured"
+  },
+  {
+    "id": "AI-D017-1",
+    "code_sha256": "588d86234e1fb131b61f520028803982fcaf2404ea8c253a93745a0f3a5e8f5e",
+    "passed": true,
+    "stdout": "{'name': 'sqrt', 'exists': True, 'callable': True}\n{'name': 'pi', 'exists': True, 'callable': False}\n{'name': 'deliberately_missing_function', 'exists': False, 'callable': False}\n",
+    "additional_check": "function, constant and missing attribute distinguished",
+    "scope": "offline local code only; no model/service accuracy measured"
+  },
+  {
+    "id": "AI-D018-2",
+    "code_sha256": "650dee639efc7d06dcffac3af196793024c5762fca5f49ccdbbd30b2f79d0a42",
+    "passed": true,
+    "stdout": "2030-01-01T18:00:00+00:00\n2030-01-02T03:00:00+09:00\n2030-01-02\n",
+    "additional_check": "UTC to fixed UTC+09:00 date rollover checked",
+    "scope": "offline local code only; no model/service accuracy measured"
+  },
+  {
+    "id": "AI-D019-1",
+    "code_sha256": "5cb2516c58572d5cc581ff657161452be75763bbb9de7b51e831dc201fbf6ad6",
+    "passed": true,
+    "stdout": "expected: 9700\nclaimed: 9200\nmatches: False\n",
+    "additional_check": "9700 calculated; incorrect 9200 rejected",
+    "scope": "offline local code only; no model/service accuracy measured"
+  },
+  {
+    "id": "AI-D023-1",
+    "code_sha256": "881dd85b3f3eee420c1768baaae399eba5c69f555ce77ad573f5d7a3d9a00f33",
+    "passed": true,
+    "stdout": "문의 주소 example@example.com\n\n",
+    "additional_check": "synthetic file read; traversal and missing file rejected; not OS sandbox validation",
+    "scope": "offline local code only; no model/service accuracy measured"
+  },
+  {
+    "id": "AI-D024-1",
+    "code_sha256": "dbc7d7dfa015d96f675758ab74d722b0af0e0dfefff562d3b18401f592daf65b",
+    "passed": true,
+    "stdout": "[{'rule': 1, 'start': 8, 'end': 17}]\n",
+    "additional_check": "two literal patterns detected; known paraphrase missed as documented; no injection defense guarantee",
+    "scope": "offline local code only; no model/service accuracy measured"
+  },
+  {
+    "id": "AI-D025-1",
+    "code_sha256": "397273ddc08ef27e88dd291d420480b444de047386c1b33b60619facda982069",
+    "passed": true,
+    "stdout": "[{'kind': 'email_candidate', 'start': 9, 'end': 28}, {'kind': 'phone_candidate', 'start': 31, 'end': 44}]\n",
+    "additional_check": "two synthetic candidates and offsets; no raw values in report; obfuscated email remains undetected",
+    "scope": "offline local code only; no model/service accuracy measured"
+  }
+]

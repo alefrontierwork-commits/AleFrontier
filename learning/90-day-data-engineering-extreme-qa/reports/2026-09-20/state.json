@@ -1,0 +1,52 @@
+{
+  "execution_key": "DEQA-2026-09-20",
+  "version": "r1",
+  "mail_status": "sent",
+  "message_id": "1a0bdcc3c46009c4",
+  "sent_confirmed_at": "2026-09-20T16:51:14+09:00",
+  "notion_page_id": "3e1ae940-8624-819b-b56e-cf236b0f49c7",
+  "status": "blocked_reported",
+  "elapsed_to_send_seconds": 423,
+  "notion_delivery_readback": "confirmed",
+  "started_at": "2026-09-20T16:44:11+09:00",
+  "readback_at": "2026-09-20T16:54:36+09:00",
+  "elapsed_to_readback_seconds": 625,
+  "feature_tests": "not_run",
+  "planned_verification_groups_not_run": 7,
+  "pass_count": null,
+  "fail_count": null,
+  "related_readback": [
+    {
+      "id": "3e1ae940-8624-819b-b56e-cf236b0f49c7",
+      "ok": true,
+      "sent": true,
+      "blocked": true,
+      "sections": 12
+    },
+    {
+      "id": "3d5ae940-8624-81d4-a4e8-d79400b553de",
+      "ok": true
+    },
+    {
+      "id": "3d5ae940-8624-817e-b213-c1eee9a03441",
+      "ok": true
+    },
+    {
+      "id": "3d5ae940-8624-81f6-aeb4-cf03874ae476",
+      "ok": true
+    },
+    {
+      "id": "3d5ae940-8624-810f-b318-d46b43277a07",
+      "ok": true
+    },
+    {
+      "id": "3d5ae940-8624-81cb-a7b4-ddbd324bbc70",
+      "ok": true
+    },
+    {
+      "id": "3d5ae940-8624-819d-9ca3-d73c3c46aa09",
+      "ok": true
+    }
+  ],
+  "next_action": "Confirm validity of D05/D06 hold and canonical checkout before implementation; preserve existing schedule dates and completion flags."
+}

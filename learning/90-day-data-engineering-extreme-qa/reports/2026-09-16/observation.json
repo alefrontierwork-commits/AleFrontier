@@ -1,0 +1,88 @@
+{
+  "execution_key": "DEQA-2026-09-16",
+  "started_at": "2026-09-16T09:39:09+09:00",
+  "head": "c8feb3ba158e676eefe8850ffa079b1023e8085b",
+  "automation_state": "PAUSED",
+  "notion_report_id": "3ddae940-8624-810b-b5de-fa4ad49ae50a",
+  "notion_url": "https://app.notion.com/p/3ddae9408624810bb5defa4ad49ae50a",
+  "missing_required_documents": true,
+  "pending_days": [
+    5,
+    6,
+    8,
+    9
+  ],
+  "functional_tests_executed": false,
+  "passed": null,
+  "failed": null,
+  "not_run": 11,
+  "cases": [
+    [
+      "CSV09-01",
+      "0바이트 파일",
+      "빈 입력 감지",
+      "REVIEW, 승인 0행"
+    ],
+    [
+      "CSV09-02",
+      "record_id,amount,event_date 헤더만 있는 파일",
+      "데이터 없는 파일 감지",
+      "REVIEW, 승인 0행"
+    ],
+    [
+      "CSV09-03",
+      "정상 헤더와 A001,1.00,2026-09-16",
+      "정상 경로 기준",
+      "ACCEPTED, 승인 1행"
+    ],
+    [
+      "CSV09-04",
+      "A001,1.00처럼 세 번째 필드가 없는 레코드",
+      "필드 부족 검출",
+      "REVIEW, 부족 필드 위치 보고, 승인 0행"
+    ],
+    [
+      "CSV09-05",
+      "A001,1.00,2026-09-16,EXTRA",
+      "필드 초과 검출",
+      "REVIEW, 구조 오류 위치 보고, 승인 0행"
+    ],
+    [
+      "CSV09-06",
+      "헤더 다음 , , 대신 정확히 쉼표 두 개로 된 빈 필드 레코드",
+      "빈 레코드와 값 누락 구분",
+      "REVIEW, 누락 필드 보고, 승인 0행"
+    ],
+    [
+      "CSV09-07",
+      "따옴표로 감싼 정상 필드: \"A001\",\"1.00\",\"2026-09-16\"",
+      "정상 인용부호 처리",
+      "CSV 문법 정상, ACCEPTED 1행"
+    ],
+    [
+      "CSV09-08",
+      "record_id 필드가 \"A,001\"인 3필드 레코드",
+      "인용부호 내부 쉼표를 구분자로 오인하지 않음",
+      "CSV 구조는 3필드로 정상; ID 업무 계약상 REVIEW"
+    ],
+    [
+      "CSV09-09",
+      "record_id 인용부호 내부에 실제 줄바꿈이 있는 1레코드",
+      "물리 줄과 논리 레코드 구분",
+      "CSV 문법 정상; ID 업무 계약상 REVIEW, 논리 레코드 1번과 물리 위치 구분"
+    ],
+    [
+      "CSV09-10",
+      "닫히지 않은 인용부호로 끝나는 파일",
+      "깨진 CSV 문법과 스캔 중단",
+      "REVIEW, 구조 오류; 전체 스캔 완료로 표시하지 않음"
+    ],
+    [
+      "CSV09-11",
+      "CSV09-03 정상 파일을 두 번 실행",
+      "재실행 결과 일관성",
+      "두 실행의 판정·승인 건수 동일; 원본 변경 없음"
+    ]
+  ],
+  "mail_status": "pending"
+}

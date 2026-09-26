@@ -1,0 +1,75 @@
+{
+  "scope": "exact two article Python blocks; toy cosine executed; filesystem, input and model/HTTP calls mocked for RAG branches",
+  "real_model_calls": 0,
+  "cases": [
+    {
+      "article": "AI-D057-2",
+      "check": "cosine: 3 numeric results and 4 invalid-input cases",
+      "passed": true
+    },
+    {
+      "article": "AI-D060-1",
+      "check": "cosine: 3 numeric results and 4 invalid-input cases",
+      "passed": true
+    },
+    {
+      "article": "AI-D060-1",
+      "check": "generate after evidence confirmation",
+      "passed": true,
+      "api_calls_mocked": 2
+    },
+    {
+      "article": "AI-D060-1",
+      "check": "stop without generation",
+      "passed": true,
+      "api_calls_mocked": 1
+    },
+    {
+      "article": "AI-D060-1",
+      "check": "embedding count mismatch",
+      "passed": true,
+      "api_calls_mocked": 1
+    },
+    {
+      "article": "AI-D060-1",
+      "check": "empty file rejected",
+      "passed": true,
+      "api_calls_mocked": 0
+    },
+    {
+      "article": "AI-D060-1",
+      "check": "no files rejected",
+      "passed": true,
+      "api_calls_mocked": 0
+    },
+    {
+      "article": "AI-D060-1",
+      "check": "oversize file rejected",
+      "passed": true,
+      "api_calls_mocked": 0
+    },
+    {
+      "article": "AI-D060-1",
+      "check": "blank question rejected",
+      "passed": true,
+      "api_calls_mocked": 0
+    },
+    {
+      "article": "AI-D060-1",
+      "check": "empty generated answer rejected",
+      "passed": true,
+      "api_calls_mocked": 2
+    },
+    {
+      "article": "AI-D060-1",
+      "check": "connection failure propagated",
+      "passed": true,
+      "api_calls_mocked": 1
+    },
+    {
+      "article": "AI-D060-1",
+      "check": "HTTP request UTF-8 JSON serialization and local endpoint with mocked urlopen",
+      "passed": true
+    }
+  ]
+}

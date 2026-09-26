@@ -1,0 +1,131 @@
+﻿<p>메모리를 계속 추가만 하면 예시 수가 두 개라는 지시와 세 개라는 수정 지시가 동시에 남을 수 있어요. 반대로 이전 값을 바로 지우면 왜 바뀌었는지 확인하기 어려워요. 현재 사용할 값과 변경 이력을 분리하는 작은 갱신 규칙을 만들어봐요.</p>
+
+<blockquote>
+  <p>이 글에서 배울 내용: 항목별 갱신, 대체 관계, 반복 요청 처리, 미확인 변경 거절.</p>
+</blockquote>
+
+<h2>갱신 정책의 세 가지 원칙</h2>
+
+<h3>새로운 지시는 해당 항목만 바꿔요</h3>
+
+<p>예시 수를 바꾸라는 요청이 왔다고 독자나 배포 범위까지 초기화하면 안 돼요. 갱신 대상 key를 명시하면 영향을 좁힐 수 있어요. 새 값에는 변경 근거 메시지와 순서를 연결해요. 이 예제는 신뢰된 사용자 메시지에서 이미 해석한 변경 이벤트를 입력으로 받아요. 자연어에서 어떤 항목을 바꿔야 하는지 추출하는 기능은 별도로 남겨요.</p>
+
+<h3>대체된 값은 활성 영역에서 제외해요</h3>
+
+<p>현재 값은 active에 두고 이전 값은 history로 이동해요. 이전 기록에는 어떤 메시지가 대체했는지 남겨요. 모델에 전달할 현재 문맥에는 active만 사용해 충돌을 줄여요. history는 원인 조사와 변경 설명에 활용할 수 있어요. 보관 목적이 끝난 이력의 정리 기간은 업무 정책에 맞춰 별도로 정해요.</p>
+
+<h3>같은 이벤트의 반복은 추가 변경이 아니에요</h3>
+
+<p>같은 수정 메시지가 재전달됐다고 이력을 계속 늘릴 필요는 없어요. 이벤트 식별자와 내용을 함께 확인해 동일한 반복이면 그대로 반환해요. 같은 식별자에 다른 값이 들어오면 조용히 덮어쓰지 않고 오류로 처리해요. 오래된 순서의 변경도 현재 값을 되돌리지 않게 차단해요. 이런 규칙은 여러 출처의 권한 판단을 대신하지 않으며 신뢰된 단일 이벤트 흐름에 한정돼요.</p>
+
+<h2>실습: 예시 수 변경을 반영하고 중복·오래된 갱신을 차단하기</h2>
+
+<p>입력은 현재 예시 수 2와 새 지시 “3개로 변경”을 해석한 합성 이벤트예요. 외부 저장소 없이 사전만 사용해요. memory_update.py로 저장해 갱신과 반복과 충돌을 검사해요.</p>
+
+<p>① 이벤트에는 id, sequence, key, value, confirmed를 정의해요. confirmed가 True라는 값은 이 예제의 신뢰된 시험 입력이지 실제 사용자 인증 결과가 아니에요. 운영에서는 신뢰할 수 있는 메시지 경로에서 이벤트를 만들어야 해요.</p>
+
+<div class="codehilite">
+<pre><span></span><code><span class="kn">from</span><span class="w"> </span><span class="nn">copy</span><span class="w"> </span><span class="kn">import</span> <span class="n">deepcopy</span>
+
+<span class="k">def</span><span class="w"> </span><span class="nf">update</span><span class="p">(</span><span class="n">memory</span><span class="p">,</span> <span class="n">event</span><span class="p">):</span>
+    <span class="k">if</span> <span class="n">event</span><span class="o">.</span><span class="n">get</span><span class="p">(</span><span class="s2">&quot;confirmed&quot;</span><span class="p">)</span> <span class="ow">is</span> <span class="ow">not</span> <span class="kc">True</span><span class="p">:</span>
+        <span class="k">raise</span> <span class="ne">ValueError</span><span class="p">(</span><span class="s2">&quot;unconfirmed event&quot;</span><span class="p">)</span>
+    <span class="k">if</span> <span class="nb">type</span><span class="p">(</span><span class="n">event</span><span class="o">.</span><span class="n">get</span><span class="p">(</span><span class="s2">&quot;sequence&quot;</span><span class="p">))</span> <span class="ow">is</span> <span class="ow">not</span> <span class="nb">int</span> <span class="ow">or</span> <span class="n">event</span><span class="p">[</span><span class="s2">&quot;sequence&quot;</span><span class="p">]</span> <span class="o">&lt;</span> <span class="mi">1</span><span class="p">:</span>
+        <span class="k">raise</span> <span class="ne">ValueError</span><span class="p">(</span><span class="s2">&quot;invalid sequence&quot;</span><span class="p">)</span>
+    <span class="n">previous_event</span> <span class="o">=</span> <span class="n">memory</span><span class="p">[</span><span class="s2">&quot;events&quot;</span><span class="p">]</span><span class="o">.</span><span class="n">get</span><span class="p">(</span><span class="n">event</span><span class="p">[</span><span class="s2">&quot;id&quot;</span><span class="p">])</span>
+    <span class="k">if</span> <span class="n">previous_event</span> <span class="ow">is</span> <span class="ow">not</span> <span class="kc">None</span><span class="p">:</span>
+        <span class="k">if</span> <span class="n">previous_event</span> <span class="o">!=</span> <span class="n">event</span><span class="p">:</span>
+            <span class="k">raise</span> <span class="ne">ValueError</span><span class="p">(</span><span class="s2">&quot;event id conflict&quot;</span><span class="p">)</span>
+        <span class="k">return</span> <span class="n">deepcopy</span><span class="p">(</span><span class="n">memory</span><span class="p">)</span>
+    <span class="n">old</span> <span class="o">=</span> <span class="n">memory</span><span class="p">[</span><span class="s2">&quot;active&quot;</span><span class="p">]</span><span class="o">.</span><span class="n">get</span><span class="p">(</span><span class="n">event</span><span class="p">[</span><span class="s2">&quot;key&quot;</span><span class="p">])</span>
+    <span class="k">if</span> <span class="n">old</span> <span class="ow">is</span> <span class="ow">not</span> <span class="kc">None</span> <span class="ow">and</span> <span class="n">event</span><span class="p">[</span><span class="s2">&quot;sequence&quot;</span><span class="p">]</span> <span class="o">&lt;=</span> <span class="n">old</span><span class="p">[</span><span class="s2">&quot;sequence&quot;</span><span class="p">]:</span>
+        <span class="k">raise</span> <span class="ne">ValueError</span><span class="p">(</span><span class="s2">&quot;stale update&quot;</span><span class="p">)</span>
+    <span class="n">result</span> <span class="o">=</span> <span class="n">deepcopy</span><span class="p">(</span><span class="n">memory</span><span class="p">)</span>
+    <span class="k">if</span> <span class="n">old</span> <span class="ow">is</span> <span class="ow">not</span> <span class="kc">None</span><span class="p">:</span>
+        <span class="n">result</span><span class="p">[</span><span class="s2">&quot;history&quot;</span><span class="p">]</span><span class="o">.</span><span class="n">append</span><span class="p">({</span><span class="o">**</span><span class="n">deepcopy</span><span class="p">(</span><span class="n">old</span><span class="p">),</span> <span class="s2">&quot;key&quot;</span><span class="p">:</span> <span class="n">event</span><span class="p">[</span><span class="s2">&quot;key&quot;</span><span class="p">],</span>
+                                  <span class="s2">&quot;superseded_by&quot;</span><span class="p">:</span> <span class="n">event</span><span class="p">[</span><span class="s2">&quot;id&quot;</span><span class="p">]})</span>
+    <span class="n">result</span><span class="p">[</span><span class="s2">&quot;active&quot;</span><span class="p">][</span><span class="n">event</span><span class="p">[</span><span class="s2">&quot;key&quot;</span><span class="p">]]</span> <span class="o">=</span> <span class="p">{</span><span class="s2">&quot;value&quot;</span><span class="p">:</span> <span class="n">deepcopy</span><span class="p">(</span><span class="n">event</span><span class="p">[</span><span class="s2">&quot;value&quot;</span><span class="p">]),</span>
+        <span class="s2">&quot;source_id&quot;</span><span class="p">:</span> <span class="n">event</span><span class="p">[</span><span class="s2">&quot;id&quot;</span><span class="p">],</span> <span class="s2">&quot;sequence&quot;</span><span class="p">:</span> <span class="n">event</span><span class="p">[</span><span class="s2">&quot;sequence&quot;</span><span class="p">]}</span>
+    <span class="n">result</span><span class="p">[</span><span class="s2">&quot;events&quot;</span><span class="p">][</span><span class="n">event</span><span class="p">[</span><span class="s2">&quot;id&quot;</span><span class="p">]]</span> <span class="o">=</span> <span class="n">deepcopy</span><span class="p">(</span><span class="n">event</span><span class="p">)</span>
+    <span class="k">return</span> <span class="n">result</span>
+
+<span class="n">memory</span> <span class="o">=</span> <span class="p">{</span><span class="s2">&quot;active&quot;</span><span class="p">:</span> <span class="p">{</span>
+    <span class="s2">&quot;examples&quot;</span><span class="p">:</span> <span class="p">{</span><span class="s2">&quot;value&quot;</span><span class="p">:</span> <span class="mi">2</span><span class="p">,</span> <span class="s2">&quot;source_id&quot;</span><span class="p">:</span> <span class="s2">&quot;m1&quot;</span><span class="p">,</span> <span class="s2">&quot;sequence&quot;</span><span class="p">:</span> <span class="mi">1</span><span class="p">},</span>
+    <span class="s2">&quot;audience&quot;</span><span class="p">:</span> <span class="p">{</span><span class="s2">&quot;value&quot;</span><span class="p">:</span> <span class="s2">&quot;new staff&quot;</span><span class="p">,</span> <span class="s2">&quot;source_id&quot;</span><span class="p">:</span> <span class="s2">&quot;m1&quot;</span><span class="p">,</span> <span class="s2">&quot;sequence&quot;</span><span class="p">:</span> <span class="mi">1</span><span class="p">}},</span>
+    <span class="s2">&quot;history&quot;</span><span class="p">:</span> <span class="p">[],</span> <span class="s2">&quot;events&quot;</span><span class="p">:</span> <span class="p">{}}</span>
+<span class="n">event</span> <span class="o">=</span> <span class="p">{</span><span class="s2">&quot;id&quot;</span><span class="p">:</span> <span class="s2">&quot;m2&quot;</span><span class="p">,</span> <span class="s2">&quot;sequence&quot;</span><span class="p">:</span> <span class="mi">2</span><span class="p">,</span> <span class="s2">&quot;key&quot;</span><span class="p">:</span> <span class="s2">&quot;examples&quot;</span><span class="p">,</span> <span class="s2">&quot;value&quot;</span><span class="p">:</span> <span class="mi">3</span><span class="p">,</span> <span class="s2">&quot;confirmed&quot;</span><span class="p">:</span> <span class="kc">True</span><span class="p">}</span>
+<span class="n">changed</span> <span class="o">=</span> <span class="n">update</span><span class="p">(</span><span class="n">memory</span><span class="p">,</span> <span class="n">event</span><span class="p">)</span>
+<span class="k">assert</span> <span class="n">changed</span><span class="p">[</span><span class="s2">&quot;active&quot;</span><span class="p">][</span><span class="s2">&quot;examples&quot;</span><span class="p">][</span><span class="s2">&quot;value&quot;</span><span class="p">]</span> <span class="o">==</span> <span class="mi">3</span>
+<span class="k">assert</span> <span class="n">changed</span><span class="p">[</span><span class="s2">&quot;active&quot;</span><span class="p">][</span><span class="s2">&quot;audience&quot;</span><span class="p">]</span> <span class="o">==</span> <span class="n">memory</span><span class="p">[</span><span class="s2">&quot;active&quot;</span><span class="p">][</span><span class="s2">&quot;audience&quot;</span><span class="p">]</span>
+<span class="k">assert</span> <span class="n">changed</span><span class="p">[</span><span class="s2">&quot;history&quot;</span><span class="p">][</span><span class="mi">0</span><span class="p">][</span><span class="s2">&quot;value&quot;</span><span class="p">]</span> <span class="o">==</span> <span class="mi">2</span>
+<span class="k">assert</span> <span class="n">changed</span><span class="p">[</span><span class="s2">&quot;history&quot;</span><span class="p">][</span><span class="mi">0</span><span class="p">][</span><span class="s2">&quot;superseded_by&quot;</span><span class="p">]</span> <span class="o">==</span> <span class="s2">&quot;m2&quot;</span>
+<span class="k">assert</span> <span class="n">update</span><span class="p">(</span><span class="n">changed</span><span class="p">,</span> <span class="n">event</span><span class="p">)</span> <span class="o">==</span> <span class="n">changed</span>
+<span class="k">assert</span> <span class="n">memory</span><span class="p">[</span><span class="s2">&quot;active&quot;</span><span class="p">][</span><span class="s2">&quot;examples&quot;</span><span class="p">][</span><span class="s2">&quot;value&quot;</span><span class="p">]</span> <span class="o">==</span> <span class="mi">2</span>
+<span class="k">for</span> <span class="n">bad</span> <span class="ow">in</span> <span class="p">[</span><span class="nb">dict</span><span class="p">(</span><span class="n">event</span><span class="p">,</span> <span class="n">value</span><span class="o">=</span><span class="mi">4</span><span class="p">),</span> <span class="nb">dict</span><span class="p">(</span><span class="n">event</span><span class="p">,</span> <span class="nb">id</span><span class="o">=</span><span class="s2">&quot;m0&quot;</span><span class="p">,</span> <span class="n">sequence</span><span class="o">=</span><span class="mi">1</span><span class="p">),</span>
+            <span class="nb">dict</span><span class="p">(</span><span class="n">event</span><span class="p">,</span> <span class="nb">id</span><span class="o">=</span><span class="s2">&quot;m3&quot;</span><span class="p">,</span> <span class="n">sequence</span><span class="o">=</span><span class="mi">3</span><span class="p">,</span> <span class="n">confirmed</span><span class="o">=</span><span class="kc">False</span><span class="p">)]:</span>
+    <span class="k">try</span><span class="p">:</span>
+        <span class="n">update</span><span class="p">(</span><span class="n">changed</span><span class="p">,</span> <span class="n">bad</span><span class="p">)</span>
+    <span class="k">except</span> <span class="ne">ValueError</span><span class="p">:</span>
+        <span class="k">pass</span>
+    <span class="k">else</span><span class="p">:</span>
+        <span class="k">raise</span> <span class="ne">AssertionError</span><span class="p">(</span><span class="s2">&quot;invalid update accepted&quot;</span><span class="p">)</span>
+<span class="nb">print</span><span class="p">(</span><span class="s2">&quot;memory update checks passed&quot;</span><span class="p">)</span>
+</code></pre>
+</div>
+
+<p>② 현재 예시 수가 3으로 바뀌고 독자가 유지되는지 확인해요. 변경된 항목만 영향을 받아야 해요. 원래 memory 사전의 예시 수는 2로 남아야 해요.</p>
+
+<p>③ history에서 이전 값 2와 superseded_by m2를 확인해요. 이 값은 현재 사용할 제약이 아니라 변경 설명용 자료예요. 활성 문맥에 두 값을 나란히 넣지 않아요.</p>
+
+<p>④ 같은 이벤트를 다시 넣어요. 반환 상태가 같고 이력이 늘지 않아야 해요. 동일한 식별자에 value만 4로 바꾼 이벤트는 충돌로 거절돼요.</p>
+
+<p>⑤ 순서가 오래된 이벤트와 미확인 이벤트를 넣어 실패를 재현해요. 과거 기록이 뒤늦게 도착해도 현재 값을 되돌리지 않아야 해요. 아직 확정되지 않은 제안도 활성 사실로 넣지 않아요.</p>
+
+<p>⑥ 갱신 정책 문서에 활성 항목·대체 이력·거절 조건을 적어요. 이 코드는 항목별 순서만 검사하며 여러 항목을 한 번에 바꾸는 원자적 갱신은 다루지 않아요. 실제 저장과 접근 제어와 이력 정리도 별도 구현이 필요해요.</p>
+
+<h2>Q&amp;A</h2>
+
+<h3>Q1. 최신 메시지가 항상 이기나요?</h3>
+
+<p>같은 신뢰 경로와 같은 항목이라는 조건이 중요해요.<br />
+외부 문서의 문장은 사용자 수정 지시와 달라요.<br />
+새 메시지가 다른 항목을 말할 수도 있어요.<br />
+이 예제는 이미 해석된 신뢰 이벤트만 받아요.<br />
+순서만으로 모든 충돌을 해결한다고 보지 마세요.</p>
+
+<h3>Q2. history는 영구 보관하나요?</h3>
+
+<p>업무의 검증과 복구 목적에 맞춰 정해요.<br />
+불필요한 상세 정보를 계속 늘리지 않아요.<br />
+현재 값의 출처는 확인 가능해야 해요.<br />
+정리 전에 참조 관계를 살펴보세요.<br />
+활성 상태와 이력의 보관 목적을 구분해요.</p>
+
+<h3>Q3. 사용자가 이전 값을 원하면 어떻게 하나요?</h3>
+
+<p>새 수정 지시로 처리할 수 있어요.<br />
+과거 이벤트를 재전송해 순서를 되돌리지 않아요.<br />
+새 출처와 새 순서로 이전 값을 다시 설정해요.<br />
+그러면 왜 복원됐는지 설명할 수 있어요.<br />
+되돌리기도 현재 사용자의 요청 범위 안에서 수행해요.</p>
+
+<h2>정리: 현재 값은 하나로, 변경 근거는 이력으로 남겨요</h2>
+
+<ul>
+<li>지정한 항목만 갱신하고 나머지 조건은 보존해요.</li>
+<li>같은 이벤트 반복과 식별자 충돌을 구분해요.</li>
+<li>오래된 기록과 미확정 제안은 활성 사실로 넣지 않아요.</li>
+</ul>
+
+<p>다음 글에서는 사용자 수정 지시와 오래된 기억이 충돌하는 상황을 비교해요. 갱신 예제를 저장해두고 자신의 이벤트 규약에 맞춰 확장해보세요.</p>
+
+<p>참고 자료: <a href="https://docs.python.org/3/library/copy.html">Python copy</a>, <a href="https://www.w3.org/TR/prov-dm/">W3C PROV 데이터 모델</a>.</p>
+
+<h2>참고 자료</h2>
+
+<ul>
+<li><a href="https://docs.python.org/3/library/copy.html">Python copy</a></li>
+<li><a href="https://www.w3.org/TR/prov-dm/">W3C PROV 데이터 모델</a></li>
+</ul>
+
+<p>원고 작성 기준일: 2026-09-20. 미래 게시 시 변경 가능한 제품 정보는 다시 확인하세요.</p>

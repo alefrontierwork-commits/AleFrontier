@@ -1,0 +1,223 @@
+{
+  "hub": {
+    "id": "3e1ae940-8624-81e6-a304-debbabea3abe",
+    "url": "https://app.notion.com/p/3e1ae940862481e6a304debbabea3abe?pvs=204",
+    "properties": {
+      "title": "W50 본문 원고 · Day344~350 · 티스토리 14편"
+    }
+  },
+  "pages": [
+    {
+      "id": "3e1ae940-8624-8177-a1fb-f7372763b403",
+      "url": "https://app.notion.com/p/3e1ae94086248177a1fbf7372763b403?pvs=204",
+      "properties": {
+        "title": "AI-D344-1 | AI 자동화 요청을 업무 문제로 바꾸기: 입력·현재 행동·실패·완료 기준 정리"
+      }
+    },
+    {
+      "id": "3e1ae940-8624-812e-8659-c716e4e0ea66",
+      "url": "https://app.notion.com/p/3e1ae9408624812e8659c716e4e0ea66?pvs=204",
+      "properties": {
+        "title": "AI-D344-2 | AI 도입 의향만으로 견적이 어려운 이유: 미확인 범위와 작업량 분리"
+      }
+    },
+    {
+      "id": "3e1ae940-8624-81d7-87f1-e1d56f87ac17",
+      "url": "https://app.notion.com/p/3e1ae940862481d787f1e1d56f87ac17?pvs=204",
+      "properties": {
+        "title": "AI-D345-1 | 입력 데이터와 결과물 기준을 묻는 질문지: 정상·예외·권한·수락 조건 수집"
+      }
+    },
+    {
+      "id": "3e1ae940-8624-8139-96b2-c1aaf3385772",
+      "url": "https://app.notion.com/p/3e1ae9408624813996b2c1aaf3385772?pvs=204",
+      "properties": {
+        "title": "AI-D345-2 | 고객 요구와 해결 방법 먼저 구분하기: 목적·제약·선호·기술 후보 나누기"
+      }
+    },
+    {
+      "id": "3e1ae940-8624-81b7-a935-c68344219ee9",
+      "url": "https://app.notion.com/p/3e1ae940862481b7a935c68344219ee9?pvs=204",
+      "properties": {
+        "title": "AI-D346-1 | 작업 범위와 수락 기준을 제안서에 연결하기: 산출물마다 확인 방법 남기기"
+      }
+    },
+    {
+      "id": "3e1ae940-8624-81d4-89fe-c995f747527e",
+      "url": "https://app.notion.com/p/3e1ae940862481d489fec995f747527e?pvs=204",
+      "properties": {
+        "title": "AI-D346-2 | 요구가 늘어날 때 변경 기록하기: 추가 기능·수정·오류 해결 구분"
+      }
+    },
+    {
+      "id": "3e1ae940-8624-8188-84fb-c0eaf9b14953",
+      "url": "https://app.notion.com/p/3e1ae9408624818884fbc0eaf9b14953?pvs=204",
+      "properties": {
+        "title": "AI-D347-1 | 합성 의뢰로 누락된 요구 점검하기: 빈칸·미확인·범위 밖 상태 구분"
+      }
+    },
+    {
+      "id": "3e1ae940-8624-816c-8c49-c9ec47e6698d",
+      "url": "https://app.notion.com/p/3e1ae9408624816c8c49c9ec47e6698d?pvs=204",
+      "properties": {
+        "title": "AI-D347-2 | 예상 효과와 보장 성과를 섞지 않기: 제안서의 가정·시험 결과·범위 표현"
+      }
+    },
+    {
+      "id": "3e1ae940-8624-81e2-9f21-dcf064db52a0",
+      "url": "https://app.notion.com/p/3e1ae940862481e29f21dcf064db52a0?pvs=204",
+      "properties": {
+        "title": "AI-D348-1 | 제안서에 검증 범위와 운영 책임 명시하기: 전달 이후의 빈칸 줄이기"
+      }
+    },
+    {
+      "id": "3e1ae940-8624-817f-9a51-f99ed10e4169",
+      "url": "https://app.notion.com/p/3e1ae9408624817f9a51f99ed10e4169?pvs=204",
+      "properties": {
+        "title": "AI-D348-2 | 구축 비용과 운영 비용 나누어 제시하기: 초기 작업과 반복 사용의 조건"
+      }
+    },
+    {
+      "id": "3e1ae940-8624-8110-8afe-e1f4d04ada51",
+      "url": "https://app.notion.com/p/3e1ae940862481108afee1f4d04ada51?pvs=204",
+      "properties": {
+        "title": "AI-D349-1 | 사례 연구를 근거로 서비스 제안 초안 만들기: 재사용 근거와 새 검증 분리"
+      }
+    },
+    {
+      "id": "3e1ae940-8624-81ac-966e-eddff6d9dd51",
+      "url": "https://app.notion.com/p/3e1ae940862481ac966eeddff6d9dd51?pvs=204",
+      "properties": {
+        "title": "AI-D349-2 | 기술 선택보다 실패 비용 먼저 묻기: 잘못된 결과의 다음 행동 확인"
+      }
+    },
+    {
+      "id": "3e1ae940-8624-8103-99dd-c10947fc3b1b",
+      "url": "https://app.notion.com/p/3e1ae9408624810399ddc10947fc3b1b?pvs=204",
+      "properties": {
+        "title": "AI-D350-1 | W50 서비스 요구 수집 프로젝트 정리: 문제·범위·수락·책임의 근거 연결"
+      }
+    },
+    {
+      "id": "3e1ae940-8624-8156-8429-c273331a72c2",
+      "url": "https://app.notion.com/p/3e1ae940862481568429c273331a72c2?pvs=204",
+      "properties": {
+        "title": "AI-D350-2 | W50 서비스 요구 퀴즈: 목적·범위·수락·효과·운영 책임 점검"
+      }
+    }
+  ],
+  "readback": [
+    {
+      "id": "3e1ae940-8624-8177-a1fb-f7372763b403",
+      "qa": 3,
+      "exercise": true,
+      "settings": true,
+      "conclusion": true,
+      "truncated": false
+    },
+    {
+      "id": "3e1ae940-8624-812e-8659-c716e4e0ea66",
+      "qa": 3,
+      "exercise": true,
+      "settings": true,
+      "conclusion": true,
+      "truncated": false
+    },
+    {
+      "id": "3e1ae940-8624-81d7-87f1-e1d56f87ac17",
+      "qa": 3,
+      "exercise": true,
+      "settings": true,
+      "conclusion": true,
+      "truncated": false
+    },
+    {
+      "id": "3e1ae940-8624-8139-96b2-c1aaf3385772",
+      "qa": 3,
+      "exercise": true,
+      "settings": true,
+      "conclusion": true,
+      "truncated": false
+    },
+    {
+      "id": "3e1ae940-8624-81b7-a935-c68344219ee9",
+      "qa": 3,
+      "exercise": true,
+      "settings": true,
+      "conclusion": true,
+      "truncated": false
+    },
+    {
+      "id": "3e1ae940-8624-81d4-89fe-c995f747527e",
+      "qa": 3,
+      "exercise": true,
+      "settings": true,
+      "conclusion": true,
+      "truncated": false
+    },
+    {
+      "id": "3e1ae940-8624-8188-84fb-c0eaf9b14953",
+      "qa": 3,
+      "exercise": true,
+      "settings": true,
+      "conclusion": true,
+      "truncated": false
+    },
+    {
+      "id": "3e1ae940-8624-816c-8c49-c9ec47e6698d",
+      "qa": 3,
+      "exercise": true,
+      "settings": true,
+      "conclusion": true,
+      "truncated": false
+    },
+    {
+      "id": "3e1ae940-8624-81e2-9f21-dcf064db52a0",
+      "qa": 3,
+      "exercise": true,
+      "settings": true,
+      "conclusion": true,
+      "truncated": false
+    },
+    {
+      "id": "3e1ae940-8624-817f-9a51-f99ed10e4169",
+      "qa": 3,
+      "exercise": true,
+      "settings": true,
+      "conclusion": true,
+      "truncated": false
+    },
+    {
+      "id": "3e1ae940-8624-8110-8afe-e1f4d04ada51",
+      "qa": 3,
+      "exercise": true,
+      "settings": true,
+      "conclusion": true,
+      "truncated": false
+    },
+    {
+      "id": "3e1ae940-8624-81ac-966e-eddff6d9dd51",
+      "qa": 3,
+      "exercise": true,
+      "settings": true,
+      "conclusion": true,
+      "truncated": false
+    },
+    {
+      "id": "3e1ae940-8624-8103-99dd-c10947fc3b1b",
+      "qa": 3,
+      "exercise": true,
+      "settings": true,
+      "conclusion": true,
+      "truncated": false
+    },
+    {
+      "id": "3e1ae940-8624-8156-8429-c273331a72c2",
+      "qa": 3,
+      "exercise": true,
+      "settings": true,
+      "conclusion": true,
+      "truncated": false
+    }
+  ]
+}

@@ -1,0 +1,140 @@
+﻿<p>호출 결과를 수집하는 과정에서도 재전송이나 중복 이벤트가 생길 수 있어요. 같은 사용량 기록을 두 번 더하면 실제보다 크게 보이고, 누락된 값을 0으로 바꾸면 작게 보여요. 합성 응답을 시도 ID로 모으면서 같은 기록은 재사용하고 충돌하는 기록은 거절하는 수집기를 만들어볼게요.</p>
+
+<blockquote>
+  <p>이 글에서 배울 내용: 시도별 사용량 수집, 중복 이벤트 처리, 입력과 출력의 미확인 집계를 배워요.</p>
+</blockquote>
+
+<h2>개념: 사용량을 받는 단계에도 데이터 계약이 있어요</h2>
+
+<h3>1. 공급자 응답과 내부 형식을 나누어요</h3>
+
+<p>서비스마다 사용량 필드의 이름과 포함 범위가 다를 수 있어요.<br />
+내부 수집 형식으로 바꿀 때 원래 필드의 의미와 변환 규칙을 기록해야 해요.<br />
+입력·출력 외의 캐시나 별도 처리 항목이 있으면 임의로 같은 값에 합치지 않아요.<br />
+원본 응답의 식별자나 보관 위치를 연결하면 나중에 변환 오류를 조사할 수 있어요.<br />
+이번 예제는 특정 API 스키마를 흉내 내지 않고 이미 정규화한 합성 사용량 객체를 사용해요.</p>
+
+<h3>2. 같은 시도와 새로운 시도를 구분해요</h3>
+
+<p>동일한 시도 결과가 다시 전달된 경우에는 새 호출 비용처럼 더하지 않아야 해요.<br />
+반면 실패 후 다시 호출했다면 새로운 시도이므로 별도 기록이 필요해요.<br />
+시도 ID가 같지만 사용량이나 요청 ID가 다르면 충돌을 숨기지 말고 확인 대상으로 처리해요.<br />
+이 예제는 같은 기록의 재수집을 허용하고 다른 내용의 재수집은 거절해요.<br />
+실제 집계 범위가 여러 공급자나 계정을 포함하면 시도 ID의 유일성 범위도 함께 설계해야 해요.</p>
+
+<h3>3. 부분 사용량도 상태를 유지해요</h3>
+
+<p>입력 사용량은 알지만 출력 사용량을 받지 못하는 경우를 내부 형식에서 표현할 수 있어요.<br />
+이때 두 값을 모두 0이나 모두 미확인으로 바꾸면 이미 확보한 정보가 사라져요.<br />
+알려진 입력 합계와 출력 합계, 각 항목이 미확인인 시도 수를 따로 보고해요.<br />
+알려진 합계는 전체 합계와 다를 수 있으므로 완전한 비용 계산의 근거로 바로 사용하지 않아요.<br />
+나중에 자료가 보완되면 정정 기록의 출처와 변경 이유를 남기는 정책이 필요해요.</p>
+
+<h2>실습: 합성 사용량 세 개와 중복 이벤트를 수집해요</h2>
+
+<p>① 아래 코드를 <code>usage_collector.py</code>로 저장해요. 단일 수집 범위 안에서 <code>attempt_id</code>가 유일하다고 가정해요. 사용량 단위는 합성 토큰 수이며 실제 공급자 사용량이 아니에요.</p>
+
+<div class="codehilite">
+<pre><span></span><code><span class="kn">from</span><span class="w"> </span><span class="nn">copy</span><span class="w"> </span><span class="kn">import</span> <span class="n">deepcopy</span>
+
+<span class="k">def</span><span class="w"> </span><span class="nf">collect</span><span class="p">(</span><span class="n">store</span><span class="p">,</span> <span class="n">record</span><span class="p">):</span>
+    <span class="k">if</span> <span class="nb">set</span><span class="p">(</span><span class="n">record</span><span class="p">)</span> <span class="o">!=</span> <span class="p">{</span><span class="s2">&quot;request_id&quot;</span><span class="p">,</span> <span class="s2">&quot;attempt_id&quot;</span><span class="p">,</span> <span class="s2">&quot;input_tokens&quot;</span><span class="p">,</span> <span class="s2">&quot;output_tokens&quot;</span><span class="p">}:</span>
+        <span class="k">raise</span> <span class="ne">ValueError</span><span class="p">(</span><span class="s2">&quot;unexpected fields&quot;</span><span class="p">)</span>
+    <span class="k">for</span> <span class="n">key</span> <span class="ow">in</span> <span class="p">(</span><span class="s2">&quot;request_id&quot;</span><span class="p">,</span> <span class="s2">&quot;attempt_id&quot;</span><span class="p">):</span>
+        <span class="k">if</span> <span class="ow">not</span> <span class="nb">isinstance</span><span class="p">(</span><span class="n">record</span><span class="p">[</span><span class="n">key</span><span class="p">],</span> <span class="nb">str</span><span class="p">)</span> <span class="ow">or</span> <span class="ow">not</span> <span class="n">record</span><span class="p">[</span><span class="n">key</span><span class="p">]</span><span class="o">.</span><span class="n">strip</span><span class="p">():</span>
+            <span class="k">raise</span> <span class="ne">ValueError</span><span class="p">(</span><span class="s2">&quot;missing identity&quot;</span><span class="p">)</span>
+    <span class="k">for</span> <span class="n">key</span> <span class="ow">in</span> <span class="p">(</span><span class="s2">&quot;input_tokens&quot;</span><span class="p">,</span> <span class="s2">&quot;output_tokens&quot;</span><span class="p">):</span>
+        <span class="n">value</span> <span class="o">=</span> <span class="n">record</span><span class="p">[</span><span class="n">key</span><span class="p">]</span>
+        <span class="k">if</span> <span class="n">value</span> <span class="ow">is</span> <span class="ow">not</span> <span class="kc">None</span> <span class="ow">and</span> <span class="p">(</span><span class="nb">type</span><span class="p">(</span><span class="n">value</span><span class="p">)</span> <span class="ow">is</span> <span class="ow">not</span> <span class="nb">int</span> <span class="ow">or</span> <span class="n">value</span> <span class="o">&lt;</span> <span class="mi">0</span><span class="p">):</span>
+            <span class="k">raise</span> <span class="ne">ValueError</span><span class="p">(</span><span class="s2">&quot;usage must be nonnegative integer or null&quot;</span><span class="p">)</span>
+    <span class="n">attempt</span> <span class="o">=</span> <span class="n">record</span><span class="p">[</span><span class="s2">&quot;attempt_id&quot;</span><span class="p">]</span>
+    <span class="k">if</span> <span class="n">attempt</span> <span class="ow">in</span> <span class="n">store</span> <span class="ow">and</span> <span class="n">store</span><span class="p">[</span><span class="n">attempt</span><span class="p">]</span> <span class="o">!=</span> <span class="n">record</span><span class="p">:</span>
+        <span class="k">raise</span> <span class="ne">ValueError</span><span class="p">(</span><span class="s2">&quot;conflicting duplicate attempt&quot;</span><span class="p">)</span>
+    <span class="n">store</span><span class="p">[</span><span class="n">attempt</span><span class="p">]</span> <span class="o">=</span> <span class="n">deepcopy</span><span class="p">(</span><span class="n">record</span><span class="p">)</span>
+
+<span class="k">def</span><span class="w"> </span><span class="nf">totals</span><span class="p">(</span><span class="n">store</span><span class="p">):</span>
+    <span class="n">result</span> <span class="o">=</span> <span class="p">{</span><span class="s2">&quot;attempts&quot;</span><span class="p">:</span> <span class="nb">len</span><span class="p">(</span><span class="n">store</span><span class="p">)}</span>
+    <span class="k">for</span> <span class="n">field</span> <span class="ow">in</span> <span class="p">(</span><span class="s2">&quot;input_tokens&quot;</span><span class="p">,</span> <span class="s2">&quot;output_tokens&quot;</span><span class="p">):</span>
+        <span class="n">values</span> <span class="o">=</span> <span class="p">[</span><span class="n">row</span><span class="p">[</span><span class="n">field</span><span class="p">]</span> <span class="k">for</span> <span class="n">row</span> <span class="ow">in</span> <span class="n">store</span><span class="o">.</span><span class="n">values</span><span class="p">()]</span>
+        <span class="n">result</span><span class="p">[</span><span class="n">field</span> <span class="o">+</span> <span class="s2">&quot;_known&quot;</span><span class="p">]</span> <span class="o">=</span> <span class="nb">sum</span><span class="p">(</span><span class="n">value</span> <span class="k">for</span> <span class="n">value</span> <span class="ow">in</span> <span class="n">values</span> <span class="k">if</span> <span class="n">value</span> <span class="ow">is</span> <span class="ow">not</span> <span class="kc">None</span><span class="p">)</span>
+        <span class="n">result</span><span class="p">[</span><span class="n">field</span> <span class="o">+</span> <span class="s2">&quot;_unknown_attempts&quot;</span><span class="p">]</span> <span class="o">=</span> <span class="nb">sum</span><span class="p">(</span><span class="n">value</span> <span class="ow">is</span> <span class="kc">None</span> <span class="k">for</span> <span class="n">value</span> <span class="ow">in</span> <span class="n">values</span><span class="p">)</span>
+    <span class="k">return</span> <span class="n">result</span>
+
+<span class="n">store</span> <span class="o">=</span> <span class="p">{}</span>
+<span class="n">a</span> <span class="o">=</span> <span class="p">{</span><span class="s2">&quot;request_id&quot;</span><span class="p">:</span> <span class="s2">&quot;r1&quot;</span><span class="p">,</span> <span class="s2">&quot;attempt_id&quot;</span><span class="p">:</span> <span class="s2">&quot;a1&quot;</span><span class="p">,</span> <span class="s2">&quot;input_tokens&quot;</span><span class="p">:</span> <span class="mi">100</span><span class="p">,</span> <span class="s2">&quot;output_tokens&quot;</span><span class="p">:</span> <span class="mi">30</span><span class="p">}</span>
+<span class="n">b</span> <span class="o">=</span> <span class="p">{</span><span class="s2">&quot;request_id&quot;</span><span class="p">:</span> <span class="s2">&quot;r1&quot;</span><span class="p">,</span> <span class="s2">&quot;attempt_id&quot;</span><span class="p">:</span> <span class="s2">&quot;a2&quot;</span><span class="p">,</span> <span class="s2">&quot;input_tokens&quot;</span><span class="p">:</span> <span class="mi">40</span><span class="p">,</span> <span class="s2">&quot;output_tokens&quot;</span><span class="p">:</span> <span class="kc">None</span><span class="p">}</span>
+<span class="n">c</span> <span class="o">=</span> <span class="p">{</span><span class="s2">&quot;request_id&quot;</span><span class="p">:</span> <span class="s2">&quot;r2&quot;</span><span class="p">,</span> <span class="s2">&quot;attempt_id&quot;</span><span class="p">:</span> <span class="s2">&quot;a3&quot;</span><span class="p">,</span> <span class="s2">&quot;input_tokens&quot;</span><span class="p">:</span> <span class="kc">None</span><span class="p">,</span> <span class="s2">&quot;output_tokens&quot;</span><span class="p">:</span> <span class="kc">None</span><span class="p">}</span>
+<span class="k">for</span> <span class="n">row</span> <span class="ow">in</span> <span class="p">(</span><span class="n">a</span><span class="p">,</span> <span class="n">b</span><span class="p">,</span> <span class="n">c</span><span class="p">,</span> <span class="n">a</span><span class="p">):</span>
+    <span class="n">collect</span><span class="p">(</span><span class="n">store</span><span class="p">,</span> <span class="n">row</span><span class="p">)</span>
+<span class="n">summary</span> <span class="o">=</span> <span class="n">totals</span><span class="p">(</span><span class="n">store</span><span class="p">)</span>
+<span class="k">assert</span> <span class="n">summary</span> <span class="o">==</span> <span class="p">{</span><span class="s2">&quot;attempts&quot;</span><span class="p">:</span> <span class="mi">3</span><span class="p">,</span> <span class="s2">&quot;input_tokens_known&quot;</span><span class="p">:</span> <span class="mi">140</span><span class="p">,</span>
+                   <span class="s2">&quot;input_tokens_unknown_attempts&quot;</span><span class="p">:</span> <span class="mi">1</span><span class="p">,</span> <span class="s2">&quot;output_tokens_known&quot;</span><span class="p">:</span> <span class="mi">30</span><span class="p">,</span>
+                   <span class="s2">&quot;output_tokens_unknown_attempts&quot;</span><span class="p">:</span> <span class="mi">2</span><span class="p">}</span>
+<span class="k">try</span><span class="p">:</span>
+    <span class="n">collect</span><span class="p">(</span><span class="n">store</span><span class="p">,</span> <span class="nb">dict</span><span class="p">(</span><span class="n">a</span><span class="p">,</span> <span class="n">output_tokens</span><span class="o">=</span><span class="mi">31</span><span class="p">))</span>
+<span class="k">except</span> <span class="ne">ValueError</span><span class="p">:</span>
+    <span class="k">pass</span>
+<span class="k">else</span><span class="p">:</span>
+    <span class="k">raise</span> <span class="ne">AssertionError</span><span class="p">(</span><span class="s2">&quot;conflicting record must fail&quot;</span><span class="p">)</span>
+<span class="k">assert</span> <span class="n">totals</span><span class="p">(</span><span class="n">store</span><span class="p">)</span> <span class="o">==</span> <span class="n">summary</span>
+<span class="nb">print</span><span class="p">(</span><span class="s2">&quot;usage collector passed: duplicate ignored, conflict rejected, partial unknowns retained&quot;</span><span class="p">)</span>
+</code></pre>
+</div>
+
+<p>② <code>python usage_collector.py</code>로 실행해요. a1이 두 번 들어와도 시도 수는 세 개로 남고 알려진 입력 합계는 140, 출력 합계는 30이어야 해요. 미확인 시도 수는 입력 하나, 출력 두 개로 구분돼요.</p>
+
+<p>③ 단순 합산의 오류를 살펴봐요. a1을 다시 더하면 같은 호출이 비용 두 번으로 집계돼요. 원인은 수집 이벤트와 실제 호출 시도를 같은 것으로 본 것이며, 해결은 안정적인 시도 식별자로 중복을 처리하는 거예요.</p>
+
+<p>④ 내용이 다른 같은 ID를 재수집해요. 출력이 30에서 31로 바뀐 기록은 충돌로 거절하고 기존 합계를 유지해요. 실제 사용량 정정이 필요할 때는 조용한 덮어쓰기 대신 원본과 정정 근거를 연결하는 별도 정책을 구현해야 해요.</p>
+
+<p>⑤ 미확인 값의 보고 문장을 작성해요. “전체 출력은 30토큰” 대신 “알려진 출력은 30토큰이며 두 시도의 출력 사용량은 미확인”이라고 적어요. 실제 청구 계산으로 넘어가기 전에 누락 자료를 확인해야 해요.</p>
+
+<p>⑥ 코드와 합성 입력, 중복 처리 정책, 미확인 집계 결과를 저장해요. 검증 기준은 같은 이벤트 재수집이 합계를 늘리지 않고 충돌과 부분 누락을 드러내는 것이에요. 실제 API의 사용량 필드와 계정별 ID 범위는 연동 시 공식 자료로 확인해요.</p>
+
+<h2>Q&amp;A</h2>
+
+<h3>Q1. 재시도는 중복으로 제거하나요?</h3>
+
+<p>새 호출이면 새로운 시도로 기록해요.<br />
+같은 결과 이벤트의 재전달과 달라요.<br />
+요청 ID는 같아도 시도 ID는 구분하세요.<br />
+실제 호출 식별 정책을 명시해요.<br />
+재시도 비용을 숨기지 않아요.</p>
+
+<h3>Q2. 부분 누락은 모두 unknown으로 바꾸나요?</h3>
+
+<p>알려진 값은 유지할 수 있어요.<br />
+필드별 미확인 상태를 기록하세요.<br />
+전체 비용이 완전한지는 별도 판단해요.<br />
+합계 옆에 누락 수를 표시해요.<br />
+나중에 정정 근거를 연결해요.</p>
+
+<h3>Q3. 공급자마다 필드가 다르면요?</h3>
+
+<p>내부 형식으로 변환하는 규칙이 필요해요.<br />
+원래 필드의 의미를 공식 문서로 확인하세요.<br />
+캐시 등 별도 항목을 무심코 합치지 않아요.<br />
+원본 응답의 연결 정보를 보관해요.<br />
+변환 로직도 합성 사례로 검사해요.</p>
+
+<h2>정리: 수집 이벤트와 실제 호출을 나누어 집계해요</h2>
+
+<ul>
+<li>같은 시도의 재전달은 중복 합산하지 않아요.</li>
+<li>충돌하는 기록은 확인 대상으로 드러내요.</li>
+<li>알려진 합계와 미확인 시도 수를 함께 보고해요.</li>
+</ul>
+
+<p>다음 글에서는 추정 토큰과 실제 청구 사용량의 차이를 살펴봐요. 이 수집기를 비용 계산 앞단의 검사 자료로 저장해두세요.</p>
+
+<p>참고 자료: <a href="https://docs.python.org/3/library/copy.html">Python copy</a>, <a href="https://docs.python.org/3/library/stdtypes.html">Python 기본 자료형</a>, <a href="https://www.w3.org/TR/prov-dm/">W3C 데이터 출처 모델</a>.</p>
+
+<h2>참고 자료</h2>
+
+<ul>
+<li><a href="https://docs.python.org/3/library/copy.html">Python copy</a></li>
+<li><a href="https://docs.python.org/3/library/stdtypes.html">Python 기본 자료형</a></li>
+<li><a href="https://www.w3.org/TR/prov-dm/">W3C 데이터 출처 모델</a></li>
+</ul>
+
+<p>원고 작성 기준일: 2026-09-20. 미래 게시 시 변경 가능한 제품 정보는 다시 확인하세요.</p>

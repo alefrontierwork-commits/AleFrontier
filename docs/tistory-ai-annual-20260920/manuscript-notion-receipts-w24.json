@@ -1,0 +1,223 @@
+{
+  "hub": {
+    "id": "3e1ae940-8624-81ff-88b6-ed754d90c617",
+    "url": "https://app.notion.com/p/3e1ae940862481ff88b6ed754d90c617?pvs=204",
+    "properties": {
+      "title": "W24 본문 원고 · Day162~168 · 티스토리 14편"
+    }
+  },
+  "pages": [
+    {
+      "id": "3e1ae940-8624-8109-8384-f49bdc548792",
+      "url": "https://app.notion.com/p/3e1ae940862481098384f49bdc548792?pvs=204",
+      "properties": {
+        "title": "AI-D162-1 | LLM 판정기 채점 기준 만들기: 좋은 답변이라는 말부터 구체화해요"
+      }
+    },
+    {
+      "id": "3e1ae940-8624-811b-8a5a-c006aae58c2a",
+      "url": "https://app.notion.com/p/3e1ae9408624811b8a5ac006aae58c2a?pvs=204",
+      "properties": {
+        "title": "AI-D162-2 | LLM 판정 점수 검증하기: 평가 결과도 확인이 필요한 출력이에요"
+      }
+    },
+    {
+      "id": "3e1ae940-8624-81bc-86a8-f7dca8fa3fe9",
+      "url": "https://app.notion.com/p/3e1ae940862481bc86a8f7dca8fa3fe9?pvs=204",
+      "properties": {
+        "title": "AI-D163-1 | LLM 판정 출력 형식 만들기: 점수와 근거 인용을 로컬 코드로 검사해요"
+      }
+    },
+    {
+      "id": "3e1ae940-8624-8160-af60-e9b131f1341d",
+      "url": "https://app.notion.com/p/3e1ae94086248160af60e9b131f1341d?pvs=204",
+      "properties": {
+        "title": "AI-D163-2 | 긴 답변을 더 좋게 평가하는 편향: 분량과 정보 가치를 나누어 확인해요"
+      }
+    },
+    {
+      "id": "3e1ae940-8624-81a3-8a2e-efdc176f75df",
+      "url": "https://app.notion.com/p/3e1ae940862481a38a2eefdc176f75df?pvs=204",
+      "properties": {
+        "title": "AI-D164-1 | 답변 순서를 바꾸어 LLM 판정 비교하기: 표시 위치를 원래 후보로 되돌려요"
+      }
+    },
+    {
+      "id": "3e1ae940-8624-813f-9b51-f50bf30ae076",
+      "url": "https://app.notion.com/p/3e1ae9408624813f9b51f50bf30ae076?pvs=204",
+      "properties": {
+        "title": "AI-D164-2 | 판정 모델의 자기 답변 선호 점검하기: 작성자 정보를 숨긴 비교 설계"
+      }
+    },
+    {
+      "id": "3e1ae940-8624-81ca-a6e3-eea5f69a0b12",
+      "url": "https://app.notion.com/p/3e1ae940862481caa6e3eea5f69a0b12?pvs=204",
+      "properties": {
+        "title": "AI-D165-1 | 사람과 LLM 판정 불일치 분석하기: 과대 통과와 과대 탈락을 나누어요"
+      }
+    },
+    {
+      "id": "3e1ae940-8624-818a-9507-caa2d60515bd",
+      "url": "https://app.notion.com/p/3e1ae9408624818a9507caa2d60515bd?pvs=204",
+      "properties": {
+        "title": "AI-D165-2 | LLM 판정 보류 기준 정하기: 모르는 상태를 낮은 점수로 바꾸지 않아요"
+      }
+    },
+    {
+      "id": "3e1ae940-8624-8177-8691-c2f5f044efff",
+      "url": "https://app.notion.com/p/3e1ae940862481778691c2f5f044efff?pvs=204",
+      "properties": {
+        "title": "AI-D166-1 | 판정 모델과 프롬프트 버전 기록하기: 같은 답안의 점수가 달라진 이유 찾기"
+      }
+    },
+    {
+      "id": "3e1ae940-8624-815f-9eb0-eb96d9eb8c7e",
+      "url": "https://app.notion.com/p/3e1ae9408624815f9eb0eb96d9eb8c7e?pvs=204",
+      "properties": {
+        "title": "AI-D166-2 | LLM 판정 비용 줄이기 전에 확인할 것: 중요한 실패를 표본 밖에 두지 않아요"
+      }
+    },
+    {
+      "id": "3e1ae940-8624-8102-9b1b-da75520197be",
+      "url": "https://app.notion.com/p/3e1ae940862481029b1bda75520197be?pvs=204",
+      "properties": {
+        "title": "AI-D167-1 | 규칙 검사·LLM 판정·사람 검토 연결하기: 통과 점수보다 처리 상태를 먼저 정해요"
+      }
+    },
+    {
+      "id": "3e1ae940-8624-81c2-9581-f503a949fdef",
+      "url": "https://app.notion.com/p/3e1ae940862481c29581f503a949fdef?pvs=204",
+      "properties": {
+        "title": "AI-D167-2 | 자동 평가 점수와 배포 판단 나누기: 높은 평균 뒤의 필수 실패 확인하기"
+      }
+    },
+    {
+      "id": "3e1ae940-8624-81ad-8db3-feec85c97a3f",
+      "url": "https://app.notion.com/p/3e1ae940862481ad8db3feec85c97a3f?pvs=204",
+      "properties": {
+        "title": "AI-D168-1 | LLM 판정과 사람 검토 주간 정리: 판정표와 불일치 기록을 연결해요"
+      }
+    },
+    {
+      "id": "3e1ae940-8624-8104-8066-f26fc0702b09",
+      "url": "https://app.notion.com/p/3e1ae940862481048066f26fc0702b09?pvs=204",
+      "properties": {
+        "title": "AI-D168-2 | LLM 판정 셀프 점검: 근거·순서·보류를 다섯 상황으로 확인해요"
+      }
+    }
+  ],
+  "readback": [
+    {
+      "id": "3e1ae940-8624-8109-8384-f49bdc548792",
+      "qa": 3,
+      "exercise": true,
+      "settings": true,
+      "conclusion": true,
+      "truncated": false
+    },
+    {
+      "id": "3e1ae940-8624-811b-8a5a-c006aae58c2a",
+      "qa": 3,
+      "exercise": true,
+      "settings": true,
+      "conclusion": true,
+      "truncated": false
+    },
+    {
+      "id": "3e1ae940-8624-81bc-86a8-f7dca8fa3fe9",
+      "qa": 3,
+      "exercise": true,
+      "settings": true,
+      "conclusion": true,
+      "truncated": false
+    },
+    {
+      "id": "3e1ae940-8624-8160-af60-e9b131f1341d",
+      "qa": 3,
+      "exercise": true,
+      "settings": true,
+      "conclusion": true,
+      "truncated": false
+    },
+    {
+      "id": "3e1ae940-8624-81a3-8a2e-efdc176f75df",
+      "qa": 3,
+      "exercise": true,
+      "settings": true,
+      "conclusion": true,
+      "truncated": false
+    },
+    {
+      "id": "3e1ae940-8624-813f-9b51-f50bf30ae076",
+      "qa": 3,
+      "exercise": true,
+      "settings": true,
+      "conclusion": true,
+      "truncated": false
+    },
+    {
+      "id": "3e1ae940-8624-81ca-a6e3-eea5f69a0b12",
+      "qa": 3,
+      "exercise": true,
+      "settings": true,
+      "conclusion": true,
+      "truncated": false
+    },
+    {
+      "id": "3e1ae940-8624-818a-9507-caa2d60515bd",
+      "qa": 3,
+      "exercise": true,
+      "settings": true,
+      "conclusion": true,
+      "truncated": false
+    },
+    {
+      "id": "3e1ae940-8624-8177-8691-c2f5f044efff",
+      "qa": 3,
+      "exercise": true,
+      "settings": true,
+      "conclusion": true,
+      "truncated": false
+    },
+    {
+      "id": "3e1ae940-8624-815f-9eb0-eb96d9eb8c7e",
+      "qa": 3,
+      "exercise": true,
+      "settings": true,
+      "conclusion": true,
+      "truncated": false
+    },
+    {
+      "id": "3e1ae940-8624-8102-9b1b-da75520197be",
+      "qa": 3,
+      "exercise": true,
+      "settings": true,
+      "conclusion": true,
+      "truncated": false
+    },
+    {
+      "id": "3e1ae940-8624-81c2-9581-f503a949fdef",
+      "qa": 3,
+      "exercise": true,
+      "settings": true,
+      "conclusion": true,
+      "truncated": false
+    },
+    {
+      "id": "3e1ae940-8624-81ad-8db3-feec85c97a3f",
+      "qa": 3,
+      "exercise": true,
+      "settings": true,
+      "conclusion": true,
+      "truncated": false
+    },
+    {
+      "id": "3e1ae940-8624-8104-8066-f26fc0702b09",
+      "qa": 3,
+      "exercise": true,
+      "settings": true,
+      "conclusion": true,
+      "truncated": false
+    }
+  ]
+}
