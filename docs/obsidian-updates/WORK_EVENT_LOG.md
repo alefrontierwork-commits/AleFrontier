@@ -29227,3 +29227,69 @@ This log records observable modification, upload, and verification outcomes; it 
 - Summary: 인계서와 검증 기록을 origin/main에 반영
 - Artifacts: docs/HANDOVER_2026-09-26.md
 - Evidence: git push origin main: exit 0; 666fcf4..b0f9465 main -> main
+
+### 23:22 KST — MODIFIED
+- Task: Dough to Journey 통합 기록
+- Summary: 게임 저장소에 통합 기록 문서 추가
+- Artifacts: C:\Project_NHNGames\Project_NHNGames\Dough_to_Journey_통합_기록.md
+
+### 23:22 KST — MODIFIED
+- Task: Dough to Journey 통합 기록
+- Summary: 게임 README에 통합 기록 링크 추가
+- Artifacts: C:\Project_NHNGames\Project_NHNGames\README.md
+
+### 23:23 KST — VERIFIED
+- Task: Dough to Journey 통합 기록
+- Summary: 게임 프로덕션 빌드 통과
+- Evidence: C:\Project_NHNGames\Project_NHNGames: npm run build exit 0; Vite 89 modules; built in 1.49s
+
+### 23:24 KST — VERIFIED
+- Task: Dough to Journey 통합 기록
+- Summary: 게임 상태이상 회귀 검사 통과
+- Evidence: C:\Project_NHNGames\Project_NHNGames: npm run check exit 0; 3 PASS
+
+### 23:25 KST — VERIFIED
+- Task: Dough to Journey 통합 기록
+- Summary: 게임 밸런스 시뮬레이션 통과
+- Evidence: C:\Project_NHNGames\Project_NHNGames: npm run sim exit 0; five policies x 240 runs; compatible toppings 76 percent
+
+### 23:25 KST — MODIFIED
+- Task: Dough to Journey 통합 기록
+- Summary: 2026-09-26 재검증 결과를 통합 기록에 추가
+- Artifacts: C:\Project_NHNGames\Project_NHNGames\Dough_to_Journey_통합_기록.md
+
+### 23:26 KST — VERIFIED
+- Task: Dough to Journey 통합 기록
+- Summary: AleFrontier harness_check 통과
+- Evidence: scripts/harness_check.ps1 exit 0; 10 required artifacts and policy links verified
+
+### 23:27 KST — VERIFY_FAILED
+- Task: Dough to Journey 통합 기록
+- Summary: AleFrontier verify.ps1 실패: Tk 런타임 init.tcl을 찾지 못함
+- Evidence: scripts/verify.ps1 exit 1; 236 passed then phi-worker/test_studio.py::test_control_center_navigation_keeps_studio_editor failed with TclError missing init.tcl
+
+### 23:30 KST — VERIFIED
+- Task: Dough to Journey 통합 기록
+- Summary: AleFrontier 전체 검증 권한 밖 재실행 통과
+- Evidence: scripts/verify.ps1 exit 0; 236 passed; Studio 18 passed 1 deselected; isolated GUI 1 passed
+
+### 23:32 KST — MODIFIED
+- Task: Dough to Journey 통합 기록
+- Summary: 커밋 전 문서의 줄 끝 공백 정리
+- Artifacts: C:\Project_NHNGames\Project_NHNGames\Dough_to_Journey_통합_기록.md
+
+### 23:33 KST — VERIFIED
+- Task: Dough to Journey 통합 기록
+- Summary: 게임 문서 Git 공백 검사 통과
+- Evidence: git diff --cached --check exit 0; staged 3 files
+
+### 23:36 KST — UPLOAD_ATTEMPTED
+- Task: Dough to Journey 통합 기록
+- Summary: 게임 저장소 origin/main 푸시 시도
+- Artifacts: C:\Project_NHNGames\Project_NHNGames\Dough_to_Journey_통합_기록.md
+
+### 23:36 KST — UPLOADED
+- Task: Dough to Journey 통합 기록
+- Summary: 게임 저장소 origin/main 푸시 성공
+- Artifacts: C:\Project_NHNGames\Project_NHNGames\Dough_to_Journey_통합_기록.md
+- Evidence: https://github.com/RaphaelAhn/dough-dungeon/commit/8bcb5bd; git push 206b809..8bcb5bd main to main
