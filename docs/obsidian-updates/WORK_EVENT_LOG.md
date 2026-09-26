@@ -5998,3 +5998,160 @@ This log records observable modification, upload, and verification outcomes; it 
 - Task: AI-D004-2 티스토리 원고 수정
 - Summary: 노션 반영 확인 및 전체 검증 통과
 - Evidence: Notion re-fetch confirmed edits; harness_check.ps1 passed; verify.ps1 passed: 236 + 18 + 1 tests
+### 15:58 KST — MODIFIED
+- Task: AI-D005-2 티스토리 원고 수정
+- Summary: 모델 크기 설명과 가상 비교 실습, 시간 및 비용 계산 범위, 메타 설명과 키워드를 반영해 노션 원고를 다시 작성함.
+- Artifacts: https://app.notion.com/p/3e1ae940862481ca90aaf527b5d0cfc0
+- Evidence: 노션 페이지 재조회에서 수정 본문과 게시 설정 확인
+- Next action: 티스토리 게시 전 편집 화면에서 표와 요약 박스 표시를 확인
+### 15:59 KST — VERIFIED
+- Task: AI-D005-2 티스토리 원고 수정
+- Summary: 노션 재조회와 원고 구조·계산 점검 완료.
+- Artifacts: https://app.notion.com/p/3e1ae940862481ca90aaf527b5d0cfc0
+- Evidence: 재조회에서 수정 본문 확인; 실습 1개, Q&A 3개, A 8x3+2=26분, B 2x3+5=11분, 메타 설명과 키워드 존재
+### 15:59 KST — VERIFIED
+- Task: AI-D005-2 티스토리 원고 수정
+- Summary: Harness 검사 통과.
+- Evidence: scripts/harness_check.ps1: Harness check passed; 10 required artifacts and policy links verified.
+### 16:01 KST — VERIFY_FAILED
+- Task: AI-D005-2 티스토리 원고 수정
+- Summary: 전체 저장소 검증에서 기존 Studio Tkinter 환경 오류 발생.
+- Evidence: scripts/verify.ps1: product gate passed; main suite 236 passed; Studio 17 passed, 1 failed, 1 deselected. test_control_center_navigation_keeps_studio_editor failed because Tkinter could not find init.tcl.
+- Next action: Studio 실행 환경의 Tcl 설치 또는 경로를 별도 점검
+### 16:02 KST — VERIFY_FAILED
+- Task: AI-D005-2 티스토리 원고 수정
+- Summary: Tkinter 직접 초기화 실패
+- Evidence: TCL_LIBRARY and TK_LIBRARY set; tkinter.Tk returned TclError: init.tcl unusable.
+
+## 2026-09-24
+
+### 07:43 KST ??MODIFIED
+- Task: AI-D006-1 티스토리 원고 수정
+- Summary: 노션 원고의 개념 범위, 실습 명령과 출력, 참고 문구, 검색 설명과 키워드를 수정함
+- Artifacts: https://app.notion.com/p/3e1ae940862481f0a8d5e9fbf387fb52
+### 07:43 KST ??VERIFIED
+- Task: AI-D006-1 티스토리 원고 수정
+- Summary: Harness 검사 통과
+- Evidence: scripts/harness_check.ps1: exit 0, 10 required artifacts and policy links verified
+### 07:45 KST ??VERIFY_FAILED
+- Task: AI-D006-1 티스토리 원고 수정
+- Summary: 전체 검증에서 Studio GUI 환경 테스트 실패
+- Evidence: scripts/verify.ps1: product gate passed; main suite 236 passed; Studio 17 passed, 1 failed, 1 deselected; TclError: init.tcl unavailable
+- Next action: 노션 내용은 반영됨. Studio Tcl 환경을 복구한 뒤 전체 검증 재실행
+### 07:48 KST ??MODIFIED
+- Task: AI-D006-1 생성 규칙 대조 및 수정
+- Summary: 노션 도입, 소제목, 코드블록, 오류 대응, 댓글 유도, 태그를 티스토리 원고 규칙에 맞게 수정함
+- Artifacts: https://app.notion.com/p/3e1ae940862481f0a8d5e9fbf387fb52
+### 07:49 KST ??VERIFIED
+- Task: AI-D006-1 생성 규칙 대조 및 수정
+- Summary: 노션 저장 후 원고를 다시 읽어 구조와 메타데이터 확인
+- Evidence: Notion fetch: 본문 Q&A 제외 2419자, 개념 4개, 실습 7단계, Q&A 3개 각 5줄, 코드블록 1개, 태그 10개, 메타 설명 82자
+### 07:50 KST ??MODIFIED
+- Task: AI-D006-1 생성 규칙 대조 및 수정
+- Summary: 노션 원고에 AI 카테고리 연결, 중간 학습 요약, 결론 전 bullet 요약을 추가함
+- Artifacts: https://app.notion.com/p/3e1ae940862481f0a8d5e9fbf387fb52
+### 07:50 KST ??VERIFIED
+- Task: AI-D006-1 생성 규칙 대조 및 수정
+- Summary: 최종 노션 원고를 다시 읽어 티스토리 글 구조와 메타데이터 확인
+- Evidence: Notion fetch: Q&A 제외 2449자, 개념 4개, 실습 7단계, Q&A 3개 각 5줄, 코드블록 1개, 결론 전 요약, 태그 10개, 메타 설명 82자
+### 07:57 KST ??MODIFIED
+- Task: AI-D006-1 티스토리 원고 재작성
+- Summary: 노션 본문을 생성 규칙에 맞춰 전면 재작성하고 실습, Q&A, 메타데이터를 갱신함
+- Artifacts: https://app.notion.com/p/3e1ae940862481f0a8d5e9fbf387fb52
+### 07:58 KST ??VERIFIED
+- Task: AI-D006-1 티스토리 원고 재작성
+- Summary: Harness 검사 통과
+- Evidence: scripts/harness_check.ps1: exit 0, 10 required artifacts and policy links verified
+### 08:00 KST ??VERIFY_FAILED
+- Task: AI-D006-1 티스토리 원고 재작성
+- Summary: 전체 검증에서 Studio GUI 환경 테스트 실패
+- Evidence: scripts/verify.ps1: product gate passed; main suite 236 passed; Studio 17 passed, 1 failed, 1 deselected; TclError: init.tcl unavailable
+- Next action: Studio Tcl 환경 점검 후 전체 검증 재실행
+### 08:43 KST ??MODIFIED
+- Task: AI-D003-2 티스토리 원고 재작성
+- Summary: 티스토리 생성 규칙 검수 결과를 반영해 노션 본문 전면 재작성(tokens.py 자동 링크 제거, 용어 풀이·비유 추가, ZeroDivisionError 재현→수정 단계, 실행 결과 코드블록, 비율 칸, 검색형 소제목, 메타 설명·태그 10개)
+- Evidence: tiktoken 0.14.0 cl100k_base 로컬 실행으로 25자·7토큰 / 18자·18토큰 / 빈 문자열 ZeroDivisionError 및 수정 후 None 출력 확인
+- Artifacts: https://app.notion.com/p/3e1ae9408624812faacdf75e4354fa8a
+
+### 08:45 KST — MODIFIED
+- Task: AI-D006-2 티스토리 원고 수정
+- Summary: 제목과 본문 연결 설명, 기대 결과 표, 태그 10개, 검색 설명을 Notion 원고에 반영
+- Artifacts: https://app.notion.com/p/3e1ae94086248186a2f6e8cb7ee3d577
+- Evidence: Notion update_page 응답 page_id 확인
+### 08:45 KST — VERIFIED
+- Task: AI-D006-2 티스토리 원고 수정
+- Summary: Notion 재조회로 수정 내용 확인
+- Artifacts: https://app.notion.com/p/3e1ae94086248186a2f6e8cb7ee3d577
+- Evidence: Notion fetch: 재학습 설명 있음, 표 4개 항목 있음, 태그 10개, 검색 설명 99자, Q&A 3개, Q&A 앞부분 2425자
+### 08:49 KST ??MODIFIED
+- Task: 한글 영어 토큰 비교 썸네일
+- Summary: 흰 배경 제목과 AleFrontier 워드마크 썸네일 저장
+- Artifacts: docs/blog-drafts/assets/korean-english-token-count-thumbnail.png
+
+## 2026-09-25
+
+### 17:24 KST ??VERIFIED
+- Task: 한글 영어 토큰 비교 썸네일
+- Summary: Harness check passed
+- Evidence: scripts/harness_check.ps1: 10 required artifacts and policy links verified
+### 18:03 KST ??VERIFY_FAILED
+- Task: 한글 영어 토큰 비교 썸네일
+- Summary: 전체 검증에서 Studio GUI 테스트 실패
+- Evidence: scripts/verify.ps1: 236 passed; Studio 1 failed, 17 passed; Tcl init.tcl unavailable
+
+## 2026-09-26
+
+### KST — MODIFIED
+- Task: 넥토리얼 탈락 반영
+- Summary: 사용자 확인으로 넥토리얼 탈락 확정. PROJECT_STATUS 갱신, Jira KAN-63 생성·완료, Notion 페이지 4곳(World Bank 2·N2 시작·N3 D02)에 10/3 충돌 해소 메모 추가. Notion 넥토리얼 일정 항목은 9/20 일괄 삭제로 이미 휴지통 상태 확인
+- Artifacts: PROJECT_STATUS.md
+
+### 14:13 KST ??MODIFIED
+- Task: 원티드 통합 이력서 초안
+- Summary: 게임 기획 경력과 데이터 엔지니어링 개인 프로젝트를 구분한 통합 이력서 문안 작성
+- Artifacts: outputs/wanted_game_data_resume_20260926.md
+### 14:13 KST ??VERIFIED
+- Task: 원티드 통합 이력서 초안
+- Summary: Harness check passed
+- Evidence: scripts/harness_check.ps1: exit 0; 10 required artifacts and policy links verified
+### 14:15 KST ??VERIFY_FAILED
+- Task: 원티드 통합 이력서 초안
+- Summary: Repository verify failed in local Qwen smoke test
+- Evidence: scripts/verify.ps1: exit 1; 235 passed, 1 failed; test_real_qwen_worker_writes_one_final_result_to_an_isolated_queue returned FAILED instead of COMPLETED
+### 14:19 KST ??VERIFY_FAILED
+- Task: 원티드 통합 이력서 초안
+- Summary: Elevated repository verify still failed in local Qwen smoke test
+- Evidence: scripts/verify.ps1 elevated: exit 1; 235 passed, 1 failed; Qwen worker smoke returned FAILED instead of COMPLETED
+### 14:25 KST ??VERIFY_FAILED
+- Task: 원티드 통합 이력서 초안
+- Summary: Third repository verify failed in Studio GUI environment after Qwen smoke passed
+- Evidence: scripts/verify.ps1: exit 1; non-Studio 236 passed; Studio 17 passed, 1 failed, 1 deselected; Tk init.tcl missing
+### 14:49 KST — MODIFIED
+- Task: Korean English token count thumbnail
+- Summary: Created a white thumbnail with an AI symbol and removed the AleFrontier footer.
+- Artifacts: docs/blog-drafts/assets/korean-english-token-count-thumbnail-v2.png
+### 14:49 KST — VERIFIED
+- Task: Korean English token count thumbnail
+- Summary: Harness check completed.
+- Evidence: scripts/harness_check.ps1 exited 0: 10 required artifacts and policy links verified.
+### 14:51 KST — VERIFY_FAILED
+- Task: Korean English token count thumbnail
+- Summary: Full repository verification failed in Tk studio test after 236 core tests passed.
+- Evidence: scripts/verify.ps1 exited 1: phi-worker/test_studio.py::test_control_center_navigation_keeps_studio_editor failed because Tk could not find init.tcl.
+### 14:55 KST — VERIFIED
+- Task: Korean English token count thumbnail
+- Summary: Full repository verification completed in the normal execution environment.
+- Evidence: scripts/verify.ps1 exited 0: 236 core tests, 18 Studio tests, and 1 isolated GUI test passed.
+### 15:40 KST ??MODIFIED
+- Task: 2026-09-26 작업 인계 및 Git 동기화
+- Summary: 현재 저장소 작업과 보류 조건, 다음 실행 순서를 인계서로 정리
+- Artifacts: docs/HANDOVER_2026-09-26.md
+### 15:40 KST ??VERIFIED
+- Task: 2026-09-26 작업 인계 및 Git 동기화
+- Summary: Harness 계약 검사 통과
+- Evidence: scripts/harness_check.ps1: exit 0; 10 required artifacts and policy links verified
+### 15:42 KST ??VERIFY_FAILED
+- Task: 2026-09-26 작업 인계 및 Git 동기화
+- Summary: 전체 검증에서 Studio GUI 환경 테스트 실패
+- Evidence: scripts/verify.ps1: exit 1; core 236 passed; Studio 17 passed, 1 failed, 1 deselected; Tcl init.tcl unavailable
+- Next action: Tcl 설치 경로 확인 후 전체 검증 재실행

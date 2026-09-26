@@ -61,6 +61,19 @@
 
 <!-- /current:BLOG -->
 
+<!-- current:JOBAPPS -->
+## 채용 지원 일괄 준비 (2026-09-26 사용자 결정)
+
+- 현재 판정: Jira "지원 목록" 24건은 **모두 미지원**(사용자 확인). 레벨 디자이너는 그동안 서류 통과 0건, 데이터 엔지니어는 합격 0건. 넥토리얼은 탈락([KAN-63](https://raphaelahn777.atlassian.net/browse/KAN-63)).
+- 결정: 회사별로 맞춰 준비해 지원한다. KAN-21(병역특례 전용)은 제외. 전투·밸런스·PM 공고(KAN-23·24·29·30)도 포함해 **전부 지원**. 해커톤 일정은 **그대로 유지**(병행).
+- 추가: 스마일게이트 [LOST ARK Mobile] 컨텐츠 레벨기획(필드·던전 LD 3년 이상, 9/30 마감)을 [KAN-64](https://raphaelahn777.atlassian.net/browse/KAN-64)로 등록. 경력과 가장 잘 맞는 공고.
+- 순서: 1차 9/30 마감(KAN-64·23·16) → 2차 다음 10/2 → 3차 게임 기획 10/3~9 → 4차 DE 10/10~19(데이터스랩 10/18, 에코마케팅 10/19 마감).
+- 원문 미확인: KAN-24 슈퍼보이드, 26 빌리네어, 27 에픽세븐, 31 파이드픽셀즈.
+- 2026-09-26 추가 결정: **데이터 엔지니어 지원에 먼저 집중.** 게임 기획 쪽은 기존 서류 분석과 재해석 자료 방향을 [KAN-64](https://raphaelahn777.atlassian.net/browse/KAN-64) 댓글에 참고 사항으로 남기고 보류. 게임명은 출시 전이라 보안상 경력기술서에 쓰지 않음(기재 여부는 사용자 확인 대기).
+- 근거: `C:\Git_portfolio\job-applications\TRACKER.md` (비공개 저장소, 미커밋)
+
+<!-- /current:JOBAPPS -->
+
 <!-- current:MCKINSEY -->
 ## 맥킨지 QuantumBlack Data Engineer I 지원 준비
 
@@ -89,7 +102,7 @@
 | N4 Nebius × NVIDIA | 카드·예산 게이트 차단. 승인된 압축 일정 유지. 알람 10/22 09:00(`n4-nebius-card-registration-reminder`) | 10/23~27 제작, 마감 10/30 10:00 PT |
 | N5 NASA Space Apps | 트랙 확정(Harmonization of MODIS and VIIRS Hot Spots, 2026-09-18). 문제 정의(대상 사용자·성공 지표·범위 밖)는 미작성 — 데이터 전체 공개(10/28) 이후 작성 예정. Notion D01(10/25)과 실제 데이터 공개일(10/28) 불일치 확인, 조정은 사람 결정 대기. 알람 10/27 09:00(`n5-nasa-spaceapps-dataset-reminder`) | 데이터 공개 및 D01 10/28, 행사 11/14~15 |
 | World Bank Small AI Hackathon | 비용 게이트 통과(Hack-Nation 무료, 카드 등록 없음). **사용자 결정: 다음 주(9/21~26) 신청 예정**(2026-09-18). 신청 전 연령 18~35세 충족 여부 확인 필요. 알람 9/23 09:00(`worldbank-smallai-application-reminder`). 근거: [competitions/worldbank-small-ai-hackathon-2026/DECISION_RECORD.md](competitions/worldbank-small-ai-hackathon-2026/DECISION_RECORD.md) | 신청 마감 9/26(토), 해커톤 10/3~10/4(온라인). 실제 신청은 사람 몫. 10/3은 넥토리얼 시험과 충돌 |
-| 넥토리얼 AI활용 | D02·D04·D05·D06 미완료. **AI면접 결과 대기로 보류**(2026-09-18 사용자 재확인 — 아직 확정 안 남). 결과 통보 전까지 밀린 일정을 재촉하지 않음 | 시험 10/3. 불합격 시 남은 준비 일정 중단·삭제 여부 정리, 합격 시 D02부터 일정 재조정 |
+| 넥토리얼 AI활용 | **탈락 확정(2026-09-26 사용자 확인).** 남은 준비 일정 D02·D04·D05·D06은 중단. 10/3 시험 일정 소멸 → World Bank 해커톤(10/3~4)과의 충돌 해소 | Notion 통합 일정의 넥토리얼 항목은 2026-09-20 일괄 삭제로 이미 휴지통 상태(재확인 2026-09-26). Jira [KAN-63](https://raphaelahn777.atlassian.net/browse/KAN-63) 생성·완료 처리, 10/3을 전제로 한 Notion 페이지 4곳(World Bank 2·N2·N3 D02)에 해소 메모 추가. Google 캘린더 쪽 일정은 사람 몫 |
 | A-4 MapleStory Worlds 콘테스트 | **참가 포기 확정(2026-09-18 사용자 결정).** 비게 된 9/29·10/5·10/6·10/7은 N2 제작으로 전환했다(위 N2 항목 참고). 초안만 나왔고 실 제작 착수 전인 상태에서 마감(10/7 11:00 KST)까지 19일, 그중 실질 가용 기간은 9/19~9/30의 12일뿐이었다. 원형·설계 자산은 보존한다. 근거: [competitions/maplestory-worlds-2026/DECISION_RECORD.md](competitions/maplestory-worlds-2026/DECISION_RECORD.md) | 신규 작업 없음. Notion 항목에 제외 기록 반영. **Google 캘린더 일정·알림은 사람이 직접 삭제해야 함** |
 | A-5 AI Solution Makers | **일정 제외 확정(2026-09-18 사용자 결정).** 공식 URL·마감일·참가 자격·제출물 요구사항 전부 끝내 확인되지 않아 `BLOCKED` 해제 조건을 충족하지 못했다. 지원서 초안은 재사용 가능하므로 문서는 보존. 근거: [competitions/ai-solution-makers-2026/APPLICATION_PACKAGE.md](competitions/ai-solution-makers-2026/APPLICATION_PACKAGE.md) | 신규 작업 없음. 되돌릴 조건은 사람이 공식 공고 URL을 제공하는 경우 |
 | A-1 OpenCV / A-2 Wanted | A-1은 등록 마감으로 참가 제외 확정(A 일정 항목들의 운영 원칙에 명시). 산출물은 OpenProof 계열로 재사용됨. A-2는 9/17 제출 완료이며, **잔여 일정 4건(9/17·9/18·9/19×2)은 2026-09-18 사용자 결정으로 일정에서 제외**했다 — 제출로 이미 소화된 항목이라 실제 할 일이 아니었다 | 둘 다 신규 작업 없음. Wanted 접수 증빙 확인은 위 Wanted 항목의 조건을 그대로 따른다 |
@@ -229,6 +242,6 @@ Notion에 다시 만들지는 사람이 정한다.
 ## 다음 점검
 
 1. 접수·발행은 영수증 또는 게시 URL을 확인할 때만 현재 판정을 바꾼다.
-2. **9/26까지 World Bank 해커톤 참가 여부를 결정한다**(연령 요건 + 10/3 넥토리얼 시험 충돌). 신청은 무료·의무 참가 조항이 없어 "신청 후 추후 불참"도 가능.
+2. **9/26까지 World Bank 해커톤 참가 여부를 결정한다**(연령 요건. 10/3 넥토리얼 충돌은 2026-09-26 탈락으로 해소). 신청은 무료·의무 참가 조항이 없어 "신청 후 추후 불참"도 가능.
 3. 10/15 이후 B-2, 10/16 D05·D06 대조 및 U01·U02 재개 결정을 진행한다.
 4. 변경은 원본 수정 → 사건 기록 → 검증 → 현황 갱신 → Notion 반영·재조회 → Git 보존 순서로 한다.
