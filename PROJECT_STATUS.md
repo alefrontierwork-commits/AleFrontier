@@ -102,7 +102,7 @@
 | A-5 AI Solution Makers | **일정 제외 확정(2026-09-18 사용자 결정).** 공식 URL·마감일·참가 자격·제출물 요구사항 전부 끝내 확인되지 않아 `BLOCKED` 해제 조건을 충족하지 못했다. 지원서 초안은 재사용 가능하므로 문서는 보존. 근거: [competitions/ai-solution-makers-2026/APPLICATION_PACKAGE.md](competitions/ai-solution-makers-2026/APPLICATION_PACKAGE.md) | 신규 작업 없음. 되돌릴 조건은 사람이 공식 공고 URL을 제공하는 경우 |
 | A-1 OpenCV / A-2 Wanted | A-1은 등록 마감으로 참가 제외 확정(A 일정 항목들의 운영 원칙에 명시). 산출물은 OpenProof 계열로 재사용됨. A-2는 9/17 제출 완료이며, **잔여 일정 4건(9/17·9/18·9/19×2)은 2026-09-18 사용자 결정으로 일정에서 제외**했다 — 제출로 이미 소화된 항목이라 실제 할 일이 아니었다 | 둘 다 신규 작업 없음. Wanted 접수 증빙 확인은 위 Wanted 항목의 조건을 그대로 따른다 |
 | DE·QA D09~D12 | 미착수, 전체 PAUSED 유지 | D13~D90은 개별 대조 전. 10/15 미완수 목록 점검 |
-| SustainableFinance (= A-6) | Sarafu 솔루션 가설 기록, 실제 파이프라인 검증 전. 지원 상태는 SUBMITTED이며 주최 측 합격·불합격 통보 없음. **2026-09-27 부트캠프 자료 정리 완료(KAN-3)**: [BOOTCAMP_PREP.md](competitions/sustainable-finance-live-2026/BOOTCAMP_PREP.md). 공식 일정 변동 없음. Sarafu 데이터 본체는 UK Data Service 회원 등록 필요(safeguarded)로 새로 확인 — 등록 여부는 사람 결정 | 공식 일정: 부트캠프 10/16, 해커톤 10/16~27, 제출 10/27 14:00~15:00, 피치·심사·시상 10/28. 공식 페이지에 시간대 표기가 없어 한국 시간 환산 없음 |
+| SustainableFinance (= A-6) | **참가 포기 확정(2026-09-27 사용자 결정).** 결정 전까지 KAN-3 부트캠프 자료 정리를 끝냈다([BOOTCAMP_PREP.md](competitions/sustainable-finance-live-2026/BOOTCAMP_PREP.md)). 작성한 자료는 보존한다. Notion에서 다른 대회와 섞인 항목 4개는 SustainableFinance 부분만 지웠다. 근거: [competitions/sustainable-finance-live-2026/DECISION_RECORD.md](competitions/sustainable-finance-live-2026/DECISION_RECORD.md) | 새 작업 없음. **사람 몫: Notion 전용 항목 24개와 Jira KAN-2 삭제, Google 캘린더 A·A-6 일정 삭제** |
 | OpenProof·제품 02~04 | 제작·검수 기록 보존. 외부 게시 완료로 확대하지 않음 | 작업별 검증·승인 기준 적용 |
 | 블로그·콘텐츠 운영 | 채널별 기존 캘린더·주 1프로젝트 원칙 유지 | 원고 제작과 발행을 각각 기록 |
 | 사업 운영 | 11월 제품형 Gig 판매 테스트, 12월 B2B 아웃바운드 | 외부 게시·가격 확정은 별도 승인 |
@@ -156,6 +156,8 @@ SustainableFinance·Hack Apertus에 분산돼 있다. 미완료 12건(9/21~10/22
 5. **남은 사람 몫:** A 계열은 Google 캘린더 동기화 일정이라 Notion 본문에 제외를 적어도 캘린더 일정·알림은 남는다. 아래 날짜의 캘린더 항목을 직접 지워야 한다 — 9/26(A-4·A-5), 9/29·10/5·10/6·10/7(메이플), 9/19(원티드).
 
 이로써 A 체계에서 진행 중인 항목은 **A-6 SustainableFinance 하나만** 남는다. 나머지는 종료·포기·제외·N2 이관으로 모두 정리됐다.
+
+**2026-09-27 추가:** A-6도 참가를 포기해, 진행 중인 A 항목은 이제 없다.
 
 ## 일정 총량 경고 (2026-09-18)
 
