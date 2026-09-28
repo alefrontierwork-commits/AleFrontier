@@ -1,0 +1,75 @@
+{
+  "environment": {
+    "python": "3.12.13",
+    "platform": "Windows-11-10.0.22631-SP0",
+    "duckdb": "1.4.4"
+  },
+  "scope": "Synthetic local DuckDB demo; no Docker/Airflow runtime verification",
+  "baseline": {
+    "run_id": "43cd02928afc4cd48ab42e8b04f104bd",
+    "batch_date": "2026-09-25",
+    "input_rows": 10008,
+    "accepted_rows": 10000,
+    "duplicate_rows": 2,
+    "rejected_rows": 6,
+    "reject_reasons": {
+      "MISSING_FIELD": 2,
+      "INVALID_DATE": 2,
+      "UNKNOWN_UNIT": 2
+    },
+    "quarantine": [
+      {
+        "hospital": "A",
+        "line": 5003,
+        "reason": "MISSING_FIELD"
+      },
+      {
+        "hospital": "A",
+        "line": 5004,
+        "reason": "INVALID_DATE"
+      },
+      {
+        "hospital": "A",
+        "line": 5005,
+        "reason": "UNKNOWN_UNIT"
+      },
+      {
+        "hospital": "B",
+        "line": 5003,
+        "reason": "MISSING_FIELD"
+      },
+      {
+        "hospital": "B",
+        "line": 5004,
+        "reason": "INVALID_DATE"
+      },
+      {
+        "hospital": "B",
+        "line": 5005,
+        "reason": "UNKNOWN_UNIT"
+      }
+    ],
+    "orphan_rows": 0,
+    "counts": {
+      "patient_snapshot": 5000,
+      "visit_snapshot": 10000,
+      "measurement_snapshot": 10000
+    },
+    "snapshot_sha256": "838cf0cabfa6b117790b0c52f2b43aee1aa0fa6600879ee615f7324a8bf05f46",
+    "source_sha256": "0dc01e14e9e117fab2ab4bd3a93564eae542f8d4ba252c698083ce4f78fbbd0a",
+    "status": "COMMITTED"
+  },
+  "baseline_seconds": 0.9279,
+  "input_rows_per_second": 10785.9,
+  "same_input_same_snapshot": true,
+  "late_arrival_matches_baseline": true,
+  "rollback_preserves_snapshot": {
+    "after_delete": true,
+    "after_insert": true
+  },
+  "retry_matches_baseline": true,
+  "run_status_counts": {
+    "FAILED": 2,
+    "COMMITTED": 5
+  }
+}

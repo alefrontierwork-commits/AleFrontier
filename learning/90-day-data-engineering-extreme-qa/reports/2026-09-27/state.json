@@ -1,0 +1,27 @@
+{
+  "execution_key": "DEQA-2026-09-27",
+  "version": "r1",
+  "notion_page_id": "3e8ae940-8624-8165-809f-da40c68ae7f8",
+  "notion_url": "https://app.notion.com/p/3e8ae94086248165809fda40c68ae7f8",
+  "notion_verified_at": "2026-09-27T13:28:51+09:00",
+  "root_d20_result_verified": true,
+  "gmail_message_id": "1a0e11e2c9ad1970",
+  "gmail_label_ids": [
+    "UNREAD",
+    "SENT",
+    "INBOX"
+  ],
+  "sent_confirmed_at": "2026-09-27T13:27:25+09:00",
+  "status": "blocked_reported",
+  "started_at": "2026-09-27T09:00:49+09:00",
+  "ended_at": "2026-09-27T13:28:51+09:00",
+  "mail_status": "sent",
+  "notion_status": "verified",
+  "tests_status": "not_run",
+  "planned_unexecuted_cases": 5,
+  "blockers": [
+    "No active DEQA daily schedule",
+    "DB loading and D19 evidence not found in current workspace"
+  ],
+  "next_action": "Confirm active/replacement plan and canonical environment, then establish prerequisite DB implementation evidence."
+}

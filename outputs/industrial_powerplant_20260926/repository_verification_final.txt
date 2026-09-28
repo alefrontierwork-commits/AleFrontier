@@ -1,0 +1,57 @@
+Harness check passed: 10 required artifacts and policy links verified.
+Data Cleaning Toolkit product gate: 3 verification commands
+✔ dot separator parses as DD.MM.YYYY (European) and does not roll over the year (1.1279ms)
+✔ REVIEW accepts the only calendar-valid slash interpretation (0.1964ms)
+✔ REVIEW accepts DD/MM when MM/DD is calendar-invalid (0.106ms)
+✔ REVIEW accepts MM/DD when DD/MM is calendar-invalid (0.0818ms)
+✔ ISO YYYY-MM-DD passes through unchanged (0.1002ms)
+✔ D-Mon-YY text format still parses via the native fallback (0.0828ms)
+✔ two-digit year normalizes into the 2000s (0.0802ms)
+✔ impossible day-of-month (Feb 31) is rejected instead of rolling into March (0.073ms)
+✔ Feb 29 on a non-leap year is rejected instead of rolling into March 1 (0.6759ms)
+✔ Feb 29 on a leap year is accepted (0.1965ms)
+✔ invalid ISO month is rejected instead of rolling into the next year (0.1262ms)
+✔ unparseable text returns null (0.0769ms)
+✔ a real Date object is formatted directly (0.2633ms)
+✔ genuinely ambiguous slash date is rejected rather than assigned a default (0.0721ms)
+✔ MM/DD resolves an ambiguous slash date consistently (0.0538ms)
+✔ DD/MM resolves an ambiguous slash date consistently (0.2858ms)
+✔ an invalid convention falls back to REVIEW (0.1105ms)
+✔ unambiguous slash date (day > 12) is not flagged even though it was swapped (0.1119ms)
+✔ dot-separated DD.MM.YYYY is not flagged (fixed convention, not a guess) (0.0479ms)
+✔ same day and month number is not ambiguous (0.0403ms)
+✔ ISO dates are never flagged as ambiguous (0.0405ms)
+✔ unparseable dates are not flagged as ambiguous (0.0376ms)
+✔ titleCaseName capitalizes after an apostrophe (surname prefix) (0.158ms)
+✔ titleCaseName capitalizes after a hyphen (0.0496ms)
+✔ titleCaseName normalizes all-caps input (0.0408ms)
+✔ titleCaseName collapses repeated internal whitespace (0.0561ms)
+✔ blank OrderIDs are kept rather than treated as duplicate records (1.0105ms)
+✔ nonblank row with missing OrderID and customer name is retained for review (0.5623ms)
+✔ prototype-like OrderIDs remain distinct records instead of inherited object keys (0.6383ms)
+✔ runCleaning end-to-end: normalizes rows and tallies the Change Log correctly (0.6095ms)
+✔ runCleaning expands a small Cleaned tab before writing a larger result (0.5912ms)
+✔ runCleaning applies the Settings date convention to every row (0.5035ms)
+ℹ tests 32
+ℹ suites 0
+ℹ pass 32
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 14.5326
+Traceback (most recent call last):
+  File "C:\AleFrontier\products\01-data-cleaning-toolkit\verify_product.py", line 145, in <module>
+    main()
+  File "C:\AleFrontier\products\01-data-cleaning-toolkit\verify_product.py", line 60, in main
+    require(archive.read(name) == (ROOT / name).read_bytes(),
+  File "C:\AleFrontier\products\01-data-cleaning-toolkit\verify_product.py", line 47, in require
+    raise AssertionError(message)
+AssertionError: delivery ZIP contains a stale copy of data_cleaning_toolkit.xlsx
+Data Cleaning Toolkit product artifact verification failed.
+At C:\AleFrontier\scripts\verify.ps1:32 char:5
++     throw 'Data Cleaning Toolkit product artifact verification failed ...
++     ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : OperationStopped: (Data Cleaning T...ication failed.:String) [], RuntimeException
+    + FullyQualifiedErrorId : Data Cleaning Toolkit product artifact verification failed.
+ 

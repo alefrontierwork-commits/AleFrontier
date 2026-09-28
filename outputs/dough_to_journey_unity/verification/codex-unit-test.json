@@ -1,0 +1,19 @@
+{
+    "version": 1,
+    "hasPlayed": true,
+    "entries": [
+        {
+            "key": "mild-mild",
+            "title": "클래식 마르게리타",
+            "lastName": "완벽한 양송이버섯 피자",
+            "bestGrade": "full",
+            "count": 2,
+            "lastToppings": [
+                "양송이버섯",
+                "옥수수",
+                "애호박",
+                "감자"
+            ]
+        }
+    ]
+}

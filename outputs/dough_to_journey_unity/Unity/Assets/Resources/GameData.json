@@ -1,0 +1,1076 @@
+{
+  "toppings": [
+    {
+      "id": "veg-mild-0",
+      "name": "양송이버섯",
+      "kind": "veg",
+      "taste": "mild",
+      "weight": 1,
+      "form": "mushroom"
+    },
+    {
+      "id": "veg-mild-1",
+      "name": "옥수수",
+      "kind": "veg",
+      "taste": "mild",
+      "weight": 1,
+      "form": "round"
+    },
+    {
+      "id": "veg-mild-2",
+      "name": "애호박",
+      "kind": "veg",
+      "taste": "mild",
+      "weight": 1,
+      "form": "round"
+    },
+    {
+      "id": "veg-mild-3",
+      "name": "감자",
+      "kind": "veg",
+      "taste": "mild",
+      "weight": 1,
+      "form": "root"
+    },
+    {
+      "id": "veg-mild-4",
+      "name": "콜리플라워",
+      "kind": "veg",
+      "taste": "mild",
+      "weight": 1,
+      "form": "round"
+    },
+    {
+      "id": "veg-mild-5",
+      "name": "완두콩",
+      "kind": "veg",
+      "taste": "mild",
+      "weight": 1,
+      "form": "round"
+    },
+    {
+      "id": "veg-mild-6",
+      "name": "단호박",
+      "kind": "veg",
+      "taste": "mild",
+      "weight": 1,
+      "form": "root"
+    },
+    {
+      "id": "veg-mild-7",
+      "name": "고구마",
+      "kind": "veg",
+      "taste": "mild",
+      "weight": 1,
+      "form": "root"
+    },
+    {
+      "id": "veg-mild-8",
+      "name": "연근",
+      "kind": "veg",
+      "taste": "mild",
+      "weight": 1,
+      "form": "root"
+    },
+    {
+      "id": "veg-mild-9",
+      "name": "두부",
+      "kind": "veg",
+      "taste": "mild",
+      "weight": 1,
+      "form": "chunk"
+    },
+    {
+      "id": "veg-mild-10",
+      "name": "숙주",
+      "kind": "veg",
+      "taste": "mild",
+      "weight": 1,
+      "form": "leaf"
+    },
+    {
+      "id": "veg-mild-11",
+      "name": "아스파라거스",
+      "kind": "veg",
+      "taste": "mild",
+      "weight": 1,
+      "form": "leaf"
+    },
+    {
+      "id": "veg-spicy-0",
+      "name": "할라피뇨",
+      "kind": "veg",
+      "taste": "spicy",
+      "weight": 1,
+      "form": "chili"
+    },
+    {
+      "id": "veg-spicy-1",
+      "name": "페페론치노",
+      "kind": "veg",
+      "taste": "spicy",
+      "weight": 1,
+      "form": "chili"
+    },
+    {
+      "id": "veg-spicy-2",
+      "name": "청양고추",
+      "kind": "veg",
+      "taste": "spicy",
+      "weight": 1,
+      "form": "chili"
+    },
+    {
+      "id": "veg-spicy-3",
+      "name": "홍고추",
+      "kind": "veg",
+      "taste": "spicy",
+      "weight": 1,
+      "form": "chili"
+    },
+    {
+      "id": "veg-spicy-4",
+      "name": "마늘",
+      "kind": "veg",
+      "taste": "spicy",
+      "weight": 1,
+      "form": "root"
+    },
+    {
+      "id": "veg-spicy-5",
+      "name": "양파",
+      "kind": "veg",
+      "taste": "spicy",
+      "weight": 1,
+      "form": "ring"
+    },
+    {
+      "id": "veg-spicy-6",
+      "name": "와사비",
+      "kind": "veg",
+      "taste": "spicy",
+      "weight": 1,
+      "form": "chili"
+    },
+    {
+      "id": "veg-spicy-7",
+      "name": "겨자잎",
+      "kind": "veg",
+      "taste": "spicy",
+      "weight": 1,
+      "form": "chili"
+    },
+    {
+      "id": "veg-spicy-8",
+      "name": "고추냉이순",
+      "kind": "veg",
+      "taste": "spicy",
+      "weight": 1,
+      "form": "chili"
+    },
+    {
+      "id": "veg-spicy-9",
+      "name": "쪽파",
+      "kind": "veg",
+      "taste": "spicy",
+      "weight": 1,
+      "form": "leaf"
+    },
+    {
+      "id": "veg-spicy-10",
+      "name": "생강",
+      "kind": "veg",
+      "taste": "spicy",
+      "weight": 1,
+      "form": "chili"
+    },
+    {
+      "id": "veg-spicy-11",
+      "name": "후추알",
+      "kind": "veg",
+      "taste": "spicy",
+      "weight": 1,
+      "form": "chili"
+    },
+    {
+      "id": "veg-tangy-0",
+      "name": "방울토마토",
+      "kind": "veg",
+      "taste": "tangy",
+      "weight": 1,
+      "form": "round"
+    },
+    {
+      "id": "veg-tangy-1",
+      "name": "파인애플",
+      "kind": "veg",
+      "taste": "tangy",
+      "weight": 1,
+      "form": "ring"
+    },
+    {
+      "id": "veg-tangy-2",
+      "name": "그린올리브",
+      "kind": "veg",
+      "taste": "tangy",
+      "weight": 1,
+      "form": "ring"
+    },
+    {
+      "id": "veg-tangy-3",
+      "name": "피클",
+      "kind": "veg",
+      "taste": "tangy",
+      "weight": 1,
+      "form": "round"
+    },
+    {
+      "id": "veg-tangy-4",
+      "name": "선드라이토마토",
+      "kind": "veg",
+      "taste": "tangy",
+      "weight": 1,
+      "form": "round"
+    },
+    {
+      "id": "veg-tangy-5",
+      "name": "레몬제스트",
+      "kind": "veg",
+      "taste": "tangy",
+      "weight": 1,
+      "form": "root"
+    },
+    {
+      "id": "veg-tangy-6",
+      "name": "라임",
+      "kind": "veg",
+      "taste": "tangy",
+      "weight": 1,
+      "form": "root"
+    },
+    {
+      "id": "veg-tangy-7",
+      "name": "사과",
+      "kind": "veg",
+      "taste": "tangy",
+      "weight": 1,
+      "form": "round"
+    },
+    {
+      "id": "veg-tangy-8",
+      "name": "유자껍질",
+      "kind": "veg",
+      "taste": "tangy",
+      "weight": 1,
+      "form": "root"
+    },
+    {
+      "id": "veg-tangy-9",
+      "name": "케이퍼",
+      "kind": "veg",
+      "taste": "tangy",
+      "weight": 1,
+      "form": "round"
+    },
+    {
+      "id": "veg-tangy-10",
+      "name": "적양파절임",
+      "kind": "veg",
+      "taste": "tangy",
+      "weight": 1,
+      "form": "ring"
+    },
+    {
+      "id": "veg-tangy-11",
+      "name": "토마토링",
+      "kind": "veg",
+      "taste": "tangy",
+      "weight": 1,
+      "form": "ring"
+    },
+    {
+      "id": "veg-herbal-0",
+      "name": "바질",
+      "kind": "veg",
+      "taste": "herbal",
+      "weight": 1,
+      "form": "leaf"
+    },
+    {
+      "id": "veg-herbal-1",
+      "name": "루꼴라",
+      "kind": "veg",
+      "taste": "herbal",
+      "weight": 1,
+      "form": "leaf"
+    },
+    {
+      "id": "veg-herbal-2",
+      "name": "시금치",
+      "kind": "veg",
+      "taste": "herbal",
+      "weight": 1,
+      "form": "leaf"
+    },
+    {
+      "id": "veg-herbal-3",
+      "name": "오레가노",
+      "kind": "veg",
+      "taste": "herbal",
+      "weight": 1,
+      "form": "leaf"
+    },
+    {
+      "id": "veg-herbal-4",
+      "name": "파슬리",
+      "kind": "veg",
+      "taste": "herbal",
+      "weight": 1,
+      "form": "leaf"
+    },
+    {
+      "id": "veg-herbal-5",
+      "name": "로즈마리",
+      "kind": "veg",
+      "taste": "herbal",
+      "weight": 1,
+      "form": "leaf"
+    },
+    {
+      "id": "veg-herbal-6",
+      "name": "타임",
+      "kind": "veg",
+      "taste": "herbal",
+      "weight": 1,
+      "form": "leaf"
+    },
+    {
+      "id": "veg-herbal-7",
+      "name": "세이지",
+      "kind": "veg",
+      "taste": "herbal",
+      "weight": 1,
+      "form": "leaf"
+    },
+    {
+      "id": "veg-herbal-8",
+      "name": "딜",
+      "kind": "veg",
+      "taste": "herbal",
+      "weight": 1,
+      "form": "leaf"
+    },
+    {
+      "id": "veg-herbal-9",
+      "name": "차이브",
+      "kind": "veg",
+      "taste": "herbal",
+      "weight": 1,
+      "form": "leaf"
+    },
+    {
+      "id": "veg-herbal-10",
+      "name": "민트잎",
+      "kind": "veg",
+      "taste": "herbal",
+      "weight": 1,
+      "form": "leaf"
+    },
+    {
+      "id": "veg-herbal-11",
+      "name": "고수",
+      "kind": "veg",
+      "taste": "herbal",
+      "weight": 1,
+      "form": "leaf"
+    },
+    {
+      "id": "veg-rich-0",
+      "name": "가지",
+      "kind": "veg",
+      "taste": "rich",
+      "weight": 1,
+      "form": "round"
+    },
+    {
+      "id": "veg-rich-1",
+      "name": "아티초크",
+      "kind": "veg",
+      "taste": "rich",
+      "weight": 1,
+      "form": "round"
+    },
+    {
+      "id": "veg-rich-2",
+      "name": "트러플",
+      "kind": "veg",
+      "taste": "rich",
+      "weight": 1,
+      "form": "root"
+    },
+    {
+      "id": "veg-rich-3",
+      "name": "블랙올리브",
+      "kind": "veg",
+      "taste": "rich",
+      "weight": 1,
+      "form": "ring"
+    },
+    {
+      "id": "veg-rich-4",
+      "name": "구운파프리카",
+      "kind": "veg",
+      "taste": "rich",
+      "weight": 1,
+      "form": "ring"
+    },
+    {
+      "id": "veg-rich-5",
+      "name": "표고버섯",
+      "kind": "veg",
+      "taste": "rich",
+      "weight": 1,
+      "form": "mushroom"
+    },
+    {
+      "id": "veg-rich-6",
+      "name": "포르치니",
+      "kind": "veg",
+      "taste": "rich",
+      "weight": 1,
+      "form": "mushroom"
+    },
+    {
+      "id": "veg-rich-7",
+      "name": "선드라이가지",
+      "kind": "veg",
+      "taste": "rich",
+      "weight": 1,
+      "form": "round"
+    },
+    {
+      "id": "veg-rich-8",
+      "name": "캐러멜양파",
+      "kind": "veg",
+      "taste": "rich",
+      "weight": 1,
+      "form": "ring"
+    },
+    {
+      "id": "veg-rich-9",
+      "name": "구운마늘",
+      "kind": "veg",
+      "taste": "rich",
+      "weight": 1,
+      "form": "root"
+    },
+    {
+      "id": "veg-rich-10",
+      "name": "말린토마토",
+      "kind": "veg",
+      "taste": "rich",
+      "weight": 1,
+      "form": "round"
+    },
+    {
+      "id": "veg-rich-11",
+      "name": "올리브타프나드",
+      "kind": "veg",
+      "taste": "rich",
+      "weight": 1,
+      "form": "ring"
+    },
+    {
+      "id": "meat-mild-0",
+      "name": "닭가슴살",
+      "kind": "meat",
+      "taste": "mild",
+      "weight": 2,
+      "form": "chunk"
+    },
+    {
+      "id": "meat-mild-1",
+      "name": "훈제오리",
+      "kind": "meat",
+      "taste": "mild",
+      "weight": 2,
+      "form": "chunk"
+    },
+    {
+      "id": "meat-mild-2",
+      "name": "새우",
+      "kind": "meat",
+      "taste": "mild",
+      "weight": 2,
+      "form": "chunk"
+    },
+    {
+      "id": "meat-mild-3",
+      "name": "관자",
+      "kind": "meat",
+      "taste": "mild",
+      "weight": 2,
+      "form": "chunk"
+    },
+    {
+      "id": "meat-spicy-0",
+      "name": "페퍼로니",
+      "kind": "meat",
+      "taste": "spicy",
+      "weight": 2,
+      "form": "slice"
+    },
+    {
+      "id": "meat-spicy-1",
+      "name": "초리조",
+      "kind": "meat",
+      "taste": "spicy",
+      "weight": 2,
+      "form": "chunk"
+    },
+    {
+      "id": "meat-spicy-2",
+      "name": "매운소시지",
+      "kind": "meat",
+      "taste": "spicy",
+      "weight": 2,
+      "form": "chunk"
+    },
+    {
+      "id": "meat-spicy-3",
+      "name": "스파이시치킨",
+      "kind": "meat",
+      "taste": "spicy",
+      "weight": 2,
+      "form": "chunk"
+    },
+    {
+      "id": "meat-tangy-0",
+      "name": "하몽",
+      "kind": "meat",
+      "taste": "tangy",
+      "weight": 2,
+      "form": "slice"
+    },
+    {
+      "id": "meat-tangy-1",
+      "name": "프로슈토",
+      "kind": "meat",
+      "taste": "tangy",
+      "weight": 2,
+      "form": "slice"
+    },
+    {
+      "id": "meat-tangy-2",
+      "name": "앤초비",
+      "kind": "meat",
+      "taste": "tangy",
+      "weight": 2,
+      "form": "slice"
+    },
+    {
+      "id": "meat-tangy-3",
+      "name": "훈제연어",
+      "kind": "meat",
+      "taste": "tangy",
+      "weight": 2,
+      "form": "slice"
+    },
+    {
+      "id": "meat-herbal-0",
+      "name": "허브소시지",
+      "kind": "meat",
+      "taste": "herbal",
+      "weight": 2,
+      "form": "chunk"
+    },
+    {
+      "id": "meat-herbal-1",
+      "name": "로즈마리램",
+      "kind": "meat",
+      "taste": "herbal",
+      "weight": 2,
+      "form": "leaf"
+    },
+    {
+      "id": "meat-herbal-2",
+      "name": "바질치킨",
+      "kind": "meat",
+      "taste": "herbal",
+      "weight": 2,
+      "form": "leaf"
+    },
+    {
+      "id": "meat-herbal-3",
+      "name": "판체타",
+      "kind": "meat",
+      "taste": "herbal",
+      "weight": 2,
+      "form": "slice"
+    },
+    {
+      "id": "meat-rich-0",
+      "name": "불고기",
+      "kind": "meat",
+      "taste": "rich",
+      "weight": 2,
+      "form": "chunk"
+    },
+    {
+      "id": "meat-rich-1",
+      "name": "베이컨",
+      "kind": "meat",
+      "taste": "rich",
+      "weight": 2,
+      "form": "slice"
+    },
+    {
+      "id": "meat-rich-2",
+      "name": "살라미",
+      "kind": "meat",
+      "taste": "rich",
+      "weight": 2,
+      "form": "slice"
+    },
+    {
+      "id": "meat-rich-3",
+      "name": "이탈리안소시지",
+      "kind": "meat",
+      "taste": "rich",
+      "weight": 2,
+      "form": "chunk"
+    },
+    {
+      "id": "sauce-mild-0",
+      "name": "크림 소스",
+      "kind": "sauce",
+      "taste": "mild",
+      "weight": 2,
+      "form": "drop"
+    },
+    {
+      "id": "sauce-mild-1",
+      "name": "알프레도 소스",
+      "kind": "sauce",
+      "taste": "mild",
+      "weight": 2,
+      "form": "drop"
+    },
+    {
+      "id": "sauce-mild-2",
+      "name": "베샤멜 소스",
+      "kind": "sauce",
+      "taste": "mild",
+      "weight": 2,
+      "form": "drop"
+    },
+    {
+      "id": "sauce-spicy-0",
+      "name": "핫칠리 소스",
+      "kind": "sauce",
+      "taste": "spicy",
+      "weight": 2,
+      "form": "drop"
+    },
+    {
+      "id": "sauce-spicy-1",
+      "name": "아라비아타 소스",
+      "kind": "sauce",
+      "taste": "spicy",
+      "weight": 2,
+      "form": "drop"
+    },
+    {
+      "id": "sauce-spicy-2",
+      "name": "칠리 오일",
+      "kind": "sauce",
+      "taste": "spicy",
+      "weight": 2,
+      "form": "drop"
+    },
+    {
+      "id": "sauce-tangy-0",
+      "name": "토마토 소스",
+      "kind": "sauce",
+      "taste": "tangy",
+      "weight": 2,
+      "form": "round"
+    },
+    {
+      "id": "sauce-tangy-1",
+      "name": "마리나라 소스",
+      "kind": "sauce",
+      "taste": "tangy",
+      "weight": 2,
+      "form": "drop"
+    },
+    {
+      "id": "sauce-tangy-2",
+      "name": "발사믹 소스",
+      "kind": "sauce",
+      "taste": "tangy",
+      "weight": 2,
+      "form": "drop"
+    },
+    {
+      "id": "sauce-herbal-0",
+      "name": "바질 페스토",
+      "kind": "sauce",
+      "taste": "herbal",
+      "weight": 2,
+      "form": "leaf"
+    },
+    {
+      "id": "sauce-herbal-1",
+      "name": "루꼴라 페스토",
+      "kind": "sauce",
+      "taste": "herbal",
+      "weight": 2,
+      "form": "leaf"
+    },
+    {
+      "id": "sauce-herbal-2",
+      "name": "허브 오일",
+      "kind": "sauce",
+      "taste": "herbal",
+      "weight": 2,
+      "form": "drop"
+    },
+    {
+      "id": "sauce-rich-0",
+      "name": "바베큐 소스",
+      "kind": "sauce",
+      "taste": "rich",
+      "weight": 2,
+      "form": "drop"
+    },
+    {
+      "id": "sauce-rich-1",
+      "name": "트러플 오일",
+      "kind": "sauce",
+      "taste": "rich",
+      "weight": 2,
+      "form": "root"
+    },
+    {
+      "id": "sauce-rich-2",
+      "name": "고르곤졸라 소스",
+      "kind": "sauce",
+      "taste": "rich",
+      "weight": 2,
+      "form": "drop"
+    }
+  ],
+  "skills": [
+    {
+      "id": "guardStance",
+      "taste": "mild",
+      "name": "든든한 반죽",
+      "mp": 6,
+      "kind": "support",
+      "target": "self",
+      "inflict": {
+        "kind": "guard",
+        "turns": 1
+      }
+    },
+    {
+      "id": "warmth",
+      "taste": "mild",
+      "name": "포근한 온기",
+      "mp": 9,
+      "kind": "support",
+      "target": "self",
+      "healRatio": 0.35
+    },
+    {
+      "id": "fieryBlow",
+      "taste": "spicy",
+      "name": "화끈한 일격",
+      "mp": 6,
+      "kind": "physical",
+      "power": 1.8,
+      "target": "one"
+    },
+    {
+      "id": "spiceCombo",
+      "taste": "spicy",
+      "name": "매운맛 연타",
+      "mp": 6,
+      "kind": "physical",
+      "power": 1.4,
+      "hits": 2,
+      "target": "one"
+    },
+    {
+      "id": "zestBolt",
+      "taste": "tangy",
+      "name": "상큼한 한 방",
+      "mp": 6,
+      "kind": "magic",
+      "power": 1.4,
+      "target": "one"
+    },
+    {
+      "id": "sourMist",
+      "taste": "tangy",
+      "name": "새콤한 안개",
+      "mp": 6,
+      "kind": "support",
+      "target": "all",
+      "inflict": {
+        "kind": "slow",
+        "turns": 3
+      }
+    },
+    {
+      "id": "herbSlice",
+      "taste": "herbal",
+      "name": "향긋한 베기",
+      "mp": 9,
+      "kind": "magic",
+      "power": 1.3,
+      "target": "one",
+      "inflict": {
+        "kind": "stun",
+        "turns": 1
+      }
+    },
+    {
+      "id": "aroma",
+      "taste": "herbal",
+      "name": "허브 향",
+      "mp": 6,
+      "kind": "support",
+      "target": "all",
+      "inflict": {
+        "kind": "atkDown",
+        "turns": 3,
+        "value": 0.3
+      }
+    },
+    {
+      "id": "deepFlavor",
+      "taste": "rich",
+      "name": "진한 풍미",
+      "mp": 6,
+      "kind": "magic",
+      "power": 1.5,
+      "target": "one",
+      "inflict": {
+        "kind": "burn",
+        "turns": 3,
+        "value": 6
+      }
+    },
+    {
+      "id": "richBurst",
+      "taste": "rich",
+      "name": "농후한 폭발",
+      "mp": 9,
+      "kind": "magic",
+      "power": 1,
+      "target": "all"
+    },
+    {
+      "id": "creamyDrain",
+      "taste": "rich",
+      "name": "크리미 흡수",
+      "mp": 6,
+      "kind": "magic",
+      "power": 1.2,
+      "target": "one",
+      "drain": 0.5
+    }
+  ],
+  "dice": [
+    {
+      "face": 1,
+      "temp": 2,
+      "ferment": 16,
+      "desc": "신선도 +40",
+      "favors": "맞아가며 버티는 도우 · 담백한 재료",
+      "stats": {
+        "hp": 40
+      },
+      "name": "응애 도우"
+    },
+    {
+      "face": 2,
+      "temp": 9,
+      "ferment": 33,
+      "desc": "반죽 탄력 +10",
+      "favors": "직접 때려잡는 도우 · 매콤한 재료",
+      "stats": {
+        "atk": 10
+      },
+      "name": "근본 도우"
+    },
+    {
+      "face": 3,
+      "temp": 5,
+      "ferment": 51,
+      "desc": "반죽 두께 +12",
+      "favors": "기술로 풀어 가는 도우 · 진한 재료",
+      "stats": {
+        "mag": 12
+      },
+      "name": "좀 치는 도우"
+    },
+    {
+      "face": 4,
+      "temp": 8,
+      "ferment": 68,
+      "desc": "신축성 +8",
+      "favors": "선공과 회피 · 향긋한 재료",
+      "stats": {
+        "spd": 8
+      },
+      "name": "도우 GOAT"
+    },
+    {
+      "face": 5,
+      "temp": 6,
+      "ferment": 86,
+      "desc": "촉감 +8",
+      "favors": "보상 등급과 결정타 · 새콤한 재료",
+      "stats": {
+        "luk": 8
+      },
+      "name": "도우의 현자"
+    },
+    {
+      "face": 6,
+      "temp": 0,
+      "ferment": 100,
+      "desc": "보상 2회의 티어가 최고 등급으로 확정",
+      "favors": "어느 방향이든 — 초반에 좋은 카드가 몰려 온다",
+      "topTier": 2,
+      "name": "태초의 도우"
+    }
+  ],
+  "portions": [
+    {
+      "id": "small",
+      "grams": 220,
+      "cm": 25,
+      "label": "스몰",
+      "slots": 4,
+      "gain": {
+        "spd": 4,
+        "luk": 2,
+        "atk": 1
+      },
+      "desc": "얇고 가볍다. 손이 빠르지만 자리가 적다."
+    },
+    {
+      "id": "medium",
+      "grams": 290,
+      "cm": 30,
+      "label": "레귤러",
+      "slots": 5,
+      "gain": {
+        "hp": 8,
+        "spd": 1
+      },
+      "desc": "무난하다. 어느 쪽으로도 치우치지 않는다."
+    },
+    {
+      "id": "large",
+      "grams": 400,
+      "cm": 35,
+      "label": "라지",
+      "slots": 6,
+      "gain": {
+        "hp": 15,
+        "atk": 1,
+        "spd": -5
+      },
+      "desc": "두껍고 무겁다. 잘 버티지만 손이 늦다."
+    },
+    {
+      "id": "huge",
+      "grams": 520,
+      "cm": 40,
+      "label": "패밀리",
+      "slots": 7,
+      "gain": {
+        "hp": 26,
+        "atk": 3,
+        "spd": -9,
+        "luk": -2
+      },
+      "desc": "한 판이 크다. 자리는 가장 많지만 손이 많이 늦다."
+    }
+  ],
+  "stretches": [
+    {
+      "id": "torn",
+      "label": "찢어짐",
+      "gain": {
+        "hp": -10,
+        "mag": -6,
+        "spd": 2
+      },
+      "desc": "가운데가 찢어졌다. 급히 메우느라 반죽이 뭉쳤다."
+    },
+    {
+      "id": "thin",
+      "label": "얇게",
+      "gain": {
+        "spd": 7,
+        "luk": 5,
+        "hp": -10
+      },
+      "desc": "한쪽으로 몰려 얇게 폈다. 가볍고 빠르지만 잘 버티지 못한다."
+    },
+    {
+      "id": "even",
+      "label": "고르게",
+      "gain": {
+        "spd": 3,
+        "mag": 3,
+        "hp": 4
+      },
+      "desc": "전체를 고르게 폈다. 어느 쪽으로도 치우치지 않는다."
+    },
+    {
+      "id": "thick",
+      "label": "두껍게",
+      "gain": {
+        "hp": 20,
+        "mag": 5,
+        "atk": 4,
+        "spd": -3
+      },
+      "desc": "가장자리를 살려 크러스트가 크다. 잘 버틴다."
+    }
+  ],
+  "pizzaNames": [
+    "클래식 마르게리타",
+    "순한 디아볼라",
+    "상큼한 카프레제",
+    "허브 비앙카",
+    "크리미 콰트로",
+    "마일드 페퍼로니",
+    "인페르노",
+    "스파이시 하와이안",
+    "허브 디아볼라",
+    "핫 바베큐",
+    "레몬 비앙카",
+    "칠리 토마토",
+    "트리플 토마토",
+    "루꼴라 프로슈토",
+    "선드라이 트러플",
+    "바질 마르게리타",
+    "페스토 디아볼라",
+    "허브 카프레제",
+    "가든 페스토",
+    "트러플 페스토",
+    "콰트로 포르마지",
+    "고르곤졸라 칠리",
+    "트러플 토마토",
+    "트러플 가든",
+    "블랙 트러플"
+  ]
+}

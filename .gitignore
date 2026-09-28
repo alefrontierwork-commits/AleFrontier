@@ -56,3 +56,12 @@ outputs/nextorial_20260905/original-backup/Library/
 /.obsidian/
 /docs/obsidian-archive/
 /reports/2026-09-18-status-sync/local/
+
+# third-party clone with its own .git
+tools/jobapply-mcp-server/
+# Unreal build/cache output
+outputs/**/Saved/
+outputs/**/Intermediate/
+outputs/**/DerivedDataCache/
+outputs/**/Binaries/
+outputs/dough_to_journey_unity/source-web/
