@@ -52,6 +52,8 @@
 - 다음 행동: 원고별 작성 상태·검수 상태·발행 상태·게시 URL·확인일을 기록. 기존 발행 일정과 원고 본문은 보존.
 - 2026-09-18 추가: 블로그 검수 시 메타 설명·키워드 목록 포함을 사용자 요청으로 AGENTS.md에 상시 규칙화([specs/tasks/TASK-blog-review-metadata-20260918.md](specs/tasks/TASK-blog-review-metadata-20260918.md)). Data Cleaning Toolkit 1편 검수 초안([docs/wordpress-posts/day1-data-cleaning-review-and-scope.md](docs/wordpress-posts/day1-data-cleaning-review-and-scope.md)) 작성 완료, 게시 미승인 상태.
 - 2026-09-23 사용자 결정: Notion 통합 일정의 2026-09-17 항목 "프로젝트 AleFrontier"(세부 작업: 티스토리 노션 또는 피그마 글 초안)의 내용은 티스토리에 올리지 않기로 함. 작성·발행 없이 Notion `완료` 체크로 종료했다. 완료 체크는 발행 증빙이 아니라 취소 종료 표시다. 해당 Notion 페이지의 처리 기록(같은 날 다른 세션 작성)에는 티스토리에 이 초안과 다른 내용을 올릴 예정이라고 되어 있으며 관련 Jira는 [KAN-47](https://raphaelahn777.atlassian.net/browse/KAN-47).
+- 2026-09-27 추가: 블로그스팟 한글 D003-1(Unity GameObject·컴포넌트) Notion 원고 재검수 후 수정 반영(①②③ 클릭 표기, 스크립트 생성 경로 [Create] → [Scripting] → [MonoBehaviour Script], 개념 H2 제목, 해시태그). rule_checks 100점. Unity 실제 실행·캡처는 미확인 상태로 남아 있으며 발행 전 확인 필요.
+- 2026-09-27 추가: 블로그스팟 한글 D003-2(Unity 컴포넌트 조합과 상속) Notion 원고 검수 후 수정 반영(①②③ 클릭 표기, STEP 5 공감 문장, Scripts 폴더·스크립트 생성 경로와 파일명=클래스명 안내, Play 모드 종료 시 자동 복원 설명, Unity 6.3 LTS 기준·6000.3 문서 링크, 메타 설명/라벨 필드명 통일, 라벨 UnityEditor→CSharp, 영어 위주 해시태그, Blogger HTML 동기화). rule_checks 100점(Q&A 제외 5,803자), 재fetch로 저장 확인. Unity 실제 실행·캡처는 미확인, 발행 전 확인 필요.
 - 근거: [docs/blog-publication-status.md](docs/blog-publication-status.md)
 
 <!-- /current:BLOG -->
@@ -65,6 +67,7 @@
 - 순서: 1차 9/30 마감(KAN-64·23·16) → 2차 다음 10/2 → 3차 게임 기획 10/3~9 → 4차 DE 10/10~19(데이터스랩 10/18, 에코마케팅 10/19 마감).
 - 원문 미확인: KAN-24 슈퍼보이드, 26 빌리네어, 27 에픽세븐, 31 파이드픽셀즈.
 - 2026-09-26 추가 결정: **데이터 엔지니어 지원에 먼저 집중.** 게임 기획 쪽은 기존 서류 분석과 재해석 자료 방향을 [KAN-64](https://raphaelahn777.atlassian.net/browse/KAN-64) 댓글에 참고 사항으로 남기고 보류. 게임명은 출시 전이라 보안상 경력기술서에 쓰지 않음(기재 여부는 사용자 확인 대기).
+- 2026-09-28 추가: 오픈소스 `MadsLorentzen/ai-job-search`(MIT, Claude Code 기반 지원 워크플로)를 `C:\Git_portfolio\ai-job-search-kr`(브랜치 `kr-main`, 비공개 저장소 [RaphaelAhn/ai-job-search-kr](https://github.com/RaphaelAhn/ai-job-search-kr)에 push, 원본은 `upstream` 원격)에 받아 한국 채용용으로 수정. 한국 지원 규칙 `10-korean-applications.md`(문항형 자소서·원티드형·경력기술서), 글자 수 측정 `tools/count_chars_kr.py`, 프로필(01-candidate-profile.md·CLAUDE.md)을 기존 증거맵·requirements-map으로 채움. 학교·졸업 시기·연락처 등은 `[확인 필요]`로 남김. 지원 자료 저장은 기존 job-applications 폴더 규칙을 따른다. 다음 행동: `[확인 필요]` 항목 채운 뒤 다음(Daum) 공고로 원티드형 소개글·적합도 평가 실행.
 - 근거: `C:\Git_portfolio\job-applications\TRACKER.md` (비공개 저장소, 미커밋)
 
 <!-- /current:JOBAPPS -->
