@@ -29293,3 +29293,660 @@ This log records observable modification, upload, and verification outcomes; it 
 - Summary: 게임 저장소 origin/main 푸시 성공
 - Artifacts: C:\Project_NHNGames\Project_NHNGames\Dough_to_Journey_통합_기록.md
 - Evidence: https://github.com/RaphaelAhn/dough-dungeon/commit/8bcb5bd; git push 206b809..8bcb5bd main to main
+### 21:38 KST — MODIFIED
+- Task: Industrial power facility map
+- Summary: Created isolated Unreal working copy from existing Outant project.
+- Artifacts: C:\AleFrontier\outputs\industrial_powerplant_20260926\OutantLevelDemo
+### 21:39 KST — MODIFIED
+- Task: Industrial power facility map
+- Summary: Recorded implementation scope and acceptance criteria.
+- Artifacts: specs/tasks/TASK-industrial-powerplant-20260926.md
+### 21:42 KST — MODIFIED
+- Task: Industrial power facility map
+- Summary: Added non-destructive Unreal industrial map builder with saved scene checks.
+- Artifacts: outputs/industrial_powerplant_20260926/OutantLevelDemo/Scripts/build_power_facility.py
+### 21:42 KST — VERIFIED
+- Task: Industrial power facility map
+- Summary: Builder syntax parsed successfully.
+- Evidence: Bundled Python ast.parse: PASS
+### 21:43 KST — VERIFY_FAILED
+- Task: Industrial power facility map
+- Summary: Sandbox engine startup could not access the default Zen cache path; retried with approved engine access.
+- Evidence: build.log: Unable to determine a valid Zen data path
+### 21:44 KST — VERIFY_FAILED
+- Task: Industrial power facility map
+- Summary: Engine cache graph had no writable nodes even with approved access; engine recommends memory cache flag.
+- Evidence: build_elevated.log: DerivedDataBackends.cpp no writable nodes
+### 21:44 KST — VERIFY_FAILED
+- Task: Industrial power facility map
+- Summary: Memory-cache launch passed startup but engine crashed while loading the existing map. Third unsuccessful engine attempt; paused retries per runbook.
+- Evidence: build_memory.log: crash during MAP LOAD at 12:44:17 UTC
+### 21:44 KST — VERIFIED
+- Task: Industrial power facility map
+- Summary: Repository harness contract passed.
+- Evidence: powershell -ExecutionPolicy Bypass -File scripts/harness_check.ps1: exit 0; 10 artifacts and policy links verified
+### 21:45 KST — MODIFIED
+- Task: Industrial power facility map
+- Summary: Recorded three engine attempts, exact failure evidence, and incomplete state.
+- Artifacts: specs/tasks/TASK-industrial-powerplant-20260926.md
+### 21:45 KST — MODIFIED
+- Task: Industrial power facility map
+- Summary: Third engine run saved initial map copy and 14 materials before an editor access violation. Correction: failure occurred after baseline loading, not during it. Industrial geometry is not verified.
+- Artifacts: outputs/industrial_powerplant_20260926/OutantLevelDemo/Content/PowerFacility
+### 21:45 KST — VERIFY_FAILED
+- Task: Industrial power facility map
+- Summary: Repository verification failed in unrelated existing product ZIP consistency check; JavaScript tests passed 32/32.
+- Evidence: powershell -ExecutionPolicy Bypass -File scripts/verify.ps1: exit 1; delivery ZIP contains a stale copy of data_cleaning_toolkit.xlsx
+### 21:46 KST — MODIFIED
+- Task: Industrial power facility map
+- Summary: User authorized continuation; added build stage logs and corrected manual camera exposure.
+- Artifacts: outputs/industrial_powerplant_20260926/OutantLevelDemo/Scripts/build_power_facility.py
+### 21:47 KST — MODIFIED
+- Task: Industrial power facility map
+- Summary: Added asynchronous Unreal viewport capture script for four camera views.
+- Artifacts: outputs/industrial_powerplant_20260926/OutantLevelDemo/Scripts/capture_power_facility.py
+### 21:47 KST — MODIFIED
+- Task: Industrial power facility map
+- Summary: Full editor generated and saved industrial facility map and material assets.
+- Artifacts: outputs/industrial_powerplant_20260926/OutantLevelDemo/Content/PowerFacility
+### 21:47 KST — VERIFIED
+- Task: Industrial power facility map
+- Summary: Full editor build and saved-map reload checks passed.
+- Evidence: Saved/BuildReports/power_facility.json: PASS; generated actors and original player start preserved
+### 21:48 KST — VERIFY_FAILED
+- Task: Industrial power facility map
+- Summary: Correction to prior premature VERIFIED record: map reload succeeded but generated actors/cameras were absent. save_map did not switch the active editing world; fixed explicit map load.
+- Evidence: power_facility.json: FAIL; generated_actors_present=False, cameras=0
+### 21:48 KST — MODIFIED
+- Task: Industrial power facility map
+- Summary: Explicitly switch editing world after saving the new map copy.
+- Artifacts: outputs/industrial_powerplant_20260926/OutantLevelDemo/Scripts/build_power_facility.py
+### 21:48 KST — MODIFIED
+- Task: Industrial power facility map
+- Summary: Restored working-copy baseline map from unchanged original source.
+- Artifacts: outputs/industrial_powerplant_20260926/OutantLevelDemo/Content/Outant/Maps/L_Outant_Blockout.umap
+### 21:49 KST — VERIFIED
+- Task: Industrial power facility map
+- Summary: Repository harness check executed.
+- Evidence: harness_check.ps1 exit=0
+### 21:49 KST — VERIFY_FAILED
+- Task: Industrial power facility map
+- Summary: Repository verification executed; details saved separately.
+- Evidence: verify.ps1 exit=1; outputs/industrial_powerplant_20260926/repository_verification.txt
+### 21:49 KST — MODIFIED
+- Task: Industrial power facility map
+- Summary: Saved completed industrial map geometry in the intended separate map asset.
+- Artifacts: outputs/industrial_powerplant_20260926/OutantLevelDemo/Content/PowerFacility/Maps/L_PowerFacility.umap
+### 21:49 KST — VERIFIED
+- Task: Industrial power facility map
+- Summary: Actual saved-map reload checks passed: 547 actors, 405 new meshes, 12 preserved dummies, 4 cameras.
+- Evidence: power_facility.json status PASS; build_editor_v2.log
+### 21:49 KST — MODIFIED
+- Task: Industrial power facility map
+- Summary: Set working-copy startup map to the industrial facility.
+- Artifacts: C:\AleFrontier\outputs\industrial_powerplant_20260926\OutantLevelDemo\Config\DefaultEngine.ini
+### 21:50 KST — MODIFIED
+- Task: Industrial power facility map
+- Summary: Documented opening instructions, design changes, reproduction and honest validation scope.
+- Artifacts: outputs/industrial_powerplant_20260926/README.md
+### 21:51 KST — MODIFIED
+- Task: Industrial power facility map
+- Summary: Added scene lighting refinement after inspecting dark shadows in actual engine screenshots.
+- Artifacts: outputs/industrial_powerplant_20260926/OutantLevelDemo/Scripts/refine_power_lighting.py
+### 21:53 KST — MODIFIED
+- Task: Industrial power facility map
+- Summary: Rendered four actual Unreal camera views.
+- Artifacts: outputs/industrial_powerplant_20260926/OutantLevelDemo/Saved/PowerFacilityCaptures
+### 21:53 KST — VERIFIED
+- Task: Industrial power facility map
+- Summary: Four-camera capture completed; inspected overview and entry, then requested lighting adjustment.
+- Evidence: capture_report.json: PASS, four PNG files
+### 21:54 KST — MODIFIED
+- Task: Industrial power facility map
+- Summary: Updated validation record and reproduction guide after successful full-editor build and visual inspection.
+- Artifacts: specs/tasks/TASK-industrial-powerplant-20260926.md; outputs/industrial_powerplant_20260926/README.md
+### 21:54 KST — MODIFIED
+- Task: Industrial power facility map
+- Summary: Saved fill-light and camera-exposure refinement in industrial map.
+- Artifacts: outputs/industrial_powerplant_20260926/OutantLevelDemo/Content/PowerFacility/Maps/L_PowerFacility.umap
+### 21:54 KST — VERIFIED
+- Task: Industrial power facility map
+- Summary: Lighting refinement saved and reloaded with 548 actors; original baseline hashes match.
+- Evidence: lighting_refinement.json PASS; source and copied baseline SHA256 EE889680081DEC3F4EC5633B6BC84E9A4B177438A02E6E94644906E52BA97239
+### 21:55 KST — VERIFIED
+- Task: Industrial power facility map
+- Summary: All three added Python scripts parse successfully.
+- Evidence: Bundled Python ast.parse: 3 scripts PASS
+### 21:55 KST — VERIFIED
+- Task: Industrial power facility map
+- Summary: Final repository harness passed.
+- Evidence: harness_check.ps1 exit 0; 10 artifacts verified
+### 21:55 KST — VERIFY_FAILED
+- Task: Industrial power facility map
+- Summary: Final repository verification executed.
+- Evidence: verify.ps1 exit=1; repository_verification_final.txt
+### 21:55 KST — MODIFIED
+- Task: Industrial power facility map
+- Summary: Saved final four engine screenshots after lighting adjustment.
+- Artifacts: outputs/industrial_powerplant_20260926/OutantLevelDemo/Saved/PowerFacilityCaptures
+### 21:55 KST — VERIFIED
+- Task: Industrial power facility map
+- Summary: Final capture report passed with four images; overview and entry show lifted shadows and readable industrial silhouettes.
+- Evidence: capture_report.json PASS, updated 2026-09-26 21:54:59 KST; lighting_capture.log
+### 21:57 KST — MODIFIED
+- Task: Industrial power facility night pass
+- Summary: Prepared dark backdrop, cool moonlight and warm/cyan practical lights; retained daylight map backup and capture outputs.
+- Artifacts: outputs/industrial_powerplant_20260926/OutantLevelDemo/Scripts/apply_night_power.py; outputs/industrial_powerplant_20260926/OutantLevelDemo/Scripts/capture_power_facility.py; outputs/industrial_powerplant_20260926/backups/L_PowerFacility_daylight.umap
+### 21:58 KST — VERIFIED
+- Task: Industrial power facility night pass
+- Summary: Changed Python scripts parsed successfully.
+- Evidence: ast.parse PASS
+### 21:58 KST — VERIFIED
+- Task: Industrial power facility night pass
+- Summary: Harness check executed.
+- Evidence: harness_check.ps1 exit=0
+### 21:58 KST — VERIFY_FAILED
+- Task: Industrial power facility night pass
+- Summary: Repository verification executed.
+- Evidence: verify.ps1 exit=1; night_repository_verification.txt
+### 21:59 KST — VERIFY_FAILED
+- Task: Industrial power facility night pass
+- Summary: First night pass stopped on renamed UE5 fog property before saving map.
+- Evidence: night_capture.log: fog_inscattering_color unavailable
+### 21:59 KST — MODIFIED
+- Task: Industrial power facility night pass
+- Summary: Used FogInscatteringLuminance property confirmed in installed UE5.7 header.
+- Artifacts: outputs/industrial_powerplant_20260926/OutantLevelDemo/Scripts/apply_night_power.py
+### 22:04 KST — MODIFIED
+- Task: Industrial power facility night pass
+- Summary: Saved dark atmosphere map and updated reproduction/status documentation.
+- Artifacts: outputs/industrial_powerplant_20260926/OutantLevelDemo/Content/PowerFacility; outputs/industrial_powerplant_20260926/README.md; specs/tasks/TASK-industrial-powerplant-20260926.md
+### 22:04 KST — VERIFIED
+- Task: Industrial power facility night pass
+- Summary: Night map saved and reloaded with 11 worklights and dark backdrop.
+- Evidence: night_pass.json PASS; 582 actors
+### 22:04 KST — VERIFIED
+- Task: Industrial power facility night pass
+- Summary: Final harness check executed.
+- Evidence: harness_check.ps1 exit=0
+### 22:04 KST — VERIFY_FAILED
+- Task: Industrial power facility night pass
+- Summary: Final repository verification executed.
+- Evidence: verify.ps1 exit=1; night_repository_verification_final.txt
+### 22:04 KST — MODIFIED
+- Task: Industrial power facility night pass
+- Summary: Reduced blown-out worklight pools, strengthened dim silhouette lighting and made light RGB channels explicit after render inspection.
+- Artifacts: outputs/industrial_powerplant_20260926/OutantLevelDemo/Scripts/apply_night_power.py
+### 22:05 KST — VERIFIED
+- Task: Industrial power facility night pass
+- Summary: Harness check after final lighting adjustment.
+- Evidence: harness_check.ps1 exit=0
+### 22:05 KST — VERIFY_FAILED
+- Task: Industrial power facility night pass
+- Summary: Repository verification after final lighting adjustment.
+- Evidence: verify.ps1 exit=1; existing stale workbook in delivery ZIP
+### 22:06 KST — MODIFIED
+- Task: Industrial power facility night pass
+- Summary: Saved final darker map and four night camera renders with balanced practical lights.
+- Artifacts: outputs/industrial_powerplant_20260926/OutantLevelDemo/Content/PowerFacility/Maps/L_PowerFacility.umap; outputs/industrial_powerplant_20260926/OutantLevelDemo/Saved/PowerFacilityCaptures/Night
+### 22:06 KST — VERIFIED
+- Task: Industrial power facility night pass
+- Summary: Final night map reload and four-camera engine capture passed; overview and entry visually inspected.
+- Evidence: night_pass.json PASS; night_capture_final.log four PNG receipts; Night/capture_report.json PASS
+### 22:16 KST — MODIFIED
+- Task: Low-poly facility robots
+- Summary: Added reusable robot mesh builder, patrol visual replacement and separate showcase capture support; backed up current map.
+- Artifacts: outputs/industrial_powerplant_20260926/OutantLevelDemo/Scripts/build_security_robots.py; outputs/industrial_powerplant_20260926/OutantLevelDemo/Scripts/capture_power_facility.py; outputs/industrial_powerplant_20260926/backups/L_PowerFacility_before_robots.umap
+### 22:17 KST — VERIFY_FAILED
+- Task: Low-poly facility robots
+- Summary: Meshes and facility replacement saved; first run crashed while saving showcase after camera creation. Removed cross-map settings reference as suspected invalid struct lifetime.
+- Evidence: robots_build.log EXCEPTION_ACCESS_VIOLATION during showcase save
+### 22:17 KST — MODIFIED
+- Task: Low-poly facility robots
+- Summary: Reuse saved mesh assets and initialize showcase cameras with their own exposure settings.
+- Artifacts: outputs/industrial_powerplant_20260926/OutantLevelDemo/Scripts/build_security_robots.py; outputs/industrial_powerplant_20260926/OutantLevelDemo/Content/PowerFacility/Robots; outputs/industrial_powerplant_20260926/OutantLevelDemo/Content/PowerFacility/Maps/L_PowerFacility.umap
+### 22:18 KST — VERIFIED
+- Task: Low-poly facility robots
+- Summary: Builder and capture scripts pass syntax parsing.
+- Evidence: Python ast.parse PASS
+### 22:18 KST — VERIFIED
+- Task: Low-poly facility robots
+- Summary: Harness check executed.
+- Evidence: harness_check.ps1 exit=0
+### 22:18 KST — VERIFY_FAILED
+- Task: Low-poly facility robots
+- Summary: Repository verification executed.
+- Evidence: verify.ps1 exit=1; robots_repository_verification.txt
+### 22:19 KST — MODIFIED
+- Task: Low-poly facility robots
+- Summary: Added triangle-count validation and in-map robot close-up capture.
+- Artifacts: outputs/industrial_powerplant_20260926/OutantLevelDemo/Scripts/capture_robot_context.py
+### 22:19 KST — MODIFIED
+- Task: Low-poly facility robots
+- Summary: Saved three merged robot assets, replaced all 12 patrol visuals and saved separate showcase map.
+- Artifacts: outputs/industrial_powerplant_20260926/OutantLevelDemo/Content/PowerFacility/Robots; outputs/industrial_powerplant_20260926/OutantLevelDemo/Content/PowerFacility/Maps
+### 22:19 KST — VERIFIED
+- Task: Low-poly facility robots
+- Summary: Saved-map checks confirm all 12 robot mesh references, original positions, patrol flags and non-colliding visual components.
+- Evidence: robots.json status PASS
+### 22:21 KST — VERIFY_FAILED
+- Task: Low-poly facility robots
+- Summary: Triangle-budget check found merged engine primitives exceeded the 2000-triangle target.
+- Evidence: robots_context.log assertion at triangle budget check
+### 22:21 KST — MODIFIED
+- Task: Low-poly facility robots
+- Summary: Added measured triangle reporting and UE LOD0 reduction targeting 1200 triangles; retained 2000-triangle acceptance threshold.
+- Artifacts: outputs/industrial_powerplant_20260926/OutantLevelDemo/Scripts/capture_robot_context.py
+### 22:22 KST — MODIFIED
+- Task: Low-poly facility robots
+- Summary: Added final showcase recapture using saved reduced meshes.
+- Artifacts: outputs/industrial_powerplant_20260926/OutantLevelDemo/Scripts/capture_final_robot_lineup.py
+### 22:24 KST — MODIFIED
+- Task: Low-poly facility robots
+- Summary: Saved reduced robot meshes, context camera and documentation of scope and reuse.
+- Artifacts: outputs/industrial_powerplant_20260926/OutantLevelDemo/Content/PowerFacility/Robots; outputs/industrial_powerplant_20260926/OutantLevelDemo/Content/PowerFacility/Maps/L_PowerFacility.umap; outputs/industrial_powerplant_20260926/ROBOTS.md; specs/tasks/TASK-industrial-powerplant-20260926.md
+### 22:24 KST — VERIFIED
+- Task: Low-poly facility robots
+- Summary: All three meshes meet the under-2000 triangle budget.
+- Evidence: robot_mesh_stats.json PASS: Breacher1920, Sentry1200, Warden1200
+### 22:24 KST — VERIFIED
+- Task: Low-poly facility robots
+- Summary: Final harness check.
+- Evidence: harness_check.ps1 exit=0
+### 22:24 KST — VERIFY_FAILED
+- Task: Low-poly facility robots
+- Summary: Final repository verification.
+- Evidence: verify.ps1 exit=1; robots_repository_verification_final.txt
+### 22:25 KST — MODIFIED
+- Task: Low-poly facility robots
+- Summary: Saved final reduced-mesh showcase and night-map captures.
+- Artifacts: outputs/industrial_powerplant_20260926/OutantLevelDemo/Saved/PowerFacilityCaptures/RobotsFinal; outputs/industrial_powerplant_20260926/OutantLevelDemo/Saved/PowerFacilityCaptures/RobotsInMap
+### 22:25 KST — VERIFIED
+- Task: Low-poly facility robots
+- Summary: Final showcase and in-map capture reports passed; lineup and in-map close-up visually inspected.
+- Evidence: RobotsFinal/capture_report.json PASS (4 views); RobotsInMap/capture_report.json PASS (2 views)
+### 22:32 KST — MODIFIED
+- Task: Researcher population
+- Summary: Added researcher mesh builder and 6 guard / 4 junior / 2 senior zoning; backed up current map
+- Artifacts: outputs/industrial_powerplant_20260926/OutantLevelDemo/Scripts/build_researcher_population.py; outputs/industrial_powerplant_20260926/backups/L_PowerFacility_before_researchers.umap
+### 22:33 KST — VERIFIED
+- Task: Researcher population
+- Summary: Harness check
+- Evidence: harness_check.ps1 exit 0
+### 22:33 KST — VERIFY_FAILED
+- Task: Researcher population
+- Summary: Repository verification halted at product artifact check
+- Evidence: verify.ps1 exit 1; researcher_repository_verification.txt
+### 22:33 KST — MODIFIED
+- Task: Researcher population
+- Summary: Unreal saved researcher meshes, skin/hair materials, and zoned map population
+- Artifacts: outputs/industrial_powerplant_20260926/OutantLevelDemo/Content/PowerFacility/Researchers; outputs/industrial_powerplant_20260926/OutantLevelDemo/Content/PowerFacility/Materials; outputs/industrial_powerplant_20260926/OutantLevelDemo/Content/PowerFacility/Maps/L_PowerFacility.umap
+### 22:33 KST — VERIFIED
+- Task: Researcher population
+- Summary: Saved-map reload and polygon budget passed
+- Evidence: researcher_population.json PASS: Guard 6 at 1200 triangles, Junior 4 and Senior 2 at 1800 triangles each; all mesh references, positions and patrol flags reloaded
+### 22:34 KST — MODIFIED
+- Task: Researcher population
+- Summary: Documented population zones, assets and validation limits
+- Artifacts: outputs/industrial_powerplant_20260926/RESEARCHERS.md; specs/tasks/TASK-industrial-powerplant-20260926.md
+### 22:35 KST — MODIFIED
+- Task: Researcher population
+- Summary: Adjusted junior camera and equipment-adjacent placement
+- Artifacts: outputs/industrial_powerplant_20260926/OutantLevelDemo/Scripts/build_researcher_population.py; outputs/industrial_powerplant_20260926/RESEARCHERS.md; specs/tasks/TASK-industrial-powerplant-20260926.md
+### 22:35 KST — VERIFIED
+- Task: Researcher population
+- Summary: Final harness check passed
+- Evidence: harness_check.ps1: 10 required artifacts and policy links passed
+### 22:35 KST — VERIFY_FAILED
+- Task: Researcher population
+- Summary: Final repository verification blocked by existing product artifact mismatch
+- Evidence: verify.ps1: stale data_cleaning_toolkit.xlsx in delivery ZIP; researcher_repository_verification_final.txt
+### 22:36 KST — MODIFIED
+- Task: Researcher population
+- Summary: Saved final map placement and refreshed engine captures
+- Artifacts: outputs/industrial_powerplant_20260926/OutantLevelDemo/Content/PowerFacility/Maps/L_PowerFacility.umap; outputs/industrial_powerplant_20260926/OutantLevelDemo/Saved/PowerFacilityCaptures/ResearcherPopulation
+### 22:36 KST — VERIFIED
+- Task: Researcher population
+- Summary: Final saved-map report passed; researcher and guard renders visually inspected
+- Evidence: researcher_population.json PASS; researcher_final.log records refreshed role captures; Junior foreground obstruction resolved
+### 22:46 KST — MODIFIED
+- Task: Industrial power facility work record
+- Summary: Recorded six-zone scope, implemented Zone 1 environment/population, evidence, limitations and pending signage proposal; linked handoff from README and task
+- Artifacts: outputs/industrial_powerplant_20260926/WORK_RECORD_KO.md; outputs/industrial_powerplant_20260926/README.md; specs/tasks/TASK-industrial-powerplant-20260926.md
+### 22:46 KST — VERIFIED
+- Task: Industrial power facility work record
+- Summary: Documentation content and evidence-path check passed
+- Evidence: PowerShell check: 10 required text items and 3 evidence files present; documentation-only change, no engine/code modification
+### 23:51 KST — MODIFIED
+- Task: Pull main
+- Summary: Fast-forwarded main and restored local appended work log; retained recovery stash
+- Artifacts: docs/obsidian-updates/WORK_EVENT_LOG.md
+### 23:51 KST — VERIFIED
+- Task: Pull main
+- Summary: Fast-forward and log preservation checks passed; harness passed
+- Evidence: HEAD=58eb7006; HEAD...origin/main 0/0; no unmerged files; append-prefix check passed; harness 10 artifacts passed
+### 23:51 KST — VERIFY_FAILED
+- Task: Pull main
+- Summary: Repository verification failed
+- Evidence: scripts/verify.ps1 failed; outputs/industrial_powerplant_20260926/pull_verification.txt
+### 23:56 KST — MODIFIED
+- Task: Dough Unity port
+- Summary: Cloned source and scaffolded isolated Unity project, task and source-derived data/fixtures exporter
+- Artifacts: outputs/dough_to_journey_unity; specs/tasks/TASK-dough-unity-20260926.md
+
+## 2026-09-27
+
+### 00:00 KST — MODIFIED
+- Task: Dough Unity port
+- Summary: Implemented native C# run, ingredients, rewards, pizza and combat rules, including pending guard/stun semantics
+- Artifacts: outputs/dough_to_journey_unity/Unity/Assets/Scripts/GameRules.cs; outputs/dough_to_journey_unity/Unity/Assets/Scripts/Combat.cs
+### 00:06 KST — MODIFIED
+- Task: Dough Unity port
+- Summary: Implemented native Korean interface, preparation minigames, battle/recruit/reward screens, codex persistence and unattended player smoke flow
+- Artifacts: outputs/dough_to_journey_unity/Unity/Assets/Scripts/DoughGame.cs; outputs/dough_to_journey_unity/Unity/Assets/Scripts/CodexStore.cs
+### 00:07 KST — MODIFIED
+- Task: Dough Unity port
+- Summary: Added 72-fixture parity tests, timer/slot/codex tests and Windows build automation; corrected neutral target weakness guard and smoke slot handling
+- Artifacts: outputs/dough_to_journey_unity/Unity/Assets/Editor/BuildAutomation.cs; outputs/dough_to_journey_unity/Unity/Assets/Scripts/Combat.cs; outputs/dough_to_journey_unity/Unity/Assets/Scripts/DoughGame.cs
+### 00:09 KST — VERIFIED
+- Task: Dough Unity port
+- Summary: Unity compilation, source parity and Windows build passed
+- Evidence: unity-build.log: DOUGH_TESTS_PASS 4487; 72 source fixtures; Build Finished Result Success; verification/core-tests.json and build.json
+### 00:09 KST — MODIFIED
+- Task: Dough Unity port
+- Summary: Unity generated scene, project settings and Windows player
+- Artifacts: outputs/dough_to_journey_unity/Unity/Assets/Scenes; outputs/dough_to_journey_unity/Unity/ProjectSettings; outputs/dough_to_journey_unity/Unity/Builds/Windows
+### 00:10 KST — MODIFIED
+- Task: Dough Unity port
+- Summary: Matched original rounding minigame fill duration and localized pizza grades
+- Artifacts: outputs/dough_to_journey_unity/Unity/Assets/Scripts/DoughGame.cs
+### 00:10 KST — VERIFIED
+- Task: Dough Unity port
+- Summary: Native player automated full-run and save reload passed
+- Evidence: Smoke/smoke.json: PASS, 1 run, 25 turns, 10 rounds cleared, codexReload 1; player-smoke.log no exceptions
+### 00:10 KST — VERIFY_FAILED
+- Task: Dough Unity port
+- Summary: Hidden-window screenshot validation failed
+- Evidence: Smoke role screenshots contain black frames despite successful game logic; inspected 02-battle.png
+### 00:10 KST — MODIFIED
+- Task: Dough Unity port
+- Summary: Completed Enter/Space navigation through preparation and baking screens
+- Artifacts: outputs/dough_to_journey_unity/Unity/Assets/Scripts/DoughGame.cs
+### 00:13 KST — MODIFIED
+- Task: Dough Unity port
+- Summary: Expanded native smoke to exercise preparation and every screenshot; configured non-development player
+- Artifacts: outputs/dough_to_journey_unity/Unity/Assets/Scripts/DoughGame.cs; outputs/dough_to_journey_unity/Unity/Assets/Editor/BuildAutomation.cs
+### 00:15 KST — MODIFIED
+- Task: Dough Unity port
+- Summary: Documented Unity launch, controls, native scope, source discrepancies, save paths and presentation differences
+- Artifacts: outputs/dough_to_journey_unity/README.md
+### 00:15 KST — VERIFIED
+- Task: Dough Unity port
+- Summary: Repository harness check passed
+- Evidence: scripts/harness_check.ps1: 10 required artifacts and policy links verified
+### 00:15 KST — VERIFY_FAILED
+- Task: Dough Unity port
+- Summary: Repository verification failed at existing product ZIP validation
+- Evidence: scripts/verify.ps1 failed; outputs/dough_to_journey_unity/repository-verification.txt
+### 00:16 KST — MODIFIED
+- Task: Dough Unity port
+- Summary: Fixed recruit footer overlap observed in capture and localized skill effect labels
+- Artifacts: outputs/dough_to_journey_unity/Unity/Assets/Scripts/DoughGame.cs
+### 00:17 KST — MODIFIED
+- Task: Dough Unity port
+- Summary: Recorded source comparison, runtime smoke evidence, visual corrections and repository verification limitation
+- Artifacts: outputs/dough_to_journey_unity/VERIFICATION.md; specs/tasks/TASK-dough-unity-20260926.md
+### 00:17 KST — VERIFIED
+- Task: Dough Unity port
+- Summary: Delivery harness check passed
+- Evidence: scripts/harness_check.ps1: 10 artifacts and policy links passed
+### 00:17 KST — VERIFY_FAILED
+- Task: Dough Unity port
+- Summary: Delivery repository verification remains blocked by pre-existing product ZIP mismatch
+- Evidence: repository-verification.txt: stale data_cleaning_toolkit.xlsx in delivery ZIP
+### 00:18 KST — MODIFIED
+- Task: Dough Unity port
+- Summary: Packaged standalone Windows game without smoke-test saves
+- Artifacts: outputs/dough_to_journey_unity/DoughToJourney-Windows.zip
+### 00:18 KST — VERIFIED
+- Task: Dough Unity port
+- Summary: Delivery native build and runtime passed; ZIP key binaries match by SHA256
+- Evidence: unity-delivery.log: 4487 assertions PASS, build success; player-delivery-smoke.log no exceptions; Smoke/smoke.json preparation true, 23 turns, full clear, codex reload 2; ZIP exe/UnityPlayer/Assembly-CSharp hashes match
+### 00:18 KST — MODIFIED
+- Task: Dough Unity port
+- Summary: Saved final scene/build reports and native screenshots
+- Artifacts: outputs/dough_to_journey_unity/verification; outputs/dough_to_journey_unity/Unity/Builds/Windows/Smoke; outputs/dough_to_journey_unity/Unity/Assets/Scenes
+### 01:38 KST ??MODIFIED
+- Task: KAN-55
+- Summary: McKinsey requirements map drafted
+- Artifacts: job-applications/mckinsey/requirements-map.md; PROJECT_STATUS.md
+- Next action: User confirms English level and graduation date
+### 01:38 KST ??VERIFY_FAILED
+- Task: KAN-55
+- Summary: harness_check passed; verify.ps1 failed on unrelated B-2 product gate
+- Evidence: verify_product.py: AssertionError: delivery ZIP contains a stale copy of data_cleaning_toolkit.xlsx
+- Next action: B-2 paused until 2026-10-15; rebuild ZIP on resume
+### 01:42 KST — MODIFIED
+- Task: clinical-quality-pipeline
+- Summary: Created implementation scope and acceptance criteria
+- Artifacts: specs/tasks/TASK-clinical-quality-pipeline-20260927.md
+### 01:44 KST — MODIFIED
+- Task: clinical-quality-pipeline
+- Summary: Implemented synthetic generator, validation, scoped tokens and atomic DuckDB snapshots
+- Artifacts: portfolio/clinical-quality-pipeline/clinical_pipeline.py; portfolio/clinical-quality-pipeline/requirements.txt; portfolio/clinical-quality-pipeline/.gitignore
+### 01:46 KST — MODIFIED
+- Task: clinical-quality-pipeline
+- Summary: Added adversarial ETL tests and repeatable rollback/late-arrival evidence demo
+- Artifacts: portfolio/clinical-quality-pipeline/test_pipeline.py; portfolio/clinical-quality-pipeline/demo.py
+### 01:46 KST ??MODIFIED
+- Task: KAN-55
+- Summary: McKinsey application stopped: English requirement unmet; KAN-56~62 and Notion D01~D17 closed as cancelled
+- Artifacts: PROJECT_STATUS.md; job-applications/mckinsey/requirements-map.md
+- Evidence: Jira KAN-55~62 status 완료 with cancel comments; KAN-10 comment 10093; Notion 17 pages titled [취소]
+- Next action: Plan domestic DE applications for 9/30~10/16
+### 01:46 KST ??VERIFY_FAILED
+- Task: KAN-55
+- Summary: harness_check passed; verify.ps1 still fails on unrelated B-2 product gate (same as earlier today)
+- Evidence: verify_product.py: delivery ZIP contains a stale copy of data_cleaning_toolkit.xlsx
+- Next action: B-2 paused until 2026-10-15; rebuild ZIP on resume
+### 01:47 KST — VERIFY_FAILED
+- Task: clinical-quality-pipeline
+- Summary: Project pytest blocked by temporary-directory permissions
+- Evidence: pytest -q: exit 1; WinError 5 accessing .test-tmp/clinical-tests-01; 15 pure validation cases executed, database fixtures blocked
+### 01:50 KST — MODIFIED
+- Task: clinical-quality-pipeline
+- Summary: Added container definitions, Airflow adapter and evidence-bounded design/data contract
+- Artifacts: portfolio/clinical-quality-pipeline/Dockerfile; portfolio/clinical-quality-pipeline/compose.yaml; portfolio/clinical-quality-pipeline/airflow/clinical_daily.py; portfolio/clinical-quality-pipeline/docs/DESIGN.md
+### 01:51 KST — VERIFIED
+- Task: clinical-quality-pipeline
+- Summary: Harness contract passed
+- Evidence: scripts/harness_check.ps1 exit 0; 11 required artifacts and policy links verified
+### 01:51 KST — VERIFIED
+- Task: clinical-quality-pipeline
+- Summary: Project regression tests passed; correct preceding harness artifact count to 10
+- Evidence: pytest -q: 34 passed in 45.03s, exit 0; harness_check.ps1 reported 10 required artifacts, not 11
+### 01:51 KST — VERIFY_FAILED
+- Task: clinical-quality-pipeline
+- Summary: Repository standard verification failed
+- Evidence: scripts/verify.ps1 exit 1; see command output for failure details
+### 01:53 KST — MODIFIED
+- Task: clinical-quality-pipeline
+- Summary: Documented setup and implementation boundaries; made Airflow data interval explicit and CSV locator physical
+- Artifacts: portfolio/clinical-quality-pipeline/clinical_pipeline.py; portfolio/clinical-quality-pipeline/airflow/clinical_daily.py; portfolio/clinical-quality-pipeline/README.md
+### 01:54 KST — MODIFIED
+- Task: clinical-quality-pipeline
+- Summary: Changed bounded staging writes to column batches; added output-equivalence benchmark and buffer/initial-rollback tests
+- Artifacts: portfolio/clinical-quality-pipeline/clinical_pipeline.py; portfolio/clinical-quality-pipeline/test_pipeline.py; portfolio/clinical-quality-pipeline/benchmark_staging.py
+### 01:57 KST — VERIFY_FAILED
+- Task: clinical-quality-pipeline
+- Summary: Stopped slow row-wise 10000-row demo after replacing staging implementation
+- Evidence: demo.py --rows 5000 interrupted, exit 1; no completion result claimed; new implementation will be verified separately
+### 01:59 KST — MODIFIED
+- Task: clinical-quality-pipeline
+- Summary: Drafted employer-specific portfolio narrative with code/test evidence and contribution boundaries
+- Artifacts: portfolio/clinical-quality-pipeline/docs/PORTFOLIO.md
+### 01:59 KST — VERIFIED
+- Task: clinical-quality-pipeline
+- Summary: Optimized implementation regression passed
+- Evidence: pytest -q: 36 passed in 103.21s, exit 0
+### 01:59 KST — MODIFIED
+- Task: clinical-quality-pipeline
+- Summary: Saved staging benchmark measurements
+- Artifacts: portfolio/clinical-quality-pipeline/evidence/staging-benchmark.json
+### 01:59 KST — VERIFIED
+- Task: clinical-quality-pipeline
+- Summary: Measured two staging paths with identical output
+- Evidence: benchmark_staging.py --rows 1000: exit 0; 3 repeats; median rowwise 22.4695s versus column batch 18.8342s; output hashes identical
+### 02:00 KST — VERIFY_FAILED
+- Task: clinical-quality-pipeline
+- Summary: Stopped slow column-array demo; isolated typed JSON batch import as faster candidate
+- Evidence: demo.py --rows 5000 interrupted before result, exit 1; standalone from_json 1000-row smoke returned 1000 in 0.0192s
+### 02:00 KST — MODIFIED
+- Task: clinical-quality-pipeline
+- Summary: Use typed JSON batches after isolated performance experiment; updated benchmark and narrative
+- Artifacts: portfolio/clinical-quality-pipeline/clinical_pipeline.py; portfolio/clinical-quality-pipeline/benchmark_staging.py; portfolio/clinical-quality-pipeline/docs/DESIGN.md; portfolio/clinical-quality-pipeline/docs/PORTFOLIO.md
+### 09:56 KST — MODIFIED
+- Task: DEQA-2026-09-27
+- Summary: Reserved daily execution state
+- Artifacts: learning/90-day-data-engineering-extreme-qa/reports/2026-09-27/state-initial.json
+### 09:56 KST — UPLOAD_ATTEMPTED
+- Task: DEQA-2026-09-27
+- Summary: Reserve daily Notion report
+- Artifacts: learning/90-day-data-engineering-extreme-qa/reports/2026-09-27/state-initial.json
+### 09:56 KST — VERIFIED
+- Task: clinical-quality-pipeline
+- Summary: Typed JSON staging regression passed
+- Evidence: pytest exit 0; full test output in task tool record
+### 09:56 KST — MODIFIED
+- Task: clinical-quality-pipeline
+- Summary: Saved full 10000-row synthetic demo evidence
+- Artifacts: portfolio/clinical-quality-pipeline/evidence/demo.json
+### 09:56 KST — VERIFIED
+- Task: clinical-quality-pipeline
+- Summary: Full synthetic replay and rollback demo passed
+- Evidence: demo.py --rows 5000 exit 0
+### 09:57 KST — MODIFIED
+- Task: clinical-quality-pipeline
+- Summary: Saved final JSON staging comparison
+- Artifacts: portfolio/clinical-quality-pipeline/evidence/staging-benchmark.json
+### 09:57 KST — VERIFIED
+- Task: clinical-quality-pipeline
+- Summary: Final staging benchmark passed equality assertions
+- Evidence: benchmark_staging.py --rows 1000 exit 0; 3 repeats
+### 09:57 KST — MODIFIED
+- Task: clinical-quality-pipeline
+- Summary: Saved harness output
+- Artifacts: portfolio/clinical-quality-pipeline/evidence/harness.log
+### 09:57 KST — VERIFIED
+- Task: clinical-quality-pipeline
+- Summary: Final harness check passed
+- Evidence: harness_check.ps1 exit 0; 10 required artifacts
+### 09:57 KST — MODIFIED
+- Task: clinical-quality-pipeline
+- Summary: Saved standard repository verification output
+- Artifacts: portfolio/clinical-quality-pipeline/evidence/repository-verify.log
+### 09:57 KST — VERIFY_FAILED
+- Task: clinical-quality-pipeline
+- Summary: Final repository check blocked by existing product ZIP mismatch
+- Evidence: verify.ps1 exit 1; delivery ZIP contains a stale copy of data_cleaning_toolkit.xlsx
+### 09:57 KST — VERIFIED
+- Task: clinical-quality-pipeline
+- Summary: Python source syntax check passed
+- Evidence: ast.parse: 5 Python files; Airflow runtime not exercised
+### 09:59 KST — MODIFIED
+- Task: clinical-quality-pipeline
+- Summary: Recorded measured outcomes, blocked repository gate and remaining runtime/design work
+- Artifacts: portfolio/clinical-quality-pipeline/docs/VALIDATION.md; specs/tasks/TASK-clinical-quality-pipeline-20260927.md
+### 13:15 KST — MODIFIED
+- Task: DEQA-2026-09-27
+- Summary: Saved detailed D20 blocked report with five unexecuted rollback checks
+- Artifacts: learning/90-day-data-engineering-extreme-qa/reports/2026-09-27/report.md
+### 13:15 KST — MODIFIED
+- Task: DEQA-2026-09-27
+- Summary: Saved actual read-only inspection outputs
+- Artifacts: learning/90-day-data-engineering-extreme-qa/reports/2026-09-27/inspection.log
+### 13:15 KST — UPLOADED
+- Task: DEQA-2026-09-27
+- Summary: Notion row creation receipt received
+- Evidence: 3e8ae940-8624-8165-809f-da40c68ae7f8
+### 13:15 KST — UPLOAD_ATTEMPTED
+- Task: DEQA-2026-09-27
+- Summary: Save full report, send after readback and duplicate check, and update root D20 results
+- Artifacts: learning/90-day-data-engineering-extreme-qa/reports/2026-09-27/report.md
+### 13:30 KST — MODIFIED
+- Task: DEQA-2026-09-27
+- Summary: Append verified report delivery record
+- Artifacts: learning/90-day-data-engineering-extreme-qa/reports/2026-09-27/report.md
+### 13:30 KST — MODIFIED
+- Task: DEQA-2026-09-27
+- Summary: Save delivery receipt
+- Artifacts: learning/90-day-data-engineering-extreme-qa/reports/2026-09-27/receipt-r1.json
+### 13:30 KST — MODIFIED
+- Task: DEQA-2026-09-27
+- Summary: Save blocked report final state
+- Artifacts: learning/90-day-data-engineering-extreme-qa/reports/2026-09-27/state.json
+### 13:30 KST — UPLOADED
+- Task: DEQA-2026-09-27
+- Summary: Notion report and root result verified; full report delivery confirmed
+- Artifacts: learning/90-day-data-engineering-extreme-qa/reports/2026-09-27/receipt-r1.json
+- Evidence: Notion 3e8ae940-8624-8165-809f-da40c68ae7f8; Gmail 1a0e11e2c9ad1970; readback confirmed
+### 16:26 KST — MODIFIED
+- Task: Commit Practice_Blog folder structure
+- Summary: Added empty placeholder to preserve requested directory in Git.
+- Artifacts: C:\AleFrontier\Practice_Blog\AI_Practice\.gitkeep
+### 16:26 KST — MODIFIED
+- Task: Commit Practice_Blog folder structure
+- Summary: Added empty placeholder to preserve requested directory in Git.
+- Artifacts: C:\AleFrontier\Practice_Blog\Data_Engineering_A\.gitkeep
+### 16:26 KST — MODIFIED
+- Task: Commit Practice_Blog folder structure
+- Summary: Added empty placeholder to preserve requested directory in Git.
+- Artifacts: C:\AleFrontier\Practice_Blog\Data_Engineering_B\.gitkeep
+### 16:26 KST — MODIFIED
+- Task: Commit Practice_Blog folder structure
+- Summary: Added empty placeholder to preserve requested directory in Git.
+- Artifacts: C:\AleFrontier\Practice_Blog\Naver_Practice\.gitkeep
+### 16:26 KST — MODIFIED
+- Task: Commit Practice_Blog folder structure
+- Summary: Added empty placeholder to preserve requested directory in Git.
+- Artifacts: C:\AleFrontier\Practice_Blog\Security_Server_Cloud_Practice\.gitkeep
+### 16:26 KST — MODIFIED
+- Task: Commit Practice_Blog folder structure
+- Summary: Added empty placeholder to preserve requested directory in Git.
+- Artifacts: C:\AleFrontier\Practice_Blog\Unity_Unreal_Practice\.gitkeep
+### 16:26 KST — VERIFIED
+- Task: Commit Practice_Blog folder structure
+- Summary: Harness contract check executed.
+- Evidence: scripts/harness_check.ps1 exit code 0
+### 16:26 KST — VERIFY_FAILED
+- Task: Commit Practice_Blog folder structure
+- Summary: Repository verification executed.
+- Evidence: scripts/verify.ps1 exit code 1
+### 16:27 KST — UPLOAD_ATTEMPTED
+- Task: Commit Practice_Blog folder structure
+- Summary: Executed git push origin main for Practice_Blog commit.
+- Artifacts: Practice_Blog
+- Evidence: git push origin main exit code 0
+### 16:27 KST — UPLOADED
+- Task: Commit Practice_Blog folder structure
+- Summary: GitHub accepted commit 22b4bb45 on main.
+- Artifacts: Practice_Blog
+- Evidence: https://github.com/alefrontierwork-commits/AleFrontier/commit/22b4bb45 ; push receipt 58eb7006..22b4bb45 main -> main
+### 23:34 KST — UPLOAD_ATTEMPTED
+- Task: Korean blog AI roadmap expansion
+- Summary: Submitted Notion roadmap addition and advanced-series update.
+- Artifacts: https://app.notion.com/p/3c1ae940862482f9b7dd019f43346456
+### 23:35 KST — MODIFIED
+- Task: Korean blog AI roadmap expansion
+- Summary: Added Korean blog scope, fundamentals and fine-tuning series, and advanced post-training and operations series to Notion in two saved edits.
+- Artifacts: https://app.notion.com/p/3c1ae940862482f9b7dd019f43346456
+### 23:35 KST — UPLOADED
+- Task: Korean blog AI roadmap expansion
+- Summary: Notion update succeeded and fetched content contains both additions.
+- Artifacts: https://app.notion.com/p/3c1ae940862482f9b7dd019f43346456
+- Evidence: Update responses returned page_id 3c1ae940-8624-82f9-b7dd-019f43346456; fetch confirmed 8 of 8 content and preservation checks.
+### 23:35 KST — VERIFIED
+- Task: Korean blog AI roadmap expansion
+- Summary: Read-back confirmed Korean scope, lessons 01-24, metadata and original roadmap and child-page references.
+- Artifacts: https://app.notion.com/p/3c1ae940862482f9b7dd019f43346456
+- Evidence: Notion fetch read-back: 8/8 checks true. Content plan only; no model training or blog publication performed.

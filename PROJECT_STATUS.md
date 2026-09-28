@@ -69,18 +69,25 @@
 - 2026-09-26 추가 결정: **데이터 엔지니어 지원에 먼저 집중.** 게임 기획 쪽은 기존 서류 분석과 재해석 자료 방향을 [KAN-64](https://raphaelahn777.atlassian.net/browse/KAN-64) 댓글에 참고 사항으로 남기고 보류. 게임명은 출시 전이라 보안상 경력기술서에 쓰지 않음(기재 여부는 사용자 확인 대기).
 - 2026-09-28 추가: 오픈소스 `MadsLorentzen/ai-job-search`(MIT, Claude Code 기반 지원 워크플로)를 `C:\Git_portfolio\ai-job-search-kr`(브랜치 `kr-main`, 비공개 저장소 [RaphaelAhn/ai-job-search-kr](https://github.com/RaphaelAhn/ai-job-search-kr)에 push, 원본은 `upstream` 원격)에 받아 한국 채용용으로 수정. 한국 지원 규칙 `10-korean-applications.md`(문항형 자소서·원티드형·경력기술서), 글자 수 측정 `tools/count_chars_kr.py`, 프로필(01-candidate-profile.md·CLAUDE.md)을 기존 증거맵·requirements-map으로 채움. 학교·졸업 시기·연락처 등은 `[확인 필요]`로 남김. 지원 자료 저장은 기존 job-applications 폴더 규칙을 따른다. 다음 행동: `[확인 필요]` 항목 채운 뒤 다음(Daum) 공고로 원티드형 소개글·적합도 평가 실행.
 - 근거: `C:\Git_portfolio\job-applications\TRACKER.md` (비공개 저장소, 미커밋)
+- 2026-09-26 PC 세션 추가 결정: **게임 기획 서류 작업 재개**, KAN-64(스마일게이트 LOST ARK Mobile, 9/30 마감)부터. 게임명 **거상M** 표기 확정. 기준 원본은 면접까지 간 **슈퍼캣 지원본**(`OneDrive\바탕 화면\입사 지원\2026_08\[슈퍼캣  Project OQ]...`) — KAN-64 댓글의 "포트폴리오가 탈락 원인" 분석은 Downloads 버전 기준이라 그대로 적용하지 않는다. 작성 규칙은 `입사 지원\차기 지원 문서 작성 규칙.md`(캡션 고지는 유지, 본문 한계 고지는 1회). 산출물 폴더 `입사 지원\2026_09\[스마일게이트 LOST ARK Mobile] 컨텐츠 레벨기획\`: 경력기술서·이력서·포트폴리오(12장) 1차본 완료(2026-09-26). 포트폴리오: 표지 교체, 중복 11~13 삭제, 거상M 실무 2장 추가(04 LEVEL DOCUMENT, 05 RESOURCE PLAN — 원천 `E:\포트폴리오\기획 문서\[00] 거상M 기획서\...\Type116_샤오링의후원`, 2024.08.26 안성찬 최초 작성). 샤오링의 후원 = "돌산 던전" = 포트폴리오 재해석 원본 맵. 거상M 문서 중 안성찬 작업 목록은 `입사 지원\콘텐츠 정리\거상M_안성찬_작업목록.md`. 남은 것: 증명사진 처리, 9/30 제출(사용자 직접).
+- 2026-09-27: **KAN-64 스마일게이트 LOST ARK Mobile 지원 완료**(사용자 직접 제출). Jira 상태 `완료`, 제목에 "지원 완료(9/27), 결과 대기" 표기.
+- 2026-09-27 KAN-8(다음 데이터 플랫폼 엔지니어) 재개: 이 PC에는 Docker·WSL이 없어 **KAN-40 서버 배포는 지원 후로 미룸**(사용자 결정). `C:\Git_portfolio`에 delivery-event-pipeline·job-applications를 새로 clone해 pytest 114·ruff 통과를 확인. README에 "결과 수치" 표 추가(커밋 `60d200f`), requirements-map을 9/27 상태로 갱신(커밋 `636bc92`), 둘 다 push 완료(CI 통과). 요약 PDF(A4 2장)도 job-applications에 push(`8c5a338`). **면접관 제출용** 프로젝트 소개 Notion: https://app.notion.com/p/3e7ae94086248028b937d772fd746b1c (내부 정보·Jira·지원 현황 금지, 웹 공개 설정은 사용자 확인 필요). 원티드 이력서는 완전 신입(경력 칸 비움)으로 작성.
+- 2026-09-27: **KAN-8 다음(Daum) 데이터 플랫폼 엔지니어 지원 완료**(사용자 직접 제출, 목표 10/2보다 앞당김). 태그 `apply/daum-2026-09-27`(delivery-event-pipeline `4d632c7`) push, `job-applications/.../submitted.md`에 제출 기록, Jira KAN-8·KAN-42 `완료`(KAN-8 제목에 "지원 완료(9/27), 결과 대기"). 지원 후 할 일: KAN-40 서버 배포, KAN-41 Grafana (면접 전 "지원 후 개선"으로 활용). 남은 제출물: 이력서(resume-daum), solved.ac 링크, GitHub 프로필 정리, 태그 `apply/daum-...`, 원티드 제출. 지원서 게임플레이 정보: 제우스: 오만의 신(RPG, 라이트, AI모드 월 9,900원 구독·아티산/오라클 제작·경제 직업 분리 육성), 귀무자: 웨이 오브 더 소드(어드벤처, 미들, 일섬·저스트 액션 분석). 자기소개 976자(슈퍼캣 지원본 기반 + 로스트아크 모바일 지원 동기) 사본: 산출물 폴더 `자기소개_제출본.txt`.
 
+- 2026-09-27: **윌로그 Data Engineer(인턴 3개월·정규직 전환형)** 공고 접수. `C:\Git_portfolio\job-applications/2026-10-willog-data-engineer\`에 posting.md·requirements-map.md 작성(미커밋). 자격요건(Python·SQL·DW·Airflow·dbt)은 delivery-event-pipeline으로 전부 충족, 우대 중 Kafka·Docker·AI 도구 충족 / BigQuery·AWS·GCP·K8s 없음. 도메인 차이(센서 시계열)는 콜드체인 센서 시나리오 추가로 보강 가능. Jira 미등록.
+- 2026-09-27 윌로그 1~3 진행: ① 공고 https://willog.career.greetinghr.com/ko/o/237091 **상시채용** 확인(별도 Junior 정규직 공고 /ko/o/233153 존재, 지원 여부 미정). ② delivery-event-pipeline에 **콜드체인 센서 시나리오** 추가(파일 배치, Kafka·ClickHouse 미연결): 500화물 70,251건에서 15분 연속 이탈 precision·recall 1.0, spike 오탐 0, 공백 보고 recall 1.0. ③ **BigQuery 적재 코드**(날짜 파티션 WRITE_TRUNCATE + 요약 뷰), 가짜 클라이언트 테스트만 통과 — 실제 GCP 적재는 사용자 로그인 필요. pytest 128·ruff 통과, delivery-event-pipeline `72c7093`·job-applications `5e057dc` push 완료(CI 통과). 쉬운 설명: Notion https://app.notion.com/p/3e8ae9408624815ab59fd596d0b159c7
+- 2026-09-27 면접관 제출용 Notion(https://app.notion.com/p/3e7ae94086248028b937d772fd746b1c)에 콜드체인 센서·BigQuery 작업을 "4. 확장: 콜드체인 온도 센서 데이터"로 추가(테스트 128개, 한계·다음 단계 포함). 제출용이라 회사명(윌로그)·지원 현황은 넣지 않음.
+- 2026-09-27: **윌로그 [인턴] Data Engineer 지원 완료**(사용자 직접 제출, 상시채용 공고 /ko/o/237091). 태그 `apply/willog-2026-09-27`(delivery-event-pipeline `72c7093`) push, `job-applications/2026-10-willog-data-engineer/submitted.md` 작성(커밋 `c0fa175`, 제출물 구성은 사용자 확인 전이라 비워 둠). Jira [KAN-11](https://raphaelahn777.atlassian.net/browse/KAN-11) "윌로그 | Data Engineer | 전환형 인턴" 사용자가 `완료`로 이동(확인함). 남은 선택: Junior 정규직 공고(/ko/o/233153) 추가 지원 여부, BigQuery 실제 적재.
 <!-- /current:JOBAPPS -->
 
 <!-- current:MCKINSEY -->
-## 맥킨지 QuantumBlack Data Engineer I 지원 준비
+## 맥킨지 QuantumBlack Data Engineer I — 지원 중단
 
-- 현재 판정: 공고 분석 완료(2026-09-23, 원문 Job ID 107581 대조). 준비 작업 KAN-55~62 등록(label `mckinsey`), 모두 미착수.
-- 일정: 2026-09-30(수) 시작, 10/16(금) 제출 확정(2026-09-23 사용자 결정). 9/30~10/2는 다음(Daum) 마무리와 병행. 날짜별 할 일·통과 기준은 [Notion 통합 일정](https://app.notion.com/p/129b80dd9d00470687ac961c7e7d4ad3)의 "맥킨지 지원 · D01~D17" 항목(유형 `채용 지원 · 맥킨지`). 별도 실행 계획 페이지는 사용자 요청으로 폐기.
-- 다음 행동: KAN-55 필수 자격(학위·한·영 유창성·출장) 점검 결과로 지원 우선순위 재결정. KAN-62 제출일 10/16 확정(2026-09-23 사용자 결정: B-2·DE·QA 재개 점검과 겹쳐도 그대로 유지).
-- 원칙: 새 저장소를 만들지 않고 `delivery-event-pipeline`에 RAG 데이터 파이프라인·청크 품질 검사·BigQuery 대상을 추가해 재사용.
-- 2026-09-23 기록: 공고 분석·준비 일정은 Notion [일일 보고서 9/23](https://app.notion.com/p/3e4ae940862481f494cdc2ecd05aeeef) 8번 섹션에 정리했다(막힌 점: KAN-10이 Feature라 하위 작업 불가 → 라벨·댓글 목록으로 대체, Notion 도구로 페이지 삭제 불가 → 사용자가 직접 삭제).
-- 근거: [KAN-10](https://raphaelahn777.atlassian.net/browse/KAN-10) 댓글의 작업 목록
+- 현재 판정: **지원 중단**(2026-09-27 사용자 결정). 영어 필수 조건(영어·한국어 모두 말하기·쓰기 유창) 미충족. 사용자 확인: 영어는 "아예 안 되는 수준".
+- 처리: KAN-55 점검 완료. KAN-56~62는 Jira에 "완료" 상태로 바꾸고 각 이슈 댓글에 취소를 기록했다(워크플로에 취소 상태가 없어 KAN-63 관례를 따름). KAN-10에 중단 댓글을 남겼다. Notion 통합 일정 "맥킨지 지원 · D01~D17" 17건은 제목 앞에 `[취소]`를 붙이고 완료 체크했다. 완료 표시는 취소 종료이며, 제출 증빙이 아니다.
+- 다음 행동: 비게 된 9/30~10/16을 국내 DE 공고 준비(데이터스랩 10/18·에코마케팅 10/19 마감)로 채운다. 대상 공고와 날짜별 계획은 사용자와 정해 Notion에 새로 등록한다. RAG·BigQuery 보강(`delivery-event-pipeline`)은 필요할 때 국내 공고 작업으로 다시 등록한다.
+- 근거: [자격 대조](job-applications/mckinsey/requirements-map.md), [KAN-55](https://raphaelahn777.atlassian.net/browse/KAN-55) 댓글
+- 이력: 2026-09-23 공고 분석과 9/30~10/16 준비 일정 수립 → 2026-09-27 KAN-55를 앞당겨 착수, 영어 미충족으로 중단.
 
 <!-- /current:MCKINSEY -->
 
