@@ -1,0 +1,28 @@
+{
+  "phase": "done",
+  "start": 29653.734,
+  "screenshots": [
+    "Overview",
+    "NorthWasteland",
+    "NorthwestSlums",
+    "WestIndustry",
+    "SouthWasteland",
+    "EastIndustry",
+    "NortheastSlums",
+    "RuinedWealthyCore"
+  ],
+  "busy": true,
+  "collision": "PASS",
+  "camera_names": [
+    "Camera_Overview",
+    "Camera_NorthWasteland",
+    "Camera_NorthwestSlums",
+    "Camera_WestIndustry",
+    "Camera_SouthWasteland",
+    "Camera_EastIndustry",
+    "Camera_NortheastSlums",
+    "Camera_RuinedWealthyCore"
+  ],
+  "queue": [],
+  "next": 102.15599999999904
+}

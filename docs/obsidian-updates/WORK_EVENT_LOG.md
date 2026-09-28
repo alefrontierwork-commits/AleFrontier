@@ -31642,3 +31642,415 @@ This log records observable modification, upload, and verification outcomes; it 
 - Summary: Recorded passing validation, reviewed upload scope and deferred portfolio; saved explicit stage manifest and updated hourly validation environment
 - Artifacts: PROJECT_STATUS.md; .test-tmp/hourly-sync-20260928/upload-review.json; .test-tmp/hourly-sync-20260928/stage-paths.txt; C:/Users/ahnse/.codex/automations/alefrontier-git/automation.toml
 - Evidence: harness exit 0; verify exit 0; Python 293+18+1; JS 32; formula 132; unchanged upload hashes; matrix_world@v.co was a harmless regex match
+### 20:34 KST — UPLOAD_ATTEMPTED
+- Task: alefrontier-git
+- Summary: Normal push of verified main branch
+- Evidence: git push origin main:main exit 0; commit 5df2cbd30e297d6194d68037e9cbfc1e3fefe8a8
+### 20:34 KST — UPLOADED
+- Task: alefrontier-git
+- Summary: 418 verified map and project-record files committed and pushed; portfolio directory deferred
+- Evidence: git push exit 0; remote refs/heads/main = 5df2cbd30e297d6194d68037e9cbfc1e3fefe8a8; https://github.com/alefrontierwork-commits/AleFrontier/commit/5df2cbd30e297d6194d68037e9cbfc1e3fefe8a8
+### 20:36 KST — MODIFIED
+- Task: Ash City supplied images PPT
+- Summary: Preserved user-supplied concept image without alteration
+- Artifacts: outputs/ash_city_portfolio_20260928/build/user_images/concept-1.png
+### 20:36 KST — MODIFIED
+- Task: Ash City supplied images PPT
+- Summary: Preserved user-supplied concept image without alteration
+- Artifacts: outputs/ash_city_portfolio_20260928/build/user_images/concept-2.png
+### 20:36 KST — MODIFIED
+- Task: Ash City supplied images PPT
+- Summary: Preserved user-supplied concept image without alteration
+- Artifacts: outputs/ash_city_portfolio_20260928/build/user_images/concept-3.png
+### 20:36 KST — MODIFIED
+- Task: Ash City supplied images PPT
+- Summary: Preserved user-supplied concept image without alteration
+- Artifacts: outputs/ash_city_portfolio_20260928/build/user_images/concept-4.png
+### 20:36 KST — MODIFIED
+- Task: Ash City supplied images PPT
+- Summary: Preserved user-supplied concept image without alteration
+- Artifacts: outputs/ash_city_portfolio_20260928/build/user_images/concept-5.png
+### 20:36 KST — MODIFIED
+- Task: Ash City supplied images PPT
+- Summary: Preserved user-supplied concept image without alteration
+- Artifacts: outputs/ash_city_portfolio_20260928/build/user_images/concept-6.png
+### 20:37 KST — MODIFIED
+- Task: Ash City supplied images PPT
+- Summary: Authored portfolio around all six supplied images with spatial callouts, design explanation and separate UE evidence
+- Artifacts: outputs/ash_city_portfolio_20260928/build/build_supplied.mjs
+### 20:39 KST — MODIFIED
+- Task: Ash City reference rebuild
+- Summary: Created image-led lowpoly rebuilding script with route and site clearance
+- Artifacts: outputs/openworld_lowpoly_20260928/reference_rebuild/rebuild.py
+### 20:40 KST ??MODIFIED
+- Task: Ash City territory proposal
+- Summary: Backed up map before image-led lowpoly rebuild
+- Artifacts: C:\AleFrontier\outputs\openworld_lowpoly_20260928\backups\pre_reference_20260928_203959\layout.json
+### 20:40 KST ??MODIFIED
+- Task: Ash City territory proposal
+- Summary: Backed up map before image-led lowpoly rebuild
+- Artifacts: C:\AleFrontier\outputs\openworld_lowpoly_20260928\backups\pre_reference_20260928_203959\L_AshCity.umap
+### 20:40 KST ??MODIFIED
+- Task: Ash City territory proposal
+- Summary: Preserved previous validation evidence
+- Artifacts: C:\AleFrontier\outputs\openworld_lowpoly_20260928\backups\pre_reference_20260928_203959
+### 20:40 KST ??MODIFIED
+- Task: Ash City territory proposal
+- Summary: Preserved previous validation evidence
+- Artifacts: C:\AleFrontier\outputs\openworld_lowpoly_20260928\backups\pre_reference_20260928_203959
+### 20:40 KST ??MODIFIED
+- Task: Ash City territory proposal
+- Summary: Rebuilt lowpoly urban massing from provided concept images
+- Artifacts: C:\AleFrontier\outputs\openworld_lowpoly_20260928\layout.json
+### 20:40 KST ??MODIFIED
+- Task: Ash City territory proposal
+- Summary: Saved rebuild generation evidence
+- Artifacts: C:\AleFrontier\outputs\openworld_lowpoly_20260928\reference_rebuild\generation.json
+### 20:41 KST — MODIFIED
+- Task: Ash City reference rebuild
+- Summary: Merged matching mesh groups and saved Unreal apply/review driver
+- Artifacts: outputs/openworld_lowpoly_20260928/layout.json; outputs/openworld_lowpoly_20260928/reference_rebuild/apply_review.py
+### 20:41 KST ??MODIFIED
+- Task: Seamless lowpoly world
+- Summary: Updated generated world groups and lighting
+- Artifacts: /Game/AshCity/Maps/L_AshCity
+### 20:41 KST ??MODIFIED
+- Task: Ash City reference rebuild
+- Summary: Saved lowpoly reconstruction and six reference-comparison cameras
+- Artifacts: C:\AleFrontier\outputs\openworld_lowpoly_20260928\AshCity\Content\AshCity\Maps\L_AshCity.umap
+### 20:41 KST ??VERIFIED
+- Task: Seamless lowpoly world
+- Summary: Independent Unreal reload and collision checks
+- Artifacts: C:\AleFrontier\outputs\openworld_lowpoly_20260928\evidence\collision_reload.json
+- Evidence: {"status": "PASS", "route_capsule_sweeps": 5783, "blocked_count": 0, "missing_floor_count": 0, "boundary_rays": 468}
+### 20:41 KST ??MODIFIED
+- Task: Ash City Unreal portfolio
+- Summary: Saved successful new corridor collision evidence
+- Artifacts: C:\AleFrontier\outputs\openworld_lowpoly_20260928\reference_rebuild\territory_collision.json
+### 20:41 KST ??VERIFIED
+- Task: Ash City Unreal portfolio
+- Summary: New territorial corridor sweeps
+- Artifacts: C:\AleFrontier\outputs\openworld_lowpoly_20260928\reference_rebuild\territory_collision.json
+- Evidence: 1578 sweeps; blocked 0; missing floor 0
+### 20:42 KST ??MODIFIED
+- Task: Ash City Unreal portfolio
+- Summary: Captured actual Unreal viewport
+- Artifacts: C:\AleFrontier\outputs\openworld_lowpoly_20260928\reference_rebuild\engine_views\ReferenceOverview.png
+### 20:42 KST ??MODIFIED
+- Task: Ash City Unreal portfolio
+- Summary: Captured actual Unreal viewport
+- Artifacts: C:\AleFrontier\outputs\openworld_lowpoly_20260928\reference_rebuild\engine_views\ReferenceNorth.png
+### 20:42 KST ??MODIFIED
+- Task: Ash City Unreal portfolio
+- Summary: Captured actual Unreal viewport
+- Artifacts: C:\AleFrontier\outputs\openworld_lowpoly_20260928\reference_rebuild\engine_views\ReferenceSouth.png
+### 20:42 KST ??MODIFIED
+- Task: Ash City Unreal portfolio
+- Summary: Captured actual Unreal viewport
+- Artifacts: C:\AleFrontier\outputs\openworld_lowpoly_20260928\reference_rebuild\engine_views\ReferenceWest.png
+### 20:42 KST ??MODIFIED
+- Task: Ash City Unreal portfolio
+- Summary: Captured actual Unreal viewport
+- Artifacts: C:\AleFrontier\outputs\openworld_lowpoly_20260928\reference_rebuild\engine_views\ReferenceHousing.png
+### 20:42 KST ??MODIFIED
+- Task: Ash City Unreal portfolio
+- Summary: Captured actual Unreal viewport
+- Artifacts: C:\AleFrontier\outputs\openworld_lowpoly_20260928\reference_rebuild\engine_views\ReferenceEast.png
+### 20:42 KST ??MODIFIED
+- Task: Ash City Unreal portfolio
+- Summary: Captured actual Unreal viewport
+- Artifacts: C:\AleFrontier\outputs\openworld_lowpoly_20260928\reference_rebuild\engine_views\ReferenceStreet.png
+### 20:42 KST ??MODIFIED
+- Task: Ash City Unreal portfolio
+- Summary: Saved engine territory review
+- Artifacts: C:\AleFrontier\outputs\openworld_lowpoly_20260928\reference_rebuild\engine_review.json
+### 20:42 KST ??VERIFIED
+- Task: Ash City Unreal portfolio
+- Summary: Engine territory reload and path review
+- Artifacts: C:\AleFrontier\outputs\openworld_lowpoly_20260928\reference_rebuild\engine_review.json
+- Evidence: {"phase": "capture", "sites": 20, "territory_sweeps": 1578, "blocked": [], "missing_floor": [], "next": 57.98500000000058, "pending": null, "status": "PASS"}
+### 20:44 KST — MODIFIED
+- Task: Ash City reference rebuild
+- Summary: Created lowpoly coastline and highway refinement script
+- Artifacts: outputs/openworld_lowpoly_20260928/reference_rebuild/refine.py
+### 20:44 KST ??VERIFIED
+- Task: Seamless lowpoly world
+- Summary: PIE third-person regional walk test
+- Artifacts: C:\AleFrontier\outputs\openworld_lowpoly_20260928\reference_rebuild\runtime_walk.json
+- Evidence: PASS; 13 recorded samples;
+### 20:45 KST — MODIFIED
+- Task: Ash City reference rebuild
+- Summary: Adapted boundary ray tests to tapered coastline and tightened district cameras
+- Artifacts: outputs/openworld_lowpoly_20260928/reference_rebuild/verify_coast.py; outputs/openworld_lowpoly_20260928/reference_rebuild/apply_review.py
+### 20:53 KST ??MODIFIED
+- Task: Ash City territory proposal
+- Summary: Tapered island coastline and increased highway readability
+- Artifacts: C:\AleFrontier\outputs\openworld_lowpoly_20260928\layout.json
+### 20:53 KST ??MODIFIED
+- Task: Seamless lowpoly world
+- Summary: Updated generated world groups and lighting
+- Artifacts: /Game/AshCity/Maps/L_AshCity
+### 20:53 KST ??MODIFIED
+- Task: Ash City reference rebuild
+- Summary: Saved lowpoly reconstruction and six reference-comparison cameras
+- Artifacts: C:\AleFrontier\outputs\openworld_lowpoly_20260928\AshCity\Content\AshCity\Maps\L_AshCity.umap
+### 20:53 KST ??VERIFIED
+- Task: Seamless lowpoly world
+- Summary: Independent Unreal reload and collision checks
+- Artifacts: C:\AleFrontier\outputs\openworld_lowpoly_20260928\evidence\collision_reload.json
+- Evidence: {"status": "PASS", "route_capsule_sweeps": 5783, "blocked_count": 0, "missing_floor_count": 0, "boundary_rays": 242}
+### 20:53 KST ??MODIFIED
+- Task: Ash City Unreal portfolio
+- Summary: Saved successful new corridor collision evidence
+- Artifacts: C:\AleFrontier\outputs\openworld_lowpoly_20260928\reference_rebuild\territory_collision.json
+### 20:53 KST ??VERIFIED
+- Task: Ash City Unreal portfolio
+- Summary: New territorial corridor sweeps
+- Artifacts: C:\AleFrontier\outputs\openworld_lowpoly_20260928\reference_rebuild\territory_collision.json
+- Evidence: 1578 sweeps; blocked 0; missing floor 0
+### 20:54 KST — MODIFIED
+- Task: Ash City supplied images PPT
+- Summary: Created portfolio builder for new UE reference-based screenshots
+- Artifacts: outputs/ash_city_portfolio_20260928/build/build_rebuilt.mjs
+### 20:54 KST ??MODIFIED
+- Task: Ash City Unreal portfolio
+- Summary: Captured actual Unreal viewport
+- Artifacts: C:\AleFrontier\outputs\openworld_lowpoly_20260928\reference_rebuild\engine_views\ReferenceOverview.png
+### 20:54 KST ??MODIFIED
+- Task: Ash City Unreal portfolio
+- Summary: Captured actual Unreal viewport
+- Artifacts: C:\AleFrontier\outputs\openworld_lowpoly_20260928\reference_rebuild\engine_views\ReferenceNorth.png
+### 20:54 KST ??MODIFIED
+- Task: Ash City Unreal portfolio
+- Summary: Captured actual Unreal viewport
+- Artifacts: C:\AleFrontier\outputs\openworld_lowpoly_20260928\reference_rebuild\engine_views\ReferenceSouth.png
+### 20:54 KST ??MODIFIED
+- Task: Ash City Unreal portfolio
+- Summary: Captured actual Unreal viewport
+- Artifacts: C:\AleFrontier\outputs\openworld_lowpoly_20260928\reference_rebuild\engine_views\ReferenceWest.png
+### 20:54 KST ??MODIFIED
+- Task: Ash City Unreal portfolio
+- Summary: Captured actual Unreal viewport
+- Artifacts: C:\AleFrontier\outputs\openworld_lowpoly_20260928\reference_rebuild\engine_views\ReferenceHousing.png
+### 20:54 KST ??MODIFIED
+- Task: Ash City Unreal portfolio
+- Summary: Captured actual Unreal viewport
+- Artifacts: C:\AleFrontier\outputs\openworld_lowpoly_20260928\reference_rebuild\engine_views\ReferenceEast.png
+### 20:54 KST ??MODIFIED
+- Task: Ash City Unreal portfolio
+- Summary: Captured actual Unreal viewport
+- Artifacts: C:\AleFrontier\outputs\openworld_lowpoly_20260928\reference_rebuild\engine_views\ReferenceStreet.png
+### 20:54 KST ??MODIFIED
+- Task: Ash City Unreal portfolio
+- Summary: Saved engine territory review
+- Artifacts: C:\AleFrontier\outputs\openworld_lowpoly_20260928\reference_rebuild\engine_review.json
+### 20:54 KST ??VERIFIED
+- Task: Ash City Unreal portfolio
+- Summary: Engine territory reload and path review
+- Artifacts: C:\AleFrontier\outputs\openworld_lowpoly_20260928\reference_rebuild\engine_review.json
+- Evidence: {"phase": "capture", "sites": 20, "territory_sweeps": 1578, "blocked": [], "missing_floor": [], "next": 55.125, "pending": null, "status": "PASS"}
+### 20:55 KST — MODIFIED
+- Task: Ash City reference rebuild
+- Summary: Added six actual UE capture pages and fresh-map verification gate to portfolio
+- Artifacts: outputs/ash_city_portfolio_20260928/build/build_rebuilt.mjs
+### 20:56 KST — VERIFIED
+- Task: Ash City reference rebuild
+- Summary: Ran scripts/harness_check.ps1
+- Evidence: PASS; reference_rebuild/harness.log
+### 20:56 KST ??VERIFIED
+- Task: Seamless lowpoly world
+- Summary: PIE third-person regional walk test
+- Artifacts: C:\AleFrontier\outputs\openworld_lowpoly_20260928\reference_rebuild\runtime_walk.json
+- Evidence: PASS; 13 recorded samples;
+### 20:57 KST — VERIFY_FAILED
+- Task: Ash City reference rebuild
+- Summary: Ran scripts/verify.ps1
+- Evidence: Non-Studio verification failed with pytest exit code 1.
+### 20:57 KST — MODIFIED
+- Task: Ash City reference rebuild
+- Summary: Created comparison gallery script
+- Artifacts: outputs/openworld_lowpoly_20260928/reference_rebuild/make_gallery.py
+### 20:57 KST ??MODIFIED
+- Task: Ash City territory proposal
+- Summary: Created concept and actual UE screenshot comparison gallery
+- Artifacts: C:\AleFrontier\outputs\openworld_lowpoly_20260928\reference_rebuild\comparison.html
+### 20:58 KST — MODIFIED
+- Task: Ash City reference rebuild
+- Summary: Saved portfolio with all six supplied concepts and six fresh UE aerials
+- Artifacts: outputs/ash_city_portfolio_20260928/final/안성찬_AshCity_조감도와UE재구성_포트폴리오.pptx; outputs/ash_city_portfolio_20260928/build/validation_rebuilt.json
+### 20:58 KST — VERIFIED
+- Task: Ash City reference rebuild
+- Summary: Finalized current map portfolio after fresh walking verification
+- Evidence: validation_rebuilt.json: package/layout/font/import PASS
+### 20:59 KST — VERIFIED
+- Task: Ash City reference rebuild
+- Summary: Ran scripts/verify.ps1 outside sandbox after local Git test setup failures
+- Evidence: PASS; reference_rebuild/verify_escalated.log
+### 21:02 KST — MODIFIED
+- Task: ash-city-reference-rebuild
+- Summary: 최신 맵 및 PPT 결과와 한계 문서화
+- Artifacts: PROJECT_STATUS.md; outputs/openworld_lowpoly_20260928/reference_rebuild/README.md
+### 21:02 KST — VERIFIED
+- Task: ash-city-reference-rebuild
+- Summary: 최종 PPT 16장 렌더 육안 검토: 설명과 이미지 구분, 잘림 없음
+- Evidence: outputs/ash_city_portfolio_20260928/build/rebuilt-01.png through rebuilt-16.png; validation_rebuilt.json finding_count=0
+### 21:15 KST — VERIFIED
+- Task: alefrontier-git-2114
+- Summary: Hourly harness check
+- Evidence: harness_check.ps1 exit 0
+### 21:16 KST — VERIFIED
+- Task: alefrontier-git-2114
+- Summary: Hourly repository validation
+- Evidence: verify.ps1 exit 0; .test-tmp/hourly-sync-20260928/verify-2114.log
+### 21:16 KST ??MODIFIED
+- Task: Seamless lowpoly world
+- Summary: Updated generated world groups and lighting
+- Artifacts: /Game/AshCity/Maps/L_AshCity
+### 21:17 KST ??MODIFIED
+- Task: Seamless lowpoly world
+- Summary: Updated generated world groups and lighting
+- Artifacts: /Game/AshCity/Maps/L_AshCity
+### 21:17 KST ??MODIFIED
+- Task: Ash City reference rebuild
+- Summary: Saved lowpoly reconstruction and six reference-comparison cameras
+- Artifacts: C:\AleFrontier\outputs\openworld_lowpoly_20260928\AshCity\Content\AshCity\Maps\L_AshCity.umap
+### 21:17 KST — MODIFIED
+- Task: alefrontier-git-2114
+- Summary: Updated status and explicit upload manifest after successful verification; latest portfolio privacy text scan clear, previous versions and temporary files deferred
+- Artifacts: PROJECT_STATUS.md; .test-tmp/hourly-sync-20260928/review-2114.json; .test-tmp/hourly-sync-20260928/stage-2114.txt
+- Evidence: Stable file hashes; no active editor process; new event additions contain no detected contact patterns; harness and verify exit 0
+### 21:17 KST ??VERIFIED
+- Task: Seamless lowpoly world
+- Summary: Independent Unreal reload and collision checks
+- Artifacts: C:\AleFrontier\outputs\openworld_lowpoly_20260928\evidence\collision_reload.json
+- Evidence: {"status": "PASS", "route_capsule_sweeps": 5783, "blocked_count": 0, "missing_floor_count": 0, "boundary_rays": 242}
+### 21:17 KST ??MODIFIED
+- Task: Ash City Unreal portfolio
+- Summary: Saved successful new corridor collision evidence
+- Artifacts: C:\AleFrontier\outputs\openworld_lowpoly_20260928\reference_rebuild\territory_collision.json
+### 21:17 KST ??VERIFIED
+- Task: Ash City Unreal portfolio
+- Summary: New territorial corridor sweeps
+- Artifacts: C:\AleFrontier\outputs\openworld_lowpoly_20260928\reference_rebuild\territory_collision.json
+- Evidence: 1699 sweeps; blocked 0; missing floor 0
+### 21:17 KST ??MODIFIED
+- Task: Ash City Unreal portfolio
+- Summary: Captured actual Unreal viewport
+- Artifacts: C:\AleFrontier\outputs\openworld_lowpoly_20260928\reference_rebuild\engine_views\ReferenceOverview.png
+### 21:17 KST ??MODIFIED
+- Task: Ash City Unreal portfolio
+- Summary: Captured actual Unreal viewport
+- Artifacts: C:\AleFrontier\outputs\openworld_lowpoly_20260928\reference_rebuild\engine_views\ReferenceNorth.png
+### 21:17 KST ??MODIFIED
+- Task: Ash City Unreal portfolio
+- Summary: Captured actual Unreal viewport
+- Artifacts: C:\AleFrontier\outputs\openworld_lowpoly_20260928\reference_rebuild\engine_views\ReferenceSouth.png
+### 21:18 KST ??MODIFIED
+- Task: Ash City Unreal portfolio
+- Summary: Captured actual Unreal viewport
+- Artifacts: C:\AleFrontier\outputs\openworld_lowpoly_20260928\reference_rebuild\engine_views\ReferenceWest.png
+### 21:18 KST ??MODIFIED
+- Task: Ash City Unreal portfolio
+- Summary: Captured actual Unreal viewport
+- Artifacts: C:\AleFrontier\outputs\openworld_lowpoly_20260928\reference_rebuild\engine_views\ReferenceHousing.png
+### 21:18 KST ??MODIFIED
+- Task: Ash City Unreal portfolio
+- Summary: Captured actual Unreal viewport
+- Artifacts: C:\AleFrontier\outputs\openworld_lowpoly_20260928\reference_rebuild\engine_views\ReferenceEast.png
+### 21:18 KST ??MODIFIED
+- Task: Ash City Unreal portfolio
+- Summary: Captured actual Unreal viewport
+- Artifacts: C:\AleFrontier\outputs\openworld_lowpoly_20260928\reference_rebuild\engine_views\ReferenceStreet.png
+### 21:18 KST ??MODIFIED
+- Task: Ash City Unreal portfolio
+- Summary: Saved engine territory review
+- Artifacts: C:\AleFrontier\outputs\openworld_lowpoly_20260928\reference_rebuild\engine_review.json
+### 21:18 KST ??VERIFIED
+- Task: Ash City Unreal portfolio
+- Summary: Engine territory reload and path review
+- Artifacts: C:\AleFrontier\outputs\openworld_lowpoly_20260928\reference_rebuild\engine_review.json
+- Evidence: {"phase": "capture", "sites": 20, "territory_sweeps": 1699, "blocked": [], "missing_floor": [], "next": 57.125, "pending": null, "status": "PASS"}
+### 21:20 KST ??VERIFIED
+- Task: Seamless lowpoly world
+- Summary: PIE third-person regional walk test
+- Artifacts: C:\AleFrontier\outputs\openworld_lowpoly_20260928\reference_rebuild\runtime_walk.json
+- Evidence: PASS; 13 recorded samples;
+### 21:27 KST — VERIFY_FAILED
+- Task: alefrontier-git-2114
+- Summary: Upload stability gate failed: map and update evidence changed during review; commit/push deferred
+- Evidence: Hash changes: outputs/openworld_lowpoly_20260928/AshCity/Content/AshCity/Maps/L_AshCity.umap; outputs/openworld_lowpoly_20260928/evidence/update.json. Manifest generation exited before status modification and stage-list creation. Subsequent staging failed on absent manifest; no commit or push.
+- Next action: Retry after other work becomes stable next hourly cycle
+### 21:27 KST — MODIFIED
+- Task: alefrontier-git-2114
+- Summary: Correction to immediately preceding MODIFIED entry: upload review JSON was saved, but PROJECT_STATUS and stage manifest were NOT written; the shell continued logging after the Python stability gate exited
+- Artifacts: .test-tmp/hourly-sync-20260928/review-2114.json
+- Evidence: Only review JSON exists; stage-2114.txt absent; project-state update aborted before write
+### 21:27 KST — MODIFIED
+- Task: alefrontier-git-2114
+- Summary: Recorded concurrent map writes and deferred upload without overwriting ongoing work
+- Artifacts: PROJECT_STATUS.md
+### 21:41 KST — MODIFIED
+- Task: bigfire-portfolio-revision
+- Summary: 지원용 PPT 재구성 스크립트와 검토용 원본 사본 저장
+- Artifacts: outputs/bigfire_revision_20260928/build/build.mjs; outputs/bigfire_revision_20260928/build/source.pptx; outputs/bigfire_revision_20260928/build/source_content.json
+### 21:42 KST — MODIFIED
+- Task: bigfire-portfolio-revision
+- Summary: 표 검증 정책 연결 및 세력 표시 범위 수정
+- Artifacts: outputs/bigfire_revision_20260928/build/build.mjs
+### 21:47 KST — MODIFIED
+- Task: bigfire-portfolio-revision
+- Summary: 표지 지점 연결선 및 읽기 쉬운 거점도·전투 동선 표지 반영
+- Artifacts: outputs/bigfire_revision_20260928/build/build.mjs
+### 21:47 KST — MODIFIED
+- Task: bigfire-portfolio-revision
+- Summary: 지원용 PPT 14장 최종 수정본 저장
+- Artifacts: outputs/bigfire_revision_20260928/final/안성찬_빅파이어게임즈_콘텐츠디자이너_최종수정본.pptx
+### 21:47 KST — VERIFIED
+- Task: bigfire-portfolio-revision
+- Summary: PPT 구조·표·글꼴·배치 검사 통과
+- Evidence: outputs/bigfire_revision_20260928/build/validation_final.json
+### 21:47 KST — VERIFIED
+- Task: bigfire-portfolio-revision
+- Summary: harness_check 통과
+- Evidence: outputs/bigfire_revision_20260928/build/harness.log
+### 21:48 KST — MODIFIED
+- Task: bigfire-portfolio-revision
+- Summary: 거점 번호 줄바꿈 수정 및 개략도 범위 명시
+- Artifacts: outputs/bigfire_revision_20260928/build/build.mjs
+### 21:48 KST — VERIFIED
+- Task: bigfire-portfolio-revision
+- Summary: verify.ps1 통과
+- Evidence: outputs/bigfire_revision_20260928/build/verify.log
+### 21:49 KST — MODIFIED
+- Task: bigfire-portfolio-revision
+- Summary: 지원용 최종 PPT와 PowerPoint 렌더 저장
+- Artifacts: outputs/bigfire_revision_20260928/final/안성찬_빅파이어게임즈_콘텐츠디자이너_지원용.pptx; outputs/bigfire_revision_20260928/build/powerpoint
+### 21:49 KST — VERIFIED
+- Task: bigfire-portfolio-revision
+- Summary: 지원용 PPT 검증 finding 0 및 PowerPoint 전체 렌더 성공
+- Evidence: outputs/bigfire_revision_20260928/build/validation_delivery.json
+### 21:51 KST — MODIFIED
+- Task: bigfire-portfolio-revision
+- Summary: 수정 판단·근거·최종 검토 기록 저장
+- Artifacts: outputs/bigfire_revision_20260928/REVISION_NOTES.md
+### 21:51 KST — VERIFIED
+- Task: bigfire-portfolio-revision
+- Summary: 지원용 최종14장 PowerPoint 개별 시각 검토와 수정 표지·지도 재검토 완료
+- Evidence: outputs/bigfire_revision_20260928/build/powerpoint/01.png through 14.png; validation_delivery.json finding_count=0
+### 22:21 KST — MODIFIED
+- Task: alefrontier-git-2214
+- Summary: Saved explicit upload review and baseline hashes; excluded source copies, previous portfolio versions and temporary renders
+- Artifacts: .test-tmp/hourly-sync-20260928/review-2214.json
+### 22:21 KST — VERIFIED
+- Task: alefrontier-git-2214
+- Summary: Hourly harness check
+- Evidence: harness_check.ps1 exit 0
+### 22:22 KST — VERIFIED
+- Task: alefrontier-git-2214
+- Summary: Hourly repository verification
+- Evidence: verify.ps1 exit 0; .test-tmp/hourly-sync-20260928/verify-2214.log
+### 22:23 KST — MODIFIED
+- Task: alefrontier-git-2214
+- Summary: Updated latest map metrics and verified deliverables; recorded 81 eligible files and 186 excluded source/intermediate/older portfolio files
+- Artifacts: PROJECT_STATUS.md; .test-tmp/hourly-sync-20260928/stage-2214.txt
+- Evidence: Stable hashes; both final PPT hashes match validation JSON; harness and verify exit 0

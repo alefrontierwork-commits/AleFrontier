@@ -1,0 +1,19 @@
+{
+  "phase": "capture",
+  "captures": [
+    "C:\\AleFrontier\\outputs\\openworld_lowpoly_20260928\\territory_proposal\\engine_views\\TerritoryWest.png",
+    "C:\\AleFrontier\\outputs\\openworld_lowpoly_20260928\\territory_proposal\\engine_views\\TerritoryEast.png",
+    "C:\\AleFrontier\\outputs\\openworld_lowpoly_20260928\\territory_proposal\\engine_views\\WestGate.png",
+    "C:\\AleFrontier\\outputs\\openworld_lowpoly_20260928\\territory_proposal\\engine_views\\EastGate.png",
+    "C:\\AleFrontier\\outputs\\openworld_lowpoly_20260928\\territory_proposal\\engine_views\\WestSpire.png",
+    "C:\\AleFrontier\\outputs\\openworld_lowpoly_20260928\\territory_proposal\\engine_views\\EastArm.png",
+    "C:\\AleFrontier\\outputs\\openworld_lowpoly_20260928\\territory_proposal\\engine_views\\Tutorial.png"
+  ],
+  "sites": 20,
+  "territory_sweeps": 1578,
+  "blocked": [],
+  "missing_floor": [],
+  "next": 57.01600000000326,
+  "pending": null,
+  "status": "PASS"
+}

@@ -1,0 +1,14 @@
+{
+  "status": "PASS",
+  "sites": 20,
+  "cameras": [
+    "TerritoryWest",
+    "TerritoryEast",
+    "WestGate",
+    "EastGate",
+    "WestSpire",
+    "EastArm",
+    "Tutorial"
+  ],
+  "scope": "static territorial blockout; no capture AI vehicles tram or multiplayer gameplay"
+}

@@ -1,0 +1,1295 @@
+{
+ "moved": {
+  "E01": {
+   "from": [
+    4150,
+    950
+   ],
+   "to": [
+    4400,
+    1700
+   ]
+  },
+  "E02": {
+   "from": [
+    4950,
+    300
+   ],
+   "to": [
+    5200,
+    -900
+   ]
+  },
+  "E03": {
+   "from": [
+    4700,
+    -650
+   ],
+   "to": [
+    3700,
+    -300
+   ]
+  },
+  "E04": {
+   "from": [
+    4350,
+    -1650
+   ],
+   "to": [
+    5000,
+    -2000
+   ]
+  },
+  "E05": {
+   "from": [
+    2100,
+    650
+   ],
+   "to": [
+    2300,
+    -900
+   ]
+  }
+ },
+ "east_paths": [
+  [
+   [
+    900,
+    0
+   ],
+   [
+    1650,
+    0
+   ]
+  ],
+  [
+   [
+    1650,
+    0
+   ],
+   [
+    2300,
+    -900
+   ]
+  ],
+  [
+   [
+    2300,
+    -900
+   ],
+   [
+    3700,
+    -300
+   ]
+  ],
+  [
+   [
+    3700,
+    -300
+   ],
+   [
+    4400,
+    1700
+   ]
+  ],
+  [
+   [
+    900,
+    -900
+   ],
+   [
+    1850,
+    -2050
+   ]
+  ],
+  [
+   [
+    1850,
+    -2050
+   ],
+   [
+    2900,
+    -2050
+   ]
+  ],
+  [
+   [
+    2900,
+    -2050
+   ],
+   [
+    5000,
+    -2000
+   ]
+  ],
+  [
+   [
+    5000,
+    -2000
+   ],
+   [
+    5200,
+    -900
+   ]
+  ],
+  [
+   [
+    5200,
+    -900
+   ],
+   [
+    4400,
+    1700
+   ]
+  ],
+  [
+   [
+    5200,
+    -900
+   ],
+   [
+    3700,
+    -300
+   ]
+  ],
+  [
+   [
+    5000,
+    -2000
+   ],
+   [
+    2300,
+    -900
+   ]
+  ]
+ ],
+ "removed_count": 125,
+ "removed_by_group": {},
+ "removed": [
+  {
+   "group": "TerritoryE02",
+   "material": "Concrete",
+   "pos": [
+    5200,
+    -830,
+    9
+   ]
+  },
+  {
+   "group": "NortheastSlums",
+   "material": "Concrete",
+   "pos": [
+    3168.012,
+    -2067.5358,
+    8.6953
+   ]
+  },
+  {
+   "group": "NortheastSlums",
+   "material": "Concrete",
+   "pos": [
+    3238.6223,
+    -2069.1337,
+    7.1148
+   ]
+  },
+  {
+   "group": "NortheastSlums",
+   "material": "Concrete",
+   "pos": [
+    3407.3713,
+    -2066.317,
+    8.4008
+   ]
+  },
+  {
+   "group": "NortheastSlums",
+   "material": "Concrete",
+   "pos": [
+    3477.2908,
+    -2068.5676,
+    5.2664
+   ]
+  },
+  {
+   "group": "NortheastSlums",
+   "material": "Concrete",
+   "pos": [
+    5034.655,
+    -2076.527,
+    9.3606
+   ]
+  },
+  {
+   "group": "NortheastSlums",
+   "material": "Concrete",
+   "pos": [
+    3554.6552,
+    -2002.4035,
+    6.6613
+   ]
+  },
+  {
+   "group": "NortheastSlums",
+   "material": "Concrete",
+   "pos": [
+    3708.0599,
+    -2003.2696,
+    6.2235
+   ]
+  },
+  {
+   "group": "NortheastSlums",
+   "material": "Concrete",
+   "pos": [
+    3945.6366,
+    -1998.2767,
+    8.6543
+   ]
+  },
+  {
+   "group": "NortheastSlums",
+   "material": "Concrete",
+   "pos": [
+    4026.5962,
+    -2001.1239,
+    7.9566
+   ]
+  },
+  {
+   "group": "NortheastSlums",
+   "material": "Concrete",
+   "pos": [
+    4110.3395,
+    -1994.8409,
+    8.6164
+   ]
+  },
+  {
+   "group": "NortheastSlums",
+   "material": "Concrete",
+   "pos": [
+    4179.5841,
+    -1991.9246,
+    5.0145
+   ]
+  },
+  {
+   "group": "NortheastSlums",
+   "material": "Concrete",
+   "pos": [
+    4257.9306,
+    -1991.9643,
+    7.982
+   ]
+  },
+  {
+   "group": "NortheastSlums",
+   "material": "Concrete",
+   "pos": [
+    4338.923,
+    -1995.9334,
+    4.474
+   ]
+  },
+  {
+   "group": "NortheastSlums",
+   "material": "Concrete",
+   "pos": [
+    4494.0248,
+    -2000.2851,
+    8.5516
+   ]
+  },
+  {
+   "group": "NortheastSlums",
+   "material": "Concrete",
+   "pos": [
+    4563.2011,
+    -2001.7276,
+    9.451
+   ]
+  },
+  {
+   "group": "NortheastSlums",
+   "material": "Concrete",
+   "pos": [
+    4720.9152,
+    -1999.3345,
+    8.5304
+   ]
+  },
+  {
+   "group": "NortheastSlums",
+   "material": "Concrete",
+   "pos": [
+    4806.0917,
+    -2001.0882,
+    9.0788
+   ]
+  },
+  {
+   "group": "NortheastSlums",
+   "material": "Concrete",
+   "pos": [
+    4878.9194,
+    -1997.9075,
+    8.4119
+   ]
+  },
+  {
+   "group": "NortheastSlums",
+   "material": "Concrete",
+   "pos": [
+    5029.2341,
+    -1997.1573,
+    8.6774
+   ]
+  },
+  {
+   "group": "NortheastSlums",
+   "material": "Concrete",
+   "pos": [
+    5114.2862,
+    -2003.9151,
+    6.7607
+   ]
+  },
+  {
+   "group": "NortheastSlums",
+   "material": "Concrete",
+   "pos": [
+    4720.2691,
+    -1918.5294,
+    5.4265
+   ]
+  },
+  {
+   "group": "NortheastSlums",
+   "material": "Concrete",
+   "pos": [
+    4799.221,
+    -1914.9851,
+    8.8601
+   ]
+  },
+  {
+   "group": "NortheastSlums",
+   "material": "Concrete",
+   "pos": [
+    4878.9365,
+    -1921.2895,
+    4.5015
+   ]
+  },
+  {
+   "group": "NortheastSlums",
+   "material": "Concrete",
+   "pos": [
+    5037.8397,
+    -1911.8576,
+    9.95
+   ]
+  },
+  {
+   "group": "NortheastSlums",
+   "material": "Concrete",
+   "pos": [
+    4561.4941,
+    -1844.0946,
+    4.9142
+   ]
+  },
+  {
+   "group": "NortheastSlums",
+   "material": "Concrete",
+   "pos": [
+    4651.5215,
+    -1845.9825,
+    5.907
+   ]
+  },
+  {
+   "group": "NortheastSlums",
+   "material": "Concrete",
+   "pos": [
+    5029.8857,
+    -1833.9453,
+    8.9194
+   ]
+  },
+  {
+   "group": "NortheastSlums",
+   "material": "Concrete",
+   "pos": [
+    3013.0571,
+    -1216.481,
+    7.355
+   ]
+  },
+  {
+   "group": "NortheastSlums",
+   "material": "Concrete",
+   "pos": [
+    3081.4083,
+    -1218.9,
+    9.8381
+   ]
+  },
+  {
+   "group": "NortheastSlums",
+   "material": "Concrete",
+   "pos": [
+    2851.9322,
+    -1129.3419,
+    6.0893
+   ]
+  },
+  {
+   "group": "NortheastSlums",
+   "material": "Concrete",
+   "pos": [
+    2938.4348,
+    -1141.5482,
+    9.7813
+   ]
+  },
+  {
+   "group": "NortheastSlums",
+   "material": "Concrete",
+   "pos": [
+    2701.6965,
+    -1067.2246,
+    4.8789
+   ]
+  },
+  {
+   "group": "NortheastSlums",
+   "material": "Concrete",
+   "pos": [
+    2315.8243,
+    -982.5638,
+    7.8162
+   ]
+  },
+  {
+   "group": "NortheastSlums",
+   "material": "Concrete",
+   "pos": [
+    2383.4933,
+    -975.932,
+    5.6796
+   ]
+  },
+  {
+   "group": "NortheastSlums",
+   "material": "Concrete",
+   "pos": [
+    2468.4422,
+    -976.6996,
+    8.7985
+   ]
+  },
+  {
+   "group": "NortheastSlums",
+   "material": "Concrete",
+   "pos": [
+    2544.1176,
+    -977.7142,
+    4.1344
+   ]
+  },
+  {
+   "group": "NortheastSlums",
+   "material": "Concrete",
+   "pos": [
+    2308.0205,
+    -830.8574,
+    9.5587
+   ]
+  },
+  {
+   "group": "NortheastSlums",
+   "material": "Concrete",
+   "pos": [
+    2466.7218,
+    -825.2041,
+    9.7173
+   ]
+  },
+  {
+   "group": "NortheastSlums",
+   "material": "Concrete",
+   "pos": [
+    2541.8315,
+    -819.1151,
+    8.3949
+   ]
+  },
+  {
+   "group": "NortheastSlums",
+   "material": "Concrete",
+   "pos": [
+    2625.7021,
+    -746.0344,
+    5.0298
+   ]
+  },
+  {
+   "group": "NortheastSlums",
+   "material": "Concrete",
+   "pos": [
+    2699.6168,
+    -746.4345,
+    9.2644
+   ]
+  },
+  {
+   "group": "NortheastSlums",
+   "material": "Concrete",
+   "pos": [
+    2149.2971,
+    -673.1881,
+    9.8528
+   ]
+  },
+  {
+   "group": "NortheastSlums",
+   "material": "Concrete",
+   "pos": [
+    2852.0104,
+    -661.058,
+    4.6435
+   ]
+  },
+  {
+   "group": "NortheastSlums",
+   "material": "Concrete",
+   "pos": [
+    2067.8837,
+    -599.0458,
+    6.6661
+   ]
+  },
+  {
+   "group": "NortheastSlums",
+   "material": "Concrete",
+   "pos": [
+    3007.8278,
+    -584.6511,
+    5.599
+   ]
+  },
+  {
+   "group": "NortheastSlums",
+   "material": "Concrete",
+   "pos": [
+    2001.1839,
+    -512.0902,
+    7.8409
+   ]
+  },
+  {
+   "group": "NortheastSlums",
+   "material": "Concrete",
+   "pos": [
+    1918.6238,
+    -362.4031,
+    8.4188
+   ]
+  },
+  {
+   "group": "NortheastSlums",
+   "material": "Concrete",
+   "pos": [
+    1764.149,
+    -207.8149,
+    5.4974
+   ]
+  },
+  {
+   "group": "NortheastSlums",
+   "material": "Concrete",
+   "pos": [
+    1835.8065,
+    -206.4986,
+    8.7905
+   ]
+  },
+  {
+   "group": "NortheastSlums",
+   "material": "Concrete",
+   "pos": [
+    4578.5304,
+    1202.7514,
+    5.3152
+   ]
+  },
+  {
+   "group": "NortheastSlums",
+   "material": "Concrete",
+   "pos": [
+    4259.583,
+    1286.5134,
+    8.3198
+   ]
+  },
+  {
+   "group": "NortheastSlums",
+   "material": "Concrete",
+   "pos": [
+    4495.459,
+    1282.6304,
+    9.826
+   ]
+  },
+  {
+   "group": "NortheastSlums",
+   "material": "Concrete",
+   "pos": [
+    4253.0524,
+    1354.9124,
+    9.8298
+   ]
+  },
+  {
+   "group": "NortheastSlums",
+   "material": "Concrete",
+   "pos": [
+    4491.616,
+    1352.6945,
+    8.4874
+   ]
+  },
+  {
+   "group": "NortheastSlums",
+   "material": "Concrete",
+   "pos": [
+    4333.035,
+    1439.3134,
+    7.6425
+   ]
+  },
+  {
+   "group": "NortheastSlums",
+   "material": "Concrete",
+   "pos": [
+    4496.5207,
+    1427.6229,
+    7.669
+   ]
+  },
+  {
+   "group": "NortheastSlums",
+   "material": "Concrete",
+   "pos": [
+    4332.5564,
+    1514.3142,
+    9.8034
+   ]
+  },
+  {
+   "group": "NortheastSlums",
+   "material": "Concrete",
+   "pos": [
+    4328.8479,
+    1661.0932,
+    7.3825
+   ]
+  },
+  {
+   "group": "NortheastSlums",
+   "material": "Concrete",
+   "pos": [
+    4493.6272,
+    1670.1121,
+    5.9561
+   ]
+  },
+  {
+   "group": "NortheastSlums",
+   "material": "Concrete",
+   "pos": [
+    4485.9682,
+    1755.2919,
+    5.5427
+   ]
+  },
+  {
+   "group": "NortheastSlums",
+   "material": "Rust",
+   "pos": [
+    5034.655,
+    -2076.527,
+    19.3211
+   ]
+  },
+  {
+   "group": "NortheastSlums",
+   "material": "Rust",
+   "pos": [
+    5114.2862,
+    -2003.9151,
+    14.1214
+   ]
+  },
+  {
+   "group": "NortheastSlums",
+   "material": "Rust",
+   "pos": [
+    2308.0205,
+    -830.8574,
+    19.7173
+   ]
+  },
+  {
+   "group": "NortheastSlums",
+   "material": "Rust",
+   "pos": [
+    4485.9682,
+    1755.2919,
+    11.6853
+   ]
+  },
+  {
+   "group": "NortheastSlums",
+   "material": "RoofBlue",
+   "pos": [
+    2315.8243,
+    -982.5638,
+    16.2325
+   ]
+  },
+  {
+   "group": "NortheastSlums",
+   "material": "RoofBlue",
+   "pos": [
+    4493.6272,
+    1670.1121,
+    12.5123
+   ]
+  },
+  {
+   "group": "NortheastSlums",
+   "material": "Amber",
+   "pos": [
+    5029.8857,
+    -1847.496,
+    2
+   ]
+  },
+  {
+   "group": "NortheastSlums",
+   "material": "Amber",
+   "pos": [
+    2544.1176,
+    -999.1942,
+    2
+   ]
+  },
+  {
+   "group": "NortheastSlums",
+   "material": "Amber",
+   "pos": [
+    2149.2971,
+    -694.5455,
+    2
+   ]
+  },
+  {
+   "group": "NortheastSlums",
+   "material": "Amber",
+   "pos": [
+    3007.8278,
+    -598.8421,
+    2
+   ]
+  },
+  {
+   "group": "NortheastSlums",
+   "material": "RoofGrey",
+   "pos": [
+    5029.2341,
+    -1997.1573,
+    17.9547
+   ]
+  },
+  {
+   "group": "NortheastSlums",
+   "material": "RoofGrey",
+   "pos": [
+    5037.8397,
+    -1911.8576,
+    20.5
+   ]
+  },
+  {
+   "group": "NortheastSlums",
+   "material": "RoofGrey",
+   "pos": [
+    2383.4933,
+    -975.932,
+    11.9593
+   ]
+  },
+  {
+   "group": "NortheastSlums",
+   "material": "RoofGrey",
+   "pos": [
+    4328.8479,
+    1661.0932,
+    15.3651
+   ]
+  },
+  {
+   "group": "EastIndustry",
+   "material": "Concrete",
+   "pos": [
+    3530,
+    -1400,
+    13.6544
+   ]
+  },
+  {
+   "group": "EastIndustry",
+   "material": "Concrete",
+   "pos": [
+    3530,
+    -450,
+    14.0354
+   ]
+  },
+  {
+   "group": "EastIndustry",
+   "material": "Concrete",
+   "pos": [
+    3530,
+    -260,
+    11.1635
+   ]
+  },
+  {
+   "group": "EastIndustry",
+   "material": "Concrete",
+   "pos": [
+    3760,
+    -1590,
+    16.8856
+   ]
+  },
+  {
+   "group": "EastIndustry",
+   "material": "Concrete",
+   "pos": [
+    3760,
+    -450,
+    14.3853
+   ]
+  },
+  {
+   "group": "EastIndustry",
+   "material": "Concrete",
+   "pos": [
+    3760,
+    -260,
+    18.112
+   ]
+  },
+  {
+   "group": "EastIndustry",
+   "material": "Concrete",
+   "pos": [
+    3990,
+    -1590,
+    15.8574
+   ]
+  },
+  {
+   "group": "EastIndustry",
+   "material": "Concrete",
+   "pos": [
+    3990,
+    -450,
+    14.7044
+   ]
+  },
+  {
+   "group": "EastIndustry",
+   "material": "Concrete",
+   "pos": [
+    3990,
+    310,
+    14.1912
+   ]
+  },
+  {
+   "group": "EastIndustry",
+   "material": "Concrete",
+   "pos": [
+    3990,
+    500,
+    13.2181
+   ]
+  },
+  {
+   "group": "EastIndustry",
+   "material": "Concrete",
+   "pos": [
+    3990,
+    690,
+    11.0005
+   ]
+  },
+  {
+   "group": "EastIndustry",
+   "material": "Concrete",
+   "pos": [
+    4450,
+    -640,
+    18.0937
+   ]
+  },
+  {
+   "group": "EastIndustry",
+   "material": "Concrete",
+   "pos": [
+    4680,
+    690,
+    13.1326
+   ]
+  },
+  {
+   "group": "EastIndustry",
+   "material": "Concrete",
+   "pos": [
+    4680,
+    880,
+    11.5513
+   ]
+  },
+  {
+   "group": "EastIndustry",
+   "material": "Concrete",
+   "pos": [
+    4910,
+    -830,
+    17.2899
+   ]
+  },
+  {
+   "group": "EastIndustry",
+   "material": "Concrete",
+   "pos": [
+    5140,
+    -1590,
+    12.8515
+   ]
+  },
+  {
+   "group": "EastIndustry",
+   "material": "Concrete",
+   "pos": [
+    5140,
+    -1400,
+    18.6944
+   ]
+  },
+  {
+   "group": "EastIndustry",
+   "material": "Concrete",
+   "pos": [
+    5140,
+    -1210,
+    16.8832
+   ]
+  },
+  {
+   "group": "EastIndustry",
+   "material": "Concrete",
+   "pos": [
+    5140,
+    -1020,
+    12.8841
+   ]
+  },
+  {
+   "group": "EastIndustry",
+   "material": "Concrete",
+   "pos": [
+    5140,
+    -830,
+    11.5728
+   ]
+  },
+  {
+   "group": "EastIndustry",
+   "material": "Concrete",
+   "pos": [
+    5140,
+    -640,
+    16.7453
+   ]
+  },
+  {
+   "group": "EastIndustry",
+   "material": "Concrete",
+   "pos": [
+    5140,
+    -450,
+    13.8454
+   ]
+  },
+  {
+   "group": "EastIndustry",
+   "material": "RoofBlue",
+   "pos": [
+    3488.5469,
+    -397.1173,
+    5
+   ]
+  },
+  {
+   "group": "EastIndustry",
+   "material": "RoofBlue",
+   "pos": [
+    3746.2131,
+    -389.5523,
+    5
+   ]
+  },
+  {
+   "group": "EastIndustry",
+   "material": "RoofBlue",
+   "pos": [
+    3719.8618,
+    -198.6896,
+    5
+   ]
+  },
+  {
+   "group": "EastIndustry",
+   "material": "RoofBlue",
+   "pos": [
+    3749.8618,
+    -198.6896,
+    5
+   ]
+  },
+  {
+   "group": "EastIndustry",
+   "material": "RoofBlue",
+   "pos": [
+    4400.5395,
+    -582.8992,
+    5
+   ]
+  },
+  {
+   "group": "EastIndustry",
+   "material": "RoofBlue",
+   "pos": [
+    4697.2061,
+    735.2878,
+    5
+   ]
+  },
+  {
+   "group": "EastIndustry",
+   "material": "RoofBlue",
+   "pos": [
+    4634.9204,
+    939.2862,
+    5
+   ]
+  },
+  {
+   "group": "EastIndustry",
+   "material": "RoofBlue",
+   "pos": [
+    5140,
+    -1020,
+    26.3681
+   ]
+  },
+  {
+   "group": "EastIndustry",
+   "material": "RoofBlue",
+   "pos": [
+    5159.8272,
+    -973.258,
+    5
+   ]
+  },
+  {
+   "group": "EastIndustry",
+   "material": "RoofBlue",
+   "pos": [
+    5140,
+    -830,
+    23.7457
+   ]
+  },
+  {
+   "group": "EastIndustry",
+   "material": "Rust",
+   "pos": [
+    3760,
+    -450,
+    29.3707
+   ]
+  },
+  {
+   "group": "EastIndustry",
+   "material": "Rust",
+   "pos": [
+    3716.2131,
+    -389.5523,
+    5
+   ]
+  },
+  {
+   "group": "EastIndustry",
+   "material": "Rust",
+   "pos": [
+    3760,
+    -260,
+    36.824
+   ]
+  },
+  {
+   "group": "EastIndustry",
+   "material": "Rust",
+   "pos": [
+    3973.4233,
+    -393.0443,
+    5
+   ]
+  },
+  {
+   "group": "EastIndustry",
+   "material": "Rust",
+   "pos": [
+    4000.1983,
+    553.7368,
+    5
+   ]
+  },
+  {
+   "group": "EastIndustry",
+   "material": "Rust",
+   "pos": [
+    4430.5395,
+    -582.8992,
+    5
+   ]
+  },
+  {
+   "group": "EastIndustry",
+   "material": "Rust",
+   "pos": [
+    5123.3528,
+    -1348.3911,
+    5
+   ]
+  },
+  {
+   "group": "EastIndustry",
+   "material": "Rust",
+   "pos": [
+    5155.4756,
+    -1162.3923,
+    5
+   ]
+  },
+  {
+   "group": "EastIndustry",
+   "material": "Rust",
+   "pos": [
+    5161.29,
+    -769.0316,
+    5
+   ]
+  },
+  {
+   "group": "EastIndustry",
+   "material": "Rust",
+   "pos": [
+    5099.3057,
+    -577.9594,
+    5
+   ]
+  },
+  {
+   "group": "EastIndustry",
+   "material": "Steel",
+   "pos": [
+    3943.4233,
+    -393.0443,
+    5
+   ]
+  },
+  {
+   "group": "EastIndustry",
+   "material": "Steel",
+   "pos": [
+    3940.6175,
+    353.6277,
+    5
+   ]
+  },
+  {
+   "group": "EastIndustry",
+   "material": "Steel",
+   "pos": [
+    4868.4934,
+    -768.1016,
+    5
+   ]
+  },
+  {
+   "group": "EastIndustry",
+   "material": "Steel",
+   "pos": [
+    4898.4934,
+    -768.1016,
+    5
+   ]
+  },
+  {
+   "group": "EastIndustry",
+   "material": "Steel",
+   "pos": [
+    5093.0195,
+    -1539.9601,
+    5
+   ]
+  },
+  {
+   "group": "EastIndustry",
+   "material": "Steel",
+   "pos": [
+    5129.8272,
+    -973.258,
+    5
+   ]
+  },
+  {
+   "group": "EastIndustry",
+   "material": "Amber",
+   "pos": [
+    3760,
+    -304.0932,
+    2
+   ]
+  },
+  {
+   "group": "EastIndustry",
+   "material": "RoofGrey",
+   "pos": [
+    3530,
+    -260,
+    22.927
+   ]
+  }
+ ]
+}

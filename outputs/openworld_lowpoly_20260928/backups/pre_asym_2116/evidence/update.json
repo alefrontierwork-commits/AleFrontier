@@ -1,0 +1,10 @@
+{
+  "status": "PASS",
+  "groups": 142,
+  "instances": 35556,
+  "removed_groups": [],
+  "created_materials": [
+    "RoadAmber"
+  ],
+  "changes": "v2 faction layout: balanced east/west identity, standoff line, contested highway ramps, minor-faction camps, landmarks"
+}

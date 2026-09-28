@@ -1,0 +1,10 @@
+import fs from 'node:fs/promises';
+import {FileBlob,PresentationFile} from 'file:///C:/Users/ahnse/.cache/codex-runtimes/codex-primary-runtime/dependencies/node/node_modules/@oai/artifact-tool/dist/artifact_tool.mjs';
+const dir='C:/AleFrontier/outputs/ash_city_portfolio_20260928/build';
+const p=await PresentationFile.importPptx(await FileBlob.load(dir+'/source.pptx'));
+const info=await p.inspect({kind:'slide,textbox',maxChars:45000});
+await fs.writeFile(dir+'/source_inspect.ndjson',info.ndjson);
+console.log('slides',p.slides.items.length);
+console.log(info.ndjson.slice(0,2500));
+const s=p.slides.getItem(2);console.log('slide prototype',Object.getOwnPropertyNames(Object.getPrototypeOf(s)));console.log('slides prototype',Object.getOwnPropertyNames(Object.getPrototypeOf(p.slides)));
+await fs.writeFile(dir+'/source_slide3.png',new Uint8Array(await (await s.export({format:'png',scale:1})).arrayBuffer()));

@@ -9,8 +9,8 @@
   "missing_floor_count": 0,
   "floor_errors": [],
   "floor_error_count": 0,
-  "groups": 173,
-  "instances": 55920,
+  "groups": 142,
+  "instances": 35427,
   "regions": [
     "EastIndustry",
     "NorthWasteland",
@@ -21,7 +21,7 @@
     "WestIndustry"
   ],
   "persistent_levels": 1,
-  "boundary_rays": 468,
+  "boundary_rays": 242,
   "crossover_deck_heights_m": [
     16.200033624234603,
     0.2

@@ -1,0 +1,229 @@
+{
+  "status": "PASS",
+  "samples": [
+    {
+      "region": "NorthWasteland",
+      "distance_m": 39.15200251224334,
+      "elapsed_game_s": 8.001233901828527,
+      "grounded": true,
+      "start_cm": [
+        0.0,
+        460000.0,
+        122.1500015258789
+      ],
+      "end_cm": [
+        1.2785966548480247e-12,
+        463915.20025122433,
+        122.15000009536743
+      ],
+      "same_world": true
+    },
+    {
+      "region": "NorthwestSlums",
+      "distance_m": 39.14597413408989,
+      "elapsed_game_s": 8.000915501266718,
+      "grounded": true,
+      "start_cm": [
+        -360000.0,
+        220000.0,
+        122.1500015258789
+      ],
+      "end_cm": [
+        -356444.93190320814,
+        221638.7689697578,
+        122.15000247955322
+      ],
+      "same_world": true
+    },
+    {
+      "region": "WestIndustry",
+      "distance_m": 39.14717550379973,
+      "elapsed_game_s": 8.00026859715581,
+      "grounded": true,
+      "start_cm": [
+        -450000.0,
+        -40000.0,
+        122.1500015258789
+      ],
+      "end_cm": [
+        -446833.7488815936,
+        -37697.85592231002,
+        122.15000343322754
+      ],
+      "same_world": true
+    },
+    {
+      "region": "SouthWasteland",
+      "distance_m": 39.176291998909434,
+      "elapsed_game_s": 8.006091799587011,
+      "grounded": true,
+      "start_cm": [
+        0.0,
+        -460000.0,
+        122.1500015258789
+      ],
+      "end_cm": [
+        3.838169647914805e-12,
+        -463917.62919989094,
+        122.1500015258789
+      ],
+      "same_world": true
+    },
+    {
+      "region": "EastIndustry",
+      "distance_m": 39.18393299670583,
+      "elapsed_game_s": 8.007619999349117,
+      "grounded": true,
+      "start_cm": [
+        450000.0,
+        -40000.0,
+        122.1500015258789
+      ],
+      "end_cm": [
+        446712.7404819658,
+        -42132.540952009374,
+        122.1500015258789
+      ],
+      "same_world": true
+    },
+    {
+      "region": "NortheastSlums",
+      "distance_m": 39.15074533087246,
+      "elapsed_game_s": 8.000982400029898,
+      "grounded": true,
+      "start_cm": [
+        360000.0,
+        220000.0,
+        122.19495391845703
+      ],
+      "end_cm": [
+        357622.7953425139,
+        223110.74052534997,
+        122.19495391845703
+      ],
+      "same_world": true
+    },
+    {
+      "region": "RuinedWealthyCore",
+      "distance_m": 39.17911049403078,
+      "elapsed_game_s": 8.006655599921942,
+      "grounded": true,
+      "start_cm": [
+        0.0,
+        0.0,
+        122.1500015258789
+      ],
+      "end_cm": [
+        3917.9110494030783,
+        0.0,
+        122.15000486373901
+      ],
+      "same_world": true
+    },
+    {
+      "region": "RoadStep_-2400_-3800",
+      "distance_m": 39.179009985390294,
+      "elapsed_game_s": 8.006635498255491,
+      "grounded": true,
+      "start_cm": [
+        -243000.0,
+        -380000.0,
+        133.7547206878662
+      ],
+      "end_cm": [
+        -239082.09900146097,
+        -380000.0,
+        168.22618770599365
+      ],
+      "same_world": true
+    },
+    {
+      "region": "RoadStep_2400_-3800",
+      "distance_m": 39.15276202712877,
+      "elapsed_game_s": 8.001385897397995,
+      "grounded": true,
+      "start_cm": [
+        236999.99999999997,
+        -380000.0,
+        146.0
+      ],
+      "end_cm": [
+        240915.27620271285,
+        -380000.0,
+        122.14999829052726
+      ],
+      "same_world": true
+    },
+    {
+      "region": "RoadStep_-2400_3800",
+      "distance_m": 39.1688509988031,
+      "elapsed_game_s": 8.00460359826684,
+      "grounded": true,
+      "start_cm": [
+        -243000.0,
+        380000.0,
+        146.0
+      ],
+      "end_cm": [
+        -239083.1149001197,
+        380000.0,
+        122.15000509286938
+      ],
+      "same_world": true
+    },
+    {
+      "region": "RoadStep_2400_3800",
+      "distance_m": 39.15255006092484,
+      "elapsed_game_s": 8.00134089961648,
+      "grounded": true,
+      "start_cm": [
+        237000.00000000003,
+        380000.0,
+        131.11427879333496
+      ],
+      "end_cm": [
+        240915.2550060925,
+        380000.0,
+        131.09441566467285
+      ],
+      "same_world": true
+    },
+    {
+      "region": "WestGateApproach",
+      "distance_m": 39.153703444207494,
+      "elapsed_game_s": 8.001511298120022,
+      "grounded": true,
+      "start_cm": [
+        -209999.99999999997,
+        57000.0,
+        102.1500015258789
+      ],
+      "end_cm": [
+        -209999.99999999997,
+        60915.37034442075,
+        102.1500015258789
+      ],
+      "same_world": true
+    },
+    {
+      "region": "EastGateApproach",
+      "distance_m": 39.1738866551948,
+      "elapsed_game_s": 8.005610700696707,
+      "grounded": true,
+      "start_cm": [
+        210000.00000000003,
+        57000.0,
+        102.1500015258789
+      ],
+      "end_cm": [
+        210000.00000000003,
+        60917.38866551948,
+        102.1504020690918
+      ],
+      "same_world": true
+    }
+  ],
+  "scope": "PIE walking at 500cm/s in seven regional samples and four road-step crossings; teleports only position tests; not a full 40-minute playthrough",
+  "error": null,
+  "same_pie_world": "/Game/AshCity/Maps/UEDPIE_0_L_AshCity.L_AshCity"
+}

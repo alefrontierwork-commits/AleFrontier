@@ -1,0 +1,19 @@
+{
+  "phase": "capture",
+  "captures": [
+    "C:\\AleFrontier\\outputs\\openworld_lowpoly_20260928\\reference_rebuild\\engine_views\\ReferenceOverview.png",
+    "C:\\AleFrontier\\outputs\\openworld_lowpoly_20260928\\reference_rebuild\\engine_views\\ReferenceNorth.png",
+    "C:\\AleFrontier\\outputs\\openworld_lowpoly_20260928\\reference_rebuild\\engine_views\\ReferenceSouth.png",
+    "C:\\AleFrontier\\outputs\\openworld_lowpoly_20260928\\reference_rebuild\\engine_views\\ReferenceWest.png",
+    "C:\\AleFrontier\\outputs\\openworld_lowpoly_20260928\\reference_rebuild\\engine_views\\ReferenceHousing.png",
+    "C:\\AleFrontier\\outputs\\openworld_lowpoly_20260928\\reference_rebuild\\engine_views\\ReferenceEast.png",
+    "C:\\AleFrontier\\outputs\\openworld_lowpoly_20260928\\reference_rebuild\\engine_views\\ReferenceStreet.png"
+  ],
+  "sites": 20,
+  "territory_sweeps": 1699,
+  "blocked": [],
+  "missing_floor": [],
+  "next": 57.125,
+  "pending": null,
+  "status": "PASS"
+}

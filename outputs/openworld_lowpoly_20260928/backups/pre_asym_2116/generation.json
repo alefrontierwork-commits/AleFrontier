@@ -1,0 +1,14 @@
+{
+  "status": "GENERATED_NOT_ENGINE_VERIFIED",
+  "groups": 142,
+  "instances": 28460,
+  "source": "six user supplied concept aerials",
+  "scope": "lowpoly architectural massing and district continuity; existing primary routes and 20 site positions retained",
+  "counts": {
+    "houses": 4486,
+    "warehouses": 170,
+    "towers": 151,
+    "camps": 599
+  },
+  "backup": "C:\\AleFrontier\\outputs\\openworld_lowpoly_20260928\\backups\\pre_reference_20260928_203959"
+}

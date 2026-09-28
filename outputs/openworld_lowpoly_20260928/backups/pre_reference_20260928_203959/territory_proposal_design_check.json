@@ -1,0 +1,149 @@
+{
+  "status": "PASS",
+  "scope": "design manifest and independent Python rule examples only; no Unreal gameplay, physics, network, timers or persistence tested",
+  "total": 34,
+  "checks": [
+    {
+      "name": "20 unique major landmarks",
+      "passed": true
+    },
+    {
+      "name": "10 per faction",
+      "passed": true
+    },
+    {
+      "name": "no major landmarks in proposed wasteland",
+      "passed": true
+    },
+    {
+      "name": "correct faction side and inside map",
+      "passed": true
+    },
+    {
+      "name": "overall layout is not mirrored",
+      "passed": true
+    },
+    {
+      "name": "landmark centers separated at least 500m",
+      "passed": true
+    },
+    {
+      "name": "5 industrial majors per side",
+      "passed": true
+    },
+    {
+      "name": "reinforcement references valid and same faction",
+      "passed": true
+    },
+    {
+      "name": "front and flank for each side",
+      "passed": true
+    },
+    {
+      "name": "route points in map",
+      "passed": true
+    },
+    {
+      "name": "routes terminate at representative landmark",
+      "passed": true
+    },
+    {
+      "name": "current layout unchanged from proposal source",
+      "passed": true
+    },
+    {
+      "name": "proposal and confirmed counts agree",
+      "passed": true
+    },
+    {
+      "name": "solo connected=0 active=False",
+      "passed": true
+    },
+    {
+      "name": "solo connected=0 active=True",
+      "passed": true
+    },
+    {
+      "name": "online connected=0 active=False",
+      "passed": true
+    },
+    {
+      "name": "online connected=1 active=False",
+      "passed": true
+    },
+    {
+      "name": "online connected=2 active=False",
+      "passed": true
+    },
+    {
+      "name": "online 1 -> 0 -> 1 pauses and resumes eligibility",
+      "passed": true
+    },
+    {
+      "name": "west proposed gate set nonempty",
+      "passed": true
+    },
+    {
+      "name": "west initial highway neutral",
+      "passed": true
+    },
+    {
+      "name": "west all enemy gates grants highway",
+      "passed": true
+    },
+    {
+      "name": "west losing E10 neutralizes entire highway",
+      "passed": true
+    },
+    {
+      "name": "west losing E05 neutralizes entire highway",
+      "passed": true
+    },
+    {
+      "name": "west losing E08 neutralizes entire highway",
+      "passed": true
+    },
+    {
+      "name": "west nongate loss does not change gate condition",
+      "passed": true
+    },
+    {
+      "name": "east proposed gate set nonempty",
+      "passed": true
+    },
+    {
+      "name": "east initial highway neutral",
+      "passed": true
+    },
+    {
+      "name": "east all enemy gates grants highway",
+      "passed": true
+    },
+    {
+      "name": "east losing W05 neutralizes entire highway",
+      "passed": true
+    },
+    {
+      "name": "east losing W08 neutralizes entire highway",
+      "passed": true
+    },
+    {
+      "name": "east losing W10 neutralizes entire highway",
+      "passed": true
+    },
+    {
+      "name": "east nongate loss does not change gate condition",
+      "passed": true
+    },
+    {
+      "name": "tutorial protection explicitly ends at completion",
+      "passed": true
+    }
+  ],
+  "route_lengths_m": {
+    "W_FRONT": 3766.36,
+    "W_FLANK": 6771.02,
+    "E_FRONT": 3719.7,
+    "E_FLANK": 7118.41
+  }
+}
