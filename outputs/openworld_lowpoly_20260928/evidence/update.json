@@ -1,0 +1,10 @@
+{
+  "status": "PASS",
+  "groups": 173,
+  "instances": 55920,
+  "removed_groups": [
+    "WORLD_TerritoryE04_Cube_Steel"
+  ],
+  "created_materials": [],
+  "changes": "v2 faction layout: balanced east/west identity, standoff line, contested highway ramps, minor-faction camps, landmarks"
+}

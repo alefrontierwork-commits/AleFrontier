@@ -1,0 +1,11 @@
+{
+  "status": "PASS",
+  "map": "/Game/Downtown/Maps/L_DowntownRelay",
+  "environment_groups": 6,
+  "terrain_cm": [
+    12400.0,
+    14400.0
+  ],
+  "materials": "all slots assigned",
+  "gameplay": "not implemented"
+}

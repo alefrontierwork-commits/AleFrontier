@@ -1,0 +1,108 @@
+{
+  "status": "PASS",
+  "map": "/Game/Outpost/Maps/L_RelayOutpost",
+  "groups_reloaded": 7,
+  "meshes": [
+    {
+      "asset": "/Game/Outpost/Meshes/SM_Terrain.SM_Terrain",
+      "bounds_cm": [
+        7600.0,
+        9800.0,
+        383.7500009536743
+      ],
+      "materials": [
+        "Road",
+        "Sand",
+        "White",
+        "Orange",
+        "Bedrock",
+        "Earth"
+      ]
+    },
+    {
+      "asset": "/Game/Outpost/Meshes/SM_Cliffs.SM_Cliffs",
+      "bounds_cm": [
+        7454.354248046875,
+        9553.06884765625,
+        1765.2152099609375
+      ],
+      "materials": [
+        "Rock",
+        "RockLight"
+      ]
+    },
+    {
+      "asset": "/Game/Outpost/Meshes/SM_Relay.SM_Relay",
+      "bounds_cm": [
+        1253.0,
+        1327.2200012207031,
+        427.49999952316284
+      ],
+      "materials": [
+        "Teal",
+        "Cyan",
+        "White",
+        "Concrete",
+        "DarkMetal"
+      ]
+    },
+    {
+      "asset": "/Game/Outpost/Meshes/SM_Cover.SM_Cover",
+      "bounds_cm": [
+        3442.5,
+        4519.2528076171875,
+        277.0000023841858
+      ],
+      "materials": [
+        "Teal",
+        "DarkMetal",
+        "Concrete"
+      ]
+    },
+    {
+      "asset": "/Game/Outpost/Meshes/SM_Buildings.SM_Buildings",
+      "bounds_cm": [
+        5184.6162109375,
+        5215.0,
+        731.0
+      ],
+      "materials": [
+        "Concrete",
+        "DarkMetal",
+        "Teal",
+        "Cyan",
+        "Orange"
+      ]
+    },
+    {
+      "asset": "/Game/Outpost/Meshes/SM_Gate.SM_Gate",
+      "bounds_cm": [
+        6100.719970703125,
+        7655.280029296875,
+        725.0
+      ],
+      "materials": [
+        "DarkMetal",
+        "Concrete",
+        "Orange",
+        "Cyan",
+        "White"
+      ]
+    },
+    {
+      "asset": "/Game/Outpost/Meshes/SM_Details.SM_Details",
+      "bounds_cm": [
+        5226.91259765625,
+        7688.42041015625,
+        135.97300338745117
+      ],
+      "materials": [
+        "Rock",
+        "RockLight",
+        "Orange"
+      ]
+    }
+  ],
+  "gameplay": "not implemented",
+  "collision": "complex-as-simple configured; walking not tested"
+}

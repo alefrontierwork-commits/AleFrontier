@@ -1,0 +1,109 @@
+{
+  "units": "meters",
+  "palette": {
+    "Bedrock": [
+      0.105,
+      0.145,
+      0.16
+    ],
+    "Earth": [
+      0.29,
+      0.32,
+      0.29
+    ],
+    "Road": [
+      0.18,
+      0.22,
+      0.23
+    ],
+    "Rock": [
+      0.4,
+      0.31,
+      0.23
+    ],
+    "RockLight": [
+      0.53,
+      0.43,
+      0.31
+    ],
+    "Concrete": [
+      0.46,
+      0.53,
+      0.5
+    ],
+    "DarkMetal": [
+      0.065,
+      0.105,
+      0.125
+    ],
+    "Teal": [
+      0.075,
+      0.28,
+      0.29
+    ],
+    "Orange": [
+      0.95,
+      0.29,
+      0.055
+    ],
+    "White": [
+      0.79,
+      0.82,
+      0.7
+    ],
+    "Cyan": [
+      0.035,
+      0.72,
+      0.88
+    ],
+    "Sand": [
+      0.4,
+      0.39,
+      0.28
+    ]
+  },
+  "assets": [
+    {
+      "name": "SM_Terrain",
+      "file": "SM_Terrain.fbx",
+      "objects": 17
+    },
+    {
+      "name": "SM_Cliffs",
+      "file": "SM_Cliffs.fbx",
+      "objects": 34
+    },
+    {
+      "name": "SM_Relay",
+      "file": "SM_Relay.fbx",
+      "objects": 24
+    },
+    {
+      "name": "SM_Cover",
+      "file": "SM_Cover.fbx",
+      "objects": 32
+    },
+    {
+      "name": "SM_Buildings",
+      "file": "SM_Buildings.fbx",
+      "objects": 33
+    },
+    {
+      "name": "SM_Gate",
+      "file": "SM_Gate.fbx",
+      "objects": 12
+    },
+    {
+      "name": "SM_Details",
+      "file": "SM_Details.fbx",
+      "objects": 21
+    }
+  ],
+  "objects": 173,
+  "triangles": 4460,
+  "bounds_m": [
+    76,
+    98
+  ],
+  "status": "geometry-only; gameplay not implemented"
+}

@@ -1,0 +1,14 @@
+{
+  "status": "PASS",
+  "groups": 88,
+  "instances": 57190,
+  "removed_groups": [
+    "WORLD_EastIndustry_Cube_Amber"
+  ],
+  "created_materials": [
+    "BioGreen",
+    "BioGlow",
+    "CyberCyan"
+  ],
+  "changes": "v2 faction layout: balanced east/west identity, standoff line, contested highway ramps, minor-faction camps, landmarks"
+}

@@ -1,0 +1,437 @@
+{
+  "status": "DESIGN_PROPOSAL_NOT_IMPLEMENTED",
+  "units": "meters; X east Y north",
+  "confirmed_rules": {
+    "start": "central_tutorial",
+    "faction_choice": "after_tutorial",
+    "major_count_per_faction": 10,
+    "major_in_north_south_wasteland": false,
+    "solo_recapture": "active_play_only",
+    "online_recapture": "connected_players >= 1",
+    "highway_acquire": "all_enemy_outer_major_sites_captured",
+    "highway_loss": "any_required_site_lost -> whole_highway_neutral",
+    "tutorial_safe": "until_tutorial_complete",
+    "vehicles": [
+      "호버 보드",
+      "공중 부양 보드",
+      "공중 부양 바이크",
+      "자율 주행 차"
+    ],
+    "tram": "high_speed_figure_eight",
+    "abilities": [
+      "은신",
+      "사격",
+      "근접",
+      "마법"
+    ]
+  },
+  "landmarks": [
+    {
+      "id": "W01",
+      "name": "생체 첨탑",
+      "x": -4300,
+      "y": 950,
+      "faction": "west",
+      "zone": "industry",
+      "highway_gate": false,
+      "basis": "기존 랜드마크 중심"
+    },
+    {
+      "id": "W02",
+      "name": "배양 돔 연구소",
+      "x": -5050,
+      "y": 150,
+      "faction": "west",
+      "zone": "industry",
+      "highway_gate": false,
+      "basis": "기존 돔 인근"
+    },
+    {
+      "id": "W03",
+      "name": "철도 조차장",
+      "x": -4550,
+      "y": -750,
+      "faction": "west",
+      "zone": "industry",
+      "highway_gate": false,
+      "basis": "기존 선로 인근"
+    },
+    {
+      "id": "W04",
+      "name": "크레인 물류기지",
+      "x": -4300,
+      "y": -1450,
+      "faction": "west",
+      "zone": "industry",
+      "highway_gate": false,
+      "basis": "기존 크레인 중심"
+    },
+    {
+      "id": "W05",
+      "name": "유전자 거목 관문",
+      "x": -2100,
+      "y": 650,
+      "faction": "west",
+      "zone": "industry",
+      "highway_gate": true,
+      "basis": "기존 거목 중심"
+    },
+    {
+      "id": "W06",
+      "name": "급수탑 정수장",
+      "x": -3300,
+      "y": 2650,
+      "faction": "west",
+      "zone": "slums",
+      "highway_gate": false,
+      "basis": "기존 급수탑 중심"
+    },
+    {
+      "id": "W07",
+      "name": "시장 생체의료원",
+      "x": -4600,
+      "y": 3050,
+      "faction": "west",
+      "zone": "slums",
+      "highway_gate": false,
+      "basis": "신규 제안"
+    },
+    {
+      "id": "W08",
+      "name": "동부 검역 관문",
+      "x": -2350,
+      "y": 2150,
+      "faction": "west",
+      "zone": "slums",
+      "highway_gate": true,
+      "basis": "신규 제안"
+    },
+    {
+      "id": "W09",
+      "name": "남부 재생 시설",
+      "x": -3700,
+      "y": -2750,
+      "faction": "west",
+      "zone": "transition",
+      "highway_gate": false,
+      "basis": "신규 제안"
+    },
+    {
+      "id": "W10",
+      "name": "남동 보급 관문",
+      "x": -2250,
+      "y": -3100,
+      "faction": "west",
+      "zone": "transition",
+      "highway_gate": true,
+      "basis": "신규 제안"
+    },
+    {
+      "id": "E01",
+      "name": "거대 로봇 팔",
+      "x": 4150,
+      "y": 950,
+      "faction": "east",
+      "zone": "industry",
+      "highway_gate": false,
+      "basis": "기존 로봇 팔 중심"
+    },
+    {
+      "id": "E02",
+      "name": "정유 제어소",
+      "x": 4950,
+      "y": 300,
+      "faction": "east",
+      "zone": "industry",
+      "highway_gate": false,
+      "basis": "기존 정유 시설 인근"
+    },
+    {
+      "id": "E03",
+      "name": "탱크 압력 관리소",
+      "x": 4700,
+      "y": -650,
+      "faction": "east",
+      "zone": "industry",
+      "highway_gate": false,
+      "basis": "기존 탱크 지대 인근"
+    },
+    {
+      "id": "E04",
+      "name": "드론 격납기지",
+      "x": 4350,
+      "y": -1650,
+      "faction": "east",
+      "zone": "industry",
+      "highway_gate": false,
+      "basis": "기존 격납고 사이"
+    },
+    {
+      "id": "E05",
+      "name": "휴면 전투 기계 관문",
+      "x": 2100,
+      "y": 650,
+      "faction": "east",
+      "zone": "industry",
+      "highway_gate": true,
+      "basis": "기존 전투 기계 중심"
+    },
+    {
+      "id": "E06",
+      "name": "통신탑 관제소",
+      "x": 3750,
+      "y": 2650,
+      "faction": "east",
+      "zone": "slums",
+      "highway_gate": false,
+      "basis": "기존 통신탑 중심"
+    },
+    {
+      "id": "E07",
+      "name": "수로 정비 공장",
+      "x": 4800,
+      "y": 2150,
+      "faction": "east",
+      "zone": "slums",
+      "highway_gate": false,
+      "basis": "신규 제안"
+    },
+    {
+      "id": "E08",
+      "name": "북서 전력 관문",
+      "x": 2350,
+      "y": 3150,
+      "faction": "east",
+      "zone": "slums",
+      "highway_gate": true,
+      "basis": "신규 제안"
+    },
+    {
+      "id": "E09",
+      "name": "남부 축전 시설",
+      "x": 3850,
+      "y": -3050,
+      "faction": "east",
+      "zone": "transition",
+      "highway_gate": false,
+      "basis": "신규 제안"
+    },
+    {
+      "id": "E10",
+      "name": "남서 수송 관문",
+      "x": 2000,
+      "y": -2450,
+      "faction": "east",
+      "zone": "transition",
+      "highway_gate": true,
+      "basis": "신규 제안"
+    }
+  ],
+  "proposed_routes": [
+    {
+      "id": "W_FRONT",
+      "faction": "west",
+      "kind": "front",
+      "enemy": "상대 진영 정규군 / 강함",
+      "points": [
+        [
+          -900,
+          0
+        ],
+        [
+          -1650,
+          0
+        ],
+        [
+          -2100,
+          650
+        ],
+        [
+          -3000,
+          850
+        ],
+        [
+          -4300,
+          950
+        ]
+      ],
+      "nodes": [
+        "W-S1 경계 초소",
+        "W05 거목 관문",
+        "W-M1 배양 진입로",
+        "W01 생체 첨탑"
+      ]
+    },
+    {
+      "id": "W_FLANK",
+      "faction": "west",
+      "kind": "flank",
+      "enemy": "접근로: 군소 세력 / 약함, 최종 거점: 상대 진영",
+      "points": [
+        [
+          -900,
+          -900
+        ],
+        [
+          -2000,
+          -1950
+        ],
+        [
+          -3300,
+          -1850
+        ],
+        [
+          -4300,
+          -1450
+        ],
+        [
+          -4550,
+          -750
+        ],
+        [
+          -5050,
+          150
+        ],
+        [
+          -4300,
+          950
+        ]
+      ],
+      "nodes": [
+        "W-S2 고철 통행소",
+        "W04 물류기지",
+        "W03 조차장",
+        "W02 배양 돔",
+        "W01 생체 첨탑"
+      ]
+    },
+    {
+      "id": "E_FRONT",
+      "faction": "east",
+      "kind": "front",
+      "enemy": "상대 진영 정규군 / 강함",
+      "points": [
+        [
+          900,
+          0
+        ],
+        [
+          1650,
+          0
+        ],
+        [
+          2100,
+          650
+        ],
+        [
+          3200,
+          1150
+        ],
+        [
+          4150,
+          950
+        ]
+      ],
+      "nodes": [
+        "E-S1 경계 초소",
+        "E05 전투 기계 관문",
+        "E-M1 조립 진입로",
+        "E01 로봇 팔"
+      ]
+    },
+    {
+      "id": "E_FLANK",
+      "faction": "east",
+      "kind": "flank",
+      "enemy": "접근로: 군소 세력 / 약함, 최종 거점: 상대 진영",
+      "points": [
+        [
+          900,
+          -900
+        ],
+        [
+          1850,
+          -2050
+        ],
+        [
+          2900,
+          -2050
+        ],
+        [
+          4350,
+          -1650
+        ],
+        [
+          4700,
+          -650
+        ],
+        [
+          4950,
+          300
+        ],
+        [
+          4150,
+          950
+        ]
+      ],
+      "nodes": [
+        "E-S2 폐배터리 거래소",
+        "E04 격납기지",
+        "E03 압력 관리소",
+        "E02 정유 제어소",
+        "E01 로봇 팔"
+      ]
+    }
+  ],
+  "proposed_reinforcement_links": [
+    [
+      "W02",
+      "W01"
+    ],
+    [
+      "W03",
+      "W05"
+    ],
+    [
+      "W04",
+      "W03"
+    ],
+    [
+      "W06",
+      "W08"
+    ],
+    [
+      "W09",
+      "W10"
+    ],
+    [
+      "E02",
+      "E01"
+    ],
+    [
+      "E04",
+      "E05"
+    ],
+    [
+      "E03",
+      "E02"
+    ],
+    [
+      "E06",
+      "E08"
+    ],
+    [
+      "E09",
+      "E10"
+    ]
+  ],
+  "proposed_wasteland_boundary_abs_y": 3800,
+  "proposed_tutorial": {
+    "center": [
+      70,
+      -900
+    ],
+    "radius_m": 250
+  },
+  "source_layout_sha256": "45a172509864ab7d3f6f8a6e09f517815b39128187736bc42c54881d04ff6e05"
+}

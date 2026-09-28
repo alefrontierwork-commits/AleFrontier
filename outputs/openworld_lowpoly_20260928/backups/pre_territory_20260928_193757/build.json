@@ -1,0 +1,299 @@
+{
+  "status": "PASS",
+  "map": "/Game/AshCity/Maps/L_AshCity",
+  "world_mode": "single persistent resident world",
+  "groups": [
+    {
+      "actor": "WORLD_Ground_Cube_Earth",
+      "instances": 1,
+      "collision": "BlockAll"
+    },
+    {
+      "actor": "WORLD_Backdrop_Cube_Water",
+      "instances": 1,
+      "collision": "Custom"
+    },
+    {
+      "actor": "WORLD_Boundary_Cube_Rock",
+      "instances": 444,
+      "collision": "BlockAll"
+    },
+    {
+      "actor": "WORLD_Boundary_Cone_Rock",
+      "instances": 37,
+      "collision": "BlockAll"
+    },
+    {
+      "actor": "WORLD_Highway_Cube_Road",
+      "instances": 2400,
+      "collision": "BlockAll"
+    },
+    {
+      "actor": "WORLD_Highway_Cube_Amber",
+      "instances": 4800,
+      "collision": "BlockAll"
+    },
+    {
+      "actor": "WORLD_Highway_Cube_Concrete",
+      "instances": 803,
+      "collision": "BlockAll"
+    },
+    {
+      "actor": "WORLD_AccessRoads_Cube_Road",
+      "instances": 13,
+      "collision": "BlockAll"
+    },
+    {
+      "actor": "WORLD_NorthwestSlums_Cube_Concrete",
+      "instances": 5559,
+      "collision": "BlockAll"
+    },
+    {
+      "actor": "WORLD_NorthwestSlums_Cube_RoofBlue",
+      "instances": 1914,
+      "collision": "BlockAll"
+    },
+    {
+      "actor": "WORLD_NorthwestSlums_Cube_Steel",
+      "instances": 5559,
+      "collision": "BlockAll"
+    },
+    {
+      "actor": "WORLD_NorthwestSlums_Cube_RoofGrey",
+      "instances": 1785,
+      "collision": "BlockAll"
+    },
+    {
+      "actor": "WORLD_NorthwestSlums_Cube_Rust",
+      "instances": 3124,
+      "collision": "BlockAll"
+    },
+    {
+      "actor": "WORLD_NortheastSlums_Cube_Concrete",
+      "instances": 5610,
+      "collision": "BlockAll"
+    },
+    {
+      "actor": "WORLD_NortheastSlums_Cube_Rust",
+      "instances": 3093,
+      "collision": "BlockAll"
+    },
+    {
+      "actor": "WORLD_NortheastSlums_Cube_Steel",
+      "instances": 5610,
+      "collision": "BlockAll"
+    },
+    {
+      "actor": "WORLD_NortheastSlums_Cube_RoofGrey",
+      "instances": 1855,
+      "collision": "BlockAll"
+    },
+    {
+      "actor": "WORLD_NortheastSlums_Cube_RoofBlue",
+      "instances": 1921,
+      "collision": "BlockAll"
+    },
+    {
+      "actor": "WORLD_WestIndustry_Cube_Concrete",
+      "instances": 85,
+      "collision": "BlockAll"
+    },
+    {
+      "actor": "WORLD_WestIndustry_Cube_RoofGrey",
+      "instances": 85,
+      "collision": "BlockAll"
+    },
+    {
+      "actor": "WORLD_WestIndustry_Cube_Steel",
+      "instances": 425,
+      "collision": "BlockAll"
+    },
+    {
+      "actor": "WORLD_WestIndustry_Cube_Rust",
+      "instances": 587,
+      "collision": "BlockAll"
+    },
+    {
+      "actor": "WORLD_WestIndustry_Cube_RoofBlue",
+      "instances": 178,
+      "collision": "BlockAll"
+    },
+    {
+      "actor": "WORLD_EastIndustry_Cube_Concrete",
+      "instances": 82,
+      "collision": "BlockAll"
+    },
+    {
+      "actor": "WORLD_EastIndustry_Cube_RoofGrey",
+      "instances": 82,
+      "collision": "BlockAll"
+    },
+    {
+      "actor": "WORLD_EastIndustry_Cube_Steel",
+      "instances": 410,
+      "collision": "BlockAll"
+    },
+    {
+      "actor": "WORLD_EastIndustry_Cube_Rust",
+      "instances": 575,
+      "collision": "BlockAll"
+    },
+    {
+      "actor": "WORLD_EastIndustry_Cube_RoofBlue",
+      "instances": 163,
+      "collision": "BlockAll"
+    },
+    {
+      "actor": "WORLD_NorthWasteland_Cone_Rock",
+      "instances": 230,
+      "collision": "BlockAll"
+    },
+    {
+      "actor": "WORLD_NorthWasteland_Cube_Concrete",
+      "instances": 394,
+      "collision": "BlockAll"
+    },
+    {
+      "actor": "WORLD_NorthWasteland_Cube_Rust",
+      "instances": 202,
+      "collision": "BlockAll"
+    },
+    {
+      "actor": "WORLD_NorthWasteland_Cube_Steel",
+      "instances": 469,
+      "collision": "BlockAll"
+    },
+    {
+      "actor": "WORLD_NorthWasteland_Cube_RoofBlue",
+      "instances": 137,
+      "collision": "BlockAll"
+    },
+    {
+      "actor": "WORLD_NorthWasteland_Cube_RoofGrey",
+      "instances": 128,
+      "collision": "BlockAll"
+    },
+    {
+      "actor": "WORLD_SouthWasteland_Cone_Rock",
+      "instances": 238,
+      "collision": "BlockAll"
+    },
+    {
+      "actor": "WORLD_SouthWasteland_Cube_Concrete",
+      "instances": 388,
+      "collision": "BlockAll"
+    },
+    {
+      "actor": "WORLD_SouthWasteland_Cube_RoofBlue",
+      "instances": 137,
+      "collision": "BlockAll"
+    },
+    {
+      "actor": "WORLD_SouthWasteland_Cube_Steel",
+      "instances": 468,
+      "collision": "BlockAll"
+    },
+    {
+      "actor": "WORLD_SouthWasteland_Cube_Rust",
+      "instances": 219,
+      "collision": "BlockAll"
+    },
+    {
+      "actor": "WORLD_SouthWasteland_Cube_RoofGrey",
+      "instances": 122,
+      "collision": "BlockAll"
+    },
+    {
+      "actor": "WORLD_RuinedWealthyCore_Cube_PaleStone",
+      "instances": 136,
+      "collision": "BlockAll"
+    },
+    {
+      "actor": "WORLD_RuinedWealthyCore_Cube_Steel",
+      "instances": 132,
+      "collision": "BlockAll"
+    },
+    {
+      "actor": "WORLD_RuinedWealthyCore_Cube_Concrete",
+      "instances": 5376,
+      "collision": "BlockAll"
+    },
+    {
+      "actor": "WORLD_RuinedWealthyCore_Cube_Glass",
+      "instances": 1031,
+      "collision": "BlockAll"
+    },
+    {
+      "actor": "WORLD_RuinedWealthyCore_Cylinder_Concrete",
+      "instances": 4,
+      "collision": "BlockAll"
+    },
+    {
+      "actor": "WORLD_RuinedWealthyCore_Cylinder_Water",
+      "instances": 4,
+      "collision": "BlockAll"
+    },
+    {
+      "actor": "WORLD_Dam_Cube_Concrete",
+      "instances": 12,
+      "collision": "BlockAll"
+    },
+    {
+      "actor": "WORLD_Dam_Cube_PaleStone",
+      "instances": 12,
+      "collision": "BlockAll"
+    },
+    {
+      "actor": "WORLD_PowerStation_Cylinder_Concrete",
+      "instances": 3,
+      "collision": "BlockAll"
+    },
+    {
+      "actor": "WORLD_PowerStation_Cylinder_Steel",
+      "instances": 3,
+      "collision": "BlockAll"
+    },
+    {
+      "actor": "WORLD_PowerStation_Cube_Concrete",
+      "instances": 3,
+      "collision": "BlockAll"
+    },
+    {
+      "actor": "WORLD_PowerStation_Cube_Rock",
+      "instances": 1,
+      "collision": "BlockAll"
+    },
+    {
+      "actor": "WORLD_WasteFacility_Cube_Rock",
+      "instances": 1,
+      "collision": "BlockAll"
+    },
+    {
+      "actor": "WORLD_WasteFacility_Cone_Rust",
+      "instances": 12,
+      "collision": "BlockAll"
+    },
+    {
+      "actor": "WORLD_WasteFacility_Cone_Rock",
+      "instances": 13,
+      "collision": "BlockAll"
+    },
+    {
+      "actor": "WORLD_WasteFacility_Cube_Concrete",
+      "instances": 2,
+      "collision": "BlockAll"
+    },
+    {
+      "actor": "WORLD_WasteFacility_Cylinder_Concrete",
+      "instances": 2,
+      "collision": "BlockAll"
+    }
+  ],
+  "instance_count": 57080,
+  "width_m": 12000,
+  "height_m": 12000,
+  "character_capsule_height_cm": 200,
+  "speed_cm_s": 500,
+  "runtime_test": "pending",
+  "source": "native Unreal instances, not generated image geometry"
+}

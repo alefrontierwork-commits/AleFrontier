@@ -1,0 +1,104 @@
+{
+  "status": "PASS",
+  "map": "/Game/Downtown/Maps/L_DowntownRelay",
+  "groups_reloaded": 6,
+  "meshes": [
+    {
+      "asset": "/Game/Downtown/Meshes/SM_Terrain.SM_Terrain",
+      "bounds_cm": [
+        12400.0,
+        14400.0,
+        408.0
+      ],
+      "materials": [
+        "Paving",
+        "White",
+        "Bedrock",
+        "Asphalt"
+      ]
+    },
+    {
+      "asset": "/Game/Downtown/Meshes/SM_Towers.SM_Towers",
+      "bounds_cm": [
+        11500.0,
+        13505.49951171875,
+        9900.0
+      ],
+      "materials": [
+        "Facade",
+        "Glass",
+        "DarkMetal",
+        "Concrete",
+        "GlassLight",
+        "Ivory"
+      ]
+    },
+    {
+      "asset": "/Game/Downtown/Meshes/SM_Relay.SM_Relay",
+      "bounds_cm": [
+        1500.0,
+        1500.0,
+        417.0000009536743
+      ],
+      "materials": [
+        "White",
+        "Cyan",
+        "DarkMetal",
+        "Teal",
+        "Concrete"
+      ]
+    },
+    {
+      "asset": "/Game/Downtown/Meshes/SM_StreetFurniture.SM_StreetFurniture",
+      "bounds_cm": [
+        4960.0,
+        10585.0,
+        740.0000047683716
+      ],
+      "materials": [
+        "Concrete",
+        "DarkMetal",
+        "Teal",
+        "Cyan",
+        "WindowWarm",
+        "Orange",
+        "Earth",
+        "White",
+        "Green",
+        "Rock"
+      ]
+    },
+    {
+      "asset": "/Game/Downtown/Meshes/SM_Vehicles.SM_Vehicles",
+      "bounds_cm": [
+        7055.0,
+        8933.0,
+        188.94437789916992
+      ],
+      "materials": [
+        "CarBlue",
+        "Glass",
+        "White",
+        "DarkMetal",
+        "Teal",
+        "Taxi"
+      ]
+    },
+    {
+      "asset": "/Game/Downtown/Meshes/SM_Gate.SM_Gate",
+      "bounds_cm": [
+        9060.719970703125,
+        10455.27978515625,
+        630.0
+      ],
+      "materials": [
+        "Teal",
+        "Cyan",
+        "DarkMetal",
+        "White"
+      ]
+    }
+  ],
+  "gameplay": "not implemented",
+  "collision": "complex-as-simple configured; walking not tested"
+}

@@ -1,0 +1,14 @@
+{
+  "status": "PASS",
+  "collapsed_towers": {
+    "Tower_04": 1.899999976158142,
+    "Tower_05": 1.899999976158142,
+    "Tower_06": 1.899999976158142,
+    "Tower_07": 1.899999976158142,
+    "Tower_14": 1.899999976158142,
+    "Tower_15": 1.899999976158142
+  },
+  "mesh_objects": 3704,
+  "triangles": 48048,
+  "scope": "central six towers below 2.2m; perimeter towers and closure geometry unchanged"
+}

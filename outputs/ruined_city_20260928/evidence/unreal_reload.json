@@ -1,0 +1,7 @@
+{
+  "status": "PASS",
+  "groups": 8,
+  "materials": "all assigned",
+  "collision": "all meshes complex-as-simple with BlockAll",
+  "scope": "saved mesh/map checks; no controller, jumping or navigation test"
+}

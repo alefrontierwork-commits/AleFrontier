@@ -1,0 +1,133 @@
+{
+  "status": "PASS",
+  "map": "/Game/RuinedDowntown/Maps/L_RuinedRelay",
+  "groups_reloaded": 8,
+  "meshes": [
+    {
+      "asset": "/Game/RuinedDowntown/Meshes/SM_Terrain.SM_Terrain",
+      "bounds_cm": [
+        12400.0,
+        14400.0,
+        404.0
+      ],
+      "materials": [
+        "Paving",
+        "White",
+        "Bedrock",
+        "Asphalt"
+      ]
+    },
+    {
+      "asset": "/Game/RuinedDowntown/Meshes/SM_Towers.SM_Towers",
+      "bounds_cm": [
+        11500.0,
+        13500.0,
+        8766.031252384186
+      ],
+      "materials": [
+        "GlassLight",
+        "ConcreteEdge",
+        "BrokenConcrete",
+        "Rust",
+        "Glass",
+        "Facade",
+        "Ivory",
+        "DarkMetal",
+        "Soot"
+      ]
+    },
+    {
+      "asset": "/Game/RuinedDowntown/Meshes/SM_Relay.SM_Relay",
+      "bounds_cm": [
+        1500.0,
+        1500.0,
+        417.0000009536743
+      ],
+      "materials": [
+        "White",
+        "Cyan",
+        "DarkMetal",
+        "Teal",
+        "Concrete"
+      ]
+    },
+    {
+      "asset": "/Game/RuinedDowntown/Meshes/SM_StreetFurniture.SM_StreetFurniture",
+      "bounds_cm": [
+        4960.0,
+        10585.0,
+        740.0000047683716
+      ],
+      "materials": [
+        "Concrete",
+        "DarkMetal",
+        "Teal",
+        "Cyan",
+        "WindowWarm",
+        "Orange",
+        "Earth",
+        "White",
+        "Green",
+        "Rock"
+      ]
+    },
+    {
+      "asset": "/Game/RuinedDowntown/Meshes/SM_Vehicles.SM_Vehicles",
+      "bounds_cm": [
+        7055.0,
+        8933.0,
+        191.00000095367432
+      ],
+      "materials": [
+        "CarBlue",
+        "Glass",
+        "White",
+        "DarkMetal",
+        "Teal",
+        "Taxi"
+      ]
+    },
+    {
+      "asset": "/Game/RuinedDowntown/Meshes/SM_Gate.SM_Gate",
+      "bounds_cm": [
+        9060.719970703125,
+        10455.27978515625,
+        630.0
+      ],
+      "materials": [
+        "Teal",
+        "Cyan",
+        "DarkMetal",
+        "White"
+      ]
+    },
+    {
+      "asset": "/Game/RuinedDowntown/Meshes/SM_CollapseBarriers.SM_CollapseBarriers",
+      "bounds_cm": [
+        12793.56103515625,
+        14998.51416015625,
+        1008.4783325195312
+      ],
+      "materials": [
+        "BrokenConcrete",
+        "ConcreteEdge",
+        "Dust"
+      ]
+    },
+    {
+      "asset": "/Game/RuinedDowntown/Meshes/SM_RubbleDetails.SM_RubbleDetails",
+      "bounds_cm": [
+        4516.92724609375,
+        13090.28515625,
+        135.76287460327148
+      ],
+      "materials": [
+        "ConcreteEdge",
+        "BrokenConcrete",
+        "Soot"
+      ]
+    }
+  ],
+  "gameplay": "not implemented",
+  "collision": "complex-as-simple configured; walking not tested"
+}

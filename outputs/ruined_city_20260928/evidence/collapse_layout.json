@@ -1,0 +1,479 @@
+{
+  "closures": [
+    {
+      "name": "NorthStreetClosed",
+      "center_m": [
+        0,
+        48
+      ],
+      "width_m": 37,
+      "depth_m": 8,
+      "yaw": 0,
+      "solid_height_m": 6
+    },
+    {
+      "name": "EastNorthClosed",
+      "center_m": [
+        49,
+        34
+      ],
+      "width_m": 18,
+      "depth_m": 10,
+      "yaw": 90,
+      "solid_height_m": 6
+    },
+    {
+      "name": "EastSouthClosed",
+      "center_m": [
+        49,
+        -31
+      ],
+      "width_m": 18,
+      "depth_m": 10,
+      "yaw": 90,
+      "solid_height_m": 5
+    },
+    {
+      "name": "WestNorthClosed",
+      "center_m": [
+        -49,
+        34
+      ],
+      "width_m": 18,
+      "depth_m": 10,
+      "yaw": 90,
+      "solid_height_m": 6
+    },
+    {
+      "name": "Alley_-39_-39",
+      "center_m": [
+        -39,
+        -39
+      ],
+      "width_m": 7,
+      "depth_m": 7,
+      "yaw": 0,
+      "solid_height_m": 4.5
+    },
+    {
+      "name": "Alley_-39_23",
+      "center_m": [
+        -39,
+        23
+      ],
+      "width_m": 7,
+      "depth_m": 7,
+      "yaw": 0,
+      "solid_height_m": 4.5
+    },
+    {
+      "name": "Alley_-39_44",
+      "center_m": [
+        -39,
+        44
+      ],
+      "width_m": 7,
+      "depth_m": 7,
+      "yaw": 0,
+      "solid_height_m": 4.5
+    },
+    {
+      "name": "Alley_39_-39",
+      "center_m": [
+        39,
+        -39
+      ],
+      "width_m": 7,
+      "depth_m": 7,
+      "yaw": 0,
+      "solid_height_m": 4.5
+    },
+    {
+      "name": "Alley_39_23",
+      "center_m": [
+        39,
+        23
+      ],
+      "width_m": 7,
+      "depth_m": 7,
+      "yaw": 0,
+      "solid_height_m": 4.5
+    },
+    {
+      "name": "Alley_39_44",
+      "center_m": [
+        39,
+        44
+      ],
+      "width_m": 7,
+      "depth_m": 7,
+      "yaw": 0,
+      "solid_height_m": 4.5
+    },
+    {
+      "name": "Edge_-59_-70_0",
+      "center_m": [
+        -59,
+        -62.0
+      ],
+      "width_m": 17.0,
+      "depth_m": 5,
+      "yaw": 90,
+      "solid_height_m": 4.8
+    },
+    {
+      "name": "Edge_-59_-70_1",
+      "center_m": [
+        -59,
+        -46.0
+      ],
+      "width_m": 17.0,
+      "depth_m": 5,
+      "yaw": 90,
+      "solid_height_m": 4.8
+    },
+    {
+      "name": "Edge_-59_-24_0",
+      "center_m": [
+        -59,
+        -16.166666666666668
+      ],
+      "width_m": 16.666666666666664,
+      "depth_m": 5,
+      "yaw": 90,
+      "solid_height_m": 4.8
+    },
+    {
+      "name": "Edge_-59_-24_1",
+      "center_m": [
+        -59,
+        -0.5
+      ],
+      "width_m": 16.666666666666664,
+      "depth_m": 5,
+      "yaw": 90,
+      "solid_height_m": 4.8
+    },
+    {
+      "name": "Edge_-59_-24_2",
+      "center_m": [
+        -59,
+        15.166666666666664
+      ],
+      "width_m": 16.666666666666664,
+      "depth_m": 5,
+      "yaw": 90,
+      "solid_height_m": 4.8
+    },
+    {
+      "name": "Edge_-59_-24_3",
+      "center_m": [
+        -59,
+        30.83333333333333
+      ],
+      "width_m": 16.666666666666664,
+      "depth_m": 5,
+      "yaw": 90,
+      "solid_height_m": 4.8
+    },
+    {
+      "name": "Edge_-59_-24_4",
+      "center_m": [
+        -59,
+        46.5
+      ],
+      "width_m": 16.666666666666664,
+      "depth_m": 5,
+      "yaw": 90,
+      "solid_height_m": 4.8
+    },
+    {
+      "name": "Edge_-59_-24_5",
+      "center_m": [
+        -59,
+        62.16666666666666
+      ],
+      "width_m": 16.666666666666664,
+      "depth_m": 5,
+      "yaw": 90,
+      "solid_height_m": 4.8
+    },
+    {
+      "name": "Edge_59_-70_0",
+      "center_m": [
+        59,
+        -62.22222222222222
+      ],
+      "width_m": 16.555555555555557,
+      "depth_m": 5,
+      "yaw": 90,
+      "solid_height_m": 4.8
+    },
+    {
+      "name": "Edge_59_-70_1",
+      "center_m": [
+        59,
+        -46.66666666666667
+      ],
+      "width_m": 16.555555555555557,
+      "depth_m": 5,
+      "yaw": 90,
+      "solid_height_m": 4.8
+    },
+    {
+      "name": "Edge_59_-70_2",
+      "center_m": [
+        59,
+        -31.111111111111114
+      ],
+      "width_m": 16.555555555555557,
+      "depth_m": 5,
+      "yaw": 90,
+      "solid_height_m": 4.8
+    },
+    {
+      "name": "Edge_59_-70_3",
+      "center_m": [
+        59,
+        -15.555555555555557
+      ],
+      "width_m": 16.555555555555557,
+      "depth_m": 5,
+      "yaw": 90,
+      "solid_height_m": 4.8
+    },
+    {
+      "name": "Edge_59_-70_4",
+      "center_m": [
+        59,
+        0.0
+      ],
+      "width_m": 16.555555555555557,
+      "depth_m": 5,
+      "yaw": 90,
+      "solid_height_m": 4.8
+    },
+    {
+      "name": "Edge_59_-70_5",
+      "center_m": [
+        59,
+        15.555555555555557
+      ],
+      "width_m": 16.555555555555557,
+      "depth_m": 5,
+      "yaw": 90,
+      "solid_height_m": 4.8
+    },
+    {
+      "name": "Edge_59_-70_6",
+      "center_m": [
+        59,
+        31.111111111111114
+      ],
+      "width_m": 16.555555555555557,
+      "depth_m": 5,
+      "yaw": 90,
+      "solid_height_m": 4.8
+    },
+    {
+      "name": "Edge_59_-70_7",
+      "center_m": [
+        59,
+        46.66666666666667
+      ],
+      "width_m": 16.555555555555557,
+      "depth_m": 5,
+      "yaw": 90,
+      "solid_height_m": 4.8
+    },
+    {
+      "name": "Edge_59_-70_8",
+      "center_m": [
+        59,
+        62.22222222222223
+      ],
+      "width_m": 16.555555555555557,
+      "depth_m": 5,
+      "yaw": 90,
+      "solid_height_m": 4.8
+    },
+    {
+      "name": "End_70_-61_0",
+      "center_m": [
+        -53.375,
+        70
+      ],
+      "width_m": 16.25,
+      "depth_m": 5,
+      "yaw": 0,
+      "solid_height_m": 4.5
+    },
+    {
+      "name": "End_70_-61_1",
+      "center_m": [
+        -38.125,
+        70
+      ],
+      "width_m": 16.25,
+      "depth_m": 5,
+      "yaw": 0,
+      "solid_height_m": 4.5
+    },
+    {
+      "name": "End_70_-61_2",
+      "center_m": [
+        -22.875,
+        70
+      ],
+      "width_m": 16.25,
+      "depth_m": 5,
+      "yaw": 0,
+      "solid_height_m": 4.5
+    },
+    {
+      "name": "End_70_-61_3",
+      "center_m": [
+        -7.625,
+        70
+      ],
+      "width_m": 16.25,
+      "depth_m": 5,
+      "yaw": 0,
+      "solid_height_m": 4.5
+    },
+    {
+      "name": "End_70_-61_4",
+      "center_m": [
+        7.625,
+        70
+      ],
+      "width_m": 16.25,
+      "depth_m": 5,
+      "yaw": 0,
+      "solid_height_m": 4.5
+    },
+    {
+      "name": "End_70_-61_5",
+      "center_m": [
+        22.875,
+        70
+      ],
+      "width_m": 16.25,
+      "depth_m": 5,
+      "yaw": 0,
+      "solid_height_m": 4.5
+    },
+    {
+      "name": "End_70_-61_6",
+      "center_m": [
+        38.125,
+        70
+      ],
+      "width_m": 16.25,
+      "depth_m": 5,
+      "yaw": 0,
+      "solid_height_m": 4.5
+    },
+    {
+      "name": "End_70_-61_7",
+      "center_m": [
+        53.375,
+        70
+      ],
+      "width_m": 16.25,
+      "depth_m": 5,
+      "yaw": 0,
+      "solid_height_m": 4.5
+    },
+    {
+      "name": "End_-70_-61_0",
+      "center_m": [
+        -54.375,
+        -70
+      ],
+      "width_m": 14.25,
+      "depth_m": 5,
+      "yaw": 0,
+      "solid_height_m": 4.5
+    },
+    {
+      "name": "End_-70_-61_1",
+      "center_m": [
+        -41.125,
+        -70
+      ],
+      "width_m": 14.25,
+      "depth_m": 5,
+      "yaw": 0,
+      "solid_height_m": 4.5
+    },
+    {
+      "name": "End_-70_-61_2",
+      "center_m": [
+        -27.875,
+        -70
+      ],
+      "width_m": 14.25,
+      "depth_m": 5,
+      "yaw": 0,
+      "solid_height_m": 4.5
+    },
+    {
+      "name": "End_-70_-61_3",
+      "center_m": [
+        -14.625,
+        -70
+      ],
+      "width_m": 14.25,
+      "depth_m": 5,
+      "yaw": 0,
+      "solid_height_m": 4.5
+    },
+    {
+      "name": "End_-70_8_0",
+      "center_m": [
+        14.625,
+        -70
+      ],
+      "width_m": 14.25,
+      "depth_m": 5,
+      "yaw": 0,
+      "solid_height_m": 4.5
+    },
+    {
+      "name": "End_-70_8_1",
+      "center_m": [
+        27.875,
+        -70
+      ],
+      "width_m": 14.25,
+      "depth_m": 5,
+      "yaw": 0,
+      "solid_height_m": 4.5
+    },
+    {
+      "name": "End_-70_8_2",
+      "center_m": [
+        41.125,
+        -70
+      ],
+      "width_m": 14.25,
+      "depth_m": 5,
+      "yaw": 0,
+      "solid_height_m": 4.5
+    },
+    {
+      "name": "End_-70_8_3",
+      "center_m": [
+        54.375,
+        -70
+      ],
+      "width_m": 14.25,
+      "depth_m": 5,
+      "yaw": 0,
+      "solid_height_m": 4.5
+    }
+  ],
+  "tower_count": 16,
+  "gameplay": "not implemented"
+}

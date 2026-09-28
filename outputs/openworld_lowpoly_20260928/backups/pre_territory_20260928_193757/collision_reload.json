@@ -1,0 +1,31 @@
+{
+  "status": "PASS",
+  "scope": "saved map reload, sampled floor and 2m capsule sweep with 45cm step allowance; runtime walking separate",
+  "sweep_step_allowance_cm": 45,
+  "route_capsule_sweeps": 5783,
+  "blocked": [],
+  "blocked_count": 0,
+  "missing_floor": [],
+  "missing_floor_count": 0,
+  "floor_errors": [],
+  "floor_error_count": 0,
+  "groups": 88,
+  "instances": 57190,
+  "regions": [
+    "EastIndustry",
+    "NorthWasteland",
+    "NortheastSlums",
+    "NorthwestSlums",
+    "RuinedWealthyCore",
+    "SouthWasteland",
+    "WestIndustry"
+  ],
+  "persistent_levels": 1,
+  "boundary_rays": 468,
+  "crossover_deck_heights_m": [
+    16.200033624234603,
+    0.2
+  ],
+  "character_speed_cm_s": 500,
+  "character_capsule_height_cm": 200
+}

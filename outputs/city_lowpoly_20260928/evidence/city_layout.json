@@ -1,0 +1,102 @@
+{
+  "towers": [
+    {
+      "name": "Tower_00",
+      "x": -28,
+      "y": -55,
+      "height_m": 28
+    },
+    {
+      "name": "Tower_01",
+      "x": -49,
+      "y": -54,
+      "height_m": 40
+    },
+    {
+      "name": "Tower_02",
+      "x": 28,
+      "y": -55,
+      "height_m": 23
+    },
+    {
+      "name": "Tower_03",
+      "x": 49,
+      "y": -54,
+      "height_m": 36
+    },
+    {
+      "name": "Tower_04",
+      "x": -28,
+      "y": -7,
+      "height_m": 47
+    },
+    {
+      "name": "Tower_05",
+      "x": -49,
+      "y": -9,
+      "height_m": 70
+    },
+    {
+      "name": "Tower_06",
+      "x": 28,
+      "y": -7,
+      "height_m": 43
+    },
+    {
+      "name": "Tower_07",
+      "x": 49,
+      "y": -8,
+      "height_m": 61
+    },
+    {
+      "name": "Tower_08",
+      "x": -28,
+      "y": 56,
+      "height_m": 74
+    },
+    {
+      "name": "Tower_09",
+      "x": -49,
+      "y": 55,
+      "height_m": 87
+    },
+    {
+      "name": "Tower_10",
+      "x": 28,
+      "y": 56,
+      "height_m": 66
+    },
+    {
+      "name": "Tower_11",
+      "x": 49,
+      "y": 55,
+      "height_m": 81
+    },
+    {
+      "name": "Tower_12",
+      "x": -9,
+      "y": 60,
+      "height_m": 55
+    },
+    {
+      "name": "Tower_13",
+      "x": 9,
+      "y": 60,
+      "height_m": 89
+    },
+    {
+      "name": "Tower_14",
+      "x": -49,
+      "y": 15,
+      "height_m": 53
+    },
+    {
+      "name": "Tower_15",
+      "x": 49,
+      "y": 16,
+      "height_m": 51
+    }
+  ],
+  "tower_count": 16,
+  "gameplay": "not implemented"
+}

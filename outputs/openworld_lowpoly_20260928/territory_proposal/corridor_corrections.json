@@ -1,0 +1,158 @@
+[
+  {
+    "group": "TerritoryW01",
+    "position": [
+      -4311.4716,
+      943.9659,
+      0.8
+    ],
+    "size": [
+      22.0809,
+      2.5,
+      2.5
+    ]
+  },
+  {
+    "group": "TerritoryW01",
+    "position": [
+      -4316.2784,
+      922.6764,
+      0.6
+    ],
+    "size": [
+      22.0809,
+      2.0,
+      2.0
+    ]
+  },
+  {
+    "group": "TerritoryW01",
+    "position": [
+      -4231.8388,
+      950.6755,
+      0.6
+    ],
+    "size": [
+      22.0809,
+      2.0,
+      2.0
+    ]
+  },
+  {
+    "group": "TerritoryW01",
+    "position": [
+      -4222.8877,
+      930.6211,
+      0.4
+    ],
+    "size": [
+      22.0809,
+      1.5,
+      1.5
+    ]
+  },
+  {
+    "group": "TerritoryW03",
+    "position": [
+      -4585,
+      -680,
+      9
+    ],
+    "size": [
+      22,
+      20,
+      18
+    ]
+  },
+  {
+    "group": "TerritoryE01",
+    "position": [
+      4220,
+      895,
+      1.2
+    ],
+    "size": [
+      12,
+      4,
+      2.4
+    ]
+  },
+  {
+    "group": "TerritoryE01",
+    "position": [
+      4172,
+      930,
+      1.2
+    ],
+    "size": [
+      1.2,
+      1.2,
+      2.4
+    ]
+  },
+  {
+    "group": "TerritoryE02",
+    "position": [
+      4880,
+      355,
+      1.2
+    ],
+    "size": [
+      12,
+      4,
+      2.4
+    ]
+  },
+  {
+    "group": "TerritoryE03",
+    "position": [
+      4700,
+      -580,
+      9
+    ],
+    "size": [
+      22,
+      20,
+      18
+    ]
+  },
+  {
+    "group": "TerritoryE03",
+    "position": [
+      4735,
+      -580,
+      9
+    ],
+    "size": [
+      22,
+      20,
+      18
+    ]
+  },
+  {
+    "group": "TerritoryE04",
+    "position": [
+      4350,
+      -1580,
+      12
+    ],
+    "size": [
+      90,
+      45,
+      24
+    ]
+  },
+  {
+    "group": "TerritoryE05",
+    "position": [
+      2122,
+      630,
+      1.2
+    ],
+    "size": [
+      1.2,
+      1.2,
+      2.4
+    ]
+  }
+]
