@@ -44,7 +44,10 @@ docker compose run --build --rm demo
 
 빌드에는 패키지 다운로드가 필요하고 실행 시 네트워크를 차단합니다.
 Linux에서는 호스트 `evidence/`를 컨테이너 UID 10001이 쓸 수 있어야 합니다.
-현재 PC에 Docker가 없으므로 이미지 빌드/실행 결과는 아직 없습니다.
+2026-09-28 Docker 29.8.0(Windows, WSL2)에서 두 명령 실행 확인: 테스트 39건 통과, 데모 GX 감사 통과.
+로그: `evidence/docker-tests.log`, `evidence/docker-demo.log`, 결과 `evidence/docker-demo.json`. Linux 호스트 실행은 미확인.
+
+Embulk 비교(Docker 필요): `python embulk_compare.py --rows 5000` → `evidence/embulk-compare.json`.
 
 ## Airflow 연결 정의
 
@@ -70,7 +73,9 @@ DAG 파일은 제공하지만 이 PC에서는 Airflow 파싱·스케줄러 실�
 | Airflow | 날짜 구간, 의존성, 품질 실패, 재시도 어댑터 | 런타임 미확인 |
 | 의료 데이터 표준화 | 기관별 날짜·단위 정규화, 환자–방문–검사 관계 | 독자 모델, 정식 OMOP-CDM 아님 |
 | 비식별화 | 기관별 HMAC 토큰, 원문 식별자 없는 격리 기록 | 공개 데모 키; 법적 비식별 검증 아님 |
-| Embulk / Digdag / Kubernetes / Great Expectations | 미구현 | 사용 기술에 기재하지 않음 |
+| Great Expectations | `gx_check.py`: 적재 후 스냅샷을 GX 1.23 스위트 16개 항목으로 독립 감사(토큰 형식=원본 ID 유출 검사, 건수 대사, 키 유일성, 값 범위). 우회 쓰기·행 누락을 잡는 테스트 3건 | 적재 후 감사이며 커밋 차단 단계 아님 |
+| Embulk 수집 | `embulk/`(Embulk 0.11.5, Docker·네트워크 차단) → 착지 CSV. `embulk_compare.py`: 직접 입력과 Embulk 경로의 스냅샷 해시 동일(5,000행×2기관). 첫 실행에서 병렬 출력 태스크가 같은 파일을 덮어써 10,008행 중 884행만 남은 문제를 이 비교가 잡았고 `min_output_tasks: 1`로 해결 | 수집 전용(형식 검증은 Python 한 곳). 원천 건수 manifest 검사는 다음 단계 |
+| Digdag / Kubernetes | 미구현 | 사용 기술에 기재하지 않음 |
 
 ## 다음 검증 순서
 
@@ -83,5 +88,6 @@ DAG 파일은 제공하지만 이 PC에서는 Airflow 파싱·스케줄러 실�
 ## 작성·검증 주체
 
 이 초안의 코드·테스트·문서는 사용자 요청에 따라 Codex가 작성·실행했습니다.
+Great Expectations 감사, Embulk 수집·비교, Docker 실행 확인은 Claude Code가 추가·실행했습니다(2026-09-28). Docker 설치는 사용자가 직접 했습니다.
 지원자가 직접 수행한 설계 판단, 수정, 설명 가능 범위는 별도 확인 전이며,
 독립 구현·의료 실무·운영 경험으로 그대로 옮겨 적지 않습니다.

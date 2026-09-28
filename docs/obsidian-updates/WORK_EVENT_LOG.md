@@ -32054,3 +32054,70 @@ This log records observable modification, upload, and verification outcomes; it 
 - Summary: Updated latest map metrics and verified deliverables; recorded 81 eligible files and 186 excluded source/intermediate/older portfolio files
 - Artifacts: PROJECT_STATUS.md; .test-tmp/hourly-sync-20260928/stage-2214.txt
 - Evidence: Stable hashes; both final PPT hashes match validation JSON; harness and verify exit 0
+### 22:24 KST — UPLOAD_ATTEMPTED
+- Task: alefrontier-git-2214
+- Summary: Normal push of verified map and final portfolio changes
+- Evidence: git push exit 0; commit e3072535c8cabd824744b7ad4d0a706158c68119
+### 22:24 KST — UPLOADED
+- Task: alefrontier-git-2214
+- Summary: 81 files uploaded; actual UE screenshots, map and two final presentations included
+- Evidence: push exit 0; remote main SHA e3072535c8cabd824744b7ad4d0a706158c68119; https://github.com/alefrontierwork-commits/AleFrontier/commit/e3072535c8cabd824744b7ad4d0a706158c68119
+### 22:29 KST — MODIFIED
+- Task: alefrontier-git
+- Summary: Updated active hourly automation: complete normal pull/status/verification/commit/push without reconfirmation; request human intervention only for unresolved exceptions; preserve permission and verification boundaries
+- Artifacts: C:/Users/ahnse/.codex/automations/alefrontier-git/automation.toml
+- Evidence: automation_update success; ACTIVE; hourly interval retained
+### 23:18 KST — VERIFIED
+- Task: alefrontier-git-2315
+- Summary: Hourly harness validation
+- Evidence: harness_check exit 0
+### 23:19 KST — VERIFIED
+- Task: alefrontier-git-2315
+- Summary: Hourly repository verification
+- Evidence: verify.ps1 exit 0; .test-tmp/hourly-sync-20260928/verify-2315.log
+### 23:19 KST — VERIFIED
+- Task: alefrontier-git-2315
+- Summary: Clinical pipeline changed-code tests
+- Evidence: pytest exit 0; .test-tmp/hourly-sync-20260928/clinical-2315.log
+### 23:24 KST — MODIFIED
+- Task: alefrontier-git-2315
+- Summary: Recorded passing tests and deferred upload because clinical pipeline Embulk files changed during review; preserved ongoing work
+- Artifacts: PROJECT_STATUS.md
+- Evidence: pull exit 0; harness exit 0; verify exit 0; clinical pytest 39 passed exit 0; two configuration hashes changed and embulk_compare.py appeared; no staging/commit/push performed
+
+## 2026-09-29
+
+### 00:21 KST — VERIFIED
+- Task: alefrontier-git-0016
+- Summary: Hourly harness check
+- Evidence: harness_check exit 0
+### 00:22 KST — VERIFIED
+- Task: alefrontier-git-0016
+- Summary: Hourly repository verification
+- Evidence: verify exit 0; .test-tmp/hourly-sync-20260928/verify-0016.log
+### 00:22 KST — VERIFIED
+- Task: alefrontier-git-0016
+- Summary: Clinical pipeline test suite
+- Evidence: pytest exit 0; .test-tmp/hourly-sync-20260928/clinical-0016.log
+### 00:26 KST — VERIFIED
+- Task: alefrontier-git-0016
+- Summary: Pull and tests passed; upload remains deferred because another task changed PROJECT_STATUS.md during this review window
+- Evidence: pull exit 0; harness exit 0; verify exit 0; clinical pytest 48 passed exit 0; PROJECT_STATUS.md SHA changed between baseline and pre-upload review without automation editing it; no staging/commit/push
+- Next action: Next hourly cycle: recheck completed work and file stability; existing in-progress upload hold remains
+### 01:19 KST — VERIFIED
+- Task: alefrontier-git-0116
+- Summary: Hourly harness check
+- Evidence: harness exit 0
+### 01:21 KST — VERIFIED
+- Task: alefrontier-git-0116
+- Summary: Repository verification
+- Evidence: verify exit 0; .test-tmp/hourly-sync-20260928/verify-0116.log
+### 01:21 KST — VERIFIED
+- Task: alefrontier-git-0116
+- Summary: Changed clinical pipeline tests
+- Evidence: pytest exit 0; .test-tmp/hourly-sync-20260928/clinical-0116.log
+### 01:24 KST — MODIFIED
+- Task: alefrontier-git-0116
+- Summary: Recorded passing validation, stable pipeline files and explicit upload scope; retained previous portfolio exclusions
+- Artifacts: PROJECT_STATUS.md; .test-tmp/hourly-sync-20260928/stage-0116.txt
+- Evidence: harness/verify/clinical pytest exit 0; clinical 48 passed; candidate hashes stable

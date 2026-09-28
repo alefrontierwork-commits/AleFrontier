@@ -6,7 +6,8 @@ import duckdb
 import pytest
 
 from clinical_pipeline import (COLUMNS, DEMO_KEY, PipelineError, digest_snapshot,
-                               generate, input_fingerprint, normalize, run_batch, token)
+                               generate, input_fingerprint, normalize, run_batch, token,
+                               write_control)
 from datetime import date
 
 DAY = "2026-09-25"
@@ -19,7 +20,8 @@ def batch(tmp_path):
     return folder, tmp_path / "clinical.duckdb"
 
 
-def rewrite(folder, hospital, change):
+def rewrite(folder, hospital, change, control=True):
+    """Sender re-exports the file; control=False simulates a file damaged after the count was written."""
     path = folder / f"hospital_{hospital}.csv"
     with path.open(newline="", encoding="utf-8") as stream:
         rows = list(csv.DictReader(stream))
@@ -28,6 +30,8 @@ def rewrite(folder, hospital, change):
         writer = csv.DictWriter(stream, fieldnames=COLUMNS)
         writer.writeheader()
         writer.writerows(rows)
+    if control:
+        write_control(folder, hospital, len(rows))
 
 
 def current_hash(db, day=DAY):
@@ -123,6 +127,25 @@ def test_missing_hospital_preserves_previous_data(batch):
     assert current_hash(db) == old["snapshot_sha256"]
 
 
+def test_truncated_landing_file_blocked_by_control_count(batch):
+    # Reproduces the Embulk overwrite incident: a clean-parsing file that lost most of its rows.
+    folder, db = batch
+    old = run_batch(folder, db, DAY)
+    rewrite(folder, "B", lambda rows: rows.__delitem__(slice(10, None)), control=False)
+    with pytest.raises(PipelineError, match="SOURCE_ROW_COUNT_MISMATCH"):
+        run_batch(folder, db, DAY)
+    assert current_hash(db) == old["snapshot_sha256"]
+
+
+@pytest.mark.parametrize("content,code", [(None, "MISSING_CONTROL_FILE"), ("ten", "INVALID_CONTROL_FILE")])
+def test_control_file_required_and_numeric(batch, content, code):
+    folder, db = batch
+    control = folder / "hospital_A.rows"
+    control.unlink() if content is None else control.write_text(content)
+    with pytest.raises(PipelineError, match=code):
+        run_batch(folder, db, DAY)
+
+
 def test_empty_hospital_blocked_even_if_threshold_allows(batch):
     folder, db = batch
     rewrite(folder, "B", lambda rows: rows.clear())
@@ -213,6 +236,50 @@ def test_buffer_boundary_and_remainder(tmp_path):
     assert report["accepted_rows"] == 2006
     assert report["duplicate_rows"] == 2
     assert report["rejected_rows"] == 6
+
+
+TRICKY = [" 90", "90 ", "\t90", "５", "1e3", "+5", "5.", ".5", "90.00005", "1_000", "10000.0001", "0", "00090"]
+
+
+def append_raw(folder, hospital, text):
+    with (folder / f"hospital_{hospital}.csv").open("a", encoding="utf-8", newline="") as stream:
+        stream.write(text)
+
+
+@pytest.mark.parametrize("scenario,engine_used", [
+    ("dirty_default", "sql"),
+    ("tricky_values", "sql"),
+    ("quoted_comma", "sql"),
+    ("blank_line", "python"),
+    ("extra_column", "python"),
+    ("quoted_newline", "python"),
+])
+def test_sql_engine_matches_reference_python_engine(tmp_path, scenario, engine_used):
+    folder = tmp_path / "landing"
+    generate(folder, DAY, 40)
+    def tricky(rows):
+        for i, v in enumerate(TRICKY):
+            rows.append(dict(rows[0], measurement_id=f"SYN-M-{900 + i}", visit_id=f"SYN-V-{900 + i}", value=v))
+        rows.append(dict(rows[0], measurement_id="SYN-M-950", visit_id="SYN-V-950", unit="MG/DL"))
+        rows.append(dict(rows[0], measurement_id="SYN-M-951", visit_id="SYN-V-951", visit_date="2026-9-25"))
+        rows.append(dict(rows[0], measurement_id="SYN-M-952", visit_id="SYN-V-952", birth_year="１９８０"))
+        rows.append(dict(rows[0], measurement_id=" SYN-M-953", visit_id="SYN-V-953"))
+    if scenario == "tricky_values":
+        rewrite(folder, "A", tricky)
+        rewrite(folder, "B", tricky)
+    elif scenario == "quoted_comma":
+        rewrite(folder, "A", lambda rows: rows.append(dict(rows[0], measurement_id="SYN-M-960", value="9,0")))
+    raw_extra = {"blank_line": "\r\n", "extra_column": "SYN-P-1,1980,SYN-V-970,2026-09-25,SYN-M-970,2026-09-25,DEMO_GLU,90,mg/dL,x\r\n",
+                 "quoted_newline": 'SYN-P-1,1980,SYN-V-971,2026-09-25,SYN-M-971,2026-09-25,"DEMO\nGLU",90,mg/dL\r\n'}
+    if scenario in raw_extra:
+        append_raw(folder, "A", raw_extra[scenario])
+        write_control(folder, "A", 44 + (scenario != "blank_line"))
+    reports = {}
+    for engine in ("python", "sql"):
+        reports[engine] = run_batch(folder, tmp_path / f"{engine}.duckdb", DAY, engine=engine)
+    assert reports["sql"]["engine"]["A"] == engine_used
+    comparable = lambda r: {k: v for k, v in r.items() if k not in ("run_id", "engine")}
+    assert comparable(reports["sql"]) == comparable(reports["python"])
 
 
 def test_first_failed_commit_does_not_pin_key(batch):

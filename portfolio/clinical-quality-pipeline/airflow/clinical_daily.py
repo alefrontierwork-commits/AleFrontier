@@ -1,4 +1,4 @@
-"""Airflow 3 adapter; runtime acceptance is pending a Linux/Airflow host."""
+"""Airflow 3 adapter: inspect_source -> validate_and_publish -> gx_audit. Runtime evidence: airflow/verify.sh."""
 import os
 from datetime import datetime, timezone, timedelta
 from pathlib import Path
@@ -46,7 +46,16 @@ def clinical_daily_snapshot():
         # XCom contains only aggregate metadata, not source records or quarantine locators.
         return {k: report[k] for k in ("run_id", "batch_date", "status", "accepted_rows", "rejected_rows", "snapshot_sha256")}
 
-    validate_and_publish(inspect_source())
+    @task
+    def gx_audit(published):
+        from gx_check import audit  # heavy import only in the task that needs it
+        root = Path(os.environ.get("CLINICAL_DATA_ROOT", "/opt/airflow/clinical-data"))
+        report = audit(root / "clinical.duckdb", published["batch_date"])
+        if not report["success"]:
+            raise AirflowFailException("GX_AUDIT_FAILED:" + ",".join(report["failed"]))
+        return {k: report[k] for k in ("batch_date", "success", "measurement_snapshot", "patient_snapshot")}
+
+    gx_audit(validate_and_publish(inspect_source()))
 
 
 clinical_daily_snapshot()

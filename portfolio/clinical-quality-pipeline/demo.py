@@ -9,7 +9,8 @@ from time import perf_counter
 
 import duckdb
 
-from clinical_pipeline import COLUMNS, PipelineError, digest_snapshot, generate, run_batch
+from clinical_pipeline import COLUMNS, PipelineError, digest_snapshot, generate, run_batch, write_control
+from gx_check import audit
 
 
 def demonstrate(output: Path, rows: int):
@@ -34,6 +35,7 @@ def demonstrate(output: Path, rows: int):
             writer = csv.DictWriter(stream, fieldnames=COLUMNS)
             writer.writeheader()
             writer.writerows(records)
+        write_control(landing, "B", len(records))
         delayed = run_batch(landing, db, day)
         assert delayed["accepted_rows"] == baseline["accepted_rows"] - 1
         generate(landing, day, rows)
@@ -52,6 +54,8 @@ def demonstrate(output: Path, rows: int):
             assert rollback[point]
         retry = run_batch(landing, db, day)
         assert retry["snapshot_sha256"] == baseline["snapshot_sha256"]
+        gx_report = audit(db, day)
+        assert gx_report["success"], gx_report["failed"]
         with duckdb.connect(str(db)) as conn:
             statuses = dict(conn.execute("SELECT status,count(*) FROM runs GROUP BY status").fetchall())
         result = {
@@ -61,7 +65,7 @@ def demonstrate(output: Path, rows: int):
             "input_rows_per_second": round(baseline["input_rows"] / duration, 2),
             "same_input_same_snapshot": True, "late_arrival_matches_baseline": True,
             "rollback_preserves_snapshot": rollback, "retry_matches_baseline": True,
-            "run_status_counts": statuses,
+            "run_status_counts": statuses, "great_expectations_audit": gx_report,
         }
         output.parent.mkdir(parents=True, exist_ok=True)
         output.write_text(json.dumps(result, indent=2), encoding="utf-8")

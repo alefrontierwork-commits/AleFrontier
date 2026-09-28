@@ -1,5 +1,14 @@
 # AleFrontier 현재 상태
 
+## 자동 동기화 최신 확인 (2026-09-29 01:16 주기)
+
+- 완료 근거: pull 성공, 필수 harness_check/verify 각각 종료 0. 저장소 Python 293+18+1건, 제품 JS 32건·수식 132건 통과. clinical-quality-pipeline 전용 pytest 48건 통과. 검토 기간 파일 목록·SHA 변동 없음.
+- 업로드 대상: GX 감사, Embulk 수집/비교, 입력 완전성 검사·SQL 엔진·회귀 테스트, Airflow/Digdag 실행 정의, 합성 데이터 집계 증거 및 상태/이벤트 기록 총 26개 파일. 실데이터·DB·가상환경은 포함하지 않음.
+- 증거 범위: 기존 evidence JSON의 Docker/GX·Embulk 비교·엔진 벤치마크 집계 확인. 이번 주기에서는 필수 검사와 로컬 pytest만 실행했으며 Docker/Airflow/Digdag를 새로 실행한 것은 아님. 의료 운영 검증·정식 OMOP 적합성·지원자 독립 구현 실적으로 확대하지 않음.
+- 제외: 이전에 검토 보류한 포트폴리오 원본/이전 판본/임시 렌더는 이번에도 업로드하지 않음. 삭제 전파 없음. 앞선 편집 중 보류는 이번 안정성 확인으로 해소.
+- 다음 행동: 일반 commit/push 후 원격 SHA 대조. 실제 성공 영수증은 이벤트 로그에 기록. 근거: .test-tmp/hourly-sync-20260928/verify-0116.log 및 clinical-0116.log.
+
+
 ## 최신 자동 동기화 점검 (2026-09-28 22:14 주기)
 
 - 완료 근거: pull 성공(원격 최신), harness_check 종료 0, verify 종료 0. Python 293+18+1건, JS 32건, 수식 132건. 검토 기간 업로드 후보 해시 변화 없음.
@@ -153,6 +162,8 @@
 - 2026-09-28 다른 세션의 14장 수정본(`outputs/bigfire_revision_20260928/final/..최종수정본.pptx`, 편집 가능한 표·도형) 보강 → **16장 보강본 + PDF(1.0MB)** 같은 폴더 `..보강본.pptx/pdf`(원본 미변경, 스크립트 `build/reinforce.py`): ①11장 "문·장치·상자를 같은 데이터 구조로"(RELAY_01·EXIT_GATE·SUPPLY_CRATE 상태·조건·이벤트, 보급 상자는 설계 제안) 추가 ②13장 거상M 스폰 JSON·엑셀→XML·Unity 씬 데이터 운영 복원 ③5장 개략도 번호 줄바꿈 수정·범례 이동·동쪽 01~05를 비대칭 조정 후 좌표로 이동(서쪽 거점으로 축척 역산, 오차 0) ④장마다 반복되던 한계 고지를 짧은 출처 표기로 축약(구현 범위는 02·12장) ⑤2장 표·16장 카드 문구 갱신.
 - 2026-09-28 22:02 공고(gamejob 285066) 기준 최종 점검: 업무 6개 중 4개·필수 4개 중 3개·우대 4개 모두 슬라이드로 대응. 7장 줄바꿈 마침표 수정 후 보강본 pptx/pdf 덮어씀. 남은 공백: ①내러티브 연출(업무) ②Jira/Confluence(업무, 사용 사실 사용자 확인 필요) ③슈터 플레이 경험(필수, 포트폴리오엔 없음 — 지원서·자기소개에 BF6로 대응) ④보급 상자 설계 제안 사용자 확인.
 - 2026-09-28 **제출본** `outputs/bigfire_revision_20260928/final/안성찬_빅파이어게임즈_콘텐츠디자이너_제출본.pptx/.pdf`(16장, PDF 1.1MB, 스크립트 `build/cover_narrative.py`): 사용자 요청으로 ①9장에 내러티브 연출 추가(상태별 연출 한 줄: 진입 무전, 경보 정지·광장 조명, 릴레이 기동음, 30% 북쪽 사이렌·무전/70% 동쪽 조명·무전, 신호 송출·게이트 조명 시선 유도. "예고 대사=방향 정보" 원칙, 대사는 설계 예시) ②1장 표지 전면 재구성(왼쪽: 회사·직무, "빼앗고 지키는 전투를 공간과 데이터로 설계합니다", 안성찬·거상M 5년, 지원 이유 1줄, 태그 스폰·웨이브/상호작용 오브젝트/이벤트·데이터 · 오른쪽: Ruined Relay 대로 시점 렌더, Blender 렌더 표기). 남은 확인: Jira/Confluence 사용 여부, 보급 상자 유지 여부, 표지 "5년" 표기(2021.03~2026.03 기준).
+- 2026-09-28: **에비드넷 데이터 엔지니어(원티드 https://www.wanted.co.kr/wd/359557, 상시채용) 지원 준비**. 공고·대조표 `C:\Git_portfolio\job-applications\2026-10-evidnet-data-engineer\`(미커밋). 사용자 결정: SQLD 없음, clinical-quality-pipeline은 "AI와 함께 만든 후속 개선 실험"으로 표기(delivery-event-pipeline 중심), 공백(Embulk·Great Expectations) 모두 보완. GX 완료: `portfolio/clinical-quality-pipeline/gx_check.py` 적재 후 16항목 감사, pytest 39 통과, `evidence/demo.json` 갱신. 같은 날 사용자가 Docker Desktop(WSL2) 설치 → compose tests 39 통과·demo 실행 로그 `evidence/docker-*.log`. Embulk 0.11.5 컨테이너 수집 + `embulk_compare.py`: 직접 입력과 스냅샷 해시 동일(10,008행). 첫 실행에서 병렬 출력 태스크 덮어쓰기로 884행만 남은 유실을 비교가 잡아 `min_output_tasks: 1`로 해결(면접 사례). 남은 것: 커밋 여부 결정, 원티드 소개글·이력서.
+  - 같은 날 보강 1~6(사용자 요청): ①원천 건수 control 파일(`hospital_X.rows`, 불일치 시 `SOURCE_ROW_COUNT_MISMATCH`) ②Airflow 3.1.0 실제 실행(`airflow/verify.sh`, 3태스크+GX) ③Digdag 0.10.5+Embulk 워크플로(`digdag/`, 실패 알림·재전송 재실행) ⑤SQL 벡터화 엔진(기본값, Python 엔진은 기준·폴백) — 100만 행 53.1→22.0초, 결과 동일, 스냅샷 해시 정의를 SQL 계산으로 변경(이전 해시와 비교 불가) ⑥`docs/DOMAIN.md`(OMOP 5.4 매핑 격차·가명정보 조문). pytest 48, 모든 evidence 재생성. ④공개 저장소: 사용자 결정 "비공개로 만들고 CI 확인 후 공개". `C:\Git_portfolio\clinical-quality-pipeline`(회사명·로컬 경로 제거, PORTFOLIO.md·AleFrontier 검증 로그 제외, README·VALIDATION·DESIGN 공개본으로 재작성, CI 2작업: pytest + Linux Docker 통합[compose·Embulk 비교·Airflow·Digdag]) 커밋 `f338b2f`. 비공개 저장소 RaphaelAhn/clinical-quality-pipeline 생성됨(비어 있음). 사용자가 RaphaelAhn 토큰에 workflow 권한 추가(현재 gh 활성 계정 RaphaelAhn) → push, CI 1차 실패(Linux에서 Embulk `--user` uid에 passwd 항목이 없어 Java user.home 오류) → `-Duser.home=/tmp`로 수정, 2026-09-29 CI 전 단계 통과(pytest 48 + Linux Docker 통합: compose·Embulk 비교·Airflow·Digdag). 사용자 결정: DOMAIN.md 법령 표에서 "요지(해석)" 칸을 빼고 조문 번호·제목·프로젝트 사실만 남김 → 2026-09-29 **공개 전환 완료** https://github.com/RaphaelAhn/clinical-quality-pipeline (비로그인 접속 200 확인, 최종 커밋 `2d0294c` CI 전 단계 통과). LICENSE 없음(모든 권리 보유). gh 활성 계정은 alefrontierwork-commits로 되돌림(RaphaelAhn 토큰에는 workflow 권한 추가됨). 다음: 설명 연습(핵심 5가지 예상 질문) → 원티드 소개글·이력서. 앞으로 clinical의 정본은 Git_portfolio 쪽.
 <!-- /current:JOBAPPS -->
 
 <!-- current:MCKINSEY -->
@@ -431,3 +442,9 @@ Hugging Face 로그인이 필요해 사람이 직접 해야 하는 작업이라 
 - pull 성공, 필수 harness/verify 모두 종료 0(Python 293+18+1, JS 32, 수식 132).
 - 업로드 직전 해시 재확인에서 `L_AshCity.umap` 및 `evidence/update.json`이 검토 중 다시 변경됨. 다른 작업의 진행 중 변경으로 판단하여 이번 commit·push 보류. 다음 주기에 안정성 및 최신 파일 검증부터 확인.
 - 검토 목록: `.test-tmp/hourly-sync-20260928/review-2114.json`. 검증 로그: `.test-tmp/hourly-sync-20260928/verify-2114.log`. 명시적 staging 목록은 안정성 실패로 생성되지 않았고 staging/commit/push도 수행되지 않음.
+
+### 23:15 자동 동기화 점검
+
+- pull 성공(원격 최신), harness_check 및 verify 종료 0. clinical-quality-pipeline pytest 39건 통과. 검증 로그: `.test-tmp/hourly-sync-20260928/verify-2315.log`, `clinical-2315.log`.
+- 진행 중: GX 적재 후 감사 변경 외에 검사 도중 Embulk 설정·Docker 증거·비교 스크립트가 추가/변경됨. `embulk/hospital_A.yml`, `embulk/hospital_B.yml` 해시 변경 및 `embulk_compare.py` 신규 생성을 확인.
+- 이번 commit·push는 보류. 테스트 통과는 실행 시점의 결과이며 계속 수정 중인 최종 변경 전체의 완료 선언이 아님. 다음 주기에 파일 안정성·최신 검증을 재확인. 기존 포트폴리오 원본/임시 산출물 제외 유지.
