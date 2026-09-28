@@ -1,0 +1,14 @@
+{
+  "execution_key": "DEQA-2026-09-28",
+  "status": "needs_followup_reported",
+  "mail_status": "sent",
+  "notion_status": "verified",
+  "notion_page_id": "3e9ae940-8624-810f-9fe5-e5eaaf3c3e55",
+  "notion_url": "https://app.notion.com/p/3e9ae9408624810f9fe5e5eaaf3c3e55",
+  "gmail_message_id": "1a0e5b21f5217212",
+  "started_at": "2026-09-28T10:29:33+09:00",
+  "delivery_confirmed_at": "2026-09-28T10:47:32+09:00",
+  "tests": "not_run",
+  "root_result_verified": true,
+  "next_action": "Confirm canonical schedule and prerequisite input/DB evidence."
+}
