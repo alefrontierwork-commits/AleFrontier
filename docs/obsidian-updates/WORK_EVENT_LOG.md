@@ -30004,3 +30004,324 @@ This log records observable modification, upload, and verification outcomes; it 
 - Task: DEQA-2026-09-28
 - Summary: Notion readback confirmed; email sent
 - Evidence: Notion 3e9ae940-8624-810f-9fe5-e5eaaf3c3e55; Gmail 1a0e5b21f5217212
+
+## 2026-09-27
+
+### 16:35 KST ??MODIFIED
+- Task: Git pull
+- Summary: Fast-forwarded main from 58eb700 to 22b4bb4; six placeholder files added
+- Artifacts: 'Practice_Blog/AI_Practice/.gitkeep','Practice_Blog/Data_Engineering_A/.gitkeep','Practice_Blog/Data_Engineering_B/.gitkeep','Practice_Blog/Naver_Practice/.gitkeep','Practice_Blog/Security_Server_Cloud_Practice/.gitkeep','Practice_Blog/Unity_Unreal_Practice/.gitkeep'
+### 16:35 KST ??VERIFIED
+- Task: Git pull
+- Summary: Harness check passed
+- Evidence: scripts/harness_check.ps1: 10 required artifacts and policy links verified
+### 16:37 KST ??VERIFY_FAILED
+- Task: Git pull
+- Summary: Full verification failed after pull
+- Evidence: scripts/verify.ps1: 288 passed, 5 failed; 4 missing discord module, 1 cp949 UnicodeDecodeError
+### 16:38 KST ??VERIFIED
+- Task: Git pull
+- Summary: Harness check passed after aligning test environment
+- Evidence: scripts/harness_check.ps1: 10 required artifacts and policy links verified
+### 16:40 KST ??VERIFY_FAILED
+- Task: Git pull
+- Summary: Full verification failed at Studio GUI initialization
+- Evidence: scripts/verify.ps1 with PYTHONUTF8=1: 293 non-Studio passed; Studio 17 passed, 1 failed because Tcl init.tcl could not load
+### 16:44 KST ??VERIFIED
+- Task: Git pull
+- Summary: Full verification passed with UTF-8 mode and GUI runtime access
+- Evidence: scripts/verify.ps1: product gate passed; 293 non-Studio, 18 Studio, 1 isolated GUI passed; one deprecation warning
+### 17:57 KST — VERIFIED
+- Task: 티스토리 AI-D004-1 원고 검수
+- Summary: Notion 원고에 rule_checks.run_rule_checks 실행
+- Artifacts: https://app.notion.com/p/3e1ae9408624814e95ebd27081754641
+- Evidence: passed=true; score=71/100; critical 2/2 passed; warnings: year consistency, UI path. tiktoken 실행은 패키지 부재로 미검증.
+### 18:04 KST ??MODIFIED
+- Task: 컨텍스트 윈도우 블로그 썸네일
+- Summary: 흰 배경에 제목과 기존 AI 글 마크를 배치한 썸네일 저장
+- Artifacts: docs/blog-drafts/assets/context-window-token-budget-thumbnail.png
+### 18:04 KST ??VERIFIED
+- Task: 컨텍스트 윈도우 블로그 썸네일
+- Summary: 하네스 점검 통과
+- Evidence: scripts/harness_check.ps1: exit 0; 10 required artifacts and policy links verified
+### 18:06 KST ??VERIFY_FAILED
+- Task: 컨텍스트 윈도우 블로그 썸네일
+- Summary: 전체 검증에서 Windows 기본 인코딩 때문에 무관한 Notion 동기화 테스트 실패
+- Evidence: scripts/verify.ps1: 292 passed, 1 failed; test_sync_atomic_and_archived_excluded UnicodeDecodeError cp949
+### 18:08 KST ??VERIFY_FAILED
+- Task: 컨텍스트 윈도우 블로그 썸네일
+- Summary: UTF-8 재검증에서 비 Studio 293개 통과, Studio GUI 테스트가 Tcl 설치 문제로 실패
+- Evidence: PYTHONUTF8=1 scripts/verify.ps1: 293 non-Studio passed; Studio 1 failed (init.tcl unavailable)
+### 18:48 KST ??VERIFIED
+- Task: AI-D004-2 Tistory review
+- Summary: rule_checks 71 (critical pass; year/UI-path warnings), Tistory validator PASS 100 with table info; manual review found keyword/closing gaps
+- Evidence: Notion page 3e1ae940862481108be2d776ec7328cb
+- Next action: User decides on revisions; original not modified
+### 18:50 KST ??VERIFIED
+- Task: AI-D004-2 Tistory review
+- Summary: Post-edit rule_checks: 2,568 chars, Q&A 3, critical pass; keyword in first 150 chars
+- Evidence: phi-worker/blog_generator_app/rule_checks.py
+### 18:50 KST ??MODIFIED
+- Task: AI-D004-2 Tistory review
+- Summary: Applied review fixes to Notion manuscript AI-D004-2
+- Artifacts: https://app.notion.com/p/3e1ae940862481108be2d776ec7328cb
+- Next action: Sync local tistory-package AI-D004-2 if needed
+### 18:54 KST ??MODIFIED
+- Task: Tistory AI parameter thumbnail
+- Summary: Saved white background thumbnail with title and AI mark
+- Artifacts: docs/blog-drafts/assets/ai-model-parameters-7b-70b-vs-tokens-thumbnail.png
+### 18:55 KST ??VERIFIED
+- Task: Tistory AI parameter thumbnail
+- Summary: Repository harness check passed
+- Evidence: scripts/harness_check.ps1: passed; 10 required artifacts and policy links verified
+### 18:55 KST — VERIFIED
+- Task: SustainableFinance schedule cleanup
+- Summary: Harness check passed
+- Evidence: scripts/harness_check.ps1 exit 0; 10 required artifacts and policy links verified
+### 18:57 KST ??VERIFY_FAILED
+- Task: Tistory AI parameter thumbnail
+- Summary: Full verification failed on Windows default text encoding
+- Evidence: scripts/verify.ps1: 1 failed, 292 passed; test_notion_priorities.py cache.read_text raised UnicodeDecodeError under cp949
+### 18:57 KST — VERIFY_FAILED
+- Task: SustainableFinance schedule cleanup
+- Summary: Repository verification failed in an unrelated Notion cache encoding test
+- Evidence: scripts/verify.ps1 exit 1; 292 passed, 1 failed: phi-worker/test_notion_priorities.py::test_sync_atomic_and_archived_excluded UnicodeDecodeError cp949 reading UTF-8 cache
+### 18:58 KST — MODIFIED
+- Task: SustainableFinance schedule cleanup
+- Summary: Specified UTF-8 when reading Notion cache in Windows verification test
+- Artifacts: phi-worker/test_notion_priorities.py
+### 18:58 KST — VERIFIED
+- Task: SustainableFinance schedule cleanup
+- Summary: Harness check passed after test encoding fix
+- Evidence: scripts/harness_check.ps1 exit 0; 10 required artifacts and policy links verified
+### 18:58 KST ??VERIFY_FAILED
+- Task: Tistory AI parameter thumbnail
+- Summary: UTF-8 verification passed non-Studio tests but Studio test failed
+- Evidence: PYTHONUTF8=1 scripts/verify.ps1: non-Studio 293 passed; Studio test_control_center_navigation_keeps_studio_editor failed
+### 19:00 KST — VERIFY_FAILED
+- Task: SustainableFinance schedule cleanup
+- Summary: Repository verification now passes non-Studio tests but Studio test cannot initialize Tk
+- Evidence: scripts/verify.ps1 exit 1; 293 non-Studio tests passed; Studio test_control_center_navigation_keeps_studio_editor failed because init.tcl is missing from Python Tcl installation
+### 19:01 KST — VERIFY_FAILED
+- Task: SustainableFinance schedule cleanup
+- Summary: Targeted Studio verification failed using available Unreal Tcl files
+- Evidence: pytest test_control_center_navigation_keeps_studio_editor exit 1; Tcl library 8.6.12 conflicts with Python Tcl 8.6.15
+### 19:01 KST — VERIFY_FAILED
+- Task: SustainableFinance schedule cleanup
+- Summary: Targeted Studio verification still cannot initialize Tk with local Python 3.14 Tcl assets
+- Evidence: pytest test_control_center_navigation_keeps_studio_editor exit 1; init.tcl lookup failed despite TCL_LIBRARY and TK_LIBRARY override
+### 19:02 KST — VERIFY_FAILED
+- Task: SustainableFinance schedule cleanup
+- Summary: Direct Tk initialization diagnostic failed
+- Evidence: phi-worker .venv Python with local Tcl 8.6.15 assets exited 1: cannot find usable init.tcl
+### 19:17 KST ??VERIFIED
+- Task: Tistory AI parameter thumbnail
+- Summary: Full verification passed with UTF-8 mode and Tcl access
+- Evidence: PYTHONUTF8=1 scripts/verify.ps1 outside sandbox: 293 non-Studio passed; 18 Studio passed, 1 deselected then 1 isolated passed; exit 0
+### 19:19 KST ??MODIFIED
+- Task: Correct Tistory parameter thumbnail
+- Summary: Added deterministic Korean thumbnail renderer
+- Artifacts: docs/blog-drafts/assets/render-ai-model-parameters-thumbnail.ps1
+### 19:20 KST ??MODIFIED
+- Task: Correct Tistory parameter thumbnail
+- Summary: Rendered revised PNG with exact Korean title text
+- Artifacts: docs/blog-drafts/assets/ai-model-parameters-7b-70b-vs-tokens-thumbnail-v2.png
+### 19:20 KST ??MODIFIED
+- Task: Correct Tistory parameter thumbnail
+- Summary: Changed renderer to UTF-8 with BOM for Windows PowerShell
+- Artifacts: docs/blog-drafts/assets/render-ai-model-parameters-thumbnail.ps1
+### 19:20 KST ??MODIFIED
+- Task: Correct Tistory parameter thumbnail
+- Summary: Regenerated PNG with correct Korean text
+- Artifacts: docs/blog-drafts/assets/ai-model-parameters-7b-70b-vs-tokens-thumbnail-v2.png
+### 19:20 KST ??VERIFIED
+- Task: Correct Tistory parameter thumbnail
+- Summary: Harness check passed
+- Evidence: scripts/harness_check.ps1: passed; 10 required artifacts and policy links verified
+### 19:23 KST ??VERIFIED
+- Task: Correct Tistory parameter thumbnail
+- Summary: Full verification passed after corrected render
+- Evidence: PYTHONUTF8=1 scripts/verify.ps1 outside sandbox: 293 non-Studio passed; 18 Studio passed, 1 isolated passed; exit 0
+### 19:50 KST ??MODIFIED
+- Task: Bold Tistory parameter thumbnail
+- Summary: Restored exact-text renderer source
+- Artifacts: docs/blog-drafts/assets/render-ai-model-parameters-thumbnail.ps1
+### 19:50 KST ??MODIFIED
+- Task: Bold Tistory parameter thumbnail
+- Summary: Added title-weight rendering script
+- Artifacts: docs/blog-drafts/assets/bolden-ai-model-parameters-thumbnail.py
+### 19:50 KST ??MODIFIED
+- Task: Bold Tistory parameter thumbnail
+- Summary: Saved final PNG with heavier title weight
+- Artifacts: docs/blog-drafts/assets/ai-model-parameters-7b-70b-vs-tokens-thumbnail-v4.png
+### 19:50 KST ??MODIFIED
+- Task: Bold Tistory parameter thumbnail
+- Summary: Saved intermediate typography render; final file is v4
+- Artifacts: docs/blog-drafts/assets/ai-model-parameters-7b-70b-vs-tokens-thumbnail-v3.png
+### 19:50 KST ??VERIFIED
+- Task: Bold Tistory parameter thumbnail
+- Summary: Compared original and heavier title PNG pixels
+- Evidence: ImageChops check: 1672x941; logo/background unchanged; title area changed
+### 19:51 KST ??VERIFIED
+- Task: Bold Tistory parameter thumbnail
+- Summary: Harness check passed
+- Evidence: scripts/harness_check.ps1: passed; 10 required artifacts and policy links verified
+### 19:52 KST ??VERIFIED
+- Task: Bold Tistory parameter thumbnail
+- Summary: Full verification passed
+- Evidence: PYTHONUTF8=1 scripts/verify.ps1 outside sandbox: non-Studio tests passed; 18 Studio passed, 1 isolated passed; exit 0
+### 20:17 KST — MODIFIED
+- Task: 블로그 썸네일 제작
+- Summary: 긴 대화와 AI 기억 주제의 흰 배경 썸네일 저장
+- Artifacts: docs/blog-drafts/assets/long-conversation-ai-memory-thumbnail.png
+### 20:17 KST — VERIFIED
+- Task: 블로그 썸네일 제작
+- Summary: Harness 검사 통과
+- Evidence: scripts/harness_check.ps1: exit 0; 10 required artifacts and policy links verified
+### 20:19 KST — VERIFY_FAILED
+- Task: 블로그 썸네일 제작
+- Summary: 전체 검증에서 Studio GUI 테스트 1건 실패
+- Evidence: scripts/verify.ps1: exit 1; 293 tests passed, Studio 17 passed and 1 failed because tkinter could not find init.tcl
+### 20:22 KST — VERIFIED
+- Task: 블로그 썸네일 제작
+- Summary: 샌드박스 밖 전체 검증 통과
+- Evidence: scripts/verify.ps1: exit 0; 293 passed, Studio 18 passed plus GUI isolation 1 passed
+### 21:32 KST — MODIFIED
+- Task: Unity GameObject blog thumbnail
+- Summary: Saved a white-background thumbnail with the article title and Unity logo.
+- Artifacts: docs/blogspot-unity-unreal-posts/day03-1-gameobject-components-cube-thumbnail.png
+### 21:32 KST — VERIFIED
+- Task: Unity GameObject blog thumbnail
+- Summary: Harness structure check passed.
+- Evidence: scripts/harness_check.ps1 exited 0: 10 required artifacts and policy links verified.
+### 21:34 KST — VERIFY_FAILED
+- Task: Unity GameObject blog thumbnail
+- Summary: Full verification failed in an unrelated Tkinter studio test after 293 tests passed.
+- Evidence: scripts/verify.ps1 exited 1: test_control_center_navigation_keeps_studio_editor; TclError cannot find init.tcl.
+### 21:35 KST — VERIFIED
+- Task: Unity GameObject blog thumbnail
+- Summary: Generated thumbnail file was opened and its dimensions confirmed.
+- Evidence: System.Drawing opened PNG successfully: 1672 x 941 pixels, 716657 bytes.
+### 21:35 KST — MODIFIED
+- Task: Unity GameObject blog thumbnail
+- Summary: Removed the colon after the first title line.
+- Artifacts: docs/blogspot-unity-unreal-posts/day03-1-gameobject-components-cube-thumbnail.png
+### 21:36 KST — VERIFIED
+- Task: Unity GameObject blog thumbnail
+- Summary: Harness structure check passed after thumbnail update.
+- Evidence: scripts/harness_check.ps1 exited 0: 10 required artifacts and policy links verified.
+### 21:37 KST — VERIFY_FAILED
+- Task: Unity GameObject blog thumbnail
+- Summary: Full verification stopped at the existing Tkinter environment error.
+- Evidence: scripts/verify.ps1 exited 1: 293 tests passed, then test_control_center_navigation_keeps_studio_editor failed because Tcl could not use init.tcl.
+### 23:14 KST — MODIFIED
+- Task: Unity composition thumbnail
+- Summary: Created white Blogger thumbnail with Korean title and Unity logo
+- Artifacts: docs/blogspot-unity-unreal-posts/day03-2-composition-over-inheritance-thumbnail.png
+### 23:15 KST — VERIFIED
+- Task: Unity composition thumbnail
+- Summary: Harness check completed
+- Evidence: scripts/harness_check.ps1 exited 0: 10 required artifacts and policy links verified
+### 23:17 KST — VERIFY_FAILED
+- Task: Unity composition thumbnail
+- Summary: Full repository verification failed at Tk GUI test
+- Evidence: scripts/verify.ps1: 293 tests passed; studio suite 17 passed, 1 failed because _tkinter could not find init.tcl
+### 23:38 KST — VERIFIED
+- Task: Unity composition thumbnail
+- Summary: Full repository verification passed on rerun outside sandbox
+- Evidence: scripts/verify.ps1 exited 0: 293 core tests passed, 18 studio tests passed, isolated GUI test passed
+
+## 2026-09-28
+
+### 00:48 KST — MODIFIED
+- Task: Unity Day 4 Blogspot posts
+- Summary: Saved camera and aspect-ratio Korean blog drafts with separate Blogger metadata
+- Artifacts: docs/blogspot-unity-unreal-posts/day04-1-unity-camera-scene-game.md; docs/blogspot-unity-unreal-posts/day04-2-unity-camera-aspect-ratio.md
+### 00:48 KST — VERIFY_FAILED
+- Task: Unity Day 4 D004-1 rule checks
+- Summary: Rule check command could not print report
+- Evidence: rule_checks.py exited 1 because cp949 terminal encoding cannot encode checkmark character
+### 00:48 KST — VERIFY_FAILED
+- Task: Unity Day 4 D004-2 rule checks
+- Summary: Rule check command could not print report
+- Evidence: rule_checks.py exited 1 because cp949 terminal encoding cannot encode checkmark character
+### 00:48 KST — VERIFIED
+- Task: Unity Day 4 D004-1 rule checks
+- Summary: Deterministic article rules passed
+- Evidence: rule_checks.py exited 0: 100/100, 3991 non-QA characters, 3 Q&A
+### 00:49 KST — VERIFIED
+- Task: Unity Day 4 D004-2 rule checks
+- Summary: Deterministic article rules passed
+- Evidence: rule_checks.py exited 0: 100/100, 3697 non-QA characters, 3 Q&A
+### 00:49 KST — MODIFIED
+- Task: Unity Day 4 Blogspot posts
+- Summary: Adjusted Markdown paragraph spacing for Blogger-ready copy
+- Artifacts: docs/blogspot-unity-unreal-posts/day04-1-unity-camera-scene-game.md; docs/blogspot-unity-unreal-posts/day04-2-unity-camera-aspect-ratio.md
+### 00:50 KST — VERIFIED
+- Task: Unity Day 4 Blogspot posts
+- Summary: Metadata, article structure, and aspect-ratio arithmetic checked
+- Evidence: D004-1/D004-2 meta lengths 93/82 under 150; each has 4 concepts, 6 steps, 3 questions; horizontal half-widths 5.13, 1.62, 2.60
+### 00:50 KST — VERIFIED
+- Task: Unity Day 4 Blogspot posts
+- Summary: Harness check passed
+- Evidence: scripts/harness_check.ps1 exited 0: 10 required artifacts and policy links verified
+### 00:53 KST — VERIFIED
+- Task: Unity Day 4 Blogspot posts
+- Summary: Full repository verification passed
+- Evidence: scripts/verify.ps1 exited 0: 293 core tests, 18 studio tests, and 1 isolated GUI test passed
+### 00:57 KST — UPLOAD_ATTEMPTED
+- Task: Unity Day 4 Notion links
+- Summary: Submitted D004-1 and D004-2 drafts to Notion
+- Artifacts: https://app.notion.com/p/3e8ae940862481059763e5c340a5e5e8; https://app.notion.com/p/3e8ae94086248133a9bbc95c0c73127c
+### 00:57 KST — UPLOADED
+- Task: Unity Day 4 Notion links
+- Summary: Notion returned page URLs and fetch confirmed article content
+- Evidence: D004-1 https://app.notion.com/p/3e8ae940862481059763e5c340a5e5e8 ; D004-2 https://app.notion.com/p/3e8ae94086248133a9bbc95c0c73127c
+### 00:57 KST — MODIFIED
+- Task: Unity Day 4 Notion links
+- Summary: Added direct article links to the Day 4 calendar row
+- Artifacts: https://app.notion.com/p/3e8ae940862481388dd2e6591c1f5b5b
+### 00:57 KST — VERIFIED
+- Task: Unity Day 4 Notion links
+- Summary: Fetched new Notion pages and the Day 4 row
+- Evidence: Both pages contain meta description, labels, FAQ, and editor note; calendar row contains distinct page mentions for D004-1 and D004-2
+### 00:57 KST — VERIFIED
+- Task: Unity Day 4 Notion links
+- Summary: Harness check passed after Notion update
+- Evidence: scripts/harness_check.ps1 exited 0: 10 required artifacts and policy links verified
+### 01:00 KST — VERIFIED
+- Task: Unity Day 4 Notion links
+- Summary: Full repository verification passed after Notion update
+- Evidence: scripts/verify.ps1 exited 0: 293 core tests, 18 studio tests, and 1 isolated GUI test passed
+### 11:01 KST ??MODIFIED
+- Task: Git pull commit push
+- Summary: Merged local and remote work-event entries after fast-forward pull
+- Artifacts: docs/obsidian-updates/WORK_EVENT_LOG.md
+### 11:02 KST ??VERIFIED
+- Task: Git pull commit push
+- Summary: Harness check passed
+- Evidence: scripts/harness_check.ps1 exited 0: 10 required artifacts and policy links verified
+### 11:02 KST ??VERIFY_FAILED
+- Task: Git pull commit push
+- Summary: Full verification stopped at test temp directory creation
+- Evidence: scripts/verify.ps1 exited 1: New-Item Access denied for pytest temp directory under workspace; product gate passed
+### 11:06 KST ??VERIFIED
+- Task: Git pull commit push
+- Summary: Full repository verification passed after pull and conflict resolution
+- Evidence: scripts/verify.ps1 exited 0: product gate passed; 293 core tests, 18 studio tests, and 1 isolated GUI test passed
+### 11:07 KST ??MODIFIED
+- Task: Git pull commit push
+- Summary: Excluded generated Unity practice caches and IDE files from Git staging
+- Artifacts: .gitignore
+### 11:07 KST ??MODIFIED
+- Task: Git pull commit push
+- Summary: Excluded Unity IDE config and budget tracker verification preview
+- Artifacts: .gitignore
+### 11:08 KST ??VERIFIED
+- Task: Git pull commit push
+- Summary: Harness check passed after Git ignore update
+- Evidence: scripts/harness_check.ps1 exited 0: 10 required artifacts and policy links verified
+### 11:10 KST ??VERIFIED
+- Task: Git pull commit push
+- Summary: Final full repository verification passed
+- Evidence: scripts/verify.ps1 exited 0: product gate passed; 293 core tests, 18 studio tests, and 1 isolated GUI test passed

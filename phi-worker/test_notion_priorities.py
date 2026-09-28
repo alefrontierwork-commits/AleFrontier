@@ -108,6 +108,6 @@ def test_sync_atomic_and_archived_excluded(tmp_path):
     cache = tmp_path/'cache.json'
     sync = NotionSync(cache)
     sync.refresh(lambda *args: {'results': [{**page(), 'archived': True}, page()], 'has_more': False})
-    data = json.loads(cache.read_text())
+    data = json.loads(cache.read_text(encoding='utf-8'))
     assert len(data['rows']) == 1
     assert data['mode'] == 'live' and sync.state == 'ok'

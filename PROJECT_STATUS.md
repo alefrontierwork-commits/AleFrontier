@@ -9,6 +9,7 @@
 - 다음 행동: Google Sheets 수동 확인과 안내서 채택 결정을 마친 뒤 게시 승인 검토.
 - 2026-09-18 재확인: Notion 페이지 재검토 요청이 있었으나 보류 결정 유지로 판단, 착수하지 않음. Notion B-2 페이지 하단에 같은 보류 사유·재개 조건 메모 추가함(로컬과 Notion 일치).
 - 2026-09-18 추가: "프로젝트 AleFrontier" 일정 항목의 세부 작업(Gumroad 영문 상품명·설명 비공개 초안)도 B-2 상품 판매 자산이므로 동일하게 10/15 이후로 보류 결정(사용자 확인). 판매 자산 준비보다 상품 가치 검증이 우선이라는 기존 원칙과도 일치.
+- 2026-09-28 추가: Jira [KAN-5](https://raphaelahn777.atlassian.net/browse/KAN-5)(세부 작업 "구매 후 자동 안내문 초안 작성")도 판매 자산이므로 같은 이유로 10/15 이후로 보류(사용자 결정). Jira 댓글로 보류 사유·재개 조건을 기록했고 상태는 "할 일"로 둠. 기존 영문 초안 2문장은 [MARKETPLACE_LAUNCH_PACK.md](products/01-data-cleaning-toolkit/MARKETPLACE_LAUNCH_PACK.md)의 "Buyer receipt / delivery note"에 있음. 재개할 때 대상 상품(01·02)과 언어를 먼저 정한다.
 - 근거: [products/01-data-cleaning-toolkit/ISSUES_AND_IMPROVEMENTS.md](products/01-data-cleaning-toolkit/ISSUES_AND_IMPROVEMENTS.md)
 
 <!-- /current:B2 -->

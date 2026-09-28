@@ -65,3 +65,14 @@ outputs/**/Intermediate/
 outputs/**/DerivedDataCache/
 outputs/**/Binaries/
 outputs/dough_to_journey_unity/source-web/
+
+# Unity practice project generated files
+/Practice_Blog/Unity_Unreal_Practice/Unity_Practice/.vs/
+/Practice_Blog/Unity_Unreal_Practice/Unity_Practice/Library/
+/Practice_Blog/Unity_Unreal_Practice/Unity_Practice/Logs/
+/Practice_Blog/Unity_Unreal_Practice/Unity_Practice/Temp/
+/Practice_Blog/Unity_Unreal_Practice/Unity_Practice/UserSettings/
+/Practice_Blog/Unity_Unreal_Practice/Unity_Practice/*.csproj
+/Practice_Blog/Unity_Unreal_Practice/Unity_Practice/*.slnx
+/Practice_Blog/Unity_Unreal_Practice/Unity_Practice/.vsconfig
+/products/02-budget-tracker/.verification-preview/
