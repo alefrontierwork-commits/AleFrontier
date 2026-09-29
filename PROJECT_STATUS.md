@@ -3,9 +3,9 @@
 ## 2026-09-29 D22 보고서 동기화
 
 - 확인한 산출물: `learning/90-day-data-engineering-extreme-qa/reports/2026-09-29/report.md`, `state-initial.json`. 취소 계약 선행 구현 부족에 대한 차단 보고서와 재개 상태 기록이며 기능 완료가 아님.
-- 진행 중·차단: 초기 상태는 report_pending/mail pending. 업로드 이벤트의 Notion 보고서 행 생성 기록은 있으나 메일 성공 영수증은 확인되지 않음. 실행 전 사례 6개를 실제 테스트 통과로 취급하지 않음.
+- 전달 완료·기능 차단: 초기 report_pending/mail pending 이후, 최종 `state.json`과 `receipt-r1.json`에서 blocked_reported/mail sent 및 Gmail 영수증 `1a0eb801859f4a6d`(2026-09-29 13:50:35 KST)를 확인. 이는 로컬 저장된 전달 근거 확인이며 이번 동기화에서 재발송하거나 외부 상태를 재조회하지 않음. 기능 테스트 6개는 여전히 미실행.
 - 동기화 검증: pull 성공, harness_check 및 verify 종료 0(Python 293+18+1, JS 32, 수식 132). 이는 저장소 공통 검증이며 D22 취소 기능 검증이 아님. 검토 기간 보고서·상태 파일 SHA 동일.
-- 다음 행동: 선행 계약·DB 검증 근거 확인 및 계획/정본 환경 결정은 원래 작업에서 진행. 이번 자동화는 학습 작업을 재개하거나 메일을 발송하지 않음. 기존 포트폴리오 원본·임시 파일 186개 제외 유지. 근거: `.test-tmp/hourly-sync-20260928/verify-1322.log`.
+- 다음 행동: 선행 계약·DB 검증 근거 확인 및 계획/정본 환경 결정은 원래 작업에서 진행. 이번 자동화는 학습 작업을 재개하거나 메일을 발송하지 않음. 기존 포트폴리오 원본·임시 파일 186개 제외 유지. 근거: `.test-tmp/hourly-sync-20260928/verify-1322.log`. 전달 상태 갱신 후 이번 주기 필수 harness/verify도 종료 0(`verify-1422.log`, Python 293+18+1, JS 32, 수식 132).
 
 
 ## 자동 동기화 최신 확인 (2026-09-29 01:16 주기)
