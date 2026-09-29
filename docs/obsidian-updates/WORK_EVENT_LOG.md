@@ -32137,3 +32137,39 @@ This log records observable modification, upload, and verification outcomes; it 
 - Task: alefrontier-git-1119
 - Summary: Repository verification for progress record sync
 - Evidence: verify exit 0; .test-tmp/hourly-sync-20260928/verify-1119.log
+### 11:58 KST — UPLOAD_ATTEMPTED
+- Task: DEQA-2026-09-29
+- Summary: Reserve daily report and record blocked cancellation prerequisites
+### 11:59 KST — UPLOAD_ATTEMPTED
+- Task: alefrontier-git-1119
+- Summary: Normal push of reviewed progress records
+- Evidence: push exit 0; a231708c418590fa167451b1c815ebfeb2dfe56b
+### 11:59 KST — UPLOADED
+- Task: alefrontier-git-1119
+- Summary: Two progress record files uploaded; external-folder artifacts not collected, prior 186 exclusions preserved
+- Evidence: push exit 0; remote main a231708c418590fa167451b1c815ebfeb2dfe56b; https://github.com/alefrontierwork-commits/AleFrontier/commit/a231708c418590fa167451b1c815ebfeb2dfe56b
+### 13:19 KST — MODIFIED
+- Task: DEQA-2026-09-29
+- Summary: Save detailed blocked report
+- Artifacts: learning/90-day-data-engineering-extreme-qa/reports/2026-09-29/report.md
+### 13:19 KST — MODIFIED
+- Task: DEQA-2026-09-29
+- Summary: Save resume state
+- Artifacts: learning/90-day-data-engineering-extreme-qa/reports/2026-09-29/state-initial.json
+### 13:19 KST — UPLOADED
+- Task: DEQA-2026-09-29
+- Summary: Report row created
+- Evidence: Notion 3eaae940-8624-81d7-b035-c39115360ca8
+### 13:22 KST — VERIFIED
+- Task: alefrontier-git-1322
+- Summary: Hourly harness check
+- Evidence: harness exit 0
+### 13:23 KST — VERIFIED
+- Task: alefrontier-git-1322
+- Summary: Repository validation before report synchronization
+- Evidence: verify exit 0; .test-tmp/hourly-sync-20260928/verify-1322.log
+### 13:24 KST — MODIFIED
+- Task: alefrontier-git-1322
+- Summary: Recorded D22 blocked report and pending mail status without resuming learning work; common repository validation passed
+- Artifacts: PROJECT_STATUS.md
+- Evidence: report/state hashes stable; harness and verify exit 0; no D22 functional verification claimed
