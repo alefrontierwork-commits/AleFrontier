@@ -32339,3 +32339,85 @@ This log records observable modification, upload, and verification outcomes; it 
 - Artifacts: outputs/.build_krafton_portfolio_20260929/candidate.pptx
 - Evidence: finalizePresentation failed: spawnSync bundled Python EPERM; no final PPTX was written.
 - Next action: Try the bundled validator directly, then rerun finalization.
+### 20:31 KST — UPLOAD_ATTEMPTED
+- Task: alefrontier-git-2028
+- Summary: Normal push of reviewed manuscript and progress records; Markdown hard-break spaces preserved
+- Evidence: push exit 0; 592a2326e820b76fb6f9620e21afae4cd4b0c606
+### 20:31 KST — UPLOADED
+- Task: alefrontier-git-2028
+- Summary: Three reviewed files uploaded after both required checks passed
+- Evidence: push exit 0; remote main 592a2326e820b76fb6f9620e21afae4cd4b0c606; https://github.com/alefrontierwork-commits/AleFrontier/commit/592a2326e820b76fb6f9620e21afae4cd4b0c606
+### 20:31 KST — VERIFIED
+- Task: Krafton PUBG monetization planner portfolio
+- Summary: PowerPoint package integrity passed: 10 slides, 0 findings.
+- Artifacts: outputs/.build_krafton_portfolio_20260929/candidate.pptx
+- Evidence: inspect_presentation_package_integrity.py exit code 0; status=pass; slide_count=10; finding_count=0.
+### 20:31 KST — VERIFIED
+- Task: Krafton PUBG monetization planner portfolio
+- Summary: Slide geometry and heading fit passed: 10 slides, 0 warnings.
+- Artifacts: outputs/.build_krafton_portfolio_20260929/candidate.pptx
+- Evidence: inspect_presentation_layout_geometry.py exit code 0; slide_count=10; finding_count=0; warning_count=0.
+### 20:32 KST — MODIFIED
+- Task: Krafton PUBG monetization planner portfolio
+- Summary: Regenerated the PPTX candidate after direct package and layout checks passed.
+- Artifacts: outputs/.build_krafton_portfolio_20260929/candidate.pptx
+### 20:32 KST — VERIFY_FAILED
+- Task: Krafton PUBG monetization planner portfolio
+- Summary: Finalizer first-party import could not resolve bundled Node packages.
+- Artifacts: outputs/.build_krafton_portfolio_20260929/candidate.pptx
+- Evidence: finalizePresentation first-party-import failed: RUNTIME_NODE_MODULES is required; no final PPTX was written.
+- Next action: Set the workspace dependency module path and rerun finalization.
+### 20:35 KST — MODIFIED
+- Task: Krafton PUBG monetization planner portfolio
+- Summary: Adjusted the slide 7 disclaimer spacing and changed the output filename for the revised deck.
+- Artifacts: outputs/.build_krafton_portfolio_20260929/create_portfolio.mjs
+### 20:35 KST — MODIFIED
+- Task: Krafton PUBG monetization planner portfolio
+- Summary: Regenerated the revised candidate after the slide 7 layout adjustment.
+- Artifacts: outputs/.build_krafton_portfolio_20260929/candidate.pptx
+### 20:35 KST — VERIFY_FAILED
+- Task: Krafton PUBG monetization planner portfolio
+- Summary: Finalizer could not write the revised validation receipt because the earlier receipt path already exists.
+- Artifacts: outputs/.build_krafton_portfolio_20260929/candidate.pptx
+- Evidence: finalizePresentation returned EEXIST for outputs/.build_krafton_portfolio_20260929/validation.json; no v2 final PPTX was written.
+- Next action: Use a new receipt path for the revised finalization.
+### 20:35 KST — MODIFIED
+- Task: Krafton PUBG monetization planner portfolio
+- Summary: Assigned a new receipt filename so the revised finalizer run will preserve the prior validation record.
+- Artifacts: outputs/.build_krafton_portfolio_20260929/create_portfolio.mjs
+### 20:37 KST — VERIFY_FAILED
+- Task: Krafton PUBG monetization planner portfolio
+- Summary: Automated privacy check flagged an external URL; source must be classified before concluding.
+- Artifacts: outputs/krafton_portfolio_20260929/PUBG_유료화_기획자_지원_포트폴리오_개인정보제외_v2.pptx
+- Evidence: 10 slides, no name, email, or phone detected; automated personal-site pattern matched at least one URL and exited 1.
+- Next action: Inspect all URLs in slide and notes XML; allow the public job posting source only.
+### 20:37 KST — MODIFIED
+- Task: Krafton PUBG monetization planner portfolio
+- Summary: Removed unverified dungeon and spawn counts from the earlier text draft so it agrees with the documented evidence boundary.
+- Artifacts: outputs/krafton_premium_economy_portfolio_draft_20260929.md
+### 20:38 KST — VERIFIED
+- Task: Krafton PUBG monetization planner portfolio
+- Summary: Confirmed the text draft no longer contains unsupported 40/33 project counts.
+- Artifacts: outputs/krafton_premium_economy_portfolio_draft_20260929.md
+- Evidence: rg pattern search for 40개\|33개\|33건 returned no matches (exit code 1).
+### 20:38 KST — MODIFIED
+- Task: Krafton PUBG monetization planner portfolio
+- Summary: Saved the revised anonymized 10-slide PowerPoint.
+- Artifacts: outputs/krafton_portfolio_20260929/PUBG_유료화_기획자_지원_포트폴리오_개인정보제외_v2.pptx
+### 20:38 KST — VERIFIED
+- Task: Krafton PUBG monetization planner portfolio
+- Summary: Final PPTX checks passed: 10 slides, zero package or geometry findings, Korean font policy passed, no personal name/contact or non-public site.
+- Artifacts: outputs/krafton_portfolio_20260929/PUBG_유료화_기획자_지원_포트폴리오_개인정보제외_v2.pptx
+- Evidence: Finalizer validation-v2.json: package integrity pass, 10 slides, 0 findings; layout pass, 0 warnings; Artifact Tool import pass. Privacy scan: has_name=false; has_email=false; has_phone=false; non_public_source_urls=[]; final slide 7 preview viewed, disclaimer clear of footer and page number.
+### 21:31 KST — MODIFIED
+- Task: alefrontier-git-2129
+- Summary: Updated final PPTX evidence and remaining review scope
+- Artifacts: PROJECT_STATUS.md
+### 21:31 KST — VERIFIED
+- Task: alefrontier-git-2129
+- Summary: Required harness check
+- Evidence: harness_check exit 0
+### 21:32 KST — VERIFIED
+- Task: alefrontier-git-2129
+- Summary: Required full verification
+- Evidence: verify exit 0; .test-tmp/hourly-sync-20260928/verify-2129.log
