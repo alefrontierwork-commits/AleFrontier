@@ -32270,3 +32270,27 @@ This log records observable modification, upload, and verification outcomes; it 
 - Task: alefrontier-git-1624
 - Summary: Repository validation for application progress record
 - Evidence: verify exit 0; .test-tmp/hourly-sync-20260928/verify-1624.log
+### 16:27 KST — UPLOAD_ATTEMPTED
+- Task: alefrontier-git-1624
+- Summary: Normal push of application progress records
+- Evidence: push exit 0; 77f3dbf65082a916680ab162f2b953527b0b993f
+### 16:27 KST — UPLOADED
+- Task: alefrontier-git-1624
+- Summary: Two progress-record files uploaded; external OneDrive artifacts not collected; previous 186 exclusions retained
+- Evidence: push exit 0; remote main 77f3dbf65082a916680ab162f2b953527b0b993f; https://github.com/alefrontierwork-commits/AleFrontier/commit/77f3dbf65082a916680ab162f2b953527b0b993f
+### 17:25 KST — VERIFIED
+- Task: alefrontier-git-1725
+- Summary: Hourly harness check
+- Evidence: harness exit 0
+### 17:26 KST — VERIFY_FAILED
+- Task: alefrontier-git-1725
+- Summary: Repository validation for application document status sync
+- Evidence: verify exit 1; .test-tmp/hourly-sync-20260928/verify-1725.log
+### 17:27 KST — VERIFIED
+- Task: alefrontier-git-1725
+- Summary: Harness before bounded repeat after heartbeat concurrency test failure
+- Evidence: harness exit 0
+### 17:28 KST — VERIFIED
+- Task: alefrontier-git-1725
+- Summary: Bounded unmodified full-suite repeat to check heartbeat-test reproducibility
+- Evidence: verify exit 0; .test-tmp/hourly-sync-20260928/verify-1725-repeat.log; initial failure retained in verify-1725.log
