@@ -32567,3 +32567,19 @@ This log records observable modification, upload, and verification outcomes; it 
 - Task: alefrontier-git-0930-1315
 - Summary: Required full verification
 - Evidence: verify exit 0; .test-tmp/hourly-sync-20260928/verify-0930-1315.log
+### 13:17 KST — UPLOAD_ATTEMPTED
+- Task: alefrontier-git-0930-1315
+- Summary: Normal push of reviewed status and verification records
+- Evidence: push exit 0; 0d4d99c05686a81c188790db992125bfad927fbe
+### 13:17 KST — UPLOADED
+- Task: alefrontier-git-0930-1315
+- Summary: Two progress files uploaded after required checks passed; external project files excluded
+- Evidence: push exit 0; remote main 0d4d99c05686a81c188790db992125bfad927fbe; https://github.com/alefrontierwork-commits/AleFrontier/commit/0d4d99c05686a81c188790db992125bfad927fbe
+### 14:15 KST — VERIFIED
+- Task: alefrontier-git-0930-1415
+- Summary: Required harness check
+- Evidence: harness_check exit 0
+### 14:16 KST — VERIFIED
+- Task: alefrontier-git-0930-1415
+- Summary: Required full verification
+- Evidence: verify exit 0; .test-tmp/hourly-sync-20260928/verify-0930-1415.log
