@@ -11,6 +11,8 @@
 
 ## 에코마케팅 데이터 엔지니어(DE) 신입 지원 준비 (2026-09-30)
 
+- **제출 완료 (2026-09-30, 성찬님 직접 제출).** 이력서·포트폴리오 PDF, 특기(AI 활용 개발·데이터 정합성 검증), 경력 담당업무, 교육 주요내용, 공통 에세이(업무 중 생긴 데이터 의문 → 재직 중 통계·데이터과학 복수 전공 → AI 실험 → 884행 유실 사례, 844자) 입력. 다음: 1차 서류 결과 메일 대기(6주 내 3회 검토).
+
 - 공고: career.echomarketing.co.kr/ko/o/235716, 마감 10/19(화면 표기 08:59/17:59/본문 23:59 혼재 → 10/19 17:59 KST 이전 제출 기준). 6주 동안 3회 서류 검토·조기 마감 가능하므로 1차 검토 전 제출 권장. 이력서 필수, 포트폴리오 선택, 제출 후 수정 불가. 신입 전형이지만 "1년 이상 유관 경력 또는 이에 준하는 경험", 4년제 졸업(예정) 요건.
 - 포트폴리오 보강: `Git_portfolio/data-portfolio/projects/commerce-analytics-engineering-lab`에 광고비(Meta·Google·Naver) 합성 seed 3개, 7일 last-click 귀속, `mart_channel_daily_performance`(ROAS·CPA·CTR), 재집계·귀속·대사·grain·ROAS 테스트 추가. dbt build PASS 97/97(seed 10, 모델 22, 테스트 65), 멱등성 검사 마트 6개 해시 일치. README 갱신. AleFrontier main 커밋 5dda357b 반영.
 - 이력서: `OneDrive/바탕 화면/입사 지원/2026_09/[에코마케팅] 데이터 엔지니어(DE) 신입/안성찬_이력서_에코마케팅.docx` + `pdf/` (2쪽, Word 렌더 확인). 생성 스크립트는 세션 scratchpad에만 있음.
