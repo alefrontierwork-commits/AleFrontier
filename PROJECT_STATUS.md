@@ -9,6 +9,14 @@
 - 근거: `learning/90-day-data-engineering-extreme-qa/reports/2026-09-30/`, `.test-tmp/hourly-sync-20260928/verify-0930-1014.log`, `docs/obsidian-updates/WORK_EVENT_LOG.md`.
 - 제외: 이전 판본·원본 복사본·빌드 중간 파일 221개와 ignored inspection.log는 로컬 보존. 외부 폴더·개인 연락처·고객 원본은 업로드하지 않음.
 
+## 에코마케팅 데이터 엔지니어(DE) 신입 지원 준비 (2026-09-30)
+
+- 공고: career.echomarketing.co.kr/ko/o/235716, 마감 10/19(화면 표기 08:59/17:59/본문 23:59 혼재 → 10/19 17:59 KST 이전 제출 기준). 6주 동안 3회 서류 검토·조기 마감 가능하므로 1차 검토 전 제출 권장. 이력서 필수, 포트폴리오 선택, 제출 후 수정 불가. 신입 전형이지만 "1년 이상 유관 경력 또는 이에 준하는 경험", 4년제 졸업(예정) 요건.
+- 포트폴리오 보강: `Git_portfolio/data-portfolio/projects/commerce-analytics-engineering-lab`에 광고비(Meta·Google·Naver) 합성 seed 3개, 7일 last-click 귀속, `mart_channel_daily_performance`(ROAS·CPA·CTR), 재집계·귀속·대사·grain·ROAS 테스트 추가. dbt build PASS 97/97(seed 10, 모델 22, 테스트 65), 멱등성 검사 마트 6개 해시 일치. README 갱신. 커밋 전.
+- 이력서: `OneDrive/바탕 화면/입사 지원/2026_09/[에코마케팅] 데이터 엔지니어(DE) 신입/안성찬_이력서_에코마케팅.docx` + `pdf/` (2쪽, Word 렌더 확인). 생성 스크립트는 세션 scratchpad에만 있음.
+- PySpark 보강(성찬님 승인): Temurin JDK 17.0.20.1 winget 설치, lab venv에 pyspark 3.5.9. `spark/channel_performance.py`가 원천 seed부터 마트를 재구현해 dbt 결과와 13행 전부 일치(종료 0). 귀속 기간 30일 변형 시 종료 1로 불일치 검출 확인. Delta 테이블 쓰기·Databricks 실행은 미수행. 이력서에 PySpark 교차 검증 1줄 추가, PDF 재생성(2쪽).
+- 미해결: ① 방송대 졸업 예정 시기 확인(요건 충족 여부) ② 공개 포트폴리오 링크 미기재.
+
 ## 시간별 자동 동기화 (2026-09-30 10:13)
 
 - 현재 판정: 23:31 주기에 보류됐던 진행 기록(PROJECT_STATUS.md, WORK_EVENT_LOG.md)을 커밋·푸시함. 지난 1시간 안의 새 작업 파일은 없음(추적 외 파일 최신 수정 2026-09-29 20:39).

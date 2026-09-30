@@ -17,6 +17,7 @@ TABLES = (
     "fct_inventory_daily",
     "mart_daily_commerce_kpi",
     "mart_inventory_health",
+    "mart_channel_daily_performance",
 )
 
 
