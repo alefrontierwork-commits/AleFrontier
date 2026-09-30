@@ -32583,3 +32583,39 @@ This log records observable modification, upload, and verification outcomes; it 
 - Task: alefrontier-git-0930-1415
 - Summary: Required full verification
 - Evidence: verify exit 0; .test-tmp/hourly-sync-20260928/verify-0930-1415.log
+### 14:17 KST — UPLOAD_ATTEMPTED
+- Task: alefrontier-git-0930-1415
+- Summary: Normal push of reviewed local preview config and progress records
+- Evidence: push exit 0; 9c6576ea1f69703543c181919c2bfd1eb2f2a307
+### 14:17 KST — UPLOADED
+- Task: alefrontier-git-0930-1415
+- Summary: Three reviewed files uploaded after required checks passed; external portfolio excluded
+- Evidence: push exit 0; remote main 9c6576ea1f69703543c181919c2bfd1eb2f2a307; https://github.com/alefrontierwork-commits/AleFrontier/commit/9c6576ea1f69703543c181919c2bfd1eb2f2a307
+### 16:21 KST — VERIFY_FAILED
+- Task: alefrontier-git-0930-1618
+- Summary: Harness command was invoked from Commerce Lab directory; relative script path missing
+- Evidence: powershell -File .\scripts\harness_check.ps1 did not run; path not found; exit -196608
+### 16:21 KST — VERIFIED
+- Task: alefrontier-git-0930-1618
+- Summary: Required harness check from repository root
+- Evidence: harness_check exit 0
+### 16:22 KST — VERIFIED
+- Task: alefrontier-git-0930-1618
+- Summary: Required full verification
+- Evidence: verify exit 0; .test-tmp/hourly-sync-20260928/verify-0930-1618.log
+### 16:22 KST — VERIFIED
+- Task: alefrontier-git-0930-1618
+- Summary: Commerce Lab dbt build and idempotency check
+- Evidence: verify_idempotency.py exit 0; .test-tmp/hourly-sync-20260928/commerce-1618.log
+### 17:33 KST ??VERIFIED
+- Task: alefrontier-git-0930-1718
+- Summary: Required harness check passed
+- Evidence: harness_check.ps1 exit 0
+### 17:34 KST ??VERIFIED
+- Task: alefrontier-git-0930-1718
+- Summary: Required full verification passed
+- Evidence: verify.ps1 exit 0; JS 32, formula 132, Python 293+18+1
+### 17:35 KST ??MODIFIED
+- Task: alefrontier-git-0930-1718
+- Summary: Commerce Lab source commit reflected in project status
+- Artifacts: PROJECT_STATUS.md

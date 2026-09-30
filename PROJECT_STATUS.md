@@ -12,10 +12,14 @@
 ## 에코마케팅 데이터 엔지니어(DE) 신입 지원 준비 (2026-09-30)
 
 - 공고: career.echomarketing.co.kr/ko/o/235716, 마감 10/19(화면 표기 08:59/17:59/본문 23:59 혼재 → 10/19 17:59 KST 이전 제출 기준). 6주 동안 3회 서류 검토·조기 마감 가능하므로 1차 검토 전 제출 권장. 이력서 필수, 포트폴리오 선택, 제출 후 수정 불가. 신입 전형이지만 "1년 이상 유관 경력 또는 이에 준하는 경험", 4년제 졸업(예정) 요건.
-- 포트폴리오 보강: `Git_portfolio/data-portfolio/projects/commerce-analytics-engineering-lab`에 광고비(Meta·Google·Naver) 합성 seed 3개, 7일 last-click 귀속, `mart_channel_daily_performance`(ROAS·CPA·CTR), 재집계·귀속·대사·grain·ROAS 테스트 추가. dbt build PASS 97/97(seed 10, 모델 22, 테스트 65), 멱등성 검사 마트 6개 해시 일치. README 갱신. 커밋 전.
+- 포트폴리오 보강: `Git_portfolio/data-portfolio/projects/commerce-analytics-engineering-lab`에 광고비(Meta·Google·Naver) 합성 seed 3개, 7일 last-click 귀속, `mart_channel_daily_performance`(ROAS·CPA·CTR), 재집계·귀속·대사·grain·ROAS 테스트 추가. dbt build PASS 97/97(seed 10, 모델 22, 테스트 65), 멱등성 검사 마트 6개 해시 일치. README 갱신. AleFrontier main 커밋 5dda357b 반영.
 - 이력서: `OneDrive/바탕 화면/입사 지원/2026_09/[에코마케팅] 데이터 엔지니어(DE) 신입/안성찬_이력서_에코마케팅.docx` + `pdf/` (2쪽, Word 렌더 확인). 생성 스크립트는 세션 scratchpad에만 있음.
 - PySpark 보강(성찬님 승인): Temurin JDK 17.0.20.1 winget 설치, lab venv에 pyspark 3.5.9. `spark/channel_performance.py`가 원천 seed부터 마트를 재구현해 dbt 결과와 13행 전부 일치(종료 0). 귀속 기간 30일 변형 시 종료 1로 불일치 검출 확인. Delta 테이블 쓰기·Databricks 실행은 미수행. 이력서에 PySpark 교차 검증 1줄 추가, PDF 재생성(2쪽).
-- 미해결: ① 방송대 졸업 예정 시기 확인(요건 충족 여부) ② 공개 포트폴리오 링크 미기재.
+- 학력: 방송대 2027.02 졸업 예정(성찬님 확인) → "졸업(예정)" 요건 충족, 이력서·PDF 반영.
+- 공개 저장소: `RaphaelAhn/data-portfolio`에 커머스 랩 최신본 반영(커밋 4559503, RaphaelAhn 토큰으로 push, gh 활성 계정은 alefrontierwork-commits 유지). 공개본 단독으로 dbt 97/97·멱등성·PySpark 13행 일치 재확인. 이전 공개본에 없던 로컬 개선(dbt 호출 수정, 벤치마크·기획·가이드 문서)도 함께 반영됨.
+- 노션 DE 포트폴리오(3e7ae94086248028b937d772fd746b1c): 프로젝트 ④ 마케팅 성과 데이터 마트 섹션 추가, 상단 소개(4개)·요약 카드·비교표·연결 문단 갱신.
+- 포트폴리오: `pdf/안성찬_포트폴리오_에코마케팅.pdf` 8쪽(A4, HTML→Edge 인쇄, 링크아/몽구스 템플릿 재사용). 표지 회사명 명시, 마케팅 마트 3쪽 중심 + 이벤트·품질·공시 각 1쪽 + 공고 업무 대응표. 원본 HTML·이력서 생성 스크립트는 지원 폴더 `src/`에 보관. 렌더 8쪽 전부 확인.
+- 이력서 재작성: 노션 기준 4개 프로젝트(마케팅 마트·이벤트·의료 품질·공시 검색) 반영, GitHub·노션 링크 삽입(PDF 링크 동작 확인), 2쪽. 제출 전 노션 페이지가 외부 공개 상태인지 성찬님 확인 필요.
 
 ## 시간별 자동 동기화 (2026-09-30 10:13)
 
