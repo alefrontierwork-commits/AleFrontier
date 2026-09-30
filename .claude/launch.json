@@ -4,14 +4,42 @@
     {
       "name": "schemalens-static",
       "runtimeExecutable": "python",
-      "runtimeArgs": ["-m", "http.server", "4173", "--directory", "competitions/wanted-ai-championship-2026/public"],
+      "runtimeArgs": [
+        "-m",
+        "http.server",
+        "4173",
+        "--directory",
+        "competitions/wanted-ai-championship-2026/public"
+      ],
       "port": 4173
     },
     {
       "name": "linqalpha-portfolio",
       "runtimeExecutable": "python",
-      "runtimeArgs": ["-m", "http.server", "4174", "--bind", "127.0.0.1", "--directory", "C:/Git_portfolio/job-applications/2026-10-linqalpha-data-engineer/portfolio"],
+      "runtimeArgs": [
+        "-m",
+        "http.server",
+        "4174",
+        "--bind",
+        "127.0.0.1",
+        "--directory",
+        "C:/Git_portfolio/job-applications/2026-10-linqalpha-data-engineer/portfolio"
+      ],
       "port": 4174
+    },
+    {
+      "name": "agilesoda-portfolio",
+      "runtimeExecutable": "python",
+      "runtimeArgs": [
+        "-m",
+        "http.server",
+        "4175",
+        "--bind",
+        "127.0.0.1",
+        "--directory",
+        "C:/Git_portfolio/job-applications/2026-10-agilesoda-rag-engineer/portfolio"
+      ],
+      "port": 4175
     }
   ]
 }
