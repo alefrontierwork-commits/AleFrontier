@@ -1,5 +1,14 @@
 # AleFrontier 현재 상태
 
+## 최신 확인: D23 보고서·지원 기록 (2026-09-30)
+
+- 완료 기록: D23 보고서·상태·전송 영수증 4개 파일 확인. 저장된 receipt의 Notion ID와 Gmail ID가 최종 상태와 일치. 독립 산술 1건 통과, 통합 4건 미실행으로 D23은 차단 상태이며 학습을 재개하지 않음.
+- 지원 진행: 기존 문서·이벤트에 플래티어 사용자 직접 제출 기록이 추가됨. 외부 Git_portfolio 산출물은 수집하거나 제출 사실을 외부에서 재검증하지 않음.
+- 검증 변화: 2026-09-30 10:16 필수 verify 재실행 종료 0(Python 293+18+1). 아래 23:31 Qwen 실패와 10:13 미해결 표기는 당시 이력이며, 실패 원인 자체는 미확정. 현재 주기의 검증 결과는 이벤트 로그에 별도 기록.
+- 다음 행동: D23 선행 입력·DB·취소 계약과 정본 일정은 원래 작업에서 판단. 이번 자동화는 기록만 동기화.
+- 근거: `learning/90-day-data-engineering-extreme-qa/reports/2026-09-30/`, `.test-tmp/hourly-sync-20260928/verify-0930-1014.log`, `docs/obsidian-updates/WORK_EVENT_LOG.md`.
+- 제외: 이전 판본·원본 복사본·빌드 중간 파일 221개와 ignored inspection.log는 로컬 보존. 외부 폴더·개인 연락처·고객 원본은 업로드하지 않음.
+
 ## 시간별 자동 동기화 (2026-09-30 10:13)
 
 - 현재 판정: 23:31 주기에 보류됐던 진행 기록(PROJECT_STATUS.md, WORK_EVENT_LOG.md)을 커밋·푸시함. 지난 1시간 안의 새 작업 파일은 없음(추적 외 파일 최신 수정 2026-09-29 20:39).
@@ -228,6 +237,7 @@
 - 2026-09-28: **에비드넷 데이터 엔지니어(원티드 https://www.wanted.co.kr/wd/359557, 상시채용) 지원 준비**. 공고·대조표 `C:\Git_portfolio\job-applications\2026-10-evidnet-data-engineer\`(미커밋). 사용자 결정: SQLD 없음, clinical-quality-pipeline은 "AI와 함께 만든 후속 개선 실험"으로 표기(delivery-event-pipeline 중심), 공백(Embulk·Great Expectations) 모두 보완. GX 완료: `portfolio/clinical-quality-pipeline/gx_check.py` 적재 후 16항목 감사, pytest 39 통과, `evidence/demo.json` 갱신. 같은 날 사용자가 Docker Desktop(WSL2) 설치 → compose tests 39 통과·demo 실행 로그 `evidence/docker-*.log`. Embulk 0.11.5 컨테이너 수집 + `embulk_compare.py`: 직접 입력과 스냅샷 해시 동일(10,008행). 첫 실행에서 병렬 출력 태스크 덮어쓰기로 884행만 남은 유실을 비교가 잡아 `min_output_tasks: 1`로 해결(면접 사례). 남은 것: 커밋 여부 결정, 원티드 소개글·이력서.
   - 같은 날 보강 1~6(사용자 요청): ①원천 건수 control 파일(`hospital_X.rows`, 불일치 시 `SOURCE_ROW_COUNT_MISMATCH`) ②Airflow 3.1.0 실제 실행(`airflow/verify.sh`, 3태스크+GX) ③Digdag 0.10.5+Embulk 워크플로(`digdag/`, 실패 알림·재전송 재실행) ⑤SQL 벡터화 엔진(기본값, Python 엔진은 기준·폴백) — 100만 행 53.1→22.0초, 결과 동일, 스냅샷 해시 정의를 SQL 계산으로 변경(이전 해시와 비교 불가) ⑥`docs/DOMAIN.md`(OMOP 5.4 매핑 격차·가명정보 조문). pytest 48, 모든 evidence 재생성. ④공개 저장소: 사용자 결정 "비공개로 만들고 CI 확인 후 공개". `C:\Git_portfolio\clinical-quality-pipeline`(회사명·로컬 경로 제거, PORTFOLIO.md·AleFrontier 검증 로그 제외, README·VALIDATION·DESIGN 공개본으로 재작성, CI 2작업: pytest + Linux Docker 통합[compose·Embulk 비교·Airflow·Digdag]) 커밋 `f338b2f`. 비공개 저장소 RaphaelAhn/clinical-quality-pipeline 생성됨(비어 있음). 사용자가 RaphaelAhn 토큰에 workflow 권한 추가(현재 gh 활성 계정 RaphaelAhn) → push, CI 1차 실패(Linux에서 Embulk `--user` uid에 passwd 항목이 없어 Java user.home 오류) → `-Duser.home=/tmp`로 수정, 2026-09-29 CI 전 단계 통과(pytest 48 + Linux Docker 통합: compose·Embulk 비교·Airflow·Digdag). 사용자 결정: DOMAIN.md 법령 표에서 "요지(해석)" 칸을 빼고 조문 번호·제목·프로젝트 사실만 남김 → 2026-09-29 **공개 전환 완료** https://github.com/RaphaelAhn/clinical-quality-pipeline (비로그인 접속 200 확인, 최종 커밋 `2d0294c` CI 전 단계 통과). LICENSE 없음(모든 권리 보유). gh 활성 계정은 alefrontierwork-commits로 되돌림(RaphaelAhn 토큰에는 workflow 권한 추가됨). 다음: 설명 연습(핵심 5가지 예상 질문) → 원티드 소개글·이력서.
   - 2026-09-29 원티드 첨부용 포트폴리오: 사용자 요청으로 노션 페이지 + PDF 제작. PDF `C:\Git_portfolio\job-applications\2026-10-evidnet-data-engineer\portfolio\안성찬_데이터엔지니어_포트폴리오.pdf`(A4 6쪽, 1.4MB, 원본 portfolio.html → Edge 헤드리스 변환, GitHub 링크 클릭 가능, 회사명 없음). 노션 비공개 초안 https://app.notion.com/p/3e9ae940862481eda4c7e8c67e66f1aa (위치 미지정 → 아래 통합 후 중복본, 삭제 여부 사용자 확인 대기). 사용자 요청으로 기존 면접관용 노션 "데이터 엔지니어(포트폴리오)"(3e7ae…b1c)를 **한 페이지 통합본**으로 재구성(인쇄·PDF에서 하위 페이지를 볼 수 없으므로): 한눈에 보기(프로젝트 카드 2열·비교 표·두 프로젝트의 연결) → 목차 → 프로젝트 ① 전체(①-1~6) → 프로젝트 ② 전체(9/27 본문 그대로, ②-1~7) → 일하는 방식. mermaid는 인쇄용 텍스트 흐름으로 교체, 원문 오타 "틄"→"튄" 수정. 잠시 만들었던 하위 페이지 2개는 통합 과정에서 휴지통으로 이동. 수치 재계산으로 README "읽기·검증·토큰 40→2.6초"를 "약 37→약 3초"로 정정(`918ef05` push). 앞으로 clinical의 정본은 Git_portfolio 쪽.
+- 2026-09-30: **플래티어 [AI CX사업부문] 데이터 엔지니어(원티드 https://www.wanted.co.kr/wd/362890, 신입~3년 미만, 상시채용) 지원 결정**(사용자). 필수는 경력 3년 미만뿐, 우대는 정보처리기사, 기술 스택 명시 없음. 공고·대조표 `C:\Git_portfolio\job-applications\2026-10-platier-data-engineer\`(미커밋). 전략: 에비드넷 이력서·포트폴리오 재사용 + Commerce Lab 이커머스 마트를 앞세움. 정보처리기사 미보유(사용자 확인). 원티드 이력서 문안 `resume-wanted.md` 작성(검색 로그 파이프라인 1순위, KATKIT 경력 기재). KATKIT 경력 기재 확정(사용자). **2026-09-30 지원 완료**(사용자 직접 제출), `submitted.md` 작성, 서류 결과 대기. 노션 포트폴리오는 보강 없이 제출(Commerce Lab 카드 추가는 선택 사항으로 남김).
 <!-- /current:JOBAPPS -->
 
 <!-- current:MCKINSEY -->

@@ -1,0 +1,16 @@
+{
+  "execution_key": "DEQA-2026-09-30",
+  "status": "blocked_reported",
+  "mail_status": "sent",
+  "notion_status": "verified",
+  "notion_page_id": "3ebae940-8624-814e-9fa1-f35b220008fd",
+  "notion_url": "https://app.notion.com/p/3ebae9408624814e9fa1f35b220008fd",
+  "gmail_message_id": "1a0efe4b0e4df6bf",
+  "started_at": "2026-09-30T10:14:32+09:00",
+  "delivery_confirmed_at": "2026-09-30T10:18:56+09:00",
+  "arithmetic_passed": 1,
+  "arithmetic_failed": 0,
+  "integration_unexecuted": 4,
+  "root_result_verified": true,
+  "next_action": "Confirm canonical plan; recover input, DB and cancellation.v1 prerequisites."
+}
