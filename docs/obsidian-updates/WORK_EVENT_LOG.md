@@ -32421,3 +32421,35 @@ This log records observable modification, upload, and verification outcomes; it 
 - Task: alefrontier-git-2129
 - Summary: Required full verification
 - Evidence: verify exit 0; .test-tmp/hourly-sync-20260928/verify-2129.log
+### 21:33 KST — UPLOAD_ATTEMPTED
+- Task: alefrontier-git-2129
+- Summary: Normal push of final deck and revised progress records
+- Evidence: push exit 0; 7ae36f20507ece77bb011c4eca20576a0ce10b8b
+### 21:33 KST — UPLOADED
+- Task: alefrontier-git-2129
+- Summary: Four reviewed files uploaded after both required checks passed; old deck and build intermediates excluded
+- Evidence: push exit 0; remote main 7ae36f20507ece77bb011c4eca20576a0ce10b8b; https://github.com/alefrontierwork-commits/AleFrontier/commit/7ae36f20507ece77bb011c4eca20576a0ce10b8b
+### 22:30 KST — MODIFIED
+- Task: alefrontier-git-2229
+- Summary: Preserved new application progress records and clarified external-artifact verification boundary
+- Artifacts: PROJECT_STATUS.md
+### 22:30 KST — VERIFIED
+- Task: alefrontier-git-2229
+- Summary: Required harness check
+- Evidence: harness_check exit 0
+### 22:31 KST — VERIFIED
+- Task: alefrontier-git-2229
+- Summary: Required full verification
+- Evidence: verify exit 0; .test-tmp/hourly-sync-20260928/verify-2229.log
+### 23:31 KST — VERIFIED
+- Task: alefrontier-git-2331
+- Summary: Required harness check for stable pending progress records
+- Evidence: harness_check exit 0
+### 23:34 KST — VERIFY_FAILED
+- Task: alefrontier-git-2331
+- Summary: Required full verification
+- Evidence: verify exit 1; .test-tmp/hourly-sync-20260928/verify-2331.log
+### 23:35 KST — MODIFIED
+- Task: alefrontier-git-2331
+- Summary: Recorded required Qwen smoke-test failure and deferred upload; no code or test changes
+- Artifacts: PROJECT_STATUS.md
