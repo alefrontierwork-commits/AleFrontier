@@ -32820,3 +32820,157 @@ This log records observable modification, upload, and verification outcomes; it 
 - Task: alefrontier-git-1001-0024
 - Summary: Required full verification passed after final draft edit
 - Evidence: verify.ps1 exit 0; JS 32, formula 132, Python 293+18+1; .test-tmp/hourly-sync-20260928/verify-1001-0024-final.log
+### 00:40 KST ??UPLOAD_ATTEMPTED
+- Task: alefrontier-git-1001-0024
+- Summary: Normal push of verified due-work record and Budget Tracker internal snapshot
+- Evidence: git push origin main exit 0; commit 5ccc4e66
+### 11:30 KST ??UPLOADED
+- Task: alefrontier-git-1001-0024
+- Summary: Due-work record and Budget Tracker review snapshot uploaded to current upstream
+- Evidence: push exit 0; remote main 5ccc4e66b3ae561225c0fabd948f339836393eae; https://github.com/alefrontierwork-commits/AleFrontier/commit/5ccc4e66b3ae561225c0fabd948f339836393eae
+### 12:09 KST — UPLOAD_ATTEMPTED
+- Task: DEQA-2026-10-01
+- Summary: Reserve daily Notion report row after duplicate checks
+- Artifacts: learning/90-day-data-engineering-extreme-qa/reports/2026-10-01
+### 12:12 KST — MODIFIED
+- Task: DEQA-2026-10-01
+- Summary: Saved blocked report and one-time action panel
+- Artifacts: learning/90-day-data-engineering-extreme-qa/reports/2026-10-01/report.md
+### 12:12 KST — UPLOADED
+- Task: DEQA-2026-10-01
+- Summary: Notion report saved
+- Evidence: 3ecae940-8624-81a1-8596-f898a3e3b352
+### 12:14 KST — MODIFIED
+- Task: DEQA-2026-10-01
+- Summary: Saved query and readback evidence; functional tests unrun
+- Artifacts: learning/90-day-data-engineering-extreme-qa/reports/2026-10-01/evidence.json
+### 12:14 KST — VERIFIED
+- Task: DEQA-2026-10-01
+- Summary: Notion content readback confirmed; not a functional test
+- Evidence: Report section 12 and one-time action panel found in fetch
+### 12:14 KST — UPLOAD_ATTEMPTED
+- Task: DEQA-2026-10-01
+- Summary: Send full daily report after empty Sent search
+- Artifacts: learning/90-day-data-engineering-extreme-qa/reports/2026-10-01/report.md
+### 12:16 KST — MODIFIED
+- Task: DEQA-2026-10-01
+- Summary: Appended delivery receipt preserving report body
+- Artifacts: learning/90-day-data-engineering-extreme-qa/reports/2026-10-01/report.md
+### 12:16 KST — MODIFIED
+- Task: DEQA-2026-10-01
+- Summary: Saved resume state
+- Artifacts: learning/90-day-data-engineering-extreme-qa/reports/2026-10-01/state.json
+### 12:16 KST — UPLOADED
+- Task: DEQA-2026-10-01
+- Summary: Full report delivery confirmed and Notion receipt saved
+- Evidence: Gmail 1a0f5760bb2fd7d9 SENT; Notion 3ecae940-8624-81a1-8596-f898a3e3b352
+### 12:16 KST — VERIFIED
+- Task: DEQA-2026-10-01
+- Summary: Final Notion receipt readback confirmed
+- Evidence: Fetch contains message ID 1a0f5760bb2fd7d9
+### 12:19 KST — MODIFIED
+- Task: 신입 데이터 직무 공고 탐색
+- Summary: 현재 접수 중인 데이터 직무 공고 3건과 검색 조건·근거·지원자 적합 신호를 자체 HTML 보고서로 저장.
+- Artifacts: outputs/job-hunt-skill-data-jobs-20261001.html
+### 12:19 KST — VERIFIED
+- Task: 신입 데이터 직무 공고 탐색
+- Summary: Harness 계약 검사 통과.
+- Evidence: scripts/harness_check.ps1 exit 0: Harness check passed: 10 required artifacts and policy links verified.
+### 12:21 KST — VERIFY_FAILED
+- Task: 신입 데이터 직무 공고 탐색
+- Summary: 저장소 통합 검증은 288 passed, 5 setup errors로 실패 종료.
+- Evidence: scripts/verify.ps1 exit 1; 5 phi-worker/test_auto_commit_snapshot.py fixture setup errors because synthetic git clone commands exit 128 in temp repositories; 288 passed.
+### 12:21 KST — VERIFIED
+- Task: 신입 데이터 직무 공고 탐색
+- Summary: 공고 보고서 정적 검증 통과: 인라인 JS 파싱, 3개 고유 공고 행, 행별 6개 열, 회사명 검색 및 결과 건수 확인.
+- Evidence: Node.js new Function(script) passed; simulated DOM rendered 3 rows with 6 cells each; search SK인텔릭스 returned 1 / 3건.
+### 12:26 KST — MODIFIED
+- Task: 데이터 분석가 공고로 범위 축소
+- Summary: 공고 보고서를 데이터 분석가 신입·인턴 2건만 남기도록 갱신하고 마감일을 재검증해 반영.
+- Artifacts: outputs/job-hunt-skill-data-jobs-20261001.html
+### 12:26 KST — VERIFIED
+- Task: 데이터 분석가 공고로 범위 축소
+- Summary: 분석가 전용 보고서 검증 통과: 인라인 JS 파싱, 2개 공고 행, 6열 일치, 비분석 직무 제거 및 검색 확인.
+- Evidence: Node.js new Function(script) passed; simulated DOM rendered 2 rows with 6 cells each; analyst-only filter and SK인텔릭스 search passed.
+### 12:28 KST — MODIFIED
+- Task: 게임 기획자 채용 공고 일괄 조사
+- Summary: 2026-10-01 공개 채용 공고 후보 보고서를 생성하고 작업 이벤트를 기록함.
+- Artifacts: outputs/job-hunt-game-planner-20261001.html
+- Evidence: 현재 공개 공고의 채용 페이지와 검색 결과를 대조함.
+### 12:29 KST — MODIFIED
+- Task: 게임 기획자 채용 공고 일괄 조사
+- Summary: 보고서 표 열을 명세에 맞춰 조정하고 증거가 명시된 원격 공고의 연봉을 추가함.
+- Artifacts: outputs/job-hunt-game-planner-20261001.html
+- Evidence: 공고 페이지에서 연봉 3,600~3,800만원을 직접 확인함.
+### 12:29 KST — VERIFY_FAILED
+- Task: 게임 기획자 채용 공고 일괄 조사
+- Summary: 첫 정적 검증 시 PowerShell 파이프 입력 파일 인자를 Node가 경로로 잘못 읽어 검증에 도달하지 못함.
+- Evidence: node: ENOENT, attempted C:\AleFrontier\-; 검사 코드 실행 전 입력 인자 오류.
+### 12:29 KST — VERIFY_FAILED
+- Task: 게임 기획자 채용 공고 일괄 조사
+- Summary: HTML 정적 검증이 실패함.
+- Evidence: Node exit code 1.
+### 12:30 KST — MODIFIED
+- Task: 게임 기획자 채용 공고 일괄 조사
+- Summary: HTML 정적 검증용 임시 스크립트를 생성함.
+- Artifacts: outputs/.validate_job_hunt.cjs
+### 12:30 KST — VERIFY_FAILED
+- Task: 게임 기획자 채용 공고 일괄 조사
+- Summary: HTML 정적 검증 실패.
+- Evidence: Node exit code 1.
+### 12:30 KST — VERIFIED
+- Task: 게임 기획자 채용 공고 일괄 조사
+- Summary: HTML 정적 검증 통과: JS 구문, 18개 후보, 6열, 검색 대상, HTTPS 링크 확인.
+- Evidence: Node exit 0; inline script parsed; 18 job records; 6 table headers; records searchable; 18 HTTPS job links.
+### 12:31 KST ??MODIFIED
+- Task: alefrontier-git-1001-1229
+- Summary: D24 차단 보고와 채용 공고 신규 산출물의 동기화 상태·제외 사유를 기록
+- Artifacts: PROJECT_STATUS.md
+### 12:32 KST ??VERIFIED
+- Task: alefrontier-git-1001-1229
+- Summary: Required harness check result
+- Evidence: scripts/harness_check.ps1 exit 0; console output recorded in hourly sync
+### 12:32 KST — MODIFIED
+- Task: 데이터 분석가 공고 플랫폼 조사
+- Summary: 플랫폼 8곳 점검 결과와 확인된 공고를 기존 보고서에 반영
+- Artifacts: outputs/job-hunt-skill-data-jobs-20261001.html
+### 12:32 KST — VERIFY_FAILED
+- Task: 데이터 분석가 공고 플랫폼 조사
+- Summary: 첫 HTML 정적 확인 실패: 검사 스크립트의 정규식 패턴이 JOBS 블록을 찾지 못함
+- Evidence: Node.js check exited 1 with JOBS block missing; report content not implicated
+### 12:32 KST — VERIFY_FAILED
+- Task: 데이터 분석가 공고 플랫폼 조사
+- Summary: 대체 HTML 정적 확인 실패
+- Evidence: Node.js check exited nonzero
+### 12:32 KST — VERIFIED
+- Task: 데이터 분석가 공고 플랫폼 조사
+- Summary: HTML 공고 데이터와 플랫폼별 점검 내용 검증 통과
+- Evidence: Node.js 정적 확인: 공고 3건 파싱, 8개 플랫폼 섹션 확인
+### 12:33 KST ??VERIFIED
+- Task: alefrontier-git-1001-1229
+- Summary: Required full verification result
+- Evidence: scripts/verify.ps1 exit 0; .test-tmp/hourly-sync-20260928/verify-1001-1229.log
+### 12:33 KST ??MODIFIED
+- Task: alefrontier-git-1001-1229
+- Summary: 실제 pull·harness·verify 결과와 다음 동기화 행동을 상태 문서에 반영
+- Artifacts: PROJECT_STATUS.md
+### 12:33 KST ??VERIFIED
+- Task: alefrontier-git-1001-1229
+- Summary: Final required harness check after status edit
+- Evidence: scripts/harness_check.ps1 exit 0
+### 12:34 KST ??VERIFIED
+- Task: alefrontier-git-1001-1229
+- Summary: Final required full verification after status edit
+- Evidence: scripts/verify.ps1 exit 0; .test-tmp/hourly-sync-20260928/verify-1001-1229-final.log
+### 12:35 KST ??MODIFIED
+- Task: alefrontier-git-1001-1229
+- Summary: 공고 HTML 마지막 빈 줄을 정리해 staged whitespace 오류를 해소
+- Artifacts: outputs/job-hunt-game-planner-20261001.html
+### 12:35 KST ??VERIFIED
+- Task: alefrontier-git-1001-1229
+- Summary: Final harness check after HTML whitespace edit
+- Evidence: scripts/harness_check.ps1 exit 0
+### 12:36 KST ??VERIFIED
+- Task: alefrontier-git-1001-1229
+- Summary: Final full verification after HTML whitespace edit
+- Evidence: scripts/verify.ps1 exit 0; .test-tmp/hourly-sync-20260928/verify-1001-1229-html-final.log
