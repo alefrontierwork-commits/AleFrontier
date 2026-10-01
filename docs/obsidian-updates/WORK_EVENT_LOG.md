@@ -33042,3 +33042,23 @@ This log records observable modification, upload, and verification outcomes; it 
 - Task: alefrontier-git-1001-1429
 - Summary: Final full verification after status result edit
 - Evidence: scripts/verify.ps1 exit 0; .test-tmp/hourly-sync-20260928/verify-1001-1429-final.log
+### 14:45 KST ??UPLOAD_ATTEMPTED
+- Task: alefrontier-git-1001-1429
+- Summary: Normal push of verified job search and Marble import records
+- Evidence: git push origin main exit 0; local commit a1a109c7f1688911578c9e8bb2e1140d13b975ad
+### 14:45 KST ??UPLOADED
+- Task: alefrontier-git-1001-1429
+- Summary: Verified job search and Marble import record upload confirmed
+- Evidence: git push origin main exit 0; remote main a1a109c7f1688911578c9e8bb2e1140d13b975ad; https://github.com/alefrontierwork-commits/AleFrontier/commit/a1a109c7f1688911578c9e8bb2e1140d13b975ad
+### 20:32 KST ??MODIFIED
+- Task: alefrontier-git-1001-2031
+- Summary: 플린트 지원 저장 기록과 이번 동기화의 외부 검증 범위를 구분
+- Artifacts: PROJECT_STATUS.md
+### 20:33 KST ??VERIFIED
+- Task: alefrontier-git-1001-2031
+- Summary: Required harness check after status record update
+- Evidence: scripts/harness_check.ps1 exit 0
+### 20:34 KST ??VERIFIED
+- Task: alefrontier-git-1001-2031
+- Summary: Required full verification of current status record
+- Evidence: scripts/verify.ps1 exit 0; .test-tmp/hourly-sync-20260928/verify-1001-2031.log
