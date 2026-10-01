@@ -32974,3 +32974,71 @@ This log records observable modification, upload, and verification outcomes; it 
 - Task: alefrontier-git-1001-1229
 - Summary: Final full verification after HTML whitespace edit
 - Evidence: scripts/verify.ps1 exit 0; .test-tmp/hourly-sync-20260928/verify-1001-1229-html-final.log
+### 12:37 KST ??UPLOAD_ATTEMPTED
+- Task: alefrontier-git-1001-1229
+- Summary: Normal push of verified D24 blocked report and job search outputs
+- Evidence: git push origin main exit 0; local commit 5133b525f0375ab025f25e0488703b160df82d35
+### 12:37 KST ??UPLOADED
+- Task: alefrontier-git-1001-1229
+- Summary: D24 blocked report and job search output upload confirmed
+- Evidence: git push origin main exit 0; remote main 5133b525f0375ab025f25e0488703b160df82d35; https://github.com/alefrontierwork-commits/AleFrontier/commit/5133b525f0375ab025f25e0488703b160df82d35
+### 13:50 KST ??MODIFIED
+- Task: 정규직 채용 전수조사 재확인
+- Summary: 마감·고용형태·경력 요건을 확인한 정규직 채용 후보 보고서를 저장
+- Artifacts: outputs/job-hunt-fulltime-recheck-20261001.html
+### 13:50 KST ??VERIFY_FAILED
+- Task: 정규직 채용 전수조사 재확인
+- Summary: 보고서 정적검증 명령이 PowerShell 인용 오류로 실행되지 못함
+- Evidence: Node 검사 코드에 포함된 따옴표가 PowerShell에서 구문 오류를 일으켜 검사 전 중단
+### 13:50 KST ??VERIFIED
+- Task: 정규직 채용 전수조사 재확인
+- Summary: 채용 보고서 정적 검증 통과
+- Evidence: Node: inline JavaScript parses; 10 unique job records; searchable fields and filters present
+### 13:51 KST ??VERIFIED
+- Task: 정규직 채용 전수조사 재확인
+- Summary: 저장소 harness_check 통과
+- Evidence: scripts/harness_check.ps1 exit 0; 10 required artifacts and policy links verified
+### 13:51 KST ??VERIFY_FAILED
+- Task: 정규직 채용 전수조사 재확인
+- Summary: 전체 저장소 검증 실패, 288 passed와 5 Git clone fixture setup errors
+- Evidence: scripts/verify.ps1 exit 1; 5 tests in phi-worker/test_auto_commit_snapshot.py failed at fixture setup because git clone returned 128; other 288 tests passed
+### 13:53 KST ??MODIFIED
+- Task: AshCity Marble import setup
+- Summary: Added Marble mesh and Gaussian-splat import workflow plus an Incoming staging folder
+- Artifacts: 'outputs/openworld_lowpoly_20260928/AshCity/MARBLE_IMPORT.md','outputs/openworld_lowpoly_20260928/AshCity/Content/Marble/Incoming/.gitkeep'
+### 13:53 KST ??VERIFIED
+- Task: AshCity Marble import setup
+- Summary: harness_check passed
+- Evidence: powershell -NoProfile -ExecutionPolicy Bypass -File .\scripts\harness_check.ps1: exit 0; 10 required artifacts and policy links verified
+### 13:54 KST ??VERIFY_FAILED
+- Task: AshCity Marble import setup
+- Summary: verify.ps1 failed in five existing Git snapshot tests during temporary-repository setup
+- Evidence: powershell -NoProfile -ExecutionPolicy Bypass -File .\scripts\verify.ps1: harness and product gates passed; pytest 288 passed, 5 errors; Git clone exited 128 in phi-worker/test_auto_commit_snapshot.py fixture; overall exit 1
+### 14:01 KST ??VERIFY_FAILED
+- Task: AshCity Marble import setup
+- Summary: Focused rerun reproduced the pre-existing snapshot-test fixture failure at local git clone setup
+- Evidence: phi-worker.venv python -m pytest phi-worker/test_auto_commit_snapshot.py -q -x -p no:cacheprovider: 1 setup error, git clone exit 128; no Marble export present under outputs in .ply, .spz, .splat, .glb, .gltf, .fbx, .obj formats except unrelated existing project FBX assets
+### 14:41 KST ??MODIFIED
+- Task: alefrontier-git-1001-1429
+- Summary: 새 채용 조사·Marble 준비와 기존 검증 실패를 구분해 상태 기록
+- Artifacts: PROJECT_STATUS.md
+### 14:41 KST ??VERIFIED
+- Task: alefrontier-git-1001-1429
+- Summary: Required harness check after status update
+- Evidence: scripts/harness_check.ps1 exit 0
+### 14:42 KST ??VERIFIED
+- Task: alefrontier-git-1001-1429
+- Summary: Required full verification of current repository
+- Evidence: scripts/verify.ps1 exit 0; .test-tmp/hourly-sync-20260928/verify-1001-1429.log
+### 14:43 KST ??MODIFIED
+- Task: alefrontier-git-1001-1429
+- Summary: 필수 검증 재실행 통과를 이전 실패와 구분해 상태 문서에 반영
+- Artifacts: PROJECT_STATUS.md
+### 14:43 KST ??VERIFIED
+- Task: alefrontier-git-1001-1429
+- Summary: Final harness check after status result edit
+- Evidence: scripts/harness_check.ps1 exit 0
+### 14:44 KST ??VERIFIED
+- Task: alefrontier-git-1001-1429
+- Summary: Final full verification after status result edit
+- Evidence: scripts/verify.ps1 exit 0; .test-tmp/hourly-sync-20260928/verify-1001-1429-final.log

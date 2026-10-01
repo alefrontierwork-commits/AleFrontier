@@ -1,5 +1,12 @@
 # AleFrontier 현재 상태
 
+## 2026-10-01 자동 동기화: 채용 재확인·AshCity Marble 가져오기 준비
+
+- 완료 기록: 저장된 정규직 채용 후보 재확인 HTML에는 공개 공고 9건(게임 7·데이터 2), 별도 확인 1건, 경력 조건 제외 2건이 정리되어 있다. 이는 작업 시점의 조사 기록이며 이번 동기화가 공고를 새로 조회하거나 지원서를 제출한 것은 아니다. 근거: `outputs/job-hunt-fulltime-recheck-20261001.html` 및 `docs/obsidian-updates/WORK_EVENT_LOG.md`.
+- 진행 중: AshCity에 Marble 메쉬·Gaussian splat 가져오기 절차 문서와 Incoming 보관 폴더만 추가되었다. 사용자 제공 Marble export, 호환 splat 렌더러, 실제 UE 가져오기·배치 검증은 아직 없다. 근거: `outputs/openworld_lowpoly_20260928/AshCity/MARBLE_IMPORT.md`, `outputs/openworld_lowpoly_20260928/AshCity/Content/Marble/Incoming/.gitkeep`.
+- 검증: Marble 작업의 13:54 필수 verify는 임시 Git clone fixture 5건 오류로 종료 1(288 passed, 5 errors), 집중 재실행도 실패했다. 이번 동기화에서 현재 파일 기준 harness_check 종료 0, verify 종료 0(JS 32·수식 132·Python 293+18+1)으로 통과했다. 과거 실패 기록은 보존하며 원인 자체는 미확정이다. 근거: `.test-tmp/hourly-sync-20260928/verify-1001-1429.log`.
+- 제외: 지난 업로드 영수증만으로 빈 커밋을 만들지 않는다. 외부 도구 응답 원문인 D24 evidence.json과 기존 포트폴리오 이전 판본·원본·빌드 중간 파일은 로컬 보존한다. 삭제 전파 없음.
+- 다음 행동: 필수 검증이 모두 통과한 경우에만 검토한 HTML·가져오기 안내·빈 폴더 표식·상태·이벤트 기록을 명시적으로 stage하고 origin/main에 일반 push한 뒤 원격 SHA를 확인한다. 실패가 지속되면 업로드를 보류하고 차단 근거를 유지한다.
 ## 2026-10-01 자동 동기화: D24 차단 보고·채용 공고 탐색
 
 - 완료 기록: D24 학습 보고서와 상태 기록은 일정 행·선행 DB/취소 계약 근거 부족으로 기능 테스트 4건 미실행, 최종 차단이다. 저장된 상태에는 본인 대상 보고 전달과 Notion 기록 영수증이 있으나 이번 동기화가 외부 전달을 재실행하거나 기능을 검증한 것은 아니다.
