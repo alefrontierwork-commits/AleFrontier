@@ -1,0 +1,191 @@
+{
+  "status": "PASS",
+  "total": 46,
+  "checks": [
+    {
+      "name": "18 editable slides",
+      "passed": true
+    },
+    {
+      "name": "scope and authorship explicit",
+      "passed": true
+    },
+    {
+      "name": "native text retained",
+      "passed": true
+    },
+    {
+      "name": "18 PDF pages",
+      "passed": true
+    },
+    {
+      "name": "PDF Korean selectable text",
+      "passed": true
+    },
+    {
+      "name": "page 1 landscape",
+      "passed": true
+    },
+    {
+      "name": "page 2 landscape",
+      "passed": true
+    },
+    {
+      "name": "page 3 landscape",
+      "passed": true
+    },
+    {
+      "name": "page 4 landscape",
+      "passed": true
+    },
+    {
+      "name": "page 5 landscape",
+      "passed": true
+    },
+    {
+      "name": "page 6 landscape",
+      "passed": true
+    },
+    {
+      "name": "page 7 landscape",
+      "passed": true
+    },
+    {
+      "name": "page 8 landscape",
+      "passed": true
+    },
+    {
+      "name": "page 9 landscape",
+      "passed": true
+    },
+    {
+      "name": "page 10 landscape",
+      "passed": true
+    },
+    {
+      "name": "page 11 landscape",
+      "passed": true
+    },
+    {
+      "name": "page 12 landscape",
+      "passed": true
+    },
+    {
+      "name": "page 13 landscape",
+      "passed": true
+    },
+    {
+      "name": "page 14 landscape",
+      "passed": true
+    },
+    {
+      "name": "page 15 landscape",
+      "passed": true
+    },
+    {
+      "name": "page 16 landscape",
+      "passed": true
+    },
+    {
+      "name": "page 17 landscape",
+      "passed": true
+    },
+    {
+      "name": "page 18 landscape",
+      "passed": true
+    },
+    {
+      "name": "18 native PowerPoint renders",
+      "passed": true
+    },
+    {
+      "name": "slide-01 has rendered dimensions",
+      "passed": true
+    },
+    {
+      "name": "slide-02 has rendered dimensions",
+      "passed": true
+    },
+    {
+      "name": "slide-03 has rendered dimensions",
+      "passed": true
+    },
+    {
+      "name": "slide-04 has rendered dimensions",
+      "passed": true
+    },
+    {
+      "name": "slide-05 has rendered dimensions",
+      "passed": true
+    },
+    {
+      "name": "slide-06 has rendered dimensions",
+      "passed": true
+    },
+    {
+      "name": "slide-07 has rendered dimensions",
+      "passed": true
+    },
+    {
+      "name": "slide-08 has rendered dimensions",
+      "passed": true
+    },
+    {
+      "name": "slide-09 has rendered dimensions",
+      "passed": true
+    },
+    {
+      "name": "slide-10 has rendered dimensions",
+      "passed": true
+    },
+    {
+      "name": "slide-11 has rendered dimensions",
+      "passed": true
+    },
+    {
+      "name": "slide-12 has rendered dimensions",
+      "passed": true
+    },
+    {
+      "name": "slide-13 has rendered dimensions",
+      "passed": true
+    },
+    {
+      "name": "slide-14 has rendered dimensions",
+      "passed": true
+    },
+    {
+      "name": "slide-15 has rendered dimensions",
+      "passed": true
+    },
+    {
+      "name": "slide-16 has rendered dimensions",
+      "passed": true
+    },
+    {
+      "name": "slide-17 has rendered dimensions",
+      "passed": true
+    },
+    {
+      "name": "slide-18 has rendered dimensions",
+      "passed": true
+    },
+    {
+      "name": "engine_review.json PASS",
+      "passed": true
+    },
+    {
+      "name": "runtime_walk.json PASS",
+      "passed": true
+    },
+    {
+      "name": "territory_collision.json PASS",
+      "passed": true
+    },
+    {
+      "name": "13 walking samples",
+      "passed": true
+    }
+  ],
+  "scope": "file structure, text, rendered page availability and engine evidence consistency; visual review separate"
+}

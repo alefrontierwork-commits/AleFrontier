@@ -33269,3 +33269,11 @@ This log records observable modification, upload, and verification outcomes; it 
 - Task: alefrontier-git-1002-2318
 - Summary: Final full verification after D25 status note
 - Evidence: scripts/verify.ps1 exit 0; .test-tmp/hourly-sync-20260928/verify-1002-2318-final.log
+### 23:24 KST ??UPLOAD_ATTEMPTED
+- Task: alefrontier-git-1002-2318
+- Summary: Normal push of verified D25 blocked report and status record
+- Evidence: git push origin main exit 0; local commit cb09101b52332ed992ff10d5a4a45c17ba94e4f9
+### 23:24 KST ??UPLOADED
+- Task: alefrontier-git-1002-2318
+- Summary: D25 blocked report and status record upload confirmed
+- Evidence: git push origin main exit 0; remote main cb09101b52332ed992ff10d5a4a45c17ba94e4f9; https://github.com/alefrontierwork-commits/AleFrontier/commit/cb09101b52332ed992ff10d5a4a45c17ba94e4f9

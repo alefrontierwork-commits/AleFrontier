@@ -1,0 +1,12 @@
+{"schema":"openai.presentation.layout/v5","unit":"px","slide":{"id":"sl/85xzh8","index":0,"layout":{"id":"ly/sf6lk3ix","name":"Blank"},"backgroundColor":"rgba(255,255,255,1)","position":{"left":0,"top":0,"width":1600,"height":900}},
+"elements":[
+{"id":"sh/94rul0vm","kind":"textbox","name":"target","position":{"left":76,"top":58,"width":640,"height":32},"text":"KRAFTON  /  PUBG PC  /  PREMIUM ECONOMY PLANNING","style":{"fontSize":17,"typeface":"Malgun Gothic","color":"#087F83","bold":true,"alignment":"left"},"geometry":"rect","lineWidth":0},
+{"id":"sh/m10valcb","kind":"textbox","name":"cover-title","position":{"left":76,"top":170,"width":650,"height":248},"text":"플레이 경험을\n설계와 검증으로\n이어 온 기획자","style":{"fontSize":62,"typeface":"Malgun Gothic","color":"#102B42","bold":true,"alignment":"left"},"geometry":"rect","lineWidth":0},
+{"id":"sh/729cjqdg","kind":"textbox","name":"cover-subtitle","position":{"left":80,"top":470,"width":590,"height":98},"text":"모바일 MMORPG 레벨·콘텐츠 기획\n2021.03–2026.03  |  5년","style":{"fontSize":25,"typeface":"Malgun Gothic","color":"#32495A","alignment":"left"},"geometry":"rect","lineWidth":0},
+{"id":"sh/w72dgfud","kind":"textbox","name":"cover-context","position":{"left":80,"top":665,"width":590,"height":39},"text":"지원 직무  ·  유료화 기획자","style":{"fontSize":23,"typeface":"Malgun Gothic","color":"#627584","bold":true,"alignment":"left"},"geometry":"rect","lineWidth":0},
+{"id":"im/wbe18fm1","kind":"image","position":{"left":716,"top":104,"width":808,"height":676},"fit":"contain","alt":"원본 지형과 경로 작업 이미지"},
+{"id":"sh/u5kve5c7","kind":"textbox","name":"cover-credit","position":{"left":716,"top":795,"width":800,"height":30},"text":"경력 이미지  |  지형·경로 사례","style":{"fontSize":16,"typeface":"Malgun Gothic","color":"#627584","alignment":"left"},"geometry":"rect","lineWidth":0},
+{"id":"sh/v6tcnads","kind":"shape","name":"footer-rule","position":{"left":76,"top":850,"width":1448,"height":1.5},"geometry":"rect","fillColor":"#D5DEE5","lineWidth":0},
+{"id":"sh/4v2dkfu9","kind":"textbox","name":"footer-label","position":{"left":76,"top":865,"width":1270,"height":24},"text":"PUBG PC 유료화 기획 지원 포트폴리오  ·  경력과 제안 과제 구분","style":{"fontSize":14,"typeface":"Malgun Gothic","color":"#627584","alignment":"left"},"geometry":"rect","lineWidth":0},
+{"id":"sh/5wvutkbu","kind":"textbox","name":"page-number","position":{"left":1442,"top":862,"width":82,"height":28},"text":"01 / 10","style":{"fontSize":15,"typeface":"Malgun Gothic","color":"#627584","bold":true,"alignment":"right"},"geometry":"rect","lineWidth":0}
+]}
