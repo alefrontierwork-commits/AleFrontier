@@ -34447,3 +34447,29 @@ This log records observable modification, upload, and verification outcomes; it 
 - Task: obsidian-mirror-rule
 - Summary: Harness check 통과 (verify.ps1 전체 미실행)
 - Evidence: scripts/harness_check.ps1: passed
+
+### 01:19 KST — MODIFIED
+- Task: laptop-hourly-automation
+- Summary: Changed existing laptop automation from every 3 hours to every hour; retained Obsidian-before-commit and push workflow
+- Artifacts: C:\Users\ahnse\.codex\automations\alefrontier-3\automation.toml
+- Evidence: automation_update returned ACTIVE success
+### 01:19 KST — VERIFIED
+- Task: laptop-hourly-automation
+- Summary: Harness check passed
+- Evidence: scripts/harness_check.ps1 exit 0
+### 01:21 KST — VERIFIED
+- Task: laptop-hourly-automation
+- Summary: Required verification passed after hourly schedule change
+- Evidence: scripts/verify.ps1 exit 0; JS 32, formula parity 132, Python 293+18+1 passed; saved schedule ACTIVE hourly
+### 01:30 KST — MODIFIED
+- Task: laptop-hourly-e2e
+- Summary: Fixed automation branch gate from obsolete baseline branch to main and pinned expected origin; excluded local personal settings
+- Artifacts: C:\Users\ahnse\.codex\automations\alefrontier-3\automation.toml
+### 01:34 KST — VERIFIED
+- Task: hourly-status-sync
+- Summary: harness_check, verify 통과(수동 시험 실행)
+- Evidence: harness_check exit 0; verify exit 0
+### 01:34 KST — MODIFIED
+- Task: hourly-status-sync
+- Summary: 시간별 규칙에 검증·Obsidian 기록 단계 추가 후 시험 실행
+- Artifacts: PROJECT_STATUS.md
