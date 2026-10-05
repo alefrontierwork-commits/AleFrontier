@@ -34381,3 +34381,36 @@ This log records observable modification, upload, and verification outcomes; it 
 - Task: hourly-sync 2026-10-06
 - Summary: Harness check 통과 (verify.ps1 전체는 미실행)
 - Evidence: scripts/harness_check.ps1: passed; 10 required artifacts and policy links verified.
+
+## 2026-10-06
+
+### 01:04 KST — MODIFIED
+- Task: automation-obsidian-before-push
+- Summary: Updated active 3-hour automation to save and reread Obsidian work details before commit and push, then record actual outcomes.
+- Artifacts: C:\Users\ahnse\.codex\automations\alefrontier-3\automation.toml
+- Evidence: automation_update returned ACTIVE and success
+### 01:04 KST — VERIFIED
+- Task: automation-obsidian-before-push
+- Summary: Harness check
+- Evidence: scripts/harness_check.ps1 exit 0
+### 01:04 KST — VERIFY_FAILED
+- Task: automation-obsidian-before-push
+- Summary: Repository verification blocked by directory access
+- Evidence: scripts/verify.ps1 exit 1; product tests passed; Access denied creating .test-tmp/pytest directory
+### 01:07 KST — VERIFIED
+- Task: automation-obsidian-before-push
+- Summary: Repository verification passed on retry outside sandbox
+- Evidence: scripts/verify.ps1 exit 0; JS 32, formula parity 132, Python 293+18+1 passed; initial directory access failure retained
+### 01:12 KST — MODIFIED
+- Task: automation-obsidian-source-records
+- Summary: Added pre-commit Obsidian copies of scoped PROJECT_STATUS and WORK_EVENT_LOG record bodies with readback and deduplication
+- Artifacts: C:\Users\ahnse\.codex\automations\alefrontier-3\automation.toml
+- Evidence: automation_update success ACTIVE
+### 01:12 KST — VERIFIED
+- Task: automation-obsidian-source-records
+- Summary: Harness and persisted automation instruction checks passed
+- Evidence: scripts/harness_check.ps1 exit 0; saved automation prompt exactly matches submitted prompt
+### 01:14 KST — VERIFIED
+- Task: automation-obsidian-source-records
+- Summary: Required repository verification passed after automation update
+- Evidence: scripts/verify.ps1 exit 0; JS 32, formula parity 132, Python 293+18+1 passed

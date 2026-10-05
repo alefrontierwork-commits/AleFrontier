@@ -1,5 +1,9 @@
 # AleFrontier 현재 상태
 
+## 2026-10-06 01:12 자동 동기화 (로그 병합)
+
+- 변경: `docs/obsidian-updates/WORK_EVENT_LOG.md`에 10/03 D26 업로드 기록·10/05 D28 G2 회고 이벤트 항목이 병합됐다. autostash 충돌 마커는 양쪽 내용을 모두 보존하는 방식으로 제거했다. 다른 파일 변경 없음.
+
 ## 2026-10-06 01:30 자동 동기화 (D26 증거·D28 회고·Ash City 서사/Outant 포트폴리오)
 
 - 진행: D26 차단 보고의 Notion readback 증거(`learning/90-day-data-engineering-extreme-qa/reports/2026-10-03/evidence.json`)와 업로드 로그를 반영했다. D28 G2 회고(`reports/2026-10-05/report.md`, `state.json`)가 생성됐고 판정은 **G2_HOLD**(적재·집계 보류, 기능 테스트 미실행, 메일은 발송 완료이므로 재발송 금지). 90일 계획 3문서(`01-project-plan`·`02-technical-analysis`·`03-implementation-plan`)에 D28 회고 절이 추가됐다.
