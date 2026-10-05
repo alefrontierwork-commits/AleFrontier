@@ -9,6 +9,7 @@
 - 진행: D26 차단 보고의 Notion readback 증거(`learning/90-day-data-engineering-extreme-qa/reports/2026-10-03/evidence.json`)와 업로드 로그를 반영했다. D28 G2 회고(`reports/2026-10-05/report.md`, `state.json`)가 생성됐고 판정은 **G2_HOLD**(적재·집계 보류, 기능 테스트 미실행, 메일은 발송 완료이므로 재발송 금지). 90일 계획 3문서(`01-project-plan`·`02-technical-analysis`·`03-implementation-plan`)에 D28 회고 절이 추가됐다.
 - 신규 문서: `docs/ashcity-narrative-sample.md`(세계관·서사 샘플 초안, 성찬님 확인 전), `docs/ashcity-rules-summary.md`, `docs/mistil-gray-prototype-spec.md`(수치는 시작값). `outputs/outant_portfolio_20261005/create_portfolio.cjs`는 Outant 포트폴리오 덱 생성 스크립트다.
 - 보류 조건 유지: D05/D06 보류와 10/16 증거 검토는 해제하지 않았다. 다음 행동: 정본 일정 정리, Outant·Gray 서류는 성찬님 검토 후 직접 제출.
+- 규칙 변경(2026-10-06): `scripts/log_obsidian_event.ps1`가 WORK_EVENT_LOG 기록을 repo 로그와 실제 Obsidian Vault(`OneDrive/문서/Obsidian Vault/AleFrontier/0. AleFrontier/WORK_EVENT_LOG.md`)에 동시에 남긴다. 볼트 실패는 경고만 하고 repo 로그는 유지. 근거: `AGENTS.md`, 스크립트.
 - 근거: `docs/obsidian-updates/WORK_EVENT_LOG.md`(옵시디언 이벤트 기록), `git log`. 이 동기화는 외부 서비스를 재조회하거나 발송하지 않았다.
 
 ## 2026-10-06 01:02 자동 동기화 (충돌 정리)
