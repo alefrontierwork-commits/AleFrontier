@@ -23,9 +23,9 @@ The workbook previously called the last ratio “Savings Rate.” That label was
 ## Workbook mapping
 
 - `Transactions!A7:F1005` contains inputs; `G` calculates the month and `I` flags invalid entries. Valid input rows are limited to 7–1005. A flagged row must be resolved before trusting dashboard totals.
-- `Dashboard!B3` chooses the KPI month. By default it uses the end of the latest transaction month; the saved example resolves to 2026-08-31.
-- `Dashboard!A6`, `C6`, `E6`, and `G6` show income, expenses, net cash flow, and the residual cash ratio. `A6` and `C6` use `SUMIFS` filtered by transaction type and month. `E6=A6-C6`; `G6=IFERROR(E6/A6,0)`.
-- `Dashboard!C12:C21` totals expense transactions by category for the selected month. `D12:D21` subtracts actuals from budgets; `E12:E21` divides actuals by budgets and displays zero if the denominator is zero.
+- `Dashboard!B3` chooses the KPI month. By default it uses the end of the latest transaction month; the saved example resolves to 2026-08-31. With no transaction dates it stays blank.
+- `Dashboard!A6`, `C6`, `E6`, and `G6` show income, expenses, net cash flow, and the residual cash ratio. `A6` and `C6` use `SUMIFS` filtered by transaction type and month. `E6=A6-C6`; `G6` is `E6/A6`, or `No income` when income is zero.
+- `Dashboard!C12:C21` totals expense transactions by category for the selected month. `D12:D21` subtracts actuals from budgets; `E12:E21` divides actuals by budgets; with a zero budget it shows 0 when nothing was spent and `No budget` when spending exists.
 - `Monthly Summary!B7:F18` presents a 12-month window. `B4` can override its end month independently of `Dashboard!B3`. It computes monthly income, expenses, net cash flow, total expense budget, and budget variance. The August row is row 18 in the saved example.
 - The expense mix chart reads `Dashboard!A12:A21` and `C12:C21`; the trend chart reads the monthly summary's chart helper range. The screenshot is a visual snapshot, not a recalculation engine.
 

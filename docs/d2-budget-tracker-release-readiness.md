@@ -23,3 +23,12 @@ The limited synthetic portfolio candidate is technically ready for a publication
 1. With user approval, the optional Apps Script was saved in the private [D-2 Budget Tracker Validation script project](https://script.google.com/u/0/home/projects/1VxYD0R_6Pt_AdLXT-i_48jlb08nl-2ccubP02SN9LC1zLHsFRqaQKPrn/edit). Reloading the sheet displayed all three Budget Tracker menu items. `Refresh Dashboard` then requested Google authorization. The permission review window did not become available in the in-app browser, so execution was cancelled; no successful script run or quick-entry transaction is claimed. Local script tests passed, but the optional runtime and authorization flow remain unverified. Do not publish the Standard or Premium sales claim until this is exercised.
 2. A human must approve the exact public GitHub destination and final candidate before creating a repository or posting. The sales listing and pricing require a separate approval after the live optional script check.
 3. The current portfolio candidate is private. Re-run the clean-copy and prepublication checks immediately before any external posting.
+
+## Addendum — 2026-09-28
+
+The workbook was regenerated with four edge-case formula fixes (KAN-4, see
+`products/02-budget-tracker/B3_RECALC_BOUNDARY_RECORD.md`). The saved workbook
+SHA-256 is now `1D8EA57112EDB1A61912CFBC7C5E3266C8543644998D30B014D2B68E5AC783C3`; the hash and native Google Sheets evidence above refer to
+the previous file. Re-import and re-check in Google Sheets before relying on the
+live-validation claim. Local recalculation, portfolio recalculation, and
+`verify/prepublish.ps1` pass on the new file.

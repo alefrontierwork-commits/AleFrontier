@@ -48,7 +48,7 @@ def main():
     assert abs(dashboard["G6"].value - 2252 / 5475) < 1e-12
     assert dashboard["B3"].value.strftime("%Y-%m-%d") == "2026-08-31"
     assert [formulas["Dashboard"][cell].value for cell in ("E6", "G6", "D12", "E12")] == [
-        "=A6-C6", "=IFERROR(E6/A6,0)", "=B12-C12", "=IFERROR(C12/B12,0)"
+        "=A6-C6", '=IF(A6=0,"No income",E6/A6)', "=B12-C12", '=IF(B12=0,IF(C12=0,0,"No budget"),C12/B12)'
     ]
     assert [values["Monthly Summary"][cell].value for cell in ("B18", "C18", "D18", "E18", "F18")] == [
         5475, 3223, 2252, 4345, 1122

@@ -60,3 +60,20 @@ listing draft, portfolio example, and dashboard screenshot use the corrected
 term. The saved workbook was compared against its predecessor: only
 `Dashboard!G5` changed, with formulas, styles, charts, validation, and layout
 preserved.
+
+## Edge-case formula fixes — 2026-09-28
+
+KAN-4 (B-3) recalculation review found four edge-case defects; details and the
+before/after checks are in `B3_RECALC_BOUNDARY_RECORD.md`. Fixed in
+`build_workbook.mjs` and regenerated:
+
+- `Dashboard!B3` is blank when no transaction dates exist (was January 1900).
+- `Transactions!I7:I1005` Entry QA uses `COUNTIFS` on category name and type, so
+  Expense+Salary or Income+Groceries is flagged.
+- `Dashboard!G6` shows `No income` when income is 0; `E12:E21` show `No budget`
+  when a zero budget has spending (both were 0%).
+
+New SHA-256 `1D8EA57112EDB1A61912CFBC7C5E3266C8543644998D30B014D2B68E5AC783C3`. `recalc_boundary_check.py` (LibreOffice recalculation, 53
+checks), `verify_workbook.mjs`, `verify_portfolio_source.py`, and the Apps Script
+tests pass. Sample-data results are unchanged. The 2026-09-23 native Google Sheets
+validation was run on the previous file and has not been repeated.

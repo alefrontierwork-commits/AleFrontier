@@ -2,6 +2,8 @@
 
 1. Replace the synthetic transaction inputs; preserve Month (G) and Entry QA (I).
 2. Update monthly targets in Categories and resolve every Entry QA REVIEW flag.
+   REVIEW also appears when the category's type in Categories does not match
+   the transaction's Income/Expense type.
 3. Dashboard B3 controls the KPI month. To review an earlier month, enter its
    final date in B3. This is separate from the chart window.
 4. Monthly Summary shows 12 months ending in the latest transaction month.

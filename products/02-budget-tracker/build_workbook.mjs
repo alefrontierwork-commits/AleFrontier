@@ -119,7 +119,7 @@ categories.freezePanes.freezeRows(6);
 // Transaction log: synthetic, deterministic samples only.
 title(transactions, 'A1:I1', 'Budget & Expense Tracker | Transactions');
 transactions.mergeCells('A3:I3');
-transactions.getRange('A3:I3').values = [['Enter each transaction on a new row. Amounts are always positive; choose Income or Expense in column C. The Month and Entry QA columns are formula-driven. Resolve every REVIEW flag before relying on dashboard totals.']];
+transactions.getRange('A3:I3').values = [['Enter each transaction on a new row. Amounts are always positive; choose Income or Expense in column C and a category of the same type in column D. The Month and Entry QA columns are formula-driven. Resolve every REVIEW flag before relying on dashboard totals.']];
 transactions.getRange('A3:I3').format = { fill: palette.cream, font: { color: palette.text, italic: true }, wrapText: true, verticalAlignment: 'center' };
 transactions.getRange('A3:H3').format.rowHeight = 32;
 transactions.getRange('A6:I6').values = [['Date', 'Description', 'Type', 'Category', 'Payment Method', 'Amount', 'Month', 'Notes', 'Entry QA']];
@@ -152,7 +152,7 @@ for (let monthIndex = 0; monthIndex < 8; monthIndex++) {
 transactions.getRange(`A7:H${6 + samples.length}`).values = samples;
 transactions.getRange('G7').formulas = [['=IF(A7="","",EOMONTH(A7,0))']];
 transactions.getRange(`G7:G${transactionLastRow}`).fillDown();
-transactions.getRange('I7').formulas = [[`=IF(A7="","",IF(OR(NOT(ISNUMBER(A7)),NOT(OR(C7="Income",C7="Expense")),COUNTIF('Categories'!$A$7:$A$18,D7)=0,NOT(ISNUMBER(F7)),F7<=0),"REVIEW: invalid transaction",""))`]];
+transactions.getRange('I7').formulas = [[`=IF(A7="","",IF(OR(NOT(ISNUMBER(A7)),NOT(OR(C7="Income",C7="Expense")),COUNTIFS('Categories'!$A$7:$A$18,D7,'Categories'!$C$7:$C$18,C7)=0,NOT(ISNUMBER(F7)),F7<=0),"REVIEW: invalid transaction",""))`]];
 transactions.getRange(`I7:I${transactionLastRow}`).fillDown();
 transactions.getRange(`A7:A${transactionLastRow}`).format.numberFormat = 'yyyy-mm-dd';
 transactions.getRange(`F7:F${transactionLastRow}`).format.numberFormat = '$#,##0.00';
@@ -216,7 +216,7 @@ monthly.freezePanes.freezeRows(6);
 title(dashboard, 'A1:H1', 'Budget & Expense Tracker | Dashboard');
 dashboard.getRange('A3').values = [['Dashboard month']];
 dashboard.getRange('A3').format = { fill: palette.sky, font: { bold: true, color: palette.navy }, horizontalAlignment: 'center' };
-dashboard.getRange('B3').formulas = [[`=EOMONTH(MAX('Transactions'!$A$7:$A$${transactionLastRow}),0)`]];
+dashboard.getRange('B3').formulas = [[`=IF(COUNT('Transactions'!$A$7:$A$${transactionLastRow})=0,"",EOMONTH(MAX('Transactions'!$A$7:$A$${transactionLastRow}),0))`]];
 dashboard.getRange('B3').format = { fill: palette.cream, font: { bold: true, color: palette.navy }, horizontalAlignment: 'center', numberFormat: 'mmm yyyy', borders: { preset: 'outside', style: 'thin', color: palette.line } };
 dashboard.mergeCells('D3:H3');
 dashboard.getRange('D3:H3').values = [['To review another month, replace the formula in B3 with that month’s final date.']];
@@ -224,7 +224,7 @@ dashboard.getRange('D3:H3').format = { font: { color: palette.muted, italic: tru
 card(dashboard, 'A5:B5', 'A6:B7', 'INCOME', `=SUMIFS('Transactions'!$F$7:$F$${transactionLastRow},'Transactions'!$C$7:$C$${transactionLastRow},"Income",'Transactions'!$G$7:$G$${transactionLastRow},$B$3)`, palette.mint);
 card(dashboard, 'C5:D5', 'C6:D7', 'EXPENSES', `=SUMIFS('Transactions'!$F$7:$F$${transactionLastRow},'Transactions'!$C$7:$C$${transactionLastRow},"Expense",'Transactions'!$G$7:$G$${transactionLastRow},$B$3)`, palette.redSoft);
 card(dashboard, 'E5:F5', 'E6:F7', 'NET CASH FLOW', '=A6-C6', palette.sky);
-card(dashboard, 'G5:H5', 'G6:H7', 'INCOME LEFT', '=IFERROR(E6/A6,0)', palette.cream);
+card(dashboard, 'G5:H5', 'G6:H7', 'INCOME LEFT', '=IF(A6=0,"No income",E6/A6)', palette.cream);
 dashboard.getRange('G6:H7').format.numberFormat = '0.0%';
 section(dashboard, 'A10:E10', 'Budget vs. Actual Spending');
 dashboard.getRange('A11:E11').values = [['Category', 'Monthly Budget', 'Actual Spending', 'Variance', 'Used']];
@@ -237,7 +237,7 @@ dashboard.getRange('C12').formulas = [[`=SUMIFS('Transactions'!$F$7:$F$${transac
 dashboard.getRange('C12:C21').fillDown();
 dashboard.getRange('D12').formulas = [['=B12-C12']];
 dashboard.getRange('D12:D21').fillDown();
-dashboard.getRange('E12').formulas = [['=IFERROR(C12/B12,0)']];
+dashboard.getRange('E12').formulas = [['=IF(B12=0,IF(C12=0,0,"No budget"),C12/B12)']];
 dashboard.getRange('E12:E21').fillDown();
 dashboard.getRange('B12:D21').format.numberFormat = '$#,##0';
 dashboard.getRange('E12:E21').format.numberFormat = '0.0%';
@@ -274,7 +274,7 @@ instructions.getRange('A6:B6').values = [['Step', 'What to do']];
 header(instructions, 'A6:B6');
 instructions.getRange('A7:B12').values = [
   [1, 'Open Categories and edit the monthly budget amounts in column B. Keep category names consistent.'],
-  [2, 'Add one transaction per row in Transactions. Use positive amounts, select Income or Expense, and resolve every Entry QA REVIEW flag.'],
+  [2, 'Add one transaction per row in Transactions. Use positive amounts, select Income or Expense with a category of the same type, and resolve every Entry QA REVIEW flag.'],
   [3, 'Open Dashboard to see income, expenses, cash flow, category variance, and charts update automatically.'],
   [4, 'Dashboard!B3 selects its KPI month. Monthly Summary!B4 independently selects the end of the 12-month chart window; leave B4 blank for the latest date.'],
   [5, 'Optional: paste budget_tracker_script.gs into Extensions > Apps Script, save, and reload to enable quick transaction entry.'],

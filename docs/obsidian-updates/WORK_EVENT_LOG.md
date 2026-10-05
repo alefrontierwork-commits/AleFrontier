@@ -33344,3 +33344,962 @@ This log records observable modification, upload, and verification outcomes; it 
 - Task: alefrontier-git-1003-1422
 - Summary: Final full verification after D26 status note
 - Evidence: scripts/verify.ps1 exit 0
+### 11:12 KST ??UPLOAD_ATTEMPTED
+- Task: Git pull commit push
+- Summary: Pushed commit c5cf059c to origin/main
+- Artifacts: git:main
+### 11:12 KST ??UPLOADED
+- Task: Git pull commit push
+- Summary: GitHub accepted commit c5cf059c on origin/main
+- Artifacts: git:main
+- Evidence: git push origin main exited 0: d26ba4d1..c5cf059c main -> main; https://github.com/alefrontierwork-commits/AleFrontier/commit/c5cf059c
+### 22:42 KST — MODIFIED
+- Task: Unity camera blog thumbnail
+- Summary: Created minimal white thumbnail with Korean title and Unity logo.
+- Artifacts: output/imagegen/unity-camera-scene-game-thumbnail.png
+### 22:43 KST — VERIFIED
+- Task: Unity camera blog thumbnail
+- Summary: Harness check completed.
+- Evidence: scripts/harness_check.ps1: passed; 10 required artifacts and policy links verified.
+### 22:44 KST — VERIFY_FAILED
+- Task: Unity camera blog thumbnail
+- Summary: Full verification stopped on temporary test directory access.
+- Evidence: scripts/verify.ps1: access denied creating .test-tmp/pytest-feed3ef0e7a0488794b1b5a27b7a7eb0; preceding product checks passed.
+### 22:49 KST — VERIFIED
+- Task: Unity camera blog thumbnail
+- Summary: Full repository verification completed.
+- Evidence: scripts/verify.ps1: passed; 293 tests plus 18 tests and 1 isolated GUI test passed. One deprecation warning.
+### 22:57 KST — MODIFIED
+- Task: Unity camera blog thumbnail
+- Summary: Removed the colon after 설정하기 in the thumbnail title.
+- Artifacts: output/imagegen/unity-camera-scene-game-thumbnail-v2.png
+### 22:57 KST — VERIFIED
+- Task: Unity camera blog thumbnail
+- Summary: Harness check completed after thumbnail edit.
+- Evidence: scripts/harness_check.ps1: passed; 10 required artifacts and policy links verified.
+### 22:59 KST — VERIFIED
+- Task: Unity camera blog thumbnail
+- Summary: Full repository verification completed after thumbnail edit.
+- Evidence: scripts/verify.ps1: passed; 293 tests, 18 tests, and 1 isolated GUI test passed; one deprecation warning.
+### 23:59 KST — MODIFIED
+- Task: PostgreSQL Windows Blogspot thumbnail
+- Summary: Saved minimal English thumbnail with article title and PostgreSQL elephant logo.
+- Artifacts: C:\AleFrontier\docs\blogspot-en-data-engineer-posts\connect-postgresql-windows-verify-first-database-thumbnail.png
+### 23:59 KST — VERIFIED
+- Task: PostgreSQL Windows Blogspot thumbnail
+- Summary: Confirmed saved thumbnail is readable as a PNG and matches landscape layout.
+- Evidence: System.Drawing opened C:\AleFrontier\docs\blogspot-en-data-engineer-posts\connect-postgresql-windows-verify-first-database-thumbnail.png; 1672x941 pixels; 1020648 bytes.
+
+## 2026-09-29
+
+### 00:45 KST — MODIFIED
+- Task: Order columns blog thumbnail
+- Summary: Saved white-background title and columns icon thumbnail.
+- Artifacts: docs/blogspot-en-data-engineer-posts/select-order-columns-reader-needs-thumbnail.png
+### 00:45 KST — VERIFIED
+- Task: Order columns blog thumbnail
+- Summary: Harness check passed.
+- Evidence: scripts/harness_check.ps1 exit 0; 10 required artifacts and policy links verified.
+### 00:45 KST — VERIFY_FAILED
+- Task: Order columns blog thumbnail
+- Summary: Repository verification stopped on temp directory access.
+- Evidence: scripts/verify.ps1 exit 1; New-Item denied at C:\AleFrontier\.test-tmp\pytest-e7162ad685af4f418e6dd1828167d5a2.
+### 00:47 KST — VERIFIED
+- Task: Order columns blog thumbnail
+- Summary: Full repository verification passed on retry.
+- Evidence: scripts/verify.ps1 exit 0; 293 passed, 18 passed with 1 intentionally deselected, isolated GUI test 1 passed; AleFrontier verification passed.
+### 00:48 KST ??UPLOADED
+- Task: 한글 연재 2주 원고 및 로드맵 정리
+- Summary: 기존 영문 로드맵 보관 페이지 생성
+- Artifacts: https://app.notion.com/p/3e9ae940862481ed997af5c242288efe
+- Evidence: https://app.notion.com/p/3e9ae940862481ed997af5c242288efe
+### 00:51 KST ??MODIFIED
+- Task: 한글 연재 2주 원고 및 로드맵 정리
+- Summary: 한글 원고 초안 작성
+- Artifacts: docs/korean-data-engineering-series/2026-09-28.md
+### 00:51 KST ??MODIFIED
+- Task: 한글 연재 2주 원고 및 로드맵 정리
+- Summary: 한글 원고 초안 작성
+- Artifacts: docs/korean-data-engineering-series/2026-09-29.md
+### 00:51 KST ??MODIFIED
+- Task: 한글 연재 2주 원고 및 로드맵 정리
+- Summary: 한글 원고 초안 작성
+- Artifacts: docs/korean-data-engineering-series/2026-09-30.md
+### 00:53 KST ??MODIFIED
+- Task: 한글 연재 2주 원고 및 로드맵 정리
+- Summary: 한글 원고 초안 작성
+- Artifacts: docs/korean-data-engineering-series/2026-10-01.md
+### 00:53 KST ??MODIFIED
+- Task: 한글 연재 2주 원고 및 로드맵 정리
+- Summary: 한글 원고 초안 작성
+- Artifacts: docs/korean-data-engineering-series/2026-10-02.md
+### 00:53 KST ??MODIFIED
+- Task: 한글 연재 2주 원고 및 로드맵 정리
+- Summary: 한글 원고 초안 작성
+- Artifacts: docs/korean-data-engineering-series/2026-10-03.md
+### 00:53 KST ??MODIFIED
+- Task: 한글 연재 2주 원고 및 로드맵 정리
+- Summary: 한글 원고 초안 작성
+- Artifacts: docs/korean-data-engineering-series/2026-10-04.md
+### 00:53 KST ??VERIFY_FAILED
+- Task: 한글 연재 2주 원고 및 로드맵 정리
+- Summary: 규칙 검사 실행 실패
+- Evidence: python.exe WindowsApps 실행 불가, exit 1; 로컬 Python 경로 확인 필요
+### 00:54 KST ??VERIFY_FAILED
+- Task: 한글 연재 2주 원고 및 로드맵 정리
+- Summary: 규칙 검사 출력 인코딩 실패
+- Evidence: bundled Python rule_checks.py 실행 시 cp949 UnicodeEncodeError, exit 1
+### 00:54 KST ??VERIFY_FAILED
+- Task: 한글 연재 2주 원고 및 로드맵 정리
+- Summary: 첫 7편 규칙 검사 6편 통과, 1편 분량 미달
+- Evidence: rule_checks.py: 2026-09-29 1496/1500자; 나머지 6편 핵심 규칙 통과
+### 00:54 KST ??MODIFIED
+- Task: 한글 연재 2주 원고 및 로드맵 정리
+- Summary: 분량 검사 결과를 반영해 문장 보완
+- Artifacts: docs/korean-data-engineering-series/2026-09-29.md
+### 00:55 KST ??MODIFIED
+- Task: 한글 연재 2주 원고 및 로드맵 정리
+- Summary: 한글 원고 초안 작성
+- Artifacts: docs/korean-data-engineering-series/2026-10-05.md
+### 00:56 KST ??MODIFIED
+- Task: 한글 연재 2주 원고 및 로드맵 정리
+- Summary: 한글 원고 초안 작성
+- Artifacts: docs/korean-data-engineering-series/2026-10-06.md
+### 00:56 KST ??MODIFIED
+- Task: 한글 연재 2주 원고 및 로드맵 정리
+- Summary: 한글 원고 초안 작성
+- Artifacts: docs/korean-data-engineering-series/2026-10-07.md
+### 00:57 KST ??MODIFIED
+- Task: 한글 연재 2주 원고 및 로드맵 정리
+- Summary: 한글 원고 초안 작성
+- Artifacts: docs/korean-data-engineering-series/2026-10-08.md
+### 00:57 KST ??MODIFIED
+- Task: 한글 연재 2주 원고 및 로드맵 정리
+- Summary: 한글 원고 초안 작성
+- Artifacts: docs/korean-data-engineering-series/2026-10-09.md
+### 00:57 KST ??MODIFIED
+- Task: 한글 연재 2주 원고 및 로드맵 정리
+- Summary: 한글 원고 초안 작성
+- Artifacts: docs/korean-data-engineering-series/2026-10-10.md
+### 00:58 KST ??MODIFIED
+- Task: 한글 연재 2주 원고 및 로드맵 정리
+- Summary: 한글 원고 초안 작성
+- Artifacts: docs/korean-data-engineering-series/2026-10-11.md
+### 00:58 KST ??VERIFIED
+- Task: 한글 연재 2주 원고 및 로드맵 정리
+- Summary: 한글 원고 14편 핵심 규칙 검사 통과
+- Evidence: rule_checks.py: 14/14 passed; Q&A 3개, Q&A 제외 1500자 이상. UI 경로와 고정 연도는 일부 비적용 경고.
+### 00:58 KST ??VERIFY_FAILED
+- Task: 한글 연재 2주 원고 및 로드맵 정리
+- Summary: PostgreSQL 로컬 실행 검증 불가
+- Evidence: psql -w localhost postgres: fe_sendauth no password supplied; SQL은 실행 검증 대기 상태 유지
+### 00:58 KST ??MODIFIED
+- Task: 한글 연재 2주 원고 및 로드맵 정리
+- Summary: 금액 합계가 예제 출력에 포함되도록 SQL 수정
+- Artifacts: docs/korean-data-engineering-series/2026-09-29.md
+### 00:59 KST ??UPLOAD_ATTEMPTED
+- Task: 한글 연재 2주 원고 및 로드맵 정리
+- Summary: 한글 원고 3편 노션 저장 요청
+- Artifacts: 'docs/korean-data-engineering-series/2026-09-28.md','docs/korean-data-engineering-series/2026-09-29.md','docs/korean-data-engineering-series/2026-09-30.md'
+### 00:59 KST ??UPLOADED
+- Task: 한글 연재 2주 원고 및 로드맵 정리
+- Summary: 한글 원고 노션 페이지 생성
+- Artifacts: https://app.notion.com/p/3e9ae9408624810c9142df6fff21361a
+- Evidence: https://app.notion.com/p/3e9ae9408624810c9142df6fff21361a
+### 00:59 KST ??UPLOADED
+- Task: 한글 연재 2주 원고 및 로드맵 정리
+- Summary: 한글 원고 노션 페이지 생성
+- Artifacts: https://app.notion.com/p/3e9ae940862481039a2acff53f8a1c3d
+- Evidence: https://app.notion.com/p/3e9ae940862481039a2acff53f8a1c3d
+### 00:59 KST ??UPLOADED
+- Task: 한글 연재 2주 원고 및 로드맵 정리
+- Summary: 한글 원고 노션 페이지 생성
+- Artifacts: https://app.notion.com/p/3e9ae9408624816fb387d54ebb681ad5
+- Evidence: https://app.notion.com/p/3e9ae9408624816fb387d54ebb681ad5
+### 00:59 KST ??VERIFIED
+- Task: 한글 연재 2주 원고 및 로드맵 정리
+- Summary: 노션 첫 3편 본문 재조회
+- Evidence: Notion fetch 3/3: 메타 설명, 라벨, Q&A 3개 확인
+### 01:00 KST ??UPLOAD_ATTEMPTED
+- Task: 한글 연재 2주 원고 및 로드맵 정리
+- Summary: 한글 원고 11편 노션 저장 요청
+- Artifacts: docs/korean-data-engineering-series
+### 01:00 KST ??UPLOADED
+- Task: 한글 연재 2주 원고 및 로드맵 정리
+- Summary: 한글 원고 노션 페이지 생성
+- Artifacts: https://app.notion.com/p/3e9ae940862481f89e5ecfc7f254a6f7
+- Evidence: https://app.notion.com/p/3e9ae940862481f89e5ecfc7f254a6f7
+### 01:00 KST ??UPLOADED
+- Task: 한글 연재 2주 원고 및 로드맵 정리
+- Summary: 한글 원고 노션 페이지 생성
+- Artifacts: https://app.notion.com/p/3e9ae9408624818e9c6fce82acb99633
+- Evidence: https://app.notion.com/p/3e9ae9408624818e9c6fce82acb99633
+### 01:00 KST ??UPLOADED
+- Task: 한글 연재 2주 원고 및 로드맵 정리
+- Summary: 한글 원고 노션 페이지 생성
+- Artifacts: https://app.notion.com/p/3e9ae94086248116a1ceec440cc91481
+- Evidence: https://app.notion.com/p/3e9ae94086248116a1ceec440cc91481
+### 01:00 KST ??UPLOADED
+- Task: 한글 연재 2주 원고 및 로드맵 정리
+- Summary: 한글 원고 노션 페이지 생성
+- Artifacts: https://app.notion.com/p/3e9ae94086248112a84cf154e267a5a9
+- Evidence: https://app.notion.com/p/3e9ae94086248112a84cf154e267a5a9
+### 01:00 KST ??UPLOADED
+- Task: 한글 연재 2주 원고 및 로드맵 정리
+- Summary: 한글 원고 노션 페이지 생성
+- Artifacts: https://app.notion.com/p/3e9ae940862481cbb118ca3b58fb740b
+- Evidence: https://app.notion.com/p/3e9ae940862481cbb118ca3b58fb740b
+### 01:00 KST ??UPLOADED
+- Task: 한글 연재 2주 원고 및 로드맵 정리
+- Summary: 한글 원고 노션 페이지 생성
+- Artifacts: https://app.notion.com/p/3e9ae9408624812a9747fe9e284e749f
+- Evidence: https://app.notion.com/p/3e9ae9408624812a9747fe9e284e749f
+### 01:00 KST ??UPLOADED
+- Task: 한글 연재 2주 원고 및 로드맵 정리
+- Summary: 한글 원고 노션 페이지 생성
+- Artifacts: https://app.notion.com/p/3e9ae9408624814688f5f3bfc1de343a
+- Evidence: https://app.notion.com/p/3e9ae9408624814688f5f3bfc1de343a
+### 01:00 KST ??UPLOADED
+- Task: 한글 연재 2주 원고 및 로드맵 정리
+- Summary: 한글 원고 노션 페이지 생성
+- Artifacts: https://app.notion.com/p/3e9ae9408624812db441c5268749e7d3
+- Evidence: https://app.notion.com/p/3e9ae9408624812db441c5268749e7d3
+### 01:00 KST ??UPLOADED
+- Task: 한글 연재 2주 원고 및 로드맵 정리
+- Summary: 한글 원고 노션 페이지 생성
+- Artifacts: https://app.notion.com/p/3e9ae94086248188a105e0749b727105
+- Evidence: https://app.notion.com/p/3e9ae94086248188a105e0749b727105
+### 01:00 KST ??UPLOADED
+- Task: 한글 연재 2주 원고 및 로드맵 정리
+- Summary: 한글 원고 노션 페이지 생성
+- Artifacts: https://app.notion.com/p/3e9ae940862481e4a154e47553b5966b
+- Evidence: https://app.notion.com/p/3e9ae940862481e4a154e47553b5966b
+### 01:00 KST ??UPLOADED
+- Task: 한글 연재 2주 원고 및 로드맵 정리
+- Summary: 한글 원고 노션 페이지 생성
+- Artifacts: https://app.notion.com/p/3e9ae9408624811da151f1ac65ce3910
+- Evidence: https://app.notion.com/p/3e9ae9408624811da151f1ac65ce3910
+### 01:00 KST ??VERIFIED
+- Task: 한글 연재 2주 원고 및 로드맵 정리
+- Summary: 노션 나머지 11편 본문 재조회
+- Evidence: Notion fetch 11/11: 제목, 메타 설명, 라벨, Q&A 3개 확인
+### 01:01 KST ??UPLOAD_ATTEMPTED
+- Task: 한글 연재 2주 원고 및 로드맵 정리
+- Summary: 한글 연간 기획 분리 저장 요청
+- Artifacts: https://app.notion.com/p/3e9ae940862481508262eb30acbf302c
+### 01:01 KST ??UPLOADED
+- Task: 한글 연재 2주 원고 및 로드맵 정리
+- Summary: 한글 연간 기획 분리 저장
+- Artifacts: https://app.notion.com/p/3e9ae940862481508262eb30acbf302c
+- Evidence: https://app.notion.com/p/3e9ae940862481508262eb30acbf302c
+### 01:01 KST ??MODIFIED
+- Task: 한글 연재 2주 원고 및 로드맵 정리
+- Summary: 한글 원고 모음의 상태를 14편 작성·실행 검증 대기로 갱신
+- Artifacts: https://app.notion.com/p/3e9ae9408624819cbec5dcd065942954
+### 01:02 KST ??MODIFIED
+- Task: 한글 연재 2주 원고 및 로드맵 정리
+- Summary: 메인 로드맵을 한글 원고, 연간 기획, 영문 이력으로 재구성
+- Artifacts: https://app.notion.com/p/3c1ae940862482f9b7dd019f43346456
+### 01:02 KST ??VERIFIED
+- Task: 한글 연재 2주 원고 및 로드맵 정리
+- Summary: 메인 노션 페이지 구조 재조회
+- Evidence: Notion fetch: 6개 섹션, 기존 및 신규 하위 페이지 34개 보존, 한글·영문 자료 분리 확인
+### 01:03 KST ??MODIFIED
+- Task: 한글 연재 2주 원고 및 로드맵 정리
+- Summary: 메인 로드맵 제목을 한글 데이터 엔지니어링·AI 연재로 명확화
+- Artifacts: https://app.notion.com/p/3c1ae940862482f9b7dd019f43346456
+### 01:03 KST ??VERIFIED
+- Task: 한글 연재 2주 원고 및 로드맵 정리
+- Summary: 메인 제목과 하위 페이지 재조회
+- Evidence: Notion fetch: 새 제목 확인, 하위 페이지 34개 고유 URL 보존
+### 01:03 KST ??VERIFIED
+- Task: 한글 연재 2주 원고 및 로드맵 정리
+- Summary: 필수 harness 검사 통과
+- Evidence: scripts/harness_check.ps1: Harness check passed, exit 0
+### 01:04 KST ??VERIFY_FAILED
+- Task: 한글 연재 2주 원고 및 로드맵 정리
+- Summary: verify.ps1 임시 테스트 디렉터리 생성 권한 실패
+- Evidence: verify.ps1 exit 1: New-Item C:\AleFrontier\.test-tmp\pytest-* Access denied after product gate passed
+### 01:06 KST ??VERIFIED
+- Task: 한글 연재 2주 원고 및 로드맵 정리
+- Summary: 필수 전체 검증 통과
+- Evidence: scripts/verify.ps1: product gate passed; 293 passed, 18 passed (1 deselected to fresh process), 1 passed; exit 0
+### 01:07 KST ??MODIFIED
+- Task: 한글 연재 2주 원고 및 로드맵 정리
+- Summary: 노션 페이지 생성 기록
+- Artifacts: https://app.notion.com/p/3e9ae940862481ed997af5c242288efe
+### 01:07 KST ??MODIFIED
+- Task: 한글 연재 2주 원고 및 로드맵 정리
+- Summary: 노션 페이지 생성 기록
+- Artifacts: https://app.notion.com/p/3e9ae9408624819cbec5dcd065942954
+### 01:07 KST ??MODIFIED
+- Task: 한글 연재 2주 원고 및 로드맵 정리
+- Summary: 노션 페이지 생성 기록
+- Artifacts: https://app.notion.com/p/3e9ae940862481508262eb30acbf302c
+### 01:07 KST ??MODIFIED
+- Task: 한글 연재 2주 원고 및 로드맵 정리
+- Summary: 노션 페이지 생성 기록
+- Artifacts: https://app.notion.com/p/3e9ae9408624810c9142df6fff21361a
+### 01:07 KST ??MODIFIED
+- Task: 한글 연재 2주 원고 및 로드맵 정리
+- Summary: 노션 페이지 생성 기록
+- Artifacts: https://app.notion.com/p/3e9ae940862481039a2acff53f8a1c3d
+### 01:07 KST ??MODIFIED
+- Task: 한글 연재 2주 원고 및 로드맵 정리
+- Summary: 노션 페이지 생성 기록
+- Artifacts: https://app.notion.com/p/3e9ae9408624816fb387d54ebb681ad5
+### 01:07 KST ??MODIFIED
+- Task: 한글 연재 2주 원고 및 로드맵 정리
+- Summary: 노션 페이지 생성 기록
+- Artifacts: https://app.notion.com/p/3e9ae940862481f89e5ecfc7f254a6f7
+### 01:07 KST ??MODIFIED
+- Task: 한글 연재 2주 원고 및 로드맵 정리
+- Summary: 노션 페이지 생성 기록
+- Artifacts: https://app.notion.com/p/3e9ae9408624818e9c6fce82acb99633
+### 01:07 KST ??MODIFIED
+- Task: 한글 연재 2주 원고 및 로드맵 정리
+- Summary: 노션 페이지 생성 기록
+- Artifacts: https://app.notion.com/p/3e9ae94086248116a1ceec440cc91481
+### 01:07 KST ??MODIFIED
+- Task: 한글 연재 2주 원고 및 로드맵 정리
+- Summary: 노션 페이지 생성 기록
+- Artifacts: https://app.notion.com/p/3e9ae94086248112a84cf154e267a5a9
+### 01:07 KST ??MODIFIED
+- Task: 한글 연재 2주 원고 및 로드맵 정리
+- Summary: 노션 페이지 생성 기록
+- Artifacts: https://app.notion.com/p/3e9ae940862481cbb118ca3b58fb740b
+### 01:07 KST ??MODIFIED
+- Task: 한글 연재 2주 원고 및 로드맵 정리
+- Summary: 노션 페이지 생성 기록
+- Artifacts: https://app.notion.com/p/3e9ae9408624812a9747fe9e284e749f
+### 01:07 KST ??MODIFIED
+- Task: 한글 연재 2주 원고 및 로드맵 정리
+- Summary: 노션 페이지 생성 기록
+- Artifacts: https://app.notion.com/p/3e9ae9408624814688f5f3bfc1de343a
+### 01:07 KST ??MODIFIED
+- Task: 한글 연재 2주 원고 및 로드맵 정리
+- Summary: 노션 페이지 생성 기록
+- Artifacts: https://app.notion.com/p/3e9ae9408624812db441c5268749e7d3
+### 01:07 KST ??MODIFIED
+- Task: 한글 연재 2주 원고 및 로드맵 정리
+- Summary: 노션 페이지 생성 기록
+- Artifacts: https://app.notion.com/p/3e9ae94086248188a105e0749b727105
+### 01:07 KST ??MODIFIED
+- Task: 한글 연재 2주 원고 및 로드맵 정리
+- Summary: 노션 페이지 생성 기록
+- Artifacts: https://app.notion.com/p/3e9ae940862481e4a154e47553b5966b
+### 01:07 KST ??MODIFIED
+- Task: 한글 연재 2주 원고 및 로드맵 정리
+- Summary: 노션 페이지 생성 기록
+- Artifacts: https://app.notion.com/p/3e9ae9408624811da151f1ac65ce3910
+### 09:47 KST ??MODIFIED
+- Task: AleFrontier 3-hour commit automation
+- Summary: Recorded branch-gate stop in automation memory
+- Artifacts: C:\Users\ahnse\.codex\automations\alefrontier-3\memory.md
+### 11:20 KST — MODIFIED
+- Task: AI 모델 선택 블로그 썸네일
+- Summary: 흰 배경의 제목·AI 로고 썸네일 저장
+- Artifacts: docs/blog-drafts/assets/model-size-quality-speed-cost-thumbnail.png
+### 11:57 KST — VERIFIED
+- Task: AI 모델 선택 블로그 썸네일
+- Summary: Harness 필수 산출물 검사 통과
+- Evidence: scripts/harness_check.ps1 exit 0: 10 required artifacts and policy links verified.
+### 11:58 KST — VERIFY_FAILED
+- Task: AI 모델 선택 블로그 썸네일
+- Summary: 전체 검증이 테스트 임시 폴더 생성 단계에서 중단됨
+- Evidence: scripts/verify.ps1 exit 1: Access denied creating .test-tmp/pytest-e62a4f9882b9442c89015b7f5400a07b.
+### 12:01 KST — VERIFIED
+- Task: AI 모델 선택 블로그 썸네일
+- Summary: 전체 검증 통과
+- Evidence: scripts/verify.ps1 exit 0: 293 passed, 18 passed and 1 deselected for fresh-process phase, 1 passed; AleFrontier verification passed.
+### 17:46 KST — MODIFIED
+- Task: Blogspot PostgreSQL 썸네일 제작
+- Summary: 흰 배경에 제목과 PostgreSQL 로고가 있는 썸네일 저장
+- Artifacts: output/imagegen/postgresql-first-data-check-thumbnail.png
+### 17:46 KST — VERIFIED
+- Task: Blogspot PostgreSQL 썸네일 제작
+- Summary: 저장된 썸네일 파일 확인
+- Artifacts: output/imagegen/postgresql-first-data-check-thumbnail.png
+- Evidence: Get-FileHash SHA256 원본과 저장본 일치(MATCH=True); PNG 1672x941, 864308 bytes
+### 20:17 KST — MODIFIED
+- Task: Blogspot PostgreSQL order-query thumbnail
+- Summary: Created a white-background thumbnail with the Korean post title and PostgreSQL logo.
+- Artifacts: output/imagegen/postgresql-order-columns-amount-thumbnail-20260929.png
+### 20:20 KST — VERIFIED
+- Task: Blogspot PostgreSQL order-query thumbnail
+- Summary: Confirmed the saved thumbnail file is readable.
+- Artifacts: output/imagegen/postgresql-order-columns-amount-thumbnail-20260929.png
+- Evidence: Image read succeeded; 1672x941 pixels.
+
+## 2026-10-01
+
+### 23:56 KST — MODIFIED
+- Task: Revise Tistory AI W1-W2 plan
+- Summary: Updated the central two-week schedule to replace token counting and refine prompt testing.
+- Artifacts: https://app.notion.com/p/3ebae9408624810db8dfe8c63acd828b
+### 23:56 KST — MODIFIED
+- Task: Revise Tistory AI W1-W2 plan
+- Summary: Updated the AI channel annual schedule rows for W1 and W2.
+- Artifacts: https://app.notion.com/p/3ebae9408624810db8dfe8c63acd828b
+### 23:56 KST — MODIFIED
+- Task: Revise Tistory AI W1-W2 plan
+- Summary: Updated the linked AI schedule page with non-overlapping project scopes and explicit overlap notes.
+- Artifacts: https://app.notion.com/p/3ebae9408624815aa09be61247f56ae2
+
+## 2026-10-02
+
+### 00:04 KST — MODIFIED
+- Task: Rewrite Tistory AI W1-W2 articles
+- Summary: Rewrote AI-W01-1 for the prompt template library project; draft remains pre-practice.
+- Artifacts: https://app.notion.com/p/3ebae9408624815ca55ec720251ca1fc
+### 00:07 KST — MODIFIED
+- Task: Rewrite Tistory AI W1-W2 articles
+- Summary: Rewrote a W1 prompt-library article; draft remains pre-practice.
+- Artifacts: https://app.notion.com/p/3ebae940862481f9abebe1cc8320f766
+### 00:07 KST — MODIFIED
+- Task: Rewrite Tistory AI W1-W2 articles
+- Summary: Rewrote a W1 prompt-library article; draft remains pre-practice.
+- Artifacts: https://app.notion.com/p/3ebae940862481d08d72fafeeea15a67
+### 00:08 KST — MODIFIED
+- Task: Rewrite Tistory AI W1-W2 articles
+- Summary: Rewrote a Tistory AI weekly draft; marked it pre-practice.
+- Artifacts: https://app.notion.com/p/3ebae9408624814395e9ee0ff3027f56
+### 00:08 KST — MODIFIED
+- Task: Rewrite Tistory AI W1-W2 articles
+- Summary: Rewrote a Tistory AI weekly draft; marked it pre-practice.
+- Artifacts: https://app.notion.com/p/3ebae940862481fab8b6e230d2c26276
+### 00:08 KST — MODIFIED
+- Task: Rewrite Tistory AI W1-W2 articles
+- Summary: Rewrote a Tistory AI weekly draft; marked it pre-practice.
+- Artifacts: https://app.notion.com/p/3ebae9408624813cac3af2b2a8a09d6f
+### 00:10 KST — MODIFIED
+- Task: Rewrite Tistory AI W1-W2 articles
+- Summary: Rewrote a Tistory AI weekly draft; marked it pre-practice.
+- Artifacts: https://app.notion.com/p/3ebae9408624812faf9dd8740c5bb4bd
+### 00:10 KST — MODIFIED
+- Task: Rewrite Tistory AI W1-W2 articles
+- Summary: Rewrote a Tistory AI weekly draft; marked it pre-practice.
+- Artifacts: https://app.notion.com/p/3ebae9408624810eb0c0d5886dad1d20
+### 00:10 KST — MODIFIED
+- Task: Rewrite Tistory AI W1-W2 articles
+- Summary: Rewrote a Tistory AI weekly draft; marked it pre-practice.
+- Artifacts: https://app.notion.com/p/3ebae940862481749d77c7e6377b012c
+### 00:10 KST — MODIFIED
+- Task: Rewrite Tistory AI W1-W2 articles
+- Summary: Rewrote final W2 draft with test, report, and limitation scope; kept it pre-practice.
+- Artifacts: https://app.notion.com/p/3ebae940862481a38b0be14ebf1fbb2d
+### 00:12 KST — MODIFIED
+- Task: Revise Tistory AI W1-W2 plan
+- Summary: Updated the W1-W2 overview to remove the obsolete token project continuation and link the renamed AI plan.
+- Artifacts: https://app.notion.com/p/3ebae940862481b59072cdf4ea5f5bf4
+### 00:13 KST — MODIFIED
+- Task: Rewrite Tistory AI W1-W2 articles
+- Summary: Updated the article page title to match its revised W1-W2 topic.
+- Artifacts: https://app.notion.com/p/3ebae9408624815ca55ec720251ca1fc
+### 00:13 KST — MODIFIED
+- Task: Rewrite Tistory AI W1-W2 articles
+- Summary: Updated the article page title to match its revised W1-W2 topic.
+- Artifacts: https://app.notion.com/p/3ebae940862481f9abebe1cc8320f766
+### 00:13 KST — MODIFIED
+- Task: Rewrite Tistory AI W1-W2 articles
+- Summary: Updated the article page title to match its revised W1-W2 topic.
+- Artifacts: https://app.notion.com/p/3ebae940862481d08d72fafeeea15a67
+### 00:13 KST — MODIFIED
+- Task: Rewrite Tistory AI W1-W2 articles
+- Summary: Updated the article page title to match its revised W1-W2 topic.
+- Artifacts: https://app.notion.com/p/3ebae9408624814395e9ee0ff3027f56
+### 00:13 KST — MODIFIED
+- Task: Rewrite Tistory AI W1-W2 articles
+- Summary: Updated the article page title to match its revised W1-W2 topic.
+- Artifacts: https://app.notion.com/p/3ebae940862481fab8b6e230d2c26276
+### 00:13 KST — MODIFIED
+- Task: Rewrite Tistory AI W1-W2 articles
+- Summary: Updated the article page title to match its revised W1-W2 topic.
+- Artifacts: https://app.notion.com/p/3ebae9408624813cac3af2b2a8a09d6f
+### 00:13 KST — MODIFIED
+- Task: Rewrite Tistory AI W1-W2 articles
+- Summary: Updated the article page title to match its revised W1-W2 topic.
+- Artifacts: https://app.notion.com/p/3ebae9408624812faf9dd8740c5bb4bd
+### 00:13 KST — MODIFIED
+- Task: Rewrite Tistory AI W1-W2 articles
+- Summary: Updated the article page title to match its revised W1-W2 topic.
+- Artifacts: https://app.notion.com/p/3ebae9408624810eb0c0d5886dad1d20
+### 00:13 KST — MODIFIED
+- Task: Rewrite Tistory AI W1-W2 articles
+- Summary: Updated the article page title to match its revised W1-W2 topic.
+- Artifacts: https://app.notion.com/p/3ebae940862481749d77c7e6377b012c
+### 00:13 KST — MODIFIED
+- Task: Rewrite Tistory AI W1-W2 articles
+- Summary: Updated the article page title to match its revised W1-W2 topic.
+- Artifacts: https://app.notion.com/p/3ebae940862481a38b0be14ebf1fbb2d
+### 00:16 KST — MODIFIED
+- Task: Rewrite Tistory AI W1-W2 articles
+- Summary: Expanded the practical section with inputs, outputs, test criteria, and reusable artifacts.
+- Artifacts: https://app.notion.com/p/3ebae9408624815ca55ec720251ca1fc
+### 00:16 KST — MODIFIED
+- Task: Rewrite Tistory AI W1-W2 articles
+- Summary: Expanded the practical section with inputs, outputs, test criteria, and reusable artifacts.
+- Artifacts: https://app.notion.com/p/3ebae940862481f9abebe1cc8320f766
+### 00:16 KST — MODIFIED
+- Task: Rewrite Tistory AI W1-W2 articles
+- Summary: Expanded the practical section with inputs, outputs, test criteria, and reusable artifacts.
+- Artifacts: https://app.notion.com/p/3ebae940862481d08d72fafeeea15a67
+### 00:16 KST — MODIFIED
+- Task: Rewrite Tistory AI W1-W2 articles
+- Summary: Expanded the practical section with inputs, outputs, test criteria, and reusable artifacts.
+- Artifacts: https://app.notion.com/p/3ebae9408624814395e9ee0ff3027f56
+### 00:16 KST — MODIFIED
+- Task: Rewrite Tistory AI W1-W2 articles
+- Summary: Expanded the practical section with inputs, outputs, test criteria, and reusable artifacts.
+- Artifacts: https://app.notion.com/p/3ebae940862481fab8b6e230d2c26276
+### 00:16 KST — MODIFIED
+- Task: Rewrite Tistory AI W1-W2 articles
+- Summary: Expanded the practical section with inputs, outputs, test criteria, and reusable artifacts.
+- Artifacts: https://app.notion.com/p/3ebae9408624813cac3af2b2a8a09d6f
+### 00:16 KST — MODIFIED
+- Task: Rewrite Tistory AI W1-W2 articles
+- Summary: Expanded the practical section with inputs, outputs, test criteria, and reusable artifacts.
+- Artifacts: https://app.notion.com/p/3ebae9408624812faf9dd8740c5bb4bd
+### 00:16 KST — MODIFIED
+- Task: Rewrite Tistory AI W1-W2 articles
+- Summary: Expanded the practical section with inputs, outputs, test criteria, and reusable artifacts.
+- Artifacts: https://app.notion.com/p/3ebae9408624810eb0c0d5886dad1d20
+### 00:16 KST — MODIFIED
+- Task: Rewrite Tistory AI W1-W2 articles
+- Summary: Expanded the practical section with inputs, outputs, test criteria, and reusable artifacts.
+- Artifacts: https://app.notion.com/p/3ebae940862481749d77c7e6377b012c
+### 00:16 KST — MODIFIED
+- Task: Rewrite Tistory AI W1-W2 articles
+- Summary: Expanded the practical section with inputs, outputs, test criteria, and reusable artifacts.
+- Artifacts: https://app.notion.com/p/3ebae940862481a38b0be14ebf1fbb2d
+### 00:17 KST — MODIFIED
+- Task: Rewrite Tistory AI W1-W2 articles
+- Summary: Expanded practical guidance and verification criteria to meet the configured article length.
+- Artifacts: https://app.notion.com/p/3ebae940862481f9abebe1cc8320f766
+### 00:17 KST — MODIFIED
+- Task: Rewrite Tistory AI W1-W2 articles
+- Summary: Expanded practical guidance and verification criteria to meet the configured article length.
+- Artifacts: https://app.notion.com/p/3ebae940862481d08d72fafeeea15a67
+### 00:17 KST — MODIFIED
+- Task: Rewrite Tistory AI W1-W2 articles
+- Summary: Expanded practical guidance and verification criteria to meet the configured article length.
+- Artifacts: https://app.notion.com/p/3ebae940862481fab8b6e230d2c26276
+### 00:17 KST — MODIFIED
+- Task: Rewrite Tistory AI W1-W2 articles
+- Summary: Expanded practical guidance and verification criteria to meet the configured article length.
+- Artifacts: https://app.notion.com/p/3ebae9408624810eb0c0d5886dad1d20
+### 00:17 KST — MODIFIED
+- Task: Rewrite Tistory AI W1-W2 articles
+- Summary: Expanded practical guidance and verification criteria to meet the configured article length.
+- Artifacts: https://app.notion.com/p/3ebae940862481749d77c7e6377b012c
+### 00:17 KST — MODIFIED
+- Task: Rewrite Tistory AI W1-W2 articles
+- Summary: Expanded practical guidance and verification criteria to meet the configured article length.
+- Artifacts: https://app.notion.com/p/3ebae940862481a38b0be14ebf1fbb2d
+### 00:18 KST — VERIFIED
+- Task: Verify revised Tistory AI W1-W2 schedule and drafts
+- Summary: Fetched all ten article pages: titles and metadata match revised topics; Korean main bodies are 1,516–1,733 characters; each has exactly three Q&A items and remains marked pre-practice.
+- Artifacts: https://app.notion.com/p/3ebae940862481b59072cdf4ea5f5bf4
+- Evidence: Notion fetch confirmed revised W1/W2 calendar rows, linked plan, and all 10 article pages.
+### 23:58 KST — MODIFIED
+- Task: 네이버 블로그 Canva 심화 원고 작성
+- Summary: 기존 Notion·Trello 입문 원고와 구분되는 Canva 브랜드 키트·템플릿 검수 원고를 Notion에 저장함.
+- Artifacts: https://app.notion.com/p/3edae9408624817d81c6d578b6e30600
+### 23:59 KST — VERIFIED
+- Task: 네이버 블로그 Canva 심화 원고 규칙 검사
+- Summary: ResourceUnavailable: ; Line \|;    2 \|  python -c "import base64,sys;sys.path.insert(0,r'C:\\AleFrontier\\phi …;      \|  ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~;      \| Program 'python.exe' failed to run: An error occurred trying to start process 'C:\Users\ahnse\AppData\Local\Microsoft\WindowsApps\python.exe' with working directory 'C:\AleFrontier'. 지정한 로그온 세션이 없습니다. 이미 종료되었을 수도 있습니다.At line:2 char:1; + python -c "import base64,sys;sys.path.insert(0,r'C:\\AleFrontier\\phi …; + ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~.;
+- Artifacts: https://app.notion.com/p/3edae9408624817d81c6d578b6e30600
+- Evidence: python -c 실행, blog_generator_app/rule_checks.py
+### 23:59 KST — VERIFY_FAILED
+- Task: 네이버 블로그 Canva 심화 원고 규칙 검사
+- Summary: Traceback (most recent call last):;   File "<string>", line 1, in <module>; UnicodeEncodeError: 'cp949' codec can't encode character '\u2705' in position 26: illegal multibyte sequence;
+- Artifacts: https://app.notion.com/p/3edae9408624817d81c6d578b6e30600
+- Evidence: bundled Python rule_checks.py
+### 23:59 KST — VERIFIED
+- Task: 네이버 블로그 Canva 심화 원고 규칙 검사
+- Summary: 규칙 검사: 71점 / 100  (통과);   ✅ 글자 수: 3,000자 (기준 1,500자);   ✅ Q&A 개수: 3개 (기준 3개);   ✅ 금지 표현: 없음;   ⚠️ 연도 일관성: '2026년' 기준 표기 없음;   ✅ 소제목 구조: H2/H3 소제목 7개;   ⚠️ UI 경로 표기: '[메뉴] → [옵션]' 형식 경로 없음;   ✅ 번호 단계: 번호 클릭 단계 있음;
+- Artifacts: https://app.notion.com/p/3edae9408624817d81c6d578b6e30600
+- Evidence: bundled Python rule_checks.py
+
+## 2026-10-03
+
+### 00:00 KST — MODIFIED
+- Task: 네이버 블로그 Canva 심화 원고 개선
+- Summary: 규칙 검사 피드백을 반영해 2026 기준 문구와 메뉴 경로를 추가함.
+- Artifacts: https://app.notion.com/p/3edae9408624817d81c6d578b6e30600
+### 00:00 KST — VERIFIED
+- Task: 네이버 블로그 Canva 심화 원고 규칙 검사
+- Summary: 규칙 검사: 100점 / 100  (통과);   ✅ 글자 수: 3,071자 (기준 1,500자);   ✅ Q&A 개수: 3개 (기준 3개);   ✅ 금지 표현: 없음;   ✅ 연도 일관성: 2026년 기준 통일;   ✅ 소제목 구조: H2/H3 소제목 7개;   ✅ UI 경로 표기: 경로형 표기 있음;   ✅ 번호 단계: 번호 클릭 단계 있음;
+- Artifacts: https://app.notion.com/p/3edae9408624817d81c6d578b6e30600
+- Evidence: bundled Python rule_checks.py
+### 00:08 KST — VERIFIED
+- Task: 네이버 블로그 W1-W2 심화 원고 규칙 검사 1-2
+- Summary: NV-W01-1 · 10-05(월) · 노션 처음 시작하기: 페이지와 블록만 알면 돼요 \| 86 \| 번호 단계: ①②③ / STEP 형식 단계 없음; NV-W01-2 · 10-06(화) · 노션 첫 페이지 만들기: 슬래시(/) 하나로 블록 넣기 \| 86 \| 번호 단계: ①②③ / STEP 형식 단계 없음;
+- Artifacts: https://app.notion.com/p/3ebae940862481f2b21af29fa640d7e3
+- Evidence: bundled Python rule_checks.py
+### 00:08 KST — VERIFIED
+- Task: 네이버 블로그 W1-W2 심화 원고 규칙 검사 3-4
+- Summary: NV-W01-3 · 10-07(수) · 노션 할 일 목록: 체크박스와 토글로 오늘·이번 주 나누기 \| 86 \| 번호 단계: ①②③ / STEP 형식 단계 없음; NV-W01-4 · 10-08(목) · 노션 초보 실수 4가지와 해결법: 사라진 페이지는 휴지통에 \| 86 \| 번호 단계: ①②③ / STEP 형식 단계 없음;
+- Artifacts: https://app.notion.com/p/3ebae940862481f2b21af29fa640d7e3
+- Evidence: bundled Python rule_checks.py
+### 00:08 KST — VERIFIED
+- Task: 네이버 블로그 W1-W2 심화 원고 규칙 검사 5-6
+- Summary: NV-W01-5 · 10-09(금) · 노션 할 일 페이지 완성: 복제해서 다음 주에도 쓰기 \| 86 \| 번호 단계: ①②③ / STEP 형식 단계 없음; NV-W02-1 · 10-12(월) · 트렐로 처음 시작하기: 보드·리스트·카드 세 가지만 기억하기 \| 86 \| 번호 단계: ①②③ / STEP 형식 단계 없음;
+- Artifacts: https://app.notion.com/p/3ebae940862481f2b21af29fa640d7e3
+- Evidence: bundled Python rule_checks.py
+### 00:08 KST — VERIFIED
+- Task: 네이버 블로그 W1-W2 심화 원고 규칙 검사 7-8
+- Summary: NV-W02-2 · 10-13(화) · 트렐로 첫 보드 만들기: 할 일·진행 중·완료 세 칸 \| 86 \| 번호 단계: ①②③ / STEP 형식 단계 없음; NV-W02-3 · 10-14(수) · 트렐로 카드 제대로 쓰기: 마감일·체크리스트·라벨 \| 86 \| 번호 단계: ①②③ / STEP 형식 단계 없음;
+- Artifacts: https://app.notion.com/p/3ebae940862481f2b21af29fa640d7e3
+- Evidence: bundled Python rule_checks.py
+### 00:08 KST — VERIFIED
+- Task: 네이버 블로그 W1-W2 심화 원고 규칙 검사 9-10
+- Summary: NV-W02-4 · 10-15(목) · 트렐로 보드가 지저분해질 때: 보관과 삭제의 차이 \| 86 \| 번호 단계: ①②③ / STEP 형식 단계 없음; NV-W02-5 · 10-16(금) · 트렐로로 한 주 운영해 보니: 노션과 비교한 결과 \| 86 \| 번호 단계: ①②③ / STEP 형식 단계 없음;
+- Artifacts: https://app.notion.com/p/3ebae940862481f2b21af29fa640d7e3
+- Evidence: bundled Python rule_checks.py
+### 00:08 KST — MODIFIED
+- Task: 네이버 블로그 W1-W2 전편 수정
+- Summary: Notion W1 Notion 5편, W2 Trello 5편의 원고 구조와 심화 섹션, QA를 수정함.
+- Artifacts: https://app.notion.com/p/3ebae940862481f2b21af29fa640d7e3
+### 00:09 KST — MODIFIED
+- Task: 네이버 블로그 W1-W2 원고 10편 수정
+- Summary: 전편에 난이도 상향 내용을 추가하고 클릭 단계를 원형 숫자 표기로 통일함.
+- Artifacts: https://app.notion.com/p/3ebae940862481f2b21af29fa640d7e3
+### 00:09 KST — MODIFIED
+- Task: W1-W2 원고 1 수정
+- Summary: 해당 주차 글을 심화하고 입력·출력·검증 또는 실패 대응을 추가함.
+- Artifacts: https://app.notion.com/p/3ebae9408624810e9b01fe2bcbe39fe3
+### 00:09 KST — MODIFIED
+- Task: W1-W2 원고 3 수정
+- Summary: 해당 주차 글을 심화하고 입력·출력·검증 또는 실패 대응을 추가함.
+- Artifacts: https://app.notion.com/p/3ebae940862481518e92c7b0ee8993dd
+### 00:09 KST — MODIFIED
+- Task: W1-W2 원고 2 수정
+- Summary: 해당 주차 글을 심화하고 입력·출력·검증 또는 실패 대응을 추가함.
+- Artifacts: https://app.notion.com/p/3ebae940862481a88141c2540202058c
+### 00:09 KST — MODIFIED
+- Task: W1-W2 원고 5 수정
+- Summary: 해당 주차 글을 심화하고 입력·출력·검증 또는 실패 대응을 추가함.
+- Artifacts: https://app.notion.com/p/3ebae94086248124adedd389ae842e80
+### 00:09 KST — MODIFIED
+- Task: W1-W2 원고 6 수정
+- Summary: 해당 주차 글을 심화하고 입력·출력·검증 또는 실패 대응을 추가함.
+- Artifacts: https://app.notion.com/p/3ebae940862481348036ee8ad50b15e2
+### 00:09 KST — MODIFIED
+- Task: W1-W2 원고 7 수정
+- Summary: 해당 주차 글을 심화하고 입력·출력·검증 또는 실패 대응을 추가함.
+- Artifacts: https://app.notion.com/p/3ebae9408624812ea67ad6815abdf3b9
+### 00:09 KST — MODIFIED
+- Task: W1-W2 원고 8 수정
+- Summary: 해당 주차 글을 심화하고 입력·출력·검증 또는 실패 대응을 추가함.
+- Artifacts: https://app.notion.com/p/3ebae9408624818884fae322f8c8dbba
+### 00:09 KST — MODIFIED
+- Task: W1-W2 원고 9 수정
+- Summary: 해당 주차 글을 심화하고 입력·출력·검증 또는 실패 대응을 추가함.
+- Artifacts: https://app.notion.com/p/3ebae940862481d087cdc9c694e8397b
+### 00:10 KST — MODIFIED
+- Task: W1-W2 원고 10 수정
+- Summary: 해당 주차 글을 심화하고 입력·출력·검증 또는 실패 대응을 추가함.
+- Artifacts: https://app.notion.com/p/3ebae940862481898b3bc8e711f80627
+### 00:10 KST — VERIFY_FAILED
+- Task: W1-W2 원고 규칙 검사 1-2
+- Summary: NV-W01-1 · 10-05(월) · 노션 처음 시작하기: 페이지와 블록만 알면 돼요 \| 100 \| ; NV-W01-2 · 10-06(화) · 노션 첫 페이지 만들기: 슬래시(/) 하나로 블록 넣기 \| 100 \| ;
+- Artifacts: https://app.notion.com/p/3ebae940862481f2b21af29fa640d7e3
+- Evidence: rule_checks.py
+### 00:10 KST — VERIFY_FAILED
+- Task: W1-W2 원고 규칙 검사 3-4
+- Summary: NV-W01-3 · 10-07(수) · 노션 할 일 목록: 체크박스와 토글로 오늘·이번 주 나누기 \| 100 \| ; NV-W01-4 · 10-08(목) · 노션 초보 실수 4가지와 해결법: 사라진 페이지는 휴지통에 \| 100 \| ;
+- Artifacts: https://app.notion.com/p/3ebae940862481f2b21af29fa640d7e3
+- Evidence: rule_checks.py
+### 00:10 KST — VERIFY_FAILED
+- Task: W1-W2 원고 규칙 검사 5-6
+- Summary: NV-W01-5 · 10-09(금) · 노션 할 일 페이지 완성: 복제해서 다음 주에도 쓰기 \| 100 \| ; NV-W02-1 · 10-12(월) · 트렐로 처음 시작하기: 보드·리스트·카드 세 가지만 기억하기 \| 100 \| ;
+- Artifacts: https://app.notion.com/p/3ebae940862481f2b21af29fa640d7e3
+- Evidence: rule_checks.py
+### 00:10 KST — VERIFY_FAILED
+- Task: W1-W2 원고 규칙 검사 7-8
+- Summary: NV-W02-2 · 10-13(화) · 트렐로 첫 보드 만들기: 할 일·진행 중·완료 세 칸 \| 100 \| ; NV-W02-3 · 10-14(수) · 트렐로 카드 제대로 쓰기: 마감일·체크리스트·라벨 \| 100 \| ;
+- Artifacts: https://app.notion.com/p/3ebae940862481f2b21af29fa640d7e3
+- Evidence: rule_checks.py
+### 00:10 KST — VERIFY_FAILED
+- Task: W1-W2 원고 규칙 검사 9-10
+- Summary: NV-W02-4 · 10-15(목) · 트렐로 보드가 지저분해질 때: 보관과 삭제의 차이 \| 100 \| ; NV-W02-5 · 10-16(금) · 트렐로로 한 주 운영해 보니: 노션과 비교한 결과 \| 100 \| ;
+- Artifacts: https://app.notion.com/p/3ebae940862481f2b21af29fa640d7e3
+- Evidence: rule_checks.py
+### 00:18 KST — MODIFIED
+- Task: 원고 3 난이도 추가 상향
+- Summary: 심화 실습을 데이터 모델·흐름 지표·복구 훈련 등으로 구체화함.
+- Artifacts: https://app.notion.com/p/3ebae940862481518e92c7b0ee8993dd
+### 00:18 KST — MODIFIED
+- Task: 원고 2 난이도 추가 상향
+- Summary: 심화 실습을 데이터 모델·흐름 지표·복구 훈련 등으로 구체화함.
+- Artifacts: https://app.notion.com/p/3ebae940862481a88141c2540202058c
+### 00:18 KST — MODIFIED
+- Task: 원고 1 난이도 추가 상향
+- Summary: 심화 실습을 데이터 모델·흐름 지표·복구 훈련 등으로 구체화함.
+- Artifacts: https://app.notion.com/p/3ebae9408624810e9b01fe2bcbe39fe3
+### 00:18 KST — MODIFIED
+- Task: 원고 5 난이도 추가 상향
+- Summary: 심화 실습을 데이터 모델·흐름 지표·복구 훈련 등으로 구체화함.
+- Artifacts: https://app.notion.com/p/3ebae94086248124adedd389ae842e80
+### 00:18 KST — MODIFIED
+- Task: 원고 6 난이도 추가 상향
+- Summary: 심화 실습을 데이터 모델·흐름 지표·복구 훈련 등으로 구체화함.
+- Artifacts: https://app.notion.com/p/3ebae940862481348036ee8ad50b15e2
+### 00:18 KST — MODIFIED
+- Task: 원고 7 난이도 추가 상향
+- Summary: 심화 실습을 데이터 모델·흐름 지표·복구 훈련 등으로 구체화함.
+- Artifacts: https://app.notion.com/p/3ebae9408624812ea67ad6815abdf3b9
+### 00:18 KST — MODIFIED
+- Task: 원고 8 난이도 추가 상향
+- Summary: 심화 실습을 데이터 모델·흐름 지표·복구 훈련 등으로 구체화함.
+- Artifacts: https://app.notion.com/p/3ebae9408624818884fae322f8c8dbba
+### 00:18 KST — MODIFIED
+- Task: 원고 9 난이도 추가 상향
+- Summary: 심화 실습을 데이터 모델·흐름 지표·복구 훈련 등으로 구체화함.
+- Artifacts: https://app.notion.com/p/3ebae940862481d087cdc9c694e8397b
+### 00:18 KST — MODIFIED
+- Task: 원고 10 난이도 추가 상향
+- Summary: 심화 실습을 데이터 모델·흐름 지표·복구 훈련 등으로 구체화함.
+- Artifacts: https://app.notion.com/p/3ebae940862481898b3bc8e711f80627
+### 00:18 KST — VERIFY_FAILED
+- Task: 난이도 상향 원고 규칙 검사 1-2
+- Summary: NV-W01-1 · 10-05(월) · 노션 처음 시작하기: 페이지와 블록만 알면 돼요 \| 86 \| UI 경로 표기: '[메뉴] → [옵션]' 형식 경로 없음; NV-W01-2 · 10-06(화) · 노션 첫 페이지 만들기: 슬래시(/) 하나로 블록 넣기 \| 86 \| UI 경로 표기: '[메뉴] → [옵션]' 형식 경로 없음;
+- Artifacts: https://app.notion.com/p/3ebae940862481f2b21af29fa640d7e3
+- Evidence: rule_checks.py
+### 00:18 KST — VERIFY_FAILED
+- Task: 난이도 상향 원고 규칙 검사 3-4
+- Summary: NV-W01-3 · 10-07(수) · 노션 할 일 목록: 체크박스와 토글로 오늘·이번 주 나누기 \| 86 \| UI 경로 표기: '[메뉴] → [옵션]' 형식 경로 없음; NV-W01-4 · 10-08(목) · 노션 초보 실수 4가지와 해결법: 사라진 페이지는 휴지통에 \| 86 \| UI 경로 표기: '[메뉴] → [옵션]' 형식 경로 없음;
+- Artifacts: https://app.notion.com/p/3ebae940862481f2b21af29fa640d7e3
+- Evidence: rule_checks.py
+### 00:18 KST — VERIFY_FAILED
+- Task: 난이도 상향 원고 규칙 검사 5-6
+- Summary: NV-W01-5 · 10-09(금) · 노션 할 일 페이지 완성: 복제해서 다음 주에도 쓰기 \| 86 \| UI 경로 표기: '[메뉴] → [옵션]' 형식 경로 없음; NV-W02-1 · 10-12(월) · 트렐로 처음 시작하기: 보드·리스트·카드 세 가지만 기억하기 \| 86 \| UI 경로 표기: '[메뉴] → [옵션]' 형식 경로 없음;
+- Artifacts: https://app.notion.com/p/3ebae940862481f2b21af29fa640d7e3
+- Evidence: rule_checks.py
+### 00:18 KST — VERIFY_FAILED
+- Task: 난이도 상향 원고 규칙 검사 7-8
+- Summary: NV-W02-2 · 10-13(화) · 트렐로 첫 보드 만들기: 할 일·진행 중·완료 세 칸 \| 86 \| UI 경로 표기: '[메뉴] → [옵션]' 형식 경로 없음; NV-W02-3 · 10-14(수) · 트렐로 카드 제대로 쓰기: 마감일·체크리스트·라벨 \| 86 \| UI 경로 표기: '[메뉴] → [옵션]' 형식 경로 없음;
+- Artifacts: https://app.notion.com/p/3ebae940862481f2b21af29fa640d7e3
+- Evidence: rule_checks.py
+### 00:18 KST — VERIFY_FAILED
+- Task: 난이도 상향 원고 규칙 검사 9-10
+- Summary: NV-W02-4 · 10-15(목) · 트렐로 보드가 지저분해질 때: 보관과 삭제의 차이 \| 86 \| UI 경로 표기: '[메뉴] → [옵션]' 형식 경로 없음; NV-W02-5 · 10-16(금) · 트렐로로 한 주 운영해 보니: 노션과 비교한 결과 \| 86 \| UI 경로 표기: '[메뉴] → [옵션]' 형식 경로 없음;
+- Artifacts: https://app.notion.com/p/3ebae940862481f2b21af29fa640d7e3
+- Evidence: rule_checks.py
+### 00:19 KST — MODIFIED
+- Task: W1-W2 고급 원고 UI 경로 반영
+- Summary: 고급 실습에 검증 가능한 화면 경로를 추가함.
+- Artifacts: https://app.notion.com/p/3ebae940862481f2b21af29fa640d7e3
+### 00:20 KST — VERIFY_FAILED
+- Task: 고난도 W1-W2 원고 검사 1-2
+- Summary: NV-W01-1 · 10-05(월) · 노션 처음 시작하기: 페이지와 블록만 알면 돼요 \| 100 \| ; NV-W01-2 · 10-06(화) · 노션 첫 페이지 만들기: 슬래시(/) 하나로 블록 넣기 \| 100 \| ;
+- Artifacts: https://app.notion.com/p/3ebae940862481f2b21af29fa640d7e3
+- Evidence: bundled Python blog_generator_app/rule_checks.py
+### 00:20 KST — VERIFY_FAILED
+- Task: 고난도 W1-W2 원고 검사 3-4
+- Summary: NV-W01-3 · 10-07(수) · 노션 할 일 목록: 체크박스와 토글로 오늘·이번 주 나누기 \| 100 \| ; NV-W01-4 · 10-08(목) · 노션 초보 실수 4가지와 해결법: 사라진 페이지는 휴지통에 \| 100 \| ;
+- Artifacts: https://app.notion.com/p/3ebae940862481f2b21af29fa640d7e3
+- Evidence: bundled Python blog_generator_app/rule_checks.py
+### 00:20 KST — VERIFY_FAILED
+- Task: 고난도 W1-W2 원고 검사 5-6
+- Summary: NV-W01-5 · 10-09(금) · 노션 할 일 페이지 완성: 복제해서 다음 주에도 쓰기 \| 100 \| ; NV-W02-1 · 10-12(월) · 트렐로 처음 시작하기: 보드·리스트·카드 세 가지만 기억하기 \| 100 \| ;
+- Artifacts: https://app.notion.com/p/3ebae940862481f2b21af29fa640d7e3
+- Evidence: bundled Python blog_generator_app/rule_checks.py
+### 00:20 KST — VERIFY_FAILED
+- Task: 고난도 W1-W2 원고 검사 7-8
+- Summary: NV-W02-2 · 10-13(화) · 트렐로 첫 보드 만들기: 할 일·진행 중·완료 세 칸 \| 100 \| ; NV-W02-3 · 10-14(수) · 트렐로 카드 제대로 쓰기: 마감일·체크리스트·라벨 \| 100 \| ;
+- Artifacts: https://app.notion.com/p/3ebae940862481f2b21af29fa640d7e3
+- Evidence: bundled Python blog_generator_app/rule_checks.py
+### 00:20 KST — VERIFY_FAILED
+- Task: 고난도 W1-W2 원고 검사 9-10
+- Summary: NV-W02-4 · 10-15(목) · 트렐로 보드가 지저분해질 때: 보관과 삭제의 차이 \| 100 \| ; NV-W02-5 · 10-16(금) · 트렐로로 한 주 운영해 보니: 노션과 비교한 결과 \| 100 \| ;
+- Artifacts: https://app.notion.com/p/3ebae940862481f2b21af29fa640d7e3
+- Evidence: bundled Python blog_generator_app/rule_checks.py
+### 00:20 KST — MODIFIED
+- Task: 고난도 원고 1
+- Summary: 고급 실습을 데이터 모델링·흐름 지표·복구 검증 중심으로 추가 개선함.
+- Artifacts: https://app.notion.com/p/3ebae9408624810e9b01fe2bcbe39fe3
+### 00:20 KST — MODIFIED
+- Task: 고난도 원고 2
+- Summary: 고급 실습을 데이터 모델링·흐름 지표·복구 검증 중심으로 추가 개선함.
+- Artifacts: https://app.notion.com/p/3ebae940862481a88141c2540202058c
+### 00:20 KST — MODIFIED
+- Task: 고난도 원고 3
+- Summary: 고급 실습을 데이터 모델링·흐름 지표·복구 검증 중심으로 추가 개선함.
+- Artifacts: https://app.notion.com/p/3ebae940862481518e92c7b0ee8993dd
+### 00:20 KST — MODIFIED
+- Task: 고난도 원고 4
+- Summary: 고급 실습을 데이터 모델링·흐름 지표·복구 검증 중심으로 추가 개선함.
+- Artifacts: https://app.notion.com/p/3ebae940862481e9aab4dc268c72e389
+### 00:20 KST — MODIFIED
+- Task: 고난도 원고 5
+- Summary: 고급 실습을 데이터 모델링·흐름 지표·복구 검증 중심으로 추가 개선함.
+- Artifacts: https://app.notion.com/p/3ebae94086248124adedd389ae842e80
+### 00:20 KST — MODIFIED
+- Task: 고난도 원고 6
+- Summary: 고급 실습을 데이터 모델링·흐름 지표·복구 검증 중심으로 추가 개선함.
+- Artifacts: https://app.notion.com/p/3ebae940862481348036ee8ad50b15e2
+### 00:20 KST — MODIFIED
+- Task: 고난도 원고 7
+- Summary: 고급 실습을 데이터 모델링·흐름 지표·복구 검증 중심으로 추가 개선함.
+- Artifacts: https://app.notion.com/p/3ebae9408624812ea67ad6815abdf3b9
+### 00:20 KST — MODIFIED
+- Task: 고난도 원고 8
+- Summary: 고급 실습을 데이터 모델링·흐름 지표·복구 검증 중심으로 추가 개선함.
+- Artifacts: https://app.notion.com/p/3ebae9408624818884fae322f8c8dbba
+### 00:20 KST — MODIFIED
+- Task: 고난도 원고 9
+- Summary: 고급 실습을 데이터 모델링·흐름 지표·복구 검증 중심으로 추가 개선함.
+- Artifacts: https://app.notion.com/p/3ebae940862481d087cdc9c694e8397b
+### 00:20 KST — MODIFIED
+- Task: 고난도 원고 10
+- Summary: 고급 실습을 데이터 모델링·흐름 지표·복구 검증 중심으로 추가 개선함.
+- Artifacts: https://app.notion.com/p/3ebae940862481898b3bc8e711f80627
+### 00:20 KST — VERIFIED
+- Task: W1 Notion 1-2 난이도 상향 규칙 검사
+- Summary: bundled Python rule_checks.py 결과: 각 원고 100/100, 통과.
+- Artifacts: https://app.notion.com/p/3ebae940862481f2b21af29fa640d7e3
+- Evidence: rule_checks.py
+### 00:20 KST — VERIFIED
+- Task: W1 Notion 3-4 난이도 상향 규칙 검사
+- Summary: bundled Python rule_checks.py 결과: 각 원고 100/100, 통과.
+- Artifacts: https://app.notion.com/p/3ebae940862481f2b21af29fa640d7e3
+- Evidence: rule_checks.py
+### 00:20 KST — VERIFIED
+- Task: W1 Notion 5 · W2 Trello 1 난이도 상향 규칙 검사
+- Summary: bundled Python rule_checks.py 결과: 각 원고 100/100, 통과.
+- Artifacts: https://app.notion.com/p/3ebae940862481f2b21af29fa640d7e3
+- Evidence: rule_checks.py
+### 00:20 KST — VERIFIED
+- Task: W2 Trello 2-3 난이도 상향 규칙 검사
+- Summary: bundled Python rule_checks.py 결과: 각 원고 100/100, 통과.
+- Artifacts: https://app.notion.com/p/3ebae940862481f2b21af29fa640d7e3
+- Evidence: rule_checks.py
+### 00:20 KST — VERIFIED
+- Task: W2 Trello 4-5 난이도 상향 규칙 검사
+- Summary: bundled Python rule_checks.py 결과: 각 원고 100/100, 통과.
+- Artifacts: https://app.notion.com/p/3ebae940862481f2b21af29fa640d7e3
+- Evidence: rule_checks.py
+### 00:31 KST — MODIFIED
+- Task: W1 신규 주제 원고 1
+- Summary: 기존 Notion·Trello 원고를 CSV·Excel 데이터 품질 또는 Sheets·Apps Script 자동화 주제로 전면 교체함.
+- Artifacts: https://app.notion.com/p/3ebae9408624810e9b01fe2bcbe39fe3
+### 00:31 KST — MODIFIED
+- Task: W1 신규 주제 원고 2
+- Summary: 기존 Notion·Trello 원고를 CSV·Excel 데이터 품질 또는 Sheets·Apps Script 자동화 주제로 전면 교체함.
+- Artifacts: https://app.notion.com/p/3ebae940862481a88141c2540202058c
+### 00:31 KST — MODIFIED
+- Task: W1 신규 주제 원고 3
+- Summary: 기존 Notion·Trello 원고를 CSV·Excel 데이터 품질 또는 Sheets·Apps Script 자동화 주제로 전면 교체함.
+- Artifacts: https://app.notion.com/p/3ebae940862481518e92c7b0ee8993dd
+### 00:31 KST — MODIFIED
+- Task: W1 신규 주제 원고 4
+- Summary: 기존 Notion·Trello 원고를 CSV·Excel 데이터 품질 또는 Sheets·Apps Script 자동화 주제로 전면 교체함.
+- Artifacts: https://app.notion.com/p/3ebae940862481e9aab4dc268c72e389
+### 00:31 KST — MODIFIED
+- Task: W1 신규 주제 원고 5
+- Summary: 기존 Notion·Trello 원고를 CSV·Excel 데이터 품질 또는 Sheets·Apps Script 자동화 주제로 전면 교체함.
+- Artifacts: https://app.notion.com/p/3ebae94086248124adedd389ae842e80
+### 00:31 KST — MODIFIED
+- Task: W2 신규 주제 원고 1
+- Summary: 기존 Notion·Trello 원고를 CSV·Excel 데이터 품질 또는 Sheets·Apps Script 자동화 주제로 전면 교체함.
+- Artifacts: https://app.notion.com/p/3ebae940862481348036ee8ad50b15e2
+### 00:31 KST — MODIFIED
+- Task: W2 신규 주제 원고 2
+- Summary: 기존 Notion·Trello 원고를 CSV·Excel 데이터 품질 또는 Sheets·Apps Script 자동화 주제로 전면 교체함.
+- Artifacts: https://app.notion.com/p/3ebae9408624812ea67ad6815abdf3b9
+### 00:31 KST — MODIFIED
+- Task: W2 신규 주제 원고 3
+- Summary: 기존 Notion·Trello 원고를 CSV·Excel 데이터 품질 또는 Sheets·Apps Script 자동화 주제로 전면 교체함.
+- Artifacts: https://app.notion.com/p/3ebae9408624818884fae322f8c8dbba
+### 00:31 KST — MODIFIED
+- Task: W2 신규 주제 원고 4
+- Summary: 기존 Notion·Trello 원고를 CSV·Excel 데이터 품질 또는 Sheets·Apps Script 자동화 주제로 전면 교체함.
+- Artifacts: https://app.notion.com/p/3ebae940862481d087cdc9c694e8397b
+### 00:31 KST — MODIFIED
+- Task: W2 신규 주제 원고 5
+- Summary: 기존 Notion·Trello 원고를 CSV·Excel 데이터 품질 또는 Sheets·Apps Script 자동화 주제로 전면 교체함.
+- Artifacts: https://app.notion.com/p/3ebae940862481898b3bc8e711f80627
+### 00:31 KST — MODIFIED
+- Task: 네이버 블로그 W1-W2 주제 목록 갱신
+- Summary: 부모 Notion 페이지 제목과 주차 설명을 새 데이터 품질·자동화 주제로 변경함.
+- Artifacts: https://app.notion.com/p/3ebae940862481f2b21af29fa640d7e3
+### 00:31 KST — VERIFIED
+- Task: W1-W2 신규 주제 규칙 검사 1
+- Summary: bundled Python rule_checks.py 결과: 검사 대상 원고 2편, 각 100/100 통과.
+- Artifacts: https://app.notion.com/p/3ebae940862481f2b21af29fa640d7e3
+- Evidence: rule_checks.py
+### 00:31 KST — VERIFIED
+- Task: W1-W2 신규 주제 규칙 검사 2
+- Summary: bundled Python rule_checks.py 결과: 검사 대상 원고 2편, 각 100/100 통과.
+- Artifacts: https://app.notion.com/p/3ebae940862481f2b21af29fa640d7e3
+- Evidence: rule_checks.py
+### 00:31 KST — VERIFIED
+- Task: W1-W2 신규 주제 규칙 검사 3
+- Summary: bundled Python rule_checks.py 결과: 검사 대상 원고 2편, 각 100/100 통과.
+- Artifacts: https://app.notion.com/p/3ebae940862481f2b21af29fa640d7e3
+- Evidence: rule_checks.py
+### 00:31 KST — VERIFIED
+- Task: W1-W2 신규 주제 규칙 검사 4
+- Summary: bundled Python rule_checks.py 결과: 검사 대상 원고 2편, 각 100/100 통과.
+- Artifacts: https://app.notion.com/p/3ebae940862481f2b21af29fa640d7e3
+- Evidence: rule_checks.py
+### 00:31 KST — VERIFIED
+- Task: W1-W2 신규 주제 규칙 검사 5
+- Summary: bundled Python rule_checks.py 결과: 검사 대상 원고 2편, 각 100/100 통과.
+- Artifacts: https://app.notion.com/p/3ebae940862481f2b21af29fa640d7e3
+- Evidence: rule_checks.py
+### 14:38 KST ??MODIFIED
+- Task: 2026-10-03 due work
+- Summary: Recorded scope and prerequisite boundaries
+- Artifacts: specs/tasks/TASK-2026-10-03-DUE-WORK.md
+### 14:38 KST ??VERIFIED
+- Task: 2026-10-03 due work
+- Summary: Harness check
+- Evidence: harness_check.ps1 exit 0; reports/2026-10-03-due-work/harness.txt
+### 14:38 KST ??VERIFY_FAILED
+- Task: 2026-10-03 due work
+- Summary: Correction: preceding VERIFIED entry is invalid; harness did not run because output directory creation failed
+- Evidence: New-Item Access denied; harness.txt missing; previous exit code was stale
+### 14:39 KST ??VERIFIED
+- Task: 2026-10-03 due work
+- Summary: Harness check actual run
+- Evidence: harness_check.ps1 exit 0; reports/2026-10-03-due-work/harness.txt
+### 14:42 KST ??VERIFIED
+- Task: 2026-10-03 due work
+- Summary: Repository verification
+- Evidence: verify.ps1 exit 0; reports/2026-10-03-due-work/verify.txt
+### 14:43 KST ??VERIFIED
+- Task: 2026-10-03 due work
+- Summary: B3 recalculation and boundary check
+- Evidence: recalc_boundary_check.py exit 0; reports/2026-10-03-due-work/b3-boundary.txt
+### 14:58 KST ??MODIFIED
+- Task: 2026-10-03 due work
+- Summary: Recorded 30 due rows, retrospective, priorities and current official rules
+- Artifacts: reports/2026-10-03-due-work/REPORT.md
+### 14:59 KST ??VERIFIED
+- Task: 2026-10-03 due work
+- Summary: B3 source comparison
+- Evidence: verify_portfolio_source.py exit 0
+### 14:59 KST ??VERIFIED
+- Task: 2026-10-03 due work
+- Summary: B3 Apps Script parser regression
+- Evidence: test_budget_tracker_script.mjs exit 0
+### 15:02 KST ??MODIFIED
+- Task: 2026-10-03 due work
+- Summary: Recorded actual verification results and remaining task boundaries
+- Artifacts: reports/2026-10-03-due-work/REPORT.md
+### 15:02 KST ??UPLOAD_ATTEMPTED
+- Task: 2026-10-03 due work
+- Summary: Update due-task progress records in the user supplied Notion database
+- Artifacts: reports/2026-10-03-due-work/REPORT.md
+### 15:04 KST ??UPLOADED
+- Task: 2026-10-03 due work
+- Summary: 27 due-task pages updated with results and blockers; all 27 read back successfully; retrospective completed
+- Artifacts: reports/2026-10-03-due-work/REPORT.md
+- Evidence: Notion update receipts and 27 fetch readbacks; https://app.notion.com/p/3caae9408624810c9dd4c05bc30e11d4
+### 15:19 KST ??MODIFIED
+- Task: 2026-10-03 due work
+- Summary: Recorded verified task scope and current status; 27 Notion readbacks confirmed and retrospective checkbox verified
+- Artifacts: PROJECT_STATUS.md,specs/tasks/TASK-2026-10-03-DUE-WORK.md

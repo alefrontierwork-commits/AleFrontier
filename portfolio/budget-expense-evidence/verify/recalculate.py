@@ -70,7 +70,7 @@ def recalculate(transactions_path, categories_path, month):
         "income": income,
         "expenses": expense,
         "net_cash_flow": net,
-        "income_left_pct": round(100 * net / income, 1) if income else 0,
+        "income_left_pct": round(100 * net / income, 1) if income else None,
         "expense_budget": budget,
         "budget_variance": budget - expense,
         "category_spending": dict(sorted(spending.items())),

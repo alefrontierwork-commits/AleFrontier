@@ -27,11 +27,11 @@ const dashboard = workbook.worksheets.getItem('Dashboard');
 const formulas = await dashboard.getRange('A3:G6').formulas;
 const values = await dashboard.getRange('A6:G6').values;
 const expectedFormulas = {
-  B3: '=EOMONTH(MAX(\'Transactions\'!$A$7:$A$1005),0)',
+  B3: '=IF(COUNT(\'Transactions\'!$A$7:$A$1005)=0,"",EOMONTH(MAX(\'Transactions\'!$A$7:$A$1005),0))',
   A6: '=SUMIFS(\'Transactions\'!$F$7:$F$1005,\'Transactions\'!$C$7:$C$1005,"Income",\'Transactions\'!$G$7:$G$1005,$B$3)',
   C6: '=SUMIFS(\'Transactions\'!$F$7:$F$1005,\'Transactions\'!$C$7:$C$1005,"Expense",\'Transactions\'!$G$7:$G$1005,$B$3)',
   E6: '=A6-C6',
-  G6: '=IFERROR(E6/A6,0)',
+  G6: '=IF(A6=0,"No income",E6/A6)',
 };
 const observedFormulas = {
   B3: formulas[0][1],
