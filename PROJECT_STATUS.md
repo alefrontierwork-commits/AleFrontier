@@ -1,5 +1,13 @@
 # AleFrontier 현재 상태
 
+## 2026-10-06 노트북 매시간 자동 업로드 실행 점검
+
+- 수정: 활성 1시간 자동화의 오래된 대상 브랜치를 main으로 교정하고 origin URL 및 origin/main 확인 조건을 추가했다. 개인 로컬 설정은 제외한다.
+- 실행 근거: 기존 브랜치 조건 FAIL, 수정 후 PASS. git pull --ff-only origin main 성공. 로그 복원 충돌은 양쪽 추가 기록을 보존해 해결했으며 백업과 stash는 유지한다.
+- 검증: harness_check.ps1 종료 0, verify.ps1 종료 0(JS 32·수식 132·Python 293+18+1). Obsidian 사전 기록과 커밋·푸시의 성공 영수증은 아래 작업 이벤트 로그에서 확인한다. 이 문서 작성 시점에는 푸시 대기 상태다.
+- 근거: specs/tasks/TASK-laptop-hourly-e2e-20261006.md 및 docs/obsidian-updates/WORK_EVENT_LOG.md. 이번 수동 실행 결과와 다음 예약 실행 성공 여부는 구분한다.
+
+
 ## 2026-10-06 01:35 자동 동기화 (규칙 시험 실행)
 
 - 매시간 규칙에 검증(harness_check·verify)·Obsidian 기록 단계를 추가하고 수동 시험 실행했다. 두 검증 모두 종료 0, `log_obsidian_event.ps1`이 로그와 OneDrive Vault 일일 폴더에 VERIFIED·MODIFIED를 기록했다. WORK_EVENT_LOG 충돌 마커는 양쪽 보존으로 정리.
