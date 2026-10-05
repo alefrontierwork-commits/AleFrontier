@@ -34438,3 +34438,12 @@ This log records observable modification, upload, and verification outcomes; it 
 - Task: obsidian-mirror-rule
 - Summary: Harness check 통과 (verify.ps1 전체 미실행)
 - Evidence: scripts/harness_check.ps1: passed
+
+### 01:27 KST — MODIFIED
+- Task: obsidian-mirror-rule
+- Summary: 미러 위치를 자동 커밋 기록/날짜 폴더로 변경, PROJECT_STATUS 복사 스크립트 추가
+- Artifacts: scripts/mirror_status_to_obsidian.ps1
+### 01:28 KST — VERIFIED
+- Task: obsidian-mirror-rule
+- Summary: Harness check 통과 (verify.ps1 전체 미실행)
+- Evidence: scripts/harness_check.ps1: passed

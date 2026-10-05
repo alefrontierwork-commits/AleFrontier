@@ -1,4 +1,4 @@
-[CmdletBinding()]
+﻿[CmdletBinding()]
 param(
     [Parameter(Mandatory)]
     [ValidateSet('MODIFIED', 'UPLOAD_ATTEMPTED', 'UPLOADED', 'VERIFIED', 'VERIFY_FAILED')]
@@ -117,15 +117,16 @@ finally {
 
 Write-Output "Obsidian event recorded: $targetFile [$Event]"
 
-# Mirror to the live Obsidian vault; only on the default (repo) target so VaultPath callers/tests stay isolated.
+# Mirror to the live Obsidian vault (daily folder); only on the default (repo) target so VaultPath callers/tests stay isolated.
 if ([string]::IsNullOrWhiteSpace($VaultPath)) {
     $mirror = $env:ALEFRONTIER_VAULT_LOG_DIR
     if ([string]::IsNullOrWhiteSpace($mirror)) {
-        $found = Get-ChildItem -Directory -Path (Join-Path $env:USERPROFILE 'OneDrive\*\Obsidian Vault\AleFrontier\0.*') -ErrorAction SilentlyContinue | Select-Object -First 1
-        if ($found) { $mirror = $found.FullName }
+        $base = Get-ChildItem -Directory -Path (Join-Path $env:USERPROFILE 'OneDrive\*\Obsidian Vault\AleFrontier\자동 커밋 기록') -ErrorAction SilentlyContinue | Select-Object -First 1
+        if ($base) { $mirror = Join-Path $base.FullName $now.ToString('yyyy-MM-dd') }
     }
-    if ($mirror -and (Test-Path -LiteralPath $mirror -PathType Container)) {
+    if ($mirror) {
         try {
+            New-Item -ItemType Directory -Force -Path $mirror | Out-Null
             & $PSCommandPath -Event $Event -Task $Task -Summary $Summary -Artifact $Artifact -Evidence $Evidence -NextAction $NextAction -VaultPath $mirror | Out-Null
             Write-Output "Obsidian vault mirror recorded: $mirror"
         }
