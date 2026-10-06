@@ -34538,3 +34538,18 @@ This log records observable modification, upload, and verification outcomes; it 
 - Summary: recorded Obsidian event backfill and read-back result in status
 - Artifacts: PROJECT_STATUS.md
 - Evidence: 23 missing safe event blocks backfilled; daily status note read-back passed
+### 02:49 KST — UPLOAD_ATTEMPTED
+- Task: hourly-sync-2026-10-06-0241
+- Summary: normal push attempted for reviewed status and event log on origin/main
+- Artifacts: PROJECT_STATUS.md
+- Evidence: git push origin main exit 0; local commit 07e95844; remote SHA check pending
+### 02:50 KST — UPLOADED
+- Task: hourly-sync-2026-10-06-0241
+- Summary: verified status and event log committed and uploaded to origin/main
+- Artifacts: PROJECT_STATUS.md
+- Evidence: git push origin main exit 0; remote refs/heads/main SHA 07e95844c2b590bd948f30d5d35ce7bb948b6167 equals local HEAD; https://github.com/alefrontierwork-commits/AleFrontier/commit/07e95844c2b590bd948f30d5d35ce7bb948b6167
+### 11:06 KST — VERIFIED
+- Task: hourly-sync-2026-10-06-0300
+- Summary: hourly sync: only WORK_EVENT_LOG append (prior push verification) pending; status mirrored to Obsidian
+- Artifacts: PROJECT_STATUS.md
+- Evidence: mirror_status_to_obsidian exit 0
