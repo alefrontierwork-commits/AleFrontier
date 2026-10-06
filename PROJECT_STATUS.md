@@ -1,5 +1,15 @@
 # AleFrontier 현재 상태
 
+## 2026-10-06 12:10 매시간 정리 (D29 차단 보고)
+
+- 완료: 학습 실행의 D29 보고서 learning/90-day-data-engineering-extreme-qa/reports/2026-10-06/report.md와 상태 파일 state.json이 저장됐다. 두 파일은 한 시간 이상 변경 없이 안정적이며, 보고서에 Notion 저장·재조회와 승인된 본인 대상 Gmail 발송 영수증이 기록돼 있다. 이번 Git 정리는 외부 발송을 다시 수행하지 않았다.
+- 진행 중: Reader·Validator·Repository·Publisher의 신규 구현과 기능 테스트는 진행되지 않았다. 계획된 기능 시나리오 4건은 모두 미실행이다.
+- 저장소 검증: 이번 Git 반영 전 harness_check.ps1 종료 0(필수 항목 10건), PC_QWEN_MODEL=qwen3:8b의 verify.ps1 종료 0(JS 32·수식 132·Python 293+18+1). 이는 저장소 검증이며 D29 기능 시나리오 실행 결과가 아니다.
+- 차단: state.json의 최종 상태는 blocked다. D05/D06 보류, D28 G2_HOLD, 활성 DEQA 일정 행 부재가 유지된다. 10/16은 증거 대조 예정일이며 자동 재개일이 아니다.
+- 다음 행동: 기존 보류를 유지하고 10/16에 정본 선행 증거를 대조한 뒤 재개 범위를 판단한다. 메일 재발송은 하지 않는다.
+- 근거: 위 report.md, state.json, docs/obsidian-updates/WORK_EVENT_LOG.md의 11:08~11:11 KST 이벤트. Notion·Gmail 영수증은 해당 작업의 기록에 근거하며 이번 주기에 서비스를 독립 재조회하지 않았다.
+- 업로드 제외: 같은 폴더의 evidence.json은 원시 조회·readback 증거를 포함하므로 Git/Obsidian 복사 대상에서 보류한다. 보고서·상태 파일과 폴더 구조만 검토 후 포함한다.
+
 ## 2026-10-06 02:41 매시간 동기화 점검
 
 - 완료: 승인된 origin/main에서 커밋 3cceff45를 fast-forward pull했다. 노트북 매시간 실행 점검 기록과 작업 명세(specs/tasks/TASK-laptop-hourly-e2e-20261006.md)를 반영했다.

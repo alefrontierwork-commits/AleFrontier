@@ -1,0 +1,29 @@
+{
+  "execution_key": "DEQA-2026-10-06",
+  "date": "2026-10-06",
+  "day": 29,
+  "status": "blocked",
+  "execution_status": "차단",
+  "implementation_status": "unrun",
+  "blockers": [
+    "D05/D06 hold: no restart before 2026-10-15; evidence review 2026-10-16 required",
+    "G2_HOLD",
+    "No active due DEQA schedule row returned"
+  ],
+  "started_at": "2026-10-06T11:07:25+09:00",
+  "ended_at": "2026-10-06T11:11:01+09:00",
+  "elapsed_seconds": 216,
+  "notion_page_id": "3f1ae940-8624-814a-8b46-c37eeb4a055b",
+  "notion_url": "https://app.notion.com/p/3f1ae9408624814a8b46c37eeb4a055b",
+  "notion_status": "saved_readback_verified",
+  "mail_status": "sent",
+  "mail_id": "1a10efa86af547e2",
+  "tests": {
+    "passed": 0,
+    "failed": 0,
+    "unrun_planned_scenarios": 4,
+    "executed": false
+  },
+  "next_action": "Keep hold; compare canonical prerequisite evidence on 2026-10-16 before any resumption",
+  "report_complete": true
+}
