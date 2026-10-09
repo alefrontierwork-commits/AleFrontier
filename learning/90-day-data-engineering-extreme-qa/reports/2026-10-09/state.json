@@ -1,0 +1,20 @@
+{
+  "execution_key": "DEQA-2026-10-09",
+  "day": 32,
+  "status": "blocked",
+  "started_at": "2026-10-09T14:01:42+09:00",
+  "ended_at": "2026-10-09T14:03:58+09:00",
+  "elapsed_seconds": 136,
+  "notion_page_id": "3f4ae940-8624-815b-a511-da39a046a114",
+  "notion_status": "saved_readback_verified",
+  "mail_status": "sent",
+  "mail_id": "1a11f0bee1337702",
+  "report_complete": true,
+  "tests": {
+    "executed": false,
+    "passed": 0,
+    "failed": 0,
+    "planned_unrun_scenarios": 4
+  },
+  "next_action": "D05/D06 hold and G2_HOLD maintained; compare canonical evidence on 2026-10-16 before deciding resumption"
+}
