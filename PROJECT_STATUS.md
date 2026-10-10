@@ -1,5 +1,13 @@
 # AleFrontier 현재 상태
 
+## 2026-10-10 빅데이터의 이해와 활용 중간과제
+
+- 완료(산출물 기준): `projects/bigdata-understanding-2026/assignment_draft.md`에 1번 오류 정정과 2번 빅카인즈 분석을 작성하고, `build_assignment_pdf.py`로 3쪽 제출용 PDF `output/pdf/bigdata_understanding_2026_midterm.pdf`를 만들었다. PDF를 독립 재조회해 3쪽·추출 텍스트 2,880자를 확인했다.
+- 진행 중: 과제 제출은 사용자가 직접 한다. 키워드 트렌드 원본 다운로드 이미지는 미확인되어 월별 수치를 재시각화했으며, 관계도 원본 이미지는 PDF에 포함했다. 생성 스크립트의 개인 PC 다운로드 경로 의존성은 그대로 두었다.
+- 검증 완료: PDF 3쪽·추출 텍스트 2,880자를 독립 확인했다. 이번 Git 반영 전에 harness_check.ps1 종료 0(10개 필수 산출물·정책 연결) 후 PC_QWEN_MODEL=qwen3:8b 환경의 verify.ps1 종료 0(Python 293+18+1, JS 32, 수식 132)을 실제 확인했다. 이전 샌드박스의 Git clone 오류·verify 종료 1 기록은 소급 변경하지 않는다.
+- 업로드 제외: `tmp_assignment_page_1.png`, `tmp_assignment_page_2.png`는 임시 렌더이므로 Git에서 제외한다. `learning/90-day-data-engineering-extreme-qa/reports/2026-10-06/`, `2026-10-09/`, `2026-10-10/`의 evidence.json은 원시 조회·재확인 근거를 포함하므로 계속 제외한다. 삭제 사항은 없다.
+- 다음 행동: 필수 검증과 Obsidian 재확인 후 안전한 산출물만 명시적으로 stage하여 기존 원격에 반영한다. 근거는 위 작업 폴더, PDF, `specs/tasks/TASK-2026-10-10-BIGDATA-ASSIGNMENT.md`, `docs/obsidian-updates/WORK_EVENT_LOG.md`다.
+
 ## 2026-10-10 가락도매시장 배추 가격 분석 과제 (문항 2–4)
 
 - 완료: 기존 실제 API 수집 CSV 2,644행을 JSON 레코드로 재직렬화한 뒤 pandas DataFrame(2,644행·24컬럼)으로 변환했다. 조사일에서 연도·계절을 추출하고 연도·계절별 관측 수와 평균 가격을 확인했다. 실제 데이터 기반 선그래프·막대그래프 각 1개, 약 500자 해석을 생성했다.

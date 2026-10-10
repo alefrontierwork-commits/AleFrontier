@@ -34990,3 +34990,119 @@ This log records observable modification, upload, and verification outcomes; it 
 - Artifacts: scripts/verify.ps1
 - Evidence: powershell -ExecutionPolicy Bypass -File .\scripts\verify.ps1; exit 0; Python 293+18+1, JS 32, formula 132 passed
 - Next action: Check Obsidian status mirror and event read-back before explicit staging.
+### 20:36 KST — UPLOAD_ATTEMPTED
+- Task: alefrontier-git
+- Summary: Normal push of main to approved origin attempted; command exit 0.
+- Artifacts: 'PROJECT_STATUS.md','docs/obsidian-updates/WORK_EVENT_LOG.md','projects/garak-cabbage-prices/','specs/tasks/TASK-2026-10-10-GARAK-CABBAGE-API.md','specs/tasks/TASK-2026-10-10-GARAK-CABBAGE-ANALYSIS.md'
+- Evidence: git push exit 0; commit 42a75b864646ec1646e9e5515943e27d68b84bf5
+- Next action: Confirm remote main SHA by git ls-remote; only then record UPLOADED.
+### 20:36 KST — UPLOADED
+- Task: alefrontier-git
+- Summary: Verified Garak cabbage collection and analysis commit uploaded to approved origin/main.
+- Artifacts: 'PROJECT_STATUS.md','projects/garak-cabbage-prices/','specs/tasks/TASK-2026-10-10-GARAK-CABBAGE-API.md','specs/tasks/TASK-2026-10-10-GARAK-CABBAGE-ANALYSIS.md'
+- Evidence: git push exit 0; git ls-remote origin refs/heads/main=42a75b864646ec1646e9e5515943e27d68b84bf5; https://github.com/alefrontierwork-commits/AleFrontier/commit/42a75b864646ec1646e9e5515943e27d68b84bf5
+- Next action: Keep post-push receipt log for next meaningful change; do not recommit automation-only records.
+### 21:10 KST — MODIFIED
+- Task: 빅데이터의 이해와 활용 중간과제
+- Summary: 과제 요구사항과 검증 기준을 정리함
+- Artifacts: specs/tasks/TASK-2026-10-10-BIGDATA-ASSIGNMENT.md
+### 21:10 KST — MODIFIED
+- Task: 빅데이터의 이해와 활용 중간과제
+- Summary: 1번 오류 정정과 2번 키워드 추이 해석 초안을 작성함
+- Artifacts: projects/bigdata-understanding-2026/assignment_draft.md
+### 21:10 KST — VERIFIED
+- Task: 빅데이터의 이해와 활용 중간과제
+- Summary: harness_check 실행 결과
+- Evidence: scripts/harness_check.ps1 exit 0; 10 required artifacts and policy links verified
+### 21:11 KST — VERIFY_FAILED
+- Task: 빅데이터의 이해와 활용 중간과제
+- Summary: verify.ps1 전체 검증 실패
+- Evidence: scripts/verify.ps1 exit 1; pytest 288 passed, 5 setup errors in phi-worker/test_auto_commit_snapshot.py; git clone returned 128 in temporary synthetic repos
+### 21:11 KST — MODIFIED
+- Task: 빅데이터의 이해와 활용 중간과제
+- Summary: 현재 검증 결과와 남은 검증 작업을 반영함
+- Artifacts: specs/tasks/TASK-2026-10-10-BIGDATA-ASSIGNMENT.md
+### 21:11 KST — MODIFIED
+- Task: 빅데이터의 이해와 활용 중간과제
+- Summary: git clone 오류의 확인 범위만 기록하도록 검증 내역 문구 수정
+- Artifacts: specs/tasks/TASK-2026-10-10-BIGDATA-ASSIGNMENT.md
+### 21:14 KST — MODIFIED
+- Task: 빅데이터의 이해와 활용 중간과제
+- Summary: 로그인 후 확인한 관계도 개체명과 해석을 답안 초안에 반영함
+- Artifacts: projects/bigdata-understanding-2026/assignment_draft.md
+### 21:15 KST — MODIFIED
+- Task: 빅데이터의 이해와 활용 중간과제
+- Summary: 관계도 화면 확인 결과와 남은 PDF 작업을 과제 상태에 반영함
+- Artifacts: specs/tasks/TASK-2026-10-10-BIGDATA-ASSIGNMENT.md
+### 21:25 KST — MODIFIED
+- Task: 빅데이터의 이해와 활용 중간과제
+- Summary: 사용자가 제공한 관계도 원본 이미지의 범례와 노드로 답안 수정
+- Artifacts: projects/bigdata-understanding-2026/assignment_draft.md
+### 21:28 KST — MODIFIED
+- Task: 빅데이터의 이해와 활용 중간과제
+- Summary: 출처와 두 시각화를 담는 A4 PDF 생성 스크립트 작성
+- Artifacts: projects/bigdata-understanding-2026/build_assignment_pdf.py
+### 21:28 KST — MODIFIED
+- Task: 빅데이터의 이해와 활용 중간과제
+- Summary: 관계도 원본과 월별 수치 재시각화를 포함한 제출용 PDF 생성
+- Artifacts: output/pdf/bigdata_understanding_2026_midterm.pdf
+### 21:29 KST — VERIFIED
+- Task: 빅데이터의 이해와 활용 중간과제
+- Summary: PDF 구조 확인
+- Evidence: pypdf: 3 pages; extracted character counts 1111, 682, 1085
+### 21:29 KST — VERIFIED
+- Task: 빅데이터의 이해와 활용 중간과제
+- Summary: PDF 이미지 렌더링 확인
+- Evidence: pdftoppm exit 0; pages 1-3 rendered at 120 dpi
+### 21:29 KST — MODIFIED
+- Task: 빅데이터의 이해와 활용 중간과제
+- Summary: PDF 생성과 시각 검토 결과를 과제 상태에 반영함
+- Artifacts: specs/tasks/TASK-2026-10-10-BIGDATA-ASSIGNMENT.md
+### 21:29 KST — VERIFIED
+- Task: 빅데이터의 이해와 활용 중간과제
+- Summary: harness_check 결과 확인
+- Evidence: scripts/harness_check.ps1 exit 0; 10 required artifacts and policy links verified
+### 21:30 KST — VERIFY_FAILED
+- Task: 빅데이터의 이해와 활용 중간과제
+- Summary: verify.ps1 전체 검증 재실행 실패
+- Evidence: scripts/verify.ps1 exit 1; 288 passed, 5 errors in phi-worker/test_auto_commit_snapshot.py setup; synthetic git clone returned exit 128
+### 21:31 KST — VERIFY_FAILED
+- Task: 빅데이터의 이해와 활용 중간과제
+- Summary: 임시 Git 복제 재현 검사 실패
+- Evidence: git clone exit 128; C:\Program Files\Git\usr\bin\sh.exe could not create signal pipe, Win32 error 5
+### 21:31 KST — VERIFY_FAILED
+- Task: 빅데이터의 이해와 활용 중간과제
+- Summary: 번들 Git 임시 복제 검사 실패
+- Evidence: bundled git clone exit 128; bundled sh.exe could not create signal pipe, Win32 error 5
+### 21:33 KST — VERIFIED
+- Task: 빅데이터의 이해와 활용 중간과제
+- Summary: 샌드박스 제한 없이 전체 verify.ps1 통과
+- Evidence: scripts/verify.ps1 exit 0; 293 non-Studio tests passed, 18 Studio tests passed, 1 isolated GUI test passed; AleFrontier verification passed
+### 21:33 KST — MODIFIED
+- Task: 빅데이터의 이해와 활용 중간과제
+- Summary: 최종 전체 검증 통과 결과를 작업 상태에 기록함
+- Artifacts: specs/tasks/TASK-2026-10-10-BIGDATA-ASSIGNMENT.md
+### 22:29 KST — MODIFIED
+- Task: alefrontier-git
+- Summary: Recorded the completed BigKinds assignment PDF and draft, pending submission, and excluded evidence/temp files in status.
+- Artifacts: PROJECT_STATUS.md
+- Evidence: 3-page PDF read-back; stable project files; existing task and event records
+- Next action: Run harness_check then verify.ps1 before upload.
+### 22:29 KST — VERIFIED
+- Task: alefrontier-git
+- Summary: Hourly harness_check.ps1 passed for current BigKinds assignment files; exit code 0.
+- Artifacts: scripts/harness_check.ps1
+- Evidence: powershell -ExecutionPolicy Bypass -File .\scripts\harness_check.ps1; exit 0; 10 required artifacts/policy links
+- Next action: Run full verify.ps1.
+### 22:32 KST — VERIFIED
+- Task: alefrontier-git
+- Summary: Hourly verify.ps1 passed for current BigKinds assignment files; exit code 0.
+- Artifacts: scripts/verify.ps1
+- Evidence: powershell -ExecutionPolicy Bypass -File .\scripts\verify.ps1; exit 0; Python 293+18+1, JS 32, formula 132 passed
+- Next action: Update status with actual exit codes, then verify Obsidian before staging.
+### 22:32 KST — MODIFIED
+- Task: alefrontier-git
+- Summary: Updated BigKinds assignment status with actual hourly harness and full verify exit 0 results.
+- Artifacts: PROJECT_STATUS.md
+- Evidence: harness_check.ps1 exit 0; verify.ps1 exit 0; Python 293+18+1, JS 32, formula 132
+- Next action: Mirror status and work summary to daily vault note, reread event parity, then stage safe files.
