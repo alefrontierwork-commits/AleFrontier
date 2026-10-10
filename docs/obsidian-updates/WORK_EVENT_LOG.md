@@ -34764,3 +34764,229 @@ This log records observable modification, upload, and verification outcomes; it 
 - Summary: Added actual mandatory verification results while retaining D33 functional tests as unrun
 - Artifacts: PROJECT_STATUS.md
 - Evidence: harness_check exit 0; verify exit 0; D33 functional scenarios 4 unrun
+### 18:28 KST — UPLOAD_ATTEMPTED
+- Task: hourly-sync-2026-10-10
+- Summary: Normal push attempted for reviewed D33 blocked report and hourly status on origin/main
+- Artifacts: 'PROJECT_STATUS.md','docs/obsidian-updates/WORK_EVENT_LOG.md','learning/90-day-data-engineering-extreme-qa/reports/2026-10-10/report.md','learning/90-day-data-engineering-extreme-qa/reports/2026-10-10/state.json'
+- Evidence: git push origin main exit 0; local commit 9683f049; remote SHA verification pending
+### 18:29 KST — UPLOADED
+- Task: hourly-sync-2026-10-10
+- Summary: Reviewed D33 blocked report and hourly status uploaded to origin/main
+- Artifacts: 'PROJECT_STATUS.md','docs/obsidian-updates/WORK_EVENT_LOG.md','learning/90-day-data-engineering-extreme-qa/reports/2026-10-10/report.md','learning/90-day-data-engineering-extreme-qa/reports/2026-10-10/state.json'
+- Evidence: git push origin main exit 0; remote refs/heads/main SHA 9683f049959ffe38af0ee2dec587b4e3aa7d1a52 equals local HEAD; https://github.com/alefrontierwork-commits/AleFrontier/commit/9683f049959ffe38af0ee2dec587b4e3aa7d1a52
+### 19:46 KST — MODIFIED
+- Task: TASK-2026-10-10-GARAK-CABBAGE-API
+- Summary: 공식 일별 가격 API용 배추 수집 코드, 안전한 인증키 입력 스크립트, 테스트, 실행 안내와 작업 명세 작성
+- Artifacts: 'projects/garak-cabbage-prices/collect.py','projects/garak-cabbage-prices/run.ps1','projects/garak-cabbage-prices/test_collect.py','projects/garak-cabbage-prices/README.md','specs/tasks/TASK-2026-10-10-GARAK-CABBAGE-API.md'
+- Evidence: 공공데이터포털 공식 명세 및 코드표 확인
+- Next action: 로컬 테스트와 필수 검증 실행; 실제 API 호출은 키 입력 필요
+### 19:46 KST — VERIFIED
+- Task: TASK-2026-10-10-GARAK-CABBAGE-API
+- Summary: 필수 harness_check.ps1 실행 완료
+- Artifacts: scripts/harness_check.ps1
+- Evidence: powershell -ExecutionPolicy Bypass -File .\scripts\harness_check.ps1; exit 0; 10 required artifacts and policy links verified
+- Next action: verify.ps1 실행 및 실제 API 인증키 대기
+### 19:48 KST — VERIFY_FAILED
+- Task: TASK-2026-10-10-GARAK-CABBAGE-API
+- Summary: 첫 필수 verify.ps1 실행 실패; 기존 Git 스냅샷 테스트 임시 저장소 clone 오류 5건
+- Artifacts: 'scripts/verify.ps1','phi-worker/test_auto_commit_snapshot.py'
+- Evidence: powershell -ExecutionPolicy Bypass -File .\scripts\verify.ps1; exit 1; 288 passed, 5 errors; git clone temp repo exit 128
+- Next action: 권한 범위에서 동일 검증 재실행; 실패 지속 시 차단 기록
+### 19:49 KST — VERIFIED
+- Task: TASK-2026-10-10-GARAK-CABBAGE-API
+- Summary: 필수 verify.ps1 권한 범위 재실행 통과; 첫 샌드박스 실패와 구분
+- Artifacts: scripts/verify.ps1
+- Evidence: powershell -ExecutionPolicy Bypass -File .\scripts\verify.ps1; exit 0; Python 293+18+1, JS 32, formula 132; initial sandbox run exit 1 due temp Git clone exit 128
+- Next action: 실제 API 인증키 입력 후 응답·전체 수집·캡처 확인
+### 19:50 KST — MODIFIED
+- Task: TASK-2026-10-10-GARAK-CABBAGE-API
+- Summary: 작업 명세에 실제 검증 결과와 API 실호출 미확인 상태 반영
+- Artifacts: specs/tasks/TASK-2026-10-10-GARAK-CABBAGE-API.md
+- Evidence: unittest 3건 통과; harness exit 0; verify 첫 실행 exit 1, 권한 범위 재실행 exit 0
+- Next action: 발급받은 키로 전체 기간 실호출 및 성공 화면 캡처
+### 19:57 KST — MODIFIED
+- Task: TASK-2026-10-10-GARAK-CABBAGE-API
+- Summary: 실제 API 수집 CSV 생성과 40개 조합 5288행 독립 확인 결과를 상태·작업 명세에 반영
+- Artifacts: 'projects/garak-cabbage-prices/garak_cabbage_2015_2024.csv','PROJECT_STATUS.md','specs/tasks/TASK-2026-10-10-GARAK-CABBAGE-API.md'
+- Evidence: 2015-2024, varieties 01/02/03/06, 5288 rows, market 0110211, item 211, nonblank prices 5288, duplicate full rows 0
+- Next action: 인증키가 보이지 않는 최종 COLLECTION_COMPLETE 터미널 화면 캡처
+### 19:57 KST — MODIFIED
+- Task: TASK-2026-10-10-GARAK-CABBAGE-API
+- Summary: README에 사용자가 선택한 수동 환경변수 설정법과 실제 수집 건수 추가
+- Artifacts: projects/garak-cabbage-prices/README.md
+- Evidence: 40 year-variety windows and 5288 rows independently checked in generated CSV
+- Next action: 최종 API 성공 출력의 제출 화면 캡처
+### 19:58 KST — MODIFIED
+- Task: TASK-2026-10-10-GARAK-CABBAGE-API
+- Summary: README의 가격 필드 설명을 공식 응답 범위에 맞게 교정
+- Artifacts: projects/garak-cabbage-prices/README.md
+- Evidence: CSV 원래 필드 exmn_dd_prc, exmn_dd_cnvs_prc 보존; 환산 기준을 추정하지 않음
+- Next action: 최종 API 성공 출력 화면 캡처 확인
+### 19:59 KST — VERIFIED
+- Task: TASK-2026-10-10-GARAK-CABBAGE-API
+- Summary: 실제 API 실행의 최종 성공 출력과 생성 CSV를 대조
+- Artifacts: projects/garak-cabbage-prices/garak_cabbage_2015_2024.csv
+- Evidence: COLLECTION_COMPLETE years=2015-2024 rows=5288; resultCode=0 for 40 year-variety calls; CSV independent read: 5288 rows, 40 groups, market 0110211, item 211, nonblank prices 5288, full-row duplicates 0
+- Next action: 실제 터미널 출력 캡처 이미지를 과제에 첨부
+### 20:02 KST — MODIFIED
+- Task: TASK-2026-10-10-GARAK-CABBAGE-API
+- Summary: 과제 이미지의 등급 04·서울 1101·페이지 200 조건을 수집 코드와 테스트·문서에 반영하고 기존 5288행 CSV를 해시 보존
+- Artifacts: 'projects/garak-cabbage-prices/collect.py','projects/garak-cabbage-prices/test_collect.py','projects/garak-cabbage-prices/.gitignore','projects/garak-cabbage-prices/README.md','projects/garak-cabbage-prices/.local-backup/garak_cabbage_2015_2024_all_grades.csv','PROJECT_STATUS.md','specs/tasks/TASK-2026-10-10-GARAK-CABBAGE-API.md'
+- Evidence: 기존 2015 봄배추 132건은 등급 04 66건과 05 66건; 보존 SHA256 71DAD516E67B2E959E488716DE1BC04EA994F907AFC31772B66C461A5755B7FF
+- Next action: 수정 코드 필수 검증 후 API 재호출, 66건 및 전체 필터 확인
+### 20:03 KST — VERIFIED
+- Task: TASK-2026-10-10-GARAK-CABBAGE-API
+- Summary: 과제 필터 수정 후 필수 harness_check.ps1 통과
+- Artifacts: scripts/harness_check.ps1
+- Evidence: powershell -ExecutionPolicy Bypass -File .\scripts\harness_check.ps1; exit 0; 10 required artifacts and policy links
+- Next action: verify.ps1 실행 후 과제 API 재호출
+### 20:04 KST — VERIFIED
+- Task: TASK-2026-10-10-GARAK-CABBAGE-API
+- Summary: 과제 필터 수정 후 필수 verify.ps1 통과
+- Artifacts: scripts/verify.ps1
+- Evidence: powershell -ExecutionPolicy Bypass -File .\scripts\verify.ps1; exit 0; Python 293+18+1, JS 32, formula 132; collector unittest 5 passed separately
+- Next action: 수정된 API 조건으로 실호출하고 2015 봄배추 66건 확인
+### 20:04 KST — MODIFIED
+- Task: TASK-2026-10-10-GARAK-CABBAGE-API
+- Summary: 수정 코드의 실제 필수 검증 종료 0을 상태·작업 명세에 반영
+- Artifacts: 'PROJECT_STATUS.md','specs/tasks/TASK-2026-10-10-GARAK-CABBAGE-API.md'
+- Evidence: collector unittest 5 passed; harness exit 0; verify exit 0 (Python 293+18+1, JS 32, formulas 132)
+- Next action: 사용자의 키 보유 PowerShell 세션에서 수정 코드 재실행
+### 20:06 KST — MODIFIED
+- Task: TASK-2026-10-10-GARAK-CABBAGE-API
+- Summary: 완료 출력의 연도별 4품종 표현을 모든 요청 연도·품종 구간으로 정확히 교정
+- Artifacts: projects/garak-cabbage-prices/collect.py
+- Evidence: 기본 요청은 2015-2024 10년 x 4품종 40구간
+- Next action: 최종 코드 검증과 과제 API 재호출
+### 20:06 KST — VERIFIED
+- Task: TASK-2026-10-10-GARAK-CABBAGE-API
+- Summary: 완료 출력 교정 후 필수 harness_check.ps1 재실행 통과
+- Artifacts: scripts/harness_check.ps1
+- Evidence: powershell -ExecutionPolicy Bypass -File .\scripts\harness_check.ps1; exit 0; required artifacts and policy links 10
+- Next action: verify.ps1 재실행
+### 20:07 KST — VERIFIED
+- Task: TASK-2026-10-10-GARAK-CABBAGE-API
+- Summary: 최종 수집 코드 수정 후 필수 verify.ps1 재실행 통과
+- Artifacts: scripts/verify.ps1
+- Evidence: powershell -ExecutionPolicy Bypass -File .\scripts\verify.ps1; exit 0; Python 293+18+1, JS 32, formula 132; collector unittest 5 passed
+- Next action: 재수집 CSV 2644행과 2015 봄배추 66건의 최종 기록 및 화면 캡처
+### 20:08 KST — VERIFIED
+- Task: TASK-2026-10-10-GARAK-CABBAGE-API
+- Summary: 수정된 과제 필터 API 실호출 결과와 새 CSV 독립 대조
+- Artifacts: projects/garak-cabbage-prices/garak_cabbage_2015_2024.csv
+- Evidence: 2015 spring resultCode 0 rows 66; final COLLECTION_COMPLETE rows 2644; CSV 40 groups, grade 04, region 1101, market 0110211, nonblank prices 2644, duplicate rows 0; same rows as backup grade-04 subset
+- Next action: 제출용 실제 터미널 캡처 이미지 확보
+### 20:08 KST — MODIFIED
+- Task: TASK-2026-10-10-GARAK-CABBAGE-API
+- Summary: 수정 조건의 재수집 CSV 2644행과 과제 예시 66건을 README·명세·상태에 기록
+- Artifacts: 'projects/garak-cabbage-prices/garak_cabbage_2015_2024.csv','projects/garak-cabbage-prices/README.md','specs/tasks/TASK-2026-10-10-GARAK-CABBAGE-API.md','PROJECT_STATUS.md'
+- Evidence: 40 year-variety groups, 2644 rows, 2015 spring 66, grade 04, region 1101, market 0110211
+- Next action: 코드와 실제 터미널 캡처를 과제에 첨부
+### 20:20 KST — MODIFIED
+- Task: TASK-2026-10-10-GARAK-CABBAGE-API
+- Summary: Windows PowerShell 한글 입력 안내 깨짐을 영문 프롬프트와 Python UTF-8 출력 설정으로 수정
+- Artifacts: 'projects/garak-cabbage-prices/run.ps1','projects/garak-cabbage-prices/README.md'
+- Evidence: VS Code 통합 터미널에서 한글 Read-Host 프롬프트가 깨진 사용자 화면; 키 값은 노출되지 않음
+- Next action: 스크립트 파서·필수 검증 후 사용자 재실행
+### 20:21 KST — MODIFIED
+- Task: TASK-2026-10-10-GARAK-CABBAGE-API
+- Summary: Updated direct PowerShell key prompt in README to ASCII to avoid Windows PowerShell 5.1 mojibake.
+- Artifacts: projects/garak-cabbage-prices/README.md
+- Evidence: README.md direct environment-variable example
+- Next action: Run required checks and verify live vault mirror.
+### 20:21 KST — VERIFIED
+- Task: TASK-2026-10-10-GARAK-CABBAGE-API
+- Summary: Harness check passed after PowerShell encoding fix; exit code 0.
+- Artifacts: scripts/harness_check.ps1
+- Evidence: powershell -ExecutionPolicy Bypass -File .\scripts\harness_check.ps1; exit 0; 10 required artifacts and policy links verified
+- Next action: Run full verify.ps1.
+### 20:23 KST — VERIFIED
+- Task: TASK-2026-10-10-GARAK-CABBAGE-API
+- Summary: Full repository verification passed after PowerShell encoding fix; exit code 0.
+- Artifacts: scripts/verify.ps1
+- Evidence: powershell -ExecutionPolicy Bypass -File .\scripts\verify.ps1; exit 0; Python 293+18+1 passed, JS 32 passed, formula 132 passed
+- Next action: Mirror event to live Obsidian vault and tell user to rerun run.ps1 in VS Code terminal.
+### 20:27 KST — MODIFIED
+- Task: TASK-2026-10-10-GARAK-CABBAGE-ANALYSIS
+- Summary: Added JSON-record DataFrame preprocessing and annual/seasonal plot program for assignment questions 2-4.
+- Artifacts: projects/garak-cabbage-prices/analyze.py
+- Evidence: Code reads only previously collected safe CSV; source provenance labeled
+- Next action: Run analysis, inspect plots, document supported findings and required checks.
+### 20:28 KST — MODIFIED
+- Task: TASK-2026-10-10-GARAK-CABBAGE-ANALYSIS
+- Summary: Saved assignment 2-4 analysis code, documentation, or generated evidence.
+- Artifacts: projects/garak-cabbage-prices/analyze.py
+- Evidence: Local 2644-row collected CSV; actual analyze.ps1 exit 0
+- Next action: Run required repository verification and review generated outputs.
+### 20:28 KST — MODIFIED
+- Task: TASK-2026-10-10-GARAK-CABBAGE-ANALYSIS
+- Summary: Saved assignment 2-4 analysis code, documentation, or generated evidence.
+- Artifacts: projects/garak-cabbage-prices/analyze.ps1
+- Evidence: Local 2644-row collected CSV; actual analyze.ps1 exit 0
+- Next action: Run required repository verification and review generated outputs.
+### 20:28 KST — MODIFIED
+- Task: TASK-2026-10-10-GARAK-CABBAGE-ANALYSIS
+- Summary: Saved assignment 2-4 analysis code, documentation, or generated evidence.
+- Artifacts: projects/garak-cabbage-prices/ASSIGNMENT_2_TO_4.md
+- Evidence: Local 2644-row collected CSV; actual analyze.ps1 exit 0
+- Next action: Run required repository verification and review generated outputs.
+### 20:28 KST — MODIFIED
+- Task: TASK-2026-10-10-GARAK-CABBAGE-ANALYSIS
+- Summary: Saved assignment 2-4 analysis code, documentation, or generated evidence.
+- Artifacts: projects/garak-cabbage-prices/README.md
+- Evidence: Local 2644-row collected CSV; actual analyze.ps1 exit 0
+- Next action: Run required repository verification and review generated outputs.
+### 20:28 KST — MODIFIED
+- Task: TASK-2026-10-10-GARAK-CABBAGE-ANALYSIS
+- Summary: Saved assignment 2-4 analysis code, documentation, or generated evidence.
+- Artifacts: projects/garak-cabbage-prices/analysis_output/collected_records_from_csv.json
+- Evidence: Local 2644-row collected CSV; actual analyze.ps1 exit 0
+- Next action: Run required repository verification and review generated outputs.
+### 20:28 KST — MODIFIED
+- Task: TASK-2026-10-10-GARAK-CABBAGE-ANALYSIS
+- Summary: Saved assignment 2-4 analysis code, documentation, or generated evidence.
+- Artifacts: projects/garak-cabbage-prices/analysis_output/annual_mean_price.png
+- Evidence: Local 2644-row collected CSV; actual analyze.ps1 exit 0
+- Next action: Run required repository verification and review generated outputs.
+### 20:28 KST — MODIFIED
+- Task: TASK-2026-10-10-GARAK-CABBAGE-ANALYSIS
+- Summary: Saved assignment 2-4 analysis code, documentation, or generated evidence.
+- Artifacts: projects/garak-cabbage-prices/analysis_output/seasonal_mean_price.png
+- Evidence: Local 2644-row collected CSV; actual analyze.ps1 exit 0
+- Next action: Run required repository verification and review generated outputs.
+### 20:28 KST — VERIFIED
+- Task: TASK-2026-10-10-GARAK-CABBAGE-ANALYSIS
+- Summary: Harness check passed for assignment analysis; exit code 0.
+- Artifacts: scripts/harness_check.ps1
+- Evidence: powershell -ExecutionPolicy Bypass -File .\scripts\harness_check.ps1; exit 0; 10 artifacts/policy links
+- Next action: Run full verify.ps1.
+### 20:30 KST — VERIFIED
+- Task: TASK-2026-10-10-GARAK-CABBAGE-ANALYSIS
+- Summary: Full repository verify passed for assignment analysis; exit code 0.
+- Artifacts: scripts/verify.ps1
+- Evidence: powershell -ExecutionPolicy Bypass -File .\scripts\verify.ps1; exit 0; Python 293+18+1, JS 32, formula 132 passed
+- Next action: Mirror safe events to live Obsidian vault and provide submission steps.
+### 20:30 KST — MODIFIED
+- Task: TASK-2026-10-10-GARAK-CABBAGE-ANALYSIS
+- Summary: Recorded completed assignment 2-4 analysis, evidence, limitations, and remaining screenshot step.
+- Artifacts: 'PROJECT_STATUS.md','specs/tasks/TASK-2026-10-10-GARAK-CABBAGE-ANALYSIS.md'
+- Evidence: Actual analysis run exit 0, two plots inspected, harness and full verify exit 0
+- Next action: Submit screenshots and plots; do not present reconstructed JSON as original HTTP response.
+### 20:32 KST — MODIFIED
+- Task: TASK-2026-10-10-GARAK-CABBAGE-API
+- Summary: Corrected status to distinguish the verified 2644-row API collection from a later VS Code HTTP 403 retry.
+- Artifacts: PROJECT_STATUS.md
+- Evidence: Earlier user terminal output and collected CSV; later screenshot showed HTTP 403
+- Next action: Run mandatory checks before any Git upload.
+### 20:32 KST — VERIFIED
+- Task: alefrontier-git
+- Summary: Hourly harness_check.ps1 passed after status correction; exit code 0.
+- Artifacts: scripts/harness_check.ps1
+- Evidence: powershell -ExecutionPolicy Bypass -File .\scripts\harness_check.ps1; exit 0; 10 required artifacts and policy links
+- Next action: Run verify.ps1 before staging.
+### 20:34 KST — VERIFIED
+- Task: alefrontier-git
+- Summary: Hourly verify.ps1 passed on current files; exit code 0.
+- Artifacts: scripts/verify.ps1
+- Evidence: powershell -ExecutionPolicy Bypass -File .\scripts\verify.ps1; exit 0; Python 293+18+1, JS 32, formula 132 passed
+- Next action: Check Obsidian status mirror and event read-back before explicit staging.

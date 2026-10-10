@@ -1,5 +1,20 @@
 # AleFrontier 현재 상태
 
+## 2026-10-10 가락도매시장 배추 가격 분석 과제 (문항 2–4)
+
+- 완료: 기존 실제 API 수집 CSV 2,644행을 JSON 레코드로 재직렬화한 뒤 pandas DataFrame(2,644행·24컬럼)으로 변환했다. 조사일에서 연도·계절을 추출하고 연도·계절별 관측 수와 평균 가격을 확인했다. 실제 데이터 기반 선그래프·막대그래프 각 1개, 약 500자 해석을 생성했다.
+- 검증: 분석 실행 종료 0(`ANALYSIS_COMPLETE rows=2644 plots=2`), PNG 2개 육안 확인, harness_check.ps1 종료 0, verify.ps1 종료 0(Python 293+18+1, JS 32, 수식 132). 생성 JSON은 수집 CSV에서 재구성했으며 원본 HTTP 응답은 아니다.
+- 진행 중·다음 행동: 사용자가 코드와 실행 결과, 그래프 2개를 과제 제출 양식에 캡처·첨부한다. 인증키 403 재시도는 이 분석에 필요 없다.
+- 근거: `projects/garak-cabbage-prices/analyze.py`, `analyze.ps1`, `ASSIGNMENT_2_TO_4.md`, `analysis_output/`, `specs/tasks/TASK-2026-10-10-GARAK-CABBAGE-ANALYSIS.md`.
+
+## 2026-10-10 가락도매시장 배추 가격 API 수집 과제
+
+- 완료: 첨부 과제의 URL 형식대로 상품 등급 `04`, 서울 `1101`, 페이지 크기 200을 코드에 추가하고 실제 API를 재호출했다. 2015년 봄배추 66건으로 과제 예시와 일치하며, 2015~2024년 40개 연도·품종 조합 총 2,644행을 새 CSV에서 독립 확인했다. 모든 행의 필터 코드·가격 값이 유효하고 이전 CSV의 등급 `04` 부분집합과 일치한다.
+- 이전 실행 보존: 필터 추가 전 CSV 5,288행은 2015년 봄배추에 등급 `04` 66건과 `05` 66건을 함께 포함했다. 원본 해시를 확인하고 `.local-backup/garak_cabbage_2015_2024_all_grades.csv`로 옮겨 보존했으며 제출 결과로 사용하지 않는다.
+- 검증: 수정된 코드의 로컬 테스트 5건, `harness_check.ps1` 종료 0, `verify.ps1` 종료 0(Python 293+18+1, JS 32, 수식 132). 이전 코드의 첫 샌드박스 verify 종료 1(기존 임시 Git clone 오류 5건)과 권한 범위 재실행 종료 0 기록도 유지한다. 수정 코드의 실제 API 재호출은 사용자 실행 출력(2015년 봄 66건, 전체 2,644행)과 저장 CSV로 확인했다. 이후 별도 VS Code 재시도에서는 HTTP 403이 발생했으며, 앞선 성공을 소급 취소하거나 이 오류를 성공으로 표시하지 않는다.
+- 진행 중·다음 행동: 과제 제출용 실제 터미널 캡처 이미지는 아직 확보하지 못했다. 수정 코드의 `API_CALL_SUCCESS year=2015 variety=봄 rows=66 resultCode=0`과 `COLLECTION_COMPLETE ... rows=2644`가 보이고 인증키가 없는 화면을 캡처한다.
+- 근거: `projects/garak-cabbage-prices/collect.py`, `test_collect.py`, `garak_cabbage_2015_2024.csv`, `.local-backup/garak_cabbage_2015_2024_all_grades.csv`, `specs/tasks/TASK-2026-10-10-GARAK-CABBAGE-API.md`, `docs/obsidian-updates/WORK_EVENT_LOG.md`.
+
 ## 2026-10-10 시간별 동기화 (D33 보고서 반영)
 
 - 완료(기록 기준): D33 일일 보고서와 차단 상태를 기록한 `learning/90-day-data-engineering-extreme-qa/reports/2026-10-10/report.md`, `state.json`이 새로 저장되었다. 보고서와 WORK_EVENT_LOG에는 Notion 저장·재조회와 Gmail SENT 영수증이 기록되어 있다. 이번 동기화에서는 외부 발송을 재시도하지 않았다.
