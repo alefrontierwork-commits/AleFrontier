@@ -1,0 +1,20 @@
+{
+  "execution_key": "DEQA-2026-10-11",
+  "day": 34,
+  "status": "blocked",
+  "started_at": "2026-10-11T20:03:53+09:00",
+  "ended_at": "2026-10-11T20:06:12+09:00",
+  "elapsed_seconds": 139,
+  "notion_page_id": "3f6ae940-8624-8195-b75f-dbaca0bcb12f",
+  "notion_status": "saved_readback_verified",
+  "mail_status": "sent",
+  "mail_id": "1a12aa44a7f9e291",
+  "report_complete": true,
+  "tests": {
+    "executed": false,
+    "passed": 0,
+    "failed": 0,
+    "planned_unrun_scenarios": 4
+  },
+  "next_action": "Maintain D05/D06 and G2 hold; compare canonical evidence on 2026-10-16 before human resumption decision"
+}
