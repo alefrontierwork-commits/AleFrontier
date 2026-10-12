@@ -35262,3 +35262,864 @@ This log records observable modification, upload, and verification outcomes; it 
 - Summary: Added actual harness and verify results to D35 project status
 - Artifacts: PROJECT_STATUS.md
 - Evidence: harness_check exit=0; verify exit=0
+### 01:40 KST — MODIFIED
+- Task: laptop-hourly-e2e
+- Summary: Required status mirror saved successfully; corrected caller check of unset LASTEXITCODE
+- Artifacts: C:\Users\ahnse\OneDrive\문서\Obsidian Vault\AleFrontier\자동 커밋 기록\2026-10-06\0139 PROJECT_STATUS.md
+- Evidence: mirror_status_to_obsidian.ps1 returned saved path; read-back confirms current section
+### 01:40 KST — MODIFIED
+- Task: laptop-hourly-e2e
+- Summary: Saved staged status and event bodies to live Obsidian before commit; exact read-back passed
+- Artifacts: C:\Users\ahnse\OneDrive\문서\Obsidian Vault\AleFrontier\0. 일일 노트\2026-10-06.md; C:\Users\ahnse\OneDrive\문서\Obsidian Vault\AleFrontier\자동 커밋 기록\2026-10-06\WORK_EVENT_LOG.md
+- Evidence: Both source bodies matched saved Obsidian text
+### 01:42 KST — MODIFIED
+- Task: laptop-hourly-e2e
+- Summary: Recorded actual commit SHA in Obsidian before push
+- Artifacts: C:\Users\ahnse\OneDrive\문서\Obsidian Vault\AleFrontier\0. 일일 노트\2026-10-06.md
+- Evidence: 3cceff45af8ae619ba272dbc400b4f0bbf3b720b; read-back matched
+### 01:42 KST — UPLOAD_ATTEMPTED
+- Task: laptop-hourly-e2e
+- Summary: Attempted normal push of verified laptop test commit
+- Evidence: git push origin main exit 0; commit 3cceff45af8ae619ba272dbc400b4f0bbf3b720b
+### 01:42 KST — MODIFIED
+- Task: laptop-hourly-e2e
+- Summary: Saved final push success receipt in Obsidian and verified read-back
+- Artifacts: C:\Users\ahnse\OneDrive\문서\Obsidian Vault\AleFrontier\0. 일일 노트\2026-10-06.md
+- Evidence: git push exit 0; ls-remote matched 3cceff45af8ae619ba272dbc400b4f0bbf3b720b
+### 01:42 KST — UPLOADED
+- Task: laptop-hourly-e2e
+- Summary: Manual laptop hourly workflow verified through Obsidian, commit, push and remote SHA; scheduled trigger not yet tested
+- Artifacts: PROJECT_STATUS.md; docs/obsidian-updates/WORK_EVENT_LOG.md; specs/tasks/TASK-laptop-hourly-e2e-20261006.md
+- Evidence: git push origin main exit 0; git ls-remote origin refs/heads/main = 3cceff45af8ae619ba272dbc400b4f0bbf3b720b; https://github.com/alefrontierwork-commits/AleFrontier/commit/3cceff45af8ae619ba272dbc400b4f0bbf3b720b
+### 01:43 KST — MODIFIED
+- Task: NPU compatibility verification
+- Summary: Created isolated Python 3.12 environment for NPU checks
+- Artifacts: .test-tmp/npu-compat-env
+### 01:44 KST — MODIFIED
+- Task: NPU compatibility verification
+- Summary: Isolated environment created successfully; prior creation entry was premature because sandbox denied directory creation
+- Artifacts: .test-tmp/npu-compat-env
+### 01:44 KST — VERIFIED
+- Task: NPU compatibility verification
+- Summary: Read hardware and Windows versions; checked initial Python package availability
+- Evidence: CIM: Core Ultra X7 358H, Windows 11 Home 26200, Intel NPU 32.0.100.4724. Python 3.12 base and phi-worker venv: openvino and openvino_genai absent.
+### 01:45 KST — VERIFIED
+- Task: NPU compatibility verification
+- Summary: OpenVINO device detection passed
+- Evidence: OpenVINO 2026.4.1: available_devices CPU,GPU,NPU; NPU Intel AI Boost; driver 1004724; exit 0
+### 01:45 KST — VERIFIED
+- Task: NPU compatibility verification
+- Summary: NPU compile and numerical inference passed
+- Evidence: ReLU smoke: execution_devices=NPU; [-1,2,-3,4] -> [0,2,0,4]; assertion passed; exit 0
+### 01:47 KST — MODIFIED
+- Task: NPU compatibility verification
+- Summary: Saved scope/evidence record and explicit NPU text generation probe
+- Artifacts: specs/tasks/TASK-NPU-COMPAT-20261006.md; tmp/npu_compat_smoke.py
+### 01:48 KST — VERIFIED
+- Task: NPU compatibility verification
+- Summary: Harness check passed
+- Evidence: scripts/harness_check.ps1 exit 0
+### 01:48 KST — VERIFY_FAILED
+- Task: NPU compatibility verification
+- Summary: Repository verification failed
+- Evidence: scripts/verify.ps1 exit 1
+### 01:51 KST — VERIFIED
+- Task: NPU compatibility verification
+- Summary: Repository verification passed
+- Evidence: scripts/verify.ps1 exit 0
+### 01:52 KST — MODIFIED
+- Task: NPU compatibility verification
+- Summary: Downloaded Qwen2.5 1.5B and Phi3.5 Mini OpenVINO model data for isolated inference tests
+- Artifacts: .test-tmp/npu-models
+### 01:57 KST — VERIFY_FAILED
+- Task: NPU compatibility verification
+- Summary: Stopped Qwen llmware probe during compilation: unsuitable quantization for current NPU guidance
+- Evidence: IR metadata mode=int4_asym, ratio=0.8, group_size=128; official NPU guidance requires symmetric ratio=1.0. No generation observed after more than 6 minutes.
+### 01:59 KST — MODIFIED
+- Task: NPU compatibility verification
+- Summary: Saved Phi NPU inference evidence
+- Artifacts: tmp/npu-phi-result.json
+### 01:59 KST — VERIFIED
+- Task: NPU compatibility verification
+- Summary: Phi NPU inference passed
+- Evidence: Explicit NPU pipeline generated two nonempty answers; see tmp/npu-phi-result.json; exit 0
+### 01:59 KST — MODIFIED
+- Task: NPU compatibility verification
+- Summary: Disabled Qwen3 extended thinking in short compatibility prompts
+- Artifacts: tmp/npu_compat_smoke.py
+### 02:01 KST — VERIFIED
+- Task: NPU compatibility verification
+- Summary: Final harness check passed
+- Evidence: scripts/harness_check.ps1 exit 0
+### 02:03 KST — VERIFIED
+- Task: NPU compatibility verification
+- Summary: Final repository verification passed
+- Evidence: scripts/verify.ps1 exit 0
+### 02:06 KST — MODIFIED
+- Task: NPU compatibility verification
+- Summary: Downloaded Intel OpenVINO NPU optimized Qwen3 8B INT4 CW model
+- Artifacts: .test-tmp/npu-models/Qwen3-8B-int4-cw-ov
+### 02:08 KST — MODIFIED
+- Task: NPU compatibility verification
+- Summary: Saved Qwen3 NPU inference evidence
+- Artifacts: tmp/npu-qwen-result.json
+### 02:08 KST — VERIFIED
+- Task: NPU compatibility verification
+- Summary: Qwen3 NPU inference passed
+- Evidence: Explicit NPU pipeline generated two nonempty answers; see tmp/npu-qwen-result.json; exit 0
+### 02:08 KST — MODIFIED
+- Task: NPU compatibility verification
+- Summary: Recorded successful Phi and Qwen3 NPU runs, verification results and limits
+- Artifacts: specs/tasks/TASK-NPU-COMPAT-20261006.md
+### 02:22 KST — UPLOAD_ATTEMPTED
+- Task: Weekly data portfolio automation
+- Summary: Created Notion project index under the user-specified parent
+- Artifacts: Notion page 3f0ae940862481908486d6f08c5bd392
+### 02:22 KST — UPLOADED
+- Task: Weekly data portfolio automation
+- Summary: Notion project index created
+- Artifacts: Notion page 3f0ae940862481908486d6f08c5bd392
+- Evidence: https://app.notion.com/p/3f0ae940862481908486d6f08c5bd392?pvs=204
+### 02:23 KST — UPLOAD_ATTEMPTED
+- Task: Weekly data portfolio automation
+- Summary: Created dated Notion planning page under the new index
+- Artifacts: Notion page 3f0ae9408624815abfc0e3f531d83095
+### 02:23 KST — UPLOADED
+- Task: Weekly data portfolio automation
+- Summary: Dated Notion planning page saved and read back with correct parent
+- Artifacts: Notion page 3f0ae9408624815abfc0e3f531d83095
+- Evidence: https://app.notion.com/p/3f0ae9408624815abfc0e3f531d83095?pvs=204
+### 02:26 KST — MODIFIED
+- Task: Weekly data portfolio automation
+- Summary: Saved durable weekly workflow and destination contract in data-portfolio
+- Artifacts: Git_portfolio/data-portfolio/docs/weekly-job-driven-portfolio-automation.md
+### 02:26 KST — UPLOAD_ATTEMPTED
+- Task: Weekly data portfolio automation
+- Summary: Updated dated Notion page with active Monday 09:00 GPT-6 Sol schedule
+- Artifacts: Notion page 3f0ae9408624815abfc0e3f531d83095
+### 02:26 KST — UPLOADED
+- Task: Weekly data portfolio automation
+- Summary: Schedule status saved and read back from Notion
+- Artifacts: Notion page 3f0ae9408624815abfc0e3f531d83095
+- Evidence: Read-back confirmed 2026-10-12 and GPT-6 Sol at https://app.notion.com/p/3f0ae9408624815abfc0e3f531d83095
+### 02:27 KST — VERIFIED
+- Task: Weekly data portfolio automation
+- Summary: Harness contract passed
+- Evidence: scripts/harness_check.ps1 exit 0
+### 02:27 KST — VERIFY_FAILED
+- Task: Weekly data portfolio automation
+- Summary: Repository verification failed
+- Evidence: scripts/verify.ps1 exit 1
+### 02:31 KST — VERIFIED
+- Task: weekly-job-portfolio-automation
+- Summary: Required verify.ps1 passed after sandbox test-temp denial
+- Evidence: verify.ps1 exit 0; 32 JS tests; 132 formula parity cases; 293 pytest passed; 18 passed, 1 deselected then 1 GUI passed
+- Next action: Check data-portfolio origin and push only automation documentation
+### 02:32 KST — MODIFIED
+- Task: weekly-job-portfolio-automation
+- Summary: Moved weekly automation guide into isolated worktree based on latest origin/main
+- Artifacts: C:\AleFrontier\Git_portfolio\data-portfolio-weekly-automation-20261006\docs\weekly-job-driven-portfolio-automation.md
+- Evidence: Isolated branch codex/weekly-job-automation-doc at 4559503
+- Next action: Verify only the guide is staged and commit it
+### 02:33 KST — VERIFIED
+- Task: weekly-job-portfolio-automation
+- Summary: Scoped Git staging verified in isolated data-portfolio worktree
+- Evidence: git diff --cached --name-only: docs/weekly-job-driven-portfolio-automation.md only; git diff --cached --check exit 0; git status: A for same file only
+- Next action: Commit and push to confirmed origin main
+### 02:34 KST — UPLOAD_ATTEMPTED
+- Task: weekly-job-portfolio-automation
+- Summary: Push scoped documentation commit to confirmed data-portfolio origin main
+- Artifacts: C:\AleFrontier\Git_portfolio\data-portfolio-weekly-automation-20261006\docs\weekly-job-driven-portfolio-automation.md
+- Evidence: Local commit 7f7ba80; origin https://github.com/RaphaelAhn/data-portfolio.git
+- Next action: Verify push receipt and remote commit SHA
+### 02:35 KST — UPLOADED
+- Task: weekly-job-portfolio-automation
+- Summary: Scoped documentation commit uploaded to confirmed data-portfolio main
+- Artifacts: C:\AleFrontier\Git_portfolio\data-portfolio-weekly-automation-20261006\docs\weekly-job-driven-portfolio-automation.md
+- Evidence: git push 4559503..7f7ba80; git ls-remote refs/heads/main = 7f7ba80cdb4c12e670192386f498bf076787ed3f; https://github.com/RaphaelAhn/data-portfolio/commit/7f7ba80cdb4c12e670192386f498bf076787ed3f
+- Next action: Add Git receipt to dated Notion page and read back
+### 02:35 KST — UPLOAD_ATTEMPTED
+- Task: weekly-job-portfolio-automation
+- Summary: Add Git commit receipt and local verification to 2026-10-06 Notion child page
+- Artifacts: https://app.notion.com/p/3f0ae9408624815abfc0e3f531d83095
+- Evidence: Remote main SHA 7f7ba80cdb4c12e670192386f498bf076787ed3f
+- Next action: Read back updated Notion page
+### 02:36 KST — UPLOADED
+- Task: weekly-job-portfolio-automation
+- Summary: Updated dated Notion page with schedule, Git receipt, verification and evidence limits
+- Artifacts: https://app.notion.com/p/3f0ae9408624815abfc0e3f531d83095
+- Evidence: Notion fetch read-back shows commit 7f7ba80cdb4c12e670192386f498bf076787ed3f, first run 2026-10-12, verification results, correct parent path
+- Next action: Await first scheduled run for industry dataset and full analysis
+### 02:40 KST — MODIFIED
+- Task: weekly-job-portfolio-npu
+- Summary: Added explicit NPU-only OpenVINO local LLM runner for bounded prompts
+- Artifacts: C:\AleFrontier\scripts\npu_local_llm.py
+- Evidence: Runner requires NPU detection and LLMPipeline device NPU; no CPU or Ollama fallback
+- Next action: Exercise realistic Korean work prompt, then update automation
+### 02:42 KST — VERIFY_FAILED
+- Task: weekly-job-portfolio-npu
+- Summary: Qwen NPU invocation succeeded but synthetic-data design failed instruction adherence
+- Evidence: Explicit NPU pipeline generated text, but requested 4 columns and a numeric reconciliation; response listed 2 columns and a date filter
+- Next action: Test Phi and require Codex review plus acceptance checks before using local output
+### 02:47 KST — VERIFY_FAILED
+- Task: weekly-job-portfolio-npu
+- Summary: Phi NPU invocation succeeded but output failed semantic acceptance
+- Evidence: Explicit NPU pipeline generated Korean text with 4 columns; response omitted a numeric amount field and ended mid-sentence before a valid reconciliation
+- Next action: Use short bounded prompts, evaluate outputs, and stop instead of silently switching devices or authors
+### 02:50 KST — MODIFIED
+- Task: weekly-job-portfolio-npu
+- Summary: Updated portfolio workflow guide for NPU-local drafting and GPT-6 Sol verification
+- Artifacts: C:\AleFrontier\Git_portfolio\data-portfolio-weekly-automation-20261006\docs\weekly-job-driven-portfolio-automation.md
+- Evidence: Guide names explicit NPU runner, bounded prompts, no device fallback and incomplete-on-failure rule
+- Next action: Update scheduled automation and complete repository verification
+### 02:51 KST — MODIFIED
+- Task: weekly-job-portfolio-npu
+- Summary: Updated active Monday 09:00 GPT-6 Sol automation to delegate post-research drafts to local OpenVINO NPU LLM
+- Artifacts: automation-2
+- Evidence: Saved automation TOML confirms active, gpt-6-sol, Monday 09, NPU runner and no CPU/GPU/Ollama fallback
+- Next action: Run required repository checks and update Notion record
+### 02:51 KST — VERIFIED
+- Task: weekly-job-portfolio-npu
+- Summary: NPU runner syntax and structured NPU call checked
+- Evidence: ast.parse exit 0; Qwen explicit NPU invocation returned JSON with requested keys and columns, though defect wording needs review
+- Next action: Run harness_check.ps1 and verify.ps1
+### 02:52 KST — VERIFIED
+- Task: weekly-job-portfolio-npu
+- Summary: Required harness_check.ps1 passed after NPU automation change
+- Evidence: harness_check.ps1 exit 0; 10 required artifacts and policy links verified
+- Next action: Run required verify.ps1
+### 02:54 KST — VERIFIED
+- Task: weekly-job-portfolio-npu
+- Summary: Required verify.ps1 passed after NPU automation change
+- Evidence: verify.ps1 exit 0; JS 32; formula parity 132; Python 293 passed plus 18 passed and 1 isolated GUI passed; 1 existing deprecation warning
+- Next action: Record NPU workflow change in Notion and push updated portfolio guide
+### 02:54 KST — VERIFIED
+- Task: weekly-job-portfolio-npu
+- Summary: Scoped data-portfolio stage and whitespace check passed
+- Evidence: Only docs/weekly-job-driven-portfolio-automation.md staged; git diff --cached --check exit 0; HEAD equals origin/main 7f7ba80 before commit
+- Next action: Commit and push guide update
+### 02:55 KST — UPLOAD_ATTEMPTED
+- Task: weekly-job-portfolio-npu
+- Summary: Push NPU workflow guide update to confirmed data-portfolio origin main
+- Artifacts: C:\AleFrontier\Git_portfolio\data-portfolio-weekly-automation-20261006\docs\weekly-job-driven-portfolio-automation.md
+- Evidence: Local commit a161e38; only guide staged; origin/main was 7f7ba80
+- Next action: Confirm remote main SHA and Notion receipt
+### 02:56 KST — UPLOADED
+- Task: weekly-job-portfolio-npu
+- Summary: NPU workflow guide update reached confirmed data-portfolio main
+- Artifacts: C:\AleFrontier\Git_portfolio\data-portfolio-weekly-automation-20261006\docs\weekly-job-driven-portfolio-automation.md
+- Evidence: git push 7f7ba80..a161e38; remote main a161e381da65d5464175b43dbe3fd5fa5d1cce05; https://github.com/RaphaelAhn/data-portfolio/commit/a161e381da65d5464175b43dbe3fd5fa5d1cce05
+- Next action: Add evidence and quality limits to dated Notion page
+### 02:57 KST — UPLOAD_ATTEMPTED
+- Task: weekly-job-portfolio-npu
+- Summary: Update Notion index and dated page for NPU-local delegation and tested limits
+- Artifacts: https://app.notion.com/p/3f0ae940862481908486d6f08c5bd392
+- Evidence: Remote guide commit a161e381da65d5464175b43dbe3fd5fa5d1cce05; local NPU smoke results
+- Next action: Fetch both pages and verify edits
+### 02:57 KST — UPLOADED
+- Task: weekly-job-portfolio-npu
+- Summary: Notion index and dated page updated with NPU delegation, results, and remote commit receipt
+- Artifacts: https://app.notion.com/p/3f0ae9408624815abfc0e3f531d83095
+- Evidence: Read-back: index includes OpenVINO Qwen and no device fallback; dated page includes NPU Qwen/Phi result limits and commit a161e381da65d5464175b43dbe3fd5fa5d1cce05
+- Next action: First scheduled full workflow run remains 2026-10-12
+### 03:28 KST — MODIFIED
+- Task: weekly-portfolio-ollama-roles
+- Summary: Added allowlisted local Ollama role runner for Qwen, Gemma and Phi
+- Artifacts: C:\AleFrontier\scripts\ollama_portfolio_role.py
+- Evidence: Roles build/explain/check map only to qwen3.5:9b, gemma4:12b and phi4-mini:latest; loopback API; no Apertus
+- Next action: Smoke-test role runner and update scheduled automation
+### 03:33 KST — MODIFIED
+- Task: weekly-portfolio-ollama-roles
+- Summary: Strengthened local role prompts to request Korean and identify missing evidence
+- Artifacts: C:\AleFrontier\scripts\ollama_portfolio_role.py
+- Evidence: First role smoke produced nonempty drafts but Gemma/Phi answered partly in English and assumed missing drafts
+- Next action: Verify updated runner and schedule model handoff
+### 03:34 KST — MODIFIED
+- Task: weekly-portfolio-ollama-roles
+- Summary: Updated Monday GPT-6 Sol automation to assign work to three tested Ollama models
+- Artifacts: automation-2
+- Evidence: Saved automation active, Monday 09, gpt-6-sol; exact qwen3.5:9b, gemma4:12b, phi4-mini:latest; no NPU runner
+- Next action: Update portfolio guide, verify checks, and record Notion change
+### 03:34 KST — MODIFIED
+- Task: weekly-portfolio-ollama-roles
+- Summary: Updated data-portfolio workflow guide to three Ollama model roles
+- Artifacts: C:\AleFrontier\Git_portfolio\data-portfolio-weekly-automation-20261006\docs\weekly-job-driven-portfolio-automation.md
+- Evidence: Guide distinguishes Qwen build, Gemma explain, Phi check, Codex final review, and no NPU claim
+- Next action: Run required verification and push scoped guide update
+### 03:36 KST — VERIFIED
+- Task: weekly-portfolio-ollama-roles
+- Summary: All three Ollama role calls returned drafts; updated Gemma role returned Korean text
+- Evidence: build qwen3.5:9b, explain gemma4:12b, check phi4-mini:latest each LOCAL_DRAFT_READY; Gemma rerun produced Korean metric explanation. These are drafts, not validated analysis.
+- Next action: Run required repository checks
+### 03:36 KST — VERIFIED
+- Task: weekly-portfolio-ollama-roles
+- Summary: Required harness_check.ps1 passed after three-model automation change
+- Evidence: harness_check.ps1 exit 0; 10 required artifacts and policy links verified
+- Next action: Run required verify.ps1
+### 03:39 KST — VERIFIED
+- Task: weekly-portfolio-ollama-roles
+- Summary: Required verify.ps1 passed after three-model automation change
+- Evidence: verify.ps1 exit 0; JS 32, formula parity 132, Python 293 + 18 + isolated GUI 1 passed; one existing deprecation warning
+- Next action: Push scoped workflow guide update and read back Notion
+### 03:40 KST — VERIFIED
+- Task: weekly-portfolio-ollama-roles
+- Summary: Git stage restricted to one reviewed workflow guide
+- Evidence: git diff --cached --name-only has only docs/weekly-job-driven-portfolio-automation.md; diff --cached --check exit 0; HEAD equals origin/main a161e38
+- Next action: Commit and push guide update
+### 03:40 KST — UPLOAD_ATTEMPTED
+- Task: weekly-portfolio-ollama-roles
+- Summary: Push scoped three-model workflow guide to confirmed data-portfolio main
+- Artifacts: C:\AleFrontier\Git_portfolio\data-portfolio-weekly-automation-20261006\docs\weekly-job-driven-portfolio-automation.md
+- Evidence: Local commit 296ee4a; only guide staged; origin main a161e38
+- Next action: Verify remote SHA and update Notion
+### 03:43 KST — UPLOADED
+- Task: weekly-portfolio-ollama-roles
+- Summary: Three-model workflow guide reached confirmed data-portfolio main
+- Artifacts: C:\AleFrontier\Git_portfolio\data-portfolio-weekly-automation-20261006\docs\weekly-job-driven-portfolio-automation.md
+- Evidence: git push a161e38..296ee4a; remote main 296ee4abebe667d6b1b482557168bab0e1a69e3f; https://github.com/RaphaelAhn/data-portfolio/commit/296ee4abebe667d6b1b482557168bab0e1a69e3f
+- Next action: Update Notion index and dated page
+### 03:43 KST — UPLOAD_ATTEMPTED
+- Task: weekly-portfolio-ollama-roles
+- Summary: Update Notion index and dated page to current three-model Ollama workflow
+- Artifacts: https://app.notion.com/p/3f0ae940862481908486d6f08c5bd392
+- Evidence: Remote guide commit 296ee4abebe667d6b1b482557168bab0e1a69e3f; three role smoke drafts
+- Next action: Read back both pages
+### 03:44 KST — UPLOADED
+- Task: weekly-portfolio-ollama-roles
+- Summary: Notion index and dated page updated with current three-model assignment and receipt
+- Artifacts: https://app.notion.com/p/3f0ae9408624815abfc0e3f531d83095
+- Evidence: Read-back confirms Qwen/Gemma/Phi role division, CPU/GPU allowed, no current NPU claim, Apertus excluded, remote commit 296ee4abebe667d6b1b482557168bab0e1a69e3f
+- Next action: Await first weekly full workflow run on 2026-10-12
+### 11:09 KST — MODIFIED
+- Task: Weekly portfolio immediate draft
+- Summary: Saved Qwen input brief from checked job postings
+- Artifacts: Git_portfolio/data-portfolio-weekly-automation-20261006/drafts/2026-10-06-pharma-distribution/build-prompt.txt
+### 11:11 KST — MODIFIED
+- Task: Weekly portfolio immediate draft
+- Summary: Qwen local build draft saved
+- Artifacts: Git_portfolio/data-portfolio-weekly-automation-20261006/drafts/2026-10-06-pharma-distribution/build-result.json
+### 11:11 KST — MODIFIED
+- Task: Weekly portfolio immediate draft
+- Summary: Saved Gemma review input with Qwen grain and date errors
+- Artifacts: Git_portfolio/data-portfolio-weekly-automation-20261006/drafts/2026-10-06-pharma-distribution/explain-prompt.txt
+### 11:14 KST — MODIFIED
+- Task: Weekly portfolio immediate draft
+- Summary: Gemma local explanation saved
+- Artifacts: Git_portfolio/data-portfolio-weekly-automation-20261006/drafts/2026-10-06-pharma-distribution/explain-result.json
+### 11:14 KST — MODIFIED
+- Task: Weekly portfolio immediate draft
+- Summary: Saved Phi input with both local drafts and observed errors
+- Artifacts: Git_portfolio/data-portfolio-weekly-automation-20261006/drafts/2026-10-06-pharma-distribution/check-prompt.txt
+### 11:15 KST — MODIFIED
+- Task: Weekly portfolio immediate draft
+- Summary: Phi local QA draft saved
+- Artifacts: Git_portfolio/data-portfolio-weekly-automation-20261006/drafts/2026-10-06-pharma-distribution/check-result.json
+### 11:16 KST — MODIFIED
+- Task: Weekly portfolio immediate draft
+- Summary: Saved Codex-reviewed pharmaceutical distribution portfolio draft
+- Artifacts: Git_portfolio/data-portfolio-weekly-automation-20261006/drafts/2026-10-06-pharma-distribution/DRAFT.md
+### 11:16 KST — VERIFIED
+- Task: Weekly portfolio immediate draft
+- Summary: Harness contract check passed
+- Evidence: scripts/harness_check.ps1: 10 required artifacts and policy links verified
+### 11:17 KST — VERIFY_FAILED
+- Task: Weekly portfolio immediate draft
+- Summary: Verify blocked creating ignored test temp directory in sandbox
+- Evidence: scripts/verify.ps1: New-Item pytest temp directory Access denied after product gate passed
+### 11:20 KST — VERIFIED
+- Task: Weekly portfolio immediate draft
+- Summary: Full AleFrontier verification passed after sandbox retry
+- Evidence: scripts/verify.ps1: product gate passed; 293 passed, 18 passed, 1 isolated GUI passed
+### 11:21 KST — UPLOAD_ATTEMPTED
+- Task: Weekly portfolio immediate draft
+- Summary: Submitted immediate draft note to Notion day page
+- Artifacts: Notion:2026-10-06 day page
+### 11:21 KST — UPLOADED
+- Task: Weekly portfolio immediate draft
+- Summary: Notion day page draft saved and read back
+- Artifacts: Notion:2026-10-06 day page
+- Evidence: https://app.notion.com/p/3f0ae9408624815abfc0e3f531d83095; read-back found draft heading and example value
+### 11:22 KST — VERIFIED
+- Task: Weekly portfolio immediate draft
+- Summary: Draft hand-calculation numbers independently checked
+- Evidence: Python Fraction assertions: 2000, 1800, 1600, 13/15 passed
+### 11:29 KST — UPLOAD_ATTEMPTED
+- Task: Weekly portfolio immediate draft
+- Summary: Git push attempt blocked by sandbox network; retry required
+- Artifacts: drafts/2026-10-06-pharma-distribution/DRAFT.md
+### 11:31 KST — UPLOADED
+- Task: Weekly portfolio immediate draft
+- Summary: Reviewed draft document pushed to data-portfolio main
+- Artifacts: drafts/2026-10-06-pharma-distribution/DRAFT.md
+- Evidence: https://github.com/RaphaelAhn/data-portfolio/commit/d0a90a57a1c813332f43eb6de7a254bf65f219a2; remote main SHA matched
+### 11:31 KST — UPLOAD_ATTEMPTED
+- Task: Weekly portfolio immediate draft
+- Summary: Submitted Git receipt to Notion daily page
+- Artifacts: Notion:2026-10-06 day page
+### 11:32 KST — UPLOADED
+- Task: Weekly portfolio immediate draft
+- Summary: Notion Git receipt saved and read back
+- Artifacts: Notion:2026-10-06 day page
+- Evidence: https://app.notion.com/p/3f0ae9408624815abfc0e3f531d83095; read-back found commit d0a90a57a1c813332f43eb6de7a254bf65f219a2
+### 13:18 KST — MODIFIED
+- Task: NPU workflow image
+- Summary: Saved workflow SVG diagram
+- Artifacts: docs/diagrams/weekly-job-npu-gpu-flow.svg
+### 13:20 KST — MODIFIED
+- Task: NPU workflow image
+- Summary: Rendered SVG workflow diagram to PNG
+- Artifacts: docs/diagrams/weekly-job-npu-gpu-flow.png
+### 13:20 KST — VERIFIED
+- Task: NPU workflow image
+- Summary: SVG parsed and PNG visually inspected
+- Evidence: XML parse succeeded; 1200x1180 PNG rendered and viewed; labels and flow legible
+### 13:25 KST — MODIFIED
+- Task: Weekly portfolio pharmaceutical distribution
+- Summary: Saved synthetic generator and cohort analysis pipeline
+- Artifacts: Git_portfolio/data-portfolio-weekly-automation-20261006/projects/pharma-distribution-operations/pipeline.py
+### 13:25 KST — MODIFIED
+- Task: Weekly portfolio pharmaceutical distribution
+- Summary: Saved focused pipeline checks
+- Artifacts: Git_portfolio/data-portfolio-weekly-automation-20261006/projects/pharma-distribution-operations/test_pipeline.py
+### 13:25 KST — VERIFIED
+- Task: Weekly portfolio pharmaceutical distribution
+- Summary: Focused unit and integration checks passed
+- Evidence: python -m unittest -v test_pipeline.py: 4 tests passed including reproducibility, as-of returns, duplicate-join guard and invalid quantities
+### 13:25 KST — MODIFIED
+- Task: Weekly portfolio pharmaceutical distribution
+- Summary: Generated deterministic synthetic order_lines CSV
+- Artifacts: Git_portfolio/data-portfolio-weekly-automation-20261006/projects/pharma-distribution-operations/data/order_lines.csv
+### 13:25 KST — MODIFIED
+- Task: Weekly portfolio pharmaceutical distribution
+- Summary: Generated deterministic synthetic shipment_lines CSV
+- Artifacts: Git_portfolio/data-portfolio-weekly-automation-20261006/projects/pharma-distribution-operations/data/shipment_lines.csv
+### 13:25 KST — MODIFIED
+- Task: Weekly portfolio pharmaceutical distribution
+- Summary: Generated deterministic synthetic return_lines CSV
+- Artifacts: Git_portfolio/data-portfolio-weekly-automation-20261006/projects/pharma-distribution-operations/data/return_lines.csv
+### 13:25 KST — MODIFIED
+- Task: Weekly portfolio pharmaceutical distribution
+- Summary: Generated deterministic synthetic inventory_snapshots CSV
+- Artifacts: Git_portfolio/data-portfolio-weekly-automation-20261006/projects/pharma-distribution-operations/data/inventory_snapshots.csv
+### 13:25 KST — MODIFIED
+- Task: Weekly portfolio pharmaceutical distribution
+- Summary: Saved executed analysis output
+- Artifacts: Git_portfolio/data-portfolio-weekly-automation-20261006/projects/pharma-distribution-operations/analysis/daily_product_metrics.csv
+### 13:25 KST — MODIFIED
+- Task: Weekly portfolio pharmaceutical distribution
+- Summary: Saved executed analysis output
+- Artifacts: Git_portfolio/data-portfolio-weekly-automation-20261006/projects/pharma-distribution-operations/analysis/summary.json
+### 13:26 KST — MODIFIED
+- Task: Weekly portfolio pharmaceutical distribution
+- Summary: Saved independent CSV audit script
+- Artifacts: Git_portfolio/data-portfolio-weekly-automation-20261006/projects/pharma-distribution-operations/audit.py
+### 13:26 KST — MODIFIED
+- Task: Weekly portfolio pharmaceutical distribution
+- Summary: Saved independent audit result and SHA-256 manifest
+- Artifacts: Git_portfolio/data-portfolio-weekly-automation-20261006/projects/pharma-distribution-operations/analysis/audit.json
+### 13:26 KST — VERIFIED
+- Task: Weekly portfolio pharmaceutical distribution
+- Summary: Independent CSV aggregation agreed with SQLite analysis
+- Evidence: audit.py: 57 daily-product rows; 77 order lines, 64 shipment lines, 16 return lines, 8 inventory snapshots; all totals matched
+### 13:27 KST — MODIFIED
+- Task: Weekly portfolio pharmaceutical distribution
+- Summary: Saved NPU short extraction pilot prompt
+- Artifacts: Git_portfolio/data-portfolio-weekly-automation-20261006/drafts/2026-10-06-pharma-distribution/npu-pilot-input.txt
+### 13:28 KST — MODIFIED
+- Task: Weekly portfolio pharmaceutical distribution
+- Summary: Saved NPU Qwen short extraction pilot result
+- Artifacts: Git_portfolio/data-portfolio-weekly-automation-20261006/drafts/2026-10-06-pharma-distribution/npu-pilot-result.json
+### 13:29 KST — MODIFIED
+- Task: Weekly portfolio pharmaceutical distribution
+- Summary: Saved one-post NPU retry prompt
+- Artifacts: Git_portfolio/data-portfolio-weekly-automation-20261006/drafts/2026-10-06-pharma-distribution/npu-pilot-input-v2.txt
+### 13:30 KST — MODIFIED
+- Task: Weekly portfolio pharmaceutical distribution
+- Summary: Saved one-post NPU retry result
+- Artifacts: Git_portfolio/data-portfolio-weekly-automation-20261006/drafts/2026-10-06-pharma-distribution/npu-pilot-result-v2.json
+### 13:30 KST — MODIFIED
+- Task: Weekly portfolio pharmaceutical distribution
+- Summary: Saved second one-post NPU prompt
+- Artifacts: Git_portfolio/data-portfolio-weekly-automation-20261006/drafts/2026-10-06-pharma-distribution/npu-pilot-input-v3.txt
+### 13:31 KST — MODIFIED
+- Task: Weekly portfolio pharmaceutical distribution
+- Summary: Saved second one-post NPU result
+- Artifacts: Git_portfolio/data-portfolio-weekly-automation-20261006/drafts/2026-10-06-pharma-distribution/npu-pilot-result-v3.json
+### 13:31 KST — VERIFIED
+- Task: Weekly portfolio pharmaceutical distribution
+- Summary: One-post NPU pilot parsed and matched source summaries
+- Evidence: OpenVINO requested NPU; 2/2 one-post outputs matched fixed role/industry/skills after stripping empty think tags; two-post batch failed array format
+### 13:33 KST — MODIFIED
+- Task: Weekly portfolio pharmaceutical distribution
+- Summary: Saved beginner-friendly executed project report
+- Artifacts: Git_portfolio/data-portfolio-weekly-automation-20261006/projects/pharma-distribution-operations/README.md
+### 13:33 KST — MODIFIED
+- Task: Weekly portfolio pharmaceutical distribution
+- Summary: Linked executed project in portfolio index
+- Artifacts: Git_portfolio/data-portfolio-weekly-automation-20261006/projects/README.md
+### 13:33 KST — MODIFIED
+- Task: Weekly portfolio pharmaceutical distribution
+- Summary: Linked executed project in portfolio index
+- Artifacts: Git_portfolio/data-portfolio-weekly-automation-20261006/README.md
+### 13:33 KST — MODIFIED
+- Task: Weekly portfolio pharmaceutical distribution
+- Summary: Linked executed project in portfolio index
+- Artifacts: Git_portfolio/data-portfolio-weekly-automation-20261006/README.en.md
+### 13:34 KST — MODIFIED
+- Task: Weekly portfolio pharmaceutical distribution
+- Summary: Added audit tamper-detection regression test
+- Artifacts: Git_portfolio/data-portfolio-weekly-automation-20261006/projects/pharma-distribution-operations/test_pipeline.py
+### 13:34 KST — MODIFIED
+- Task: Weekly portfolio pharmaceutical distribution
+- Summary: Updated report to match five verified tests
+- Artifacts: Git_portfolio/data-portfolio-weekly-automation-20261006/projects/pharma-distribution-operations/README.md
+### 13:35 KST — VERIFIED
+- Task: Weekly portfolio pharmaceutical distribution
+- Summary: Harness contract check passed
+- Evidence: scripts/harness_check.ps1: 10 required artifacts and policy links verified
+### 13:35 KST — VERIFY_FAILED
+- Task: Weekly portfolio pharmaceutical distribution
+- Summary: Verify blocked creating ignored pytest temp folder in sandbox
+- Evidence: scripts/verify.ps1: product gate passed; New-Item pytest temp directory Access denied
+### 13:47 KST — VERIFIED
+- Task: Weekly portfolio pharmaceutical distribution
+- Summary: Full AleFrontier verification passed after sandbox retry
+- Evidence: scripts/verify.ps1: product gate passed; 293 passed, 18 passed, 1 isolated GUI passed
+### 13:47 KST — VERIFIED
+- Task: Weekly portfolio pharmaceutical distribution
+- Summary: Final focused project tests passed
+- Evidence: python -m unittest -v test_pipeline.py: 5 passed including independent audit tamper detection
+### 13:55 KST — UPLOAD_ATTEMPTED
+- Task: Weekly portfolio pharmaceutical distribution
+- Summary: Submitted verified project commit to GitHub main
+- Artifacts: projects/pharma-distribution-operations/
+### 13:55 KST — UPLOADED
+- Task: Weekly portfolio pharmaceutical distribution
+- Summary: Project committed and remote main SHA confirmed
+- Artifacts: projects/pharma-distribution-operations/
+- Evidence: https://github.com/RaphaelAhn/data-portfolio/commit/b0b4790202bd4bd99e4c95d437c1cd9ef6e99ae2; remote main SHA matched
+### 13:56 KST — UPLOAD_ATTEMPTED
+- Task: Weekly portfolio pharmaceutical distribution
+- Summary: Submitted full weekly run to Notion daily page
+- Artifacts: Notion:2026-10-06 day page
+### 13:56 KST — UPLOADED
+- Task: Weekly portfolio pharmaceutical distribution
+- Summary: Notion weekly execution page saved and read back
+- Artifacts: Notion:2026-10-06 day page
+- Evidence: https://app.notion.com/p/3f0ae9408624815abfc0e3f531d83095; read-back found execution heading, b0b4790 commit, totals and NPU limitation
+### 14:04 KST — MODIFIED
+- Task: Weekly portfolio pharmaceutical distribution
+- Summary: Corrected closed data scientist posting and documented exclusion
+- Artifacts: Git_portfolio/data-portfolio-weekly-automation-20261006/projects/pharma-distribution-operations/README.md
+### 14:04 KST — VERIFIED
+- Task: Weekly portfolio pharmaceutical distribution
+- Summary: Harness recheck after source-status correction passed
+- Evidence: scripts/harness_check.ps1: 10 required artifacts and policy links verified
+### 14:08 KST — VERIFIED
+- Task: Weekly portfolio pharmaceutical distribution
+- Summary: Full verification passed after source-status correction
+- Evidence: scripts/verify.ps1: product gate passed; 293 passed, 18 passed, 1 isolated GUI passed
+### 14:10 KST — UPLOAD_ATTEMPTED
+- Task: Weekly portfolio pharmaceutical distribution
+- Summary: Pushed correction commit to data-portfolio main
+- Evidence: git push origin HEAD:main; b0b4790..6bc8bc3
+### 14:10 KST — UPLOADED
+- Task: Weekly portfolio pharmaceutical distribution
+- Summary: Correction commit confirmed on GitHub remote main
+- Evidence: git ls-remote origin refs/heads/main = 6bc8bc3ee7d5b7703d7c4ff3d31eb2aa2c2c8df7
+### 14:11 KST — UPLOAD_ATTEMPTED
+- Task: Weekly portfolio pharmaceutical distribution
+- Summary: Updated dated Notion report with job status correction and Git receipt
+- Evidence: Notion update_page returned page_id 3f0ae940-8624-815a-bfc0-e3f531d83095
+### 14:12 KST — UPLOADED
+- Task: Weekly portfolio pharmaceutical distribution
+- Summary: Dated Notion report read-back confirmed correction and Git receipt
+- Evidence: https://app.notion.com/p/3f0ae9408624815abfc0e3f531d83095; AgileSoda active sample; closed Genterprise excluded; commit 6bc8bc3 linked
+### 14:26 KST — VERIFIED
+- Task: Seven-day local LLM explanation analysis
+- Summary: Harness check passed after automation setup
+- Evidence: scripts/harness_check.ps1: 10 required artifacts and policy links verified
+### 14:28 KST — VERIFIED
+- Task: Seven-day local LLM explanation analysis
+- Summary: Full repository verification passed after automation setup
+- Evidence: scripts/verify.ps1: product gate passed; 293 passed, 18 passed, 1 isolated GUI passed
+
+## 2026-10-07
+
+### 01:33 KST — MODIFIED
+- Task: Korean game blog roadmap
+- Summary: Replaced Notion schedule with 52 Korean weekly series and 260 article titles; retained 10 former drafts.
+- Artifacts: https://app.notion.com/p/3ebae9408624816a8448d8f9c30659d7
+### 01:33 KST — UPLOAD_ATTEMPTED
+- Task: Korean game blog roadmap
+- Summary: Submitted Notion content replacement.
+- Artifacts: https://app.notion.com/p/3ebae9408624816a8448d8f9c30659d7
+### 01:33 KST — MODIFIED
+- Task: Korean game blog roadmap
+- Summary: Renamed Notion page to Korean gaming 52-week roadmap.
+- Artifacts: https://app.notion.com/p/3ebae9408624816a8448d8f9c30659d7
+### 01:33 KST — UPLOADED
+- Task: Korean game blog roadmap
+- Summary: Notion readback confirmed new title, 52 weekly sections, 260 exact article titles, and 10 preserved child URLs.
+- Evidence: https://app.notion.com/p/3ebae9408624816a8448d8f9c30659d7 readback: 52 weeks; 260 articles; zero missing titles or children
+### 01:34 KST — VERIFIED
+- Task: Korean game blog roadmap
+- Summary: Harness verification passed.
+- Evidence: scripts/harness_check.ps1 exit 0; 10 required artifacts and policy links verified
+### 01:34 KST — VERIFY_FAILED
+- Task: Korean game blog roadmap
+- Summary: Full verification blocked by test temporary directory permission after product gate passed.
+- Evidence: scripts/verify.ps1 exit 1; 32 JS tests and 132 formula parity cases passed; New-Item access denied at line 50
+### 01:37 KST — VERIFY_FAILED
+- Task: Korean game blog roadmap
+- Summary: Elevated full verification returned 292 passed and one local Qwen execution failure; Notion readback verified separately.
+- Evidence: scripts/verify.ps1 exit 1; test_pc_execution_smoke.py:22 expected COMPLETED, got FAILED; 292 passed, 1 failed; product gate passed.
+
+## 2026-10-08
+
+### 08:11 KST — MODIFIED
+- Task: 7일간 로컬 LLM 원인 분석 10/08
+- Summary: 반품 날짜 민감도 build 프롬프트 저장
+- Artifacts: C:\Users\ahnse\.codex\automations\7-llm\2026-10-08-build-prompt.txt
+### 08:13 KST — MODIFIED
+- Task: 7일간 로컬 LLM 원인 분석 10/08
+- Summary: Qwen build 응답 저장
+- Artifacts: C:\Users\ahnse\.codex\automations\7-llm\2026-10-08-build-result.json
+### 08:13 KST — MODIFIED
+- Task: 7일간 로컬 LLM 원인 분석 10/08
+- Summary: 반품 날짜 민감도 explain 프롬프트 저장
+- Artifacts: C:\Users\ahnse\.codex\automations\7-llm\2026-10-08-explain-prompt.txt
+### 08:15 KST — MODIFIED
+- Task: 7일간 로컬 LLM 원인 분석 10/08
+- Summary: Gemma explain 응답 저장
+- Artifacts: C:\Users\ahnse\.codex\automations\7-llm\2026-10-08-explain-result.json
+### 08:15 KST — MODIFIED
+- Task: 7일간 로컬 LLM 원인 분석 10/08
+- Summary: 반품 날짜 민감도 check 프롬프트 저장
+- Artifacts: C:\Users\ahnse\.codex\automations\7-llm\2026-10-08-check-prompt.txt
+### 08:16 KST — VERIFIED
+- Task: 7일간 로컬 LLM 원인 분석 10/08
+- Summary: 프로젝트 테스트와 독립 감사 통과
+- Evidence: python -m unittest -v test_pipeline: 5 passed exit 0; audit.audit(data,analysis): passed, 57 rows, totals 618/339/49, 1525000/880000/135000/745000 KRW
+### 08:16 KST — VERIFIED
+- Task: 7일간 로컬 LLM 원인 분석 10/08
+- Summary: Harness 점검 통과
+- Evidence: scripts/harness_check.ps1: exit 0, 10 required artifacts and policy links
+### 19:36 KST — MODIFIED
+- Task: 7일간 로컬 LLM 원인 분석 10/08
+- Summary: Phi check 응답 저장
+- Artifacts: C:\Users\ahnse\.codex\automations\7-llm\2026-10-08-check-result.json
+### 19:36 KST — VERIFY_FAILED
+- Task: 7일간 로컬 LLM 원인 분석 10/08
+- Summary: 공통 verify 중 임시 디렉터리 생성 거부
+- Evidence: scripts/verify.ps1: product gate JS 32/formula 132 passed; exit 1 at New-Item .test-tmp/pytest-* Access denied
+### 19:37 KST — VERIFIED
+- Task: 7일간 로컬 LLM 원인 분석 10/08
+- Summary: 반품 날짜 반사실적 단언 통과
+- Evidence: read_tables + analyze, recorded_at=returned_at in copied tables; 9/25 39/101000/779000 vs 49/135000/745000; 10/06 both 49/135000/745000; fulfillment equal; exit 0
+### 19:37 KST — UPLOAD_ATTEMPTED
+- Task: 7일간 로컬 LLM 원인 분석 10/08
+- Summary: 10/08 Notion 하위 페이지 생성 요청
+- Artifacts: https://app.notion.com/p/3f3ae9408624810ba25fff3171bfe0d0
+### 19:37 KST — UPLOADED
+- Task: 7일간 로컬 LLM 원인 분석 10/08
+- Summary: 10/08 Notion 하위 페이지 생성 응답 확인
+- Artifacts: https://app.notion.com/p/3f3ae9408624810ba25fff3171bfe0d0
+- Evidence: Notion create_pages returned page id 3f3ae940-8624-810b-a25f-ff3171bfe0d0 and URL
+### 19:38 KST — VERIFIED
+- Task: 7일간 로컬 LLM 원인 분석 10/08
+- Summary: Notion 페이지 재조회 확인
+- Evidence: fetch 3f3ae9408624810ba25fff3171bfe0d0: title 2026-10-08; question, Phi comparison, verify failure, 10/09 next question present
+### 19:38 KST — MODIFIED
+- Task: 7일간 로컬 LLM 원인 분석 10/08
+- Summary: 자동화 메모에 10/08 결과와 다음 질문 저장
+- Artifacts: C:\Users\ahnse\.codex\automations\7-llm\memory.md
+
+## 2026-10-10
+
+### 16:52 KST — MODIFIED
+- Task: 7-day local LLM analysis 2026-10-10
+- Summary: Saved controlled synthetic shipment counterfactual script
+- Artifacts: C:\Users\ahnse\.codex\automations\7-llm\2026-10-10-counterfactual.py
+### 16:52 KST — VERIFY_FAILED
+- Task: 7-day local LLM analysis 2026-10-10
+- Summary: Counterfactual command did not start under PowerShell redirection
+- Evidence: python.exe ResourceUnavailable: StandardOutputEncoding is only supported when standard output is redirected
+### 16:52 KST — MODIFIED
+- Task: 7-day local LLM analysis 2026-10-10
+- Summary: Saved baseline and controlled counterfactual output
+- Artifacts: C:\Users\ahnse\.codex\automations\7-llm\2026-10-10-counterfactual-result.json
+### 16:52 KST — VERIFIED
+- Task: 7-day local LLM analysis 2026-10-10
+- Summary: Original CSV, fixed seed, summary, and counterfactual assertions passed
+- Evidence: 2026-10-10-counterfactual.py exit 0; 77/64/16/8 rows; baseline 339/618; zero gap 202, partial gap 77; ten seeds computed
+### 16:53 KST — MODIFIED
+- Task: 7-day local LLM analysis 2026-10-10
+- Summary: Saved build prompt with minimal synthetic evidence
+- Artifacts: C:\Users\ahnse\.codex\automations\7-llm\2026-10-10-build-prompt.txt
+### 16:53 KST — MODIFIED
+- Task: 7-day local LLM analysis 2026-10-10
+- Summary: Saved explain prompt with minimal synthetic evidence
+- Artifacts: C:\Users\ahnse\.codex\automations\7-llm\2026-10-10-explain-prompt.txt
+### 16:53 KST — MODIFIED
+- Task: 7-day local LLM analysis 2026-10-10
+- Summary: Saved check prompt with minimal synthetic evidence
+- Artifacts: C:\Users\ahnse\.codex\automations\7-llm\2026-10-10-check-prompt.txt
+### 16:54 KST — MODIFIED
+- Task: 7-day local LLM analysis 2026-10-10
+- Summary: Saved Qwen local build draft
+- Artifacts: C:\Users\ahnse\.codex\automations\7-llm\2026-10-10-build-result.json
+### 16:56 KST — MODIFIED
+- Task: 7-day local LLM analysis 2026-10-10
+- Summary: Saved Gemma local explain draft
+- Artifacts: C:\Users\ahnse\.codex\automations\7-llm\2026-10-10-explain-result.json
+### 16:57 KST — MODIFIED
+- Task: 7-day local LLM analysis 2026-10-10
+- Summary: Saved Phi local check draft
+- Artifacts: C:\Users\ahnse\.codex\automations\7-llm\2026-10-10-check-result.json
+### 16:57 KST — MODIFIED
+- Task: 7-day local LLM analysis 2026-10-10
+- Summary: Simplified fixed-seed table equality assertion
+- Artifacts: C:\Users\ahnse\.codex\automations\7-llm\2026-10-10-counterfactual.py
+### 16:57 KST — MODIFIED
+- Task: 7-day local LLM analysis 2026-10-10
+- Summary: Refreshed controlled counterfactual output
+- Artifacts: C:\Users\ahnse\.codex\automations\7-llm\2026-10-10-counterfactual-result.json
+### 16:57 KST — VERIFIED
+- Task: 7-day local LLM analysis 2026-10-10
+- Summary: Fixed-seed and counterfactual rerun passed
+- Evidence: 2026-10-10-counterfactual.py exit 0; published summary equality; ten alternate seeds; shipment counterfactual assertions
+### 16:57 KST — VERIFIED
+- Task: 7-day local LLM analysis 2026-10-10
+- Summary: Portfolio project unit tests passed
+- Evidence: python -m unittest -v test_pipeline.py: 5 tests passed, exit 0
+### 16:57 KST — VERIFIED
+- Task: 7-day local LLM analysis 2026-10-10
+- Summary: Independent CSV audit passed
+- Evidence: audit.audit(data,analysis): passed, 57 daily product rows; 618 ordered, 339 shipped, 49 returned, net KRW 745000
+### 16:58 KST — VERIFIED
+- Task: 7-day local LLM analysis 2026-10-10
+- Summary: Harness contract check passed
+- Evidence: scripts/harness_check.ps1 exit 0; 10 required artifacts and policy links
+### 16:58 KST — VERIFY_FAILED
+- Task: 7-day local LLM analysis 2026-10-10
+- Summary: Repository verification stopped at temporary directory creation
+- Evidence: scripts/verify.ps1 exit 1; JS 32 and formula 132 passed; New-Item .test-tmp/pytest-beae23e599054430b75a65c7c8257979 Access denied
+### 16:59 KST — UPLOAD_ATTEMPTED
+- Task: 7-day local LLM analysis 2026-10-10
+- Summary: Create 2026-10-10 evidence page in requested Notion parent
+- Artifacts: https://app.notion.com/p/3f0ae940862481908486d6f08c5bd392
+### 17:00 KST — MODIFIED
+- Task: 7-day local LLM analysis 2026-10-10
+- Summary: Saved and corrected 2026-10-10 Notion evidence page
+- Artifacts: https://app.notion.com/p/3f5ae940862481aaa190c6e81c3d055a
+### 17:00 KST — UPLOADED
+- Task: 7-day local LLM analysis 2026-10-10
+- Summary: Created and read back requested daily Notion page
+- Artifacts: https://app.notion.com/p/3f5ae940862481aaa190c6e81c3d055a
+- Evidence: Notion fetch confirmed 2026-10-10 title, requested parent, analysis figures, model errors, verification failure
+### 17:00 KST — MODIFIED
+- Task: 7-day local LLM analysis 2026-10-10
+- Summary: Updated automation memory with verified findings and run time
+- Artifacts: C:\Users\ahnse\.codex\automations\7-llm\memory.md
+
+## 2026-10-12
+
+### 11:18 KST — MODIFIED
+- Task: 주간 채용 공고 기반 데이터 포트폴리오
+- Summary: 2026-10-12 build 입력 저장
+- Artifacts: C:\Users\ahnse\.codex\automations\automation-2\2026-10-12\build-input.txt
+### 11:21 KST — MODIFIED
+- Task: 주간 채용 공고 기반 데이터 포트폴리오
+- Summary: Qwen 첫 build 결과 저장; 스키마 및 SLA 경계 오류 확인
+- Artifacts: C:\Users\ahnse\.codex\automations\automation-2\2026-10-12\build-result.json
+### 11:21 KST — MODIFIED
+- Task: 주간 채용 공고 기반 데이터 포트폴리오
+- Summary: Qwen build 오류 범위 좁힌 2차 입력 저장
+- Artifacts: C:\Users\ahnse\.codex\automations\automation-2\2026-10-12\build-retry-input.txt
+### 11:24 KST — MODIFIED
+- Task: 주간 채용 공고 기반 데이터 포트폴리오
+- Summary: Qwen 3차 축소 입력 저장
+- Artifacts: C:\Users\ahnse\.codex\automations\automation-2\2026-10-12\build-final-input.txt
+### 11:25 KST — MODIFIED
+- Task: 주간 채용 공고 기반 데이터 포트폴리오
+- Summary: Gemma 입력에 실제 Qwen 초안과 실패 결과 포함
+- Artifacts: C:\Users\ahnse\.codex\automations\automation-2\2026-10-12\explain-input.txt
+### 11:25 KST — MODIFIED
+- Task: 주간 채용 공고 기반 데이터 포트폴리오
+- Summary: Qwen 3차 결과 저장; build 미완료
+- Artifacts: C:\Users\ahnse\.codex\automations\automation-2\2026-10-12\build-final-result.json
+### 11:26 KST — VERIFIED
+- Task: 주간 채용 공고 기반 데이터 포트폴리오
+- Summary: 기존 의약품 합성 파이프라인 테스트 실행
+- Evidence: 2026-10-12 isolated data-portfolio worktree: python -m unittest -v test_pipeline.py exit 0; 5 tests passed; 신규 SLA 검증 아님
+### 11:27 KST — VERIFIED
+- Task: 주간 채용 공고 기반 데이터 포트폴리오
+- Summary: AleFrontier harness_check 실행
+- Evidence: scripts/harness_check.ps1 exit 0; 10 required artifacts and policy links verified
+### 11:28 KST — VERIFY_FAILED
+- Task: 주간 채용 공고 기반 데이터 포트폴리오
+- Summary: AleFrontier verify.ps1 전체 검증 실패
+- Evidence: scripts/verify.ps1 exit 1; JS 32 and formula parity 132 passed, then New-Item C:\AleFrontier\.test-tmp\pytest-* UnauthorizedAccessException at line 50
+### 11:29 KST — MODIFIED
+- Task: 주간 채용 공고 기반 데이터 포트폴리오
+- Summary: Gemma 첫 결과 저장; SLA 정의 오류 확인
+- Artifacts: C:\Users\ahnse\.codex\automations\automation-2\2026-10-12\explain-result.json
+### 11:29 KST — MODIFIED
+- Task: 주간 채용 공고 기반 데이터 포트폴리오
+- Summary: Gemma 정의 오류 수정 입력 저장
+- Artifacts: C:\Users\ahnse\.codex\automations\automation-2\2026-10-12\explain-retry-input.txt
+### 11:30 KST — MODIFIED
+- Task: 주간 채용 공고 기반 데이터 포트폴리오
+- Summary: Gemma 수정 결과 저장; 설명 조건부 채택
+- Artifacts: C:\Users\ahnse\.codex\automations\automation-2\2026-10-12\explain-retry-result.json
+### 11:30 KST — MODIFIED
+- Task: 주간 채용 공고 기반 데이터 포트폴리오
+- Summary: Phi 입력에 Qwen 및 Gemma 실제 출력 포함
+- Artifacts: C:\Users\ahnse\.codex\automations\automation-2\2026-10-12\check-input.txt
+### 11:31 KST — MODIFIED
+- Task: 주간 채용 공고 기반 데이터 포트폴리오
+- Summary: Phi 첫 결과 저장; 스키마·경계 오류 확인
+- Artifacts: C:\Users\ahnse\.codex\automations\automation-2\2026-10-12\check-result.json
+### 11:31 KST — MODIFIED
+- Task: 주간 채용 공고 기반 데이터 포트폴리오
+- Summary: Phi 2차 오류 수정 입력 저장
+- Artifacts: C:\Users\ahnse\.codex\automations\automation-2\2026-10-12\check-retry-input.txt
+### 11:32 KST — MODIFIED
+- Task: 주간 채용 공고 기반 데이터 포트폴리오
+- Summary: Phi 두 번째 결과 저장; 자료형 오류 확인
+- Artifacts: C:\Users\ahnse\.codex\automations\automation-2\2026-10-12\check-retry-result.json
+### 11:32 KST — MODIFIED
+- Task: 주간 채용 공고 기반 데이터 포트폴리오
+- Summary: Phi 자료형 수정 3차 입력 저장
+- Artifacts: C:\Users\ahnse\.codex\automations\automation-2\2026-10-12\check-final-input.txt
+### 11:34 KST — MODIFIED
+- Task: 주간 채용 공고 기반 데이터 포트폴리오
+- Summary: Phi 최종 결과 저장; 자료형 일부 수정했으나 검토 미완성
+- Artifacts: C:\Users\ahnse\.codex\automations\automation-2\2026-10-12\check-final-result.json
+### 11:34 KST — UPLOAD_ATTEMPTED
+- Task: 주간 채용 공고 기반 데이터 포트폴리오
+- Summary: 기존 2026-10-12 Notion 페이지에 주간 자동화 부분 완료 기록 추가 시도
+- Artifacts: https://app.notion.com/p/3f7ae940862481439d87e2ab729aca12
+### 11:35 KST — MODIFIED
+- Task: 주간 채용 공고 기반 데이터 포트폴리오
+- Summary: 기존 2026-10-12 Notion 페이지에 주간 실행 추가, read-back 확인
+- Artifacts: https://app.notion.com/p/3f7ae940862481439d87e2ab729aca12
+### 11:35 KST — UPLOADED
+- Task: 주간 채용 공고 기반 데이터 포트폴리오
+- Summary: 주간 자동화 부분 완료 기록 Notion 저장 및 재조회
+- Artifacts: https://app.notion.com/p/3f7ae940862481439d87e2ab729aca12
+- Evidence: Notion fetch read-back confirmed section 11:33 KST 주간 자동화 실행, Qwen/build 미완료, verify 실패
+### 11:35 KST — MODIFIED
+- Task: 주간 채용 공고 기반 데이터 포트폴리오
+- Summary: automation-2 메모에 2026-10-12 결과 저장
+- Artifacts: C:\Users\ahnse\.codex\automations\automation-2\memory.md
+
+### 14:16 KST — VERIFIED
+- Task: hourly-status-sync
+- Summary: harness_check/verify 통과, 충돌 마커 정리 후 동기화
+- Evidence: harness_check exit 0, verify exit 0
+### 14:16 KST — MODIFIED
+- Task: hourly-status-sync
+- Summary: WORK_EVENT_LOG/PROJECT_STATUS 충돌 해결 및 신규 파일 동기화
+- Artifacts: PROJECT_STATUS.md

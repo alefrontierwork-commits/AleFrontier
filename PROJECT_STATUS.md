@@ -1,5 +1,11 @@
 # AleFrontier 현재 상태
 
+## 2026-10-12 14:16 매시간 동기화 (충돌 정리)
+
+- 완료: WORK_EVENT_LOG.md·PROJECT_STATUS.md의 미해결 병합 충돌 마커를 양쪽 내용 모두 보존하는 방식으로 정리하고 origin/main에 최신화했다. 신규 파일(Git_portfolio 주간 자동화 폴더 2개, docs/blog-game-kr, docs/diagrams, scripts/npu_local_llm.py, scripts/ollama_portfolio_role.py, TASK-NPU-COMPAT, orders_sample.xlsx)을 포함한다.
+- 검증: harness_check.ps1 종료 0, verify.ps1 종료 0. 저장소 검증이며 기능 시나리오 실행 결과는 아니다.
+- 참고: git stash에 이전 autostash 2건과 laptop-hourly-e2e-log-preservation 1건이 남아 있다(삭제하지 않음).
+
 ## 2026-10-12 DE·QA D35 회고와 계획 문서 갱신
 
 - 완료(기록): `learning/90-day-data-engineering-extreme-qa/01-project-plan.md`, `02-technical-analysis.md`, `03-implementation-plan.md`에 D35 회고와 선행 조건 경계를 추가했다. `reports/2026-10-12/report.md`와 `state.json`에 일일 회고 및 재개 상태가 저장되었다. 문서 세 곳의 D35 절 재조회는 기록상 종료 0이며, 이 주기의 기능 테스트가 아니다.
@@ -53,6 +59,11 @@
 - 업로드 범위: 보고서 report.md와 상태 state.json만 검토 후 포함한다. 같은 폴더의 evidence.json은 조회·수신 확인 원문을 포함하므로 Git과 Obsidian 복사 대상에서 제외한다. 10/06의 동일한 원시 증거 파일도 제외 상태를 유지한다.
 - 다음 행동: 기존 보류를 유지하고 10/16에 정본 선행 증거와 일정 매핑을 대조한 뒤 재개 범위를 결정한다. 이미 기록된 메일은 재발송하지 않는다.
 - 근거: learning/90-day-data-engineering-extreme-qa/reports/2026-10-09/report.md, state.json, docs/obsidian-updates/WORK_EVENT_LOG.md의 14:02~14:04 KST 사건 기록, git status/diff.
+## 2026-10-11 블로그스팟 한국어 게임 연재 1~2주차(1~10편) 원고
+
+- 완료: 노션 "W1–W2 원고" 하위에 1~10편 페이지를 만들고, 프로젝트 블로그 작성 규칙(AGENTS.md, phi-worker/blog_generator_app의 tone_guide.py·rule_checks.py: 해요체, 서론→개념→실습 1개→FAQ 3개→결론, Q&A 제외 1,500자 이상, 구독 문구, 영문 태그 3개, 메타 150자 이내)에 맞춰 다시 작성했다. rule_checks.py 7항목은 10편 모두 통과(이는 구조·분량 검사이며 사실성·품질 합격 보증이 아니다).
+- 정정: 첫 작성본(합니다체, 개념·FAQ 없음)은 규칙을 확인하지 않고 쓴 것이라 폐기했고, 로컬 `docs/blog-game-kr/W1-W2_원고.md`는 그 폐기본이다. 현재 본문은 같은 폴더의 `W1-1편`~`W2-10편_본문_규칙반영.md`(메타 설명·라벨·해시태그는 노션 페이지 상단 박스에만 있음).
+- 미완료: Blogger 게시 전. 일정표의 "주 마지막 편 결과물" 기준과 규칙의 "실습 1개" 형식을 맞추는 방식, 3주차 이후 작성, 사람의 최종 읽기 검수가 남아 있다.
 
 ## 2026-10-06 12:10 매시간 정리 (D29 차단 보고)
 

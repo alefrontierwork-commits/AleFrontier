@@ -1,0 +1,64 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="1180" viewBox="0 0 1200 1180" role="img" aria-labelledby="title desc">
+  <title id="title">채용 공고 기반 데이터 프로젝트 자동화 흐름</title>
+  <desc id="desc">매주 월요일 Codex가 공고를 확인한다. 도입 제안 단계의 NPU는 짧은 공고 정보 추출을 맡는다. 현재 사용 중인 GPU Ollama 모델 세 가지가 초안을 만든다. Codex가 실행 검증한 뒤 Notion과 Git에 기록한다.</desc>
+  <defs>
+    <style>
+      .base { font-family: "Malgun Gothic", "Noto Sans KR", "Segoe UI", sans-serif; fill: #e8eef8; }
+      .title { font-size: 34px; font-weight: 700; }
+      .subtitle { font-size: 18px; fill: #a9b9d0; }
+      .step { font-size: 18px; font-weight: 700; fill: #93c5fd; }
+      .heading { font-size: 28px; font-weight: 700; }
+      .detail { font-size: 18px; fill: #cbd5e1; }
+      .small { font-size: 16px; fill: #a9b9d0; }
+      .badge { font-size: 16px; font-weight: 700; }
+    </style>
+    <marker id="arrow" markerWidth="12" markerHeight="12" refX="6" refY="6" orient="auto" markerUnits="userSpaceOnUse">
+      <path d="M1 1 L11 6 L1 11 Z" fill="#8da8c9"/>
+    </marker>
+  </defs>
+  <rect width="1200" height="1180" fill="#0b1220"/>
+  <text class="base title" x="115" y="68">채용 공고 → 데이터 프로젝트 자동화</text>
+  <text class="base subtitle" x="115" y="102">현재 흐름과 NPU 활용 제안 · 매주 월요일 09:00 (한국 시간)</text>
+
+  <rect x="115" y="138" width="970" height="130" rx="22" fill="#13243b" stroke="#3b82f6" stroke-width="2"/>
+  <text class="base step" x="150" y="176">01 · GPT-6 Sol / Codex</text>
+  <text class="base heading" x="150" y="213">채용 공고 확인과 업종 선택</text>
+  <text class="base detail" x="150" y="244">원문 URL · 모집 상태 · 직무 요구 기술을 확인하고 프로젝트 문제를 정함</text>
+
+  <path d="M600 274 V306" stroke="#8da8c9" stroke-width="3" marker-end="url(#arrow)"/>
+
+  <rect x="115" y="322" width="970" height="158" rx="22" fill="#172b31" stroke="#39c5a6" stroke-width="2" stroke-dasharray="10 8"/>
+  <rect x="892" y="341" width="158" height="34" rx="17" fill="#245647"/>
+  <text class="base badge" x="971" y="364" text-anchor="middle" fill="#b7f7d6">도입 제안</text>
+  <text class="base step" x="150" y="359" style="fill:#6ee7b7">02 · Intel NPU / OpenVINO</text>
+  <text class="base heading" x="150" y="398">공고별 짧은 정보 추출</text>
+  <text class="base detail" x="150" y="430">Qwen3 8B 또는 Phi-3.5 Mini → 직무·업종·기술을 JSON으로 정리</text>
+  <text class="base small" x="150" y="457">샘플 공고로 정확도를 검증한 뒤 도입 · 이 단계가 실패하면 미확인으로 기록</text>
+
+  <path d="M600 486 V518" stroke="#8da8c9" stroke-width="3" marker-end="url(#arrow)"/>
+
+  <rect x="115" y="534" width="970" height="194" rx="22" fill="#29213b" stroke="#a78bfa" stroke-width="2"/>
+  <rect x="892" y="552" width="158" height="34" rx="17" fill="#574476"/>
+  <text class="base badge" x="971" y="575" text-anchor="middle" fill="#f0e5ff">현재 사용 중</text>
+  <text class="base step" x="150" y="572" style="fill:#c4b5fd">03 · Intel GPU / Ollama</text>
+  <text class="base heading" x="150" y="610">로컬 모델의 초안 작업</text>
+  <text class="base detail" x="150" y="643">Qwen3.5 9B: 합성 데이터 구조·코드 초안</text>
+  <text class="base detail" x="150" y="671">Gemma4 12B: 지표와 결과 설명 · Phi-4 Mini: 오류·테스트 후보</text>
+  <text class="base small" x="150" y="704">모델 응답은 검증 전 초안이며, 생성 내용의 정확성을 보장하지 않음</text>
+
+  <path d="M600 734 V766" stroke="#8da8c9" stroke-width="3" marker-end="url(#arrow)"/>
+
+  <rect x="115" y="782" width="970" height="130" rx="22" fill="#13243b" stroke="#3b82f6" stroke-width="2"/>
+  <text class="base step" x="150" y="820">04 · GPT-6 Sol / Codex</text>
+  <text class="base heading" x="150" y="857">실행 검증과 최종 검토</text>
+  <text class="base detail" x="150" y="888">합성 데이터 재생성 · 계산 대조 · 테스트 실행 · 오류 수정</text>
+
+  <path d="M600 918 V950" stroke="#8da8c9" stroke-width="3" marker-end="url(#arrow)"/>
+
+  <rect x="115" y="966" width="970" height="122" rx="22" fill="#30271c" stroke="#f2b65d" stroke-width="2"/>
+  <text class="base step" x="150" y="1004" style="fill:#f7c77c">05 · 결과 기록</text>
+  <text class="base heading" x="150" y="1041">Notion 날짜별 페이지 → Git 커밋·푸시</text>
+  <text class="base detail" x="150" y="1072">완료 상태와 검증 근거를 구분해 기록하고 원격 반영을 확인</text>
+
+  <text class="base small" x="115" y="1140">현재: 01 → 03 → 04 → 05    |    NPU 시험 통과 후: 01 → 02 → 03 → 04 → 05</text>
+</svg>
