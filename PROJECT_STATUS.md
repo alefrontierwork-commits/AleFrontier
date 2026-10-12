@@ -1,5 +1,12 @@
 # AleFrontier 현재 상태
 
+## 2026-10-12 DE·QA D35 회고와 계획 문서 갱신
+
+- 완료(기록): `learning/90-day-data-engineering-extreme-qa/01-project-plan.md`, `02-technical-analysis.md`, `03-implementation-plan.md`에 D35 회고와 선행 조건 경계를 추가했다. `reports/2026-10-12/report.md`와 `state.json`에 일일 회고 및 재개 상태가 저장되었다. 문서 세 곳의 D35 절 재조회는 기록상 종료 0이며, 이 주기의 기능 테스트가 아니다.
+- 진행 중·차단: `state.json`의 상태는 `needs_follow_up`, 개발 상태는 `G2_HOLD`다. 기능 테스트는 미실행이다. D05/D06과 G2 보류를 유지하고 2026-10-16 원본 근거 비교와 사람의 재개 판단 전까지 후속 학습·운영 작업을 재개하지 않는다.
+- 업로드 제외: `reports/2026-10-12/evidence.json`과 이전 날짜의 `evidence.json` 4건은 조회 원자료·세부 근거를 포함하므로 Git·Obsidian에 복제하지 않는다. `tmp_assignment_page_1.png`, `tmp_assignment_page_2.png`는 임시 렌더이므로 제외한다.
+- 검증 완료: 현재 파일에서 `powershell -ExecutionPolicy Bypass -File .\scripts\harness_check.ps1` 종료 0(필수 산출물·정책 링크 10건), 이어 `powershell -ExecutionPolicy Bypass -File .\scripts\verify.ps1` 종료 0(Python 293+18+1건, JS 32건, 수식 132건 및 제품 게이트 통과)을 실제 확인했다. D35 학습 기능 테스트는 실행하지 않았다.
+- 다음 행동: 실제 Obsidian 보관함의 날짜별 기록과 이벤트 내용을 재조회한 뒤 안전한 D35 계획 문서 3개·보고서·상태·이벤트 기록만 명시적으로 stage하여 현재 upstream에 반영한다.
 ## 2026-10-11 DE·QA D34 일일 보고서 동기화
 
 - 완료(기록): `learning/90-day-data-engineering-extreme-qa/reports/2026-10-11/report.md`와 `state.json`에 D34 점검 결과와 재개 상태가 저장되었다. 상태는 `blocked`이며 기능 테스트 실행 0건, 계획만 된 시나리오 4건이다. 보고서의 Notion 저장·재조회와 이메일 발송 영수증은 학습 작업 기록의 주장으로 구분하고, 이 Git 주기의 기능 검증 완료로 해석하지 않는다.

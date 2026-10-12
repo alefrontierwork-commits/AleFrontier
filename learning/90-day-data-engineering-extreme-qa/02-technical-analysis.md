@@ -143,3 +143,8 @@ Python 입력 검사는 오류 위치·이유를 설명한다. DB 제약은 저�
 
 G2 필수 근거인 DB 제약, 트랜잭션 롤백, 취소 귀속, 집계 정답 비교의 실행 증거를 이번 점검에서 확인하지 못했다. 현재 Python/SQL 파일 목록은 csv_intake.py와 test_csv_intake.py뿐이다. CSV 입력 승인과 DB 저장 성공을 구분하며 기존 테스트 통과를 미구현 경로의 검증으로 대체하지 않는다.
 상세 근거: [D28 보고서](reports/2026-10-05/report.md). 오늘 기능 테스트는 미실행이며 이 문서 갱신은 구현 완료가 아니다.
+
+## D35 전체 흐름 회고 — 2026-10-12
+
+단계 경계: Reader는 입력을 읽고 Validator는 ACCEPTED/REVIEW를 판단한다. ACCEPTED는 DB 저장 성공이 아니다. Repository의 적재·롤백, Aggregator의 독립 기준값 대조, Publisher의 검증된 세대 활성화는 별도 검증이 필요하다. 현재 Python/SQL 목록은 csv_intake.py와 test_csv_intake.py뿐이며 통합 실행 증거는 확보하지 못했다. G2_HOLD를 유지한다.
+상세 근거: [D35 보고서](reports/2026-10-12/report.md). 오늘 기능 테스트는 미실행이며 문서 검토를 기능 통과로 해석하지 않는다.

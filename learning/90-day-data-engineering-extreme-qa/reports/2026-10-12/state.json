@@ -1,0 +1,23 @@
+{
+  "execution_key": "DEQA-2026-10-12",
+  "day": 35,
+  "status": "needs_follow_up",
+  "retrospective": "document_review_performed",
+  "development_status": "G2_HOLD",
+  "started_at": "2026-10-12T10:06:29+09:00",
+  "ended_at": "2026-10-12T10:09:19+09:00",
+  "elapsed_seconds": 170,
+  "notion_page_id": "3f7ae940-8624-8124-b63a-f7518d63463e",
+  "notion_status": "saved_readback_verified",
+  "mail_status": "sent",
+  "mail_id": "1a12da82c3352517",
+  "report_complete": true,
+  "tests": {
+    "executed": false,
+    "passed": null,
+    "failed": null,
+    "unrun": null,
+    "document_readback": "3 documents confirmed in 1 command, exit 0"
+  },
+  "next_action": "Maintain D05/D06 and G2 hold; 2026-10-16 canonical evidence comparison then human decision"
+}
