@@ -1,5 +1,12 @@
 # AleFrontier 현재 상태
 
+## 2026-10-12 NC Horizon Steel Frontiers 콘텐츠 디자이너 지원 준비
+
+- 공고: careers.ncsoft.com jopenId=101271, 경력 2년 이상, 포트폴리오·이력서 필수(자소서 없음), 전형은 서류 → 1차 면접 → 2차 면접+NC TEST. 첫 지원이며 마감일은 공고 페이지에서 확인하지 못했다.
+- 완료: Outant 덱을 재구성한 NC용 포트폴리오 15쪽(외부 리뷰 반영: 3쪽 실무 사례 추가, 근거 쪽수·구현 정의 수정, 7쪽 복귀 경로 [제안], 8쪽 스팟 문구를 설계 의도로, 13쪽 원인을 추정으로, 5·15쪽 플레이 링크) `outputs/nc_portfolio_20261012/안성찬_포트폴리오_NC.pptx`(+PDF, 빌드 `create_portfolio_nc.cjs`)를 만들었다. 새 2쪽은 Bob's Steak House 탐험·수집 루프(5쪽)와 퀘스트 데이터·성장 곡선(8쪽)이다. LibreOffice 렌더로 전 쪽 육안 확인했고, 스킬 검증기(validate.py)는 경로 오류로 실행하지 못했다.
+- 이미지: 사용자 승인 후 Notion 포트폴리오 페이지에서 4장(c_bob_service, c_pf_overview, combat_footage_timeline, c_dough_battle)을 `outputs/nc_portfolio_20261012/notion_images/`로 내려받아 6쪽(Bob 영업 화면)·13쪽(영상 프레임 4컷)·14쪽(발전시설 전경)에 사용했다. 서쪽 이미지는 WestGate로 대체했다. 비주얼 스크립트(블루프린트) 근거는 아직 없고, 서사 문장·[제안] 항목은 확정 전이다.
+- 다음 행동: 성찬님 검토 후 NC용 이력서·경력기술서 작성, 접수 마감 확인, Notion DB의 엔씨 행 체크박스 갱신. 제출은 성찬님이 직접 한다.
+
 ## 2026-10-12 14:16 매시간 동기화 (충돌 정리)
 
 - 완료: WORK_EVENT_LOG.md·PROJECT_STATUS.md의 미해결 병합 충돌 마커를 양쪽 내용 모두 보존하는 방식으로 정리하고 origin/main에 최신화했다. 신규 파일(Git_portfolio 주간 자동화 폴더 2개, docs/blog-game-kr, docs/diagrams, scripts/npu_local_llm.py, scripts/ollama_portfolio_role.py, TASK-NPU-COMPAT, orders_sample.xlsx)을 포함한다.
