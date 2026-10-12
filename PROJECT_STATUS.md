@@ -1,5 +1,29 @@
 # AleFrontier 현재 상태
 
+## 2026-10-12 77ST. Games(NC) 신규프로젝트 레벨 디자이너 지원 준비
+
+- 공고: careers.ncsoft.com/apply/view/100756, 경력 3년 이상, 마감 2026-10-31, 과제 "던전 레벨 디자인 제안" 필수·포트폴리오 선택, 서류 → 1차 → 2차+NC TEST. Jira KAN-76 등록.
+- 완료(`outputs/77st_ld_20261012/`): 과제 제안서 `안성찬_던전레벨디자인제안_77ST.pptx`+pdf 12쪽(공명 주조소, 8룸 구조·페이싱·20m 전투룸 시야·분기·16변형 모듈 키트·UE5 배치 계획·테스트 지표, 빌드 `build_assignment.py`), 이력서·경력기술서 `안성찬_이력서_경력기술서_77ST.docx`+pdf 4쪽(스마일게이트 지원본 기반, 빌드 `build_resume.py`). LibreOffice 렌더로 확인.
+- UE5 보강(같은 날): 과제 R2 전투룸(20m)·R3 분기룸을 UE 5.7 그레이박스로 구성 `outputs/77st_ld_20261012/Foundry/`(맵 `/Game/Foundry/Maps/L_FoundryRooms`, 액터 65개, 기본 도형만). 생성 `build_ue_blockout.py`(UnrealEditor-Cmd -run=pythonscript -NullRHI), 실제 에디터 캡처 `capture_ue.py`→`ue_shots/` 5장, 증거 `evidence/ue_build.json`·`ue_capture.json`. 덱은 12쪽(7·8쪽 신규 UE 화면). 함정: unreal.Rotator 인자는 (roll, pitch, yaw), UE는 왼손 좌표계라 X 반전, 캡처는 틱마다 한 장씩(같은 틱에 export하면 검게 나옴), UE 글꼴에 한글 없어 라벨은 영문.
+- 정직성 표기: 수치는 전부 [제안] 시작값. UE5는 그레이박스 지오메트리·마커 위치까지이고 문 개폐·스폰·이동·충돌·블루프린트 동작과 플레이 검증은 없음. UE5 블루프린트 실무 없음, 실무 엔진 Unity, UE5.7 개인 블록아웃(Relay Outpost·Ash City·과제 룸, AI 도구 보조)으로만 서술. 이력서 끝에 공고 요건 대응표(갭 명시).
+- 미확인: 과제 제출 형식·분량(지원 페이지에서 확인 필요), 렌더는 LibreOffice(Word 확인 전), 이력서 증명사진·실명 서류 여부.
+- Git 반영 보류: `outputs/77st_ld_20261012/`의 이력서·과제·UE5 산출물은 개인 경력·실명 및 회사 원본 포함 여부를 검토하기 전까지 로컬에 보존하고 자동 업로드에서 제외한다. 생성 파일 최종 수정은 2026-10-12 18:13 KST로 확인했으며 실제 제출과 공개 적합성 검증은 미실시다.
+- 저장소 검증(2026-10-12 19시 KST): ``powershell -ExecutionPolicy Bypass -File .\scripts\harness_check.ps1`` 종료 0(필수 산출물·정책 링크 10건), 이어 ``powershell -ExecutionPolicy Bypass -File .\scripts\verify.ps1`` 종료 0(Python 293+18+1건, JS 32건, 수식 132건, 제품 게이트 통과). 이는 77ST 문서의 개인정보·회사 자료 공개 적합성이나 UE 플레이 검증을 뜻하지 않는다.
+- 다음 행동: 성찬님 검토, 과제 형식 확인 후 조정, 지원 여부 최종 판단. 제출은 성찬님이 직접 한다.
+
+## 2026-10-12 NC·Rush8 지원 산출물 Git 반영 범위
+
+- 완료(상태 기록): NC 포트폴리오 수정본과 Rush8 10쪽 포트폴리오가 각각 `outputs/nc_portfolio_20261012/`, `outputs/rush8_portfolio_20261012/`에 생성되었다. `PROJECT_STATUS.md`의 두 지원 준비 절과 실제 파일 존재·수정 시각을 확인했다. Rush8 지원 자료는 공식 직무 내용 확인과 사용자 검토가 남았다.
+- 진행 중·업로드 보류: 두 폴더의 원본·수정 PPTX/PDF/DOCX, 소스·렌더 이미지에는 개인 경력 내용, 이름 또는 연락처·회사 원본이 포함될 가능성이 있다. `portfolio_anonymized.pptx`는 앞선 구조·식별자 검사 통과 기록이 있으나 비공개 회사 자료 포함 여부까지 확인된 것은 아니다. 개인정보와 원본 사용 범위를 검토하기 전 이 폴더의 신규·수정 파일은 Git 업로드에서 제외하고 로컬에 보존한다.
+- 그 밖의 제외: `learning/90-day-data-engineering-extreme-qa/reports/*/evidence.json`은 조회 원자료·세부 근거, `tmp_assignment_page_*.png`는 임시 렌더이므로 계속 제외한다. 삭제 사항은 없다.
+- 검증 완료: 현재 파일에서 `powershell -ExecutionPolicy Bypass -File .\scripts\harness_check.ps1` 종료 0(필수 산출물·정책 링크 10건), 이어 `powershell -ExecutionPolicy Bypass -File .\scripts\verify.ps1` 종료 0(Python 293+18+1건, JS 32건, 수식 132건 및 제품 게이트 통과)을 실제 확인했다. 이 저장소 검증은 포트폴리오의 개인정보·회사 자료 공개 적합성을 보증하지 않는다.
+- 다음 행동: 실제 Obsidian 보관함에 상태와 검증 근거를 반영·재조회한 뒤 안전한 상태·이벤트 문서만 명시적으로 stage한다. NC·Rush8 지원 산출물은 개인·회사 자료 검토가 완료된 안전한 파일만 다음 주기에 재평가한다.
+## 2026-10-12 러쉬에잇 에버플래닛 Junior MMORPG 게임 기획자 지원 준비
+
+- 공고: gamejob GI_No=285667, 러쉬에잇㈜, 경력 2~5년, 제출서류 이력서·포트폴리오·경력기술서(자소서 없음), 회사 홈페이지 지원, 채용시 마감. 담당업무·자격요건 항목이 공고에 비어 있다. 에버플래닛은 개발 중인 신규 클래식 MMORPG이며 세부 시스템은 공개 정보로 확인하지 못했다.
+- 완료: NC 덱 슬라이드를 재구성한 10쪽 `outputs/rush8_portfolio_20261012/안성찬_포트폴리오_Rush8.pptx`(+PDF, 빌드 `create_portfolio_rush8.cjs`, 실행 시 NODE_PATH=C:/AleFrontier/node_modules 필요). LibreOffice 렌더로 1·2·8·9·10쪽 육안 확인, 나머지는 NC 덱과 동일 슬라이드. 10쪽은 [제안]이며 게임 정보 확인 전이다.
+- 다음 행동: 이력서·경력기술서 작성(슈퍼캣 지원본 기준), 공식 채용 페이지에서 직무 내용 확인, 제출은 성찬님이 직접 한다.
+
 ## 2026-10-12 NC Horizon Steel Frontiers 콘텐츠 디자이너 지원 준비
 
 - 공고: careers.ncsoft.com jopenId=101271, 경력 2년 이상, 포트폴리오·이력서 필수(자소서 없음), 전형은 서류 → 1차 면접 → 2차 면접+NC TEST. 첫 지원이며 마감일은 공고 페이지에서 확인하지 못했다.

@@ -36127,3 +36127,104 @@ This log records observable modification, upload, and verification outcomes; it 
 - Task: hourly-status-sync
 - Summary: origin/main push 완료
 - Evidence: push exit 0, remote a1281a04f0b950008fab13405e547d8e1931cde3
+### 11:09 KST — UPLOAD_ATTEMPTED
+- Task: hourly-git-sync-2026-10-12
+- Summary: Pushed verified D35 retrospective commit to approved origin/main
+- Artifacts: learning/90-day-data-engineering-extreme-qa/reports/2026-10-12/report.md
+- Evidence: git push origin main exit=0; commit=6a8ace9c; remote SHA confirmation pending
+### 11:09 KST — UPLOADED
+- Task: hourly-git-sync-2026-10-12
+- Summary: Verified D35 retrospective and status uploaded to approved origin/main
+- Artifacts: learning/90-day-data-engineering-extreme-qa/reports/2026-10-12/report.md
+- Evidence: git push exit=0; git ls-remote refs/heads/main=6a8ace9cae9e907380b8ddb56a014e5a0b8620ff; https://github.com/alefrontierwork-commits/AleFrontier/commit/6a8ace9cae9e907380b8ddb56a014e5a0b8620ff
+
+### 15:20 KST — MODIFIED
+- Task: 포트폴리오 개인정보 제거
+- Summary: PPTX의 이름, 개인 계정 주소, 하이퍼링크, 작성자 속성을 제거한 익명화본 저장
+- Artifacts: outputs/nc_portfolio_20261012/portfolio_anonymized.pptx
+### 15:20 KST — MODIFIED
+- Task: 포트폴리오 개인정보 제거
+- Summary: 공유 슬라이드 레이아웃의 숨은 이름을 추가 제거
+- Artifacts: outputs/nc_portfolio_20261012/portfolio_anonymized.pptx
+### 15:20 KST — VERIFY_FAILED
+- Task: 포트폴리오 개인정보 제거
+- Summary: 1차 PPTX 개인정보 검사에서 공유 레이아웃의 이름 발견
+- Evidence: 15장 및 XML 검사 중 ppt/slideLayouts/slideLayout2.xml에서 이름 발견; 이후 제거함
+### 15:21 KST — VERIFIED
+- Task: 포트폴리오 개인정보 제거
+- Summary: PPTX 구조 및 개인정보 재검사 통과
+- Evidence: 15장, 도형 수와 크기 유지; ZIP 정상; 이름, 개인 URL, 링크, 작성자 속성 없음
+### 15:21 KST — VERIFIED
+- Task: 포트폴리오 개인정보 제거
+- Summary: Harness 계약 검사 통과
+- Evidence: scripts/harness_check.ps1 exit 0: 10 required artifacts and policy links verified
+### 15:22 KST — VERIFY_FAILED
+- Task: 포트폴리오 개인정보 제거
+- Summary: 전체 저장소 검증 중 임시 Git clone 테스트 5건 오류
+- Evidence: scripts/verify.ps1 exit 1: 288 passed, 5 errors; phi-worker/test_auto_commit_snapshot.py Git clone exit 128
+### 15:23 KST — VERIFIED
+- Task: 포트폴리오 개인정보 제거
+- Summary: 전체 저장소 검증 재실행 통과
+- Evidence: scripts/verify.ps1 exit 0: Python 293+18+1, JS 32, formula 132; temporary Git clone tests passed with escalated execution
+### 15:23 KST — VERIFIED
+- Task: 포트폴리오 개인정보 제거
+- Summary: 삽입 이미지 및 차트 데이터의 개인정보 재검사 통과
+- Evidence: 7 PNG metadata empty; 2 embedded XLSX XML/relationships no personal identifiers or personal links
+### 17:13 KST — MODIFIED
+- Task: hourly-git-sync-2026-10-12-portfolio
+- Summary: Recorded NC and Rush8 portfolio progress, privacy review hold and safe Git scope
+- Artifacts: PROJECT_STATUS.md
+- Evidence: outputs/nc_portfolio_20261012; outputs/rush8_portfolio_20261012; WORK_EVENT_LOG.md
+### 17:13 KST — VERIFIED
+- Task: hourly-git-sync-2026-10-12-portfolio
+- Summary: Required harness check passed on current files
+- Evidence: scripts/harness_check.ps1 exit=0; 10 required artifacts and policy links verified
+### 17:15 KST — VERIFIED
+- Task: hourly-git-sync-2026-10-12-portfolio
+- Summary: Required full verification passed on current repository files
+- Evidence: scripts/verify.ps1 exit=0; Python 293+18+1 passed; JS 32 passed; formulas 132 passed; product gate passed; portfolio privacy review remains separate
+### 17:15 KST — MODIFIED
+- Task: hourly-git-sync-2026-10-12-portfolio
+- Summary: Added actual harness and verify results plus portfolio privacy scope to status
+- Artifacts: PROJECT_STATUS.md
+- Evidence: harness_check exit=0; verify exit=0
+### 19:11 KST — MODIFIED
+- Task: hourly-git-sync-2026-10-12-77st
+- Summary: Recorded 77ST output progress and private-file Git hold
+- Artifacts: PROJECT_STATUS.md
+- Evidence: outputs/77st_ld_20261012 last output update 2026-10-12 18:13 KST; status read-back passed
+- Next action: Run required checks; mirror status; stage only safe docs after review
+### 19:11 KST — VERIFIED
+- Task: hourly-git-sync-2026-10-12-77st
+- Summary: Required harness check passed on current files
+- Evidence: scripts/harness_check.ps1 exit=0; 10 required artifacts and policy links verified
+- Next action: Run scripts/verify.ps1
+### 19:12 KST — VERIFIED
+- Task: hourly-git-sync-2026-10-12-77st
+- Summary: Required full verification passed on current repository files
+- Evidence: scripts/verify.ps1 exit=0; Python 293+18+1 passed; JS 32 passed; formulas 132 passed; product gate passed; privacy review remains separate
+- Next action: Update status, mirror and read back vault notes before safe docs commit
+### 19:13 KST — MODIFIED
+- Task: hourly-git-sync-2026-10-12-77st
+- Summary: Recorded current harness and verify exit codes in status
+- Artifacts: PROJECT_STATUS.md
+- Evidence: harness_check exit=0; verify exit=0; status read-back passed
+- Next action: Mirror latest status and confirm vault event parity
+### 19:13 KST — MODIFIED
+- Task: hourly-git-sync-2026-10-12-77st
+- Summary: Appended safe 77ST progress, checks and exclusion reasons to live daily vault note
+- Artifacts: Obsidian Vault/AleFrontier/자동 커밋 기록/2026-10-12/hourly-git-sync-portfolio-hold.md
+- Evidence: Vault daily note read-back passed; no source files copied
+- Next action: Confirm repo and vault event parity before safe docs commit
+### 19:15 KST — MODIFIED
+- Task: hourly-git-sync-2026-10-12-77st
+- Summary: Reconciled 129 safe missing daily event entries into live vault without duplicates
+- Artifacts: Obsidian Vault/AleFrontier/자동 커밋 기록/2026-10-12/WORK_EVENT_LOG.md
+- Evidence: repo 191 daily events and vault 191 matched by read-back before this event; sensitive pattern scan 0 matches
+- Next action: Recheck parity and stage only safe status and event docs
+### 19:16 KST — MODIFIED
+- Task: hourly-git-sync-2026-10-12-77st
+- Summary: Removed private Jira workspace URL from public Git status while retaining issue ID
+- Artifacts: PROJECT_STATUS.md
+- Evidence: PROJECT_STATUS read-back confirms only KAN-76 remains
+- Next action: Remirror status and verify parity before staging
