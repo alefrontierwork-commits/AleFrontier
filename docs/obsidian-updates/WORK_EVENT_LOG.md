@@ -38291,3 +38291,74 @@ This log records observable modification, upload, and verification outcomes; it 
 - Artifacts: PROJECT_STATUS.md
 - Evidence: git diff -- PROJECT_STATUS.md; harness_check exit 0; verify exit 0
 - Next action: Mirror status and event parity before staging
+### 23:17 KST — UPLOAD_ATTEMPTED
+- Task: hourly-git-sync-2026-10-13-2300
+- Summary: Normal push attempted for verified 77ST branch-map documents
+- Artifacts: 'PROJECT_STATUS.md','docs/obsidian-updates/WORK_EVENT_LOG.md','specs/tasks/TASK-77ST-TUNING-MAP.md'
+- Evidence: git push origin main exit 0; local commit d5d40671; remote SHA check pending
+- Next action: Check remote SHA before UPLOADED receipt
+### 23:17 KST — UPLOADED
+- Task: hourly-git-sync-2026-10-13-2300
+- Summary: Verified 77ST branch-map documents on approved GitHub main
+- Artifacts: 'PROJECT_STATUS.md','docs/obsidian-updates/WORK_EVENT_LOG.md','specs/tasks/TASK-77ST-TUNING-MAP.md'
+- Evidence: git push origin main exit 0; git ls-remote origin refs/heads/main=d5d4067117b35a5b611f069f70b567f3d71e01d1; https://github.com/alefrontierwork-commits/AleFrontier/commit/d5d4067117b35a5b611f069f70b567f3d71e01d1
+- Next action: Keep post-push receipt log for next meaningful cycle; large and private outputs remain excluded
+
+## 2026-10-14
+
+### 00:05 KST — MODIFIED
+- Task: 77ST twelve guards
+- Summary: Prepared 12 guards with 3 in preparation area; synchronized dressing generator.
+- Artifacts: outputs/77st_ld_20261012/increase_intel_guards.py; outputs/77st_ld_20261012/restore_intel_props.py; outputs/77st_ld_20261012/evidence/L_ZeroIntel_before_12guards.umap
+### 00:05 KST — MODIFIED
+- Task: 77ST twelve guards
+- Summary: Recorded updated enemy distribution and unchanged station interaction rules.
+- Artifacts: specs/tasks/TASK-77ST-TUNING-MAP.md
+### 00:05 KST — VERIFIED
+- Task: 77ST twelve guards
+- Summary: harness_check.ps1 result
+- Evidence: outputs/77st_ld_20261012/evidence/guards12_harness.log
+### 00:06 KST — MODIFIED
+- Task: 77ST twelve guards
+- Summary: Saved 12 ordinary enemies including 3 preparation guards and 1 unchanged boss.
+- Artifacts: outputs/77st_ld_20261012/Foundry/Content/TuningShop/Maps/L_ZeroIntel.umap; outputs/77st_ld_20261012/evidence/intel_12guards.json
+### 00:06 KST — VERIFIED
+- Task: 77ST twelve guards
+- Summary: Saved map count assertions passed: 4 to 12 ordinary, preparation 3, boss 1.
+- Evidence: outputs/77st_ld_20261012/evidence/intel_12guards.json: PASS
+### 00:07 KST — VERIFIED
+- Task: 77ST twelve guards
+- Summary: verify.ps1 result
+- Evidence: outputs/77st_ld_20261012/evidence/guards12_verify.log
+### 00:07 KST — VERIFIED
+- Task: 77ST twelve guards
+- Summary: Runtime navigation passed 7 stages with 12-guard map; editor loaded L_ZeroIntel. Guard AI disabled only during route test, combat balance untested.
+- Evidence: guards12_navigation.log: INTEL_NAV_PASS walked=7 corridor=1 support=1 boss_entry=1; guards12_editor.log: L_ZeroIntel loaded
+### 00:10 KST — MODIFIED
+- Task: 77ST information 1 guards
+- Summary: Added three information 1 spawn positions to both placement scripts; backed up map.
+- Artifacts: outputs/77st_ld_20261012/increase_intel_guards.py; outputs/77st_ld_20261012/restore_intel_props.py; outputs/77st_ld_20261012/evidence/L_ZeroIntel_before_info1guards.umap
+### 00:11 KST — MODIFIED
+- Task: 77ST information 1 guards
+- Summary: Documented 3 information 1 enemies and 15 total ordinary enemies.
+- Artifacts: specs/tasks/TASK-77ST-TUNING-MAP.md
+### 00:11 KST — VERIFIED
+- Task: 77ST information 1 guards
+- Summary: harness_check.ps1 result
+- Evidence: outputs/77st_ld_20261012/evidence/guards15_harness.log
+### 00:12 KST — MODIFIED
+- Task: 77ST information 1 guards
+- Summary: Saved map containing 15 ordinary enemies and 3 information 1 guards.
+- Artifacts: outputs/77st_ld_20261012/Foundry/Content/TuningShop/Maps/L_ZeroIntel.umap; outputs/77st_ld_20261012/evidence/intel_15guards.json
+### 00:12 KST — VERIFIED
+- Task: 77ST information 1 guards
+- Summary: Saved map enemy count assertions passed.
+- Evidence: intel_15guards.json: ordinary=15, info1=3, support=3, boss=1, PASS
+### 00:12 KST — VERIFIED
+- Task: 77ST information 1 guards
+- Summary: verify.ps1 result
+- Evidence: outputs/77st_ld_20261012/evidence/guards15_verify.log
+### 00:13 KST — VERIFIED
+- Task: 77ST information 1 guards
+- Summary: Seven-stage runtime navigation passed with new information 1 enemies; editor reopened map. Guard AI disabled for navigation test, not combat balance verification.
+- Evidence: guards15_navigation.log: INTEL_NAV_PASS walked=7 corridor=1 support=1 boss_entry=1; guards15_editor.log: L_ZeroIntel loaded

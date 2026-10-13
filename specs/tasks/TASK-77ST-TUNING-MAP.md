@@ -177,3 +177,14 @@ Create a new Unreal Engine level for the agreed one-run, five-room illegal tunin
 - Restored 42 workshop props across 14 mesh types, including cars, a lift, workbenches, shelves, tool cabinets, tires, drums and a compressor. Central travel bands, the short corridor and interaction approaches are kept clear. Existing engine pallet moved to (2250,650) to separate it from the car.
 - Reproducible editor script: outputs/77st_ld_20261012/restore_intel_props.py. Original map backup: evidence/L_ZeroIntel_before_props.umap. Counts: evidence/intel_dressing.json.
 - Rendered overview and gameplay images inspected. Runtime navigation passed all seven legs, both information interactions, preparation and boss entry. Guard AI is disabled only for this movement check; human combat balance remains unverified.
+
+## Twelve ordinary enemies (2026-10-14)
+
+- Increased ordinary enemies from 4 to 12: junction 4, information room 2 has 5, preparation area 3. Boss remains 1. Start, information 1 and the short passage retain their previous layout.
+- Preparation is now an occupied combat area with the same once-per-run recovery/attack station. No new kill prerequisite was added to the station. Existing props are preserved.
+- Script: increase_intel_guards.py; backup: evidence/L_ZeroIntel_before_12guards.umap. Synchronized restore_intel_props.py so later dressing rebuilds retain the 12-guard layout.
+
+## Information 1 enemies (2026-10-14)
+
+- Added 3 ordinary monsters in information room 1 at (1250,200), (1800,220), (2050,-350). Total ordinary enemies are now 15: information 1 = 3, junction = 4, information 2 = 5, preparation = 3; boss = 1.
+- Information pickup still uses E without a kill prerequisite. Props and other area counts retain the prior configuration. Backup: evidence/L_ZeroIntel_before_info1guards.umap.
