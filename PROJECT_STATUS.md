@@ -1,5 +1,12 @@
 # AleFrontier 현재 상태
 
+## 2026-10-13 23:00 저장소 동기화: 77ST 분기형 맵 진행
+
+- 완료(문서): `specs/tasks/TASK-77ST-TUNING-MAP.md`에 위에서 내려다보는 L자 맵, 두 정보 획득 후 분기하는 `L_ZeroIntel` 흐름, 보스 진입·보상 상태, 몬스터와 소품 배치 및 검증 범위를 기록했다. 작업별 UE 증거는 `outputs/77st_ld_20261012/evidence/`와 `docs/obsidian-updates/WORK_EVENT_LOG.md`의 22:09~22:45 KST 이벤트에 있다. 이번 시간별 동기화에서 UE 빌드·이동 스모크를 재실행하지 않았으며 사람의 연속 플레이 검증으로 확대 해석하지 않는다.
+- 완료(현재 저장소 검증): `git pull --ff-only`는 이미 최신이었다. `scripts/harness_check.ps1` 종료 0(필수 산출물·정책 링크 10건), 이어 `scripts/verify.ps1` 종료 0(제품 게이트, JS 32건, 수식 132건, Python 293+18+1건)을 확인했다. 이번 실행 결과는 이벤트 로그 23:13·23:15 KST VERIFIED에 기록했다.
+- 진행 중·업로드 제외: `outputs/77st_ld_20261012/`의 UE 프로젝트·대용량 캡처·영상·개인 제출 자료, 새 `outputs/ebook_aice/`의 검토 전 산출물, `.codex-finalizer/`, 원시 학습 `evidence.json` 6건과 임시 렌더는 로컬에 보존하고 Git에 추가하지 않는다. 물리 입력·연속 수동 완주·외부 플레이테스트는 아직 미검증이다.
+- 다음 행동: 안전한 상태 문서·77ST 명세·이벤트 로그를 실제 Obsidian 날짜별 노트와 대조하고 명시적으로 stage한다. 제출용 자료 공개 여부와 새 전자책 산출물의 범위는 별도 검토한다.
+
 ## 2026-10-13 20:00 저장소 동기화: 77ST 한국어 허브 안내
 
 - 완료(문서): `specs/tasks/TASK-77ST-TUNING-MAP.md`에 작업대 빈 지도 수집 → 출입 콘솔 활성화 → 방 선택 안내, 목표 표식 색상·완료 처리, 한국어 런타임 글꼴, `-TuningGuidePreview`의 세 화면 캡처 범위를 기록했다. 해당 UE 작업의 빌드·렌더·런타임 스모크 통과는 `docs/obsidian-updates/WORK_EVENT_LOG.md`의 19:49~19:52 KST 기록과 `outputs/77st_ld_20261012/evidence/korean_guide_smoke.log`에 근거한다. 이번 시간별 동기화에서 UE 명령은 재실행하지 않았다.

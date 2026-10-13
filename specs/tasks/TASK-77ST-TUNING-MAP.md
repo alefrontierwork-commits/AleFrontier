@@ -1,5 +1,13 @@
 # TASK-77ST-TUNING-MAP: Illegal tuning workshop map
 
+## Top-down L-shaped revision (2026-10-13)
+
+- User requested a top-down camera and an L-shaped layout inspired by a winding, wall-defined dungeon reference. New map `/Game/TuningShop/Maps/L_ZeroTopDown` preserves the prior `/Game/TuningShop/Maps/L_TuningRun` file.
+- Start/map/unlock console at the elbow (0,0). An 800 cm main corridor extends west, then south on the top-down image. Intake (-2600,1800), Parts (-5200,1800), Workshop (-1800,4200), Dyno (-1800,6800) branch from this spine; Dispatch (0,9800) is at its end. Four room-entry gates open together. Existing workshop props remain; low L partitions create alternative approaches. Boundary walls are generated from contiguous floor cells to avoid sealed entrances.
+- Play camera faces directly downward; original map retains its quarter view. New map uses named marker positions for final gate, automatic arrival, and no-return gate. Existing four-motif progression and Clear fade are retained. This revision does not implement runtime room randomization.
+- Native build and gameplay state smoke passed. `TuningLayoutSmoke_top.log` records actual pawn travel to each room entrance interior and back to hub (8 legs), with enemies disabled only for this navigation test. It is not an uninterrupted human combat playthrough. `TuningSmokeTest_top.log` separately passes combat, rest, four motifs, escalation, final entry/no-return/exit.
+- Real game captures: `Foundry/Saved/Screenshots/TopDown_Play.png` and `TopDown_Layout.png`. Rebuilt lighting for top-view readability and rotated floor text. Build scripts: `build_topdown_l.py` and `polish_topdown_readability.py`.
+
 ## Clear presentation (2026-10-13)
 
 - Winning through the exit console hides gameplay HUD and cursor, stops the current movement request, and prevents subsequent click movement. The world fades to black over 1.5 seconds; centered white `Clear` fades in from 0.6 to 1.5 seconds and remains displayed. Defeat does not trigger this overlay.
@@ -143,3 +151,29 @@ Create a new Unreal Engine level for the agreed one-run, five-room illegal tunin
 - `FoundryEditor` and `Foundry` Development builds passed. Independent map verification found 497 actors and the required hub tags and central start. The runtime smoke passed with `room_unlock=1`, including map, combat, four motifs, rest, final entry, and exit. The movement smoke passed for a 256 cm hub path. A continuous manual mouse-click playthrough has not been verified yet.
 - A route test exposed a pre-existing navigation seam and a decorative steel pillar across the north exit. The four hub corridor floors now overlap the hub, four explicit navigation links bridge the thresholds, and the hub doorway decoration was removed. Gate meshes stay physical barriers while locked but do not cut permanent navmesh polygons.
 - After the access terminal opened the gates, autonomous `SimpleMoveToLocation` reached beyond all four thresholds: north `y=1257`, east `x=1256`, south `y=-1256`, west `x=-1256`. Before unlocking, the same north request did not cross. The final log records `TUNING_GATE_MOVE_PASS locked=1 unlocked_routes=4`. This is a runtime path test, not a human mouse click test.
+
+## Two-information branching layout (2026-10-13)
+
+- Active map: `/Game/TuningShop/Maps/L_ZeroIntel`; both startup map settings now select it. Previous maps are retained.
+- Fixed start `(0,0,100)` leads to information 1, an 800 x 400 cm passage, and a junction. Rooms are 1600 x 1600 cm. Information 2 is east; optional preparation is south of information 2; boss is north of the junction.
+- Both engine information sheets are obtained with E within 250 cm, without a monster-clear requirement. The HUD uses actual engine mesh captures from two viewpoints. Old four-symbol rules do not run in this map.
+- The second sheet starts a 2-second boss-door camera shot and lowering animation, excluding that time from reward timing. The camera returns to the player without teleporting them. They may enter immediately or visit preparation. Crossing into the boss room closes the return door.
+- Preparation is available once per run at its station: HP/energy restored and attack damage doubled. Health recovery is unavailable elsewhere; energy retains normal passive regeneration. These numerical values are provisional balance settings.
+- Boss has 24 hit points and activates on entry. Defeating it triggers the black fade and centered Clear. Reward multiplier is `1 + 0.5/(1+entrySeconds/60) + 0.5/(1+fightSeconds/30)`, applied to base 500 XP and 1000 currency. Rewards are session result values, not a persistent account inventory. Difficulty-selection implementation remains outside this revision.
+- `FoundryEditor` build succeeded. `-IntelSmoke -IntelPreview` passed acquisition, duplicate prevention, cinematic/no teleport, support-only recovery, one use, double damage, final entry and Clear/reward state checks. Its combat setup uses teleports/direct damage; it is not a human playthrough.
+- `-IntelNavigation` walked seven successive targets with SimpleMoveToLocation, including the corridor, both information interactions, preparation, and boss entry. Guards are disabled only in this test. `evidence/intel_navigation_pass.log` records `INTEL_NAV_PASS`.
+- Engine cards, door shot, and Clear result were inspected in rendered screenshots in `Foundry/Saved/Screenshots/Intel_*.png`. Balance and full human combat playthrough remain to be evaluated.
+
+## Camera visibility and compact HUD (2026-10-13)
+
+- For L_ZeroIntel, the top-down spring arm increased from 2600 to 3400 cm. FOV stays 60 degrees. Other maps retain their existing camera distance.
+- Replaced the tall right-hand information stack with two horizontal 110 x 126 px cards, compacted the status panel to 320 x 126 px, and made sizes responsive down to 80 percent for narrow viewports. Bottom UI now contains only the context prompt and fits its text width. Panels use reduced opacity.
+- Off-screen information targets no longer draw a long line over the map or cards. Visible targets receive a small local E label outside the top HUD region.
+- FoundryEditor build passed. The rendered 888 x 500 compact HUD shows both engine images with the map center clear. Existing Intel smoke passed progression and ending. Evidence: camera_build.log, camera_ui_preview.log, Intel_CompactHUD.png.
+
+## Ordinary enemy count and workshop props (2026-10-13)
+
+- L_ZeroIntel now has four ordinary guard spawns (previously two): two in the junction and two in information room 2. Boss count remains one.
+- Restored 42 workshop props across 14 mesh types, including cars, a lift, workbenches, shelves, tool cabinets, tires, drums and a compressor. Central travel bands, the short corridor and interaction approaches are kept clear. Existing engine pallet moved to (2250,650) to separate it from the car.
+- Reproducible editor script: outputs/77st_ld_20261012/restore_intel_props.py. Original map backup: evidence/L_ZeroIntel_before_props.umap. Counts: evidence/intel_dressing.json.
+- Rendered overview and gameplay images inspected. Runtime navigation passed all seven legs, both information interactions, preparation and boss entry. Guard AI is disabled only for this movement check; human combat balance remains unverified.

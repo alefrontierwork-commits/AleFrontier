@@ -38027,3 +38027,267 @@ This log records observable modification, upload, and verification outcomes; it 
 - Summary: PROJECT_STATUS 15:00 section added; NC/Rush8/evidence synced, 77ST UE outputs and .codex-finalizer held local
 - Artifacts: PROJECT_STATUS.md
 - Evidence: mirror_status_to_obsidian exit 0
+### 21:35 KST — MODIFIED
+- Task: 77ST top-down L layout
+- Summary: Map-specific top camera, marker-based final entry, room navigation test
+- Artifacts: outputs/77st_ld_20261012/Foundry/Source/Foundry/TuningPlayerController.cpp; outputs/77st_ld_20261012/Foundry/Source/Foundry/TuningPlayerController.h; outputs/77st_ld_20261012/Foundry/Source/Foundry/TuningRunDirector.cpp; outputs/77st_ld_20261012/Foundry/Source/Foundry/TuningRunDirector.h
+### 21:37 KST — MODIFIED
+- Task: 77ST top-down L layout
+- Summary: New L-shaped grid floor and continuous boundary walls, four gated workshop branches, tagged final entry
+- Artifacts: outputs/77st_ld_20261012/build_topdown_l.py; outputs/77st_ld_20261012/Foundry/Source/Foundry/TuningRunDirector.cpp
+### 21:38 KST — VERIFIED
+- Task: 77ST top-down L layout
+- Summary: FoundryEditor build passed
+- Evidence: topdown_build.log Result Succeeded
+### 21:39 KST — VERIFY_FAILED
+- Task: 77ST top-down L layout
+- Summary: Asset duplication followed by map load caused editor world-reference error
+- Evidence: topdown_map_build.log World Memory Leaks during duplicate world load
+### 21:39 KST — MODIFIED
+- Task: 77ST top-down L layout
+- Summary: Use level Save As to preserve the source map without duplicate-world references
+- Artifacts: outputs/77st_ld_20261012/build_topdown_l.py
+### 21:39 KST — MODIFIED
+- Task: 77ST top-down L layout
+- Summary: Use EditorLoadingAndSavingUtils.save_map for named level save
+- Artifacts: outputs/77st_ld_20261012/build_topdown_l.py
+### 21:40 KST — VERIFY_FAILED
+- Task: 77ST top-down L layout
+- Summary: Initial save-as API unavailable; corrected to engine-supported SaveMap API
+- Evidence: topdown_map_build2.log AttributeError before map edit
+### 21:41 KST — VERIFY_FAILED
+- Task: 77ST top-down L layout
+- Summary: SaveMap creates copy but does not switch current level; source save was blocked; edit now explicitly loads copy
+- Evidence: topdown_map_build3.log new copy saved, current-level save failed
+### 21:41 KST — MODIFIED
+- Task: 77ST top-down L layout
+- Summary: Explicitly load saved L_ZeroTopDown copy before editing
+- Artifacts: outputs/77st_ld_20261012/build_topdown_l.py; outputs/77st_ld_20261012/Foundry/Content/TuningShop/Maps/L_ZeroTopDown.umap
+### 21:42 KST — MODIFIED
+- Task: 77ST top-down L layout
+- Summary: Saved separate top-down L-shaped map with 263 actors and rebuilt navigation
+- Artifacts: outputs/77st_ld_20261012/Foundry/Content/TuningShop/Maps/L_ZeroTopDown.umap
+### 21:42 KST — VERIFIED
+- Task: 77ST top-down L layout
+- Summary: Harness check passed
+- Evidence: scripts/harness_check.ps1 passed 10 artifacts
+### 21:44 KST — VERIFIED
+- Task: 77ST top-down L layout
+- Summary: Repository verification passed
+- Evidence: scripts/verify.ps1 exit 0; topdown_repo_verify.log
+### 21:44 KST — MODIFIED
+- Task: 77ST top-down L layout
+- Summary: Improve top-view lighting, floor-label orientation and overview framing
+- Artifacts: outputs/77st_ld_20261012/Foundry/Source/Foundry/TuningPlayerController.cpp; outputs/77st_ld_20261012/build_topdown_l.py; outputs/77st_ld_20261012/polish_topdown_readability.py
+### 21:44 KST — VERIFIED
+- Task: 77ST top-down L layout
+- Summary: Four room round trips and full state progression passed; rebuilt preview code
+- Evidence: TuningLayoutSmoke_top.log TUNING_LAYOUT_PASS; TuningSmokeTest_top.log TUNING_SMOKE_PASS; topdown_build.log Succeeded
+### 21:46 KST — MODIFIED
+- Task: 77ST top-down L layout
+- Summary: Saved readability adjustments and documented new topology and verification scope
+- Artifacts: outputs/77st_ld_20261012/Foundry/Content/TuningShop/Maps/L_ZeroTopDown.umap; specs/tasks/TASK-77ST-TUNING-MAP.md
+### 21:46 KST — VERIFIED
+- Task: 77ST top-down L layout final
+- Summary: Harness check passed
+- Evidence: scripts/harness_check.ps1 passed 10 artifacts
+### 21:46 KST — VERIFIED
+- Task: 77ST top-down L layout
+- Summary: Inspected rendered top-down play camera and complete L-shaped overview
+- Evidence: TopDown_Play.png and TopDown_Layout.png; topdown_preview_final.log screenshots
+### 21:47 KST — VERIFIED
+- Task: 77ST top-down L layout final
+- Summary: Final repository verification passed
+- Evidence: scripts/verify.ps1 exit 0; topdown_final_repo_verify.log
+### 22:02 KST — MODIFIED
+- Task: 77ST intel layout
+- Summary: Added two-information progression, cinematic gate, optional support, engine card HUD and new layout builder
+- Artifacts: outputs/77st_ld_20261012/Foundry/Source/Foundry/TuningIntelRun.cpp; outputs/77st_ld_20261012/Foundry/Source/Foundry/TuningRunDirector.h; outputs/77st_ld_20261012/Foundry/Source/Foundry/TuningRunDirector.cpp; outputs/77st_ld_20261012/Foundry/Source/Foundry/TuningPlayerController.cpp; outputs/77st_ld_20261012/Foundry/Source/Foundry/TuningHUD.h; outputs/77st_ld_20261012/Foundry/Source/Foundry/TuningHUD.cpp; outputs/77st_ld_20261012/Foundry/Source/Foundry/TuningIntelHUD.cpp; outputs/77st_ld_20261012/build_intel_layout.py
+### 22:03 KST — VERIFIED
+- Task: 77ST intel layout
+- Summary: FoundryEditor C++ build succeeded
+- Evidence: outputs/77st_ld_20261012/evidence/intel_build.log: Result Succeeded
+### 22:04 KST — MODIFIED
+- Task: 77ST intel layout
+- Summary: Saved new map and added real navigation smoke path
+- Artifacts: outputs/77st_ld_20261012/Foundry/Content/TuningShop/Maps/L_ZeroIntel.umap; outputs/77st_ld_20261012/Foundry/Source/Foundry/TuningIntelRun.cpp; outputs/77st_ld_20261012/Foundry/Source/Foundry/TuningRunDirector.h
+### 22:05 KST — VERIFY_FAILED
+- Task: 77ST intel layout
+- Summary: Smoke reached door opening but strict position assertion failed; investigate capsule settling
+- Evidence: intel_smoke.log: INTEL_SMOKE_FAIL door completion or timer exclusion
+### 22:06 KST — MODIFIED
+- Task: 77ST intel layout
+- Summary: Corrected planar cinematic assertion and separated cinematic HUD
+- Artifacts: outputs/77st_ld_20261012/Foundry/Source/Foundry/TuningIntelRun.cpp; outputs/77st_ld_20261012/Foundry/Source/Foundry/TuningRunDirector.cpp; outputs/77st_ld_20261012/Foundry/Source/Foundry/TuningIntelHUD.cpp
+### 22:07 KST — VERIFY_FAILED
+- Task: 77ST intel layout
+- Summary: Navigation probe stopped outside interaction range and reached locked gate; corrected target offsets
+- Evidence: intel_navigation.log: route legs 0-5 passed but no INTEL_PICKUP and stage 6 timeout
+### 22:07 KST — MODIFIED
+- Task: 77ST intel layout
+- Summary: Adjusted navigation test interaction targets to be inside 250 cm range
+- Artifacts: outputs/77st_ld_20261012/Foundry/Source/Foundry/TuningIntelRun.cpp
+### 22:07 KST — VERIFIED
+- Task: 77ST intel layout
+- Summary: Rebuilt FoundryEditor after test corrections
+- Evidence: intel_build.log: Result Succeeded
+### 22:09 KST — VERIFIED
+- Task: 77ST intel layout
+- Summary: Runtime rules and seven continuous navigation legs passed; engine cards and Clear screenshot inspected
+- Evidence: evidence/intel_smoke_pass.log INTEL_SMOKE_PASS; evidence/intel_navigation_pass.log INTEL_NAV_PASS
+### 22:09 KST — MODIFIED
+- Task: 77ST intel layout
+- Summary: Set new startup map and added overview framing correction
+- Artifacts: outputs/77st_ld_20261012/Foundry/Config/DefaultEngine.ini; outputs/77st_ld_20261012/finish_intel_layout.py
+### 22:09 KST — MODIFIED
+- Task: 77ST intel layout
+- Summary: Documented implemented rules, provisional reward values, and exact verification scope
+- Artifacts: specs/tasks/TASK-77ST-TUNING-MAP.md
+### 22:09 KST — VERIFIED
+- Task: 77ST intel layout
+- Summary: Harness contract passed
+- Evidence: evidence/intel_harness.log exit 0
+### 22:10 KST — MODIFIED
+- Task: 77ST intel layout
+- Summary: Saved overview framing and final rendered map previews
+- Artifacts: outputs/77st_ld_20261012/Foundry/Content/TuningShop/Maps/L_ZeroIntel.umap; outputs/77st_ld_20261012/evidence/Intel_Layout.png; outputs/77st_ld_20261012/evidence/Intel_Start.png
+### 22:11 KST — VERIFIED
+- Task: 77ST intel layout
+- Summary: Repository verification passed
+- Evidence: evidence/intel_repo_verify.log exit 0
+### 22:21 KST — MODIFIED
+- Task: 77ST intel presentation
+- Summary: Created ten-slide deck authoring source using latest two-information branching layout
+- Artifacts: outputs/77st_ld_20261012/presentation/intel_revision/build_deck.mjs
+### 22:23 KST — MODIFIED
+- Task: 77ST intel presentation
+- Summary: Corrected corridor route arrow and return-route label; enlarged UE screenshot evidence with native cropping
+- Artifacts: outputs/77st_ld_20261012/presentation/intel_revision/build_deck.mjs
+### 22:24 KST — MODIFIED
+- Task: 77ST intel presentation
+- Summary: Saved validated PPTX and native PowerPoint export script
+- Artifacts: outputs/77st_ld_20261012/presentation/intel_revision/final_v2/안성찬_레벨디자인_문서.pptx; outputs/77st_ld_20261012/presentation/intel_revision/export_pdf.ps1
+### 22:24 KST — MODIFIED
+- Task: 77ST intel presentation
+- Summary: Exported final PDF and rendered all ten slides through PowerPoint
+- Artifacts: C:\AleFrontier\outputs\77st_ld_20261012\presentation\intel_revision\final_v2\안성찬_레벨디자인_문서.pdf; C:\AleFrontier\outputs\77st_ld_20261012\presentation\intel_revision\build\powerpoint_render
+### 22:25 KST — MODIFIED
+- Task: 77ST intel presentation
+- Summary: Shortened two sentences to avoid orphan line endings in PowerPoint; placed passage label above route
+- Artifacts: outputs/77st_ld_20261012/presentation/intel_revision/build_deck.mjs; outputs/77st_ld_20261012/presentation/intel_revision/export_pdf.ps1
+### 22:25 KST — MODIFIED
+- Task: 77ST intel presentation
+- Summary: Exported final PDF and rendered all ten slides through PowerPoint
+- Artifacts: C:\AleFrontier\outputs\77st_ld_20261012\presentation\intel_revision\final_v3\안성찬_레벨디자인_문서.pdf; C:\AleFrontier\outputs\77st_ld_20261012\presentation\intel_revision\build\powerpoint_render_v3
+### 22:26 KST — MODIFIED
+- Task: 77ST intel presentation
+- Summary: Saved final PPT and content QA script
+- Artifacts: outputs/77st_ld_20261012/presentation/intel_revision/final_v3/안성찬_레벨디자인_문서.pptx; outputs/77st_ld_20261012/presentation/intel_revision/verify_deck.py
+### 22:26 KST — VERIFIED
+- Task: 77ST intel presentation
+- Summary: PPT package and layout finalization, PowerPoint export, ten-page PDF and content assertions passed
+- Evidence: build/validation_v3.json; build/content_qa.json; POWERPOINT_EXPORT_PASS slides=10
+### 22:27 KST — VERIFIED
+- Task: 77ST intel presentation
+- Summary: Harness check passed
+- Evidence: presentation/intel_revision/build/harness.log exit 0
+### 22:28 KST — VERIFIED
+- Task: 77ST intel presentation
+- Summary: Repository verification passed
+- Evidence: presentation/intel_revision/build/repo_verify.log exit 0
+### 22:30 KST — MODIFIED
+- Task: 77ST camera and HUD
+- Summary: Increased Intel camera distance to 3400; compact responsive horizontal cards, status and contextual prompt; removed offscreen marker lines
+- Artifacts: outputs/77st_ld_20261012/Foundry/Source/Foundry/TuningIntelHUD.cpp; outputs/77st_ld_20261012/Foundry/Source/Foundry/TuningPlayerController.cpp
+### 22:31 KST — MODIFIED
+- Task: 77ST camera and HUD
+- Summary: Added player controller header required by objective projection
+- Artifacts: outputs/77st_ld_20261012/Foundry/Source/Foundry/TuningIntelHUD.cpp
+### 22:31 KST — VERIFIED
+- Task: 77ST camera and HUD
+- Summary: FoundryEditor camera and HUD build succeeded
+- Evidence: evidence/camera_build.log Result Succeeded
+### 22:31 KST — VERIFIED
+- Task: 77ST camera and HUD
+- Summary: Harness passed
+- Evidence: evidence/camera_harness.log exit 0
+### 22:32 KST — VERIFIED
+- Task: 77ST camera and HUD
+- Summary: Rendered compact HUD reviewed and Intel progression smoke passed
+- Evidence: evidence/Intel_CompactHUD.png; camera_ui_preview.log INTEL_SMOKE_PASS
+### 22:33 KST — VERIFIED
+- Task: 77ST camera and HUD
+- Summary: Repository verification passed
+- Evidence: evidence/camera_repo_verify.log exit 0
+### 22:33 KST — MODIFIED
+- Task: 77ST camera and HUD
+- Summary: Recorded camera and UI change with rendered validation scope
+- Artifacts: specs/tasks/TASK-77ST-TUNING-MAP.md
+### 22:33 KST — VERIFIED
+- Task: 77ST camera and HUD
+- Summary: Reviewed 1040 x 850 render with ForceRes; compact HUD and room outline visible
+- Evidence: evidence/Intel_ZoomOut_1040x850.png; camera_start_preview.log systemresolution 1040 x 850
+### 22:38 KST — MODIFIED
+- Task: 77ST monsters and props
+- Summary: Created idempotent restoration of workshop props and two additional guard spawns
+- Artifacts: outputs/77st_ld_20261012/restore_intel_props.py
+### 22:38 KST — VERIFIED
+- Task: 77ST monsters and props
+- Summary: Harness passed
+- Evidence: evidence/props_harness.log exit 0
+### 22:39 KST — MODIFIED
+- Task: 77ST monsters and props
+- Summary: Saved map with 4 ordinary guard spawns, 1 boss, 42 restored workshop props and floor/wall finishes
+- Artifacts: outputs/77st_ld_20261012/Foundry/Content/TuningShop/Maps/L_ZeroIntel.umap
+### 22:39 KST — VERIFIED
+- Task: 77ST monsters and props
+- Summary: Map build counted exactly 4 guards and 1 boss, 42 props in 14 types
+- Evidence: evidence/intel_dressing.json status PASS
+### 22:40 KST — VERIFIED
+- Task: 77ST monsters and props
+- Summary: Repository verification passed
+- Evidence: evidence/props_repo_verify.log exit 0
+### 22:42 KST — MODIFIED
+- Task: 77ST monsters and props
+- Summary: Separated existing engine pallet from restored car.
+- Artifacts: outputs/77st_ld_20261012/restore_intel_props.py
+### 22:43 KST — MODIFIED
+- Task: 77ST monsters and props
+- Summary: Documented enemy counts, restored props, and verification scope.
+- Artifacts: specs/tasks/TASK-77ST-TUNING-MAP.md
+### 22:43 KST — VERIFIED
+- Task: 77ST monsters and props
+- Summary: harness_check.ps1 passed.
+- Evidence: outputs/77st_ld_20261012/evidence/props_harness.log
+### 22:43 KST — MODIFIED
+- Task: 77ST monsters and props
+- Summary: Saved final dressed map with four ordinary monsters and separated engine pallet.
+- Artifacts: outputs/77st_ld_20261012/Foundry/Content/TuningShop/Maps/L_ZeroIntel.umap
+### 22:44 KST — MODIFIED
+- Task: 77ST monsters and props
+- Summary: Saved rendered overview and gameplay evidence of restored decoration.
+- Artifacts: outputs/77st_ld_20261012/evidence/Intel_RestoredProps_Overview.png; outputs/77st_ld_20261012/evidence/Intel_RestoredProps_Play.png
+### 22:44 KST — VERIFIED
+- Task: 77ST monsters and props
+- Summary: verify.ps1 passed.
+- Evidence: outputs/77st_ld_20261012/evidence/props_repo_verify.log
+### 22:45 KST — VERIFIED
+- Task: 77ST monsters and props
+- Summary: Final navigation passed all 7 legs; counts confirmed 4 guards, 1 boss, 42 props. Editor reopened L_ZeroIntel.
+- Evidence: props_navigation_final.log: INTEL_NAV_PASS walked=7 corridor=1 support=1 boss_entry=1; intel_dressing.json: PASS; props_editor.log: L_ZeroIntel loaded.
+### 23:13 KST — VERIFIED
+- Task: hourly-git-sync-2026-10-13-2300
+- Summary: Harness check passed on current 77ST map documentation
+- Evidence: scripts/harness_check.ps1 exit 0: 10 required artifacts and policy links verified
+- Next action: Run full verify.ps1 before upload decision
+### 23:15 KST — VERIFIED
+- Task: hourly-git-sync-2026-10-13-2300
+- Summary: Full repository verification passed on current 77ST map documentation
+- Evidence: scripts/verify.ps1 exit 0: product gate, JS 32, formula parity 132, Python 293+18+1 passed; one deprecation warning
+- Next action: Update status and reconcile Obsidian before staging
+### 23:15 KST — MODIFIED
+- Task: hourly-git-sync-2026-10-13-2300
+- Summary: Updated Korean status with 77ST branch-map evidence, current verification and exclusions
+- Artifacts: PROJECT_STATUS.md
+- Evidence: git diff -- PROJECT_STATUS.md; harness_check exit 0; verify exit 0
+- Next action: Mirror status and event parity before staging
