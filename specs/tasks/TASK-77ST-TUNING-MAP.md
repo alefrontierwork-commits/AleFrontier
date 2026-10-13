@@ -1,0 +1,100 @@
+# TASK-77ST-TUNING-MAP: Illegal tuning workshop map
+
+## Goal
+
+Create a new Unreal Engine level for the agreed one-run, five-room illegal tuning workshop concept while preserving the existing Foundry map.
+
+## Scope
+
+- In scope: central connector, four interchangeable workshop room identities, final dispatch room, blockout props, sightlines, motif interaction markers, rest markers, player start, navigation bounds, and evidence capture.
+- In scope: verify what the new level actually supports in Unreal Engine and distinguish visual markers from functioning gameplay.
+- Out of scope: five selectable difficulty settings and XP/currency rewards.
+
+## Inputs and evidence
+
+- Existing project: `outputs/77st_ld_20261012/Foundry/Foundry.uproject`.
+- Existing reference map: `/Game/Foundry/Maps/L_FoundryRooms`.
+- User-approved room roles, topology, motif sequence, rest behavior, and final-room lock in this conversation.
+- Player view: fixed southwest quarter view. Keep near-side walls below the view line so room enemies and motif objects are readable.
+
+## Acceptance criteria
+
+- [x] The existing Foundry map remains present.
+- [x] A separate TuningShop level loads in UE 5.7 and contains a hub, four room identities, and a final room.
+- [ ] Quarter-view occlusion is checked in a live player camera. The blockout wall-height rule is implemented, but playable camera framing is not yet confirmed.
+- [ ] Captures show the full layout and each distinct room. Top, hub, intake, and parts captures exist; UE exited during the remaining captures.
+- [x] Core one-run state progression is supported by a headless game-mode smoke test: map pickup, attack, room clear, motif interaction/UI state, rest, two-motif escalation, four-motif final entry, no-return gate relocation, and final exit condition. Manual input playthrough and runtime room permutation remain unverified.
+- [x] `scripts/harness_check.ps1` passes, followed by `scripts/verify.ps1` after allowing its synthetic Git fixtures to write temporary `.git` directories.
+
+## Risk and authority
+
+- Risk level: MEDIUM (local Unreal project modification).
+- External action required: NO.
+- Sensitive-data handling: Do not copy applicant documents or private data into the new level or event log.
+
+## Completion record
+
+- Status: INCOMPLETE. The saved UE map is a verified blockout; a playable run is not implemented.
+- Files changed: `build_tuning_map.py`, `capture_tuning_map.py`, `verify_tuning_map.py`, `/Game/TuningShop/Maps/L_TuningRun`, TuningShop materials, this task file, and local evidence/captures.
+- Verification command and result: UE 5.7 build exited 0 with local DDC; UE 5.7 independent reload exited 0 and found 159 actors; `scripts/harness_check.ps1` exited 0; `scripts/verify.ps1` exited 0 with 293+18+1 Python tests, 32 JS tests, and 132 formula cases after a sandbox Git-fixture failure. GUI capture stopped with exit 3 after four exports, then a targeted retry also exited 3.
+- Evidence produced: `evidence/tuning_map_build.json`, `evidence/tuning_map_verify.json`, and four `ue_shots/tuning/*.png` captures.
+- Remaining risks: No actual playthrough; four room identities are fixed in the saved layout seed and only change when the builder is rerun; no combat, interaction, map UI, rest, or win/lose logic. The full-layout capture clips the north and south edges.
+- Confidence: HIGH for saved blockout structure, LOW for gameplay and complete visual QA.
+
+## Quarter-view revision (2026-10-12)
+
+- Rebuilt the map for a fixed southwest quarter-view composition: south and west room/corridor walls are 110 cm; north and east room/corridor walls remain 380 cm. Near-side doorway lintels were removed to expose room interiors.
+- UE 5.7 editor build and independent map reload both exited 0. The reload checked the 110/380 cm hub walls and both isometric review cameras; see `evidence/tuning_map_verify.json`.
+- The TopDown template remains the assigned game mode. The live player-camera angle and occlusion have not been confirmed in PIE, so this revision establishes map visibility geometry rather than a verified playable quarter-view camera.
+
+## Live capture follow-up (2026-10-12)
+
+- Goal: record a real game-mode movement clip from `/Game/TuningShop/Maps/L_TuningRun` and verify that the character changes position on screen.
+- The game-mode viewport launched and displayed the map from a quarter view. Its first run showed `NAVMESH NEEDS TO BE REBUILT`, so navigation generation was changed to Dynamic before attempting the clip.
+- Combat, motif collection, rest, and final-room completion are outside the implemented runtime and must not be described as filmed gameplay.
+- Game mode loaded the map with `BP_TopDownGameMode_C`; the viewport screenshot shows the character and a quarter-view scene. Dynamic navigation removed the initial navmesh rebuild warning.
+- Three input attempts did not move the character: (1) posted mouse click before navigation rebuild, (2) posted mouse click after dynamic navigation, (3) synthetic window activation followed by mouse click. The capture shell has no foreground desktop window (`GetForegroundWindow` returned 0), so input delivery is the suspected blocker. No fourth autonomous input attempt is planned without human review.
+- `record_tuning_game.ps1` captures the visible Foundry window with `PrintWindow`; `encode_tuning_frames.py` converts frames to MP4 and decodes the result for a frame-count check. A 2-second pipeline check passed (8/8 decoded frames at 1296x759), but this is an idle diagnostic clip, not gameplay evidence.
+- Next action: a human operates the live game window while the prepared recorder captures movement; verify changed character position before describing any output as a gameplay clip.
+- On request, Unreal Editor was relaunched with `L_TuningRun` and the log confirmed the map load. The user reported that the window was not visible. The editor then exited with `WindowsPlatformCrashContext.EngineUnhandledExceptionFilter` and status 3; the cause is unknown. The saved `evidence/editor_relaunch.png` is a local window capture, not evidence that the user saw the editor.
+- Status: BLOCKED on a user-visible interactive Unreal session. No actual movement video has been produced. Do not repeat the same GUI launch/capture attempt without a changed environment or human review.
+
+## Original prop pass (2026-10-12)
+
+- User requested recognizable placed objects before gameplay recording. Blender 5.1 generated eight original FBX static meshes: two tuned-car colorways, parts rack, hydraulic lift, dyno rollers, workbench, records terminal, and shipping crate.
+- Unreal imported the eight meshes into `/Game/TuningShop/Meshes`. A commandlet import crashed on a Slate assertion after saving the first mesh; the GUI import wrote all eight assets and its report, then exited with a separate shutdown error. Independent UE commandlet reload and map validation confirmed all referenced assets and expected sizes.
+- The map now uses 19 instances of these meshes across the hub, four workshop rooms, and final dispatch. Procedural material updates removed broad self-illumination from floor, walls, and most props; neutral lights were reduced for quarter-view contrast.
+- UE 5.7 map build exited 0. Independent reload exited 0 with 134 actors and eight representative prop identity/scale checks. A game-mode frame shows the new hub workbench and improved contrast. Room-level visual framing and user-driven gameplay capture remain to be checked.
+- Gameplay logic remains outside this prop pass: combat, motif interactions, rest, per-run permutation, and final-room completion are still not functional.
+
+## Room-detail modeling pass (2026-10-12)
+
+- User reviewed the live Workshop screenshot and found the map too sparse. Blender 5.1 produced seven more original low-poly static meshes: tire stack, tool cabinet, air compressor, engine pallet, exhaust rack, oil drum, and engine hoist. The project now has 15 original prop mesh types.
+- The seven new FBX files imported into `/Game/TuningShop/Meshes`; `evidence/tuning_prop_import.json` records their material slots. The rebuilt map adds 25 instances across the four ordinary rooms, dispatch room, and start hub. The hub received four corner props after a live game frame showed its first impression remained bare.
+- UE 5.7 map build and independent reload exited 0. `evidence/tuning_map_build.json` and `evidence/tuning_map_verify.json` both report PASS with 166 actors; the independent check verifies representative new mesh identities and dimensions.
+- The automated editor scene-capture attempt did not produce new room images. A later live game-mode frame (`evidence/frames_20261012_233223/frame_0000.jpg`) shows the revised Workshop with its compressor, engine hoist, crate, and existing car/lift visible; the hub and other rooms still need visual review at the final layout. These mesh additions do not implement enemy combat, motif interaction, rest, or final-room logic.
+
+## Runtime gameplay pass (2026-10-12)
+
+- Added a native Foundry runtime module while preserving the original Foundry level and its global game mode. `/Game/TuningShop/Maps/L_TuningRun` now selects `ATuningGameMode`, retains the TopDown Blueprint pawn/controller, and starts `ATuningRunDirector` plus a Canvas HUD.
+- Modeled and imported `SM_RogueMechanic`. The director replaces 16 tagged enemy spawn markers with visible, damageable actors: three in each ordinary room and four in final dispatch. They remain passive beyond 650 cm, chase within that radius, and damage the player in melee. `F` attacks the nearest enemy within 450 cm; `E` interacts with the blank map, room console, or final exit; `R` restores health and energy inside a cleared room. Enemy movement is direct and does not use a navigation path.
+- The blank map appears on the HUD after pickup. A room console yields its distinct drawn symbol only after all three local enemies die; acquisition order is unrestricted. At two symbols, surviving ordinary-room enemies gain health and damage. At four, the player moves automatically to final dispatch and the gate moves to the exit threshold to block return. The final exit console opens after all four final enemies die.
+- UE 5.7 `FoundryEditor` and `Foundry` Development targets both compile. Independent editor reload checks the native game mode, robot mesh, and 26 gameplay tags in the saved map. A headless game-mode run with `-TuningSmokeTest` logs `TUNING_SMOKE_PASS map=1 attack=1 rest=1 unordered_motifs=4 escalation=1 final_entry=1 no_return=1 final_exit=1` after executing the state transitions; see `evidence/tuning_runtime_smoke.log`.
+- Live game captures show the HUD at run start, a colored mechanic attacking in Workshop, one Workshop symbol drawn on the map, and all four symbols at final entry (`evidence/frames_20261012_235414/frame_0000.jpg`, `frames_20261012_235451/frame_0000.jpg`, `frames_20261012_235601/frame_0000.jpg`). The preview flags teleport or advance state for visual QA; they are not a human-played run.
+- Remaining work: manually confirm F/E/R input and click movement through a full run; improve combat feedback and AI pathing around props; implement room placement randomization on each run; replace blockout floor/walls and text markers with final art. Five selectable difficulties and rewards remain deferred by user scope.
+
+## Player attack input repair (2026-10-13)
+
+- The previous runtime smoke test called `Attack()` and `Interact()` directly. The available live log showed input bindings initialized but no F attack event, so it did not establish that the player could kill an enemy with a key press.
+- The tuning map now uses `ATuningPlayerController`. Its input component owns click navigation and F/E/R actions and forwards the gameplay keys to the director. F attacks the closest enemy within 700 cm, slightly beyond the enemy's 650 cm detection distance. A brief orange attack trace and hit/defeat message make the result visible.
+- Both UE 5.7 Development targets compiled. A separate controller-input smoke run delivered F and E through `APlayerController::InputKey`; the log records `TUNING_KEY_F_RECEIVED`, enemy damage, `TUNING_KEY_E_RECEIVED`, map pickup, and `TUNING_INPUT_SMOKE_PASS` in `evidence/tuning_input_smoke.log`. The full state smoke again passed the room-clear gate, four symbols, escalation, final entry, and final exit in `evidence/tuning_runtime_smoke.log`.
+- Manual keyboard input, cursor navigation, and an uninterrupted player-driven run still need to be confirmed in the visible game window. The input smoke is a controller event test, not a physical keyboard test.
+- Repository verification followed the required order: `scripts/harness_check.ps1` exited 0 (10 required artifacts and policy links), then `scripts/verify.ps1` exited 0 (product gate; Python 293+18+1 passed). The updated map started in game mode with `TUNING_CONTROLLER_INPUT_READY` and 16 enemies; the current process has not supplied evidence of human key presses.
+
+## Click movement repair (2026-10-13)
+
+- The user showed the game running but reported that click movement did not work. A controller movement smoke run reproduced it: `TUNING_MOVE_NO_NAV`, zero movement. The saved map had a `NavMeshBoundsVolume`, but no usable generated navigation data in game mode.
+- Configured the native controller for a visible, unlocked mouse cursor in Game and UI input mode. Click handling now logs receipt and world hit status, projects the destination onto navigation, and submits a move request. This separates missing mouse input from missing paths during further live checks.
+- Rebuilt and saved navigation for only `/Game/TuningShop/Maps/L_TuningRun` using UE's `ResavePackages` commandlet with `-MapOnly -PackageSubString=L_TuningRun -BuildNavigationData`. A backup of the earlier `.umap` is in `evidence/L_TuningRun_before_nav_build.umap`. Run the same navigation build after rebuilding the map geometry.
+- UE 5.7 `FoundryEditor` and `Foundry` Development targets compiled. A fresh game-mode movement smoke logged `TUNING_MOVE_REQUEST` and `TUNING_MOVE_SMOKE_PASS distance=256.2` in `evidence/tuning_move_smoke.log`. Independent map reload passed with 166 actors, and F/E input and full run-state smoke tests still pass in their evidence logs.
+- A physical mouse click in the visible game window remains the final input check; the movement smoke issued a destination directly through the controller.

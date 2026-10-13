@@ -1,10 +1,20 @@
 # AleFrontier 현재 상태
 
-## 2026-10-12 77ST. Games(NC) 신규프로젝트 레벨 디자이너 지원 준비
+## 2026-10-13 저장소 동기화: 77ST 튜닝 맵과 D36 차단 보고
+
+- 완료(실제 근거): `specs/tasks/TASK-77ST-TUNING-MAP.md`에 별도 `/Game/TuningShop/Maps/L_TuningRun` 맵과 런타임·입력·내비게이션 검증 범위가 기록됐다. UE 5.7 Development 빌드, 독립 맵 재로딩, 런타임 상태 스모크와 F/E 입력 스모크가 통과했다. 이동 스모크는 `TUNING_MOVE_SMOKE_PASS distance=256.2`를 기록했다. 근거는 `outputs/77st_ld_20261012/evidence/`의 각 로그이며, 이번 시간별 점검에서 해당 UE 명령을 재실행하지는 않았다.
+- 진행 중·차단: 실제 보이는 창에서 물리 키보드 F/E/R 입력, 마우스 클릭 이동, 한 번도 끊기지 않은 사용자 조작 플레이는 아직 확인되지 않았다. 저장소 검증 통과를 이 게임 플레이 검증 완료로 해석하지 않는다.
+- D36 학습 상태: `learning/90-day-data-engineering-extreme-qa/reports/2026-10-13/report.md`와 `state.json`에 G2_HOLD·D36 차단 및 보고서 전달 영수증이 기록됐다. Notion 재조회와 발송 상태는 해당 작업 기록으로 확인했으며 D36 기능 개발·기능 테스트는 미실행이다. 2026-10-16 원본 증거 대조와 사람의 재개 판단 전까지 후속 구현을 재개하지 않는다.
+- 업로드 범위: 77ST 작업 명세, D36 보고서·상태, 안전한 상태·이벤트 문서만 Git 반영 후보로 둔다. `outputs/77st_ld_20261012/`의 지원 서류·제안서·UE 프로젝트·캡처·증거 원본, `.codex-finalizer/`의 임시 검토 파일, NC·Rush8 지원 폴더, 학습 `evidence.json` 6건과 임시 렌더는 개인·회사 자료 검토 또는 생성물·원자료 제외 사유로 로컬 보존한다. 삭제 사항은 없다.
+- 저장소 필수 검증(2026-10-13 12:56 KST, D36 보고서 저장 후 재실행): `powershell -ExecutionPolicy Bypass -File .\scripts\harness_check.ps1` 종료 0(필수 산출물·정책 링크 10건), 이어 `powershell -ExecutionPolicy Bypass -File .\scripts\verify.ps1` 종료 0(Python 293+18+1건, JS 32건, 수식 132건, 제품 게이트 통과). UE 물리 입력·실제 플레이 검증은 이 검증의 대상이 아니다.
+- 다음 행동: 실제 Obsidian 보관함 반영과 재읽기 검증 후 안전한 문서만 명시적으로 stage한다. 제출 여부와 물리 입력 검증은 사용자 검토가 필요하다.
+
+## 2026-10-12 77ST. Games(NC) 신규프로젝트 레벨 디자이너 지원 준비(당시 상태)
 
 - 공고: careers.ncsoft.com/apply/view/100756, 경력 3년 이상, 마감 2026-10-31, 과제 "던전 레벨 디자인 제안" 필수·포트폴리오 선택, 서류 → 1차 → 2차+NC TEST. Jira KAN-76 등록.
-- 완료(`outputs/77st_ld_20261012/`): 과제 제안서 `안성찬_던전레벨디자인제안_77ST.pptx`+pdf 12쪽(공명 주조소, 8룸 구조·페이싱·20m 전투룸 시야·분기·16변형 모듈 키트·UE5 배치 계획·테스트 지표, 빌드 `build_assignment.py`), 이력서·경력기술서 `안성찬_이력서_경력기술서_77ST.docx`+pdf 4쪽(스마일게이트 지원본 기반, 빌드 `build_resume.py`). LibreOffice 렌더로 확인.
+- 완료(`outputs/77st_ld_20261012/`): 과제 제안서 `안성찬_던전레벨디자인제안_77ST.pptx`+pdf 13쪽(공명 주조소, 8룸 구조·페이싱·20m 전투룸 시야·분기·16변형 모듈 키트·UE5 배치 계획·테스트 지표, 빌드 `build_assignment.py`), 이력서·경력기술서 `안성찬_이력서_경력기술서_77ST.docx`+pdf 4쪽(스마일게이트 지원본 기반, 빌드 `build_resume.py`). LibreOffice 렌더로 확인.
 - UE5 보강(같은 날): 과제 R2 전투룸(20m)·R3 분기룸을 UE 5.7 그레이박스로 구성 `outputs/77st_ld_20261012/Foundry/`(맵 `/Game/Foundry/Maps/L_FoundryRooms`, 액터 65개, 기본 도형만). 생성 `build_ue_blockout.py`(UnrealEditor-Cmd -run=pythonscript -NullRHI), 실제 에디터 캡처 `capture_ue.py`→`ue_shots/` 5장, 증거 `evidence/ue_build.json`·`ue_capture.json`. 덱은 12쪽(7·8쪽 신규 UE 화면). 함정: unreal.Rotator 인자는 (roll, pitch, yaw), UE는 왼손 좌표계라 X 반전, 캡처는 틱마다 한 장씩(같은 틱에 export하면 검게 나옴), UE 글꼴에 한글 없어 라벨은 영문.
+- 쿼터뷰 플레이(같은 날): UE 탑다운 템플릿(`Templates/TP_TopDownBP`)의 캐릭터·컨트롤러·게임 모드를 `Foundry/Content/TopDown`에 복사(블루프린트는 엔진 제공본), 마네킹은 Ash City 프로젝트 `Content/Characters`에서 복사(127MB, `Foundry/.gitignore`로 제외·재생성 필요). `setup_quarter_view.py`가 스프링암을 피치 -55·요 45·암 1800으로 조정하고 PlayerStart(0,-300)·내비 볼륨·게임 모드를 맵에 저장(멱등). 단독 실행(-game)으로 BP_TopDownGameMode 적용·폰 스폰 경고 없음 확인, 쿼터뷰 캡처 `ue_shots/Quarter_R2·R3.png`. 클릭 이동 자체는 직접 눌러 보지 않음. 덱 13쪽(9쪽 쿼터뷰). 함정: git bash에서 `/Game/...` 인자는 경로로 변환돼 깨짐(맵 인자 생략), 단독 실행은 머티리얼 컴파일 중 회색 격자로 보임.
 - 정직성 표기: 수치는 전부 [제안] 시작값. UE5는 그레이박스 지오메트리·마커 위치까지이고 문 개폐·스폰·이동·충돌·블루프린트 동작과 플레이 검증은 없음. UE5 블루프린트 실무 없음, 실무 엔진 Unity, UE5.7 개인 블록아웃(Relay Outpost·Ash City·과제 룸, AI 도구 보조)으로만 서술. 이력서 끝에 공고 요건 대응표(갭 명시).
 - 미확인: 과제 제출 형식·분량(지원 페이지에서 확인 필요), 렌더는 LibreOffice(Word 확인 전), 이력서 증명사진·실명 서류 여부.
 - Git 반영 보류: `outputs/77st_ld_20261012/`의 이력서·과제·UE5 산출물은 개인 경력·실명 및 회사 원본 포함 여부를 검토하기 전까지 로컬에 보존하고 자동 업로드에서 제외한다. 생성 파일 최종 수정은 2026-10-12 18:13 KST로 확인했으며 실제 제출과 공개 적합성 검증은 미실시다.
