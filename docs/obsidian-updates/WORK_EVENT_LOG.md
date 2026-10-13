@@ -37466,3 +37466,350 @@ This log records observable modification, upload, and verification outcomes; it 
 - Artifacts: Obsidian Vault/AleFrontier/자동 커밋 기록/2026-10-13/WORK_EVENT_LOG.md
 - Evidence: repo 146 and vault 146 daily entries matched by read-back before this event; sensitive-pattern scan 0 matches
 - Next action: Recheck vault parity and explicitly stage safe files
+### 12:59 KST — UPLOAD_ATTEMPTED
+- Task: hourly-git-sync-2026-10-13
+- Summary: Normal push attempted for verified safe TuningShop and blocked D36 documents
+- Artifacts: PROJECT_STATUS.md,docs/obsidian-updates/WORK_EVENT_LOG.md,specs/tasks/TASK-77ST-TUNING-MAP.md,learning/90-day-data-engineering-extreme-qa/reports/2026-10-13/report.md,learning/90-day-data-engineering-extreme-qa/reports/2026-10-13/state.json
+- Evidence: git push origin main exit=0; local commit 88b050cf; remote SHA check pending
+- Next action: Verify remote branch SHA before UPLOADED receipt
+### 12:59 KST — UPLOADED
+- Task: hourly-git-sync-2026-10-13
+- Summary: Verified safe TuningShop and blocked D36 documents on approved GitHub main
+- Artifacts: PROJECT_STATUS.md,docs/obsidian-updates/WORK_EVENT_LOG.md,specs/tasks/TASK-77ST-TUNING-MAP.md,learning/90-day-data-engineering-extreme-qa/reports/2026-10-13/report.md,learning/90-day-data-engineering-extreme-qa/reports/2026-10-13/state.json
+- Evidence: git push origin main exit=0; git ls-remote origin refs/heads/main=88b050cfdf292f2edaab37657702e6d98c0b8065; https://github.com/alefrontierwork-commits/AleFrontier/commit/88b050cfdf292f2edaab37657702e6d98c0b8065
+- Next action: Preserve post-push receipt log for next meaningful cycle; private outputs remain excluded
+### 14:04 KST — MODIFIED
+- Task: 77ST map-layout slides
+- Summary: Added three slides covering map traversal, monster and hint positions, and final-room unlock conditions.
+- Artifacts: outputs/77st_ld_20261012/presentation/build_deck.mjs
+### 14:04 KST — MODIFIED
+- Task: 77ST map-layout slides
+- Summary: Clarified that each ordinary room has one motif console at its room-specific corner.
+- Artifacts: outputs/77st_ld_20261012/presentation/build_deck.mjs
+### 14:05 KST — MODIFIED
+- Task: 77ST map-layout slides
+- Summary: Saved 16-slide v6 assignment presentation and rendered previews.
+- Artifacts: outputs/77st_ld_20261012/presentation/안성찬_제로개조소_레벨디자인제안_77ST_v6.pptx; outputs/77st_ld_20261012/presentation/render
+### 14:05 KST — VERIFIED
+- Task: 77ST map-layout slides
+- Summary: 16-slide presentation passed package, layout, and import checks.
+- Evidence: .codex-finalizer/77st-deck/validation-v6.json; packageIntegrity pass; presentationLayout 0 findings; firstPartyImport pass; slides 05-07 visually reviewed
+### 14:05 KST — VERIFIED
+- Task: 77ST map-layout slides
+- Summary: Harness check passed after presentation change.
+- Evidence: scripts/harness_check.ps1 exit 0; 10 required artifacts and policy links verified
+### 14:07 KST — VERIFIED
+- Task: 77ST map-layout slides
+- Summary: Full repository verification passed after adding the three map-rule slides.
+- Evidence: scripts/verify.ps1 exit 0; 32 JS, 132 formula, Python 293+18+1 passed
+### 14:33 KST — MODIFIED
+- Task: 77ST visual map pass
+- Summary: Saved a backup of the playable tuning map before environment changes.
+- Artifacts: outputs/77st_ld_20261012/evidence/L_TuningRun_before_visual_pass.umap
+### 14:34 KST — MODIFIED
+- Task: 77ST visual map pass
+- Summary: Created an idempotent UE visual pass with industrial materials, floor plates, room-specific detailing, and nonblocking local lights.
+- Artifacts: outputs/77st_ld_20261012/decorate_tuning_map.py
+### 14:35 KST — MODIFIED
+- Task: 77ST visual map pass
+- Summary: Applied the visual pass to the UE map: 294 nonblocking decorative and lighting actors, nine new materials, and darker base surfaces.
+- Artifacts: outputs/77st_ld_20261012/Foundry/Content/TuningShop/Maps/L_TuningRun.umap; outputs/77st_ld_20261012/Foundry/Content/TuningShop/Materials; outputs/77st_ld_20261012/evidence/tuning_visual_pass.json
+### 14:35 KST — VERIFIED
+- Task: 77ST visual map pass
+- Summary: Independent UE reload passed after visual decoration.
+- Evidence: verify_tuning_map.py exit 0; evidence/tuning_map_verify.json PASS; 460 actors; 26 gameplay tags intact
+### 14:36 KST — VERIFY_FAILED
+- Task: 77ST visual map pass
+- Summary: Hidden game-window screenshot returned black pixels, so lighting appearance remains unverified.
+- Evidence: evidence/frames_20261013_143629/frame_0000.jpg is all black after PrintWindow on hidden UE game window
+- Next action: Capture the saved map through UE scene capture with a rendering RHI.
+### 14:37 KST — VERIFY_FAILED
+- Task: 77ST visual map pass
+- Summary: UE commandlet exited before scene-capture tick callback produced a preview.
+- Evidence: capture_tuning_map.py commandlet exit 0 but tuning_map_capture.json and Tuning_Workshop.png absent
+- Next action: Run capture script in a ticking hidden editor process once.
+### 14:39 KST — MODIFIED
+- Task: 77ST visual map pass
+- Summary: Reduced excessive point-light intensity and changed glowing trim to dim materials after reviewing an actual UE render.
+- Artifacts: outputs/77st_ld_20261012/decorate_tuning_map.py
+### 14:41 KST — MODIFIED
+- Task: 77ST visual map pass
+- Summary: Balanced the dark industrial floor with neutral work lighting and reduced blue accent lights after reviewing UE render.
+- Artifacts: outputs/77st_ld_20261012/decorate_tuning_map.py
+### 14:42 KST — MODIFIED
+- Task: 77ST visual map pass
+- Summary: Added a quarter-view UE render capture script to inspect the player-facing camera angle.
+- Artifacts: outputs/77st_ld_20261012/capture_tuning_iso.py
+### 14:44 KST — MODIFIED
+- Task: 77ST visual map pass
+- Summary: Adjusted quarter-view capture framing to center the work bay at a gameplay-like distance.
+- Artifacts: outputs/77st_ld_20261012/capture_tuning_iso.py
+### 14:48 KST — MODIFIED
+- Task: 77ST visual map pass
+- Summary: Created original concrete and painted-steel textures plus an Unreal import/application script.
+- Artifacts: outputs/77st_ld_20261012/make_tuning_textures.py; outputs/77st_ld_20261012/apply_tuning_textures.py; outputs/77st_ld_20261012/Foundry/SourceAssets/Textures/T_ZeroGarageConcrete.png; outputs/77st_ld_20261012/Foundry/SourceAssets/Textures/T_ZeroPaintedSteel.png
+### 14:49 KST — VERIFY_FAILED
+- Task: 77ST visual map pass
+- Summary: Headless UE texture import crashed before writing its application report.
+- Evidence: UnrealEditor-Cmd exit 1; only T_ZeroGarageConcrete.uasset saved, tuning_texture_pass.json absent; prior FBX import had the same headless import limitation
+- Next action: Retry the import in a hidden full Unreal Editor process and independently reload the saved map.
+### 14:50 KST — MODIFIED
+- Task: 77ST visual map pass
+- Summary: Prepared texture import script to close the full editor after a saved application.
+- Artifacts: outputs/77st_ld_20261012/apply_tuning_textures.py
+### 14:54 KST — MODIFIED
+- Task: 77ST visual map pass
+- Summary: Neutralized concrete and wall texture color and added a scripted warm-light/model-clutter pass.
+- Artifacts: outputs/77st_ld_20261012/make_tuning_textures.py; outputs/77st_ld_20261012/rebalance_tuning_scene.py; outputs/77st_ld_20261012/Foundry/SourceAssets/Textures/T_ZeroGarageConcrete.png; outputs/77st_ld_20261012/Foundry/SourceAssets/Textures/T_ZeroPaintedSteel.png
+### 14:58 KST — MODIFIED
+- Task: 77ST visual map pass
+- Summary: Saved neutral surface textures, adjusted 22 lights, and placed 12 modeled edge props in the tuning map.
+- Artifacts: outputs/77st_ld_20261012/Foundry/Content/TuningShop/Maps/L_TuningRun.umap; outputs/77st_ld_20261012/Foundry/Content/TuningShop/Textures; outputs/77st_ld_20261012/Foundry/Content/TuningShop/Materials; outputs/77st_ld_20261012/evidence/tuning_texture_pass.json; outputs/77st_ld_20261012/evidence/tuning_warm_pass.json
+### 15:02 KST — MODIFIED
+- Task: 77ST tuning map visual upgrade
+- Summary: Adjusted garage lighting and expanded modeled edge props
+- Artifacts: C:\AleFrontier\outputs\77st_ld_20261012\rebalance_tuning_scene.py
+### 15:02 KST — MODIFIED
+- Task: 77ST tuning map visual upgrade
+- Summary: Saved warm lighting and expanded modeled room props in UE map
+- Artifacts: C:\AleFrontier\outputs\77st_ld_20261012\Foundry\Content\TuningShop\Maps\L_TuningRun.umap; C:\AleFrontier\outputs\77st_ld_20261012\evidence\tuning_warm_pass.json
+### 15:05 KST — VERIFY_FAILED
+- Task: 77ST tuning map visual upgrade
+- Summary: Quarter-view recapture stalled during Unreal Editor startup
+- Evidence: Foundry.log stopped after Turnkey SDK detection; no new PNG after 120 seconds; terminated only the hidden capture process PID 7472
+### 15:06 KST — VERIFIED
+- Task: 77ST tuning map visual upgrade
+- Summary: Independent UE reload kept core map structure and gameplay tags
+- Artifacts: C:\AleFrontier\outputs\77st_ld_20261012\evidence\tuning_map_verify.json
+- Evidence: UnrealEditor-Cmd verify_tuning_map.py exited 0; tuning_map_verify.json PASS
+### 15:08 KST — VERIFY_FAILED
+- Task: 77ST tuning map visual upgrade
+- Summary: Runtime smoke launch failed before loading the map
+- Evidence: Foundry.log fatal DDC: no writable InstalledDerivedDataBackendGraph node; process exited 3; retry with project local UE-LocalDataCachePath
+### 15:10 KST — VERIFIED
+- Task: 77ST tuning map visual upgrade
+- Summary: Runtime progression smoke passed after visual map changes
+- Evidence: UnrealEditor-Cmd -game -TuningSmokeTest exited 0: TUNING_SMOKE_PASS map=1 attack=1 rest=1 unordered_motifs=4 escalation=1 final_entry=1 no_return=1 final_exit=1
+### 15:11 KST — VERIFY_FAILED
+- Task: 77ST tuning map visual upgrade
+- Summary: Quarter-view render crashed during first shader and mesh cache rebuild
+- Evidence: UnrealEditor.exe exited 3 after spawning SceneCapture2D; Foundry.log shows first-time shader/texture/mesh builds. Retrying once with populated project DDC.
+### 15:13 KST — MODIFIED
+- Task: 77ST tuning map visual upgrade
+- Summary: Shifted original garage concrete and steel texture palette toward warm neutral
+- Artifacts: C:\AleFrontier\outputs\77st_ld_20261012\make_tuning_textures.py
+### 15:13 KST — MODIFIED
+- Task: 77ST tuning map visual upgrade
+- Summary: Regenerated two original warm garage surface textures
+- Artifacts: C:\AleFrontier\outputs\77st_ld_20261012\Foundry\SourceAssets\Textures\T_ZeroGarageConcrete.png; C:\AleFrontier\outputs\77st_ld_20261012\Foundry\SourceAssets\Textures\T_ZeroPaintedSteel.png
+### 15:14 KST — MODIFIED
+- Task: 77ST tuning map visual upgrade
+- Summary: Reimported warm texture assets and saved their assignments in the tuning map
+- Artifacts: C:\AleFrontier\outputs\77st_ld_20261012\Foundry\Content\TuningShop\Maps\L_TuningRun.umap; C:\AleFrontier\outputs\77st_ld_20261012\Foundry\Content\TuningShop\Textures\T_ZeroGarageConcrete.uasset; C:\AleFrontier\outputs\77st_ld_20261012\Foundry\Content\TuningShop\Textures\T_ZeroPaintedSteel.uasset
+### 15:15 KST — VERIFIED
+- Task: 77ST tuning map visual upgrade
+- Summary: Rendered current Workshop quarter-view after final texture import
+- Artifacts: C:\AleFrontier\outputs\77st_ld_20261012\ue_shots\tuning\Tuning_Workshop_Iso.png
+- Evidence: tuning_iso_capture.json PASS; Tuning_Workshop_Iso.png 1600x1000 generated 2026-10-13 15:15 KST
+### 15:16 KST — MODIFIED
+- Task: 77ST tuning map visual upgrade
+- Summary: Recorded visual-pass scope, evidence, and remaining fidelity gap in task spec
+- Artifacts: C:\AleFrontier\specs\tasks\TASK-77ST-TUNING-MAP.md
+### 15:16 KST — VERIFIED
+- Task: 77ST tuning map visual upgrade
+- Summary: Final UE map reload passed after texture import
+- Artifacts: C:\AleFrontier\outputs\77st_ld_20261012\evidence\tuning_map_verify.json
+- Evidence: UnrealEditor-Cmd verify_tuning_map.py exited 0; PASS, 496 actors, 26 gameplay tags, expected wall and prop checks
+### 15:17 KST — VERIFIED
+- Task: 77ST tuning map visual upgrade
+- Summary: Final runtime progression passed on textured visual map
+- Evidence: UnrealEditor-Cmd -game -TuningSmokeTest exited 0: TUNING_SMOKE_PASS map=1 attack=1 rest=1 unordered_motifs=4 escalation=1 final_entry=1 no_return=1 final_exit=1
+### 15:17 KST — MODIFIED
+- Task: 77ST tuning map visual upgrade
+- Summary: Updated task spec with final UE reload and runtime smoke results
+- Artifacts: C:\AleFrontier\specs\tasks\TASK-77ST-TUNING-MAP.md
+### 15:18 KST — VERIFIED
+- Task: 77ST tuning map visual upgrade
+- Summary: Harness check passed
+- Evidence: scripts/harness_check.ps1 exit 0: 10 required artifacts and policy links verified
+### 15:19 KST — VERIFIED
+- Task: 77ST tuning map visual upgrade
+- Summary: Repository verification passed after visual map changes
+- Evidence: scripts/verify.ps1 exit 0: 32 JS tests, 132 formula parity cases, Python 293+18+1 passed; product gate and harness passed
+### 15:24 KST — VERIFY_FAILED
+- Task: 77ST gameplay recording
+- Summary: Short game capture revealed overexposed live camera despite successful encoding
+- Artifacts: C:\AleFrontier\outputs\77st_ld_20261012\evidence\visual_record_probe.mp4
+- Evidence: visual_record_probe.mp4 decoded 8/8 frames at 1296x759; frame_0000.jpg shows nearly white floor and walls, unlike editor capture
+### 15:25 KST — MODIFIED
+- Task: 77ST gameplay recording
+- Summary: Added map-specific live exposure correction and updated hub title
+- Artifacts: C:\AleFrontier\outputs\77st_ld_20261012\fix_tuning_live_exposure.py
+### 15:25 KST — MODIFIED
+- Task: 77ST gameplay recording
+- Summary: Saved post-process exposure correction in current tuning map
+- Artifacts: C:\AleFrontier\outputs\77st_ld_20261012\Foundry\Content\TuningShop\Maps\L_TuningRun.umap; C:\AleFrontier\outputs\77st_ld_20261012\evidence\tuning_live_exposure.json
+### 15:29 KST — MODIFIED
+- Task: 77ST gameplay recording
+- Summary: Added opt-in automated one-run recording driver using existing F/E/R gameplay input
+- Artifacts: C:\AleFrontier\outputs\77st_ld_20261012\Foundry\Source\Foundry\TuningRunDirector.cpp; C:\AleFrontier\outputs\77st_ld_20261012\Foundry\Source\Foundry\TuningRunDirector.h
+### 15:31 KST — VERIFY_FAILED
+- Task: 77ST gameplay recording
+- Summary: First UE compile could not write default UBT and UBA paths
+- Evidence: Build.bat first exit 1: Local UBT log access denied; second attempt interrupted after UBA session path under ProgramData denied
+### 15:31 KST — VERIFIED
+- Task: 77ST gameplay recording
+- Summary: FoundryEditor Development compiled with workspace log and NoUBA
+- Artifacts: C:\AleFrontier\outputs\77st_ld_20261012\evidence\ubt_record_console.log
+- Evidence: Build.bat FoundryEditor Win64 Development -NoUBA -Log=workspace path exit 0: Result Succeeded, 9 compile/link actions
+### 15:33 KST — VERIFY_FAILED
+- Task: 77ST gameplay recording
+- Summary: Automated run check raced asynchronous E-key dispatch
+- Evidence: TUNING_RECORD_FAIL map pickup logged one frame before TUNING_KEY_E_RECEIVED and TUNING_MAP_PICKED_UP; defer state assertions to next tick
+### 15:33 KST — MODIFIED
+- Task: 77ST gameplay recording
+- Summary: Deferred automated-run assertions until controller input has processed
+- Artifacts: C:\AleFrontier\outputs\77st_ld_20261012\Foundry\Source\Foundry\TuningRunDirector.cpp
+### 15:34 KST — VERIFIED
+- Task: 77ST gameplay recording
+- Summary: Rebuilt recording driver after asynchronous input fix
+- Evidence: Build.bat FoundryEditor Win64 Development -NoUBA exited 0: Result Succeeded
+### 15:36 KST — VERIFIED
+- Task: 77ST gameplay recording
+- Summary: Headless automated one-run sequence reached the final exit
+- Evidence: Foundry.log: TUNING_RECORD_RUN_PASS map=1 attacks=1 motifs=4 escalation=1 final=1 exit=1; all four room clear and motif events recorded
+### 15:37 KST — VERIFY_FAILED
+- Task: 77ST gameplay recording
+- Summary: First full-capture launch began room sequence before recorder attached
+- Evidence: TUNING_RECORD_ROOM_ENTER Workshop appeared in live log before capture call; extended opt-in countdown for complete map-pickup footage
+### 15:37 KST — MODIFIED
+- Task: 77ST gameplay recording
+- Summary: Extended opt-in recording countdown so capture starts before map pickup
+- Artifacts: C:\AleFrontier\outputs\77st_ld_20261012\Foundry\Source\Foundry\TuningRunDirector.cpp
+### 15:37 KST — VERIFIED
+- Task: 77ST gameplay recording
+- Summary: Recompiled final recording countdown
+- Evidence: Build.bat FoundryEditor Win64 Development -NoUBA exit 0: Result Succeeded
+### 15:40 KST — MODIFIED
+- Task: 77ST gameplay recording
+- Summary: Captured full automated runtime playthrough as MP4
+- Artifacts: C:\AleFrontier\outputs\77st_ld_20261012\evidence\zero_chop_shop_full_run_20261013.mp4
+### 15:40 KST — VERIFIED
+- Task: 77ST gameplay recording
+- Summary: Full run MP4 decoded and final exit reached
+- Artifacts: C:\AleFrontier\outputs\77st_ld_20261012\evidence\zero_chop_shop_full_run_20261013.mp4
+- Evidence: record_tuning_game.ps1 encoded/decoded 450/450 frames at 1296x759, 6 fps, 75 s; Foundry.log TUNING_RECORD_RUN_PASS map=1 attacks=1 motifs=4 escalation=1 final=1 exit=1
+### 15:41 KST — MODIFIED
+- Task: 77ST gameplay recording
+- Summary: Added reproducible MP4 trim and automated-playthrough label
+- Artifacts: C:\AleFrontier\outputs\77st_ld_20261012\finish_tuning_video.py
+### 15:42 KST — MODIFIED
+- Task: 77ST gameplay recording
+- Summary: Saved trimmed, labeled automated gameplay MP4 and QA report
+- Artifacts: C:\AleFrontier\outputs\77st_ld_20261012\evidence\zero_chop_shop_playthrough_20261013.mp4; C:\AleFrontier\outputs\77st_ld_20261012\evidence\zero_chop_shop_video_qa.json
+### 15:42 KST — VERIFIED
+- Task: 77ST gameplay recording
+- Summary: Trimmed MP4 reopens and decodes end to end
+- Artifacts: C:\AleFrontier\outputs\77st_ld_20261012\evidence\zero_chop_shop_video_qa.json
+- Evidence: finish_tuning_video.py exit 0: 382/382 frames decoded, 63.67 s, 6 fps, 1296x758, labeled AUTOMATED PLAYTHROUGH
+### 15:42 KST — MODIFIED
+- Task: 77ST gameplay recording
+- Summary: Documented playable-camera fix, captured run, verification, and staged-travel limitation
+- Artifacts: C:\AleFrontier\specs\tasks\TASK-77ST-TUNING-MAP.md
+### 15:43 KST — VERIFIED
+- Task: 77ST gameplay recording
+- Summary: Final saved map independently reloaded after exposure change
+- Artifacts: C:\AleFrontier\outputs\77st_ld_20261012\evidence\tuning_map_verify.json
+- Evidence: UnrealEditor-Cmd verify_tuning_map.py exit 0: PASS, 497 actors, 26 gameplay tags, existing props and wall sizes intact
+### 15:44 KST — VERIFIED
+- Task: 77ST gameplay recording
+- Summary: Normal one-run progression still passes without recording flag
+- Evidence: UnrealEditor-Cmd -game -TuningSmokeTest exit 0: TUNING_SMOKE_PASS map=1 attack=1 rest=1 unordered_motifs=4 escalation=1 final_entry=1 no_return=1 final_exit=1
+### 15:44 KST — VERIFIED
+- Task: 77ST gameplay recording
+- Summary: Harness check passed after recording changes
+- Evidence: scripts/harness_check.ps1 exit 0: 10 required artifacts and policy links verified
+### 15:46 KST — VERIFIED
+- Task: 77ST gameplay recording
+- Summary: Repository verification passed after recorded-run implementation
+- Evidence: scripts/verify.ps1 exit 0: JS 32, formula parity 132, Python 293+18+1 passed; product gate and harness passed
+### 15:51 KST — VERIFIED
+- Task: 77ST inter-room movement rule review
+- Summary: Current local click-navigation smoke passed
+- Evidence: UnrealEditor-Cmd -game -TuningMoveSmoke exit 0: TUNING_MOVE_REQUEST (300,-350), TUNING_MOVE_SMOKE_PASS distance=256.1; this checks local hub movement, not every inter-room route
+### 15:55 KST — MODIFIED
+- Task: 77ST hub room unlock
+- Summary: Moved hub start in level edit script and added runtime unlock state, gate actors, interaction, and smoke checks
+- Artifacts: 'outputs/77st_ld_20261012/add_hub_room_unlock.py','outputs/77st_ld_20261012/Foundry/Source/Foundry/TuningRunDirector.cpp','outputs/77st_ld_20261012/Foundry/Source/Foundry/TuningRunDirector.h'
+### 15:57 KST — MODIFIED
+- Task: 77ST hub room unlock
+- Summary: Saved central player start, access terminal, and four visible locked gates into the Unreal map; updated builder and verifier
+- Artifacts: 'outputs/77st_ld_20261012/Foundry/Content/TuningShop/Maps/L_TuningRun.umap','outputs/77st_ld_20261012/build_tuning_map.py','outputs/77st_ld_20261012/verify_tuning_map.py','outputs/77st_ld_20261012/add_hub_room_unlock.py'
+### 16:02 KST — MODIFIED
+- Task: 77ST hub room unlock
+- Summary: Added HUD bay status, locked-at-start and map-required smoke assertions, and task record
+- Artifacts: 'outputs/77st_ld_20261012/Foundry/Source/Foundry/TuningHUD.cpp','outputs/77st_ld_20261012/Foundry/Source/Foundry/TuningRunDirector.cpp','specs/tasks/TASK-77ST-TUNING-MAP.md'
+### 16:03 KST — VERIFIED
+- Task: 77ST hub room unlock
+- Summary: Harness contract verification passed
+- Evidence: scripts/harness_check.ps1 exit 0: 10 required artifacts and policy links verified
+### 16:04 KST — VERIFY_FAILED
+- Task: 77ST hub room unlock
+- Summary: Repository verification failed in synthetic Git clone fixtures under sandbox
+- Evidence: scripts/verify.ps1 exit 1: 288 passed, 5 errors in test_auto_commit_snapshot.py; git clone temporary fixture returned 128
+### 16:06 KST — VERIFIED
+- Task: 77ST hub room unlock
+- Summary: Elevated repository verification and Unreal gameplay smoke passed
+- Evidence: scripts/verify.ps1 exit 0: Python 293+18+1 passed, JS 32 passed, formula parity 132; UE map PASS 503 actors; TUNING_SMOKE_PASS room_unlock=1; TUNING_MOVE_SMOKE_PASS distance=256.1; editor and game builds exit 0
+### 16:09 KST — VERIFY_FAILED
+- Task: 77ST hub room unlock
+- Summary: Physical corridor test found path blocked after unlock despite state transition
+- Evidence: TUNING_GATE_MOVE_FAIL unlocked corridor blocked y=528.7 in evidence/hub_unlock_gate_move_smoke.log
+### 16:34 KST — MODIFIED
+- Task: 77ST hub room unlock
+- Summary: Repaired all hub route seams, removed obstructing decoration, added navigation links and four-route runtime test
+- Artifacts: 'outputs/77st_ld_20261012/Foundry/Content/TuningShop/Maps/L_TuningRun.umap','outputs/77st_ld_20261012/add_hub_room_unlock.py','outputs/77st_ld_20261012/build_tuning_map.py','outputs/77st_ld_20261012/decorate_tuning_map.py','outputs/77st_ld_20261012/verify_tuning_map.py','outputs/77st_ld_20261012/Foundry/Source/Foundry/TuningPlayerController.cpp','outputs/77st_ld_20261012/Foundry/Source/Foundry/TuningPlayerController.h','outputs/77st_ld_20261012/Foundry/Source/Foundry/TuningRunDirector.cpp','specs/tasks/TASK-77ST-TUNING-MAP.md'
+### 16:37 KST — VERIFIED
+- Task: 77ST hub room unlock
+- Summary: UE editor and game build
+- Evidence: FoundryEditor and Foundry Development Build.bat exit 0
+### 16:37 KST — VERIFIED
+- Task: 77ST hub room unlock
+- Summary: UE saved map verification
+- Evidence: verify_tuning_map.py PASS: 497 actors, central start, four gates and links
+### 16:37 KST — VERIFIED
+- Task: 77ST hub room unlock
+- Summary: UE runtime progression smoke
+- Evidence: TUNING_SMOKE_PASS map=1 room_unlock=1 attack=1 rest=1 unordered_motifs=4 escalation=1 final_entry=1 no_return=1 final_exit=1
+### 16:37 KST — VERIFIED
+- Task: 77ST hub room unlock
+- Summary: UE corridor navigation smoke
+- Evidence: TUNING_GATE_MOVE_PASS locked=1 unlocked_routes=4; four route positions exceeded 1256 cm
+### 16:37 KST — MODIFIED
+- Task: 77ST hub room unlock
+- Summary: Updated completion record to match final 497-actor map and route evidence
+- Artifacts: specs/tasks/TASK-77ST-TUNING-MAP.md
+### 16:38 KST — VERIFIED
+- Task: 77ST hub room unlock
+- Summary: Final harness check passed
+- Evidence: scripts/harness_check.ps1 exit 0: 10 required artifacts and policy links verified
+### 16:40 KST — VERIFIED
+- Task: 77ST hub room unlock
+- Summary: Final repository verification passed
+- Evidence: scripts/verify.ps1 exit 0: Python 293+18+1 passed, JS 32 passed, formula parity 132
+### 17:02 KST — VERIFIED
+- Task: hourly-git-sync-2026-10-13-1700
+- Summary: Harness check passed on current tracked and local files after pull
+- Evidence: scripts/harness_check.ps1 exit 0: 10 required artifacts and policy links verified
+- Next action: Run scripts/verify.ps1 before deciding any upload
+### 17:04 KST — VERIFIED
+- Task: hourly-git-sync-2026-10-13-1700
+- Summary: Full repository verification passed on current files after pull
+- Evidence: scripts/verify.ps1 exit 0: product gate, JS 32, formula parity 132, Python 293+18+1 passed; one warning and one GUI test isolated in fresh process
+- Next action: Reconcile safe status and Obsidian record before staging
+### 17:05 KST — MODIFIED
+- Task: hourly-git-sync-2026-10-13-1700
+- Summary: Updated Korean status with 77ST evidence, current verification exit codes, exclusions and next actions
+- Artifacts: PROJECT_STATUS.md
+- Evidence: git diff -- PROJECT_STATUS.md; harness_check exit 0; verify exit 0
+- Next action: Mirror status and reconcile event parity before explicit staging

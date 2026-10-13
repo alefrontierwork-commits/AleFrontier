@@ -98,3 +98,27 @@ Create a new Unreal Engine level for the agreed one-run, five-room illegal tunin
 - Rebuilt and saved navigation for only `/Game/TuningShop/Maps/L_TuningRun` using UE's `ResavePackages` commandlet with `-MapOnly -PackageSubString=L_TuningRun -BuildNavigationData`. A backup of the earlier `.umap` is in `evidence/L_TuningRun_before_nav_build.umap`. Run the same navigation build after rebuilding the map geometry.
 - UE 5.7 `FoundryEditor` and `Foundry` Development targets compiled. A fresh game-mode movement smoke logged `TUNING_MOVE_REQUEST` and `TUNING_MOVE_SMOKE_PASS distance=256.2` in `evidence/tuning_move_smoke.log`. Independent map reload passed with 166 actors, and F/E input and full run-state smoke tests still pass in their evidence logs.
 - A physical mouse click in the visible game window remains the final input check; the movement smoke issued a destination directly through the controller.
+
+## Zero Chop Shop visual pass (2026-10-13)
+
+- Kept the five-room runtime level and its 26 gameplay tags. Backed up the previous `.umap` at `outputs/77st_ld_20261012/evidence/L_TuningRun_before_visual_pass.umap` before editing.
+- Added original concrete and painted-steel surface textures with oil marks and vertical wear, floor plate seams and drains, work-zone markings, wall bands, bay lights, and room-specific industrial details. Reused modeled garage props along room edges while disabling collision on every new visual actor. The saved map contains 496 actors.
+- A UE-rendered 1600×1000 Workshop quarter-view is at `outputs/77st_ld_20261012/ue_shots/tuning/Tuning_Workshop_Iso.png`. It confirms a denser work bay, weathered floor, marked lift space, and adjusted palette. Top-view exports for the hub and all five room identities are under `ue_shots/tuning/`.
+- Independent UE reload at `evidence/tuning_map_verify.json` passed after the final warm-texture import: the game mode, original props, 110/380 cm wall heights, and 26 gameplay tags remained intact. A game-mode state smoke also passed on the final map (`TUNING_SMOKE_PASS` for map pickup, attack, rest, four motifs, escalation, final entry and exit).
+- The original concept art is a detailed cinematic target. This implementation remains a stylized low-poly level: the cars, mechanics, and small tools are not yet at the concept image's geometry and material fidelity. The Workshop screenshot is an editor scene capture, not a playable run recording.
+
+## Recorded one-run demonstration (2026-10-13)
+
+- Fixed a playable-camera exposure mismatch discovered in a short window capture by adding an unbound post-process volume to only the tuning map. Updated its hub floor title to `ZERO CHOP SHOP`. A second live capture confirmed the garage floor texture and HUD are legible.
+- Added an opt-in `-TuningRecordRun` demonstration driver. It dispatches the existing F/E/R controller inputs for map pickup, enemy attacks, four motif consoles, safe-room rest, and final exit. It stages the player at each room and enemy, so the video shows genuine runtime state changes but **does not prove continuous walking between rooms or human input**. Normal play without that launch flag is unchanged.
+- `evidence/zero_chop_shop_full_run_20261013.mp4` is the 75-second raw window capture. `evidence/zero_chop_shop_playthrough_20261013.mp4` trims idle setup to 63.7 seconds and labels it `AUTOMATED PLAYTHROUGH`. The latter decodes all 382 frames at 6 fps and 1296×758; see `evidence/zero_chop_shop_video_qa.json`.
+- The runtime log reached `TUNING_RECORD_RUN_PASS map=1 attacks=1 motifs=4 escalation=1 final=1 exit=1`. Sample frames were checked at hub start, three symbols with combat, and final `RUN CLEARED - EXIT OPEN`. The video has no audio.
+
+## Central start and room access console (2026-10-13)
+
+- The player start is now at the center of the hub `(0, 0, 100)`. The map workbench moved north to leave the spawn clear. A distinct access terminal is at `(-350, 0, 0)`.
+- Four visible collision gates span the hub's north, south, east, and west corridors. At run start they are locked. After picking up the blank map, interacting with the hub access terminal opens all four gates; the four ordinary rooms remain available in any order. The HUD displays `BAYS LOCKED` or `BAYS OPEN`.
+- The final room still opens only after four symbols, and its no-return rule is unchanged. A saved-map backup is at `evidence/L_TuningRun_before_hub_unlock.umap`.
+- `FoundryEditor` and `Foundry` Development builds passed. Independent map verification found 497 actors and the required hub tags and central start. The runtime smoke passed with `room_unlock=1`, including map, combat, four motifs, rest, final entry, and exit. The movement smoke passed for a 256 cm hub path. A continuous manual mouse-click playthrough has not been verified yet.
+- A route test exposed a pre-existing navigation seam and a decorative steel pillar across the north exit. The four hub corridor floors now overlap the hub, four explicit navigation links bridge the thresholds, and the hub doorway decoration was removed. Gate meshes stay physical barriers while locked but do not cut permanent navmesh polygons.
+- After the access terminal opened the gates, autonomous `SimpleMoveToLocation` reached beyond all four thresholds: north `y=1257`, east `x=1256`, south `y=-1256`, west `x=-1256`. Before unlocking, the same north request did not cross. The final log records `TUNING_GATE_MOVE_PASS locked=1 unlocked_routes=4`. This is a runtime path test, not a human mouse click test.

@@ -1,5 +1,36 @@
 # AleFrontier 현재 상태
 
+## 2026-10-13 17:00 저장소 동기화: 77ST 진행 기록
+
+- 완료(문서): `specs/tasks/TASK-77ST-TUNING-MAP.md`에 Zero Chop Shop 시각 보강, 자동 시연 영상의 검증 범위, 중앙 허브와 방 해금·이동 스모크 결과가 추가됐다. UE 맵과 영상은 `outputs/77st_ld_20261012/`에 보존한다. 이 시간별 점검은 UE 검증 명령을 재실행하지 않았으며, 세부 결과는 `docs/obsidian-updates/WORK_EVENT_LOG.md`의 14:49~16:40 KST 이벤트와 `outputs/77st_ld_20261012/evidence/`를 근거로 구분한다.
+- 완료(현재 저장소 검증): pull은 이미 최신이었고, `scripts/harness_check.ps1` 종료 0(필수 산출물·정책 링크 10건), 이어 `scripts/verify.ps1` 종료 0(제품 게이트, JS 32건, 수식 132건, Python 293+18+1건)을 확인했다. 결과는 동일 이벤트 로그의 17:02·17:04 KST VERIFIED에 기록했다.
+- 진행 중·업로드 제외: `outputs/77st_ld_20261012/`의 UE 프로젝트·캡처·동영상·개인 제출용 문서와 `.codex-finalizer/`는 대용량 빌드/임시 산출물 및 사적 자료가 섞여 있어 Git에 추가하지 않는다. `outputs/abutton_ea_20261013/`, NC·Rush8 포트폴리오 관련 변경도 사적 연락처·회사 원본 검토 전 보류한다. 학습 `evidence.json` 6건은 원시 관찰 기록이라 제외한다. 자동 삭제는 없다.
+- 다음 행동: 안전한 `PROJECT_STATUS.md`, `specs/tasks/TASK-77ST-TUNING-MAP.md`, 이벤트 로그만 실제 Obsidian 일별 노트·이벤트 파일과 대조한 뒤 명시적으로 stage한다. 물리 입력·연속 수동 완주·외부 플레이테스트 및 개인 지원 서류 검토는 별개로 남는다.
+
+## 2026-10-13 에이버튼 Project EA 레벨 디자이너 지원 준비
+
+- 공고: careers.abutton.com, 정규직(수습 3개월), 경력 5년 이상, UE 블록아웃·탐험/난이도 설계, 다크 판타지 하드코어 액션. 이력서·자소서·포트폴리오 모두 필수, 마감일 미확인.
+- 완료(`outputs/abutton_ea_20261013/`): 이력서·경력기술서 `안성찬_이력서_경력기술서_에이버튼.docx/pdf`(4쪽, 77ST 빌드 스크립트 기반 `build_resume_abutton.py`), 자기소개서 `안성찬_자기소개서_에이버튼.docx/pdf`(2쪽, `build_cover.py`), 포트폴리오 `안성찬_포트폴리오_에이버튼.pdf`(19쪽 16MB: 표지+슈퍼캣 보강본 Unity 플레이어블 7쪽+77ST v7 UE 던전 11쪽, 푸터 교체, `build_portfolio.py`, 입력은 `r_sc/`의 렌더 PDF).
+- 미완: 자소서 `[직접 작성]` 2곳(즐겨 한 하드코어 액션 타이틀), 이력서 대응표의 같은 항목, 증명사진, Jira KAN 카드(createJiraIssue 403 "app not installed"로 실패, 미등록). 제출은 성찬님이 직접 한다.
+- 정직성 표기: UE는 개인 프로젝트, 블루프린트 없음, 수치는 [제안], 연속 수동 완주·외부 플레이테스트 없음.
+- 2026-10-13 이미지 보강: 경력기술서 5쪽(UE 이미지, 귀무자 영상 프레임 4장 `Videos/클립_*.mp4`의 27.2·27.5·28.1·62.0초에서 추출, 5번 전투 분석 섹션 신설), 노션 COMBAT에 4컷 합성 이미지 추가, 포트폴리오 PDF 22쪽(PART 3 전투 분석 3쪽 추가). OneDrive `2026_10/[에이버튼]…`에 `_이미지추가.docx/pdf`와 포트폴리오 PDF 저장(원본 docx는 Word가 열려 있어 덮어쓰지 못함).
+- 노션 재배치(2026-10-13): 면접관용으로 ①실무 레벨디자인(CASE 1–3) ②UE5·하드코어 액션(CASE 4 발전시설, CASE 5 한 런 던전, SPEC, COMBAT) ③콘텐츠·시스템(CASE 6 Bob's, CASE 7 Dough, 제안서·분석·시스템) ④AI·도구 순으로 재구성, 상단에 "처음 보신다면"·"한눈에 보기" 표 추가. 이전 CASE 5·6은 6·7로 번호 변경. 백업 사본 3f8ae940-8624-8139-be79-e5e64df47050.
+- 공개 포트폴리오 노션(3e7ae940…)에 (당시 번호 CASE 7, 현 CASE 5) "UE5 한 런 던전"(제로 개조소, 개인 프로젝트로 표기·77ST 명칭 제외, 이미지 3장 `notion_img/`)을 추가하고 상단 CASE 범위·도구 표·COMBAT 안내 문구·"퀴스트" 오타를 갱신했다(2026-10-13).
+
+## 2026-10-13 15:00 시간별 동기화: 77ST 맵 배치 슬라이드 v6
+
+<!-- current:HOURLY-1500 -->
+- 완료(근거: WORK_EVENT_LOG 14:04~14:07): `outputs/77st_ld_20261012/presentation/`에 맵 동선·몬스터/힌트 배치·최종룸 해금 조건 슬라이드 3장을 추가한 16쪽 v6 제안서(`…제로개조소_레벨디자인제안_77ST_v6.pptx`)가 저장됐다. 패키지·레이아웃·import 검사 통과, `harness_check.ps1`·`verify.ps1` 종료 0으로 기록됐다. 이번 시간에 재실행하지는 않았다.
+- 보류(변경 없음): 77ST UE 프로젝트·캡처·제안서 원본(약 5.8GB, 50MB 초과 파일 포함)과 `.codex-finalizer/`는 기존 결정대로 로컬 보존, Git 제외. 제출·물리 입력 검증은 사용자 검토 대기.
+- 반영 대상: NC 포트폴리오 문서(docx/pdf/pptx 수정본)·빌드 스크립트, Rush8 포트폴리오 폴더, 학습 evidence.json 6건, 이벤트 로그.
+<!-- /current:HOURLY-1500 -->
+
+## 2026-10-13 77ST 과제 v7 + UE 재검증
+- 제출 후보 `안성찬_제로개조소_레벨디자인제안_77ST_v7.pptx`(20쪽)+pdf를 OneDrive `입사 지원/2026_10/[77ST...]`에 저장. v6 대비: 15쪽 문구("사용자 확인"→"직접 플레이 확인")·현재 한계 항목 하단 이동, 표지에 환경 콘셉트 이미지 표기, 신규 4쪽(8 페이싱, 9 반복 플레이 목표 설계 24×16=384배치, 17 모듈러 키트, 18 이터레이션 기록). 빌드 `outputs/77st_ld_20261012/presentation/build_deck_v7.mjs`(기존 최종·영수증 파일이 있으면 덮어쓰기 거부하므로 삭제 후 실행).
+- UE: HUD 개발용 표기 `ILLEGAL TUNING RUN`→`ZERO CHOP SHOP`(`TuningHUD.cpp`), Editor·Game Development 빌드 성공, 독립 맵 재로드 PASS(166 액터), `-TuningSmokeTest`·`-TuningInputSmoke`·`-TuningMoveSmoke` 모두 PASS(distance=256.2). 로그 `evidence/v7_*.log`, 새 캡처 `evidence/frames_20261013_142300`·`142157`(14→16쪽).
+- 함정: Git Bash는 `/Game/...` 인자를 `C:/Program Files/Git/Game/...`로 바꾼다(`MSYS_NO_PATHCONV=1` 필요). 패키지 `Foundry.exe`는 쿠킹 콘텐츠가 없어 실행 불가, 캡처는 `UnrealEditor.exe -game`으로.
+- 미완: 연속 수동 완주 영상, 외부 플레이테스트 지표, 방 배치 런타임 재배치는 미구현. 실제 제출은 사용자 몫.
+
 ## 2026-10-13 저장소 동기화: 77ST 튜닝 맵과 D36 차단 보고
 
 - 완료(실제 근거): `specs/tasks/TASK-77ST-TUNING-MAP.md`에 별도 `/Game/TuningShop/Maps/L_TuningRun` 맵과 런타임·입력·내비게이션 검증 범위가 기록됐다. UE 5.7 Development 빌드, 독립 맵 재로딩, 런타임 상태 스모크와 F/E 입력 스모크가 통과했다. 이동 스모크는 `TUNING_MOVE_SMOKE_PASS distance=256.2`를 기록했다. 근거는 `outputs/77st_ld_20261012/evidence/`의 각 로그이며, 이번 시간별 점검에서 해당 UE 명령을 재실행하지는 않았다.
@@ -32,7 +63,8 @@
 
 - 공고: gamejob GI_No=285667, 러쉬에잇㈜, 경력 2~5년, 제출서류 이력서·포트폴리오·경력기술서(자소서 없음), 회사 홈페이지 지원, 채용시 마감. 담당업무·자격요건 항목이 공고에 비어 있다. 에버플래닛은 개발 중인 신규 클래식 MMORPG이며 세부 시스템은 공개 정보로 확인하지 못했다.
 - 완료: NC 덱 슬라이드를 재구성한 10쪽 `outputs/rush8_portfolio_20261012/안성찬_포트폴리오_Rush8.pptx`(+PDF, 빌드 `create_portfolio_rush8.cjs`, 실행 시 NODE_PATH=C:/AleFrontier/node_modules 필요). LibreOffice 렌더로 1·2·8·9·10쪽 육안 확인, 나머지는 NC 덱과 동일 슬라이드. 10쪽은 [제안]이며 게임 정보 확인 전이다.
-- 다음 행동: 이력서·경력기술서 작성(슈퍼캣 지원본 기준), 공식 채용 페이지에서 직무 내용 확인, 제출은 성찬님이 직접 한다.
+- 2026-10-13 완료: 슈퍼캣 수정본 docx 2종을 복사·문구 교체해 `outputs/rush8_portfolio_20261012/안성찬_이력서_Rush8.docx`(2쪽)·`안성찬_경력기술서_Rush8.docx`(8쪽)+PDF 생성(빌드 `build_docs_rush8.py`, 인자: 슈퍼캣 이력서·경력기술서 경로·출력 폴더). 변경: 제목 "게임 기획자", 개인 제작 프로젝트 3건(Bob's·Dough to Journey·UE5.7 블록아웃, 행사명은 Bob's 제출작만 표기), 연락처·학력은 77ST 이력서 값, 경력기술서 8장을 "에버플래닛 기획 기여 영역"으로 교체. LibreOffice 렌더 확인(이력서 전쪽·경력기술서 마지막 쪽), 증명사진 칸은 [추후 삽입] 그대로.
+- 다음 행동: 공식 채용 페이지에서 직무 내용 확인 후 필요 시 보강, 제출은 성찬님이 직접 한다.
 
 ## 2026-10-12 NC Horizon Steel Frontiers 콘텐츠 디자이너 지원 준비
 
