@@ -37813,3 +37813,55 @@ This log records observable modification, upload, and verification outcomes; it 
 - Artifacts: PROJECT_STATUS.md
 - Evidence: git diff -- PROJECT_STATUS.md; harness_check exit 0; verify exit 0
 - Next action: Mirror status and reconcile event parity before explicit staging
+### 17:07 KST — UPLOAD_ATTEMPTED
+- Task: hourly-git-sync-2026-10-13-1700
+- Summary: Normal push attempted for verified 77ST progress documents
+- Artifacts: 'PROJECT_STATUS.md','docs/obsidian-updates/WORK_EVENT_LOG.md','specs/tasks/TASK-77ST-TUNING-MAP.md'
+- Evidence: git push origin main exit 0; local commit a8856e10; remote SHA check pending
+- Next action: Check remote SHA before UPLOADED receipt
+### 17:08 KST — UPLOADED
+- Task: hourly-git-sync-2026-10-13-1700
+- Summary: Verified 77ST progress documents on approved GitHub main
+- Artifacts: 'PROJECT_STATUS.md','docs/obsidian-updates/WORK_EVENT_LOG.md','specs/tasks/TASK-77ST-TUNING-MAP.md'
+- Evidence: git push origin main exit 0; git ls-remote origin refs/heads/main=a8856e107a6e9836b94b6863f8620215197b834e; https://github.com/alefrontierwork-commits/AleFrontier/commit/a8856e107a6e9836b94b6863f8620215197b834e
+- Next action: Keep post-push receipt log for next meaningful cycle; private and large outputs remain excluded
+### 19:41 KST — MODIFIED
+- Task: 77ST Korean onboarding
+- Summary: Added Korean objective sequence, runtime Korean font, and screen-space object markers following map and unlock targets
+- Artifacts: 'outputs/77st_ld_20261012/Foundry/Source/Foundry/TuningHUD.cpp','outputs/77st_ld_20261012/Foundry/Source/Foundry/TuningHUD.h','outputs/77st_ld_20261012/Foundry/Source/Foundry/TuningRunDirector.cpp','outputs/77st_ld_20261012/Foundry/Source/Foundry/TuningRunDirector.h','outputs/77st_ld_20261012/Foundry/Source/Foundry/Foundry.Build.cs'
+### 19:46 KST — VERIFY_FAILED
+- Task: 77ST Korean onboarding
+- Summary: Standalone build could not launch manifest tool while render preview was active; retrying after preview exit
+- Evidence: Foundry Build.bat exit 6, LNK1158 mt.exe; editor build passed
+### 19:49 KST — MODIFIED
+- Task: 77ST Korean onboarding
+- Summary: Adjusted marker bounds to avoid map panel, added visual preview flag and documented Korean guidance
+- Artifacts: 'outputs/77st_ld_20261012/Foundry/Source/Foundry/TuningHUD.cpp','outputs/77st_ld_20261012/Foundry/Source/Foundry/TuningRunDirector.cpp','specs/tasks/TASK-77ST-TUNING-MAP.md'
+### 19:49 KST — VERIFIED
+- Task: 77ST Korean onboarding
+- Summary: Editor and standalone builds, rendered Korean guidance, and full run-state smoke passed
+- Evidence: Both builds exit 0; standalone build required refreshed UBT makefile and SDK path; Guide_Start/MapAcquired/Open screenshots visually checked; TUNING_SMOKE_PASS room_unlock=1 final_exit=1
+### 19:50 KST — VERIFIED
+- Task: 77ST Korean onboarding
+- Summary: Harness verification passed
+- Evidence: scripts/harness_check.ps1 exit 0, 10 required artifacts and policy links
+### 19:52 KST — VERIFIED
+- Task: 77ST Korean onboarding
+- Summary: Final repository verification passed and editor reopened
+- Evidence: scripts/verify.ps1 exit 0: Python 293+18+1, JS 32, formula parity 132; editor PID 37740 responding
+### 20:07 KST — VERIFIED
+- Task: hourly-git-sync-2026-10-13-2000
+- Summary: Harness check passed for current Korean guide change
+- Evidence: scripts/harness_check.ps1 exit 0: 10 required artifacts and policy links verified
+- Next action: Run full verify.ps1 before upload decision
+### 20:09 KST — VERIFIED
+- Task: hourly-git-sync-2026-10-13-2000
+- Summary: Full repository verification passed on Korean guide change
+- Evidence: scripts/verify.ps1 exit 0: product gate, JS 32, formula parity 132, Python 293+18+1 passed; one deprecation warning
+- Next action: Update status and reconcile Obsidian before staging
+### 20:09 KST — MODIFIED
+- Task: hourly-git-sync-2026-10-13-2000
+- Summary: Updated Korean status with 77ST guide evidence, verification exit codes, exclusions and next actions
+- Artifacts: PROJECT_STATUS.md
+- Evidence: git diff -- PROJECT_STATUS.md; harness_check exit 0; verify exit 0
+- Next action: Mirror status and verify event parity before explicit staging

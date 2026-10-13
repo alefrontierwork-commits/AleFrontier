@@ -1,5 +1,11 @@
 # TASK-77ST-TUNING-MAP: Illegal tuning workshop map
 
+## Korean hub guidance (2026-10-13)
+
+- Added a persistent Korean sequence: collect the blank map at the workbench, activate the bay-access console, then choose a room. The current objective and interaction hints change after map pickup and unlocking.
+- Screen-space labels point to the actual map table and access console. The current target is gold, the pending console is gray, and completed markers disappear. Labels reserve space for the map HUD.
+- The HUD uses the engine's bundled DroidSansFallback runtime font, including Korean glyphs. `-TuningGuidePreview` produces three real rendered screenshots in `Foundry/Saved/Screenshots/Guide_*.png` for start, map acquired, and unlocked states; this flag is only for visual QA.
+
 ## Goal
 
 Create a new Unreal Engine level for the agreed one-run, five-room illegal tuning workshop concept while preserving the existing Foundry map.
