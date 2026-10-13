@@ -1,5 +1,20 @@
 # TASK-77ST-TUNING-MAP: Illegal tuning workshop map
 
+## Clear presentation (2026-10-13)
+
+- Winning through the exit console hides gameplay HUD and cursor, stops the current movement request, and prevents subsequent click movement. The world fades to black over 1.5 seconds; centered white `Clear` fades in from 0.6 to 1.5 seconds and remains displayed. Defeat does not trigger this overlay.
+- `-TuningClearPreview` runs the existing complete progression smoke and captures the real HUD at intermediate/final transition stages, then exits. `clear_preview.log` reports TUNING_SMOKE_PASS; visually inspected `Foundry/Saved/Screenshots/Clear_Fading.png` and `Clear_Complete.png` confirm the darkening world and centered text on a fully black screen.
+- FoundryEditor Development build passed (`evidence/clear_build.log`). Required repository checks are recorded in `evidence/clear_repo_verify.log` and the work-event log.
+
+## Doorway collision repair (2026-10-13)
+
+- Reproduced the reported two-motif state: Workshop and Intake collected, Dyno approach stopped at y1476 with a partial path ending y1520. A capsule sweep hit `Visual_Dyno_FrontKick`. Saved Parts trim/pillar also crossed the north doorway and had collision enabled.
+- Split north/south decorative trim around 480 cm openings, moved central decorative pillars/lights beside doors, and moved the Parts engine clutter out of the approach. Base walls and gameplay gates retain their collision. Visual-only meshes now persist the NoCollision profile, actor collision off, and navigation relevance off. Updated decoration generators to preserve these settings.
+- Rebuilt navigation in a fully initialized editor via `rebuild_doorway_nav_editor.py`. Commandlet-only rebuilding produced unusable nav data and was replaced by this editor procedure. Saved map: 505 actors.
+- Extended `-TuningGateMoveSmoke` from corridor-only destinations (1300 cm) to room-interior destinations (2250 cm), requiring at least 2100 cm actual pawn progress. `-TuningTwoMotifRoutes` stages two cleared rooms using enemy hit/interaction APIs before testing. Setup and between-route repositioning are teleports; each tested hub-to-room route uses the same movement function as mouse clicks.
+- PASS: `doorway_full_editor_check.log` confirms all four room interiors at two motifs; `doorway_zero_final.log` confirms all four at zero motifs. Both check initial gate blocking before unlock. Final saved-map verifier passes all visual collision and doorway-clearance checks. Full gameplay state smoke passes four motifs, escalation, final entry, no-return, and exit (`doorway_full_state.log`). These are automated checks, not a continuous human playthrough.
+- FoundryEditor Development build passed (`doorway_build.log`). Required `scripts/harness_check.ps1` and `scripts/verify.ps1` passed; final rerun is recorded in `evidence/doorway_final_repo_verify.log` and the work-event log.
+
 ## Korean hub guidance (2026-10-13)
 
 - Added a persistent Korean sequence: collect the blank map at the workbench, activate the bay-access console, then choose a room. The current objective and interaction hints change after map pickup and unlocking.

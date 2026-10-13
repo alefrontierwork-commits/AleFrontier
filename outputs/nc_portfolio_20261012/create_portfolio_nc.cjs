@@ -331,8 +331,8 @@ function bullets(items, o = {}) {
 // ---------- 10. 레벨 구현·검증 ----------
 {
   const s = newSlide("레벨 구현과 검증", "구현 + 검증", WEST);
-  img(s, IMG.map, 0.6, 1.45, 5.35, 5.35);
-  T(s, "20개 랜드마크 배치도. 이후 UE에 SITE 액터 20개와 접근로로 반영했습니다.", { x: 6.2, y: 1.45, w: 6.5, h: 0.5, fontSize: 12, color: MUTED });
+  img(s, `${NI}/../nc_map.png`, 0.6, 1.45, 5.35, 5.35);
+  T(s, "육지 안의 8자 고속도로와 20개 랜드마크. UE에 SITE 액터 20개·접근로로 반영했습니다.", { x: 6.2, y: 1.45, w: 6.5, h: 0.5, fontSize: 12, color: MUTED });
   const H = (t) => ({ text: t, options: { bold: true, color: AMBER, fill: { color: BG }, fontSize: 13 } });
   const C = (t, o = {}) => ({ text: t, options: Object.assign({ color: TEXT, fill: { color: PANEL }, fontSize: 13 }, o) });
   T(s, "정면 대 우회 (설계 중심선)", { x: 6.2, y: 2.0, w: 6.5, h: 0.4, fontSize: 16, bold: true });

@@ -37865,3 +37865,165 @@ This log records observable modification, upload, and verification outcomes; it 
 - Artifacts: PROJECT_STATUS.md
 - Evidence: git diff -- PROJECT_STATUS.md; harness_check exit 0; verify exit 0
 - Next action: Mirror status and verify event parity before explicit staging
+### 20:11 KST — UPLOAD_ATTEMPTED
+- Task: hourly-git-sync-2026-10-13-2000
+- Summary: Normal push attempted for verified Korean guide progress documents
+- Artifacts: 'PROJECT_STATUS.md','docs/obsidian-updates/WORK_EVENT_LOG.md','specs/tasks/TASK-77ST-TUNING-MAP.md'
+- Evidence: git push origin main exit 0; local commit 92148015; remote SHA check pending
+- Next action: Check remote SHA before UPLOADED receipt
+### 20:11 KST — UPLOADED
+- Task: hourly-git-sync-2026-10-13-2000
+- Summary: Verified Korean tuning guide progress documents on approved GitHub main
+- Artifacts: 'PROJECT_STATUS.md','docs/obsidian-updates/WORK_EVENT_LOG.md','specs/tasks/TASK-77ST-TUNING-MAP.md'
+- Evidence: git push origin main exit 0; git ls-remote origin refs/heads/main=921480152dbe54fc05db05852603a8a8d75ac73b; https://github.com/alefrontierwork-commits/AleFrontier/commit/921480152dbe54fc05db05852603a8a8d75ac73b
+- Next action: Keep post-push receipt log for next meaningful cycle; private and large outputs remain excluded
+### 20:16 KST — MODIFIED
+- Task: 77ST doorway repair
+- Summary: Extend movement checks into all four rooms and reproduce two-motif state
+- Artifacts: outputs/77st_ld_20261012/Foundry/Source/Foundry/TuningPlayerController.cpp
+### 20:16 KST — VERIFY_FAILED
+- Task: 77ST doorway repair
+- Summary: Build blocked by UBT external log permission
+- Evidence: doorway_build.log UnauthorizedAccessException
+### 20:16 KST — VERIFIED
+- Task: 77ST doorway repair
+- Summary: Editor build passed
+- Evidence: doorway_build.log Result Succeeded
+### 20:17 KST — MODIFIED
+- Task: 77ST doorway repair
+- Summary: Add read-only entrance geometry inspection
+- Artifacts: outputs/77st_ld_20261012/inspect_doorways.py
+### 20:18 KST — MODIFIED
+- Task: 77ST doorway repair
+- Summary: Cut visual trim around doorways; persist nonblocking visual profiles; move entrance clutter
+- Artifacts: outputs/77st_ld_20261012/repair_room_doorways.py; outputs/77st_ld_20261012/decorate_tuning_map.py; outputs/77st_ld_20261012/rebalance_tuning_scene.py
+### 20:18 KST — VERIFY_FAILED
+- Task: 77ST doorway repair
+- Summary: Reproduced blocked Dyno entrance after two motifs
+- Evidence: doorway_before.log partial path ends y1520; capsule hits StaticMeshActor_355 Visual_Dyno_FrontKick
+### 20:19 KST — MODIFIED
+- Task: 77ST doorway repair
+- Summary: Saved doorway cuts and nonblocking visual collision; added persisted-map checks
+- Artifacts: outputs/77st_ld_20261012/Foundry/Content/TuningShop/Maps/L_TuningRun.umap; outputs/77st_ld_20261012/verify_tuning_map.py
+### 20:20 KST — VERIFIED
+- Task: 77ST doorway repair
+- Summary: Harness check passed
+- Evidence: scripts/harness_check.ps1 exit=0
+### 20:21 KST — VERIFIED
+- Task: 77ST doorway repair
+- Summary: Repository verification passed
+- Evidence: scripts/verify.ps1 exit=0; doorway_repo_verify.log
+### 20:21 KST — MODIFIED
+- Task: 77ST doorway repair
+- Summary: Rebuild saved navigation after collision edits
+- Artifacts: outputs/77st_ld_20261012/repair_room_doorways.py
+### 20:21 KST — VERIFY_FAILED
+- Task: 77ST doorway repair
+- Summary: Saved geometry fixed but stale navigation still cuts entrance
+- Evidence: doorway_after_two.log partial path at y1520, physical sweep clear
+### 20:21 KST — VERIFIED
+- Task: 77ST doorway repair
+- Summary: Reloaded map collision and full gameplay state checks passed
+- Evidence: tuning_map_verify.json PASS 505 actors; doorway_full_state.log TUNING_SMOKE_PASS
+### 20:22 KST — MODIFIED
+- Task: 77ST doorway repair
+- Summary: Rebuilt and saved navigation for doorway geometry
+- Artifacts: outputs/77st_ld_20261012/Foundry/Content/TuningShop/Maps/L_TuningRun.umap
+### 20:23 KST — MODIFIED
+- Task: 77ST doorway repair
+- Summary: Add initialized-editor navigation rebuild and save
+- Artifacts: outputs/77st_ld_20261012/rebuild_doorway_nav_editor.py
+### 20:23 KST — VERIFY_FAILED
+- Task: 77ST doorway repair
+- Summary: Commandlet navigation rebuild produced no usable nav data
+- Evidence: doorway_after_rebuild.log path valid=0; retry in full editor world
+### 20:23 KST — MODIFIED
+- Task: 77ST doorway repair
+- Summary: Use full editor navigation rebuild after commandlet geometry edits
+- Artifacts: outputs/77st_ld_20261012/repair_room_doorways.py
+### 20:25 KST — MODIFIED
+- Task: 77ST doorway repair
+- Summary: Keep full editor alive until navigation callback completes
+- Artifacts: outputs/77st_ld_20261012/rebuild_doorway_nav_editor.py
+### 20:25 KST — MODIFIED
+- Task: 77ST doorway repair
+- Summary: Use engine-declared Python script name for keep-alive API
+- Artifacts: outputs/77st_ld_20261012/rebuild_doorway_nav_editor.py
+### 20:28 KST — MODIFIED
+- Task: 77ST doorway repair
+- Summary: Saved navigation from initialized full editor
+- Artifacts: outputs/77st_ld_20261012/Foundry/Content/TuningShop/Maps/L_TuningRun.umap
+### 20:28 KST — VERIFIED
+- Task: 77ST doorway repair
+- Summary: Full editor rebuilt and saved navigation
+- Evidence: doorway_editor_nav_complete.log RebuildAll and LogSavePackage L_TuningRun
+### 20:29 KST — VERIFIED
+- Task: 77ST doorway repair final
+- Summary: Final harness check passed
+- Evidence: scripts/harness_check.ps1 passed 10 artifacts
+### 20:30 KST — MODIFIED
+- Task: 77ST doorway repair
+- Summary: Document reproduced blocker, repair and actual room-interior test scope
+- Artifacts: specs/tasks/TASK-77ST-TUNING-MAP.md
+### 20:30 KST — VERIFIED
+- Task: 77ST doorway repair
+- Summary: All four room interiors reached at zero and two motifs; saved map checks passed
+- Evidence: doorway_zero_final.log and doorway_full_editor_check.log: TUNING_GATE_MOVE_PASS; tuning_map_verify.json PASS 505 actors
+### 20:30 KST — VERIFIED
+- Task: 77ST doorway repair final
+- Summary: Final repository verification passed
+- Evidence: scripts/verify.ps1 exit 0; doorway_final_repo_verify.log
+### 20:36 KST — MODIFIED
+- Task: 77ST clear presentation
+- Summary: Add 1.5-second black fade and centered Clear; stop movement on victory; add rendered preview
+- Artifacts: outputs/77st_ld_20261012/Foundry/Source/Foundry/TuningHUD.cpp; outputs/77st_ld_20261012/Foundry/Source/Foundry/TuningHUD.h; outputs/77st_ld_20261012/Foundry/Source/Foundry/TuningRunDirector.cpp; outputs/77st_ld_20261012/Foundry/Source/Foundry/TuningPlayerController.cpp
+### 20:37 KST — VERIFIED
+- Task: 77ST clear presentation
+- Summary: Harness check passed
+- Evidence: scripts/harness_check.ps1 passed 10 artifacts
+### 20:37 KST — VERIFIED
+- Task: 77ST clear presentation
+- Summary: FoundryEditor build passed
+- Evidence: clear_build.log Result Succeeded
+### 20:38 KST — VERIFIED
+- Task: 77ST clear presentation
+- Summary: Repository verification passed
+- Evidence: scripts/verify.ps1 exit 0; clear_repo_verify.log
+### 20:38 KST — MODIFIED
+- Task: 77ST clear presentation
+- Summary: Document clear transition and rendered evidence
+- Artifacts: specs/tasks/TASK-77ST-TUNING-MAP.md
+### 20:38 KST — VERIFIED
+- Task: 77ST clear presentation
+- Summary: Gameplay progression and rendered Clear transition verified
+- Evidence: clear_preview.log TUNING_SMOKE_PASS; inspected Clear_Fading.png and Clear_Complete.png
+### 20:42 KST — MODIFIED
+- Task: 77ST exit platform cleanup
+- Summary: Remove overlapping final-room loading platform from generator and add saved-map edit
+- Artifacts: outputs/77st_ld_20261012/build_tuning_map.py; outputs/77st_ld_20261012/remove_exit_platform.py
+### 20:43 KST — VERIFIED
+- Task: 77ST exit platform cleanup
+- Summary: Harness check passed
+- Evidence: scripts/harness_check.ps1 passed 10 artifacts
+### 20:43 KST — MODIFIED
+- Task: 77ST exit platform cleanup
+- Summary: Removed Dispatch_LoadingPlatform and saved rebuilt navigation
+- Artifacts: outputs/77st_ld_20261012/Foundry/Content/TuningShop/Maps/L_TuningRun.umap
+### 20:43 KST — VERIFIED
+- Task: 77ST exit platform cleanup
+- Summary: Reloaded saved map: platform absent, tagged exit console retained
+- Evidence: evidence/exit_platform_removal.json status PASS
+### 20:44 KST — VERIFIED
+- Task: 77ST exit platform cleanup
+- Summary: Repository verification passed
+- Evidence: scripts/verify.ps1 exit 0; exit_platform_repo_verify.log
+### 21:29 KST — MODIFIED
+- Task: hourly-status-sync-push
+- Summary: Hourly sync: NC/Rush8 portfolio outputs and status
+- Artifacts: PROJECT_STATUS.md
+- Evidence: mirror run
+### 21:30 KST — MODIFIED
+- Task: hourly-auto-sync-2026-10-13-1500
+- Summary: PROJECT_STATUS 15:00 section added; NC/Rush8/evidence synced, 77ST UE outputs and .codex-finalizer held local
+- Artifacts: PROJECT_STATUS.md
+- Evidence: mirror_status_to_obsidian exit 0
