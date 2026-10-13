@@ -1,0 +1,9 @@
+{
+  "status": "PASS",
+  "floor_actors": 95,
+  "wall_actors": 80,
+  "texture_assets": [
+    "/Game/TuningShop/Textures/T_ZeroGarageConcrete.T_ZeroGarageConcrete",
+    "/Game/TuningShop/Textures/T_ZeroPaintedSteel.T_ZeroPaintedSteel"
+  ]
+}

@@ -1,0 +1,25 @@
+{
+  "status": "PASS",
+  "shots": [
+    "Quarter_R2",
+    "Quarter_R2",
+    "Quarter_R3",
+    "Camera_Top_All",
+    "Camera_Top_R2",
+    "Camera_Top_R3",
+    "Camera_Iso_R2",
+    "Camera_Iso_R3"
+  ],
+  "static_mesh_actors": 47,
+  "sample": [
+    "R2_Floor",
+    "<Object '/Engine/BasicShapes/Cube.Cube' (0x0000024E93796000) Class 'StaticMesh'>",
+    "<Object '/Game/Foundry/Materials/M_Floor.M_Floor' (0x0000024E9FFE3800) Class 'Material'>",
+    "<Struct 'Vector' (0x0000024EC5652400) {x: 0.000000, y: 0.000000, z: -10.000000}>",
+    "<Struct 'Vector' (0x0000024EC5652400) {x: 22.000000, y: 22.000000, z: 0.200000}>"
+  ],
+  "lights": [
+    "Sun",
+    "SkyFill"
+  ]
+}

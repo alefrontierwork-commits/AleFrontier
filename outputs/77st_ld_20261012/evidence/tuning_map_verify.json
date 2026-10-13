@@ -1,0 +1,41 @@
+{
+  "status": "PASS",
+  "map": "/Game/TuningShop/Maps/L_TuningRun",
+  "actor_count": 504,
+  "rooms": [
+    "Dyno_Floor",
+    "Intake_Floor",
+    "Parts_Floor",
+    "Workshop_Floor"
+  ],
+  "required_markers": 23,
+  "near_wall_cm": 110.00000000000001,
+  "far_wall_cm": 380.0,
+  "prop_sizes_cm": {
+    "Hub_MapTable": 235.0,
+    "Hub_AccessConsole": 88.0,
+    "Hub_ReceivedTires": 92.0,
+    "Hub_ServiceCabinet": 136.0,
+    "Hub_IncomingCrate": 130.0,
+    "Hub_OilDrum": 71.0,
+    "Intake_InspectionCar": 435.0,
+    "Intake_Container": 130.0,
+    "Intake_TireDelivery": 92.0,
+    "Intake_AirStation": 152.0,
+    "Intake_ServiceCabinet": 136.0,
+    "Intake_OilStorage": 71.0,
+    "Parts_Rack_0": 300.0,
+    "Parts_LooseEngine": 162.0,
+    "Parts_ExhaustStock": 218.0,
+    "Workshop_ProjectCar": 435.0,
+    "Workshop_Lift": 348.0,
+    "Workshop_EngineHoist": 220.0,
+    "Workshop_SparePartsRack": 300.0,
+    "Workshop_DeliveryCrate": 130.0,
+    "Workshop_ToolBench": 235.0,
+    "Dyno_Rollers": 310.0,
+    "Dispatch_ExitConsole": 88.0
+  },
+  "gameplay_tag_count": 31,
+  "scope": "saved gameplay markers and native game mode; runtime play not verified"
+}

@@ -1,0 +1,13 @@
+{
+  "status": "PASS",
+  "source_frames": 450,
+  "output_frames": 382,
+  "fps": 6.0,
+  "seconds": 63.666666666666664,
+  "resolution": [
+    1296,
+    758
+  ],
+  "label": "AUTOMATED PLAYTHROUGH",
+  "output": "C:\\AleFrontier\\outputs\\77st_ld_20261012\\evidence\\zero_chop_shop_playthrough_20261013.mp4"
+}

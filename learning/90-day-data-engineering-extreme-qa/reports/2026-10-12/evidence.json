@@ -1,0 +1,132 @@
+{
+  "execution_key": "DEQA-2026-10-12",
+  "schedule_query": {
+    "status": "fulfilled",
+    "value": {
+      "content": [
+        {
+          "type": "text",
+          "text": "{\"results\":[],\"has_more\":false,\"data_source_ids\":[\"3697b636-3fc3-4f02-b197-6b9a1e3267a3\"]}"
+        }
+      ],
+      "isError": false
+    }
+  },
+  "report_query": {
+    "status": "fulfilled",
+    "value": {
+      "content": [
+        {
+          "type": "text",
+          "text": "{\"results\":[],\"has_more\":false,\"data_source_ids\":[\"5d96e980-d9cd-491b-aef3-3e004dd37ba8\"]}"
+        }
+      ],
+      "isError": false
+    }
+  },
+  "head": "1a474ce0f9ac7b80b342c75d7fa7816630445b71",
+  "existing_changes": "?? learning/90-day-data-engineering-extreme-qa/reports/2026-10-06/evidence.json\n?? learning/90-day-data-engineering-extreme-qa/reports/2026-10-09/evidence.json\n?? learning/90-day-data-engineering-extreme-qa/reports/2026-10-10/evidence.json\n?? learning/90-day-data-engineering-extreme-qa/reports/2026-10-11/evidence.json",
+  "week": {
+    "6": {
+      "execution_key": "DEQA-2026-10-06",
+      "date": "2026-10-06",
+      "day": 29,
+      "status": "blocked",
+      "execution_status": "차단",
+      "implementation_status": "unrun",
+      "blockers": [
+        "D05/D06 hold: no restart before 2026-10-15; evidence review 2026-10-16 required",
+        "G2_HOLD",
+        "No active due DEQA schedule row returned"
+      ],
+      "started_at": "2026-10-06T11:07:25+09:00",
+      "ended_at": "2026-10-06T11:11:01+09:00",
+      "elapsed_seconds": 216,
+      "notion_page_id": "3f1ae940-8624-814a-8b46-c37eeb4a055b",
+      "notion_url": "https://app.notion.com/p/3f1ae9408624814a8b46c37eeb4a055b",
+      "notion_status": "saved_readback_verified",
+      "mail_status": "sent",
+      "mail_id": "1a10efa86af547e2",
+      "tests": {
+        "passed": 0,
+        "failed": 0,
+        "unrun_planned_scenarios": 4,
+        "executed": false
+      },
+      "next_action": "Keep hold; compare canonical prerequisite evidence on 2026-10-16 before any resumption",
+      "report_complete": true
+    },
+    "7": null,
+    "8": null,
+    "9": {
+      "execution_key": "DEQA-2026-10-09",
+      "day": 32,
+      "status": "blocked",
+      "started_at": "2026-10-09T14:01:42+09:00",
+      "ended_at": "2026-10-09T14:03:58+09:00",
+      "elapsed_seconds": 136,
+      "notion_page_id": "3f4ae940-8624-815b-a511-da39a046a114",
+      "notion_status": "saved_readback_verified",
+      "mail_status": "sent",
+      "mail_id": "1a11f0bee1337702",
+      "report_complete": true,
+      "tests": {
+        "executed": false,
+        "passed": 0,
+        "failed": 0,
+        "planned_unrun_scenarios": 4
+      },
+      "next_action": "D05/D06 hold and G2_HOLD maintained; compare canonical evidence on 2026-10-16 before deciding resumption"
+    },
+    "10": {
+      "execution_key": "DEQA-2026-10-10",
+      "day": 33,
+      "status": "blocked",
+      "started_at": "2026-10-10T17:26:16+09:00",
+      "ended_at": "2026-10-10T17:28:31+09:00",
+      "elapsed_seconds": 135,
+      "notion_page_id": "3f5ae940-8624-81d8-8773-e6efc6928d17",
+      "notion_status": "saved_readback_verified",
+      "mail_status": "sent",
+      "mail_id": "1a124ed90c8e40f7",
+      "report_complete": true,
+      "tests": {
+        "executed": false,
+        "passed": 0,
+        "failed": 0,
+        "planned_unrun_scenarios": 4
+      },
+      "next_action": "Maintain D05/D06 and G2 hold; compare canonical evidence and schedule on 2026-10-16 before deciding resumption"
+    },
+    "11": {
+      "execution_key": "DEQA-2026-10-11",
+      "day": 34,
+      "status": "blocked",
+      "started_at": "2026-10-11T20:03:53+09:00",
+      "ended_at": "2026-10-11T20:06:12+09:00",
+      "elapsed_seconds": 139,
+      "notion_page_id": "3f6ae940-8624-8195-b75f-dbaca0bcb12f",
+      "notion_status": "saved_readback_verified",
+      "mail_status": "sent",
+      "mail_id": "1a12aa44a7f9e291",
+      "report_complete": true,
+      "tests": {
+        "executed": false,
+        "passed": 0,
+        "failed": 0,
+        "planned_unrun_scenarios": 4
+      },
+      "next_action": "Maintain D05/D06 and G2 hold; compare canonical evidence on 2026-10-16 before human resumption decision"
+    }
+  },
+  "acceptance": "### Day 35 — 전체 흐름 회고 {toggle=\"true\"}\n\t상태: 예정 / 예정일: 2026-10-12 / 실제 완료일: 미기록 / 예상 시간: 30분 이내 회고 / 실제 시간: 미기록\n\t연결 요구사항: FR-03·06·10 / 선행 조건: 이번 주 실제 결과와 미해결 목록\n\t- [ ] 이번 주 산출물·실제 검증 결과·실패 항목을 모은다.\n\t- [ ] 회고·판단: 전체 흐름 회고.\n\t- [ ] 점검: 입력부터 게시까지 상태를 설명하고 혼동되는 인터페이스를 정리한다.\n\t- [ ] 문서 반영: 문서 3종의 계획 대비 차이·다음 주 범위 갱신.\n\t- [ ] 다음 주 분량·의존 작업·보류 사유를 기록하고 휴식한다.\n\t**산출물·완료 기준:** 단계 상태 설명. 실행 증거를 바탕으로 통과/보완 필요/환경 차단을 판정한다.\n\t**실제 결과 기록:** 명령·종료 코드·예상/실제·증거 링크: 미기록\n\t**미해결·다음 행동:** 미기록\n## 6주차 — 중복·버전·지연 도착\n",
+  "document_readback": {
+    "time": "2026-10-12T01:07:36.768655+00:00",
+    "sections": {
+      "01-project-plan.md": " 전체 흐름 회고 — 2026-10-12\n\n문서 회고는 수행했으나 전체 흐름 완료는 보완필요다. 10/6·10/9·10/10·10/11 로컬 상태에는 보고 발송과 기능 미실행이 기록되어 있다. 10/7·10/8 상태 파일은 없어 실제 수행 미확인이다. 보고 전달을 제품 기능 완료로 계산하지 않는다.\n상세 근거: [D35 보고서](reports/2026-10-12/report.md). 오늘 기능 테스트는 미실행이며 문서 검토를 기능 통과로 해석하지 않는다.\n",
+      "02-technical-analysis.md": " 전체 흐름 회고 — 2026-10-12\n\n단계 경계: Reader는 입력을 읽고 Validator는 ACCEPTED/REVIEW를 판단한다. ACCEPTED는 DB 저장 성공이 아니다. Repository의 적재·롤백, Aggregator의 독립 기준값 대조, Publisher의 검증된 세대 활성화는 별도 검증이 필요하다. 현재 Python/SQL 목록은 csv_intake.py와 test_csv_intake.py뿐이며 통합 실행 증거는 확보하지 못했다. G2_HOLD를 유지한다.\n상세 근거: [D35 보고서](reports/2026-10-12/report.md). 오늘 기능 테스트는 미실행이며 문서 검토를 기능 통과로 해석하지 않는다.\n",
+      "03-implementation-plan.md": " 전체 흐름 회고 — 2026-10-12\n\n다음 범위는 정본 일정·다른 PC 증거 대조 → 가장 이른 미완료 입력 계약 → DB 적재·롤백 → 집계 → 게시다. D05/D06은 10/15 이전 재개하지 않으며 10/16 대조 후 사람이 재개 범위를 결정한다. D36을 날짜만으로 착수하지 않는다. 작업량은 승인 전 미배정이며 재개 후 일반 작업일 120분을 기준으로 선행 한 단위부터 잡는다.\n상세 근거: [D35 보고서](reports/2026-10-12/report.md). 오늘 기능 테스트는 미실행이며 문서 검토를 기능 통과로 해석하지 않는다.\n"
+    }
+  },
+  "functional_tests": "unrun"
+}

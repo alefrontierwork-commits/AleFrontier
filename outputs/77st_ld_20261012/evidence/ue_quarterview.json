@@ -1,0 +1,11 @@
+{
+ "status": "PASS",
+ "saved": true,
+ "actors_after": 68,
+ "spring_arm": [
+  1800.0,
+  "<Struct 'Rotator' (0x000001E9511BA998) {pitch: -55.000000, yaw: 45.000000, roll: 0.000000}>"
+ ],
+ "game_mode": "<Object '/Game/TopDown/Blueprints/BP_TopDownGameMode.BP_TopDownGameMode_C' (0x000001E9CE01E700) Class 'BlueprintGeneratedClass'>",
+ "player_start": "<Struct 'Vector' (0x000001E9BA1081A0) {x: 0.000000, y: -300.000000, z: 100.000000}>"
+}

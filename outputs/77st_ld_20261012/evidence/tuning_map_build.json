@@ -1,0 +1,39 @@
+{
+  "status": "PASS",
+  "map": "/Game/TuningShop/Maps/L_TuningRun",
+  "layout_seed": 77,
+  "slot_rooms": {
+    "North": "Dyno",
+    "East": "Intake",
+    "South": "Parts",
+    "West": "Workshop"
+  },
+  "actor_count": 166,
+  "geometry": {
+    "Floor": 11,
+    "Wall": 49,
+    "SM_Workbench": 4,
+    "SM_TireStack": 6,
+    "SM_ToolCabinet": 4,
+    "SM_ShippingCrate": 4,
+    "SM_OilDrum": 5,
+    "Paper": 1,
+    "Enemy": 16,
+    "SM_DynoRollers": 1,
+    "Metal": 2,
+    "SM_RecordsTerminal": 6,
+    "SM_ExhaustRack": 3,
+    "Safe": 4,
+    "SM_TunedCar": 1,
+    "SM_AirCompressor": 2,
+    "SM_PartsRack": 4,
+    "SM_EnginePallet": 2,
+    "SM_RedCar": 2,
+    "SM_HydraulicLift": 1,
+    "Orange": 5,
+    "SM_EngineHoist": 2,
+    "Final": 2
+  },
+  "view_design": "southwest fixed quarter view; south/west walls 110 cm, north/east walls 380 cm",
+  "gameplay": "TuningGameMode reads tagged spawn markers and consoles at runtime"
+}

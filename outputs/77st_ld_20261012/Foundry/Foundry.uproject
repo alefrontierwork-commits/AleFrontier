@@ -1,0 +1,13 @@
+{
+  "FileVersion": 3,
+  "EngineAssociation": "5.7",
+  "Category": "Portfolio",
+  "Description": "Resonance Foundry R2 combat room and R3 fork room greybox. Geometry and markers only; no gameplay.",
+  "Modules": [
+    {"Name": "Foundry", "Type": "Runtime", "LoadingPhase": "Default"}
+  ],
+  "Plugins": [
+    {"Name": "PythonScriptPlugin", "Enabled": true},
+    {"Name": "EditorScriptingUtilities", "Enabled": true}
+  ]
+}

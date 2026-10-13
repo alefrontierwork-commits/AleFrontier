@@ -1,0 +1,46 @@
+{
+  "schedule": {
+    "status": "fulfilled",
+    "value": {
+      "content": [
+        {
+          "type": "text",
+          "text": "{\"results\":[],\"has_more\":false,\"data_source_ids\":[\"3697b636-3fc3-4f02-b197-6b9a1e3267a3\"]}"
+        }
+      ],
+      "isError": false
+    }
+  },
+  "duplicate": {
+    "status": "fulfilled",
+    "value": {
+      "content": [
+        {
+          "type": "text",
+          "text": "{\"results\":[],\"has_more\":false,\"data_source_ids\":[\"5d96e980-d9cd-491b-aef3-3e004dd37ba8\"]}"
+        }
+      ],
+      "isError": false
+    }
+  },
+  "inventory": {
+    "status": "fulfilled",
+    "value": {
+      "chunk_id": "105fc9",
+      "wall_time_seconds": 0.3969781,
+      "exit_code": 0,
+      "original_token_count": 157,
+      "output": "{\"execution_key\":\"DEQA-2026-10-05\",\"status\":\"needs_followup_reported\",\"gate\":\"G2_HOLD\",\"mail_status\":\"sent\",\"gmail_message_id\":\"1a10a917e4639908\",\"notion_page_id\":\"3f0ae940-8624-8178-ac17-f224135679e6\",\"notion_verified\":true,\"root_result_verified\":true,\"start_kst\":\"2026-10-05T14:31:03+09:00\",\"delivery_completed_kst\":\"2026-10-05T14:37:49+09:00\",\"functional_tests\":\"not_run\",\"planned_unrun\":4,\"next_action\":\"Keep D05/D06 hold and Oct16 evidence review; resolve canonical schedule. Do not resend.\"}\r\nlearning/90-day-data-engineering-extreme-qa\\test_csv_intake.py\nlearning/90-day-data-engineering-extreme-qa\\csv_intake.py\nFalse\r\n"
+    }
+  },
+  "readback": {
+    "content": [
+      {
+        "type": "text",
+        "text": "{\"metadata\":{\"type\":\"page\"},\"title\":\"[DE·QA] 2026-10-06 | D29 | 차단 | 모듈 인터페이스·상태 분리\",\"url\":\"https://app.notion.com/p/3f1ae9408624814a8b46c37eeb4a055b?pvs=204\",\"text\":\"Here is the result of \\\"fetch\\\" for the Page with URL https://app.notion.com/p/3f1ae9408624814a8b46c37eeb4a055b as of 2026-10-06T02:09:17.879Z:\\n<page url=\\\"https://app.notion.com/p/3f1ae9408624814a8b46c37eeb4a055b\\\">\\n<ancestor-path>\\n<parent-data-source url=\\\"collection://5d96e980-d9cd-491b-aef3-3e004dd37ba8\\\" name=\\\"90일 DE·QA 실행 보고서\\\"/>\\n<ancestor-2-database url=\\\"https://app.notion.com/p/0697658f966346448c43604c3d4369b9\\\" title=\\\"90일 DE·QA 실행 보고서\\\"/>\\n<ancestor-3-page url=\\\"https://app.notion.com/p/3ccae940862481f9ab95caa7f3e9e353\\\" title=\\\"90일 데이터 엔지니어링·Extreme QA — 전체 계획\\\"/>\\n<ancestor-4-data-source url=\\\"collection://3697b636-3fc3-4f02-b197-6b9a1e3267a3\\\" name=\\\"통합 일정 · 블로그 관리\\\"/>\\n<ancestor-5-database url=\\\"https://app.notion.com/p/129b80dd9d00470687ac961c7e7d4ad3\\\" title=\\\"2026년 8–11월 일정 체크리스트\\\"/>\\n</ancestor-path>\\n<properties>\\n{\\\"Day\\\":29,\\\"date:기준일:is_datetime\\\":0,\\\"date:기준일:start\\\":\\\"2026-10-06\\\",\\\"date:시작:is_datetime\\\":1,\\\"date:시작:start\\\":\\\"2026-10-06T02:07:00.000Z\\\",\\\"date:종료:is_datetime\\\":0,\\\"url\\\":\\\"https://app.notion.com/p/3f1ae9408624814a8b46c37eeb4a055b\\\",\\\"근거경로\\\":\\\"learning/90-day-data-engineering-extreme-qa/reports/2026-10-06/\\\",\\\"다음행동\\\":\\\"기존 D05·D06 보류와 G2_HOLD 유지. 10/16 정본·증거 대조 후 선행부터 재개.\\\",\\\"메일ID\\\":\\\"\\\",\\\"메일상태\\\":\\\"대기\\\",\\\"문서유형\\\":\\\"일일보고\\\",\\\"미실행수\\\":4,\\\"보고서\\\":\\\"\\\\\\\\[DE·QA\\\\\\\\] 2026-10-06 \\\\\\\\| D29 \\\\\\\\| 차단 \\\\\\\\| 모듈 인터페이스·상태 분리\\\",\\\"실패수\\\":0,\\\"실행상태\\\":\\\"차단\\\",\\\"실행키\\\":\\\"DEQA-2026-10-06\\\",\\\"통과수\\\":0}\\n</properties>\\n<iconMetadata>null</iconMetadata>\\n<content>\\n## 1. 다섯 줄 요약과 판정\\n- 기준일 2026-10-06 D29, 실행키 `DEQA-2026-10-06`입니다.\\n- 예정 목표는 Reader·Validator·Repository·Publisher의 인터페이스와 상태 책임 분리입니다.\\n- 오늘 및 이전 미완료 DE·QA 일정 조회는 0행이고, 전일 G2는 보류입니다.\\n- D05·D06의 10/15 이전 재개 보류와 10/16 증거 대조 기록이 유지됩니다.\\n- 신규 구현·기능 검증은 미실행이며 D29 최종 상태는 차단입니다.\\n## 2. 계획과 실제 대응\\n원본 D29는 FR-03·06·10 및 D28까지의 관련 선행 기능·계약을 전제로 입력·출력·책임 문서를 요구합니다.\\n<table header-row=\\\"true\\\">\\n<tr>\\n<td>목표</td>\\n<td>실제 수행</td>\\n<td>판정</td>\\n</tr>\\n<tr>\\n<td>선행 기준 확인</td>\\n<td>전일 G2 보류와 현재 문서·일정 조회 대조</td>\\n<td>수행</td>\\n</tr>\\n<tr>\\n<td>모듈 인터페이스·상태 분리</td>\\n<td>선행 계약·구현 미확정으로 착수하지 않음</td>\\n<td>미실행</td>\\n</tr>\\n<tr>\\n<td>입력·출력·실패 책임 중복 점검</td>\\n<td>연결할 Repository·Publisher 구현 부재</td>\\n<td>미실행</td>\\n</tr>\\n<tr>\\n<td>문서 반영 및 완료 체크</td>\\n<td>기존 D28 기록 유지, 신규 완료 체크 없음</td>\\n<td>차단</td>\\n</tr>\\n</table>\\n계획 원본: <mention-page url=\\\"https://app.notion.com/p/3ccae940862481f9ab95caa7f3e9e353\\\">90일 데이터 엔지니어링·Extreme QA — 전체 계획</mention-page>\\n보고서 원본: <mention-page url=\\\"https://app.notion.com/p/3f1ae9408624814a8b46c37eeb4a055b\\\">\\\\[DE·QA\\\\] 2026-10-06 \\\\| D29 \\\\| 차단 \\\\| 모듈 인터페이스·상태 분리</mention-page>\\n## 3. 환경·입력·선행 근거\\nHEAD는 `32083aac8cf83f90ad17dc9044454f6c055d26e0`입니다. 시작 시 `git status --short -- learning` 출력이 없었으며 이는 learning 범위에 한정됩니다.\\n최신 AGENTS·runbook·security와 학습 루트의 기획서·기술분석서·구현계획서를 읽었습니다. 요청된 docs 하위 대신 실제 루트의 문서 3종을 사용했습니다. 하위 AGENTS 검색 일치 없음(exit 1)은 기능 검증 실패가 아닙니다.\\nPython/SQL 파일 목록에는 `csv_intake.py`, `test_csv_intake.py`만 있습니다. 기존 기술분석서도 DB·게시 경로를 미구현으로 명시합니다. 전일 state는 G2_HOLD, 보고 원본 확인 및 메일 발송완료입니다.\\n## 4. 절차와 선택 이유\\n시계→로컬 중복 상태→스키마 두 개→오늘/과거 미완료 일정→동일 실행키/과거 미발송 보고→D29 원본·D28 결과·보류 기록 순으로 확인했습니다.\\n일정 및 보고 중복·미발송 쿼리는 빈 배열이고 오늘 로컬 폴더도 없었습니다. 진행중/대기 행을 확보한 뒤 보고를 작성했습니다.\\n보류 조건이 그대로인 상황에서 선행 구현을 반복 시도하거나 미래 작업을 실행하지 않았습니다. 운영 PAUSED 자체를 학습 차단 사유로 쓰지 않았으며 구체적인 선행 보류와 G2 결과에 근거했습니다.\\n## 5. 저장 파일·전후 동작·명령\\n오늘 변경은 보고서 폴더의 `report.md`, `evidence.json`, `state.json` 및 작업 이벤트 기록입니다. 기능 코드·운영 설정은 변경하지 않아 전후 기능 차이는 없습니다.\\n읽기 명령은 `git status --short -- learning`, `git rev-parse HEAD`, `rg --files -g AGENTS.md learning`, `rg --files learning/90-day-data-engineering-extreme-qa -g '*.py' -g '*.sql'`, 지침·문서 및 전일 state의 `Get-Content`입니다.\\n한글 지침은 승인된 UTF-8 출력으로 읽었습니다. 수정 로그는 최신 스크립트로 저장소와 실제 Obsidian 일일 폴더에 기록합니다. 커밋·push는 수행하지 않습니다.\\n## 6. 검증 계획과 실제 결과\\n아래는 재개 시 필요한 검증이며 오늘 실행한 테스트가 아닙니다.\\n<table header-row=\\\"true\\\">\\n<tr>\\n<td>목적</td>\\n<td>입력·예상 결과</td>\\n<td>실제</td>\\n</tr>\\n<tr>\\n<td>정상 연결</td>\\n<td>정상 합성 자료가 각 모듈의 정의된 출력 형식으로 전달</td>\\n<td>미실행</td>\\n</tr>\\n<tr>\\n<td>오류 책임</td>\\n<td>입력 오류와 저장 오류가 서로 다른 단계·상태로 귀속</td>\\n<td>미실행</td>\\n</tr>\\n<tr>\\n<td>경계 처리</td>\\n<td>빈 입력·부분 결과·게시 실패가 확정된 계약에 따라 처리</td>\\n<td>미실행</td>\\n</tr>\\n<tr>\\n<td>재실행</td>\\n<td>동일 입력에서 중복 저장·잘못된 게시 없음</td>\\n<td>미실행</td>\\n</tr>\\n</table>\\n기능 테스트 실행 0회, 통과·실패 결과 없음, 계획한 검증 4개 미실행입니다. DB 속성의 통과수/실패수=0은 미실행이라는 본문과 함께 해석해야 합니다. 종료코드·테스트 실행시간·실제 출력은 없습니다.\\n전용 unittest, `scripts/harness_check.ps1`, `scripts/verify.ps1`도 오늘 미실행입니다. 코드·운영 변경 없이 상태 보고만 수행했으며 전체 검증 완료로 표현하지 않습니다. 과거 통과 기록을 오늘 결과로 합산하지 않았습니다.\\n## 7. 차단·원인·잔여 위험\\n현재 활성 일정과 정본의 연결이 없고, D05·D06 완료 증거 대조가 보류되어 있습니다. D28 G2도 저장·집계 근거 부족으로 보류입니다. 따라서 모듈 이름만 문서에 추가해 구현 완료처럼 보이게 하지 않았습니다.\\n10/16은 증거 대조 예정 시점이며 자동 재개 승인일이 아닙니다. 같은 원인으로 구현을 반복 시도하지 않았고 권한 거절을 우회하지 않았습니다.\\n## 8. 문서 3종 반영\\n문서 3종의 D28 회고 절을 확인했으며 오늘 추가 수정은 없습니다. 기획서의 신규 기능 완료 없음, 기술분석서의 G2 근거 부족, 구현계획서의 정본→입력 계약→DB→취소·집계 순서를 유지합니다.\\nD29의 모듈 인터페이스 문서는 선행 자료가 확정된 뒤 실제 입력·출력·실패 계약에 맞춰 작성해야 합니다.\\n## 9. 용어와 예시\\nReader는 파일을 읽고, Validator는 값이 규칙에 맞는지 판단합니다. Repository는 저장을, Publisher는 검증된 결과의 게시를 맡는 역할입니다. 이는 목표 역할 설명이며 네 모듈이 현재 구현되어 있다는 뜻은 아닙니다.\\n입력 검증 통과와 저장 성공은 서로 다릅니다. 예를 들어 CSV가 올바르더라도 저장 장치 오류로 DB 기록이 실패할 수 있어 각각의 상태와 책임이 필요합니다.\\n## 10. 진척·다음 행동\\n신규 개발 완료 0건입니다. D29 날짜·일정 완료 체크는 바꾸지 않았습니다.\\n다음 실행에서도 기존 보류 조건과 전달 대기 상태의 변화를 먼저 확인합니다. 10/16 정본·PC 증거 대조 후 재개 범위가 확정되면 가장 이른 필수 선행부터 진행합니다. 오늘 추가 사용자 결정이나 타 프로젝트 조치 목록은 만들지 않았습니다.\\n## 11. 시간·산출물·일정\\n시작: 2026-10-06 11:07:25 KST. 예약 09:00과 실제 시작이 다르며 지연 원인은 미확인입니다. 종료·경과는 전달 기록에 추가합니다. 120분은 작업량 기준이고 실제 소요가 아닙니다.\\n폴더: `C:\\\\AleFrontier\\\\learning\\\\90-day-data-engineering-extreme-qa\\\\reports\\\\2026-10-06\\\\`\\n일정 relation은 현재 DE·QA 행을 찾지 못해 미연결입니다.\\n## 12. 저장·메일 전달 기록\\nNotion 보고서를 저장하고 본문을 재조회한 뒤 동일 실행키의 보낸편지함을 확인합니다. 중복이 없으면 승인된 본인 수신자 한 명에게 전체 보고서를 보내며 CC/BCC는 없습니다. 이 본문 작성 시점은 발송 전이며 실제 Gmail 성공 ID와 종료 시각은 후속 기록에 추가합니다.\\n</content>\\n</page>\",\"cover\":null,\"icon\":null,\"path\":\"통합 일정 · 블로그 관리 / 90일 데이터 엔지니어링·Extreme QA — 전체 계획 / 90일 DE·QA 실행 보고서\",\"verification\":{\"state\":\"unverified\"},\"page_last_edited_at\":\"2026-10-06T02:09:17.879Z\"}"
+      }
+    ],
+    "isError": false
+  },
+  "tests": "not_run"
+}

@@ -1,0 +1,32 @@
+{
+  "execution_key": "DEQA-2026-10-10",
+  "schedule_query": {
+    "status": "fulfilled",
+    "value": {
+      "content": [
+        {
+          "type": "text",
+          "text": "{\"results\":[],\"has_more\":false,\"data_source_ids\":[\"3697b636-3fc3-4f02-b197-6b9a1e3267a3\"]}"
+        }
+      ],
+      "isError": false
+    }
+  },
+  "report_query": {
+    "status": "fulfilled",
+    "value": {
+      "content": [
+        {
+          "type": "text",
+          "text": "{\"results\":[],\"has_more\":false,\"data_source_ids\":[\"5d96e980-d9cd-491b-aef3-3e004dd37ba8\"]}"
+        }
+      ],
+      "isError": false
+    }
+  },
+  "head": "8559562520c77cddcd165867b979f59d25744628",
+  "existing_changes": "?? learning/90-day-data-engineering-extreme-qa/reports/2026-10-06/evidence.json\n?? learning/90-day-data-engineering-extreme-qa/reports/2026-10-09/evidence.json",
+  "acceptance": "### Day 33 — CLI·설정·인자·종료 코드 {toggle=\"true\"}\n\t상태: 예정 / 예정일: 2026-10-10 / 실제 완료일: 미기록 / 예상 시간: 120분 / 실제 시간: 미기록\n\t연결 요구사항: FR-03·06·10 / 선행 조건: Day 32까지의 관련 선행 기능·계약을 확인. 회고 다음 날은 이전 본 작업의 검증 결과를 기준으로 시작\n\t- [ ] 준비: 오늘 다룰 입력·초기 상태·예상 판정을 실행 전에 작성한다.\n\t- [ ] 실행: CLI·설정·인자·종료 코드.\n\t- [ ] 검증: 정상·REVIEW·시스템 실패·잘못된 인자의 JSON과 종료 코드를 확인한다.\n\t- [ ] 문서 반영: 구현 계획서: CLI·설정·종료 코드.\n\t- [ ] 산출물과 실제 검증 근거를 연결하고, 적용되는 저장소 필수 검증까지 확인한다.\n\t**산출물·완료 기준:** 코드 수정 없이 입력 교체. 예상과 실제가 일치하고 실패·미실행 검증이 남으면 완료 처리하지 않는다.\n\t**실제 결과 기록:** 명령·종료 코드·예상/실제·증거 링크: 미기록\n\t**미해결·다음 행동:** 미기록\n",
+  "functional_tests": "unrun",
+  "notion_readback": true
+}

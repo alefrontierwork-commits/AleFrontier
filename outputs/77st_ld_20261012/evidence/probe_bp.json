@@ -1,0 +1,47 @@
+{
+ "class": "<Object '/Game/TopDown/Blueprints/BP_TopDownCharacter.BP_TopDownCharacter_C' (0x000001BEEF6A9300) Class 'BlueprintGeneratedClass'>",
+ "comps": [
+  {
+   "obj": "<Object '/Game/TopDown/Blueprints/BP_TopDownCharacter.Default__BP_TopDownCharacter_C' (0x000001BEF06D5A00) Class 'BP_TopDownCharacter_C'>"
+  },
+  {
+   "obj": "<Object '/Game/TopDown/Blueprints/BP_TopDownCharacter.Default__BP_TopDownCharacter_C:CollisionCylinder' (0x000001BEEF6AE700) Class 'CapsuleComponent'>",
+   "relative_rotation": "<Struct 'Rotator' (0x000001BEEF6AE898) {pitch: 0.000000, yaw: 0.000000, roll: 0.000000}>"
+  },
+  {
+   "obj": "<Object '/Game/TopDown/Blueprints/BP_TopDownCharacter.Default__BP_TopDownCharacter_C:Arrow' (0x000001BEEF6AE000) Class 'ArrowComponent'>",
+   "relative_rotation": "<Struct 'Rotator' (0x000001BEEF6AE198) {pitch: 0.000000, yaw: 0.000000, roll: 0.000000}>"
+  },
+  {
+   "obj": "<Object '/Game/TopDown/Blueprints/BP_TopDownCharacter.BP_TopDownCharacter_C:Camera_GEN_VARIABLE' (0x000001BEF07E0000) Class 'CameraComponent'>",
+   "use_pawn_control_rotation": "False",
+   "relative_rotation": "<Struct 'Rotator' (0x000001BEF07E0198) {pitch: 0.000000, yaw: 0.000000, roll: 0.000000}>",
+   "field_of_view": "55.0",
+   "projection_mode": "<CameraProjectionMode.PERSPECTIVE: 0>"
+  },
+  {
+   "obj": "<Object '/Game/TopDown/Blueprints/BP_TopDownCharacter.Default__BP_TopDownCharacter_C:CharacterMesh0' (0x000001BEEF6DA000) Class 'SkeletalMeshComponent'>",
+   "relative_rotation": "<Struct 'Rotator' (0x000001BEEF6DA198) {pitch: 0.000000, yaw: -90.000000, roll: 0.000000}>"
+  },
+  {
+   "obj": "<Object '/Game/TopDown/Blueprints/BP_TopDownCharacter.BP_TopDownCharacter_C:SpringArm_GEN_VARIABLE' (0x000001BE6BA7EC00) Class 'SpringArmComponent'>",
+   "target_arm_length": "1400.0",
+   "do_collision_test": "False",
+   "use_pawn_control_rotation": "False",
+   "inherit_pitch": "True",
+   "inherit_yaw": "True",
+   "inherit_roll": "True",
+   "relative_rotation": "<Struct 'Rotator' (0x000001BE6BA7ED98) {pitch: -50.000000, yaw: 45.000000, roll: 0.000000}>"
+  },
+  {
+   "obj": "<Object '/Game/TopDown/Blueprints/BP_TopDownCharacter.BP_TopDownCharacter_C:Camera_GEN_VARIABLE' (0x000001BEF07E0000) Class 'CameraComponent'>",
+   "use_pawn_control_rotation": "False",
+   "relative_rotation": "<Struct 'Rotator' (0x000001BEF07E0198) {pitch: 0.000000, yaw: 0.000000, roll: 0.000000}>",
+   "field_of_view": "55.0",
+   "projection_mode": "<CameraProjectionMode.PERSPECTIVE: 0>"
+  },
+  {
+   "obj": "<Object '/Game/TopDown/Blueprints/BP_TopDownCharacter.Default__BP_TopDownCharacter_C:CharMoveComp' (0x000001BEEF6D8C00) Class 'CharacterMovementComponent'>"
+  }
+ ]
+}

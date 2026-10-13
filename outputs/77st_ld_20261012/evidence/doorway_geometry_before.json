@@ -1,0 +1,322 @@
+[
+  {
+    "label": "Dyno_Floor",
+    "name": "StaticMeshActor_17",
+    "center": [
+      0.0,
+      2600.0,
+      -10.0
+    ],
+    "extent": [
+      1080.0,
+      1080.0,
+      10.0
+    ],
+    "collision": "<CollisionEnabled.QUERY_AND_PHYSICS: 3>",
+    "nav": true
+  },
+  {
+    "label": "Dyno_Wall_S_-1",
+    "name": "StaticMeshActor_18",
+    "center": [
+      -640.0,
+      1560.0,
+      54.99999999999999
+    ],
+    "extent": [
+      440.0,
+      40.0,
+      55.0
+    ],
+    "collision": "<CollisionEnabled.QUERY_AND_PHYSICS: 3>",
+    "nav": true
+  },
+  {
+    "label": "Dyno_Wall_S_1",
+    "name": "StaticMeshActor_19",
+    "center": [
+      640.0,
+      1560.0,
+      54.99999999999999
+    ],
+    "extent": [
+      440.0,
+      40.0,
+      55.0
+    ],
+    "collision": "<CollisionEnabled.QUERY_AND_PHYSICS: 3>",
+    "nav": true
+  },
+  {
+    "label": "North_Corridor_Floor",
+    "name": "StaticMeshActor_37",
+    "center": [
+      0.0,
+      950.0,
+      -10.0
+    ],
+    "extent": [
+      240.0,
+      650.0,
+      10.0
+    ],
+    "collision": "<CollisionEnabled.QUERY_AND_PHYSICS: 3>",
+    "nav": true
+  },
+  {
+    "label": "Parts_Floor",
+    "name": "StaticMeshActor_61",
+    "center": [
+      0.0,
+      -2600.0,
+      -10.0
+    ],
+    "extent": [
+      1080.0,
+      1080.0,
+      10.0
+    ],
+    "collision": "<CollisionEnabled.QUERY_AND_PHYSICS: 3>",
+    "nav": true
+  },
+  {
+    "label": "Parts_Wall_N_-1",
+    "name": "StaticMeshActor_63",
+    "center": [
+      -640.0,
+      -1560.0,
+      190.0
+    ],
+    "extent": [
+      440.0,
+      40.0,
+      190.0
+    ],
+    "collision": "<CollisionEnabled.QUERY_AND_PHYSICS: 3>",
+    "nav": true
+  },
+  {
+    "label": "Parts_Wall_N_1",
+    "name": "StaticMeshActor_64",
+    "center": [
+      640.0,
+      -1560.0,
+      190.0
+    ],
+    "extent": [
+      440.0,
+      40.0,
+      190.0
+    ],
+    "collision": "<CollisionEnabled.QUERY_AND_PHYSICS: 3>",
+    "nav": true
+  },
+  {
+    "label": "Parts_Lintel_N",
+    "name": "StaticMeshActor_65",
+    "center": [
+      0.0,
+      -1560.0,
+      325.0
+    ],
+    "extent": [
+      200.0,
+      40.0,
+      55.0
+    ],
+    "collision": "<CollisionEnabled.QUERY_AND_PHYSICS: 3>",
+    "nav": true
+  },
+  {
+    "label": "South_Corridor_Floor",
+    "name": "StaticMeshActor_81",
+    "center": [
+      0.0,
+      -950.0,
+      -10.0
+    ],
+    "extent": [
+      240.0,
+      650.0,
+      10.0
+    ],
+    "collision": "<CollisionEnabled.QUERY_AND_PHYSICS: 3>",
+    "nav": true
+  },
+  {
+    "label": "Visual_Parts_FloorPlate_1_3",
+    "name": "StaticMeshActor_223",
+    "center": [
+      -222.5,
+      -1932.5,
+      0.7
+    ],
+    "extent": [
+      219.0,
+      219.0,
+      0.7
+    ],
+    "collision": "<CollisionEnabled.QUERY_AND_PHYSICS: 3>",
+    "nav": true
+  },
+  {
+    "label": "Visual_Parts_FloorPlate_2_3",
+    "name": "StaticMeshActor_227",
+    "center": [
+      222.5,
+      -1932.5,
+      0.7
+    ],
+    "extent": [
+      219.0,
+      219.0,
+      0.7
+    ],
+    "collision": "<CollisionEnabled.QUERY_AND_PHYSICS: 3>",
+    "nav": true
+  },
+  {
+    "label": "Visual_Parts_BackBand_60",
+    "name": "StaticMeshActor_242",
+    "center": [
+      0.0,
+      -1575.0,
+      60.0
+    ],
+    "extent": [
+      907.4999999999999,
+      5.5,
+      9.0
+    ],
+    "collision": "<CollisionEnabled.QUERY_AND_PHYSICS: 3>",
+    "nav": true
+  },
+  {
+    "label": "Visual_Parts_BackBand_210",
+    "name": "StaticMeshActor_243",
+    "center": [
+      0.0,
+      -1575.0,
+      210.0
+    ],
+    "extent": [
+      907.4999999999999,
+      5.5,
+      12.5
+    ],
+    "collision": "<CollisionEnabled.QUERY_AND_PHYSICS: 3>",
+    "nav": true
+  },
+  {
+    "label": "Visual_Parts_BackBand_340",
+    "name": "StaticMeshActor_244",
+    "center": [
+      0.0,
+      -1575.0,
+      340.0
+    ],
+    "extent": [
+      907.4999999999999,
+      5.5,
+      9.0
+    ],
+    "collision": "<CollisionEnabled.QUERY_AND_PHYSICS: 3>",
+    "nav": true
+  },
+  {
+    "label": "Visual_Parts_BackPillar_1",
+    "name": "StaticMeshActor_247",
+    "center": [
+      0.0,
+      -1582.0,
+      185.0
+    ],
+    "extent": [
+      15.0,
+      17.5,
+      185.0
+    ],
+    "collision": "<CollisionEnabled.QUERY_AND_PHYSICS: 3>",
+    "nav": true
+  },
+  {
+    "label": "Visual_Parts_BackLamp_1",
+    "name": "StaticMeshActor_248",
+    "center": [
+      0.0,
+      -1604.0,
+      285.0
+    ],
+    "extent": [
+      46.0,
+      7.0,
+      9.0
+    ],
+    "collision": "<CollisionEnabled.QUERY_AND_PHYSICS: 3>",
+    "nav": true
+  },
+  {
+    "label": "Visual_Dyno_FloorPlate_1_0",
+    "name": "StaticMeshActor_324",
+    "center": [
+      -222.5,
+      1932.5,
+      0.7
+    ],
+    "extent": [
+      219.0,
+      219.0,
+      0.7
+    ],
+    "collision": "<CollisionEnabled.QUERY_AND_PHYSICS: 3>",
+    "nav": true
+  },
+  {
+    "label": "Visual_Dyno_FloorPlate_2_0",
+    "name": "StaticMeshActor_328",
+    "center": [
+      222.5,
+      1932.5,
+      0.7
+    ],
+    "extent": [
+      219.0,
+      219.0,
+      0.7
+    ],
+    "collision": "<CollisionEnabled.QUERY_AND_PHYSICS: 3>",
+    "nav": true
+  },
+  {
+    "label": "Visual_Dyno_FrontKick",
+    "name": "StaticMeshActor_355",
+    "center": [
+      0.0,
+      1571.0,
+      43.0
+    ],
+    "extent": [
+      880.0000000000001,
+      4.5,
+      14.0
+    ],
+    "collision": "<CollisionEnabled.QUERY_AND_PHYSICS: 3>",
+    "nav": true
+  },
+  {
+    "label": "Visual_Clutter_Parts_13",
+    "name": "StaticMeshActor_440",
+    "center": [
+      90.0,
+      -1785.0,
+      73.24999310057905
+    ],
+    "extent": [
+      81.0,
+      68.00000122447068,
+      73.24999310057905
+    ],
+    "collision": "<CollisionEnabled.QUERY_AND_PHYSICS: 3>",
+    "nav": true
+  }
+]

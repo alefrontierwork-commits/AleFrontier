@@ -1,0 +1,157 @@
+[
+  {
+    "label": "RecastNavMesh-Default",
+    "type": "RecastNavMesh",
+    "origin": [
+      0.0,
+      1482.0,
+      200.0
+    ],
+    "extent": [
+      3952.0,
+      5434.0,
+      190.0
+    ],
+    "affects_nav": null
+  },
+  {
+    "label": "Hub_Floor",
+    "type": "StaticMeshActor",
+    "origin": [
+      0.0,
+      0.0,
+      -10.0
+    ],
+    "extent": [
+      680.0,
+      680.0,
+      10.0
+    ],
+    "affects_nav": true
+  },
+  {
+    "label": "Hub_Wall_N_-1",
+    "type": "StaticMeshActor",
+    "origin": [
+      -440.0,
+      640.0,
+      190.0
+    ],
+    "extent": [
+      240.0,
+      40.0,
+      190.0
+    ],
+    "affects_nav": true
+  },
+  {
+    "label": "Hub_Wall_N_1",
+    "type": "StaticMeshActor",
+    "origin": [
+      440.0,
+      640.0,
+      190.0
+    ],
+    "extent": [
+      240.0,
+      40.0,
+      190.0
+    ],
+    "affects_nav": true
+  },
+  {
+    "label": "Dyno_Floor",
+    "type": "StaticMeshActor",
+    "origin": [
+      0.0,
+      2600.0,
+      -10.0
+    ],
+    "extent": [
+      1080.0,
+      1080.0,
+      10.0
+    ],
+    "affects_nav": true
+  },
+  {
+    "label": "North_Corridor_Floor",
+    "type": "StaticMeshActor",
+    "origin": [
+      0.0,
+      950.0,
+      -10.0
+    ],
+    "extent": [
+      240.0,
+      650.0,
+      10.0
+    ],
+    "affects_nav": true
+  },
+  {
+    "label": "NavBounds_AllRooms",
+    "type": "NavMeshBoundsVolume",
+    "origin": [
+      0.0,
+      1500.0,
+      200.0
+    ],
+    "extent": [
+      7500.0,
+      10000.0,
+      800.0
+    ],
+    "affects_nav": null
+  },
+  {
+    "label": "Visual_Hub_BackBand_60",
+    "type": "doorway_overlap",
+    "origin": [
+      0.0,
+      625.0,
+      60.0
+    ],
+    "extent": [
+      507.5,
+      5.5,
+      9.0
+    ],
+    "collision": true
+  },
+  {
+    "label": "Visual_Hub_BackPillar_1",
+    "name": "StaticMeshActor_156",
+    "location": "<Struct 'Vector' (0x0000021101667940) {x: 0.000000, y: 618.000000, z: 185.000000}>"
+  },
+  {
+    "label": "Visual_Hub_BackPillar_1",
+    "type": "doorway_overlap",
+    "origin": [
+      0.0,
+      618.0,
+      185.0
+    ],
+    "extent": [
+      15.0,
+      17.5,
+      185.0
+    ],
+    "collision": true
+  },
+  {
+    "label": "Hub_LockedGate_North",
+    "type": "StaticMeshActor",
+    "origin": [
+      0.0,
+      790.0,
+      120.0
+    ],
+    "extent": [
+      195.0,
+      40.0,
+      120.0
+    ],
+    "affects_nav": false
+  }
+]

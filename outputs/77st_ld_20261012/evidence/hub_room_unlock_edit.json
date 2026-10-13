@@ -1,0 +1,19 @@
+{
+  "status": "PASS",
+  "player_start": [
+    0,
+    0,
+    100
+  ],
+  "console": [
+    -350,
+    0,
+    0
+  ],
+  "gates": [
+    "North",
+    "South",
+    "East",
+    "West"
+  ]
+}

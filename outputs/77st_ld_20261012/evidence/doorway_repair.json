@@ -1,0 +1,10 @@
+{
+  "status": "PASS",
+  "changes": [
+    "Visual_Dyno_BackPillar_1: moved beside opening",
+    "Visual_Dyno_BackLamp_1: moved beside opening",
+    "Visual_Parts_BackPillar_1: moved beside opening",
+    "Visual_Parts_BackLamp_1: moved beside opening"
+  ],
+  "nonblocking_visuals": 306
+}

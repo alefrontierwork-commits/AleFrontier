@@ -1,0 +1,19 @@
+{
+  "status": "PASS",
+  "meshes": [
+    {
+      "name": "SM_RogueMechanic",
+      "slots": [
+        "BodyRed",
+        "DarkMetal",
+        "Screen",
+        "Orange",
+        "Metal",
+        "Rubber"
+      ],
+      "imported_paths": [
+        "/Game/TuningShop/Meshes/SM_RogueMechanic.SM_RogueMechanic"
+      ]
+    }
+  ]
+}

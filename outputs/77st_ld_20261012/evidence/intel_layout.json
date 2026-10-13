@@ -1,0 +1,18 @@
+{
+  "map": "/Game/TuningShop/Maps/L_ZeroIntel",
+  "actors": 98,
+  "corridor_cm": [
+    800,
+    400
+  ],
+  "room_cm": [
+    1600,
+    1600
+  ],
+  "start": [
+    0,
+    0,
+    100
+  ],
+  "status": "PASS"
+}

@@ -1,0 +1,6 @@
+# UE 템플릿/Ash City에서 복사한 마네킹 에셋(약 127MB)은 저장소에 넣지 않는다
+Content/Characters/
+Intermediate/
+Saved/
+DerivedDataCache/
+Binaries/

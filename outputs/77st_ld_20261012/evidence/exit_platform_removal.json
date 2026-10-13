@@ -1,0 +1,19 @@
+{
+  "status": "PASS",
+  "removed": [
+    {
+      "label": "Dispatch_LoadingPlatform",
+      "center": [
+        0.0,
+        6500.0,
+        45.0
+      ],
+      "extent": [
+        450.0,
+        130.0,
+        45.0
+      ]
+    }
+  ],
+  "exit_console_preserved": true
+}

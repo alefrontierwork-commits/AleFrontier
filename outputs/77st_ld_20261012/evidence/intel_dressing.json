@@ -1,0 +1,24 @@
+{
+  "status": "PASS",
+  "ordinary_before": 2,
+  "ordinary_after": 4,
+  "bosses": 1,
+  "restored_props": 42,
+  "prop_types": {
+    "TunedCar": 1,
+    "Workbench": 5,
+    "ToolCabinet": 6,
+    "TireStack": 5,
+    "OilDrum": 6,
+    "ShippingCrate": 3,
+    "AirCompressor": 3,
+    "RedCar": 2,
+    "HydraulicLift": 1,
+    "EngineHoist": 2,
+    "PartsRack": 3,
+    "ExhaustRack": 3,
+    "RecordsTerminal": 1,
+    "DynoRollers": 1
+  },
+  "actors": 148
+}

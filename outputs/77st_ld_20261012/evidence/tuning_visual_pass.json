@@ -1,0 +1,24 @@
+{
+  "status": "PASS",
+  "map": "/Game/TuningShop/Maps/L_TuningRun",
+  "visual_actor_count": 300,
+  "materials": [
+    "AmberDim",
+    "ConcreteEdgeMid",
+    "ConcreteMid",
+    "ConcreteMidAlt",
+    "CyanDim",
+    "DarkSteel",
+    "Hazard",
+    "Steel",
+    "WallSteel"
+  ],
+  "total_actor_count": 466,
+  "gameplay_actor_positions_changed": false,
+  "decoration_collision": "NoCollision",
+  "lighting": {
+    "directional": 1.2,
+    "sky": 0.45,
+    "local": "neutral with warm and low blue accents"
+  }
+}

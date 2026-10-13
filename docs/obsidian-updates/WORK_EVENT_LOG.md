@@ -38362,3 +38362,7 @@ This log records observable modification, upload, and verification outcomes; it 
 - Task: 77ST information 1 guards
 - Summary: Seven-stage runtime navigation passed with new information 1 enemies; editor reopened map. Guard AI disabled for navigation test, not combat balance verification.
 - Evidence: guards15_navigation.log: INTEL_NAV_PASS walked=7 corridor=1 support=1 boss_entry=1; guards15_editor.log: L_ZeroIntel loaded
+### 00:52 KST — MODIFIED
+- Task: hourly-status-sync
+- Summary: 77ST 영상 교체·문서 v9, 학습 evidence, ebook_aice를 PROJECT_STATUS에 반영 후 동기화
+- Artifacts: PROJECT_STATUS.md

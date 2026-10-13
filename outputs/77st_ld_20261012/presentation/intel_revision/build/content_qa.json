@@ -1,0 +1,13 @@
+{
+  "status": "PASS",
+  "slides": 10,
+  "pdf_pages": 10,
+  "native_diagram_slides": [
+    3,
+    4,
+    6,
+    7
+  ],
+  "coverage": "map, information positions, unlock cinematic, optional preparation, pacing, concept",
+  "stale_rules": false
+}

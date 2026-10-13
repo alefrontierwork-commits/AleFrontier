@@ -1,0 +1,26 @@
+{
+  "status": "PASS",
+  "map": "/Game/Foundry/Maps/L_FoundryRooms",
+  "actors": 65,
+  "geometry": {
+    "Floor": 5,
+    "Wall": 26,
+    "CoverLow": 5,
+    "CoverHigh": 1,
+    "Hazard": 1,
+    "SpawnA": 3,
+    "SpawnB": 1,
+    "SpawnC": 1,
+    "Player": 1,
+    "Terminal": 1,
+    "DoorA": 1,
+    "DoorB": 1
+  },
+  "cameras": [
+    "Camera_Top_R2",
+    "Camera_Iso_R2",
+    "Camera_Iso_R3",
+    "Camera_Top_All",
+    "Camera_Top_R3"
+  ]
+}
