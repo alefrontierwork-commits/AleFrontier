@@ -5,6 +5,8 @@
    The checker stops without writing a checklist if a field is missing or the
    file looks like it contains an API key, password, email address, or card
    number. Replace those with synthetic placeholders and run it again.
+   Every stop message is explained in `TROUBLESHOOTING.md`, with a runnable
+   example in `examples/failures/`.
 3. Use the workflow brief prompt with approved facts only.
 4. Review the output against the generated checklist before any external action.
 

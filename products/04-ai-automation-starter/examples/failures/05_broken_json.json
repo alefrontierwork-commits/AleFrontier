@@ -1,0 +1,4 @@
+{
+  "workflow_name": "Weekly synthetic store update",
+  "trigger": "Every Friday",
+}

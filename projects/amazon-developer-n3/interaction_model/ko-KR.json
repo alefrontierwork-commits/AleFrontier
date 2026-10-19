@@ -14,10 +14,33 @@
             "오늘 작업 알려줘"
           ]
         },
-        {"name": "AMAZON.HelpIntent", "samples": []},
-        {"name": "AMAZON.StopIntent", "samples": []},
-        {"name": "AMAZON.CancelIntent", "samples": []},
-        {"name": "AMAZON.FallbackIntent", "samples": []}
+        {
+          "name": "GetNextItemsIntent",
+          "slots": [],
+          "samples": [
+            "다음 알려줘",
+            "나머지 알려줘",
+            "다음 할 일",
+            "계속 읽어줘",
+            "남은 거 알려줘"
+          ]
+        },
+        {
+          "name": "AMAZON.HelpIntent",
+          "samples": []
+        },
+        {
+          "name": "AMAZON.StopIntent",
+          "samples": []
+        },
+        {
+          "name": "AMAZON.CancelIntent",
+          "samples": []
+        },
+        {
+          "name": "AMAZON.FallbackIntent",
+          "samples": []
+        }
       ],
       "types": []
     }

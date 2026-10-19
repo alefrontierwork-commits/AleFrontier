@@ -1,0 +1,12 @@
+{
+  "workflow_name": "Weekly synthetic store update",
+  "trigger": "Every Friday after reviewing the local order export",
+  "source_facts": [
+    "Call the model with key sk-SYNTHETICFAKEKEY0000000000"
+  ],
+  "output": "A concise weekly operations update",
+  "review_rules": [
+    "Keep names and amounts synthetic in the example",
+    "Do not claim completion without evidence"
+  ]
+}

@@ -1,0 +1,16 @@
+{
+  "version": "1.0",
+  "session": {
+    "new": false,
+    "sessionId": "synthetic-session"
+  },
+  "request": {
+    "type": "IntentRequest",
+    "intent": {
+      "name": "GetNextItemsIntent"
+    },
+    "requestId": "synthetic-10_next_without_state",
+    "locale": "ko-KR",
+    "timestamp": "2026-10-19T09:02:00Z"
+  }
+}

@@ -41,10 +41,22 @@ def checklist(workflow: dict) -> str:
     return "\n".join(lines) + "\n"
 
 
+def load_workflow(path: Path):
+    """Read the workflow file, turning file and JSON errors into one-line messages."""
+    if not path.is_file():
+        raise SystemExit(f"Input file not found: {path}")
+    try:
+        return json.loads(path.read_text(encoding="utf-8-sig"))
+    except UnicodeDecodeError:
+        raise SystemExit("Input file is not UTF-8 text. Save it as UTF-8 and run again.")
+    except json.JSONDecodeError as exc:
+        raise SystemExit(f"Input file is not valid JSON (line {exc.lineno}, column {exc.colno}): {exc.msg}.")
+
+
 def main() -> None:
     if len(sys.argv) != 3:
         raise SystemExit("Usage: python workflow_checker.py input.json output.md")
-    workflow = json.loads(Path(sys.argv[1]).read_text(encoding="utf-8"))
+    workflow = load_workflow(Path(sys.argv[1]))
     errors = validate(workflow)
     if not errors:
         errors = safety_findings(workflow)

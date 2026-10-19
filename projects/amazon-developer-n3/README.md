@@ -36,6 +36,17 @@ python -m pytest -q -p no:cacheprovider projects/amazon-developer-n3/tests
 
 2026-10-19 결과는 **18 passed**다.
 
+## 3일차 (D06 상태·기록, 10/20)
+
+| 기능 | 구현 |
+|---|---|
+| 세션 상태 | 응답 `sessionAttributes`에 `date`·`offset`(읽은 위치)·`history`(최근 10개 요청)를 담고, 다음 요청의 `session.attributes`에서 다시 읽는다. 종료 응답에는 남기지 않는다 |
+| 이어 읽기 | `GetNextItemsIntent`("다음 알려줘" 등 샘플 5개). 오늘 목록을 먼저 듣지 않았거나 날짜가 다르면 오늘 목록부터 요청하라고 안내 |
+| 결과 기록 | `append_log()`/`read_log()`가 로컬 JSONL에 `requestId·type·intent·shouldEndSession·historyLength`만 남긴다. 발화 텍스트·sessionId·사용자 ID는 저장하지 않는다 |
+| 방어 | 깨진 `session.attributes`(문자열 offset, 리스트가 아닌 history)도 오류 없이 처리. 응답 검증기에 `sessionAttributes` 형식·종료 시 잔존 검사 추가 |
+
+합성 요청은 10개(이어 읽기, 상태 없는 이어 읽기 추가)이고, 2026-10-20 결과는 **29 passed**다.
+
 ## 로컬 검증과 콘솔 검증 구분 (N3-05)
 
 | 항목 | 로컬로 충분 | 콘솔·계정 필요 |
@@ -48,4 +59,4 @@ python -m pytest -q -p no:cacheprovider projects/amazon-developer-n3/tests
 
 ## 판정
 
-현재 판정은 `FREE_LOCAL_VALIDATED`(로컬 범위)다. 콘솔 검증은 무료 Amazon 개발자 계정을 만들어야 해서 `APPROVAL_REQUIRED`로 남긴다. 3~5일차(D06~D14 통합)는 10/20 이후 일정이다.
+현재 판정은 `FREE_LOCAL_VALIDATED`(로컬 범위)다. 콘솔 검증은 무료 Amazon 개발자 계정을 만들어야 해서 `APPROVAL_REQUIRED`로 남긴다. 4~5일차(D07~D14 통합)는 10/21·10/22 일정이다.

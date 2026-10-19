@@ -1,5 +1,15 @@
 # AleFrontier 현재 상태
 
+## 2026-10-20 비블로그 업무 정리·수행
+- **사용자 결정(10/20)**: N1 Monad·N2 Hack Apertus 둘 다 **미제출 → 마감 경과 종료**. 프로젝트 G Galuxium Nexus V2 **참가 포기**. 10/19 사람 결정 대기 항목 중 이 두 건이 해소됐다.
+- Notion 74건에 `[마감 경과]`(N1 13, N2+A-3 28) · `[포기]`(Galuxium 21) · `[취소]`(MapleStory·SustainableFinance 잔여 10)를 붙이고 완료 체크했다. 완료 체크는 종료 처리이며 증빙이 아니다.
+- 수행: N3 D06 상태·기록(세션 상태·이어 읽기·메타데이터 JSONL, 29 passed), B-5 실패 처리(traceback 제거, 실패 사례 5개+TROUBLESHOOTING, 24 passed), Budget Tracker 크런치 QA 자동 부분 + `products/02-budget-tracker/MANUAL_RELEASE_CHECK.md` 신설.
+- **판매 차단 발견**: Budget Tracker LISTING의 Standard·Premium이 약속한 가이드 3종(대시보드 검토, 개인화 워크시트, 커스터마이즈)이 파일로 없다. `verify_workbook.mjs`는 PASS 후 종료 단계 네이티브 크래시(0xC0000409).
+- 사람 몫: Budget Tracker 수동 체크 1~11단계, Data Cleaning TK-006~008, 다른 기기에서 상품 파일 열기, B-1 KYC.
+- 검증: harness 종료 0. `verify.ps1`은 **종료 1** — 문서화된 `PC_QWEN_MODEL=qwen3:8b` 모델이 Ollama에서 사라져 실제 Qwen 스모크 1건 실패(292 passed). `qwen3.5:9b`로 단독 재실행하면 통과. 모델 재설치 또는 설정 변경 결정 필요.
+- 10/19 브랜치 `claude/blog-excluded-tasks-4880e1`(ee447a8e)을 이 브랜치에 merge해 이어서 작업했다.
+- 전문: [reports/2026-10-20-due-work/REPORT.md](reports/2026-10-20-due-work/REPORT.md)
+
 ## 2026-10-19 오늘까지 비블로그 업무 대조·수행
 - Notion 미완료 비블로그 약 120건을 대조. 12건 수행·완료 처리: N3 제작 D02~D05(로컬 프로토타입 `projects/amazon-developer-n3/`, 18 passed), AleFrontier 10/10·10/12(2번 상품 재검증)·10/15~10/19(구매자 지원 키트 `docs/buyer-support/SUPPORT_KIT_P01_P02.md`, 모의 전달), B-5(제품 04 안전 검사+테스트 15개), 해커톤 D41 회고. `verify.ps1` 종료 0(Python 293+18+1, JS 32, 수식 132).
 - 발견 → 같은 날 해소: 2번 상품(예산 트래커)에 구매자 ZIP 정의가 없었다. `products/02-budget-tracker/DELIVERY_PACKAGE.md`·`build_delivery_package.py`를 추가했고(xlsx·gs·QUICK_START 3개, 재개방 검사), `verify.ps1`에 검사를 넣어 종료 0을 확인했다. 외부 게시는 하지 않았다.
