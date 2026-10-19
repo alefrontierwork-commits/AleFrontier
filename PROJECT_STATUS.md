@@ -6,7 +6,7 @@
 - 수행: N3 D06 상태·기록(세션 상태·이어 읽기·메타데이터 JSONL, 29 passed), B-5 실패 처리(traceback 제거, 실패 사례 5개+TROUBLESHOOTING, 24 passed), Budget Tracker 크런치 QA 자동 부분 + `products/02-budget-tracker/MANUAL_RELEASE_CHECK.md` 신설.
 - **판매 차단 발견**: Budget Tracker LISTING의 Standard·Premium이 약속한 가이드 3종(대시보드 검토, 개인화 워크시트, 커스터마이즈)이 파일로 없다. `verify_workbook.mjs`는 PASS 후 종료 단계 네이티브 크래시(0xC0000409).
 - 사람 몫: Budget Tracker 수동 체크 1~11단계, Data Cleaning TK-006~008, 다른 기기에서 상품 파일 열기, B-1 KYC.
-- 검증: harness 종료 0. `verify.ps1`은 **종료 1** — 문서화된 `PC_QWEN_MODEL=qwen3:8b` 모델이 Ollama에서 사라져 실제 Qwen 스모크 1건 실패(292 passed). `qwen3.5:9b`로 단독 재실행하면 통과. 모델 재설치 또는 설정 변경 결정 필요.
+- 검증: 처음 verify는 `qwen3:8b`가 Ollama에 없어 실패했다. 사용자가 관리자 권한으로 `scripts/download_local_assistant_model.ps1 -Model qwen3:8b`를 실행해 설치했고(방화벽 차단 규칙 복구 확인), 다시 돌린 harness·`verify.ps1` 모두 종료 0이다(Python 293+18+1, 수식 132).
 - 10/19 브랜치 `claude/blog-excluded-tasks-4880e1`(ee447a8e)을 이 브랜치에 merge해 이어서 작업했다.
 - 전문: [reports/2026-10-20-due-work/REPORT.md](reports/2026-10-20-due-work/REPORT.md)
 

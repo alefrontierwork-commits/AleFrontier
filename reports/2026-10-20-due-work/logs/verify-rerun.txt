@@ -1,0 +1,66 @@
+﻿Harness check passed: 10 required artifacts and policy links verified.
+Data Cleaning Toolkit product gate: 3 verification commands
+✔ dot separator parses as DD.MM.YYYY (European) and does not roll over the year (2.4834ms)
+✔ REVIEW accepts the only calendar-valid slash interpretation (0.2089ms)
+✔ REVIEW accepts DD/MM when MM/DD is calendar-invalid (0.086ms)
+✔ REVIEW accepts MM/DD when DD/MM is calendar-invalid (0.0862ms)
+✔ ISO YYYY-MM-DD passes through unchanged (0.0941ms)
+✔ D-Mon-YY text format still parses via the native fallback (0.0715ms)
+✔ two-digit year normalizes into the 2000s (0.0728ms)
+✔ impossible day-of-month (Feb 31) is rejected instead of rolling into March (0.0658ms)
+✔ Feb 29 on a non-leap year is rejected instead of rolling into March 1 (0.0743ms)
+✔ Feb 29 on a leap year is accepted (0.2238ms)
+✔ invalid ISO month is rejected instead of rolling into the next year (0.1166ms)
+✔ unparseable text returns null (0.0577ms)
+✔ a real Date object is formatted directly (0.2911ms)
+✔ genuinely ambiguous slash date is rejected rather than assigned a default (0.0646ms)
+✔ MM/DD resolves an ambiguous slash date consistently (0.0519ms)
+✔ DD/MM resolves an ambiguous slash date consistently (0.1943ms)
+✔ an invalid convention falls back to REVIEW (0.0384ms)
+✔ unambiguous slash date (day > 12) is not flagged even though it was swapped (0.0371ms)
+✔ dot-separated DD.MM.YYYY is not flagged (fixed convention, not a guess) (0.0306ms)
+✔ same day and month number is not ambiguous (0.0304ms)
+✔ ISO dates are never flagged as ambiguous (0.0315ms)
+✔ unparseable dates are not flagged as ambiguous (0.0694ms)
+✔ titleCaseName capitalizes after an apostrophe (surname prefix) (0.2477ms)
+✔ titleCaseName capitalizes after a hyphen (0.2324ms)
+✔ titleCaseName normalizes all-caps input (0.0655ms)
+✔ titleCaseName collapses repeated internal whitespace (0.0674ms)
+✔ blank OrderIDs are kept rather than treated as duplicate records (1.6551ms)
+✔ nonblank row with missing OrderID and customer name is retained for review (0.7711ms)
+✔ prototype-like OrderIDs remain distinct records instead of inherited object keys (0.6391ms)
+✔ runCleaning end-to-end: normalizes rows and tallies the Change Log correctly (0.5864ms)
+✔ runCleaning expands a small Cleaned tab before writing a larger result (0.5602ms)
+✔ runCleaning applies the Settings date convention to every row (0.4496ms)
+ℹ tests 32
+ℹ suites 0
+ℹ pass 32
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 17.4973
+Product verification passed: 13 source artifacts and a current three-file buyer ZIP, 5 workbook tabs, matching 33-row synthetic CSV and workbook samples, 27,000 formulas for 1,000-row QA coverage, Settings date convention, Date Note output, and usage-guide contract.
+Formula parity passed: 132 workbook/App Script cases.
+Data Cleaning Toolkit product gate passed.
+Built and re-opened buyer-only delivery ZIP: C:\AleFrontier\.claude\worktrees\notion-task-list-2a2293\products\02-budget-tracker\dist\budget-expense-tracker-v1.zip (3 files, 5 workbook tabs)
+AleFrontier verification: 51 test files
+........................................................................ [ 24%]
+........................................................................ [ 49%]
+........................................................................ [ 73%]
+........................................................................ [ 98%]
+.....                                                                    [100%]
+============================== warnings summary ===============================
+phi-worker/test_discord_status_bot.py::test_adapter_commands_auth_and_ephemeral_reply
+  C:\AleFrontier\.claude\worktrees\notion-task-list-2a2293\phi-worker\.venv\Lib\site-packages\discord\player.py:30: DeprecationWarning: 'audioop' is deprecated and slated for removal in Python 3.13
+    import audioop
+
+-- Docs: https://docs.pytest.org/en/stable/how-to/capture-warnings.html
+293 passed, 1 warning in 87.68s (0:01:27)
+..................                                                       [100%]
+18 passed, 1 deselected in 2.42s
+Studio isolation: the one deselected GUI test is intentionally executed in the next fresh-process phase.
+.                                                                        [100%]
+1 passed in 1.09s
+AleFrontier verification passed.
+verify exit=0

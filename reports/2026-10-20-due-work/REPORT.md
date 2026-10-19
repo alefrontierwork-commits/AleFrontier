@@ -69,3 +69,12 @@ N1·N2 마감 페이지와 Galuxium 1일차 페이지 맨 위에 사유를 적�
 | 같은 스모크 테스트를 `PC_QWEN_MODEL=qwen3.5:9b`로 단독 재실행 | 1 passed (`logs/qwen-smoke-qwen35.txt`). 오늘 변경과 무관한 환경 문제로 판단하지만, 문서화된 설정으로는 verify가 **통과하지 않은 상태**다 |
 
 모든 검증은 로컬에서 합성 데이터로만 했다. 외부 게시·결제·계정 조작은 하지 않았다. worktree에 `phi-worker/.venv`가 없어 메인 저장소 venv에 junction(gitignore 대상)을 연결했고, 1번 상품 ZIP은 gitignore된 빌드 산출물이라 verify 전에 다시 빌드했다.
+
+## 후속: qwen3:8b 설치 후 재검증 (같은 날)
+
+`ollama pull`은 방화벽 규칙 `AleFrontier - Block Ollama Internet`(아웃바운드 차단 2개)에 막혔다. 방화벽 변경은 사람 몫이라, `scripts/download_local_assistant_model.ps1`의 허용 모델에 `qwen3:8b`를 추가하고 사용자가 관리자 PowerShell에서 직접 실행했다. 결과 기록 `outputs/local-ai-install/qwen3-8b/download-result.json`: `download_ok: true`, `firewall_restored: true`. 차단 규칙 2개가 다시 켜진 것을 따로 확인했다.
+
+| 명령 | 결과 |
+|---|---|
+| `scripts/harness_check.ps1` | PASS, 종료 0 (`logs/harness-rerun.txt`) |
+| `scripts/verify.ps1` (`PC_QWEN_MODEL=qwen3:8b`) | **PASS, 종료 0**. Python 293 + 18 + 1, 수식 132, 제품 게이트 통과 (`logs/verify-rerun.txt`) |
