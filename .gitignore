@@ -76,6 +76,7 @@ outputs/dough_to_journey_unity/source-web/
 /Practice_Blog/Unity_Unreal_Practice/Unity_Practice/*.slnx
 /Practice_Blog/Unity_Unreal_Practice/Unity_Practice/.vsconfig
 /products/02-budget-tracker/.verification-preview/
+/products/02-budget-tracker/dist/
 
 # 독립 git 저장소(주간 포트폴리오 자동화)는 제외
 Git_portfolio/data-portfolio-weekly-automation-20261006/

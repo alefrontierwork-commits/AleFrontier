@@ -1,0 +1,11 @@
+== 01 Data Cleaning Toolkit
+  zip=data-cleaning-toolkit-v1.zip size=165624 sha256=93e8c95fa86597c7¡¦
+  crc_check=OK members=['data_cleaning_toolkit.xlsx', 'cleaning_script.gs', 'QUICK_START.md']
+  internal_files_leaked=none
+  opened data_cleaning_toolkit.xlsx: tabs=['Read Me', 'Input', 'Cleaned', 'Change Log', 'Settings']
+== 03 Ecommerce Dashboard
+  zip=ecommerce-order-inventory-dashboard-v1.zip size=30610 sha256=dc5efdb0bbb8f492¡¦
+  crc_check=OK members=['ecommerce_order_inventory_dashboard.xlsx', 'QUICK_START.md']
+  internal_files_leaked=none
+  opened ecommerce_order_inventory_dashboard.xlsx: tabs=['Dashboard', 'Orders', 'Inventory', 'Monthly Summary', 'Instructions']
+RESULT PASS

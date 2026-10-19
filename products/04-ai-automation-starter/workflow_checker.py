@@ -1,10 +1,24 @@
 """Create a local review checklist from one documented workflow."""
 import json
+import re
 import sys
 from pathlib import Path
 
 
 REQUIRED = ("workflow_name", "trigger", "source_facts", "output", "review_rules")
+# Obvious credential or personal-data patterns that must never sit in a workflow file.
+UNSAFE_PATTERNS = (
+    ("API key", re.compile(r"\b(sk-[A-Za-z0-9]{16,}|AKIA[0-9A-Z]{16}|ghp_[A-Za-z0-9]{20,}|hf_[A-Za-z0-9]{20,})")),
+    ("password", re.compile(r"(?i)\b(password|passwd|비밀번호)\s*[:=]")),
+    ("email address", re.compile(r"[\w.+-]+@[\w-]+\.[\w.-]+")),
+    ("card number", re.compile(r"\b(?:\d[ -]?){13,16}\b")),
+)
+
+
+def safety_findings(workflow: dict) -> list[str]:
+    text = json.dumps(workflow, ensure_ascii=False)
+    return [f"Unsafe content: looks like a {label}. Replace it with a synthetic placeholder."
+            for label, pattern in UNSAFE_PATTERNS if pattern.search(text)]
 
 
 def validate(workflow: dict) -> list[str]:
@@ -32,6 +46,8 @@ def main() -> None:
         raise SystemExit("Usage: python workflow_checker.py input.json output.md")
     workflow = json.loads(Path(sys.argv[1]).read_text(encoding="utf-8"))
     errors = validate(workflow)
+    if not errors:
+        errors = safety_findings(workflow)
     if errors:
         raise SystemExit("\n".join(errors))
     Path(sys.argv[2]).write_text(checklist(workflow), encoding="utf-8")

@@ -1,0 +1,5 @@
+Wrote checklist: C:/Users/ahnse/AppData/Local/Temp/claude/C--AleFrontier--claude-worktrees-blog-excluded-tasks-4880e1/154b5a72-b697-4b46-a601-fbfda581ad26/scratchpad/p04_checklist.md
+Missing or invalid trigger.
+Missing or invalid source_facts.
+Missing or invalid output.
+Missing or invalid review_rules.

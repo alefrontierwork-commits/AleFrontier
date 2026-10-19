@@ -1,0 +1,16 @@
+{
+  "version": "1.0",
+  "session": {
+    "new": false,
+    "sessionId": "synthetic-session"
+  },
+  "request": {
+    "type": "IntentRequest",
+    "intent": {
+      "name": "OrderPizzaIntent"
+    },
+    "requestId": "synthetic-06_unknown_intent",
+    "locale": "ko-KR",
+    "timestamp": "2026-10-19T09:00:00Z"
+  }
+}

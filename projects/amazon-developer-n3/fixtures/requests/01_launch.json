@@ -1,0 +1,13 @@
+{
+  "version": "1.0",
+  "session": {
+    "new": true,
+    "sessionId": "synthetic-session"
+  },
+  "request": {
+    "type": "LaunchRequest",
+    "requestId": "synthetic-01_launch",
+    "locale": "ko-KR",
+    "timestamp": "2026-10-19T09:00:00Z"
+  }
+}

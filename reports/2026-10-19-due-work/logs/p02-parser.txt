@@ -1,0 +1,17 @@
+✔ parseEntryDate_ accepts a well-formed YYYY-MM-DD string (2.5456ms)
+✔ parseEntryDate_ defaults to today when the input is blank (0.1459ms)
+✔ parseEntryDate_ rejects a non-ISO format outright (no guessing) (0.1132ms)
+✔ parseEntryDate_ rejects an impossible day-of-month instead of rolling over (0.0774ms)
+✔ parseEntryDate_ rejects Feb 29 on a non-leap year (0.0828ms)
+✔ parseEntryDate_ accepts Feb 29 on a leap year (0.0793ms)
+✔ parseEntryDate_ rejects an invalid month number (0.0703ms)
+✔ normalizeType_ accepts Income/Expense case-insensitively (0.0743ms)
+✔ normalizeType_ rejects anything else (0.0902ms)
+ℹ tests 9
+ℹ suites 0
+ℹ pass 9
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 8.4128

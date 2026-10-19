@@ -1,5 +1,12 @@
 # AleFrontier 현재 상태
 
+## 2026-10-19 오늘까지 비블로그 업무 대조·수행
+- Notion 미완료 비블로그 약 120건을 대조. 12건 수행·완료 처리: N3 제작 D02~D05(로컬 프로토타입 `projects/amazon-developer-n3/`, 18 passed), AleFrontier 10/10·10/12(2번 상품 재검증)·10/15~10/19(구매자 지원 키트 `docs/buyer-support/SUPPORT_KIT_P01_P02.md`, 모의 전달), B-5(제품 04 안전 검사+테스트 15개), 해커톤 D41 회고. `verify.ps1` 종료 0(Python 293+18+1, JS 32, 수식 132).
+- 발견 → 같은 날 해소: 2번 상품(예산 트래커)에 구매자 ZIP 정의가 없었다. `products/02-budget-tracker/DELIVERY_PACKAGE.md`·`build_delivery_package.py`를 추가했고(xlsx·gs·QUICK_START 3개, 재개방 검사), `verify.ps1`에 검사를 넣어 종료 0을 확인했다. 외부 게시는 하지 않았다.
+- 사람 결정 대기: **FirstHack 등록 마감 10/19 23:59(INR 결제)**, G 참가 결정, N1(10/13)·N2(10/16) 마감 경과·제출 증거 없음 → 미제출 종료 여부, B-1 KYC. 판매 자산 5건(Gumroad·Fiverr·크몽·썸네일·범위 통일)은 검증 우선 원칙으로 보류.
+- 이 worktree에는 `phi-worker/.venv`가 없어 메인 저장소 venv에 junction을 연결해 검증했다(gitignore 대상).
+- 전문: [reports/2026-10-19-due-work/REPORT.md](reports/2026-10-19-due-work/REPORT.md)
+
 ## 2026-10-14 시간별 동기화
 - 77ST 제출 영상 교체·문서 v9 재구성 결과와 `outputs/77st_ld_20261012/`(UE 프로젝트 소스·증거, 빌드 산출물은 .gitignore 제외), 학습 evidence.json(10/06~10/13), `outputs/ebook_aice/`를 저장소에 반영했다. 이번 동기화에서 UE 재빌드·검증은 하지 않았고, 기존 보류 결정은 변경하지 않았다.
 

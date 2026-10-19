@@ -1,0 +1,1 @@
+Formula parity passed: 132 workbook/App Script cases.

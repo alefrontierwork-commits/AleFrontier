@@ -1,0 +1,2 @@
+﻿Harness check passed: 10 required artifacts and policy links verified.
+harness exit=0

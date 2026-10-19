@@ -1,0 +1,25 @@
+{
+  "interactionModel": {
+    "languageModel": {
+      "invocationName": "알레프론티어 도우미",
+      "intents": [
+        {
+          "name": "GetTodayPlanIntent",
+          "slots": [],
+          "samples": [
+            "오늘 할 일 알려줘",
+            "오늘 일정 뭐야",
+            "오늘 해야 할 일",
+            "할 일 읽어줘",
+            "오늘 작업 알려줘"
+          ]
+        },
+        {"name": "AMAZON.HelpIntent", "samples": []},
+        {"name": "AMAZON.StopIntent", "samples": []},
+        {"name": "AMAZON.CancelIntent", "samples": []},
+        {"name": "AMAZON.FallbackIntent", "samples": []}
+      ],
+      "types": []
+    }
+  }
+}

@@ -1,0 +1,16 @@
+{
+  "version": "1.0",
+  "session": {
+    "new": false,
+    "sessionId": "synthetic-session"
+  },
+  "request": {
+    "type": "IntentRequest",
+    "intent": {
+      "name": "AMAZON.HelpIntent"
+    },
+    "requestId": "synthetic-03_help",
+    "locale": "ko-KR",
+    "timestamp": "2026-10-19T09:00:00Z"
+  }
+}

@@ -37,6 +37,13 @@ if ($LASTEXITCODE -ne 0) {
 }
 Write-Host 'Data Cleaning Toolkit product gate passed.'
 
+# Budget tracker buyer package: build the ZIP, then re-open it and compare every
+# member with its source so the delivered files cannot drift from the product.
+& $python (Join-Path $workspace 'products\02-budget-tracker\build_delivery_package.py')
+if ($LASTEXITCODE -ne 0) {
+    throw 'Budget tracker delivery package check failed.'
+}
+
 $tests = @(
     Get-ChildItem -LiteralPath $worker -Filter 'test_*.py' -File | ForEach-Object FullName
     Get-ChildItem -LiteralPath $competition -Filter 'test_*.py' -File | ForEach-Object FullName

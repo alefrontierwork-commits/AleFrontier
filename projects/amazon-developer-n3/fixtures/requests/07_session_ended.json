@@ -1,0 +1,14 @@
+{
+  "version": "1.0",
+  "session": {
+    "new": false,
+    "sessionId": "synthetic-session"
+  },
+  "request": {
+    "type": "SessionEndedRequest",
+    "reason": "USER_INITIATED",
+    "requestId": "synthetic-07_session_ended",
+    "locale": "ko-KR",
+    "timestamp": "2026-10-19T09:00:00Z"
+  }
+}

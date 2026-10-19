@@ -1,0 +1,650 @@
+{
+ "workbook": "C:\\AleFrontier\\.claude\\worktrees\\blog-excluded-tasks-4880e1\\products\\02-budget-tracker\\budget_expense_tracker.xlsx",
+ "engine": "LibreOffice headless",
+ "summary": {
+  "PASS": 53,
+  "FAIL": 0,
+  "FINDING": 0
+ },
+ "results": [
+  {
+   "case": "baseline",
+   "check": "recalculated == saved cached values (2161 formula cells)",
+   "status": "PASS",
+   "detail": []
+  },
+  {
+   "case": "baseline",
+   "check": "no formula errors",
+   "status": "PASS",
+   "detail": []
+  },
+  {
+   "case": "baseline",
+   "check": "Monthly Summary row 7 (2025-09)",
+   "status": "PASS",
+   "detail": {
+    "got": [
+     "2025-09-30",
+     0,
+     0,
+     0,
+     4345,
+     4345
+    ],
+    "want": [
+     "2025-09-30",
+     0,
+     0,
+     0,
+     4345,
+     4345
+    ]
+   }
+  },
+  {
+   "case": "baseline",
+   "check": "Monthly Summary row 8 (2025-10)",
+   "status": "PASS",
+   "detail": {
+    "got": [
+     "2025-10-31",
+     0,
+     0,
+     0,
+     4345,
+     4345
+    ],
+    "want": [
+     "2025-10-31",
+     0,
+     0,
+     0,
+     4345,
+     4345
+    ]
+   }
+  },
+  {
+   "case": "baseline",
+   "check": "Monthly Summary row 9 (2025-11)",
+   "status": "PASS",
+   "detail": {
+    "got": [
+     "2025-11-30",
+     0,
+     0,
+     0,
+     4345,
+     4345
+    ],
+    "want": [
+     "2025-11-30",
+     0,
+     0,
+     0,
+     4345,
+     4345
+    ]
+   }
+  },
+  {
+   "case": "baseline",
+   "check": "Monthly Summary row 10 (2025-12)",
+   "status": "PASS",
+   "detail": {
+    "got": [
+     "2025-12-31",
+     0,
+     0,
+     0,
+     4345,
+     4345
+    ],
+    "want": [
+     "2025-12-31",
+     0,
+     0,
+     0,
+     4345,
+     4345
+    ]
+   }
+  },
+  {
+   "case": "baseline",
+   "check": "Monthly Summary row 11 (2026-01)",
+   "status": "PASS",
+   "detail": {
+    "got": [
+     "2026-01-31",
+     4800,
+     3251,
+     1549,
+     4345,
+     1094
+    ],
+    "want": [
+     "2026-01-31",
+     4800,
+     3251,
+     1549,
+     4345,
+     1094
+    ]
+   }
+  },
+  {
+   "case": "baseline",
+   "check": "Monthly Summary row 12 (2026-02)",
+   "status": "PASS",
+   "detail": {
+    "got": [
+     "2026-02-28",
+     5325,
+     3272,
+     2053,
+     4345,
+     1073
+    ],
+    "want": [
+     "2026-02-28",
+     5325,
+     3272,
+     2053,
+     4345,
+     1073
+    ]
+   }
+  },
+  {
+   "case": "baseline",
+   "check": "Monthly Summary row 13 (2026-03)",
+   "status": "PASS",
+   "detail": {
+    "got": [
+     "2026-03-31",
+     4900,
+     3223,
+     1677,
+     4345,
+     1122
+    ],
+    "want": [
+     "2026-03-31",
+     4900,
+     3223,
+     1677,
+     4345,
+     1122
+    ]
+   }
+  },
+  {
+   "case": "baseline",
+   "check": "Monthly Summary row 14 (2026-04)",
+   "status": "PASS",
+   "detail": {
+    "got": [
+     "2026-04-30",
+     4800,
+     3279,
+     1521,
+     4345,
+     1066
+    ],
+    "want": [
+     "2026-04-30",
+     4800,
+     3279,
+     1521,
+     4345,
+     1066
+    ]
+   }
+  },
+  {
+   "case": "baseline",
+   "check": "Monthly Summary row 15 (2026-05)",
+   "status": "PASS",
+   "detail": {
+    "got": [
+     "2026-05-31",
+     5400,
+     3230,
+     2170,
+     4345,
+     1115
+    ],
+    "want": [
+     "2026-05-31",
+     5400,
+     3230,
+     2170,
+     4345,
+     1115
+    ]
+   }
+  },
+  {
+   "case": "baseline",
+   "check": "Monthly Summary row 16 (2026-06)",
+   "status": "PASS",
+   "detail": {
+    "got": [
+     "2026-06-30",
+     4900,
+     3251,
+     1649,
+     4345,
+     1094
+    ],
+    "want": [
+     "2026-06-30",
+     4900,
+     3251,
+     1649,
+     4345,
+     1094
+    ]
+   }
+  },
+  {
+   "case": "baseline",
+   "check": "Monthly Summary row 17 (2026-07)",
+   "status": "PASS",
+   "detail": {
+    "got": [
+     "2026-07-31",
+     4800,
+     3272,
+     1528,
+     4345,
+     1073
+    ],
+    "want": [
+     "2026-07-31",
+     4800,
+     3272,
+     1528,
+     4345,
+     1073
+    ]
+   }
+  },
+  {
+   "case": "baseline",
+   "check": "Monthly Summary row 18 (2026-08)",
+   "status": "PASS",
+   "detail": {
+    "got": [
+     "2026-08-31",
+     5475,
+     3223,
+     2252,
+     4345,
+     1122
+    ],
+    "want": [
+     "2026-08-31",
+     5475,
+     3223,
+     2252,
+     4345,
+     1122
+    ]
+   }
+  },
+  {
+   "case": "baseline",
+   "check": "Dashboard KPIs",
+   "status": "PASS",
+   "detail": [
+    5475,
+    3223,
+    2252,
+    0.411324200913242
+   ]
+  },
+  {
+   "case": "baseline",
+   "check": "Dashboard category table (10 rows)",
+   "status": "PASS",
+   "detail": [
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true
+   ]
+  },
+  {
+   "case": "baseline",
+   "check": "category table total == dashboard expenses",
+   "status": "PASS",
+   "detail": null
+  },
+  {
+   "case": "baseline",
+   "check": "no Entry QA flags on 99 synthetic rows",
+   "status": "PASS",
+   "detail": []
+  },
+  {
+   "case": "empty",
+   "check": "no formula errors",
+   "status": "PASS",
+   "detail": []
+  },
+  {
+   "case": "empty",
+   "check": "Monthly Summary window blank",
+   "status": "PASS",
+   "detail": null
+  },
+  {
+   "case": "empty",
+   "check": "Dashboard KPIs are 0 and Income Left says No income",
+   "status": "PASS",
+   "detail": [
+    0,
+    0,
+    0,
+    "No income"
+   ]
+  },
+  {
+   "case": "empty",
+   "check": "Dashboard month is blank (F1: not 1900-01)",
+   "status": "PASS",
+   "detail": "None"
+  },
+  {
+   "case": "single",
+   "check": "no formula errors",
+   "status": "PASS",
+   "detail": []
+  },
+  {
+   "case": "single",
+   "check": "Dashboard month + expense",
+   "status": "PASS",
+   "detail": null
+  },
+  {
+   "case": "single",
+   "check": "Groceries row shows 42.5",
+   "status": "PASS",
+   "detail": null
+  },
+  {
+   "case": "single",
+   "check": "Monthly Summary ends May 2026",
+   "status": "PASS",
+   "detail": null
+  },
+  {
+   "case": "last_row",
+   "check": "row 1005 counted (Sep 2026 income 100, month formula filled)",
+   "status": "PASS",
+   "detail": null
+  },
+  {
+   "case": "last_row",
+   "check": "Income left 100% with no expenses",
+   "status": "PASS",
+   "detail": null
+  },
+  {
+   "case": "invalid",
+   "check": "Entry QA flags negative",
+   "status": "PASS",
+   "detail": "REVIEW: invalid transaction"
+  },
+  {
+   "case": "invalid",
+   "check": "Entry QA flags zero",
+   "status": "PASS",
+   "detail": "REVIEW: invalid transaction"
+  },
+  {
+   "case": "invalid",
+   "check": "Entry QA flags text amount",
+   "status": "PASS",
+   "detail": "REVIEW: invalid transaction"
+  },
+  {
+   "case": "invalid",
+   "check": "Entry QA flags unknown category",
+   "status": "PASS",
+   "detail": "REVIEW: invalid transaction"
+  },
+  {
+   "case": "invalid",
+   "check": "Entry QA flags bad type",
+   "status": "PASS",
+   "detail": "REVIEW: invalid transaction"
+  },
+  {
+   "case": "invalid",
+   "check": "Entry QA flags text date",
+   "status": "PASS",
+   "detail": "REVIEW: invalid transaction"
+  },
+  {
+   "case": "invalid",
+   "check": "Entry QA flags blank category",
+   "status": "PASS",
+   "detail": "REVIEW: invalid transaction"
+  },
+  {
+   "case": "invalid",
+   "check": "no formula errors",
+   "status": "PASS",
+   "detail": []
+  },
+  {
+   "case": "type_category_mismatch",
+   "check": "Entry QA flags Expense+Salary / Income+Groceries (F2)",
+   "status": "PASS",
+   "detail": [
+    "REVIEW: invalid transaction",
+    "REVIEW: invalid transaction"
+   ]
+  },
+  {
+   "case": "type_category_mismatch",
+   "check": "category table gap == only the flagged Expense+Salary amount",
+   "status": "PASS",
+   "detail": {
+    "table": 3223,
+    "C6": 3293
+   }
+  },
+  {
+   "case": "zero_income",
+   "check": "net cash flow negative",
+   "status": "PASS",
+   "detail": null
+  },
+  {
+   "case": "zero_income",
+   "check": "Income Left says No income when income is 0 (F3)",
+   "status": "PASS",
+   "detail": "No income"
+  },
+  {
+   "case": "year_boundary",
+   "check": "window Feb 2026..Jan 2027",
+   "status": "PASS",
+   "detail": [
+    "2026-02-28",
+    "2026-03-31",
+    "2026-04-30",
+    "2026-05-31",
+    "2026-06-30",
+    "2026-07-31",
+    "2026-08-31",
+    "2026-09-30",
+    "2026-10-31",
+    "2026-11-30",
+    "2026-12-31",
+    "2027-01-31"
+   ]
+  },
+  {
+   "case": "year_boundary",
+   "check": "Dec 31 and Jan 1 in separate months",
+   "status": "PASS",
+   "detail": {
+    "2026-02-28": [
+     5325,
+     3272
+    ],
+    "2026-03-31": [
+     4900,
+     3223
+    ],
+    "2026-04-30": [
+     4800,
+     3279
+    ],
+    "2026-05-31": [
+     5400,
+     3230
+    ],
+    "2026-06-30": [
+     4900,
+     3251
+    ],
+    "2026-07-31": [
+     4800,
+     3272
+    ],
+    "2026-08-31": [
+     5475,
+     3223
+    ],
+    "2026-09-30": [
+     0,
+     0
+    ],
+    "2026-10-31": [
+     0,
+     0
+    ],
+    "2026-11-30": [
+     0,
+     0
+    ],
+    "2026-12-31": [
+     0,
+     11
+    ],
+    "2027-01-31": [
+     22,
+     0
+    ]
+   }
+  },
+  {
+   "case": "year_boundary",
+   "check": "Dashboard moves to Jan 2027",
+   "status": "PASS",
+   "detail": null
+  },
+  {
+   "case": "leap_day",
+   "check": "2028-02-29 month = 2028-02-29",
+   "status": "PASS",
+   "detail": null
+  },
+  {
+   "case": "leap_day",
+   "check": "Dashboard Feb 2028 expense 9",
+   "status": "PASS",
+   "detail": null
+  },
+  {
+   "case": "summary_end_month",
+   "check": "B4=2026-03-15 -> Apr 2025..Mar 2026",
+   "status": "PASS",
+   "detail": [
+    "2025-04-30",
+    "2025-05-31",
+    "2025-06-30",
+    "2025-07-31",
+    "2025-08-31",
+    "2025-09-30",
+    "2025-10-31",
+    "2025-11-30",
+    "2025-12-31",
+    "2026-01-31",
+    "2026-02-28",
+    "2026-03-31"
+   ]
+  },
+  {
+   "case": "summary_end_month",
+   "check": "months before Jan 2026 are 0; Mar 2026 matches",
+   "status": "PASS",
+   "detail": null
+  },
+  {
+   "case": "dashboard_month_override",
+   "check": "July KPIs match independent calc",
+   "status": "PASS",
+   "detail": {
+    "got": [
+     4800,
+     3272
+    ],
+    "want": [
+     4800,
+     3272
+    ]
+   }
+  },
+  {
+   "case": "dashboard_month_override",
+   "check": "July category table total == expenses",
+   "status": "PASS",
+   "detail": null
+  },
+  {
+   "case": "zero_budget_spend",
+   "check": "variance negative when spending with 0 budget",
+   "status": "PASS",
+   "detail": -79
+  },
+  {
+   "case": "zero_budget_spend",
+   "check": "Used says No budget when budget is 0 and spending exists (F4)",
+   "status": "PASS",
+   "detail": "No budget"
+  },
+  {
+   "case": "precision",
+   "check": "cents and 10M amounts summed exactly",
+   "status": "PASS",
+   "detail": [
+    10005475.07,
+    3223.01
+   ]
+  },
+  {
+   "case": "lowercase_type",
+   "check": "lowercase type/category not flagged and counted",
+   "status": "PASS",
+   "detail": [
+    null,
+    3228
+   ]
+  }
+ ]
+}
