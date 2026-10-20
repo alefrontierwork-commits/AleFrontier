@@ -1,0 +1,42 @@
+{
+  "execution_key": "DEQA-2026-10-18",
+  "head": "31ffee74aa18a701d331e97778ffe1589e067789",
+  "schedule_query": {
+    "content": [
+      {
+        "type": "text",
+        "text": "{\"results\":[],\"has_more\":false,\"data_source_ids\":[\"3697b636-3fc3-4f02-b197-6b9a1e3267a3\"]}"
+      }
+    ],
+    "structuredContent": null,
+    "isError": false
+  },
+  "report_duplicate_pending_query": {
+    "content": [
+      {
+        "type": "text",
+        "text": "{\"results\":[],\"has_more\":false,\"data_source_ids\":[\"5d96e980-d9cd-491b-aef3-3e004dd37ba8\"]}"
+      }
+    ],
+    "structuredContent": null,
+    "isError": false
+  },
+  "notion_sections_verified": 12,
+  "gmail_receipt": {
+    "id": "1a14cf8642d396a5",
+    "thread_id": null,
+    "label_ids": [
+      "UNREAD",
+      "SENT",
+      "INBOX"
+    ],
+    "snippet": null,
+    "history_id": null,
+    "internal_date": null,
+    "payload": null,
+    "size_estimate": null,
+    "classification_label_values": null
+  },
+  "functional_tests": "unrun",
+  "read_documents_exit_code": 0
+}

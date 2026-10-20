@@ -38366,3 +38366,1016 @@ This log records observable modification, upload, and verification outcomes; it 
 - Task: hourly-status-sync
 - Summary: 77ST 영상 교체·문서 v9, 학습 evidence, ebook_aice를 PROJECT_STATUS에 반영 후 동기화
 - Artifacts: PROJECT_STATUS.md
+### 10:51 KST — UPLOAD_ATTEMPTED
+- Task: DEQA-2026-10-14
+- Summary: Create daily held report after duplicate check
+### 10:53 KST — MODIFIED
+- Task: DEQA-2026-10-14
+- Summary: Saved held daily report
+- Artifacts: C:\AleFrontier\learning\90-day-data-engineering-extreme-qa\reports\2026-10-14\report.md
+### 10:53 KST — MODIFIED
+- Task: DEQA-2026-10-14
+- Summary: Saved daily query evidence
+- Artifacts: C:\AleFrontier\learning\90-day-data-engineering-extreme-qa\reports\2026-10-14\evidence.json
+### 10:53 KST — UPLOADED
+- Task: DEQA-2026-10-14
+- Summary: Notion report saved
+- Evidence: 3f9ae940-8624-819d-8caf-ee7adfd4f61c
+### 10:53 KST — VERIFIED
+- Task: DEQA-2026-10-14
+- Summary: Notion report readback confirmed
+- Evidence: 12 sections and execution key present; fetch success
+### 10:53 KST — UPLOAD_ATTEMPTED
+- Task: DEQA-2026-10-14
+- Summary: Daily report delivery attempt after empty duplicate search
+### 10:54 KST — MODIFIED
+- Task: DEQA-2026-10-14
+- Summary: Appended delivery receipt
+- Artifacts: C:\AleFrontier\learning\90-day-data-engineering-extreme-qa\reports\2026-10-14\report.md
+### 10:54 KST — MODIFIED
+- Task: DEQA-2026-10-14
+- Summary: Saved blocked and sent resume state
+- Artifacts: C:\AleFrontier\learning\90-day-data-engineering-extreme-qa\reports\2026-10-14\state.json
+### 10:54 KST — UPLOADED
+- Task: DEQA-2026-10-14
+- Summary: Delivery and Notion receipt saved
+- Evidence: Gmail 1a1381d873df5fbb SENT; Notion 3f9ae940-8624-819d-8caf-ee7adfd4f61c
+### 10:54 KST — VERIFIED
+- Task: DEQA-2026-10-14
+- Summary: Local receipt and state verified
+- Evidence: blocked/sent state and actual receipt matched; product tests unrun
+
+## 2026-10-15
+
+### 13:10 KST — UPLOAD_ATTEMPTED
+- Task: DEQA-2026-10-15
+- Summary: Daily held report creation after duplicate check
+### 13:11 KST — MODIFIED
+- Task: DEQA-2026-10-15
+- Summary: Saved blocked report
+- Artifacts: C:\AleFrontier\learning\90-day-data-engineering-extreme-qa\reports\2026-10-15\report.md
+### 13:11 KST — MODIFIED
+- Task: DEQA-2026-10-15
+- Summary: Saved query evidence
+- Artifacts: C:\AleFrontier\learning\90-day-data-engineering-extreme-qa\reports\2026-10-15\evidence.json
+### 13:11 KST — UPLOADED
+- Task: DEQA-2026-10-15
+- Summary: Notion report saved
+- Evidence: 3faae940-8624-81dd-a3d9-e3b5d26278cf
+### 13:11 KST — VERIFIED
+- Task: DEQA-2026-10-15
+- Summary: Notion readback confirmed
+- Evidence: 12 sections and execution key present
+### 13:11 KST — UPLOAD_ATTEMPTED
+- Task: DEQA-2026-10-15
+- Summary: Daily report delivery after empty duplicate search
+### 13:12 KST — MODIFIED
+- Task: DEQA-2026-10-15
+- Summary: Appended delivery receipt
+- Artifacts: C:\AleFrontier\learning\90-day-data-engineering-extreme-qa\reports\2026-10-15\report.md
+### 13:12 KST — MODIFIED
+- Task: DEQA-2026-10-15
+- Summary: Saved blocked and sent resume state
+- Artifacts: C:\AleFrontier\learning\90-day-data-engineering-extreme-qa\reports\2026-10-15\state.json
+### 13:12 KST — UPLOADED
+- Task: DEQA-2026-10-15
+- Summary: Delivery receipt saved
+- Evidence: Gmail 1a13dc2511575921 SENT; Notion 3faae940-8624-81dd-a3d9-e3b5d26278cf
+### 13:12 KST — VERIFIED
+- Task: DEQA-2026-10-15
+- Summary: Local receipt and state verified
+- Evidence: blocked/sent state and receipt matched; product tests unrun
+
+## 2026-10-16
+
+### 19:10 KST — UPLOAD_ATTEMPTED
+- Task: DEQA-2026-10-16
+- Summary: Daily checkpoint report creation after duplicate check
+### 19:12 KST — MODIFIED
+- Task: DEQA-2026-10-16
+- Summary: Saved checkpoint report
+- Artifacts: C:\AleFrontier\learning\90-day-data-engineering-extreme-qa\reports\2026-10-16\report.md
+### 19:12 KST — MODIFIED
+- Task: DEQA-2026-10-16
+- Summary: Saved checkpoint evidence
+- Artifacts: C:\AleFrontier\learning\90-day-data-engineering-extreme-qa\reports\2026-10-16\evidence.json
+### 19:12 KST — UPLOADED
+- Task: DEQA-2026-10-16
+- Summary: Notion report saved
+- Evidence: 3fbae940-8624-8160-91d4-c3c0d65ca3ca
+### 19:13 KST — VERIFIED
+- Task: DEQA-2026-10-16
+- Summary: Notion readback confirmed
+- Evidence: 12 sections and execution key present
+### 19:13 KST — UPLOAD_ATTEMPTED
+- Task: DEQA-2026-10-16
+- Summary: Daily report delivery after empty duplicate search
+### 19:13 KST — MODIFIED
+- Task: DEQA-2026-10-16
+- Summary: Appended receipt and save recovery note
+- Artifacts: C:\AleFrontier\learning\90-day-data-engineering-extreme-qa\reports\2026-10-16\report.md
+### 19:13 KST — MODIFIED
+- Task: DEQA-2026-10-16
+- Summary: Saved checkpoint resume state
+- Artifacts: C:\AleFrontier\learning\90-day-data-engineering-extreme-qa\reports\2026-10-16\state.json
+### 19:13 KST — UPLOADED
+- Task: DEQA-2026-10-16
+- Summary: Delivery receipt saved
+- Evidence: Gmail 1a14433843bdc678 SENT; Notion 3fbae940-8624-8160-91d4-c3c0d65ca3ca
+### 19:13 KST — VERIFIED
+- Task: DEQA-2026-10-16
+- Summary: Local state and receipt verified
+- Evidence: blocked/sent and actual receipt matched; product tests unrun
+
+## 2026-10-17
+
+### 01:39 KST — MODIFIED
+- Task: Megazone Game Sales application draft
+- Summary: Created task scope and acceptance criteria
+- Artifacts: specs/tasks/TASK-MEGAZONE-GAME-SALES-APPLICATION-DRAFT.md
+### 01:39 KST — MODIFIED
+- Task: Megazone Game Sales application draft
+- Summary: Created document builder from verified career facts
+- Artifacts: outputs/megazone_game_sales_20261017/build_application.py
+### 01:40 KST — MODIFIED
+- Task: Megazone Game Sales application draft
+- Summary: Generated editable resume and self introduction draft
+- Artifacts: outputs/megazone_game_sales_20261017/안성찬_메가존클라우드_Game_Sales_이력서_자기소개서_초안.docx
+### 01:40 KST — VERIFY_FAILED
+- Task: Megazone Game Sales application draft
+- Summary: DOCX render could not locate LibreOffice on PATH
+- Evidence: render_docx.py exit 1; soffice.exe absent from PATH, installed at C:\Program Files\LibreOffice\program
+### 01:40 KST — VERIFY_FAILED
+- Task: Megazone Game Sales application draft
+- Summary: DOCX render PATH override was superseded by bundled Python launcher
+- Evidence: render_docx.py exit 1; Python PATH omitted installed soffice.exe despite shell PATH override
+### 01:40 KST — VERIFY_FAILED
+- Task: Megazone Game Sales application draft
+- Summary: DOCX render reached LibreOffice but temp profile access was denied
+- Evidence: render_docx.py exit 1; temporary profile in AppData Local Temp denied by sandbox
+### 01:40 KST — VERIFY_FAILED
+- Task: Megazone Game Sales application draft
+- Summary: DOCX render temporary profile creation denied in workspace
+- Evidence: render_docx.py exit 1; Windows access denied creating XDG config inside workspace temp profile
+### 01:41 KST — MODIFIED
+- Task: Megazone Game Sales application draft
+- Summary: Removed defensive resume section and title border
+- Artifacts: outputs/megazone_game_sales_20261017/build_application.py
+### 01:41 KST — MODIFIED
+- Task: Megazone Game Sales application draft
+- Summary: Regenerated editable application draft
+- Artifacts: outputs/megazone_game_sales_20261017/안성찬_메가존클라우드_Game_Sales_이력서_자기소개서_초안.docx
+### 01:42 KST — MODIFIED
+- Task: Megazone Game Sales application draft
+- Summary: Rendered document for visual quality check
+- Artifacts: outputs/megazone_game_sales_20261017/render/안성찬_메가존클라우드_Game_Sales_이력서_자기소개서_초안.pdf
+### 01:42 KST — MODIFIED
+- Task: Megazone Game Sales application draft
+- Summary: Rendered document for visual quality check
+- Artifacts: outputs/megazone_game_sales_20261017/render/page-1.png
+### 01:42 KST — MODIFIED
+- Task: Megazone Game Sales application draft
+- Summary: Rendered document for visual quality check
+- Artifacts: outputs/megazone_game_sales_20261017/render/page-2.png
+### 01:42 KST — VERIFIED
+- Task: Megazone Game Sales application draft
+- Summary: DOCX rendered as two pages and visually inspected
+- Evidence: render_docx.py exit 0; 2 PNG pages; no clipping or missing text observed
+### 01:42 KST — VERIFIED
+- Task: Megazone Game Sales application draft
+- Summary: Harness check passed
+- Evidence: scripts/harness_check.ps1 exit 0; 10 required artifacts and policy links verified
+### 01:44 KST — VERIFY_FAILED
+- Task: Megazone Game Sales application draft
+- Summary: Repository verification failed in synthetic Git clone fixtures
+- Evidence: scripts/verify.ps1 exit 1; 288 passed, 5 setup errors in phi-worker/test_auto_commit_snapshot.py; git clone in temp returned 128
+### 01:45 KST — VERIFIED
+- Task: Megazone Game Sales application draft
+- Summary: Full repository verification passed on repeat
+- Evidence: scripts/verify.ps1 exit 0; 293 Python tests, 18 tests plus 1 isolated GUI test, 32 JS tests, 132 formula cases; first sandboxed run had 5 Git fixture errors
+### 01:46 KST — MODIFIED
+- Task: Megazone Game Sales application draft
+- Summary: Recorded completion evidence and remaining applicant review items
+- Artifacts: specs/tasks/TASK-MEGAZONE-GAME-SALES-APPLICATION-DRAFT.md
+### 01:47 KST — MODIFIED
+- Task: Megazone Game Sales application visual revision
+- Summary: Rendered existing resume reference for visual comparison
+- Artifacts: outputs/megazone_game_sales_20261017/reference_review/reference-page1.png
+### 01:47 KST — MODIFIED
+- Task: Megazone Game Sales application visual revision
+- Summary: Rendered recent resume reference for visual comparison
+- Artifacts: outputs/megazone_game_sales_20261017/reference_review/rush8-page1.png
+### 01:48 KST — MODIFIED
+- Task: Megazone Game Sales application visual revision
+- Summary: Applied reference-led typography and resume hierarchy
+- Artifacts: outputs/megazone_game_sales_20261017/build_application.py
+### 01:48 KST — MODIFIED
+- Task: Megazone Game Sales application visual revision
+- Summary: Regenerated editable resume and self introduction
+- Artifacts: outputs/megazone_game_sales_20261017/안성찬_메가존클라우드_Game_Sales_이력서_자기소개서_초안.docx
+### 01:48 KST — MODIFIED
+- Task: Megazone Game Sales application visual revision
+- Summary: Matched reference font for clearer body text
+- Artifacts: outputs/megazone_game_sales_20261017/build_application.py
+### 01:48 KST — MODIFIED
+- Task: Megazone Game Sales application visual revision
+- Summary: Regenerated DOCX with reference typography
+- Artifacts: outputs/megazone_game_sales_20261017/안성찬_메가존클라우드_Game_Sales_이력서_자기소개서_초안.docx
+### 01:49 KST — MODIFIED
+- Task: Megazone Game Sales application visual revision
+- Summary: Updated visual revision artifact
+- Artifacts: outputs/megazone_game_sales_20261017/render/안성찬_메가존클라우드_Game_Sales_이력서_자기소개서_초안.pdf
+### 01:49 KST — MODIFIED
+- Task: Megazone Game Sales application visual revision
+- Summary: Updated visual revision artifact
+- Artifacts: outputs/megazone_game_sales_20261017/render/page-1.png
+### 01:49 KST — MODIFIED
+- Task: Megazone Game Sales application visual revision
+- Summary: Updated visual revision artifact
+- Artifacts: outputs/megazone_game_sales_20261017/render/page-2.png
+### 01:49 KST — MODIFIED
+- Task: Megazone Game Sales application visual revision
+- Summary: Updated visual revision artifact
+- Artifacts: specs/tasks/TASK-MEGAZONE-GAME-SALES-APPLICATION-DRAFT.md
+### 01:49 KST — VERIFIED
+- Task: Megazone Game Sales application visual revision
+- Summary: Rendered and inspected both pages; confirmed text selection
+- Evidence: render_docx.py exit 0; 2 pages, PDF text 1518 characters; identity, KATKIT, Trinity Values, Trust and Growth present; no clipping observed
+### 01:49 KST — VERIFIED
+- Task: Megazone Game Sales application visual revision
+- Summary: Harness check passed
+- Evidence: scripts/harness_check.ps1 exit 0; 10 required artifacts and policy links verified
+### 01:50 KST — VERIFIED
+- Task: Megazone Game Sales application visual revision
+- Summary: Full repository verification passed after visual revision
+- Evidence: scripts/verify.ps1 exit 0; 293 core Python tests, 18 additional tests, 1 isolated GUI test, 32 JS tests, 132 formula parity cases
+### 01:53 KST — MODIFIED
+- Task: Megazone Game Sales resume references
+- Summary: Added verified portfolio reference workflow or document update
+- Artifacts: outputs/megazone_game_sales_20261017/build_application.py
+### 01:53 KST — MODIFIED
+- Task: Megazone Game Sales resume references
+- Summary: Added verified portfolio reference workflow or document update
+- Artifacts: skills/resume-ref-add/SKILL.md
+### 01:53 KST — MODIFIED
+- Task: Megazone Game Sales resume references
+- Summary: Added verified portfolio reference workflow or document update
+- Artifacts: specs/tasks/TASK-MEGAZONE-GAME-SALES-APPLICATION-DRAFT.md
+### 01:53 KST — MODIFIED
+- Task: Megazone Game Sales resume references
+- Summary: Added verified portfolio reference workflow or document update
+- Artifacts: AGENTS.md
+### 01:53 KST — MODIFIED
+- Task: Megazone Game Sales resume references
+- Summary: Rebuilt editable resume with verified portfolio hyperlink
+- Artifacts: outputs/megazone_game_sales_20261017/안성찬_메가존클라우드_Game_Sales_이력서_자기소개서_초안.docx
+### 01:53 KST — MODIFIED
+- Task: Megazone Game Sales resume references
+- Summary: Recorded portfolio link and visual verification evidence
+- Artifacts: specs/tasks/TASK-MEGAZONE-GAME-SALES-APPLICATION-DRAFT.md
+### 01:54 KST — VERIFIED
+- Task: Megazone Game Sales resume references
+- Summary: Harness check passed
+- Evidence: scripts/harness_check.ps1 exit 0: 10 required artifacts and policy links verified
+### 01:55 KST — VERIFIED
+- Task: Megazone Game Sales resume references
+- Summary: Full repository verification passed
+- Evidence: scripts/verify.ps1 exit 0: 32 JS, 132 formula parity, 293 core Python, 18 additional, and 1 isolated GUI tests passed
+### 02:07 KST — MODIFIED
+- Task: Megazone Game Sales Canva design revision
+- Summary: Applied Canva reference to resume design plan
+- Artifacts: outputs/megazone_game_sales_20261017/build_application.py
+### 02:07 KST — MODIFIED
+- Task: Megazone Game Sales Canva design revision
+- Summary: Applied Canva reference to resume design plan
+- Artifacts: specs/tasks/TASK-MEGAZONE-GAME-SALES-APPLICATION-DRAFT.md
+### 02:07 KST — MODIFIED
+- Task: Megazone Game Sales Canva design revision
+- Summary: Generated editable Canva-informed resume and self-introduction
+- Artifacts: outputs/megazone_game_sales_20261017/안성찬_메가존클라우드_Game_Sales_이력서_자기소개서_디자인개선.docx
+### 02:07 KST — MODIFIED
+- Task: Megazone Game Sales Canva design revision
+- Summary: Matched resume page size to A4 reference
+- Artifacts: outputs/megazone_game_sales_20261017/build_application.py
+### 02:07 KST — MODIFIED
+- Task: Megazone Game Sales Canva design revision
+- Summary: Rebuilt A4 editable resume
+- Artifacts: outputs/megazone_game_sales_20261017/안성찬_메가존클라우드_Game_Sales_이력서_자기소개서_디자인개선.docx
+### 02:08 KST — MODIFIED
+- Task: Megazone Game Sales Canva design revision
+- Summary: Recorded A4 render and link verification evidence
+- Artifacts: specs/tasks/TASK-MEGAZONE-GAME-SALES-APPLICATION-DRAFT.md
+### 02:08 KST — VERIFIED
+- Task: Megazone Game Sales Canva design revision
+- Summary: Harness check passed
+- Evidence: scripts/harness_check.ps1 exit 0: 10 required artifacts and policy links verified
+### 02:09 KST — VERIFIED
+- Task: Megazone Game Sales Canva design revision
+- Summary: Full repository verification passed
+- Evidence: scripts/verify.ps1 exit 0: 32 JS, 132 formula parity, 293 core Python, 18 additional, and 1 isolated GUI tests passed
+### 02:22 KST — MODIFIED
+- Task: Megazone Game Sales contact header
+- Summary: Added editable phone and email contact placeholders to design
+- Artifacts: outputs/megazone_game_sales_20261017/build_application.py
+### 02:22 KST — MODIFIED
+- Task: Megazone Game Sales contact header
+- Summary: Added editable phone and email contact placeholders to design
+- Artifacts: specs/tasks/TASK-MEGAZONE-GAME-SALES-APPLICATION-DRAFT.md
+### 02:22 KST — MODIFIED
+- Task: Megazone Game Sales contact header
+- Summary: Selected a new output file because prior design file was open
+- Artifacts: outputs/megazone_game_sales_20261017/build_application.py
+### 02:22 KST — MODIFIED
+- Task: Megazone Game Sales contact header
+- Summary: Generated editable resume with phone and email placeholders
+- Artifacts: outputs/megazone_game_sales_20261017/안성찬_메가존클라우드_Game_Sales_이력서_자기소개서_연락처입력란.docx
+### 02:22 KST — VERIFY_FAILED
+- Task: Megazone Game Sales contact header
+- Summary: First contact field check failed at console output
+- Evidence: DOCX check exited 1 when cp949 console could not print the envelope glyph; document assertions were not reached
+### 02:22 KST — VERIFIED
+- Task: Megazone Game Sales contact header
+- Summary: Contact field and hyperlink checks passed
+- Evidence: DOCX check exit 0: phone and email glyphs, editable placeholders, and portfolio hyperlink present; render_docx.py produced two visually inspected pages
+### 02:23 KST — MODIFIED
+- Task: Megazone Game Sales contact header
+- Summary: Recorded contact design and verification evidence
+- Artifacts: specs/tasks/TASK-MEGAZONE-GAME-SALES-APPLICATION-DRAFT.md
+### 02:23 KST — VERIFIED
+- Task: Megazone Game Sales contact header
+- Summary: Harness check passed
+- Evidence: scripts/harness_check.ps1 exit 0: 10 required artifacts and policy links verified
+### 02:24 KST — VERIFIED
+- Task: Megazone Game Sales contact header
+- Summary: Full repository verification passed
+- Evidence: scripts/verify.ps1 exit 0: 32 JS, 132 formula parity, 293 core Python, 18 additional, and 1 isolated GUI tests passed
+### 02:58 KST — MODIFIED
+- Task: 메가존 게임 세일즈 포트폴리오
+- Summary: 6쪽 포트폴리오 PDF 생성 스크립트 초안 저장
+- Artifacts: outputs/megazone_game_sales_20261017/build_portfolio.py
+- Next action: PDF 생성·렌더 검토
+### 02:59 KST — MODIFIED
+- Task: 메가존 게임 세일즈 포트폴리오
+- Summary: 6쪽 PDF 검토 초안 생성
+- Artifacts: outputs/megazone_game_sales_20261017/안성찬_메가존클라우드_Game_Sales_포트폴리오_검토초안.pdf
+- Next action: 페이지 렌더·내용 검수
+### 02:59 KST — MODIFIED
+- Task: 메가존 게임 세일즈 포트폴리오
+- Summary: 2쪽 머리글과 첫 행 겹침 수정
+- Artifacts: outputs/megazone_game_sales_20261017/build_portfolio.py
+- Next action: PDF 재생성·시각 확인
+### 02:59 KST — MODIFIED
+- Task: 메가존 게임 세일즈 포트폴리오
+- Summary: 겹침 수정 반영 PDF 재생성
+- Artifacts: outputs/megazone_game_sales_20261017/안성찬_메가존클라우드_Game_Sales_포트폴리오_검토초안.pdf
+- Next action: PDF 렌더·검증
+### 02:59 KST — VERIFIED
+- Task: 메가존 게임 세일즈 포트폴리오
+- Summary: Harness 정책·필수 산출물 확인
+- Evidence: scripts/harness_check.ps1 종료 0: 10 required artifacts and policy links verified
+- Next action: scripts/verify.ps1 실행
+### 03:00 KST — VERIFY_FAILED
+- Task: 메가존 게임 세일즈 포트폴리오
+- Summary: 전체 검증의 임시 Git clone fixture 5건 실패
+- Evidence: scripts/verify.ps1 종료 1: 288 passed, 5 errors; phi-worker/test_auto_commit_snapshot.py의 임시 저장소 git clone exit 128
+- Next action: 샌드박스 외부 권한으로 같은 검증 재실행
+### 03:01 KST — VERIFIED
+- Task: 메가존 게임 세일즈 포트폴리오
+- Summary: 전체 저장소 검증 통과
+- Evidence: scripts/verify.ps1 종료 0: 제품 게이트, JS 32건, 수식 132건, Python 293+18+1건 통과
+- Next action: PDF 초안 검토 후 Canva 제작 승인 확인
+### 12:12 KST — UPLOAD_ATTEMPTED
+- Task: DEQA-2026-10-17
+- Summary: Daily held report creation attempt
+### 12:13 KST — MODIFIED
+- Task: DEQA-2026-10-17
+- Summary: Saved held daily report
+- Artifacts: C:\AleFrontier\learning\90-day-data-engineering-extreme-qa\reports\2026-10-17\report.md
+### 12:13 KST — MODIFIED
+- Task: DEQA-2026-10-17
+- Summary: Saved query evidence
+- Artifacts: C:\AleFrontier\learning\90-day-data-engineering-extreme-qa\reports\2026-10-17\evidence.json
+### 12:13 KST — UPLOADED
+- Task: DEQA-2026-10-17
+- Summary: Notion report saved
+- Evidence: 3fcae940-8624-8169-957a-c71817cde4be
+### 12:14 KST — VERIFIED
+- Task: DEQA-2026-10-17
+- Summary: Notion readback confirmed
+- Evidence: 12 sections and execution key present
+### 12:14 KST — UPLOAD_ATTEMPTED
+- Task: DEQA-2026-10-17
+- Summary: Daily report delivery after empty duplicate search
+### 12:14 KST — MODIFIED
+- Task: DEQA-2026-10-17
+- Summary: Appended delivery receipt
+- Artifacts: C:\AleFrontier\learning\90-day-data-engineering-extreme-qa\reports\2026-10-17\report.md
+### 12:14 KST — MODIFIED
+- Task: DEQA-2026-10-17
+- Summary: Saved blocked and sent state
+- Artifacts: C:\AleFrontier\learning\90-day-data-engineering-extreme-qa\reports\2026-10-17\state.json
+### 12:14 KST — UPLOADED
+- Task: DEQA-2026-10-17
+- Summary: Delivery receipt saved
+- Evidence: Gmail 1a147da34a264188 SENT; Notion 3fcae940-8624-8169-957a-c71817cde4be
+### 12:14 KST — VERIFIED
+- Task: DEQA-2026-10-17
+- Summary: Local receipt and state verified
+- Evidence: blocked/sent and receipt matched; product tests unrun
+
+## 2026-10-18
+
+### 12:03 KST — UPLOAD_ATTEMPTED
+- Task: DEQA-2026-10-18
+- Summary: Create daily pending report after duplicate check
+### 12:04 KST — MODIFIED
+- Task: DEQA-2026-10-18
+- Summary: Saved daily blocked report
+- Artifacts: C:\AleFrontier\learning\90-day-data-engineering-extreme-qa\reports\2026-10-18\report.md
+### 12:04 KST — UPLOADED
+- Task: DEQA-2026-10-18
+- Summary: Report row created
+- Evidence: 3fdae940-8624-8141-b8de-c7a514adb21a
+### 12:04 KST — UPLOAD_ATTEMPTED
+- Task: DEQA-2026-10-18
+- Summary: Save report body
+### 12:05 KST — UPLOADED
+- Task: DEQA-2026-10-18
+- Summary: Notion body saved
+- Evidence: 3fdae940-8624-8141-b8de-c7a514adb21a
+### 12:05 KST — VERIFIED
+- Task: DEQA-2026-10-18
+- Summary: Notion report readback verified
+- Evidence: 12 sections and execution key present; Sent search empty
+### 12:05 KST — UPLOAD_ATTEMPTED
+- Task: DEQA-2026-10-18
+- Summary: Send authorized full daily report
+### 12:05 KST — MODIFIED
+- Task: DEQA-2026-10-18
+- Summary: Append delivery receipt
+- Artifacts: C:\AleFrontier\learning\90-day-data-engineering-extreme-qa\reports\2026-10-18\report.md
+### 12:05 KST — MODIFIED
+- Task: DEQA-2026-10-18
+- Summary: Saved resume state
+- Artifacts: C:\AleFrontier\learning\90-day-data-engineering-extreme-qa\reports\2026-10-18\state.json
+### 12:05 KST — MODIFIED
+- Task: DEQA-2026-10-18
+- Summary: Saved query and receipt evidence
+- Artifacts: C:\AleFrontier\learning\90-day-data-engineering-extreme-qa\reports\2026-10-18\evidence.json
+### 12:05 KST — UPLOADED
+- Task: DEQA-2026-10-18
+- Summary: Daily report sent and receipt saved
+- Evidence: Gmail SENT 1a14cf8642d396a5; Notion 3fdae940-8624-8141-b8de-c7a514adb21a
+### 12:05 KST — VERIFIED
+- Task: DEQA-2026-10-18
+- Summary: Local delivery state readback verified
+- Evidence: state and report receipt matched; functional tests unrun
+### 21:44 KST — MODIFIED
+- Task: 메가존클라우드 이력서 편집
+- Summary: 포트폴리오 및 검증 자료 섹션과 링크 제거한 수정본 저장
+- Artifacts: C:\AleFrontier\안성찬_메가존클라우드_이력서_포트폴리오제외.docx
+### 21:44 KST — VERIFY_FAILED
+- Task: 메가존클라우드 이력서 편집
+- Summary: DOCX 페이지 렌더링 실패
+- Evidence: render_docx.py: LibreOffice soffice.exe not found on PATH; temporary profile access denied
+- Next action: 대체 렌더링 수단 확인
+### 21:45 KST — MODIFIED
+- Task: 메가존클라우드 이력서 편집
+- Summary: 검증한 수정본을 원본 문서와 같은 폴더에 저장
+- Artifacts: C:\Users\ahnse\OneDrive\바탕 화면\입사 지원\2026_10\[메가존클라우드] AWS Cloud Game Sales\안성찬_메가존클라우드_이력서_포트폴리오제외.docx
+### 21:45 KST — VERIFIED
+- Task: 메가존클라우드 이력서 편집
+- Summary: 수정본 내용과 페이지 구성 검증
+- Evidence: 원본 대비 대상 문단 2개만 제거, 나머지 30개 문단 동일, 자기소개서 페이지 구분 유지, 저장본 SHA-256 일치, PDF 2페이지 시각 점검 완료
+### 21:50 KST — MODIFIED
+- Task: 메가존클라우드 이력서 인증 및 수료 추가
+- Summary: 첨부 이미지에 표시된 5개 인증 및 수료 항목을 이력서 수정 초안에 추가
+- Artifacts: C:\AleFrontier\_megazone_certs_draft.docx
+### 21:50 KST — MODIFIED
+- Task: 메가존클라우드 이력서 인증 및 수료 추가
+- Summary: 5개 인증 및 수료 항목이 들어간 최종 수정본을 원본 폴더에 저장
+- Artifacts: C:\Users\ahnse\OneDrive\바탕 화면\입사 지원\2026_10\[메가존클라우드] AWS Cloud Game Sales\안성찬_메가존클라우드_이력서_인증수료추가.docx
+### 21:50 KST — VERIFIED
+- Task: 메가존클라우드 이력서 인증 및 수료 추가
+- Summary: 저장본 문단 및 렌더링 검증
+- Evidence: 5개 항목과 제목 삽입, 기존 문단 동일, 포트폴리오 섹션 제외 유지, 페이지 구분 유지, 저장본 SHA-256 일치, PDF 2페이지 시각 점검 완료
+### 22:37 KST — MODIFIED
+- Task: 메가존클라우드 포트폴리오 수정
+- Summary: 원본 PPTX를 작업용으로 복사
+- Artifacts: C:\AleFrontier\_megazone_portfolio_source.pptx
+### 22:40 KST — MODIFIED
+- Task: 메가존클라우드 포트폴리오 수정
+- Summary: 연락처 자리표시자 삭제, 가상 영업 계획과 필요한 기능 보강, 7장 실제 협업 경험으로 전면 교체, 5장 문구 수정
+- Artifacts: C:\AleFrontier\_megazone_portfolio_revised_draft.pptx
+### 22:41 KST — MODIFIED
+- Task: 메가존클라우드 포트폴리오 수정
+- Summary: 4장 겹침과 3·5장 출처 과밀 수정, 7장 패널 모서리 조정
+- Artifacts: C:\AleFrontier\_megazone_portfolio_revised_v2.pptx
+### 22:42 KST — VERIFIED
+- Task: 메가존클라우드 포트폴리오 수정
+- Summary: PPTX 패키지 무결성 검사
+- Evidence: inspect_presentation_package_integrity.py --fail-on-findings: exit 0, finding_count 0, slide_count 8
+### 22:42 KST — VERIFIED
+- Task: 메가존클라우드 포트폴리오 수정
+- Summary: 슬라이드 배치 검사
+- Evidence: inspect_presentation_layout_geometry.py --expected-slide-count 8 --expected-slide-size-emu 9144000,5143500 --validate-heading-fit --fail-on-findings: exit 0, findings 0, warnings 0
+### 22:43 KST — MODIFIED
+- Task: MegazoneCloud Game Sales portfolio
+- Summary: Improved slide footnotes and source links
+- Artifacts: C:\AleFrontier\_megazone_portfolio_final_draft.pptx
+### 22:44 KST — VERIFIED
+- Task: MegazoneCloud Game Sales portfolio
+- Summary: package validation
+- Artifacts: C:\AleFrontier\_megazone_portfolio_final_draft.pptx
+- Evidence: exit code 0; package checker result
+### 22:44 KST — VERIFIED
+- Task: MegazoneCloud Game Sales portfolio
+- Summary: layout validation
+- Artifacts: C:\AleFrontier\_megazone_portfolio_final_draft.pptx
+- Evidence: exit code 0; layout checker result
+### 22:44 KST — MODIFIED
+- Task: MegazoneCloud Game Sales portfolio
+- Summary: Saved revised portfolio separately
+- Artifacts: C:\Users\ahnse\OneDrive\바탕 화면\입사 지원\2026_10\[메가존클라우드] AWS Cloud Game Sales\안성찬_메가존클라우드_Game_Sales_포트폴리오_수정본.pptx
+### 22:44 KST — VERIFIED
+- Task: MegazoneCloud Game Sales portfolio
+- Summary: Confirmed source and destination SHA256 match
+- Artifacts: C:\Users\ahnse\OneDrive\바탕 화면\입사 지원\2026_10\[메가존클라우드] AWS Cloud Game Sales\안성찬_메가존클라우드_Game_Sales_포트폴리오_수정본.pptx
+- Evidence: SHA256 46B5B4E3358BE0D5DF425E0AA34829794BEC6A496C6A484DC60B93858973EC95
+### 22:46 KST — MODIFIED
+- Task: MegazoneCloud Game Sales portfolio v3
+- Summary: Copied current portfolio into workspace for revision
+- Artifacts: C:\AleFrontier\_megazone_portfolio_v3_source.pptx
+### 22:48 KST — MODIFIED
+- Task: MegazoneCloud Game Sales portfolio v3
+- Summary: Revised customer discovery and KATKIT experience slides
+- Artifacts: C:\AleFrontier\_megazone_portfolio_v3_draft.pptx
+### 22:49 KST — MODIFIED
+- Task: MegazoneCloud Game Sales portfolio v3
+- Summary: Clarified AWS and MSP roles and preserved KATKIT request wording
+- Artifacts: C:\AleFrontier\_megazone_portfolio_v3_final_draft.pptx
+### 22:49 KST — MODIFIED
+- Task: MegazoneCloud Game Sales portfolio v3
+- Summary: Polished experience wording for final release
+- Artifacts: C:\AleFrontier\_megazone_portfolio_v3_release.pptx
+### 22:49 KST — VERIFIED
+- Task: MegazoneCloud Game Sales portfolio v3
+- Summary: package validation
+- Artifacts: C:\AleFrontier\_megazone_portfolio_v3_release.pptx
+- Evidence: exit code 0; package checker result
+### 22:49 KST — VERIFIED
+- Task: MegazoneCloud Game Sales portfolio v3
+- Summary: layout validation
+- Artifacts: C:\AleFrontier\_megazone_portfolio_v3_release.pptx
+- Evidence: exit code 0; layout checker result
+### 22:50 KST — VERIFY_FAILED
+- Task: MegazoneCloud Game Sales portfolio v3
+- Summary: Content and unchanged-slide assertions
+- Artifacts: C:\AleFrontier\_megazone_portfolio_v3_release.pptx
+- Evidence: exit code 1; Traceback (most recent call last):   File "<stdin>", line 10, in <module> AssertionError: ppt/slides/slide5.xml
+### 22:50 KST — VERIFIED
+- Task: MegazoneCloud Game Sales portfolio v3
+- Summary: Content and unchanged-slide assertions
+- Artifacts: C:\AleFrontier\_megazone_portfolio_v3_release.pptx
+- Evidence: exit code 0; PASS: 8 slides; slides 1-5 and 8 keep shape geometry and text; required edits on 6-7 present
+### 22:50 KST — VERIFIED
+- Task: MegazoneCloud Game Sales portfolio v3
+- Summary: PDF rendering
+- Artifacts: C:\AleFrontier\_megazone_portfolio_v3_release.pptx
+- Evidence: exit code 0; PASS: 8-page PDF render, revised slides rasterized
+### 22:50 KST — MODIFIED
+- Task: MegazoneCloud Game Sales portfolio v3
+- Summary: Saved revised portfolio separately
+- Artifacts: C:\Users\ahnse\OneDrive\바탕 화면\입사 지원\2026_10\[메가존클라우드] AWS Cloud Game Sales\안성찬_메가존클라우드_Game_Sales_포트폴리오_보완본.pptx
+### 22:50 KST — VERIFIED
+- Task: MegazoneCloud Game Sales portfolio v3
+- Summary: Confirmed source and destination SHA256 match
+- Artifacts: C:\Users\ahnse\OneDrive\바탕 화면\입사 지원\2026_10\[메가존클라우드] AWS Cloud Game Sales\안성찬_메가존클라우드_Game_Sales_포트폴리오_보완본.pptx
+- Evidence: SHA256 54FEE33ABA804E52722D61E74B5A3710AB15EDE096D2DBF62632516D3D5B9BEE
+### 23:10 KST — MODIFIED
+- Task: MegazoneCloud Game Sales portfolio restructure
+- Summary: Copied current portfolio to workspace
+- Artifacts: C:\AleFrontier\_megazone_restructure_source.pptx
+### 23:14 KST — MODIFIED
+- Task: 메가존클라우드 Game Sales 포트폴리오 재구성
+- Summary: 8장 PPTX의 문구와 넥슨 공개 사례 분석을 재구성
+- Artifacts: C:\AleFrontier\_megazone_restructure_draft.pptx
+### 23:15 KST — VERIFIED
+- Task: 메가존클라우드 Game Sales 포트폴리오 재구성
+- Summary: PPTX 패키지 구조 검사 통과: 8장, 발견 사항 0건
+- Artifacts: C:\AleFrontier\_megazone_restructure_draft.pptx
+- Evidence: inspect_presentation_package_integrity.py --fail-on-findings: status pass, finding_count 0
+### 23:15 KST — VERIFIED
+- Task: 메가존클라우드 Game Sales 포트폴리오 재구성
+- Summary: 슬라이드 배치 검사 통과: 8장, 발견 사항과 경고 0건
+- Artifacts: C:\AleFrontier\_megazone_restructure_draft.pptx
+- Evidence: inspect_presentation_layout_geometry.py --expected-slide-count 8 --validate-heading-fit --fail-on-findings: finding_count 0, warning_count 0
+### 23:15 KST — MODIFIED
+- Task: 메가존클라우드 Game Sales 포트폴리오 재구성
+- Summary: 지원 폴더에 8장 재구성본을 별도 PPTX로 저장
+- Artifacts: C:\Users\ahnse\OneDrive\바탕 화면\입사 지원\2026_10\[메가존클라우드] AWS Cloud Game Sales\안성찬_메가존클라우드_Game_Sales_포트폴리오_재구성본.pptx
+### 23:15 KST — VERIFIED
+- Task: 메가존클라우드 Game Sales 포트폴리오 재구성
+- Summary: 지원 폴더 최종본이 검증된 워크스페이스 파일과 동일함을 확인
+- Artifacts: C:\Users\ahnse\OneDrive\바탕 화면\입사 지원\2026_10\[메가존클라우드] AWS Cloud Game Sales\안성찬_메가존클라우드_Game_Sales_포트폴리오_재구성본.pptx
+- Evidence: SHA256 원본 및 복사본 일치: 6311812339EFA14228BEC266A4A62050F8B695D57042295B585C7A69853A0372
+### 23:19 KST — MODIFIED
+- Task: 메가존클라우드 포트폴리오 가독성 개선
+- Summary: 보조 글자 대비·크기 조정, 밀집 문구 축약, 8장 PPTX 수정
+- Artifacts: C:\AleFrontier\_portfolio_readability_draft.pptx
+### 23:21 KST — VERIFIED
+- Task: 메가존클라우드 포트폴리오 가독성 개선
+- Summary: PPTX 패키지 구조 검사 통과
+- Artifacts: C:\AleFrontier\_portfolio_readability_draft.pptx
+- Evidence: inspect_presentation_package_integrity.py --fail-on-findings: status pass, 8 slides, finding_count 0
+### 23:21 KST — VERIFIED
+- Task: 메가존클라우드 포트폴리오 가독성 개선
+- Summary: PPTX 배치 및 제목 맞춤 검사 통과
+- Artifacts: C:\AleFrontier\_portfolio_readability_draft.pptx
+- Evidence: inspect_presentation_layout_geometry.py --expected-slide-count 8 --validate-heading-fit --fail-on-findings: finding_count 0, warning_count 0
+### 23:22 KST — MODIFIED
+- Task: 메가존클라우드 포트폴리오 가독성 개선
+- Summary: 최종본 출처·각주 확대 및 7장 문단 간격 보정
+- Artifacts: C:\AleFrontier\_portfolio_readability_draft.pptx
+### 23:22 KST — VERIFIED
+- Task: 메가존클라우드 포트폴리오 가독성 개선
+- Summary: 최종 PPTX 패키지 구조 검사 통과
+- Artifacts: C:\AleFrontier\_portfolio_readability_draft.pptx
+- Evidence: inspect_presentation_package_integrity.py --fail-on-findings: status pass, slide_count 8, finding_count 0
+### 23:22 KST — VERIFIED
+- Task: 메가존클라우드 포트폴리오 가독성 개선
+- Summary: 최종 PPTX 배치 및 제목 맞춤 검사 통과
+- Artifacts: C:\AleFrontier\_portfolio_readability_draft.pptx
+- Evidence: inspect_presentation_layout_geometry.py --expected-slide-count 8 --validate-heading-fit --fail-on-findings: finding_count 0, warning_count 0
+### 23:23 KST — MODIFIED
+- Task: 메가존클라우드 포트폴리오 가독성 개선
+- Summary: 지원 폴더에 가독성 개선본 PPTX 저장
+- Artifacts: C:\Users\ahnse\OneDrive\바탕 화면\입사 지원\2026_10\[메가존클라우드] AWS Cloud Game Sales\안성찬_메가존클라우드_Game_Sales_포트폴리오_가독성개선본.pptx
+### 23:23 KST — VERIFIED
+- Task: 메가존클라우드 포트폴리오 가독성 개선
+- Summary: 지원 폴더 최종본 SHA256이 검증된 수정본과 일치
+- Artifacts: C:\Users\ahnse\OneDrive\바탕 화면\입사 지원\2026_10\[메가존클라우드] AWS Cloud Game Sales\안성찬_메가존클라우드_Game_Sales_포트폴리오_가독성개선본.pptx
+- Evidence: SHA256 source=destination 413FCE77E8F568FC51A44F0BA06708773A5B0F76FF0FB4607CD9D5C1C61A03D1
+### 23:29 KST — MODIFIED
+- Task: 메가존클라우드 포트폴리오 폰트·문서 규칙 점검
+- Summary: 한글·영문 글꼴을 명시적으로 통일하고 4·5·7장 문구와 배치를 수정
+- Artifacts: C:\AleFrontier\_megazone_readability2_draft.pptx
+### 23:31 KST — VERIFIED
+- Task: 메가존클라우드 포트폴리오 폰트·문서 규칙 점검
+- Summary: 8장 113개 표시 텍스트의 글꼴 통일과 실제·공개·가상 구분 확인
+- Artifacts: C:\AleFrontier\_megazone_readability2_draft.pptx
+- Evidence: python-pptx audit PASS: visible_runs=113, Malgun Gothic+EastAsian on all runs, 30% claim only slide 3, actual/virtual labels present
+### 23:31 KST — VERIFIED
+- Task: 메가존클라우드 포트폴리오 폰트·문서 규칙 점검
+- Summary: PPTX 패키지 무결성 검사 통과
+- Artifacts: C:\AleFrontier\_megazone_readability2_draft.pptx
+- Evidence: inspect_presentation_package_integrity.py --fail-on-findings: status pass, slide_count 8, finding_count 0
+### 23:32 KST — VERIFIED
+- Task: 메가존클라우드 포트폴리오 폰트·문서 규칙 점검
+- Summary: PPTX 배치·제목 맞춤 검사 통과
+- Artifacts: C:\AleFrontier\_megazone_readability2_draft.pptx
+- Evidence: inspect_presentation_layout_geometry.py --expected-slide-count 8 --validate-heading-fit --fail-on-findings: finding_count 0, warning_count 0
+### 23:32 KST — MODIFIED
+- Task: 메가존클라우드 포트폴리오 폰트·문서 규칙 점검
+- Summary: 지원 폴더에 폰트 수정본을 별도 PPTX로 저장
+- Artifacts: C:\Users\ahnse\OneDrive\바탕 화면\입사 지원\2026_10\[메가존클라우드] AWS Cloud Game Sales\안성찬_메가존클라우드_Game_Sales_포트폴리오_폰트수정본.pptx
+### 23:32 KST — VERIFIED
+- Task: 메가존클라우드 포트폴리오 폰트·문서 규칙 점검
+- Summary: 지원 폴더 최종본과 검증 파일의 SHA256 일치
+- Artifacts: C:\Users\ahnse\OneDrive\바탕 화면\입사 지원\2026_10\[메가존클라우드] AWS Cloud Game Sales\안성찬_메가존클라우드_Game_Sales_포트폴리오_폰트수정본.pptx
+- Evidence: SHA256 source=destination 5073BE0A89B07AF59A80D0ABF686E7C76C43066A6CBEB82DC7B0185128701CB1
+### 23:35 KST — MODIFIED
+- Task: 메가존클라우드 포트폴리오 2장 텍스트 넘침 수정
+- Summary: 2장 세 카드 문구 축약, 텍스트 상자 폭과 높이·줄간격 보정
+- Artifacts: C:\AleFrontier\_megazone_slide2fix_draft.pptx
+### 23:35 KST — VERIFIED
+- Task: 메가존클라우드 포트폴리오 2장 텍스트 넘침 수정
+- Summary: 수정 범위와 세 카드 텍스트 상자 경계·본문 크기 확인
+- Artifacts: C:\AleFrontier\_megazone_slide2fix_draft.pptx
+- Evidence: python-pptx audit PASS: 8 slides, other slide text unchanged, all 3 card text boxes inside cards, body 15 pt
+### 23:36 KST — VERIFIED
+- Task: 메가존클라우드 포트폴리오 2장 텍스트 넘침 수정
+- Summary: PPTX 패키지 무결성 검사 통과
+- Artifacts: C:\AleFrontier\_megazone_slide2fix_draft.pptx
+- Evidence: inspect_presentation_package_integrity.py --fail-on-findings: status pass, 8 slides, finding_count 0
+### 23:36 KST — VERIFIED
+- Task: 메가존클라우드 포트폴리오 2장 텍스트 넘침 수정
+- Summary: PPTX 배치 및 제목 맞춤 검사 통과
+- Artifacts: C:\AleFrontier\_megazone_slide2fix_draft.pptx
+- Evidence: inspect_presentation_layout_geometry.py --expected-slide-count 8 --validate-heading-fit --fail-on-findings: finding_count 0, warning_count 0
+### 23:36 KST — MODIFIED
+- Task: 메가존클라우드 포트폴리오 2장 텍스트 넘침 수정
+- Summary: 주석 대상 폰트수정본 PPTX에 2장 카드 넘침 수정 반영
+- Artifacts: C:\Users\ahnse\OneDrive\바탕 화면\입사 지원\2026_10\[메가존클라우드] AWS Cloud Game Sales\안성찬_메가존클라우드_Game_Sales_포트폴리오_폰트수정본.pptx
+### 23:36 KST — VERIFIED
+- Task: 메가존클라우드 포트폴리오 2장 텍스트 넘침 수정
+- Summary: 수정된 대상 파일이 검증된 초안과 동일함을 확인
+- Artifacts: C:\Users\ahnse\OneDrive\바탕 화면\입사 지원\2026_10\[메가존클라우드] AWS Cloud Game Sales\안성찬_메가존클라우드_Game_Sales_포트폴리오_폰트수정본.pptx
+- Evidence: SHA256 source=destination AB8D36198D7EE469EFCF523A56008813BB6D1438F1389610471E9D25CFAC2D0D
+### 23:40 KST — MODIFIED
+- Task: 메가존클라우드 포트폴리오 3장 카드 정렬
+- Summary: 3장 여섯 카드를 동일한 크기와 내부 여백으로 정렬
+- Artifacts: C:\AleFrontier\_megazone_slide3cards_draft.pptx
+### 23:40 KST — VERIFIED
+- Task: 메가존클라우드 포트폴리오 3장 카드 정렬
+- Summary: 8장 텍스트 보존, 3장 여섯 카드 크기·안쪽 여백 일치 확인
+- Artifacts: C:\AleFrontier\_megazone_slide3cards_draft.pptx
+- Evidence: python-pptx audit PASS: 8 slides text unchanged; 6 card geometry/padding identical; text boxes within cards
+### 23:40 KST — VERIFIED
+- Task: MegazoneCloud Game Sales portfolio slide 3 card alignment
+- Summary: PPTX package integrity validator passed: 8 slides, 0 findings.
+- Artifacts: C:\AleFrontier\_megazone_slide3cards_draft.pptx
+- Evidence: validate_pptx.py status pass; slide_count 8; finding_count 0
+### 23:41 KST — VERIFIED
+- Task: MegazoneCloud Game Sales portfolio slide 3 card alignment
+- Summary: PPTX layout geometry validator passed: 8 slides, 0 findings, 0 warnings.
+- Artifacts: C:\AleFrontier\_megazone_slide3cards_draft.pptx
+- Evidence: inspect_presentation_layout_geometry.py --validate-heading-fit --fail-on-findings: finding_count 0; warning_count 0
+### 23:41 KST — MODIFIED
+- Task: MegazoneCloud Game Sales portfolio slide 3 card alignment
+- Summary: Updated annotated PPTX: six slide 3 cards now use equal dimensions and consistent heading/body padding.
+- Artifacts: C:\Users\ahnse\OneDrive\바탕 화면\입사 지원\2026_10\[메가존클라우드] AWS Cloud Game Sales\안성찬_메가존클라우드_Game_Sales_포트폴리오_폰트수정본.pptx
+### 23:41 KST — VERIFIED
+- Task: MegazoneCloud Game Sales portfolio slide 3 card alignment
+- Summary: Updated source PPTX SHA256 matches verified draft.
+- Artifacts: C:\Users\ahnse\OneDrive\바탕 화면\입사 지원\2026_10\[메가존클라우드] AWS Cloud Game Sales\안성찬_메가존클라우드_Game_Sales_포트폴리오_폰트수정본.pptx
+- Evidence: SHA256 B3C40E10D1D610045550BC7C9AC743D06957986A4D73A4B124CE1A1D578FE714 matched source and destination
+### 23:44 KST — MODIFIED
+- Task: MegazoneCloud portfolio opening issue
+- Summary: Saved local workspace PPTX copy for direct opening.
+- Artifacts: C:\AleFrontier\안성찬_메가존클라우드_Game_Sales_포트폴리오_수정본.pptx
+### 23:44 KST — MODIFIED
+- Task: MegazoneCloud portfolio opening issue
+- Summary: Exported 8-page PDF preview from PPTX.
+- Artifacts: C:\AleFrontier\안성찬_메가존클라우드_Game_Sales_포트폴리오_수정본.pdf
+### 23:44 KST — VERIFIED
+- Task: MegazoneCloud portfolio opening issue
+- Summary: PPTX ZIP check passed: 53 entries, 0 corrupt entries, 8 slides.
+- Artifacts: C:\AleFrontier\안성찬_메가존클라우드_Game_Sales_포트폴리오_수정본.pptx
+- Evidence: ZIP testzip None; SHA256 identical to OneDrive source
+### 23:44 KST — VERIFY_FAILED
+- Task: MegazoneCloud portfolio opening issue
+- Summary: Initial PDF page-count check could not run because fitz module was unavailable; artifact was not implicated.
+- Artifacts: C:\AleFrontier\안성찬_메가존클라우드_Game_Sales_포트폴리오_수정본.pdf
+- Evidence: ModuleNotFoundError: No module named fitz
+### 23:44 KST — VERIFIED
+- Task: MegazoneCloud portfolio opening issue
+- Summary: Alternative pypdf check passed: 8-page PDF created and readable.
+- Artifacts: C:\AleFrontier\안성찬_메가존클라우드_Game_Sales_포트폴리오_수정본.pdf
+- Evidence: PdfReader pages 8
+
+## 2026-10-19
+
+### 09:02 KST — UPLOAD_ATTEMPTED
+- Task: DEQA-2026-10-19
+- Summary: Create daily report after duplicate checks
+### 09:03 KST — MODIFIED
+- Task: DEQA-2026-10-19
+- Summary: Saved retrospective report
+- Artifacts: C:\AleFrontier\learning\90-day-data-engineering-extreme-qa\reports\2026-10-19\report.md
+### 09:03 KST — MODIFIED
+- Task: DEQA-2026-10-19
+- Summary: Saved actual query and weekly state evidence
+- Artifacts: C:\AleFrontier\learning\90-day-data-engineering-extreme-qa\reports\2026-10-19\evidence.json
+### 09:03 KST — MODIFIED
+- Task: DEQA-2026-10-19
+- Summary: Append D42 evidence retrospective
+- Artifacts: learning\90-day-data-engineering-extreme-qa\01-project-plan.md
+### 09:03 KST — MODIFIED
+- Task: DEQA-2026-10-19
+- Summary: Append D42 evidence retrospective
+- Artifacts: learning\90-day-data-engineering-extreme-qa\02-technical-analysis.md
+### 09:03 KST — MODIFIED
+- Task: DEQA-2026-10-19
+- Summary: Append D42 evidence retrospective
+- Artifacts: learning\90-day-data-engineering-extreme-qa\03-implementation-plan.md
+### 09:03 KST — VERIFIED
+- Task: DEQA-2026-10-19
+- Summary: Three retrospective sections read back
+- Evidence: D42 section present in all three planning documents; functional tests unrun
+### 09:03 KST — UPLOADED
+- Task: DEQA-2026-10-19
+- Summary: Report row created
+- Evidence: 3feae940-8624-81a1-9197-d26823fc351a
+### 09:03 KST — UPLOAD_ATTEMPTED
+- Task: DEQA-2026-10-19
+- Summary: Save detailed report body
+### 09:03 KST — UPLOADED
+- Task: DEQA-2026-10-19
+- Summary: Notion body saved
+- Evidence: 3feae940-8624-81a1-9197-d26823fc351a
+### 09:03 KST — VERIFIED
+- Task: DEQA-2026-10-19
+- Summary: Report readback verified
+- Evidence: 12 sections and key present; Sent search empty
+### 09:03 KST — UPLOAD_ATTEMPTED
+- Task: DEQA-2026-10-19
+- Summary: Send authorized full report
+### 09:04 KST — MODIFIED
+- Task: DEQA-2026-10-19
+- Summary: Append delivery receipt
+- Artifacts: C:\AleFrontier\learning\90-day-data-engineering-extreme-qa\reports\2026-10-19\report.md
+### 09:04 KST — MODIFIED
+- Task: DEQA-2026-10-19
+- Summary: Saved resume state
+- Artifacts: C:\AleFrontier\learning\90-day-data-engineering-extreme-qa\reports\2026-10-19\state.json
+### 09:04 KST — UPLOADED
+- Task: DEQA-2026-10-19
+- Summary: Report sent and receipt stored
+- Evidence: Gmail SENT 1a151789e7608d68; Notion 3feae940-8624-81a1-9197-d26823fc351a
+### 09:04 KST — VERIFIED
+- Task: DEQA-2026-10-19
+- Summary: Local receipt readback verified
+- Evidence: Report and state IDs matched; functional tests unrun
+
+## 2026-10-20
+
+### 11:21 KST — UPLOAD_ATTEMPTED
+- Task: DEQA-2026-10-20
+- Summary: Create daily report after duplicate checks
+### 11:22 KST — MODIFIED
+- Task: DEQA-2026-10-20
+- Summary: Saved blocked daily report
+- Artifacts: C:\AleFrontier\learning\90-day-data-engineering-extreme-qa\reports\2026-10-20\report.md
+### 11:22 KST — MODIFIED
+- Task: DEQA-2026-10-20
+- Summary: Saved query and local evidence
+- Artifacts: C:\AleFrontier\learning\90-day-data-engineering-extreme-qa\reports\2026-10-20\evidence.json
+### 11:22 KST — UPLOADED
+- Task: DEQA-2026-10-20
+- Summary: Report row created
+- Evidence: 3ffae940-8624-8136-84f5-de5a6c07fc46
+### 11:22 KST — UPLOAD_ATTEMPTED
+- Task: DEQA-2026-10-20
+- Summary: Save detailed report
+### 11:23 KST — UPLOADED
+- Task: DEQA-2026-10-20
+- Summary: Report body saved
+- Evidence: 3ffae940-8624-8136-84f5-de5a6c07fc46
+### 11:23 KST — VERIFIED
+- Task: DEQA-2026-10-20
+- Summary: Report readback verified
+- Evidence: 12 sections and key present; Sent query empty
+### 11:23 KST — UPLOAD_ATTEMPTED
+- Task: DEQA-2026-10-20
+- Summary: Send authorized full report
+### 11:23 KST — MODIFIED
+- Task: DEQA-2026-10-20
+- Summary: Append delivery receipt
+- Artifacts: C:\AleFrontier\learning\90-day-data-engineering-extreme-qa\reports\2026-10-20\report.md
+### 11:23 KST — MODIFIED
+- Task: DEQA-2026-10-20
+- Summary: Saved resume state
+- Artifacts: C:\AleFrontier\learning\90-day-data-engineering-extreme-qa\reports\2026-10-20\state.json
+### 11:23 KST — UPLOADED
+- Task: DEQA-2026-10-20
+- Summary: Report sent and receipt stored
+- Evidence: Gmail SENT 1a1571ee7a3271b1; Notion 3ffae940-8624-8136-84f5-de5a6c07fc46
+### 11:23 KST — VERIFIED
+- Task: DEQA-2026-10-20
+- Summary: Local receipt readback verified
+- Evidence: Report and state IDs matched; functional tests unrun
+### 14:17 KST — MODIFIED
+- Task: 2026-10-20 job posting audit
+- Summary: Created reviewed job listing report
+- Artifacts: job-hunt-skill-20261020.html
+### 14:17 KST — VERIFIED
+- Task: 2026-10-20 job posting audit
+- Summary: Report static validation passed
+- Evidence: node inline JavaScript parse and 21 row/link count passed
+### 14:18 KST — VERIFIED
+- Task: 2026-10-20 job posting audit
+- Summary: Harness check passed
+- Evidence: scripts/harness_check.ps1 exit 0; 10 required artifacts and policy links verified
+### 14:19 KST — VERIFY_FAILED
+- Task: 2026-10-20 job posting audit
+- Summary: Repository verification hit sandbox Git clone errors
+- Evidence: scripts/verify.ps1 exit 1; 288 passed, 5 setup errors in test_auto_commit_snapshot.py when cloning under AppData Local Temp
+### 14:19 KST — MODIFIED
+- Task: 2026-10-20 job posting audit
+- Summary: Ensure isolated temp directory exists before verification
+- Artifacts: scripts/verify.ps1
+### 14:19 KST — VERIFIED
+- Task: 2026-10-20 job posting audit
+- Summary: Harness check passed after temp fix
+- Evidence: scripts/harness_check.ps1 exit 0; 10 artifacts and policy links verified
+### 14:20 KST — VERIFY_FAILED
+- Task: 2026-10-20 job posting audit
+- Summary: Verification still blocked by Git for Windows shell pipe access
+- Evidence: scripts/verify.ps1 exit 1; 288 passed, 5 Git clone setup errors; manual git clone reports sh.exe could not create signal pipe Win32 error 5
+### 14:21 KST — MODIFIED
+- Task: 2026-10-20 job posting audit
+- Summary: Restored verification script after Git shell permission diagnosis
+- Artifacts: scripts/verify.ps1
+### 14:22 KST — VERIFIED
+- Task: 2026-10-20 job posting audit
+- Summary: Full repository verification passed with Git clone access
+- Evidence: scripts/verify.ps1 exit 0; product gate, 293 non-Studio tests, 18 Studio tests and 1 isolated GUI test passed
+### 14:23 KST — MODIFIED
+- Task: 2026-10-20 job posting audit
+- Summary: Moved conflicting DiveEdge listing to hold section
+- Artifacts: job-hunt-skill-20261020.html
+### 14:23 KST — VERIFIED
+- Task: 2026-10-20 job posting audit
+- Summary: Revised report static validation passed
+- Evidence: node inline JavaScript parse and 20 row/link count passed
+### 14:23 KST — VERIFIED
+- Task: 2026-10-20 job posting audit
+- Summary: Harness check passed for revised report
+- Evidence: scripts/harness_check.ps1 exit 0; 10 artifacts and policy links verified
+### 14:24 KST — VERIFIED
+- Task: 2026-10-20 job posting audit
+- Summary: Final repository verification passed
+- Evidence: scripts/verify.ps1 exit 0; product gate plus 293 non-Studio, 18 Studio, and 1 isolated GUI tests passed
+### 14:32 KST — UPLOAD_ATTEMPTED
+- Task: 2026-10-20 Notion job posting update
+- Summary: Submitted Notion page content and title updates
+- Artifacts: https://app.notion.com/p/3f7ae9408624817c9708dfb2675a08a8
+### 14:32 KST — MODIFIED
+- Task: 2026-10-20 Notion job posting update
+- Summary: Updated current job list and retained prior list as archive
+- Artifacts: https://app.notion.com/p/3f7ae9408624817c9708dfb2675a08a8
+### 14:33 KST — UPLOADED
+- Task: 2026-10-20 Notion job posting update
+- Summary: Notion page update confirmed by readback
+- Artifacts: https://app.notion.com/p/3f7ae9408624817c9708dfb2675a08a8
+- Evidence: Notion fetch returned title with 20 candidates, 20 current rows and links, 10 hold rows, archived original table and linked checklist
+### 14:33 KST — VERIFIED
+- Task: 2026-10-20 Notion job posting update
+- Summary: Notion page readback passed
+- Evidence: 20 current rows and URLs, 10 hold rows, archived prior table and checklist preserved
+### 14:33 KST — VERIFIED
+- Task: 2026-10-20 Notion job posting update
+- Summary: Harness check passed
+- Evidence: scripts/harness_check.ps1 exit 0; 10 required artifacts and policy links verified
+### 14:34 KST — VERIFIED
+- Task: 2026-10-20 Notion job posting update
+- Summary: Full repository verification passed
+- Evidence: scripts/verify.ps1 exit 0; product gate, 293 non-Studio, 18 Studio, and 1 isolated GUI tests passed
+### 14:48 KST — MODIFIED
+- Task: Notion 지원 체크리스트 최신화
+- Summary: 최신 지원 후보 20개로 정리하고 직무명, 링크, 번호 및 보기 필터를 갱신함
+- Artifacts: https://app.notion.com/p/2146855acc2141bbbf8155a75538d43c?v=5aa6efe519bd49d39c7f3f3c67d0b0b2
+- Evidence: Notion view query 20 rows, 번호 1-20, 링크 대조 완료
+### 14:48 KST — MODIFIED
+- Task: Notion 지원 체크리스트 최신화
+- Summary: 제외 공고 10개를 보관 페이지로 이동해 기존 지원 기록을 보존함
+- Artifacts: https://app.notion.com/p/3ffae940862481e8b80dc420e6112f5d
+- Evidence: Notion move_pages 10 items 성공
+### 14:48 KST — UPLOAD_ATTEMPTED
+- Task: Notion 지원 체크리스트 최신화
+- Summary: Notion 데이터베이스 및 보기 수정 시도
+- Artifacts: https://app.notion.com/p/2146855acc2141bbbf8155a75538d43c
+### 14:48 KST — UPLOADED
+- Task: Notion 지원 체크리스트 최신화
+- Summary: Notion 데이터베이스 20행 및 보기 수정 완료
+- Artifacts: https://app.notion.com/p/2146855acc2141bbbf8155a75538d43c?v=5aa6efe519bd49d39c7f3f3c67d0b0b2
+- Evidence: View query returned 20 rows, 번호 1-20, has_more false
+### 14:48 KST — VERIFIED
+- Task: Notion 지원 체크리스트 최신화
+- Summary: Harness 구조 검증 통과
+- Artifacts: https://app.notion.com/p/2146855acc2141bbbf8155a75538d43c
+- Evidence: scripts/harness_check.ps1 exit 0: 10 required artifacts and policy links verified.
+### 14:49 KST — VERIFIED
+- Task: Notion 지원 체크리스트 최신화
+- Summary: 전체 검증 통과
+- Artifacts: https://app.notion.com/p/2146855acc2141bbbf8155a75538d43c
+- Evidence: scripts/verify.ps1 exit 0: 293 passed; Studio 18 passed, 1 intentionally deselected and passed in isolated phase; AleFrontier verification passed.
+### 14:55 KST — MODIFIED
+- Task: 신입 데이터 공고 누락 보정
+- Summary: 검색 보고서에 신입 데이터 공고 9개를 추가하고 합계 29개로 수정
+- Artifacts: C:\AleFrontier\job-hunt-skill-20261020.html
+- Evidence: 로컬 데이터 배열 29개, 데이터 10개, URL 29개 고유
+### 14:55 KST — MODIFIED
+- Task: 신입 데이터 공고 누락 보정
+- Summary: Notion 지원 체크리스트에 데이터 공고 9개 추가
+- Artifacts: https://app.notion.com/p/2146855acc2141bbbf8155a75538d43c?v=5aa6efe519bd49d39c7f3f3c67d0b0b2
+- Evidence: Notion view 29행, 데이터 10행, URL 29개 고유
+### 14:55 KST — MODIFIED
+- Task: 신입 데이터 공고 누락 보정
+- Summary: Notion 상위 페이지 후보 수와 공고 표 수정
+- Artifacts: https://app.notion.com/p/3f7ae9408624817c9708dfb2675a08a8
+- Evidence: 상위 페이지 재조회에 29개 제목과 신규 공고 확인
+### 14:55 KST — UPLOAD_ATTEMPTED
+- Task: 신입 데이터 공고 누락 보정
+- Summary: Notion 공고 항목 및 상위 페이지 수정 시도
+- Artifacts: https://app.notion.com/p/2146855acc2141bbbf8155a75538d43c
+### 14:55 KST — UPLOADED
+- Task: 신입 데이터 공고 누락 보정
+- Summary: Notion 데이터 공고 9개 추가 및 상위 페이지 반영 완료
+- Artifacts: https://app.notion.com/p/2146855acc2141bbbf8155a75538d43c
+- Evidence: Notion view query 29 rows, 10 data rows, 29 unique URLs
+### 14:55 KST — VERIFIED
+- Task: 신입 데이터 공고 누락 보정
+- Summary: Harness check 통과
+- Artifacts: C:\AleFrontier\job-hunt-skill-20261020.html
+- Evidence: scripts/harness_check.ps1 exit 0: 10 required artifacts and policy links verified.
+### 14:56 KST — VERIFIED
+- Task: 신입 데이터 공고 누락 보정
+- Summary: 전체 검증 통과
+- Artifacts: C:\AleFrontier\job-hunt-skill-20261020.html
+- Evidence: scripts/verify.ps1 exit 0: 293 passed; Studio 18 passed plus 1 isolated GUI test passed; AleFrontier verification passed.
+### 15:00 KST — MODIFIED
+- Task: hourly-status-sync
+- Summary: 2026-10-20 15:00 PROJECT_STATUS 시간별 동기화 반영
+- Artifacts: PROJECT_STATUS.md

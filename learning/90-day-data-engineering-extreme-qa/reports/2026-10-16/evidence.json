@@ -1,0 +1,58 @@
+{
+  "execution_key": "DEQA-2026-10-16",
+  "schedule": {
+    "status": "fulfilled",
+    "value": {
+      "content": [
+        {
+          "type": "text",
+          "text": "{\"results\":[],\"has_more\":false,\"data_source_ids\":[\"3697b636-3fc3-4f02-b197-6b9a1e3267a3\"]}"
+        }
+      ],
+      "isError": false
+    }
+  },
+  "reports": {
+    "status": "fulfilled",
+    "value": {
+      "content": [
+        {
+          "type": "text",
+          "text": "{\"results\":[],\"has_more\":false,\"data_source_ids\":[\"5d96e980-d9cd-491b-aef3-3e004dd37ba8\"]}"
+        }
+      ],
+      "isError": false
+    }
+  },
+  "source_pages": [
+    {
+      "id": "3d5ae9408624817eb213c1eee9a03441",
+      "title": "DE·QA D06 · 통합 판정·종료 코드",
+      "deleted": true
+    },
+    {
+      "id": "3d5ae940862481d4a4e8d79400b553de",
+      "title": "DE·QA D05 · 금액·정밀도 검증",
+      "deleted": true
+    },
+    {
+      "id": "3dfae94086248133a499e951029c20a8",
+      "title": "DE·QA D05·D06 완료 기록 대조 (10/15 이후)",
+      "deleted": true
+    },
+    {
+      "id": "3dfae9408624819dbe1ef928b35f513a",
+      "title": "DE·QA 재개 점검 · U01·U02 결정 (10/15 이후)",
+      "deleted": true
+    }
+  ],
+  "files": [
+    "learning\\90-day-data-engineering-extreme-qa\\csv_intake.py",
+    "learning\\90-day-data-engineering-extreme-qa\\test_csv_intake.py"
+  ],
+  "tests": {
+    "executed": false
+  },
+  "status": "G2_HOLD",
+  "save_attempt_error": "First shell process could not start: os error 206 command length; retried with compact evidence."
+}

@@ -1,0 +1,21 @@
+{
+  "execution_key": "DEQA-2026-10-16",
+  "day": 39,
+  "status": "blocked",
+  "development_status": "G2_HOLD",
+  "started_at": "2026-10-16T19:09:49+09:00",
+  "ended_at": "2026-10-16T19:13:10+09:00",
+  "elapsed_seconds": 201,
+  "notion_page_id": "3fbae940-8624-8160-91d4-c3c0d65ca3ca",
+  "notion_status": "saved_readback_verified",
+  "mail_status": "sent",
+  "mail_id": "1a14433843bdc678",
+  "report_complete": true,
+  "tests": {
+    "executed": false,
+    "passed": null,
+    "failed": null,
+    "unrun": null
+  },
+  "next_action": "Human U01 canonical environment and U02 resumption scope decision; other-PC evidence and independent review unresolved; four source schedule pages deleted"
+}

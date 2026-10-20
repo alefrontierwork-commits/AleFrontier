@@ -12,6 +12,7 @@ documents needed for the task:
 - `docs/decisions.md`: active decisions and retired designs
 - `docs/harness-roadmap.md`: verification order and autonomy milestones
 - `specs/tasks/`: task-specific goals and acceptance criteria
+- `skills/resume-ref-add/SKILL.md`: verified resume references and portfolio links
 
 For any code or operational change, use the smallest safe change, run
 `scripts/harness_check.ps1` followed by `scripts/verify.ps1`, and report the commands and results. A failed or skipped

@@ -1,0 +1,21 @@
+{
+  "execution_key": "DEQA-2026-10-14",
+  "day": 37,
+  "status": "blocked",
+  "development_status": "G2_HOLD",
+  "started_at": "2026-10-14T10:51:09+09:00",
+  "ended_at": "2026-10-14T10:53:42+09:00",
+  "elapsed_seconds": 153,
+  "notion_page_id": "3f9ae940-8624-819d-8caf-ee7adfd4f61c",
+  "notion_status": "saved_readback_verified",
+  "mail_status": "sent",
+  "mail_id": "1a1381d873df5fbb",
+  "report_complete": true,
+  "tests": {
+    "executed": false,
+    "passed": null,
+    "failed": null,
+    "unrun": null
+  },
+  "next_action": "Maintain G2_HOLD; 2026-10-16 evidence comparison then human resumption decision"
+}

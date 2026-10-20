@@ -1,0 +1,21 @@
+{
+  "execution_key": "DEQA-2026-10-17",
+  "day": 40,
+  "status": "blocked",
+  "development_status": "G2_HOLD",
+  "started_at": "2026-10-17T12:12:15+09:00",
+  "ended_at": "2026-10-17T12:14:05+09:00",
+  "elapsed_seconds": 110,
+  "notion_page_id": "3fcae940-8624-8169-957a-c71817cde4be",
+  "notion_status": "saved_readback_verified",
+  "mail_status": "sent",
+  "mail_id": "1a147da34a264188",
+  "report_complete": true,
+  "tests": {
+    "executed": false,
+    "passed": null,
+    "failed": null,
+    "unrun": null
+  },
+  "next_action": "U01/U02 decisions and replacement schedule pending; D40-D67 original schedule excluded"
+}
