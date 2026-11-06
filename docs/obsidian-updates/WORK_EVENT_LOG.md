@@ -46547,3 +46547,39 @@ This log records observable modification, upload, and verification outcomes; it 
 - Task: hourly-status-sync
 - Summary: origin/main push 완료 (임베디드 git 저장소 3건이 gitlink로 포함됨)
 - Evidence: git push exit 0, remote da7b210085efa0f5e46abd92caeeedad97008141
+### 21:52 KST — UPLOADED
+- Task: hourly-status-sync
+- Summary: pushed to origin/main
+- Evidence: push exit 0, remote 94e1d382
+### 21:52 KST — VERIFIED
+- Task: hourly-status-sync
+- Summary: harness_check, verify 통과 (Python 294+18+1)
+- Evidence: harness_check exit 0, verify exit 0
+### 21:52 KST — MODIFIED
+- Task: hourly-status-sync
+- Summary: PROJECT_STATUS 11-06 21:51 섹션 추가, 블로그·사업팀·명세 커밋, 10/19 로컬 작업(No commit or push 명시)은 보류
+- Artifacts: PROJECT_STATUS.md
+### 21:53 KST — MODIFIED
+- Task: 자동 동기화 창 숨김
+- Summary: 창 없는 자동 동기화 실행 래퍼 추가
+- Artifacts: lab/run_auto_sync_hidden.vbs
+### 22:08 KST — MODIFIED
+- Task: 자동 동기화 창 숨김
+- Summary: 예약 작업 실행 경로를 숨김 래퍼로 변경
+- Artifacts: Windows Task Scheduler/AleFrontier-Lab-Sync
+### 22:09 KST — VERIFIED
+- Task: 자동 동기화 창 숨김
+- Summary: Harness 검사 통과
+- Evidence: scripts/harness_check.ps1 exit 0; 10 artifacts
+### 23:54 KST — VERIFY_FAILED
+- Task: 자동 동기화 창 숨김
+- Summary: 전체 검증 오류 및 장시간 정지로 중단
+- Evidence: scripts/verify.ps1: pytest EEEEE, stalled; interrupted exit 1; sandbox execution
+### 23:54 KST — VERIFY_FAILED
+- Task: 자동 동기화 창 숨김
+- Summary: 숨김 래퍼 격리 시험 실패
+- Evidence: sandbox fixture: marker=False exit=1; cause not yet established
+### 23:54 KST — VERIFIED
+- Task: 자동 동기화 창 숨김
+- Summary: 숨김 래퍼 실행 및 종료 코드 전달 시험 통과
+- Evidence: isolated fixture marker=True exit=17; unrestricted execution exit 0
