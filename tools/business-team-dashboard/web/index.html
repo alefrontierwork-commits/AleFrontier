@@ -1,0 +1,46 @@
+<!doctype html>
+<html lang="ko">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="color-scheme" content="light">
+  <title>AleFrontier · 사업팀 콘솔</title>
+  <link rel="stylesheet" href="/style.css">
+  <script src="/app.js" defer></script>
+</head>
+<body>
+  <div class="shell">
+    <aside class="rail">
+      <div class="brand"><span class="mark">A</span><div>ALEFRONTIER<small>BUSINESS CONSOLE</small></div></div>
+      <nav><a class="active" href="#overview">개요</a><a href="#board">업무 보드</a><a href="#performance">성과 반영</a></nav>
+      <div class="rail-note"><span class="dot"></span>내 PC 전용<p>외부 접속을 받지 않는 로컬 화면입니다.</p></div>
+    </aside>
+    <main>
+      <header>
+        <div><p class="eyebrow">사업팀 · 신사업 발굴팀</p><h1>팀 운영 콘솔</h1><p class="sub">자동화 일정, 업무 상태, 검토 보고서를 한 곳에서 확인합니다.</p></div>
+        <div class="head-actions"><span id="connection" class="pill muted">연결 확인 중</span><button id="refresh" class="refresh">새로고침 ↻</button></div>
+      </header>
+      <div class="updated">마지막 조회 <span id="updated">—</span><span id="error" class="error"></span></div>
+      <section id="overview" class="hero-grid">
+        <article class="hero-card automation-card"><div class="card-label">CODEx LOCAL SCHEDULE</div><div class="hero-line"><h2 id="automation-name">불러오는 중</h2><span id="automation-status" class="pill muted">확인 중</span></div><p id="automation-detail">Codex 자동화 설정을 읽고 있습니다.</p><div class="meter"><span></span></div><small>예약 정보는 Codex 앱의 자동화 카드에서도 확인할 수 있습니다.</small></article>
+        <article class="hero-card"><div class="card-label">안전 실행 상태</div><h2 id="kill-status">확인 중</h2><p id="kill-detail">작업 중단 상태를 확인합니다.</p></article>
+      </section>
+      <section id="team" class="section"><div class="section-head"><div><p class="eyebrow">TEAM ROUTING</p><h2>담당 모델과 역할</h2></div></div><div id="models" class="model-grid"></div></section>
+      <section id="work" class="section"><div class="section-head"><div><p class="eyebrow">WORK LEDGER</p><h2>사업·발굴 업무</h2></div><span id="work-count" class="count">0건</span></div><div id="work-list" class="work-list"></div></section>
+      <section id="reports" class="section"><div class="section-head"><div><p class="eyebrow">LOCAL OUTPUTS</p><h2>최근 실행 보고서</h2></div><span id="report-count" class="count">0건</span></div><div id="report-list" class="report-list"></div></section>
+      <section id="board" class="page-section section" hidden>
+        <div class="section-head"><div><p class="eyebrow">TASK BOARD</p><h2>사업팀 업무 보드</h2><p class="sub">작업 원장에 등록된 사업·신사업 과제의 실행 상태입니다.</p></div></div>
+        <p class="notice">현재 원장에는 별도 승인 필드가 없습니다. ‘승인 대기’에는 미착수 작업이 표시되며, 실제 승인 여부는 작업 명세에서 확인해야 합니다.</p>
+        <div class="kanban"><section class="kanban-column"><h3>승인 대기 <span id="board-pending-count">0</span></h3><div id="board-pending" class="kanban-list"></div></section><section class="kanban-column"><h3>진행 중 <span id="board-running-count">0</span></h3><div id="board-running" class="kanban-list"></div></section><section class="kanban-column"><h3>완료 <span id="board-done-count">0</span></h3><div id="board-done" class="kanban-list"></div></section></div>
+      </section>
+      <section id="performance" class="page-section section" hidden>
+        <div class="section-head"><div><p class="eyebrow">PERFORMANCE</p><h2>성과 반영</h2><p class="sub">작업 원장과 저장된 보고서에서 확인 가능한 수치만 표시합니다.</p></div></div>
+        <div id="performance-cards" class="performance-grid"></div>
+        <article class="impact-panel"><div class="card-label">BUSINESS OUTCOMES</div><h3>실제 사업 성과</h3><p id="outcome-status"></p><div class="outcome-grid"><div><small>매출</small><strong>미측정</strong></div><div><small>문의·전환</small><strong>미측정</strong></div><div><small>사용자·다운로드</small><strong>미측정</strong></div></div><p class="muted-copy">이 지표는 현재 실행 원장과 보고서에서 근거 있는 실측값을 찾지 못했습니다. 데이터가 연결되기 전에는 0으로 간주하지 않습니다.</p></article>
+      </section>
+      <footer><span>읽기 전용 대시보드</span><span>자동 새로고침 · 30초</span><span id="source-state">원본 확인 중</span></footer>
+    </main>
+  </div>
+  <dialog id="report-dialog"><div class="dialog-head"><strong id="dialog-title">보고서</strong><button id="close-dialog" aria-label="닫기">닫기</button></div><pre id="dialog-body"></pre></dialog>
+</body>
+</html>

@@ -1,0 +1,16 @@
+✔ cleaning preserves partial rows and prototype-like IDs, with row reconciliation (4.9238ms)
+✔ budget entry uses first entirely empty input row, skipping partial rows and formulas (2.3021ms)
+✔ budget entry reaches final prepared row and blocks overflow without writing (2.9922ms)
+✔ cancelled budget entry does not write (1.0899ms)
+✔ 02-budget-tracker: monthly summary follows new years and month-end timestamps (2971.6914ms)
+✔ 03-ecommerce-dashboard: monthly summary follows new years and month-end timestamps (6340.7322ms)
+✔ ecommerce: missing IDs are visible, excluded from sales and dashboard warns (8064.6617ms)
+✔ saved sample KPIs and monthly totals reconcile (2154.2365ms)
+ℹ tests 8
+ℹ suites 0
+ℹ pass 8
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 20610.9695

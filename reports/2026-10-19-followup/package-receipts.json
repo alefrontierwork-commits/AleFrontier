@@ -1,0 +1,44 @@
+[
+  {
+    "package": "01-data-cleaning-toolkit-review.zip",
+    "sha256": "a6c85d4c7d4e1c7fd2ca4b93a271e42631f7d287dd4a3be6b2a78abdc8cbbb01",
+    "files": {
+      "data_cleaning_toolkit.xlsx": "c6c3f85fb5a9e43f1efc61976df8cb683f98bd58083b51c4ee868eaa695d8be8",
+      "cleaning_script.gs": "3a1ff84386517a1e72c01bb148bf0d05330cf06921b1a9e599a6f0caf728f983",
+      "QUICK_START.md": "4eaeeeab883f2c0e0e9133b1e8fa115fe51aa1d99bef2b903a337bd44ce7273e"
+    },
+    "status": "LOCAL_REVIEW_NOT_RELEASED"
+  },
+  {
+    "package": "02-budget-tracker-review.zip",
+    "sha256": "b3ab81fcda2e28c0a1d689cf69715a7a1c4207160823e8cc5af01ce501c9f39d",
+    "files": {
+      "budget_expense_tracker.xlsx": "1d8ea57112edb1a61912cfbc7c5e3266c8543644998d30b014d2b68e5ac783c3",
+      "budget_tracker_script.gs": "795393d4c05903645b5bf1bdfdfe3c56679e29b539edf6a75ea5cb4c78716672",
+      "QUICK_START.md": "f7074f8da56fb110224ab4e019569c6fa15150449b670f5a1157ef01a1538392"
+    },
+    "status": "LOCAL_REVIEW_NOT_RELEASED"
+  },
+  {
+    "package": "03-ecommerce-dashboard-review.zip",
+    "sha256": "974fefd779549678544c3dc2046cb0cb0e1dba99b1720d4456d13515840f52cd",
+    "files": {
+      "ecommerce_order_inventory_dashboard.xlsx": "b070ac757529489d66e7e97c1f13cd41bafc3d337e30dfff7339eee518b18cc1",
+      "QUICK_START.md": "f3fb7aa13fdd37d42d2b43754e4ea28f4dd3af259ba2d7a3fe1a21e55d214c9d",
+      "PRODUCT_SCOPE.md": "a2e12658c2be0e7563cb8de6f90c46fe412a73f0d295112e9741280625dcf48c"
+    },
+    "status": "LOCAL_REVIEW_NOT_RELEASED"
+  },
+  {
+    "package": "04-ai-automation-starter-review.zip",
+    "sha256": "2d8aee04b744cc62af869db086d961419cb9cc23a4688e50c024eb2da54c1145",
+    "files": {
+      "workflow_checker.py": "2a151981637b24c8f32709c30c19e3e3593002538bba2e9057547186f5e2ad98",
+      "workflow_template.json": "c588a970f168fffafd8ceef1369bc5b27f499cbbc9ba2f981b9e2e91162efa98",
+      "QUICK_START.md": "33893543c6660729495ea8aa68d71c2caf3386802d8158cd5b3aeeeab6a65f28",
+      "PROMPT_LIBRARY.md": "1214512c17f7652c136a9ab0befc81118650ec528b8ccdc6b83a991648417e2b",
+      "EXAMPLES.md": "ce0e471947ac558f2c5135887b899e87a2a2a521f4544d622c60b610bb6e8b9e"
+    },
+    "status": "LOCAL_REVIEW_NOT_RELEASED"
+  }
+]

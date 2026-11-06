@@ -1,0 +1,302 @@
+[
+  {
+    "input": {
+      "version": "1.0",
+      "session": {
+        "attributes": {}
+      },
+      "request": {
+        "type": "LaunchRequest",
+        "requestId": "SYNTH-0"
+      }
+    },
+    "output": {
+      "version": "1.0",
+      "sessionAttributes": {
+        "completed": [],
+        "completion_requests": []
+      },
+      "response": {
+        "outputSpeech": {
+          "type": "PlainText",
+          "text": "Welcome to the synthetic plan demo. Ask for today's plan."
+        },
+        "shouldEndSession": false,
+        "reprompt": {
+          "outputSpeech": {
+            "type": "PlainText",
+            "text": "Say today's plan, complete next task, history, help, or stop."
+          }
+        }
+      }
+    }
+  },
+  {
+    "input": {
+      "version": "1.0",
+      "session": {
+        "attributes": {
+          "completed": [],
+          "completion_requests": []
+        }
+      },
+      "request": {
+        "type": "IntentRequest",
+        "requestId": "SYNTH-1",
+        "intent": {
+          "name": "GetTodayPlanIntent"
+        }
+      }
+    },
+    "output": {
+      "version": "1.0",
+      "sessionAttributes": {
+        "completed": [],
+        "completion_requests": []
+      },
+      "response": {
+        "outputSpeech": {
+          "type": "PlainText",
+          "text": "Synthetic plan: Review the synthetic order sample. Check the draft delivery package."
+        },
+        "shouldEndSession": false,
+        "reprompt": {
+          "outputSpeech": {
+            "type": "PlainText",
+            "text": "Say today's plan, complete next task, history, help, or stop."
+          }
+        }
+      }
+    }
+  },
+  {
+    "input": {
+      "version": "1.0",
+      "session": {
+        "attributes": {
+          "completed": [],
+          "completion_requests": []
+        }
+      },
+      "request": {
+        "type": "IntentRequest",
+        "requestId": "SYNTH-2",
+        "intent": {
+          "name": "CompleteNextTaskIntent"
+        }
+      }
+    },
+    "output": {
+      "version": "1.0",
+      "sessionAttributes": {
+        "completed": [
+          0
+        ],
+        "completion_requests": [
+          "SYNTH-2"
+        ]
+      },
+      "response": {
+        "outputSpeech": {
+          "type": "PlainText",
+          "text": "Demo completion recorded: Review the synthetic order sample."
+        },
+        "shouldEndSession": false,
+        "reprompt": {
+          "outputSpeech": {
+            "type": "PlainText",
+            "text": "Say today's plan, complete next task, history, help, or stop."
+          }
+        }
+      }
+    }
+  },
+  {
+    "input": {
+      "version": "1.0",
+      "session": {
+        "attributes": {
+          "completed": [
+            0
+          ],
+          "completion_requests": [
+            "SYNTH-2"
+          ]
+        }
+      },
+      "request": {
+        "type": "IntentRequest",
+        "requestId": "SYNTH-3",
+        "intent": {
+          "name": "GetHistoryIntent"
+        }
+      }
+    },
+    "output": {
+      "version": "1.0",
+      "sessionAttributes": {
+        "completed": [
+          0
+        ],
+        "completion_requests": [
+          "SYNTH-2"
+        ]
+      },
+      "response": {
+        "outputSpeech": {
+          "type": "PlainText",
+          "text": "Synthetic completion history: Review the synthetic order sample."
+        },
+        "shouldEndSession": false,
+        "reprompt": {
+          "outputSpeech": {
+            "type": "PlainText",
+            "text": "Say today's plan, complete next task, history, help, or stop."
+          }
+        }
+      }
+    }
+  },
+  {
+    "input": {
+      "version": "1.0",
+      "session": {
+        "attributes": {
+          "completed": [
+            0
+          ],
+          "completion_requests": [
+            "SYNTH-2"
+          ]
+        }
+      },
+      "request": {
+        "type": "IntentRequest",
+        "requestId": "SYNTH-4",
+        "intent": {
+          "name": "CompleteNextTaskIntent"
+        }
+      }
+    },
+    "output": {
+      "version": "1.0",
+      "sessionAttributes": {
+        "completed": [
+          0,
+          1
+        ],
+        "completion_requests": [
+          "SYNTH-2",
+          "SYNTH-4"
+        ]
+      },
+      "response": {
+        "outputSpeech": {
+          "type": "PlainText",
+          "text": "Demo completion recorded: Check the draft delivery package."
+        },
+        "shouldEndSession": false,
+        "reprompt": {
+          "outputSpeech": {
+            "type": "PlainText",
+            "text": "Say today's plan, complete next task, history, help, or stop."
+          }
+        }
+      }
+    }
+  },
+  {
+    "input": {
+      "version": "1.0",
+      "session": {
+        "attributes": {
+          "completed": [
+            0,
+            1
+          ],
+          "completion_requests": [
+            "SYNTH-2",
+            "SYNTH-4"
+          ]
+        }
+      },
+      "request": {
+        "type": "IntentRequest",
+        "requestId": "SYNTH-5",
+        "intent": {
+          "name": "GetTodayPlanIntent"
+        }
+      }
+    },
+    "output": {
+      "version": "1.0",
+      "sessionAttributes": {
+        "completed": [
+          0,
+          1
+        ],
+        "completion_requests": [
+          "SYNTH-2",
+          "SYNTH-4"
+        ]
+      },
+      "response": {
+        "outputSpeech": {
+          "type": "PlainText",
+          "text": "All synthetic tasks are complete."
+        },
+        "shouldEndSession": false,
+        "reprompt": {
+          "outputSpeech": {
+            "type": "PlainText",
+            "text": "Say today's plan, complete next task, history, help, or stop."
+          }
+        }
+      }
+    }
+  },
+  {
+    "input": {
+      "version": "1.0",
+      "session": {
+        "attributes": {
+          "completed": [
+            0,
+            1
+          ],
+          "completion_requests": [
+            "SYNTH-2",
+            "SYNTH-4"
+          ]
+        }
+      },
+      "request": {
+        "type": "IntentRequest",
+        "requestId": "SYNTH-6",
+        "intent": {
+          "name": "AMAZON.StopIntent"
+        }
+      }
+    },
+    "output": {
+      "version": "1.0",
+      "sessionAttributes": {
+        "completed": [
+          0,
+          1
+        ],
+        "completion_requests": [
+          "SYNTH-2",
+          "SYNTH-4"
+        ]
+      },
+      "response": {
+        "outputSpeech": {
+          "type": "PlainText",
+          "text": "Goodbye."
+        },
+        "shouldEndSession": true
+      }
+    }
+  }
+]

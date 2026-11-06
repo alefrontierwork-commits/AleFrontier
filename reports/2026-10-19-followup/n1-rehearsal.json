@@ -1,0 +1,58 @@
+[
+  {
+    "fixture": {
+      "event_id": "SYNTH-NEGATIVE_COMPLETED_QUANTITY",
+      "rule": "NEGATIVE_COMPLETED_QUANTITY",
+      "synthetic": true
+    },
+    "decision_source": "SYNTHETIC_TEST_NOT_HUMAN_APPROVAL",
+    "result": {
+      "mode": "LOCAL_UNSIGNED_DRAFT",
+      "evidence_sha256": "661cc8b91174d0a66e22c69e9951196668deac6368859af9721344f92551f2e5",
+      "human_decision": "approve",
+      "value": 100
+    }
+  },
+  {
+    "fixture": {
+      "event_id": "SYNTH-NEGATIVE_COMPLETED_QUANTITY",
+      "rule": "NEGATIVE_COMPLETED_QUANTITY",
+      "synthetic": true
+    },
+    "decision_source": "SYNTHETIC_TEST_NOT_HUMAN_APPROVAL",
+    "result": {
+      "mode": "LOCAL_UNSIGNED_DRAFT",
+      "evidence_sha256": "661cc8b91174d0a66e22c69e9951196668deac6368859af9721344f92551f2e5",
+      "human_decision": "reject",
+      "value": 0
+    }
+  },
+  {
+    "fixture": {
+      "event_id": "SYNTH-MISSING_ORDER_ID",
+      "rule": "MISSING_ORDER_ID",
+      "synthetic": true
+    },
+    "decision_source": "SYNTHETIC_TEST_NOT_HUMAN_APPROVAL",
+    "result": {
+      "mode": "LOCAL_UNSIGNED_DRAFT",
+      "evidence_sha256": "bf1e71a8f5f66196b9ac67030b29516b14a9e6f9ba9b768b613a07ed19807878",
+      "human_decision": "approve",
+      "value": 100
+    }
+  },
+  {
+    "fixture": {
+      "event_id": "SYNTH-MISSING_ORDER_ID",
+      "rule": "MISSING_ORDER_ID",
+      "synthetic": true
+    },
+    "decision_source": "SYNTHETIC_TEST_NOT_HUMAN_APPROVAL",
+    "result": {
+      "mode": "LOCAL_UNSIGNED_DRAFT",
+      "evidence_sha256": "bf1e71a8f5f66196b9ac67030b29516b14a9e6f9ba9b768b613a07ed19807878",
+      "human_decision": "reject",
+      "value": 0
+    }
+  }
+]

@@ -39379,3 +39379,7151 @@ This log records observable modification, upload, and verification outcomes; it 
 - Task: hourly-status-sync
 - Summary: 2026-10-20 15:00 PROJECT_STATUS 시간별 동기화 반영
 - Artifacts: PROJECT_STATUS.md
+
+## 2026-10-14
+
+### 19:07 KST — UPLOAD_ATTEMPTED
+- Task: W3-W4 blog drafts
+- Summary: Notion manuscript index creation submitted
+- Artifacts: Notion W3-W4 index
+### 19:08 KST — UPLOADED
+- Task: W3-W4 blog drafts
+- Summary: Notion index saved with creation receipt
+- Artifacts: https://app.notion.com/p/3f7ae9408624810b96e5dfd51164af8c
+- Evidence: create_pages returned id 3f7ae940-8624-810b-96e5-dfd51164af8c
+### 19:08 KST — UPLOAD_ATTEMPTED
+- Task: W3-W4 blog drafts
+- Summary: GK create_pages submitted
+- Artifacts: https://app.notion.com/p/3f7ae9408624810ab18efb6e55ca7566?pvs=204; https://app.notion.com/p/3f7ae940862481ed8783c3ea4a396b2a?pvs=204; https://app.notion.com/p/3f7ae94086248143ad9cd3a526285014?pvs=204; https://app.notion.com/p/3f7ae94086248102a791e0bb81415140?pvs=204; https://app.notion.com/p/3f7ae9408624811b91e3d7656daaea09?pvs=204; https://app.notion.com/p/3f7ae94086248157ad38e468a2c3ab29?pvs=204; https://app.notion.com/p/3f7ae940862481b1865bce9f3f2b9125?pvs=204; https://app.notion.com/p/3f7ae9408624811ab5f4f5c258ca5056?pvs=204; https://app.notion.com/p/3f7ae9408624819587e2e211d0ef3487?pvs=204; https://app.notion.com/p/3f7ae940862481939e7dc75485afe280?pvs=204
+### 19:08 KST — MODIFIED
+- Task: W3-W4 blog drafts
+- Summary: GK manuscripts saved
+- Artifacts: https://app.notion.com/p/3f7ae9408624810ab18efb6e55ca7566?pvs=204; https://app.notion.com/p/3f7ae940862481ed8783c3ea4a396b2a?pvs=204; https://app.notion.com/p/3f7ae94086248143ad9cd3a526285014?pvs=204; https://app.notion.com/p/3f7ae94086248102a791e0bb81415140?pvs=204; https://app.notion.com/p/3f7ae9408624811b91e3d7656daaea09?pvs=204; https://app.notion.com/p/3f7ae94086248157ad38e468a2c3ab29?pvs=204; https://app.notion.com/p/3f7ae940862481b1865bce9f3f2b9125?pvs=204; https://app.notion.com/p/3f7ae9408624811ab5f4f5c258ca5056?pvs=204; https://app.notion.com/p/3f7ae9408624819587e2e211d0ef3487?pvs=204; https://app.notion.com/p/3f7ae940862481939e7dc75485afe280?pvs=204
+### 19:08 KST — UPLOADED
+- Task: W3-W4 blog drafts
+- Summary: GK creation receipts received
+- Artifacts: https://app.notion.com/p/3f7ae9408624810ab18efb6e55ca7566?pvs=204; https://app.notion.com/p/3f7ae940862481ed8783c3ea4a396b2a?pvs=204; https://app.notion.com/p/3f7ae94086248143ad9cd3a526285014?pvs=204; https://app.notion.com/p/3f7ae94086248102a791e0bb81415140?pvs=204; https://app.notion.com/p/3f7ae9408624811b91e3d7656daaea09?pvs=204; https://app.notion.com/p/3f7ae94086248157ad38e468a2c3ab29?pvs=204; https://app.notion.com/p/3f7ae940862481b1865bce9f3f2b9125?pvs=204; https://app.notion.com/p/3f7ae9408624811ab5f4f5c258ca5056?pvs=204; https://app.notion.com/p/3f7ae9408624819587e2e211d0ef3487?pvs=204; https://app.notion.com/p/3f7ae940862481939e7dc75485afe280?pvs=204
+- Evidence: create_pages returned 10 page IDs and URLs
+### 19:08 KST — MODIFIED
+- Task: W3-W4 blog drafts
+- Summary: Manuscript index and six channel folders saved
+- Artifacts: https://app.notion.com/p/3f7ae9408624810b96e5dfd51164af8c; https://app.notion.com/p/3f7ae94086248196ba86d99c8c704355; https://app.notion.com/p/3f7ae940862481c3be65f76497d59d7f; https://app.notion.com/p/3f7ae940862481abb87bc4b4477bbdf7; https://app.notion.com/p/3f7ae940862481798fd0eb26bf87c6b7; https://app.notion.com/p/3f7ae940862481aaaf93d7f5c88ccaaa; https://app.notion.com/p/3f7ae9408624810fb205f3dc5753dc37
+### 19:15 KST — UPLOAD_ATTEMPTED
+- Task: W3-W4 blog drafts
+- Summary: NV create_pages submitted
+- Artifacts: https://app.notion.com/p/3f7ae94086248133aee1d397740f1295?pvs=204; https://app.notion.com/p/3f7ae940862481fb82d6c9ddee6eb30b?pvs=204; https://app.notion.com/p/3f7ae9408624810385baf5c6f9db621d?pvs=204; https://app.notion.com/p/3f7ae9408624815ea2cefa89522f32ac?pvs=204; https://app.notion.com/p/3f7ae94086248125b41ad6a9cb59aaf7?pvs=204; https://app.notion.com/p/3f7ae940862481dda453e817e29173e0?pvs=204; https://app.notion.com/p/3f7ae940862481d89e21c37b769d2939?pvs=204; https://app.notion.com/p/3f7ae9408624816195f6fc332e6c6fe8?pvs=204; https://app.notion.com/p/3f7ae940862481f29560da2deb1fe4dc?pvs=204
+### 19:15 KST — MODIFIED
+- Task: W3-W4 blog drafts
+- Summary: NV manuscripts saved
+- Artifacts: https://app.notion.com/p/3f7ae94086248133aee1d397740f1295?pvs=204; https://app.notion.com/p/3f7ae940862481fb82d6c9ddee6eb30b?pvs=204; https://app.notion.com/p/3f7ae9408624810385baf5c6f9db621d?pvs=204; https://app.notion.com/p/3f7ae9408624815ea2cefa89522f32ac?pvs=204; https://app.notion.com/p/3f7ae94086248125b41ad6a9cb59aaf7?pvs=204; https://app.notion.com/p/3f7ae940862481dda453e817e29173e0?pvs=204; https://app.notion.com/p/3f7ae940862481d89e21c37b769d2939?pvs=204; https://app.notion.com/p/3f7ae9408624816195f6fc332e6c6fe8?pvs=204; https://app.notion.com/p/3f7ae940862481f29560da2deb1fe4dc?pvs=204
+### 19:15 KST — UPLOADED
+- Task: W3-W4 blog drafts
+- Summary: NV creation receipts received
+- Artifacts: https://app.notion.com/p/3f7ae94086248133aee1d397740f1295?pvs=204; https://app.notion.com/p/3f7ae940862481fb82d6c9ddee6eb30b?pvs=204; https://app.notion.com/p/3f7ae9408624810385baf5c6f9db621d?pvs=204; https://app.notion.com/p/3f7ae9408624815ea2cefa89522f32ac?pvs=204; https://app.notion.com/p/3f7ae94086248125b41ad6a9cb59aaf7?pvs=204; https://app.notion.com/p/3f7ae940862481dda453e817e29173e0?pvs=204; https://app.notion.com/p/3f7ae940862481d89e21c37b769d2939?pvs=204; https://app.notion.com/p/3f7ae9408624816195f6fc332e6c6fe8?pvs=204; https://app.notion.com/p/3f7ae940862481f29560da2deb1fe4dc?pvs=204
+- Evidence: create_pages returned 9 page IDs and URLs
+### 19:55 KST — UPLOAD_ATTEMPTED
+- Task: W3-W4 blog drafts
+- Summary: AI create_pages submitted
+- Artifacts: https://app.notion.com/p/3f7ae9408624819083c5d9e314b830d9?pvs=204; https://app.notion.com/p/3f7ae940862481efb2cedf6d9f6f3f1a?pvs=204; https://app.notion.com/p/3f7ae940862481ae9810f4933dee6e30?pvs=204; https://app.notion.com/p/3f7ae940862481d7a506c01e523ecc96?pvs=204; https://app.notion.com/p/3f7ae940862481bca4a1dbaacbbd0fcc?pvs=204; https://app.notion.com/p/3f7ae940862481a4b132c61b07ea43bb?pvs=204; https://app.notion.com/p/3f7ae940862481b083edfd85a5361cd6?pvs=204; https://app.notion.com/p/3f7ae9408624815e8cd2c29a1cdd3b36?pvs=204; https://app.notion.com/p/3f7ae9408624818292a9dd9e014dc285?pvs=204; https://app.notion.com/p/3f7ae94086248176a005ee4bef923615?pvs=204
+### 19:55 KST — MODIFIED
+- Task: W3-W4 blog drafts
+- Summary: AI manuscripts saved
+- Artifacts: https://app.notion.com/p/3f7ae9408624819083c5d9e314b830d9?pvs=204; https://app.notion.com/p/3f7ae940862481efb2cedf6d9f6f3f1a?pvs=204; https://app.notion.com/p/3f7ae940862481ae9810f4933dee6e30?pvs=204; https://app.notion.com/p/3f7ae940862481d7a506c01e523ecc96?pvs=204; https://app.notion.com/p/3f7ae940862481bca4a1dbaacbbd0fcc?pvs=204; https://app.notion.com/p/3f7ae940862481a4b132c61b07ea43bb?pvs=204; https://app.notion.com/p/3f7ae940862481b083edfd85a5361cd6?pvs=204; https://app.notion.com/p/3f7ae9408624815e8cd2c29a1cdd3b36?pvs=204; https://app.notion.com/p/3f7ae9408624818292a9dd9e014dc285?pvs=204; https://app.notion.com/p/3f7ae94086248176a005ee4bef923615?pvs=204
+### 19:55 KST — UPLOADED
+- Task: W3-W4 blog drafts
+- Summary: AI creation receipts received
+- Artifacts: https://app.notion.com/p/3f7ae9408624819083c5d9e314b830d9?pvs=204; https://app.notion.com/p/3f7ae940862481efb2cedf6d9f6f3f1a?pvs=204; https://app.notion.com/p/3f7ae940862481ae9810f4933dee6e30?pvs=204; https://app.notion.com/p/3f7ae940862481d7a506c01e523ecc96?pvs=204; https://app.notion.com/p/3f7ae940862481bca4a1dbaacbbd0fcc?pvs=204; https://app.notion.com/p/3f7ae940862481a4b132c61b07ea43bb?pvs=204; https://app.notion.com/p/3f7ae940862481b083edfd85a5361cd6?pvs=204; https://app.notion.com/p/3f7ae9408624815e8cd2c29a1cdd3b36?pvs=204; https://app.notion.com/p/3f7ae9408624818292a9dd9e014dc285?pvs=204; https://app.notion.com/p/3f7ae94086248176a005ee4bef923615?pvs=204
+- Evidence: create_pages returned 10 page IDs and URLs
+### 19:59 KST — UPLOAD_ATTEMPTED
+- Task: W3-W4 blog drafts
+- Summary: DE create_pages submitted
+- Artifacts: https://app.notion.com/p/3f7ae940862481dbbd02f9fc5ee4fab2?pvs=204; https://app.notion.com/p/3f7ae940862481df9021d30f901ae015?pvs=204; https://app.notion.com/p/3f7ae940862481d388e0e67d3f1f972f?pvs=204; https://app.notion.com/p/3f7ae94086248121aee6c354644d029f?pvs=204; https://app.notion.com/p/3f7ae94086248112a47aeb73788c4015?pvs=204; https://app.notion.com/p/3f7ae94086248130a74ec8071da0e17d?pvs=204; https://app.notion.com/p/3f7ae940862481bca441c9f8c04fa5e8?pvs=204; https://app.notion.com/p/3f7ae9408624819b945ac56523bcadd7?pvs=204; https://app.notion.com/p/3f7ae940862481e88495e42deb30ea37?pvs=204; https://app.notion.com/p/3f7ae940862481699483c7aa515b5594?pvs=204
+### 19:59 KST — MODIFIED
+- Task: W3-W4 blog drafts
+- Summary: DE manuscripts saved
+- Artifacts: https://app.notion.com/p/3f7ae940862481dbbd02f9fc5ee4fab2?pvs=204; https://app.notion.com/p/3f7ae940862481df9021d30f901ae015?pvs=204; https://app.notion.com/p/3f7ae940862481d388e0e67d3f1f972f?pvs=204; https://app.notion.com/p/3f7ae94086248121aee6c354644d029f?pvs=204; https://app.notion.com/p/3f7ae94086248112a47aeb73788c4015?pvs=204; https://app.notion.com/p/3f7ae94086248130a74ec8071da0e17d?pvs=204; https://app.notion.com/p/3f7ae940862481bca441c9f8c04fa5e8?pvs=204; https://app.notion.com/p/3f7ae9408624819b945ac56523bcadd7?pvs=204; https://app.notion.com/p/3f7ae940862481e88495e42deb30ea37?pvs=204; https://app.notion.com/p/3f7ae940862481699483c7aa515b5594?pvs=204
+### 19:59 KST — UPLOADED
+- Task: W3-W4 blog drafts
+- Summary: DE creation receipts received
+- Artifacts: https://app.notion.com/p/3f7ae940862481dbbd02f9fc5ee4fab2?pvs=204; https://app.notion.com/p/3f7ae940862481df9021d30f901ae015?pvs=204; https://app.notion.com/p/3f7ae940862481d388e0e67d3f1f972f?pvs=204; https://app.notion.com/p/3f7ae94086248121aee6c354644d029f?pvs=204; https://app.notion.com/p/3f7ae94086248112a47aeb73788c4015?pvs=204; https://app.notion.com/p/3f7ae94086248130a74ec8071da0e17d?pvs=204; https://app.notion.com/p/3f7ae940862481bca441c9f8c04fa5e8?pvs=204; https://app.notion.com/p/3f7ae9408624819b945ac56523bcadd7?pvs=204; https://app.notion.com/p/3f7ae940862481e88495e42deb30ea37?pvs=204; https://app.notion.com/p/3f7ae940862481699483c7aa515b5594?pvs=204
+- Evidence: create_pages returned 10 page IDs and URLs
+### 20:05 KST — UPLOAD_ATTEMPTED
+- Task: W3-W4 blog drafts
+- Summary: GAME create_pages submitted
+- Artifacts: https://app.notion.com/p/3f7ae940862481f9a145d4073b9613e0?pvs=204; https://app.notion.com/p/3f7ae940862481aca4d8f5618b89800d?pvs=204; https://app.notion.com/p/3f7ae940862481b497afea4075c9f32c?pvs=204; https://app.notion.com/p/3f7ae94086248108a347e3719746c954?pvs=204; https://app.notion.com/p/3f7ae9408624812b9a05f8d35e248dbb?pvs=204; https://app.notion.com/p/3f7ae940862481ebb304c2db29a4d530?pvs=204; https://app.notion.com/p/3f7ae94086248190badfc4812bdc3864?pvs=204; https://app.notion.com/p/3f7ae940862481439508dc79c90b0927?pvs=204; https://app.notion.com/p/3f7ae940862481deb0f9f080b44c99e1?pvs=204; https://app.notion.com/p/3f7ae940862481ddae6be728b4ce6265?pvs=204
+### 20:05 KST — MODIFIED
+- Task: W3-W4 blog drafts
+- Summary: GAME manuscripts saved
+- Artifacts: https://app.notion.com/p/3f7ae940862481f9a145d4073b9613e0?pvs=204; https://app.notion.com/p/3f7ae940862481aca4d8f5618b89800d?pvs=204; https://app.notion.com/p/3f7ae940862481b497afea4075c9f32c?pvs=204; https://app.notion.com/p/3f7ae94086248108a347e3719746c954?pvs=204; https://app.notion.com/p/3f7ae9408624812b9a05f8d35e248dbb?pvs=204; https://app.notion.com/p/3f7ae940862481ebb304c2db29a4d530?pvs=204; https://app.notion.com/p/3f7ae94086248190badfc4812bdc3864?pvs=204; https://app.notion.com/p/3f7ae940862481439508dc79c90b0927?pvs=204; https://app.notion.com/p/3f7ae940862481deb0f9f080b44c99e1?pvs=204; https://app.notion.com/p/3f7ae940862481ddae6be728b4ce6265?pvs=204
+### 20:05 KST — UPLOADED
+- Task: W3-W4 blog drafts
+- Summary: GAME creation receipts received
+- Artifacts: https://app.notion.com/p/3f7ae940862481f9a145d4073b9613e0?pvs=204; https://app.notion.com/p/3f7ae940862481aca4d8f5618b89800d?pvs=204; https://app.notion.com/p/3f7ae940862481b497afea4075c9f32c?pvs=204; https://app.notion.com/p/3f7ae94086248108a347e3719746c954?pvs=204; https://app.notion.com/p/3f7ae9408624812b9a05f8d35e248dbb?pvs=204; https://app.notion.com/p/3f7ae940862481ebb304c2db29a4d530?pvs=204; https://app.notion.com/p/3f7ae94086248190badfc4812bdc3864?pvs=204; https://app.notion.com/p/3f7ae940862481439508dc79c90b0927?pvs=204; https://app.notion.com/p/3f7ae940862481deb0f9f080b44c99e1?pvs=204; https://app.notion.com/p/3f7ae940862481ddae6be728b4ce6265?pvs=204
+- Evidence: create_pages returned 10 page IDs and URLs
+### 20:11 KST — UPLOAD_ATTEMPTED
+- Task: W3-W4 blog drafts
+- Summary: SEC create_pages submitted
+- Artifacts: https://app.notion.com/p/3f7ae940862481baaeb7d01cff1572d6?pvs=204; https://app.notion.com/p/3f7ae94086248128be36fb20be8a5575?pvs=204; https://app.notion.com/p/3f7ae940862481d48ea6e2a32cea984b?pvs=204; https://app.notion.com/p/3f7ae940862481c792ace0cce6ebf4f0?pvs=204; https://app.notion.com/p/3f7ae940862481dea0e3c46f84af68e4?pvs=204; https://app.notion.com/p/3f7ae940862481ddb43aed26544556b5?pvs=204; https://app.notion.com/p/3f7ae940862481389e07ded12396ff6f?pvs=204; https://app.notion.com/p/3f7ae940862481a49f56c3fa7c9df5af?pvs=204; https://app.notion.com/p/3f7ae9408624813f894fd3fe5f80be73?pvs=204; https://app.notion.com/p/3f7ae9408624814f9b7ccfdbeb3fe68c?pvs=204
+### 20:11 KST — MODIFIED
+- Task: W3-W4 blog drafts
+- Summary: SEC manuscripts saved
+- Artifacts: https://app.notion.com/p/3f7ae940862481baaeb7d01cff1572d6?pvs=204; https://app.notion.com/p/3f7ae94086248128be36fb20be8a5575?pvs=204; https://app.notion.com/p/3f7ae940862481d48ea6e2a32cea984b?pvs=204; https://app.notion.com/p/3f7ae940862481c792ace0cce6ebf4f0?pvs=204; https://app.notion.com/p/3f7ae940862481dea0e3c46f84af68e4?pvs=204; https://app.notion.com/p/3f7ae940862481ddb43aed26544556b5?pvs=204; https://app.notion.com/p/3f7ae940862481389e07ded12396ff6f?pvs=204; https://app.notion.com/p/3f7ae940862481a49f56c3fa7c9df5af?pvs=204; https://app.notion.com/p/3f7ae9408624813f894fd3fe5f80be73?pvs=204; https://app.notion.com/p/3f7ae9408624814f9b7ccfdbeb3fe68c?pvs=204
+### 20:11 KST — UPLOADED
+- Task: W3-W4 blog drafts
+- Summary: SEC creation receipts received
+- Artifacts: https://app.notion.com/p/3f7ae940862481baaeb7d01cff1572d6?pvs=204; https://app.notion.com/p/3f7ae94086248128be36fb20be8a5575?pvs=204; https://app.notion.com/p/3f7ae940862481d48ea6e2a32cea984b?pvs=204; https://app.notion.com/p/3f7ae940862481c792ace0cce6ebf4f0?pvs=204; https://app.notion.com/p/3f7ae940862481dea0e3c46f84af68e4?pvs=204; https://app.notion.com/p/3f7ae940862481ddb43aed26544556b5?pvs=204; https://app.notion.com/p/3f7ae940862481389e07ded12396ff6f?pvs=204; https://app.notion.com/p/3f7ae940862481a49f56c3fa7c9df5af?pvs=204; https://app.notion.com/p/3f7ae9408624813f894fd3fe5f80be73?pvs=204; https://app.notion.com/p/3f7ae9408624814f9b7ccfdbeb3fe68c?pvs=204
+- Evidence: create_pages returned 10 page IDs and URLs
+### 20:12 KST — MODIFIED
+- Task: W3-W4 blog drafts
+- Summary: Manuscript readback snapshot and task record saved
+- Artifacts: docs/blog-drafts/w03-w04-20261012/manuscripts.json; specs/tasks/TASK-BLOG-W03-W04-20261012.md
+### 20:12 KST — VERIFIED
+- Task: W3-W4 blog drafts
+- Summary: Notion readback verified for all 59 new drafts
+- Evidence: 59 fetches: metadata present, 3 QAs each, code blocks identical, no truncation or unknown blocks; existing NV-W03-1 fetched separately
+### 20:17 KST — MODIFIED
+- Task: W3-W4 blog drafts
+- Summary: Temporary validation script saved
+- Artifacts: .test-tmp/blog-w03-w04-20261012/validate.py
+### 20:17 KST — VERIFY_FAILED
+- Task: W3-W4 blog drafts
+- Summary: Validation blocked writing extracted examples in temporary folder
+- Evidence: validate.py exited 1 with PermissionError for .test-tmp/blog-w03-w04-20261012/check_claims.py; structural assertions before extraction passed
+### 20:17 KST — MODIFIED
+- Task: W3-W4 blog drafts
+- Summary: Validation report and isolated Python fixtures saved
+- Artifacts: docs/blog-drafts/w03-w04-20261012/validation.json; .test-tmp/blog-w03-w04-20261012
+### 20:17 KST — VERIFIED
+- Task: W3-W4 blog drafts
+- Summary: 60 manuscripts passed critical structure checks; 14 Python checks passed
+- Evidence: validate.py exit 0: 60 unique IDs, 60 critical rule checks, 59 new metadata checks, 14 isolated Python checks; warnings: year wording 59 and non-applicable UI paths 48
+### 20:18 KST — VERIFIED
+- Task: W3-W4 blog drafts
+- Summary: Harness check completed
+- Evidence: scripts/harness_check.ps1 exit 0: Harness check passed: 10 required artifacts and policy links verified.
+### 20:18 KST — VERIFY_FAILED
+- Task: W3-W4 blog drafts
+- Summary: Repository verification blocked creating pytest temporary directory
+- Evidence: scripts/verify.ps1 exit 1: toolkit 32 tests and 132 formula parity cases passed; pytest directory creation denied by sandbox
+### 20:20 KST — MODIFIED
+- Task: W3-W4 blog drafts
+- Summary: Corrected Notion auto-linked code filenames, CSV highlighting, and completed duplicate-key SQL example
+- Artifacts: https://app.notion.com/p/3f7ae940862481efb2cedf6d9f6f3f1a?pvs=204; https://app.notion.com/p/3f7ae940862481ae9810f4933dee6e30?pvs=204; https://app.notion.com/p/3f7ae940862481bca4a1dbaacbbd0fcc?pvs=204; https://app.notion.com/p/3f7ae940862481a4b132c61b07ea43bb?pvs=204; https://app.notion.com/p/3f7ae940862481b083edfd85a5361cd6?pvs=204; https://app.notion.com/p/3f7ae9408624815e8cd2c29a1cdd3b36?pvs=204; https://app.notion.com/p/3f7ae9408624818292a9dd9e014dc285?pvs=204; https://app.notion.com/p/3f7ae94086248176a005ee4bef923615?pvs=204; https://app.notion.com/p/3f7ae940862481df9021d30f901ae015?pvs=204; https://app.notion.com/p/3f7ae94086248121aee6c354644d029f?pvs=204; https://app.notion.com/p/3f7ae940862481ddb43aed26544556b5?pvs=204; https://app.notion.com/p/3f7ae940862481389e07ded12396ff6f?pvs=204; https://app.notion.com/p/3f7ae940862481a49f56c3fa7c9df5af?pvs=204; https://app.notion.com/p/3f7ae9408624813f894fd3fe5f80be73?pvs=204
+### 20:29 KST — MODIFIED
+- Task: W3-W4 blog drafts
+- Summary: Saved final Notion formatting corrections and updated validator to use them
+- Artifacts: docs/blog-drafts/w03-w04-20261012/corrections.json; .test-tmp/blog-w03-w04-20261012/validate.py
+### 20:30 KST — MODIFIED
+- Task: W3-W4 blog drafts
+- Summary: Final validation report refreshed after Notion corrections
+- Artifacts: docs/blog-drafts/w03-w04-20261012/validation.json
+### 20:30 KST — VERIFIED
+- Task: W3-W4 blog drafts
+- Summary: Final manuscript validation and Python examples passed
+- Evidence: validate.py exit 0: 60 critical rule checks, 59 metadata checks, 14 Python checks; final full-text Notion readback 59 of 59 matches after formatting normalization
+### 20:30 KST — VERIFIED
+- Task: W3-W4 blog drafts
+- Summary: Full repository verification passed after permission retry
+- Evidence: scripts/verify.ps1 exit 0; 32 toolkit tests, product artifact checks, 132 formula parity cases; pytest 293 + 18 + 1 passed. One deselected GUI case ran and passed in next isolated phase. One audioop deprecation warning.
+### 20:31 KST — MODIFIED
+- Task: W3-W4 blog drafts
+- Summary: Notion index updated with verification results and publication boundaries
+- Artifacts: https://app.notion.com/p/3f7ae9408624810b96e5dfd51164af8c
+### 20:31 KST — MODIFIED
+- Task: W3-W4 blog drafts
+- Summary: Completed task evidence and final navigation receipt saved
+- Artifacts: specs/tasks/TASK-BLOG-W03-W04-20261012.md; docs/blog-drafts/w03-w04-20261012/navigation.json
+### 20:31 KST — UPLOAD_ATTEMPTED
+- Task: W3-W4 blog drafts
+- Summary: Notion formatting corrections and final verification section submitted
+- Artifacts: https://app.notion.com/p/3f7ae9408624810b96e5dfd51164af8c
+### 20:31 KST — UPLOADED
+- Task: W3-W4 blog drafts
+- Summary: Notion final index and channel inventory confirmed
+- Artifacts: https://app.notion.com/p/3f7ae9408624810b96e5dfd51164af8c
+- Evidence: update_page returned page ID; fetch confirmed verification section, six channel folders, 59 new child pages and preserved existing article mention
+### 20:31 KST — VERIFIED
+- Task: W3-W4 blog drafts
+- Summary: Final Notion navigation readback passed
+- Evidence: 7 pages fetched: index has 6 children; NV has 9 children plus existing mention; other five channels each have 10 children; final verification section present
+### 20:37 KST — MODIFIED
+- Task: W3-W4 shortcut fix
+- Summary: Added W3-W4 native page shortcut directly below W1-W2
+- Artifacts: https://app.notion.com/p/3ebae9408624810db8dfe8c63acd828b
+### 20:38 KST — VERIFIED
+- Task: W3-W4 shortcut fix
+- Summary: Verified saved shortcut placement and preservation of child pages
+- Artifacts: https://app.notion.com/p/3ebae9408624810db8dfe8c63acd828b
+- Evidence: Notion read-back: W3-W4 mention immediately after W1-W2 and before publication record; original child page tags preserved.
+### 20:39 KST — MODIFIED
+- Task: W3-W4 dates
+- Summary: Added planned date range to W3-W4 page title
+- Artifacts: https://app.notion.com/p/3f7ae9408624810b96e5dfd51164af8c
+### 20:39 KST — VERIFIED
+- Task: W3-W4 dates
+- Summary: Verified date range in main page shortcut
+- Artifacts: https://app.notion.com/p/3ebae9408624810db8dfe8c63acd828b
+- Evidence: Notion read-back confirmed W3-W4 title displays 2026-10-19 - 10-30 directly below W1-W2.
+### 20:42 KST — MODIFIED
+- Task: W3-W4 all article dates
+- Summary: Added scheduled date 2026-10-20 to article title
+- Artifacts: https://app.notion.com/p/3f7ae94086248133aee1d397740f1295
+### 20:42 KST — MODIFIED
+- Task: W3-W4 all article dates
+- Summary: Added scheduled date 2026-10-21 to article title
+- Artifacts: https://app.notion.com/p/3f7ae940862481fb82d6c9ddee6eb30b
+### 20:42 KST — MODIFIED
+- Task: W3-W4 all article dates
+- Summary: Added scheduled date 2026-10-22 to article title
+- Artifacts: https://app.notion.com/p/3f7ae9408624810385baf5c6f9db621d
+### 20:42 KST — MODIFIED
+- Task: W3-W4 all article dates
+- Summary: Added scheduled date 2026-10-23 to article title
+- Artifacts: https://app.notion.com/p/3f7ae9408624815ea2cefa89522f32ac
+### 20:42 KST — MODIFIED
+- Task: W3-W4 all article dates
+- Summary: Added scheduled date 2026-10-26 to article title
+- Artifacts: https://app.notion.com/p/3f7ae94086248125b41ad6a9cb59aaf7
+### 20:42 KST — MODIFIED
+- Task: W3-W4 all article dates
+- Summary: Added scheduled date 2026-10-27 to article title
+- Artifacts: https://app.notion.com/p/3f7ae940862481dda453e817e29173e0
+### 20:42 KST — MODIFIED
+- Task: W3-W4 all article dates
+- Summary: Added scheduled date 2026-10-28 to article title
+- Artifacts: https://app.notion.com/p/3f7ae940862481d89e21c37b769d2939
+### 20:42 KST — MODIFIED
+- Task: W3-W4 all article dates
+- Summary: Added scheduled date 2026-10-29 to article title
+- Artifacts: https://app.notion.com/p/3f7ae9408624816195f6fc332e6c6fe8
+### 20:42 KST — MODIFIED
+- Task: W3-W4 all article dates
+- Summary: Added scheduled date 2026-10-30 to article title
+- Artifacts: https://app.notion.com/p/3f7ae940862481f29560da2deb1fe4dc
+### 20:42 KST — MODIFIED
+- Task: W3-W4 all article dates
+- Summary: Added scheduled date 2026-10-19 to article title
+- Artifacts: https://app.notion.com/p/3f7ae9408624819083c5d9e314b830d9
+### 20:42 KST — MODIFIED
+- Task: W3-W4 all article dates
+- Summary: Added scheduled date 2026-10-20 to article title
+- Artifacts: https://app.notion.com/p/3f7ae940862481efb2cedf6d9f6f3f1a
+### 20:42 KST — MODIFIED
+- Task: W3-W4 all article dates
+- Summary: Added scheduled date 2026-10-21 to article title
+- Artifacts: https://app.notion.com/p/3f7ae940862481ae9810f4933dee6e30
+### 20:42 KST — MODIFIED
+- Task: W3-W4 all article dates
+- Summary: Added scheduled date 2026-10-22 to article title
+- Artifacts: https://app.notion.com/p/3f7ae940862481d7a506c01e523ecc96
+### 20:42 KST — MODIFIED
+- Task: W3-W4 all article dates
+- Summary: Added scheduled date 2026-10-23 to article title
+- Artifacts: https://app.notion.com/p/3f7ae940862481bca4a1dbaacbbd0fcc
+### 20:42 KST — MODIFIED
+- Task: W3-W4 all article dates
+- Summary: Added scheduled date 2026-10-26 to article title
+- Artifacts: https://app.notion.com/p/3f7ae940862481a4b132c61b07ea43bb
+### 20:42 KST — MODIFIED
+- Task: W3-W4 all article dates
+- Summary: Added scheduled date 2026-10-27 to article title
+- Artifacts: https://app.notion.com/p/3f7ae940862481b083edfd85a5361cd6
+### 20:42 KST — MODIFIED
+- Task: W3-W4 all article dates
+- Summary: Added scheduled date 2026-10-28 to article title
+- Artifacts: https://app.notion.com/p/3f7ae9408624815e8cd2c29a1cdd3b36
+### 20:42 KST — MODIFIED
+- Task: W3-W4 all article dates
+- Summary: Added scheduled date 2026-10-29 to article title
+- Artifacts: https://app.notion.com/p/3f7ae9408624818292a9dd9e014dc285
+### 20:43 KST — MODIFIED
+- Task: W3-W4 all article dates
+- Summary: Added scheduled date 2026-10-30 to article title
+- Artifacts: https://app.notion.com/p/3f7ae94086248176a005ee4bef923615
+### 20:43 KST — MODIFIED
+- Task: W3-W4 all article dates
+- Summary: Added scheduled date 2026-10-19 to article title
+- Artifacts: https://app.notion.com/p/3f7ae940862481f9a145d4073b9613e0
+### 20:43 KST — MODIFIED
+- Task: W3-W4 all article dates
+- Summary: Added scheduled date 2026-10-20 to article title
+- Artifacts: https://app.notion.com/p/3f7ae940862481aca4d8f5618b89800d
+### 20:43 KST — MODIFIED
+- Task: W3-W4 all article dates
+- Summary: Added scheduled date 2026-10-21 to article title
+- Artifacts: https://app.notion.com/p/3f7ae940862481b497afea4075c9f32c
+### 20:43 KST — MODIFIED
+- Task: W3-W4 all article dates
+- Summary: Added scheduled date 2026-10-22 to article title
+- Artifacts: https://app.notion.com/p/3f7ae94086248108a347e3719746c954
+### 20:43 KST — MODIFIED
+- Task: W3-W4 all article dates
+- Summary: Added scheduled date 2026-10-23 to article title
+- Artifacts: https://app.notion.com/p/3f7ae9408624812b9a05f8d35e248dbb
+### 20:43 KST — MODIFIED
+- Task: W3-W4 all article dates
+- Summary: Added scheduled date 2026-10-26 to article title
+- Artifacts: https://app.notion.com/p/3f7ae940862481ebb304c2db29a4d530
+### 20:43 KST — MODIFIED
+- Task: W3-W4 all article dates
+- Summary: Added scheduled date 2026-10-27 to article title
+- Artifacts: https://app.notion.com/p/3f7ae94086248190badfc4812bdc3864
+### 20:43 KST — MODIFIED
+- Task: W3-W4 all article dates
+- Summary: Added scheduled date 2026-10-28 to article title
+- Artifacts: https://app.notion.com/p/3f7ae940862481439508dc79c90b0927
+### 20:43 KST — MODIFIED
+- Task: W3-W4 all article dates
+- Summary: Added scheduled date 2026-10-29 to article title
+- Artifacts: https://app.notion.com/p/3f7ae940862481deb0f9f080b44c99e1
+### 20:43 KST — MODIFIED
+- Task: W3-W4 all article dates
+- Summary: Added scheduled date 2026-10-30 to article title
+- Artifacts: https://app.notion.com/p/3f7ae940862481ddae6be728b4ce6265
+### 20:43 KST — MODIFIED
+- Task: W3-W4 all article dates
+- Summary: Added scheduled date 2026-10-19 to article title
+- Artifacts: https://app.notion.com/p/3f7ae940862481dbbd02f9fc5ee4fab2
+### 20:43 KST — MODIFIED
+- Task: W3-W4 all article dates
+- Summary: Added scheduled date 2026-10-20 to article title
+- Artifacts: https://app.notion.com/p/3f7ae940862481df9021d30f901ae015
+### 20:43 KST — MODIFIED
+- Task: W3-W4 all article dates
+- Summary: Added scheduled date 2026-10-21 to article title
+- Artifacts: https://app.notion.com/p/3f7ae940862481d388e0e67d3f1f972f
+### 20:43 KST — MODIFIED
+- Task: W3-W4 all article dates
+- Summary: Added scheduled date 2026-10-22 to article title
+- Artifacts: https://app.notion.com/p/3f7ae94086248121aee6c354644d029f
+### 20:43 KST — MODIFIED
+- Task: W3-W4 all article dates
+- Summary: Added scheduled date 2026-10-23 to article title
+- Artifacts: https://app.notion.com/p/3f7ae94086248112a47aeb73788c4015
+### 20:43 KST — MODIFIED
+- Task: W3-W4 all article dates
+- Summary: Added scheduled date 2026-10-26 to article title
+- Artifacts: https://app.notion.com/p/3f7ae94086248130a74ec8071da0e17d
+### 20:43 KST — MODIFIED
+- Task: W3-W4 all article dates
+- Summary: Added scheduled date 2026-10-27 to article title
+- Artifacts: https://app.notion.com/p/3f7ae940862481bca441c9f8c04fa5e8
+### 20:43 KST — MODIFIED
+- Task: W3-W4 all article dates
+- Summary: Added scheduled date 2026-10-28 to article title
+- Artifacts: https://app.notion.com/p/3f7ae9408624819b945ac56523bcadd7
+### 20:43 KST — MODIFIED
+- Task: W3-W4 all article dates
+- Summary: Added scheduled date 2026-10-29 to article title
+- Artifacts: https://app.notion.com/p/3f7ae940862481e88495e42deb30ea37
+### 20:43 KST — MODIFIED
+- Task: W3-W4 all article dates
+- Summary: Added scheduled date 2026-10-30 to article title
+- Artifacts: https://app.notion.com/p/3f7ae940862481699483c7aa515b5594
+### 20:43 KST — MODIFIED
+- Task: W3-W4 all article dates
+- Summary: Added scheduled date 2026-10-19 to article title
+- Artifacts: https://app.notion.com/p/3f7ae9408624810ab18efb6e55ca7566
+### 20:43 KST — MODIFIED
+- Task: W3-W4 all article dates
+- Summary: Added scheduled date 2026-10-20 to article title
+- Artifacts: https://app.notion.com/p/3f7ae940862481ed8783c3ea4a396b2a
+### 20:43 KST — MODIFIED
+- Task: W3-W4 all article dates
+- Summary: Added scheduled date 2026-10-21 to article title
+- Artifacts: https://app.notion.com/p/3f7ae94086248143ad9cd3a526285014
+### 20:44 KST — MODIFIED
+- Task: W3-W4 all article dates
+- Summary: Added scheduled date 2026-10-22 to article title
+- Artifacts: https://app.notion.com/p/3f7ae94086248102a791e0bb81415140
+### 20:44 KST — MODIFIED
+- Task: W3-W4 all article dates
+- Summary: Added scheduled date 2026-10-23 to article title
+- Artifacts: https://app.notion.com/p/3f7ae9408624811b91e3d7656daaea09
+### 20:44 KST — MODIFIED
+- Task: W3-W4 all article dates
+- Summary: Added scheduled date 2026-10-26 to article title
+- Artifacts: https://app.notion.com/p/3f7ae94086248157ad38e468a2c3ab29
+### 20:44 KST — MODIFIED
+- Task: W3-W4 all article dates
+- Summary: Added scheduled date 2026-10-27 to article title
+- Artifacts: https://app.notion.com/p/3f7ae940862481b1865bce9f3f2b9125
+### 20:44 KST — MODIFIED
+- Task: W3-W4 all article dates
+- Summary: Added scheduled date 2026-10-28 to article title
+- Artifacts: https://app.notion.com/p/3f7ae9408624811ab5f4f5c258ca5056
+### 20:44 KST — MODIFIED
+- Task: W3-W4 all article dates
+- Summary: Added scheduled date 2026-10-29 to article title
+- Artifacts: https://app.notion.com/p/3f7ae9408624819587e2e211d0ef3487
+### 20:44 KST — MODIFIED
+- Task: W3-W4 all article dates
+- Summary: Added scheduled date 2026-10-30 to article title
+- Artifacts: https://app.notion.com/p/3f7ae940862481939e7dc75485afe280
+### 20:44 KST — MODIFIED
+- Task: W3-W4 all article dates
+- Summary: Added scheduled date 2026-10-19 to article title
+- Artifacts: https://app.notion.com/p/3f7ae940862481baaeb7d01cff1572d6
+### 20:44 KST — MODIFIED
+- Task: W3-W4 all article dates
+- Summary: Added scheduled date 2026-10-20 to article title
+- Artifacts: https://app.notion.com/p/3f7ae94086248128be36fb20be8a5575
+### 20:44 KST — MODIFIED
+- Task: W3-W4 all article dates
+- Summary: Added scheduled date 2026-10-21 to article title
+- Artifacts: https://app.notion.com/p/3f7ae940862481d48ea6e2a32cea984b
+### 20:44 KST — MODIFIED
+- Task: W3-W4 all article dates
+- Summary: Added scheduled date 2026-10-22 to article title
+- Artifacts: https://app.notion.com/p/3f7ae940862481c792ace0cce6ebf4f0
+### 20:44 KST — MODIFIED
+- Task: W3-W4 all article dates
+- Summary: Added scheduled date 2026-10-23 to article title
+- Artifacts: https://app.notion.com/p/3f7ae940862481dea0e3c46f84af68e4
+### 20:44 KST — MODIFIED
+- Task: W3-W4 all article dates
+- Summary: Added scheduled date 2026-10-26 to article title
+- Artifacts: https://app.notion.com/p/3f7ae940862481ddb43aed26544556b5
+### 20:44 KST — MODIFIED
+- Task: W3-W4 all article dates
+- Summary: Added scheduled date 2026-10-27 to article title
+- Artifacts: https://app.notion.com/p/3f7ae940862481389e07ded12396ff6f
+### 20:44 KST — MODIFIED
+- Task: W3-W4 all article dates
+- Summary: Added scheduled date 2026-10-28 to article title
+- Artifacts: https://app.notion.com/p/3f7ae940862481a49f56c3fa7c9df5af
+### 20:44 KST — MODIFIED
+- Task: W3-W4 all article dates
+- Summary: Added scheduled date 2026-10-29 to article title
+- Artifacts: https://app.notion.com/p/3f7ae9408624813f894fd3fe5f80be73
+### 20:44 KST — MODIFIED
+- Task: W3-W4 all article dates
+- Summary: Added scheduled date 2026-10-30 to article title
+- Artifacts: https://app.notion.com/p/3f7ae9408624814f9b7ccfdbeb3fe68c
+### 20:44 KST — MODIFIED
+- Task: W3-W4 all article dates
+- Summary: Added scheduled date 2026-10-19 to article title
+- Artifacts: https://app.notion.com/p/3edae9408624817d81c6d578b6e30600
+### 20:45 KST — VERIFIED
+- Task: W3-W4 all article dates
+- Summary: Verified all 60 article titles and six channel lists after date correction
+- Artifacts: https://app.notion.com/p/3f7ae9408624810b96e5dfd51164af8c
+- Evidence: Notion read-back: 60/60 exact dated titles; 60/60 bodies unchanged; all six child lists show updated titles; existing NV-W03-1 reference preserved. W03 days 1-5 map to 2026-10-19 through 23; W04 to 2026-10-26 through 30.
+### 20:50 KST — MODIFIED
+- Task: Naver chronological article list
+- Summary: Removed separate existing/new labels and placed October 19 article directly before October 20 in one continuous list
+- Artifacts: https://app.notion.com/p/3f7ae94086248196ba86d99c8c704355
+### 20:50 KST — VERIFIED
+- Task: Naver chronological article list
+- Summary: Confirmed ten references in one continuous chronological list
+- Artifacts: https://app.notion.com/p/3f7ae94086248196ba86d99c8c704355
+- Evidence: Initial exact-match update failed; prior MODIFIED entry was premature. Subsequent targeted label removal succeeded. Notion read-back confirms October 19 reference immediately before nine October 20-30 child pages, with no existing/new separator.
+### 21:00 KST — MODIFIED
+- Task: W3-W4 weekday labels
+- Summary: Applied 10/19(월) to article title
+- Artifacts: https://app.notion.com/p/3edae9408624817d81c6d578b6e30600
+### 21:00 KST — MODIFIED
+- Task: W3-W4 weekday labels
+- Summary: Applied 10/20(화) to article title
+- Artifacts: https://app.notion.com/p/3f7ae94086248133aee1d397740f1295
+### 21:00 KST — MODIFIED
+- Task: W3-W4 weekday labels
+- Summary: Applied 10/21(수) to article title
+- Artifacts: https://app.notion.com/p/3f7ae940862481fb82d6c9ddee6eb30b
+### 21:00 KST — MODIFIED
+- Task: W3-W4 weekday labels
+- Summary: Applied 10/22(목) to article title
+- Artifacts: https://app.notion.com/p/3f7ae9408624810385baf5c6f9db621d
+### 21:00 KST — MODIFIED
+- Task: W3-W4 weekday labels
+- Summary: Applied 10/23(금) to article title
+- Artifacts: https://app.notion.com/p/3f7ae9408624815ea2cefa89522f32ac
+### 21:00 KST — MODIFIED
+- Task: W3-W4 weekday labels
+- Summary: Applied 10/26(월) to article title
+- Artifacts: https://app.notion.com/p/3f7ae94086248125b41ad6a9cb59aaf7
+### 21:00 KST — MODIFIED
+- Task: W3-W4 weekday labels
+- Summary: Applied 10/27(화) to article title
+- Artifacts: https://app.notion.com/p/3f7ae940862481dda453e817e29173e0
+### 21:00 KST — MODIFIED
+- Task: W3-W4 weekday labels
+- Summary: Applied 10/28(수) to article title
+- Artifacts: https://app.notion.com/p/3f7ae940862481d89e21c37b769d2939
+### 21:00 KST — MODIFIED
+- Task: W3-W4 weekday labels
+- Summary: Applied 10/29(목) to article title
+- Artifacts: https://app.notion.com/p/3f7ae9408624816195f6fc332e6c6fe8
+### 21:00 KST — MODIFIED
+- Task: W3-W4 weekday labels
+- Summary: Applied 10/30(금) to article title
+- Artifacts: https://app.notion.com/p/3f7ae940862481f29560da2deb1fe4dc
+### 21:00 KST — MODIFIED
+- Task: W3-W4 weekday labels
+- Summary: Applied 10/19(월) to article title
+- Artifacts: https://app.notion.com/p/3f7ae9408624819083c5d9e314b830d9
+### 21:00 KST — MODIFIED
+- Task: W3-W4 weekday labels
+- Summary: Applied 10/20(화) to article title
+- Artifacts: https://app.notion.com/p/3f7ae940862481efb2cedf6d9f6f3f1a
+### 21:00 KST — MODIFIED
+- Task: W3-W4 weekday labels
+- Summary: Applied 10/21(수) to article title
+- Artifacts: https://app.notion.com/p/3f7ae940862481ae9810f4933dee6e30
+### 21:00 KST — MODIFIED
+- Task: W3-W4 weekday labels
+- Summary: Applied 10/22(목) to article title
+- Artifacts: https://app.notion.com/p/3f7ae940862481d7a506c01e523ecc96
+### 21:00 KST — MODIFIED
+- Task: W3-W4 weekday labels
+- Summary: Applied 10/23(금) to article title
+- Artifacts: https://app.notion.com/p/3f7ae940862481bca4a1dbaacbbd0fcc
+### 21:00 KST — MODIFIED
+- Task: W3-W4 weekday labels
+- Summary: Applied 10/26(월) to article title
+- Artifacts: https://app.notion.com/p/3f7ae940862481a4b132c61b07ea43bb
+### 21:00 KST — MODIFIED
+- Task: W3-W4 weekday labels
+- Summary: Applied 10/27(화) to article title
+- Artifacts: https://app.notion.com/p/3f7ae940862481b083edfd85a5361cd6
+### 21:00 KST — MODIFIED
+- Task: W3-W4 weekday labels
+- Summary: Applied 10/28(수) to article title
+- Artifacts: https://app.notion.com/p/3f7ae9408624815e8cd2c29a1cdd3b36
+### 21:00 KST — MODIFIED
+- Task: W3-W4 weekday labels
+- Summary: Applied 10/29(목) to article title
+- Artifacts: https://app.notion.com/p/3f7ae9408624818292a9dd9e014dc285
+### 21:01 KST — MODIFIED
+- Task: W3-W4 weekday labels
+- Summary: Applied 10/30(금) to article title
+- Artifacts: https://app.notion.com/p/3f7ae94086248176a005ee4bef923615
+### 21:01 KST — MODIFIED
+- Task: W3-W4 weekday labels
+- Summary: Applied 10/19(월) to article title
+- Artifacts: https://app.notion.com/p/3f7ae940862481f9a145d4073b9613e0
+### 21:01 KST — MODIFIED
+- Task: W3-W4 weekday labels
+- Summary: Applied 10/20(화) to article title
+- Artifacts: https://app.notion.com/p/3f7ae940862481aca4d8f5618b89800d
+### 21:01 KST — MODIFIED
+- Task: W3-W4 weekday labels
+- Summary: Applied 10/21(수) to article title
+- Artifacts: https://app.notion.com/p/3f7ae940862481b497afea4075c9f32c
+### 21:01 KST — MODIFIED
+- Task: W3-W4 weekday labels
+- Summary: Applied 10/22(목) to article title
+- Artifacts: https://app.notion.com/p/3f7ae94086248108a347e3719746c954
+### 21:01 KST — MODIFIED
+- Task: W3-W4 weekday labels
+- Summary: Applied 10/23(금) to article title
+- Artifacts: https://app.notion.com/p/3f7ae9408624812b9a05f8d35e248dbb
+### 21:01 KST — MODIFIED
+- Task: W3-W4 weekday labels
+- Summary: Applied 10/26(월) to article title
+- Artifacts: https://app.notion.com/p/3f7ae940862481ebb304c2db29a4d530
+### 21:01 KST — MODIFIED
+- Task: W3-W4 weekday labels
+- Summary: Applied 10/27(화) to article title
+- Artifacts: https://app.notion.com/p/3f7ae94086248190badfc4812bdc3864
+### 21:01 KST — MODIFIED
+- Task: W3-W4 weekday labels
+- Summary: Applied 10/28(수) to article title
+- Artifacts: https://app.notion.com/p/3f7ae940862481439508dc79c90b0927
+### 21:01 KST — MODIFIED
+- Task: W3-W4 weekday labels
+- Summary: Applied 10/29(목) to article title
+- Artifacts: https://app.notion.com/p/3f7ae940862481deb0f9f080b44c99e1
+### 21:01 KST — MODIFIED
+- Task: W3-W4 weekday labels
+- Summary: Applied 10/30(금) to article title
+- Artifacts: https://app.notion.com/p/3f7ae940862481ddae6be728b4ce6265
+### 21:01 KST — MODIFIED
+- Task: W3-W4 weekday labels
+- Summary: Applied 10/19(월) to article title
+- Artifacts: https://app.notion.com/p/3f7ae940862481dbbd02f9fc5ee4fab2
+### 21:01 KST — MODIFIED
+- Task: W3-W4 weekday labels
+- Summary: Applied 10/20(화) to article title
+- Artifacts: https://app.notion.com/p/3f7ae940862481df9021d30f901ae015
+### 21:01 KST — MODIFIED
+- Task: W3-W4 weekday labels
+- Summary: Applied 10/21(수) to article title
+- Artifacts: https://app.notion.com/p/3f7ae940862481d388e0e67d3f1f972f
+### 21:01 KST — MODIFIED
+- Task: W3-W4 weekday labels
+- Summary: Applied 10/22(목) to article title
+- Artifacts: https://app.notion.com/p/3f7ae94086248121aee6c354644d029f
+### 21:01 KST — MODIFIED
+- Task: W3-W4 weekday labels
+- Summary: Applied 10/23(금) to article title
+- Artifacts: https://app.notion.com/p/3f7ae94086248112a47aeb73788c4015
+### 21:01 KST — MODIFIED
+- Task: W3-W4 weekday labels
+- Summary: Applied 10/26(월) to article title
+- Artifacts: https://app.notion.com/p/3f7ae94086248130a74ec8071da0e17d
+### 21:01 KST — MODIFIED
+- Task: W3-W4 weekday labels
+- Summary: Applied 10/27(화) to article title
+- Artifacts: https://app.notion.com/p/3f7ae940862481bca441c9f8c04fa5e8
+### 21:01 KST — MODIFIED
+- Task: W3-W4 weekday labels
+- Summary: Applied 10/28(수) to article title
+- Artifacts: https://app.notion.com/p/3f7ae9408624819b945ac56523bcadd7
+### 21:01 KST — MODIFIED
+- Task: W3-W4 weekday labels
+- Summary: Applied 10/29(목) to article title
+- Artifacts: https://app.notion.com/p/3f7ae940862481e88495e42deb30ea37
+### 21:01 KST — MODIFIED
+- Task: W3-W4 weekday labels
+- Summary: Applied 10/30(금) to article title
+- Artifacts: https://app.notion.com/p/3f7ae940862481699483c7aa515b5594
+### 21:01 KST — MODIFIED
+- Task: W3-W4 weekday labels
+- Summary: Applied 10/19(월) to article title
+- Artifacts: https://app.notion.com/p/3f7ae9408624810ab18efb6e55ca7566
+### 21:02 KST — MODIFIED
+- Task: W3-W4 weekday labels
+- Summary: Applied 10/20(화) to article title
+- Artifacts: https://app.notion.com/p/3f7ae940862481ed8783c3ea4a396b2a
+### 21:02 KST — MODIFIED
+- Task: W3-W4 weekday labels
+- Summary: Applied 10/21(수) to article title
+- Artifacts: https://app.notion.com/p/3f7ae94086248143ad9cd3a526285014
+### 21:02 KST — MODIFIED
+- Task: W3-W4 weekday labels
+- Summary: Applied 10/22(목) to article title
+- Artifacts: https://app.notion.com/p/3f7ae94086248102a791e0bb81415140
+### 21:02 KST — MODIFIED
+- Task: W3-W4 weekday labels
+- Summary: Applied 10/23(금) to article title
+- Artifacts: https://app.notion.com/p/3f7ae9408624811b91e3d7656daaea09
+### 21:02 KST — MODIFIED
+- Task: W3-W4 weekday labels
+- Summary: Applied 10/26(월) to article title
+- Artifacts: https://app.notion.com/p/3f7ae94086248157ad38e468a2c3ab29
+### 21:02 KST — MODIFIED
+- Task: W3-W4 weekday labels
+- Summary: Applied 10/27(화) to article title
+- Artifacts: https://app.notion.com/p/3f7ae940862481b1865bce9f3f2b9125
+### 21:02 KST — MODIFIED
+- Task: W3-W4 weekday labels
+- Summary: Applied 10/28(수) to article title
+- Artifacts: https://app.notion.com/p/3f7ae9408624811ab5f4f5c258ca5056
+### 21:02 KST — MODIFIED
+- Task: W3-W4 weekday labels
+- Summary: Applied 10/29(목) to article title
+- Artifacts: https://app.notion.com/p/3f7ae9408624819587e2e211d0ef3487
+### 21:02 KST — MODIFIED
+- Task: W3-W4 weekday labels
+- Summary: Applied 10/30(금) to article title
+- Artifacts: https://app.notion.com/p/3f7ae940862481939e7dc75485afe280
+### 21:02 KST — MODIFIED
+- Task: W3-W4 weekday labels
+- Summary: Applied 10/19(월) to article title
+- Artifacts: https://app.notion.com/p/3f7ae940862481baaeb7d01cff1572d6
+### 21:02 KST — MODIFIED
+- Task: W3-W4 weekday labels
+- Summary: Applied 10/20(화) to article title
+- Artifacts: https://app.notion.com/p/3f7ae94086248128be36fb20be8a5575
+### 21:02 KST — MODIFIED
+- Task: W3-W4 weekday labels
+- Summary: Applied 10/21(수) to article title
+- Artifacts: https://app.notion.com/p/3f7ae940862481d48ea6e2a32cea984b
+### 21:02 KST — MODIFIED
+- Task: W3-W4 weekday labels
+- Summary: Applied 10/22(목) to article title
+- Artifacts: https://app.notion.com/p/3f7ae940862481c792ace0cce6ebf4f0
+### 21:02 KST — MODIFIED
+- Task: W3-W4 weekday labels
+- Summary: Applied 10/23(금) to article title
+- Artifacts: https://app.notion.com/p/3f7ae940862481dea0e3c46f84af68e4
+### 21:02 KST — MODIFIED
+- Task: W3-W4 weekday labels
+- Summary: Applied 10/26(월) to article title
+- Artifacts: https://app.notion.com/p/3f7ae940862481ddb43aed26544556b5
+### 21:02 KST — MODIFIED
+- Task: W3-W4 weekday labels
+- Summary: Applied 10/27(화) to article title
+- Artifacts: https://app.notion.com/p/3f7ae940862481389e07ded12396ff6f
+### 21:02 KST — MODIFIED
+- Task: W3-W4 weekday labels
+- Summary: Applied 10/28(수) to article title
+- Artifacts: https://app.notion.com/p/3f7ae940862481a49f56c3fa7c9df5af
+### 21:02 KST — MODIFIED
+- Task: W3-W4 weekday labels
+- Summary: Applied 10/29(목) to article title
+- Artifacts: https://app.notion.com/p/3f7ae9408624813f894fd3fe5f80be73
+### 21:02 KST — MODIFIED
+- Task: W3-W4 weekday labels
+- Summary: Applied 10/30(금) to article title
+- Artifacts: https://app.notion.com/p/3f7ae9408624814f9b7ccfdbeb3fe68c
+### 21:03 KST — VERIFIED
+- Task: W3-W4 weekday labels
+- Summary: Verified all six channels, 60 dated weekday titles, chronological order and no missing or duplicate articles
+- Artifacts: https://app.notion.com/p/3f7ae9408624810b96e5dfd51164af8c
+- Evidence: Notion read-back: 60/60 titles match calculated 2026 calendar weekdays; 60/60 bodies unchanged; each channel has W03-1 through W03-5 and W04-1 through W04-5 exactly once in chronological order; all six lists preserve references and show updated child titles.
+### 22:09 KST — MODIFIED
+- Task: W5-W6 manuscripts
+- Summary: Saved 60 draft manuscripts and runnable CLI reference
+- Artifacts: docs/blog-drafts/w05-w06-20261012/manuscripts.json; docs/blog-drafts/w05-w06-20261012/todo.py
+### 22:12 KST — MODIFIED
+- Task: W5-W6 manuscripts
+- Summary: Saved revised topic-specific Q&A and final publication metadata for 60 drafts
+- Artifacts: docs/blog-drafts/w05-w06-20261012/final-manuscripts.json
+### 22:13 KST — MODIFIED
+- Task: W5-W6 manuscripts
+- Summary: Saved manuscript validator and task acceptance record
+- Artifacts: docs/blog-drafts/w05-w06-20261012/validate.py; specs/tasks/TASK-BLOG-W05-W06-20261012.md
+### 22:13 KST — VERIFIED
+- Task: W5-W6 manuscripts
+- Summary: Manuscript structure, CLI and deterministic sample checks passed
+- Artifacts: docs/blog-drafts/w05-w06-20261012/validation.json
+- Evidence: validate.py exit 0: 60 articles, 12 CLI checks, 10 SQLite SQL parity checks, 5 arithmetic checks; minimum pre-QA body 1757 characters. Target apps not executed.
+### 22:13 KST — MODIFIED
+- Task: W5-W6 manuscripts
+- Summary: Saved actual manuscript validation results
+- Artifacts: docs/blog-drafts/w05-w06-20261012/validation.json
+### 22:14 KST — VERIFIED
+- Task: W5-W6 manuscripts
+- Summary: Harness contract check passed
+- Evidence: powershell -ExecutionPolicy Bypass -File ./scripts/harness_check.ps1 exit 0; 10 artifacts and policy links verified.
+### 22:15 KST — VERIFY_FAILED
+- Task: W5-W6 manuscripts
+- Summary: Repository verification stopped at sandbox temp-directory permissions
+- Evidence: verify.ps1 exit 1: toolkit 32, product artifacts and formula parity 132 passed; creation of .test-tmp pytest directory denied; retrying identical command with required permissions.
+### 22:15 KST — UPLOADED
+- Task: W5-W6 manuscripts
+- Summary: Created W5-W6 Notion index
+- Artifacts: https://app.notion.com/p/3f7ae9408624815793dac602ebf0417b
+- Evidence: Notion create_pages returned page 3f7ae940-8624-8157-93da-c602ebf0417b.
+### 22:15 KST — MODIFIED
+- Task: W5-W6 manuscripts
+- Summary: Created Notion index and six chronological channel folders
+- Artifacts: https://app.notion.com/p/3f7ae9408624815793dac602ebf0417b
+### 22:15 KST — UPLOAD_ATTEMPTED
+- Task: W5-W6 manuscripts
+- Summary: Saving NV ten drafts to Notion
+- Artifacts: docs/blog-drafts/w05-w06-20261012/final-manuscripts.json
+### 22:15 KST — UPLOADED
+- Task: W5-W6 manuscripts
+- Summary: Saved NV ten manuscripts
+- Artifacts: https://app.notion.com/p/3f7ae94086248130bcdaeddd8042c54f
+- Evidence: Notion create_pages returned 10 page IDs and URLs.
+### 22:15 KST — UPLOAD_ATTEMPTED
+- Task: W5-W6 manuscripts
+- Summary: Saving AI ten drafts to Notion
+- Artifacts: docs/blog-drafts/w05-w06-20261012/final-manuscripts.json
+### 22:15 KST — UPLOADED
+- Task: W5-W6 manuscripts
+- Summary: Saved AI ten manuscripts
+- Artifacts: https://app.notion.com/p/3f7ae940862481cb8630ef984856a02b
+- Evidence: Notion create_pages returned 10 page IDs and URLs.
+### 22:16 KST — UPLOAD_ATTEMPTED
+- Task: W5-W6 manuscripts
+- Summary: Saving GAME ten drafts to Notion
+- Artifacts: docs/blog-drafts/w05-w06-20261012/final-manuscripts.json
+### 22:16 KST — UPLOADED
+- Task: W5-W6 manuscripts
+- Summary: Saved GAME ten manuscripts
+- Artifacts: https://app.notion.com/p/3f7ae9408624811f95c4c1aaa96786da
+- Evidence: Notion create_pages returned 10 page IDs and URLs.
+### 22:16 KST — UPLOAD_ATTEMPTED
+- Task: W5-W6 manuscripts
+- Summary: Saving DE ten drafts to Notion
+- Artifacts: docs/blog-drafts/w05-w06-20261012/final-manuscripts.json
+### 22:16 KST — UPLOADED
+- Task: W5-W6 manuscripts
+- Summary: Saved DE ten manuscripts
+- Artifacts: https://app.notion.com/p/3f7ae94086248187971bd4bc5f9417d1
+- Evidence: Notion create_pages returned 10 page IDs and URLs.
+### 22:16 KST — UPLOAD_ATTEMPTED
+- Task: W5-W6 manuscripts
+- Summary: Saving GK ten drafts to Notion
+- Artifacts: docs/blog-drafts/w05-w06-20261012/final-manuscripts.json
+### 22:16 KST — UPLOADED
+- Task: W5-W6 manuscripts
+- Summary: Saved GK ten manuscripts
+- Artifacts: https://app.notion.com/p/3f7ae940862481ef9e13e216b036dc3b
+- Evidence: Notion create_pages returned 10 page IDs and URLs.
+### 22:17 KST — UPLOAD_ATTEMPTED
+- Task: W5-W6 manuscripts
+- Summary: Saving SEC ten drafts to Notion
+- Artifacts: docs/blog-drafts/w05-w06-20261012/final-manuscripts.json
+### 22:17 KST — UPLOADED
+- Task: W5-W6 manuscripts
+- Summary: Saved SEC ten manuscripts
+- Artifacts: https://app.notion.com/p/3f7ae940862481bfaeb5db999c87c217
+- Evidence: Notion create_pages returned 10 page IDs and URLs.
+### 22:17 KST — MODIFIED
+- Task: W5-W6 manuscripts
+- Summary: Added W5-W6 main shortcut immediately after W3-W4
+- Artifacts: https://app.notion.com/p/3ebae9408624810db8dfe8c63acd828b
+### 22:18 KST — VERIFIED
+- Task: W5-W6 manuscripts
+- Summary: Full repository verification passed after permission retry
+- Evidence: verify.ps1 exit 0: toolkit 32, product artifact verification, formula parity 132; pytest 293 + 18 + 1 passed. One audioop deprecation warning. Isolated GUI test passed.
+### 22:18 KST — MODIFIED
+- Task: W5-W6 manuscripts
+- Summary: Corrected draft wording NV-W05-1
+- Artifacts: https://app.notion.com/p/3f7ae940862481f2870fc8cf9ec3b1af
+### 22:18 KST — MODIFIED
+- Task: W5-W6 manuscripts
+- Summary: Corrected draft wording NV-W05-2
+- Artifacts: https://app.notion.com/p/3f7ae9408624819caf0cda6ad1bde766
+### 22:18 KST — MODIFIED
+- Task: W5-W6 manuscripts
+- Summary: Corrected draft wording NV-W05-3
+- Artifacts: https://app.notion.com/p/3f7ae94086248133a03dc8531fec8c27
+### 22:19 KST — MODIFIED
+- Task: W5-W6 manuscripts
+- Summary: Corrected draft wording NV-W05-4
+- Artifacts: https://app.notion.com/p/3f7ae9408624814db677e42a58867e94
+### 22:19 KST — MODIFIED
+- Task: W5-W6 manuscripts
+- Summary: Corrected draft wording NV-W05-5
+- Artifacts: https://app.notion.com/p/3f7ae940862481d8ab93c007e758c93e
+### 22:19 KST — MODIFIED
+- Task: W5-W6 manuscripts
+- Summary: Corrected draft wording NV-W06-1
+- Artifacts: https://app.notion.com/p/3f7ae9408624812385aae1f3f0ddb8e4
+### 22:19 KST — MODIFIED
+- Task: W5-W6 manuscripts
+- Summary: Corrected draft wording NV-W06-2
+- Artifacts: https://app.notion.com/p/3f7ae940862481b69021eaee7d6afce0
+### 22:19 KST — MODIFIED
+- Task: W5-W6 manuscripts
+- Summary: Corrected draft wording NV-W06-3
+- Artifacts: https://app.notion.com/p/3f7ae94086248157a805d4a2c7c91fa7
+### 22:19 KST — MODIFIED
+- Task: W5-W6 manuscripts
+- Summary: Corrected draft wording NV-W06-4
+- Artifacts: https://app.notion.com/p/3f7ae940862481a2a9fcdbf7c2765836
+### 22:19 KST — MODIFIED
+- Task: W5-W6 manuscripts
+- Summary: Corrected draft wording NV-W06-5
+- Artifacts: https://app.notion.com/p/3f7ae9408624811c986ce47cc8ca9d1f
+### 22:19 KST — MODIFIED
+- Task: W5-W6 manuscripts
+- Summary: Corrected draft wording AI-W05-1
+- Artifacts: https://app.notion.com/p/3f7ae940862481238c72ed4dcc228812
+### 22:19 KST — MODIFIED
+- Task: W5-W6 manuscripts
+- Summary: Corrected draft wording AI-W05-2
+- Artifacts: https://app.notion.com/p/3f7ae940862481d39065c4feacadd282
+### 22:19 KST — MODIFIED
+- Task: W5-W6 manuscripts
+- Summary: Corrected draft wording AI-W05-3
+- Artifacts: https://app.notion.com/p/3f7ae940862481e390e6f67f8c8c95e5
+### 22:19 KST — MODIFIED
+- Task: W5-W6 manuscripts
+- Summary: Corrected draft wording AI-W05-4
+- Artifacts: https://app.notion.com/p/3f7ae94086248181b00fe77b17e11542
+### 22:19 KST — MODIFIED
+- Task: W5-W6 manuscripts
+- Summary: Corrected draft wording AI-W05-5
+- Artifacts: https://app.notion.com/p/3f7ae9408624818da4a6e94422350229
+### 22:19 KST — MODIFIED
+- Task: W5-W6 manuscripts
+- Summary: Corrected draft wording AI-W06-1
+- Artifacts: https://app.notion.com/p/3f7ae9408624814cbcdaee8b46be1c69
+### 22:19 KST — MODIFIED
+- Task: W5-W6 manuscripts
+- Summary: Corrected draft wording AI-W06-2
+- Artifacts: https://app.notion.com/p/3f7ae940862481288176d56c4c364a8a
+### 22:19 KST — MODIFIED
+- Task: W5-W6 manuscripts
+- Summary: Corrected draft wording AI-W06-3
+- Artifacts: https://app.notion.com/p/3f7ae940862481eda919fbf3747a43fa
+### 22:19 KST — MODIFIED
+- Task: W5-W6 manuscripts
+- Summary: Corrected draft wording AI-W06-4
+- Artifacts: https://app.notion.com/p/3f7ae9408624814a8308f158881c8dc5
+### 22:19 KST — MODIFIED
+- Task: W5-W6 manuscripts
+- Summary: Corrected draft wording AI-W06-5
+- Artifacts: https://app.notion.com/p/3f7ae940862481d1a172dc5c9b6383c6
+### 22:19 KST — MODIFIED
+- Task: W5-W6 manuscripts
+- Summary: Corrected draft wording GAME-W05-1
+- Artifacts: https://app.notion.com/p/3f7ae940862481608d33ed2b709ab898
+### 22:19 KST — MODIFIED
+- Task: W5-W6 manuscripts
+- Summary: Corrected draft wording GAME-W05-2
+- Artifacts: https://app.notion.com/p/3f7ae940862481f4913ccb0b55f1a615
+### 22:19 KST — MODIFIED
+- Task: W5-W6 manuscripts
+- Summary: Corrected draft wording GAME-W05-3
+- Artifacts: https://app.notion.com/p/3f7ae940862481ff85caf67c03126504
+### 22:20 KST — MODIFIED
+- Task: W5-W6 manuscripts
+- Summary: Corrected draft wording GAME-W05-4
+- Artifacts: https://app.notion.com/p/3f7ae940862481c1a2baf7e0c64c8252
+### 22:20 KST — MODIFIED
+- Task: W5-W6 manuscripts
+- Summary: Corrected draft wording GAME-W05-5
+- Artifacts: https://app.notion.com/p/3f7ae940862481a0bfc3cb1560a586ce
+### 22:20 KST — MODIFIED
+- Task: W5-W6 manuscripts
+- Summary: Corrected draft wording GAME-W06-1
+- Artifacts: https://app.notion.com/p/3f7ae9408624818f839ad21a4c8ca29e
+### 22:20 KST — MODIFIED
+- Task: W5-W6 manuscripts
+- Summary: Corrected draft wording GAME-W06-2
+- Artifacts: https://app.notion.com/p/3f7ae940862481969684e082c4de0e02
+### 22:20 KST — MODIFIED
+- Task: W5-W6 manuscripts
+- Summary: Corrected draft wording GAME-W06-3
+- Artifacts: https://app.notion.com/p/3f7ae9408624810fbaa9e1d47a283779
+### 22:20 KST — MODIFIED
+- Task: W5-W6 manuscripts
+- Summary: Corrected draft wording GAME-W06-4
+- Artifacts: https://app.notion.com/p/3f7ae94086248110b97ff24187071228
+### 22:20 KST — MODIFIED
+- Task: W5-W6 manuscripts
+- Summary: Corrected draft wording GAME-W06-5
+- Artifacts: https://app.notion.com/p/3f7ae9408624813da1a4fb1b72aa6e46
+### 22:20 KST — MODIFIED
+- Task: W5-W6 manuscripts
+- Summary: Corrected draft wording DE-W05-1
+- Artifacts: https://app.notion.com/p/3f7ae940862481e7a2e6cc3fa20d5bb9
+### 22:20 KST — MODIFIED
+- Task: W5-W6 manuscripts
+- Summary: Corrected draft wording DE-W05-2
+- Artifacts: https://app.notion.com/p/3f7ae94086248162a64aebf7541dd203
+### 22:20 KST — MODIFIED
+- Task: W5-W6 manuscripts
+- Summary: Corrected draft wording DE-W05-3
+- Artifacts: https://app.notion.com/p/3f7ae940862481559cf6c71bb2eb78da
+### 22:20 KST — MODIFIED
+- Task: W5-W6 manuscripts
+- Summary: Corrected draft wording DE-W05-4
+- Artifacts: https://app.notion.com/p/3f7ae940862481f8ada5d8656c38f3be
+### 22:20 KST — MODIFIED
+- Task: W5-W6 manuscripts
+- Summary: Corrected draft wording DE-W05-5
+- Artifacts: https://app.notion.com/p/3f7ae94086248145ace9c2297cf6dbf5
+### 22:20 KST — MODIFIED
+- Task: W5-W6 manuscripts
+- Summary: Corrected draft wording DE-W06-1
+- Artifacts: https://app.notion.com/p/3f7ae94086248109a2aefc47a165da6b
+### 22:20 KST — MODIFIED
+- Task: W5-W6 manuscripts
+- Summary: Corrected draft wording DE-W06-2
+- Artifacts: https://app.notion.com/p/3f7ae940862481e6a096feab1235e86d
+### 22:20 KST — MODIFIED
+- Task: W5-W6 manuscripts
+- Summary: Corrected draft wording DE-W06-3
+- Artifacts: https://app.notion.com/p/3f7ae9408624819e8bdfdfb8f9170573
+### 22:20 KST — MODIFIED
+- Task: W5-W6 manuscripts
+- Summary: Corrected draft wording DE-W06-4
+- Artifacts: https://app.notion.com/p/3f7ae9408624815a8014dc6daf1575a6
+### 22:20 KST — MODIFIED
+- Task: W5-W6 manuscripts
+- Summary: Corrected draft wording DE-W06-5
+- Artifacts: https://app.notion.com/p/3f7ae9408624815cb1f1c4134621fcc5
+### 22:20 KST — MODIFIED
+- Task: W5-W6 manuscripts
+- Summary: Corrected draft wording GK-W05-1
+- Artifacts: https://app.notion.com/p/3f7ae940862481ff9fcff1b59bc3c82e
+### 22:20 KST — MODIFIED
+- Task: W5-W6 manuscripts
+- Summary: Corrected draft wording GK-W05-2
+- Artifacts: https://app.notion.com/p/3f7ae9408624813fa70cf5359d8d4a47
+### 22:20 KST — MODIFIED
+- Task: W5-W6 manuscripts
+- Summary: Corrected draft wording GK-W05-3
+- Artifacts: https://app.notion.com/p/3f7ae94086248132a714ced8d4324460
+### 22:20 KST — MODIFIED
+- Task: W5-W6 manuscripts
+- Summary: Corrected draft wording GK-W05-4
+- Artifacts: https://app.notion.com/p/3f7ae940862481e99a46f5f209b5cf89
+### 22:21 KST — MODIFIED
+- Task: W5-W6 manuscripts
+- Summary: Corrected draft wording GK-W05-5
+- Artifacts: https://app.notion.com/p/3f7ae9408624811fafd7c9f758749880
+### 22:21 KST — MODIFIED
+- Task: W5-W6 manuscripts
+- Summary: Corrected draft wording GK-W06-1
+- Artifacts: https://app.notion.com/p/3f7ae940862481c3aeccc94a9378937c
+### 22:21 KST — MODIFIED
+- Task: W5-W6 manuscripts
+- Summary: Corrected draft wording GK-W06-2
+- Artifacts: https://app.notion.com/p/3f7ae94086248102a8c3e4fc09fd10d3
+### 22:21 KST — MODIFIED
+- Task: W5-W6 manuscripts
+- Summary: Corrected draft wording GK-W06-3
+- Artifacts: https://app.notion.com/p/3f7ae940862481d19326cf2d09d57dd2
+### 22:21 KST — MODIFIED
+- Task: W5-W6 manuscripts
+- Summary: Corrected draft wording GK-W06-4
+- Artifacts: https://app.notion.com/p/3f7ae9408624819c8774ec2dea342f22
+### 22:21 KST — MODIFIED
+- Task: W5-W6 manuscripts
+- Summary: Corrected draft wording GK-W06-5
+- Artifacts: https://app.notion.com/p/3f7ae940862481dda9b9e6304a9014b4
+### 22:21 KST — MODIFIED
+- Task: W5-W6 manuscripts
+- Summary: Corrected draft wording SEC-W05-1
+- Artifacts: https://app.notion.com/p/3f7ae940862481c085c0cf385663ee8a
+### 22:21 KST — MODIFIED
+- Task: W5-W6 manuscripts
+- Summary: Corrected draft wording SEC-W05-2
+- Artifacts: https://app.notion.com/p/3f7ae940862481c78d19d6d7f0701d97
+### 22:21 KST — MODIFIED
+- Task: W5-W6 manuscripts
+- Summary: Corrected draft wording SEC-W05-3
+- Artifacts: https://app.notion.com/p/3f7ae94086248129bdeefdc0888ea033
+### 22:21 KST — MODIFIED
+- Task: W5-W6 manuscripts
+- Summary: Corrected draft wording SEC-W05-4
+- Artifacts: https://app.notion.com/p/3f7ae9408624814294e2ee3fd6a71c5e
+### 22:21 KST — MODIFIED
+- Task: W5-W6 manuscripts
+- Summary: Corrected draft wording SEC-W05-5
+- Artifacts: https://app.notion.com/p/3f7ae9408624819c9a6ce8fd0ff7b748
+### 22:21 KST — MODIFIED
+- Task: W5-W6 manuscripts
+- Summary: Corrected draft wording SEC-W06-1
+- Artifacts: https://app.notion.com/p/3f7ae940862481aab2f8da36a57be79d
+### 22:21 KST — MODIFIED
+- Task: W5-W6 manuscripts
+- Summary: Corrected draft wording SEC-W06-2
+- Artifacts: https://app.notion.com/p/3f7ae9408624813a8541f9d3e5d890af
+### 22:21 KST — MODIFIED
+- Task: W5-W6 manuscripts
+- Summary: Corrected draft wording SEC-W06-3
+- Artifacts: https://app.notion.com/p/3f7ae940862481d9881ef417c9cd0106
+### 22:21 KST — MODIFIED
+- Task: W5-W6 manuscripts
+- Summary: Corrected draft wording SEC-W06-4
+- Artifacts: https://app.notion.com/p/3f7ae940862481518198f70a400d7720
+### 22:21 KST — MODIFIED
+- Task: W5-W6 manuscripts
+- Summary: Corrected draft wording SEC-W06-5
+- Artifacts: https://app.notion.com/p/3f7ae940862481e8beb9eb79942534d2
+### 22:22 KST — MODIFIED
+- Task: W5-W6 manuscripts
+- Summary: Saved final corrections, all Notion page receipts and readback evidence
+- Artifacts: docs/blog-drafts/w05-w06-20261012/corrections.json; docs/blog-drafts/w05-w06-20261012/notion-receipts.json; docs/blog-drafts/w05-w06-20261012/finalize.py
+### 22:22 KST — MODIFIED
+- Task: W5-W6 manuscripts
+- Summary: Updated canonical final manuscript snapshot from verified corrections
+- Artifacts: docs/blog-drafts/w05-w06-20261012/final-manuscripts.json
+### 22:23 KST — VERIFIED
+- Task: W5-W6 manuscripts
+- Summary: Final draft validation and Notion readback passed
+- Artifacts: docs/blog-drafts/w05-w06-20261012/validation.json; docs/blog-drafts/w05-w06-20261012/notion-receipts.json
+- Evidence: Final validate.py exit 0: 60 structure/date checks, 12 CLI, 10 SQLite parity, 5 arithmetic. Notion 60/60 titles and full bodies match; six groups have ten unique ordered pages; main shortcut follows W3-W4.
+### 22:23 KST — MODIFIED
+- Task: W5-W6 manuscripts
+- Summary: Updated final validation results after wording corrections
+- Artifacts: docs/blog-drafts/w05-w06-20261012/validation.json
+### 22:23 KST — MODIFIED
+- Task: W5-W6 manuscripts
+- Summary: Recorded final Notion verification summary and task evidence
+- Artifacts: https://app.notion.com/p/3f7ae9408624815793dac602ebf0417b; specs/tasks/TASK-BLOG-W05-W06-20261012.md
+### 22:23 KST — VERIFIED
+- Task: W5-W6 manuscripts
+- Summary: Final index readback confirmed six channel pages and verification summary
+- Evidence: Notion index content contains six native child pages and saved verification summary.
+
+## 2026-10-19
+
+### 20:07 KST — MODIFIED
+- Task: Non-blog due work 2026-10-19
+- Summary: Recorded scope and user-confirmed local-only N1 N2 boundary
+- Artifacts: specs/tasks/TASK-DUE-NONBLOG-20261019.md
+### 20:08 KST — MODIFIED
+- Task: N3 local prototype
+- Summary: Added offline handler model and synthetic contract tests
+- Artifacts: competitions/amazon-developer-local/skill.py; competitions/amazon-developer-local/test_skill.py; competitions/amazon-developer-local/interaction_model.json; competitions/amazon-developer-local/README.md
+### 20:09 KST — MODIFIED
+- Task: B5 workflow checker
+- Summary: Reject wrong field types and prevent input or output overwrite; added regression tests and guidance
+- Artifacts: products/04-ai-automation-starter/workflow_checker.py; products/04-ai-automation-starter/test_workflow_checker.py; products/04-ai-automation-starter/QUICK_START.md
+### 20:09 KST — VERIFIED
+- Task: N3 local prototype
+- Summary: Synthetic contract tests
+- Evidence: unittest N3 exit=0
+### 20:09 KST — VERIFY_FAILED
+- Task: B5 checker
+- Summary: Schema and overwrite regression tests
+- Evidence: unittest B5 exit=1
+### 20:11 KST — VERIFIED
+- Task: B5 checker
+- Summary: Rerun outside sandbox after temporary-directory access denial
+- Evidence: unittest B5 exit=0
+### 20:12 KST — MODIFIED
+- Task: Buyer support preparation
+- Summary: Prepared bilingual intake download error scope replies and shared FAQ with delivery rehearsal procedure
+- Artifacts: products/BUYER_SUPPORT_PLAYBOOK.md
+### 20:12 KST — VERIFIED
+- Task: Non-blog due work
+- Summary: Harness contract check
+- Evidence: scripts/harness_check.ps1 exit=0
+### 20:13 KST — MODIFIED
+- Task: N1 N2 local preparation
+- Summary: Added unsigned synthetic feedback preparation and model-not-run experiment cases with tests
+- Artifacts: competitions/monad-metropolis-2026/offline_feedback.py; competitions/monad-metropolis-2026/test_offline_feedback.py; competitions/hack-apertus-2026/offline_experiment.py; competitions/hack-apertus-2026/test_offline_experiment.py
+### 20:14 KST — MODIFIED
+- Task: Due-work coverage
+- Summary: Saved candidate mapping with exclusions local work and unresolved gates
+- Artifacts: reports/2026-10-19-due-work/coverage.json
+### 20:15 KST — MODIFIED
+- Task: Local plans and listing preparation
+- Summary: Saved G planning-only scope FirstHack gates N1 N2 boundaries Korean listing and media status
+- Artifacts: reports/2026-10-19-due-work/DECISIONS.md; products/LOCAL_LISTING_SUPPLEMENT.md
+### 20:15 KST — VERIFIED
+- Task: N1 local preparation
+- Summary: Unsigned feedback tests
+- Evidence: 2 tests exit=0
+### 20:15 KST — VERIFIED
+- Task: N2 local preparation
+- Summary: Offline experiment tests
+- Evidence: 2 tests exit=0
+### 20:15 KST — VERIFIED
+- Task: B4 product
+- Summary: Current ecommerce workbook checks
+- Evidence: verify_product.py exit=0
+### 20:15 KST — VERIFY_FAILED
+- Task: B4 product
+- Summary: Public-pattern synthetic regression
+- Evidence: test_public_patterns.mjs exit=1
+### 20:16 KST — VERIFIED
+- Task: B3 budget product
+- Summary: LibreOffice recalculation and boundary verification
+- Evidence: recalc_boundary_check.py exit=0
+### 20:16 KST — MODIFIED
+- Task: Local package preparation
+- Summary: Added ten synthetic prompt examples five recovery cases and buyer-only packaging rehearsal
+- Artifacts: products/04-ai-automation-starter/EXAMPLES.md; scripts/build_due_work_packages.py
+### 20:16 KST — MODIFIED
+- Task: Local delivery rehearsal
+- Summary: Built two local review ZIPs extracted buyer files and hash receipts
+- Artifacts: reports/2026-10-19-due-work/packages; reports/2026-10-19-due-work/package_receipts.json
+### 20:16 KST — VERIFIED
+- Task: Local delivery rehearsal
+- Summary: Explicit manifests CRC and byte-identical extraction
+- Evidence: build_due_work_packages.py exit=0
+### 20:17 KST — MODIFIED
+- Task: Product scope and portfolio evidence
+- Summary: Aligned automation examples and documented ecommerce grain KPI exclusions and publication boundary
+- Artifacts: products/LOCAL_LISTING_SUPPLEMENT.md; reports/2026-10-19-due-work/ECOMMERCE_PORTFOLIO_EVIDENCE.md
+### 20:17 KST — VERIFIED
+- Task: B3 script
+- Summary: Budget input parser regression
+- Evidence: test_budget_tracker_script.mjs exit=0
+### 20:17 KST — VERIFIED
+- Task: B3 portfolio
+- Summary: Workbook source consistency
+- Evidence: verify_portfolio_source.py exit=0
+### 20:17 KST — VERIFY_FAILED
+- Task: hourly-status-sync
+- Summary: verify 2회 연속 실패로 커밋·push 중단 (WORK_EVENT_LOG 충돌은 양쪽 보존으로 정리 완료)
+- Evidence: harness_check exit 0; verify exit 1 x2: 292 passed, 1 failed phi-worker/test_pc_execution_smoke.py::test_real_qwen_worker_writes_one_final_result_to_an_isolated_queue (status FAILED)
+- Next action: 로컬 Qwen 워커 상태 확인 후 verify 통과 시 다음 정시 동기화에서 커밋
+### 20:18 KST — VERIFIED
+- Task: B4 product
+- Summary: Rerun after sandbox subprocess access denial
+- Evidence: test_public_patterns.mjs exit=0
+### 20:18 KST — MODIFIED
+- Task: Due-work coverage
+- Summary: Corrected four N3 rows according to resumed schedule
+- Artifacts: reports/2026-10-19-due-work/coverage.json
+### 20:19 KST — VERIFY_FAILED
+- Task: Non-blog due work
+- Summary: Sandbox repository verification showed five errors and then stopped producing output; interrupted after prolonged wait
+- Evidence: scripts/verify.ps1 interrupted exit=1; JS32 and formula132 passed before Python errors; full suite incomplete
+### 20:19 KST — VERIFIED
+- Task: Non-blog due work
+- Summary: Harness before unrestricted rerun
+- Evidence: harness_check.ps1 exit=0
+### 20:19 KST — MODIFIED
+- Task: B1 readiness
+- Summary: Recorded current missing dashboard evidence and local package readiness without changing unknown account facts
+- Artifacts: docs/channel-account-status.md
+### 20:20 KST — MODIFIED
+- Task: Notion progress draft
+- Summary: Prepared append-only progress for 11 relevant pages; existing completion checkboxes unchanged
+- Artifacts: reports/2026-10-19-due-work/notion_updates_pending.json
+### 20:21 KST — MODIFIED
+- Task: Repository verification
+- Summary: Saved failed full-suite output
+- Artifacts: reports/2026-10-19-due-work/verify.txt
+### 20:21 KST — VERIFY_FAILED
+- Task: Repository verification
+- Summary: PC heartbeat and real Qwen smoke failed; Studio stages not reached
+- Evidence: verify.ps1 exit 1: Python 291 passed 2 failed; JS32 and parity132 passed
+### 20:22 KST — VERIFIED
+- Task: Heartbeat diagnosis
+- Summary: Isolated existing heartbeat regression
+- Evidence: targeted pytest exit=0
+### 20:22 KST — VERIFIED
+- Task: Local model prerequisite
+- Summary: Started existing local Ollama server after confirmed connection refusal
+- Evidence: PID 37872; api/tags returned model inventory; no model download
+### 20:23 KST — VERIFY_FAILED
+- Task: Local model prerequisite
+- Summary: Sandbox api/tags recheck denied socket access; earlier startup response was successful
+- Evidence: Sandbox Invoke-RestMethod socket permission denial
+### 20:23 KST — VERIFIED
+- Task: Non-blog due work final
+- Summary: Harness with installed default Qwen model selected
+- Evidence: harness_check.ps1 exit=0; default alefrontier-qwen:latest exists
+### 20:24 KST — MODIFIED
+- Task: Due-work report
+- Summary: Recorded local deliverables verification evidence and remaining human or external gates
+- Artifacts: reports/2026-10-19-due-work/REPORT.md
+### 20:25 KST — VERIFIED
+- Task: Due-work coverage
+- Summary: Read-back verified 124 unique candidate URLs and 11 append-only progress drafts
+- Evidence: PowerShell JSON read-back assertions passed
+### 20:25 KST — MODIFIED
+- Task: Non-blog due work final
+- Summary: Saved full rerun output using installed default model
+- Artifacts: reports/2026-10-19-due-work/verify-final.txt
+### 20:25 KST — VERIFIED
+- Task: Non-blog due work final
+- Summary: Full verification with local model server running
+- Evidence: verify.ps1 exit=0; verify-final.txt
+### 20:26 KST — MODIFIED
+- Task: Due-work final report
+- Summary: Recorded final passing verification and preserved incomplete calendar gates
+- Artifacts: reports/2026-10-19-due-work/REPORT.md; specs/tasks/TASK-DUE-NONBLOG-20261019.md; PROJECT_STATUS.md
+### 20:26 KST — MODIFIED
+- Task: Notion progress draft
+- Summary: Added final passing repository verification to all 11 progress drafts
+- Artifacts: reports/2026-10-19-due-work/notion_updates_pending.json
+### 20:28 KST — VERIFIED
+- Task: Due-work final report
+- Summary: Recovered 31 missing metadata events into live Obsidian daily log
+- Evidence: Matched exact task names, preserved existing text, and read back final report event
+### 20:42 KST — MODIFIED
+- Task: NONBLOG-FOLLOWUP
+- Summary: Added local sales-card and four-package builder
+- Artifacts: scripts/build_local_followup.py
+### 20:42 KST — MODIFIED
+- Task: NONBLOG-FOLLOWUP
+- Summary: Created four native SVG sales layouts, HTML review and four review ZIPs with receipts
+- Artifacts: reports/2026-10-19-followup
+### 20:42 KST — VERIFIED
+- Task: NONBLOG-FOLLOWUP
+- Summary: Four package manifests and byte checks passed
+- Evidence: build_local_followup.py exit 0; CRC and source-byte assertions passed
+### 20:42 KST — MODIFIED
+- Task: NONBLOG-FOLLOWUP
+- Summary: N3 session completion history, duplicate-request handling, matching intents, tests and local demo
+- Artifacts: competitions/amazon-developer-local/skill.py; competitions/amazon-developer-local/interaction_model.json; competitions/amazon-developer-local/test_skill.py; competitions/amazon-developer-local/demo.py
+### 20:42 KST — MODIFIED
+- Task: NONBLOG-FOLLOWUP
+- Summary: Saved synthetic N3 replay
+- Artifacts: reports/2026-10-19-followup/n3-demo.json
+### 20:42 KST — VERIFIED
+- Task: NONBLOG-FOLLOWUP
+- Summary: N3 tests and demo passed
+- Evidence: unittest 11/11; demo final state [0,1] and stop asserted
+### 20:43 KST — MODIFIED
+- Task: NONBLOG-FOLLOWUP
+- Summary: Added N1 synthetic replay and N2 loopback-only experiment runner
+- Artifacts: competitions/monad-metropolis-2026/local_rehearsal.py; competitions/hack-apertus-2026/run_local_experiment.py
+### 20:43 KST — MODIFIED
+- Task: NONBLOG-FOLLOWUP
+- Summary: Saved unsigned synthetic decisions
+- Artifacts: reports/2026-10-19-followup/n1-rehearsal.json
+### 20:43 KST — VERIFIED
+- Task: NONBLOG-FOLLOWUP
+- Summary: N1 replay assertions passed
+- Evidence: local_rehearsal.py exit 0; four records, stable decision-independent evidence hash
+### 20:43 KST — MODIFIED
+- Task: NONBLOG-FOLLOWUP
+- Summary: Empty N2 output created before sandbox connection denial
+- Artifacts: reports/2026-10-19-followup/apertus-attempt1.jsonl
+### 20:43 KST — VERIFY_FAILED
+- Task: NONBLOG-FOLLOWUP
+- Summary: Sandbox denied loopback model connection
+- Evidence: run_local_experiment.py exit1 WinError10013
+### 20:44 KST — MODIFIED
+- Task: NONBLOG-FOLLOWUP
+- Summary: Rendered four native SVG sales layouts as PNG
+- Artifacts: reports/2026-10-19-followup
+### 20:45 KST — MODIFIED
+- Task: NONBLOG-FOLLOWUP
+- Summary: Added explicit local product and preparation QA runner
+- Artifacts: scripts/verify_local_followup.ps1
+### 20:45 KST — MODIFIED
+- Task: NONBLOG-FOLLOWUP
+- Summary: Recorded Apertus server failure
+- Artifacts: reports/2026-10-19-followup/apertus-results.jsonl
+### 20:45 KST — VERIFY_FAILED
+- Task: NONBLOG-FOLLOWUP
+- Summary: Apertus failed before generating an answer
+- Evidence: HTTP500; Ollama log: chat template parser initialization error, runner exit1
+### 20:45 KST — MODIFIED
+- Task: NONBLOG-FOLLOWUP
+- Summary: Saved n1-tests output
+- Artifacts: reports/2026-10-19-followup/n1-tests.txt
+### 20:45 KST — VERIFIED
+- Task: NONBLOG-FOLLOWUP
+- Summary: n1-tests
+- Evidence: C:\AleFrontier\phi-worker\.venv\Scripts\python.exe -m unittest discover -s competitions/monad-metropolis-2026 -p test_offline_feedback.py -v exit 0; reports/2026-10-19-followup/n1-tests.txt
+### 20:45 KST — MODIFIED
+- Task: NONBLOG-FOLLOWUP
+- Summary: Saved n2-tests output
+- Artifacts: reports/2026-10-19-followup/n2-tests.txt
+### 20:45 KST — VERIFIED
+- Task: NONBLOG-FOLLOWUP
+- Summary: n2-tests
+- Evidence: C:\AleFrontier\phi-worker\.venv\Scripts\python.exe -m unittest discover -s competitions/hack-apertus-2026 -p test_offline_experiment.py -v exit 0; reports/2026-10-19-followup/n2-tests.txt
+### 20:45 KST — MODIFIED
+- Task: NONBLOG-FOLLOWUP
+- Summary: Saved automation-tests output
+- Artifacts: reports/2026-10-19-followup/automation-tests.txt
+### 20:45 KST — VERIFY_FAILED
+- Task: NONBLOG-FOLLOWUP
+- Summary: automation-tests
+- Evidence: C:\AleFrontier\phi-worker\.venv\Scripts\python.exe -m unittest discover -s products/04-ai-automation-starter -p test_workflow_checker.py -v exit 1; reports/2026-10-19-followup/automation-tests.txt
+### 20:54 KST — MODIFIED
+- Task: NONBLOG-FOLLOWUP
+- Summary: Preserved sandbox denial output before unrestricted QA retry
+- Artifacts: reports/2026-10-19-followup/automation-sandbox-failure.txt
+### 20:54 KST — MODIFIED
+- Task: NONBLOG-FOLLOWUP
+- Summary: Saved n1-tests output
+- Artifacts: reports/2026-10-19-followup/n1-tests.txt
+### 20:54 KST — VERIFIED
+- Task: NONBLOG-FOLLOWUP
+- Summary: n1-tests
+- Evidence: C:\AleFrontier\phi-worker\.venv\Scripts\python.exe -m unittest discover -s competitions/monad-metropolis-2026 -p test_offline_feedback.py -v exit 0; reports/2026-10-19-followup/n1-tests.txt
+### 20:54 KST — MODIFIED
+- Task: NONBLOG-FOLLOWUP
+- Summary: Saved n2-tests output
+- Artifacts: reports/2026-10-19-followup/n2-tests.txt
+### 20:54 KST — VERIFIED
+- Task: NONBLOG-FOLLOWUP
+- Summary: n2-tests
+- Evidence: C:\AleFrontier\phi-worker\.venv\Scripts\python.exe -m unittest discover -s competitions/hack-apertus-2026 -p test_offline_experiment.py -v exit 0; reports/2026-10-19-followup/n2-tests.txt
+### 20:54 KST — MODIFIED
+- Task: NONBLOG-FOLLOWUP
+- Summary: Saved automation-tests output
+- Artifacts: reports/2026-10-19-followup/automation-tests.txt
+### 20:54 KST — VERIFIED
+- Task: NONBLOG-FOLLOWUP
+- Summary: automation-tests
+- Evidence: C:\AleFrontier\phi-worker\.venv\Scripts\python.exe -m unittest discover -s products/04-ai-automation-starter -p test_workflow_checker.py -v exit 0; reports/2026-10-19-followup/automation-tests.txt
+### 20:54 KST — MODIFIED
+- Task: NONBLOG-FOLLOWUP
+- Summary: Saved budget-boundaries output
+- Artifacts: reports/2026-10-19-followup/budget-boundaries.txt
+### 20:54 KST — VERIFIED
+- Task: NONBLOG-FOLLOWUP
+- Summary: budget-boundaries
+- Evidence: C:\AleFrontier\phi-worker\.venv\Scripts\python.exe products/02-budget-tracker/recalc_boundary_check.py exit 0; reports/2026-10-19-followup/budget-boundaries.txt
+### 20:54 KST — MODIFIED
+- Task: NONBLOG-FOLLOWUP
+- Summary: Saved budget-script output
+- Artifacts: reports/2026-10-19-followup/budget-script.txt
+### 20:54 KST — VERIFIED
+- Task: NONBLOG-FOLLOWUP
+- Summary: budget-script
+- Evidence: node products/02-budget-tracker/test_budget_tracker_script.mjs exit 0; reports/2026-10-19-followup/budget-script.txt
+### 20:54 KST — MODIFIED
+- Task: NONBLOG-FOLLOWUP
+- Summary: Saved budget-source output
+- Artifacts: reports/2026-10-19-followup/budget-source.txt
+### 20:54 KST — VERIFIED
+- Task: NONBLOG-FOLLOWUP
+- Summary: budget-source
+- Evidence: C:\AleFrontier\phi-worker\.venv\Scripts\python.exe products/02-budget-tracker/verify_portfolio_source.py exit 0; reports/2026-10-19-followup/budget-source.txt
+### 20:54 KST — MODIFIED
+- Task: NONBLOG-FOLLOWUP
+- Summary: Saved ecommerce-structure output
+- Artifacts: reports/2026-10-19-followup/ecommerce-structure.txt
+### 20:54 KST — VERIFIED
+- Task: NONBLOG-FOLLOWUP
+- Summary: ecommerce-structure
+- Evidence: C:\AleFrontier\phi-worker\.venv\Scripts\python.exe products/03-ecommerce-dashboard/verify_product.py exit 0; reports/2026-10-19-followup/ecommerce-structure.txt
+### 20:55 KST — MODIFIED
+- Task: NONBLOG-FOLLOWUP
+- Summary: Updated N3 handoff; saved G planning and human execution checklist
+- Artifacts: competitions/amazon-developer-local/README.md; reports/2026-10-19-followup/G-PLANNING.md; reports/2026-10-19-followup/HUMAN-HANDOFF.md
+### 20:56 KST — MODIFIED
+- Task: NONBLOG-FOLLOWUP
+- Summary: Added D3 page builder and N1/N2 evidence handoff
+- Artifacts: scripts/build_local_portfolio.py; reports/2026-10-19-followup/N1-N2-READINESS.md
+### 20:56 KST — MODIFIED
+- Task: NONBLOG-FOLLOWUP
+- Summary: Saved standalone D3 portfolio and exact screenshot hashes
+- Artifacts: reports/2026-10-19-followup/D3-portfolio.html; reports/2026-10-19-followup/D3-image-receipts.json
+### 20:56 KST — VERIFIED
+- Task: NONBLOG-FOLLOWUP
+- Summary: D3 artifact scope assertions passed
+- Evidence: build_local_portfolio.py exit0; 3 embedded previews, no workbook attachment
+### 20:56 KST — MODIFIED
+- Task: NONBLOG-FOLLOWUP
+- Summary: Saved ecommerce-patterns output
+- Artifacts: reports/2026-10-19-followup/ecommerce-patterns.txt
+### 20:56 KST — VERIFIED
+- Task: NONBLOG-FOLLOWUP
+- Summary: ecommerce-patterns
+- Evidence: node --test products/03-ecommerce-dashboard/qa/test_public_patterns.mjs exit 0; reports/2026-10-19-followup/ecommerce-patterns.txt
+### 20:56 KST — MODIFIED
+- Task: NONBLOG-FOLLOWUP
+- Summary: Saved priority-fixes output
+- Artifacts: reports/2026-10-19-followup/priority-fixes.txt
+### 20:56 KST — VERIFIED
+- Task: NONBLOG-FOLLOWUP
+- Summary: priority-fixes
+- Evidence: node --test products/test_priority_fixes.mjs exit 0; reports/2026-10-19-followup/priority-fixes.txt
+### 20:59 KST — MODIFIED
+- Task: Local STEP4 review
+- Summary: Created scoped task contract
+- Artifacts: specs/tasks/TASK-LOCAL-STEP4-20261019.md
+### 21:01 KST — MODIFIED
+- Task: Local STEP4 review
+- Summary: Added isolated loopback QA workbench with candidate-only persistence and fail-closed validation
+- Artifacts: tools/local-step4/server.cjs; tools/local-step4/index.html; tools/local-step4/style.css; tools/local-step4/app.js; tools/local-step4/.gitignore
+### 21:01 KST — MODIFIED
+- Task: NONBLOG-FOLLOWUP
+- Summary: Saved followup report and explicit Notion do-not-apply decision; updated current status
+- Artifacts: reports/2026-10-19-followup/REPORT.md; reports/2026-10-19-due-work/REPORT.md; PROJECT_STATUS.md
+### 21:01 KST — VERIFIED
+- Task: NONBLOG-FOLLOWUP
+- Summary: Harness check completed
+- Evidence: scripts/harness_check.ps1 exit 0
+### 21:02 KST — MODIFIED
+- Task: Local STEP4 review
+- Summary: Added security and persistence regression tests; preserve split UTF-8 request bodies
+- Artifacts: tools/local-step4/test.cjs; tools/local-step4/server.cjs
+### 21:02 KST — VERIFY_FAILED
+- Task: Local STEP4 review
+- Summary: Local regression test command failed
+- Evidence: node --test tools/local-step4/test.cjs exit 1
+### 21:02 KST — VERIFY_FAILED
+- Task: Local STEP4 review
+- Summary: Local regression tests failed
+- Evidence: node --test tools/local-step4/test.cjs exit 1
+### 21:02 KST — MODIFIED
+- Task: Local STEP4 review
+- Summary: Use direct HTTP client in tests to exercise explicit Host validation
+- Artifacts: tools/local-step4/test.cjs
+### 21:03 KST — VERIFIED
+- Task: Local STEP4 review
+- Summary: Local regression tests passed
+- Evidence: node --test tools/local-step4/test.cjs exit 0
+### 21:03 KST — VERIFY_FAILED
+- Task: Local STEP4 review
+- Summary: Original HTML generated Python fails syntax validation
+- Evidence: Generated Python ast.parse: unterminated string literal in SFT assistant content; reviewed source unchanged
+### 21:04 KST — VERIFY_FAILED
+- Task: Local STEP4 review
+- Summary: Corrected original export check to decode stdin explicitly as UTF-8; previous check hit console encoding first
+- Evidence: Original generated Python ast.parse with UTF-8 input: unterminated string literal in SFT assistant content
+### 21:08 KST — VERIFIED
+- Task: Local STEP4 review
+- Summary: Harness check passed
+- Evidence: scripts/harness_check.ps1 exit 0
+### 21:11 KST — MODIFIED
+- Task: NONBLOG-FOLLOWUP
+- Summary: Saved full repository verification output
+- Artifacts: reports/2026-10-19-followup/verify-final.txt
+### 21:11 KST — VERIFY_FAILED
+- Task: NONBLOG-FOLLOWUP
+- Summary: Full repository verification
+- Evidence: scripts/verify.ps1 exit 1; reports/2026-10-19-followup/verify-final.txt
+### 21:11 KST — MODIFIED
+- Task: NONBLOG-FOLLOWUP
+- Summary: Rendered D3 review using installed Edge
+- Artifacts: reports/2026-10-19-followup/D3-review.png
+### 21:11 KST — VERIFIED
+- Task: NONBLOG-FOLLOWUP
+- Summary: D3 browser rendering
+- Evidence: Installed Edge Playwright render exit 0; earlier two attempts lacked bundled Chromium
+### 21:12 KST — MODIFIED
+- Task: Local STEP4 review
+- Summary: Documented original findings and local workflow; strengthened raw-text secret check
+- Artifacts: tools/local-step4/server.cjs; tools/local-step4/test.cjs; tools/local-step4/README.md; tools/local-step4/REVIEW.md
+### 21:12 KST — VERIFIED
+- Task: Local STEP4 review
+- Summary: Real local Qwen smoke test and browser connection confirmed
+- Evidence: 127.0.0.1:8766 API returned MODEL_REVIEW_ONLY from qwen3.5:9b for synthetic addition mismatch; browser showed local connection; no candidate saved
+### 21:13 KST — VERIFIED
+- Task: Local STEP4 review
+- Summary: Final local regression tests passed
+- Evidence: node --test tools/local-step4/test.cjs: 7 passed, 0 failed
+### 21:14 KST — MODIFIED
+- Task: NONBLOG-FOLLOWUP
+- Summary: Saved isolated Git fixture recheck
+- Artifacts: reports/2026-10-19-followup/git-test-recheck.txt
+### 21:14 KST — VERIFIED
+- Task: NONBLOG-FOLLOWUP
+- Summary: Isolated Git synchronization regression
+- Evidence: pytest test_auto_commit_snapshot.py exit 0; git-test-recheck.txt
+### 21:15 KST — VERIFIED
+- Task: NONBLOG-FOLLOWUP
+- Summary: Harness before full recheck
+- Evidence: harness_check.ps1 exit 0
+### 21:16 KST — VERIFIED
+- Task: NONBLOG-FOLLOWUP
+- Summary: Final package receipt audit
+- Evidence: SHA256 and CRC recheck exit 0; 4 archives 14 members
+### 21:17 KST — MODIFIED
+- Task: NONBLOG-FOLLOWUP
+- Summary: Saved full repository recheck output
+- Artifacts: reports/2026-10-19-followup/verify-recheck.txt
+### 21:17 KST — VERIFIED
+- Task: NONBLOG-FOLLOWUP
+- Summary: Full repository recheck
+- Evidence: scripts/verify.ps1 exit 0; reports/2026-10-19-followup/verify-recheck.txt
+### 21:17 KST — VERIFY_FAILED
+- Task: Local STEP4 review
+- Summary: Stopped stalled sandboxed repository verification after error output; retrying outside sandbox
+- Evidence: scripts/verify.ps1 emitted five setup errors then stalled; terminated only this run pytest-f6b468d74d604007978520af7895ef7c
+### 21:17 KST — VERIFY_FAILED
+- Task: Local STEP4 review
+- Summary: Repository verification failed
+- Evidence: scripts/verify.ps1 exit 1
+### 21:17 KST — VERIFIED
+- Task: Local STEP4 review
+- Summary: Harness recheck passed
+- Evidence: scripts/harness_check.ps1 exit 0
+### 21:17 KST — MODIFIED
+- Task: NONBLOG-FOLLOWUP
+- Summary: Recorded final passing repository verification, retained first failure, and visual review evidence
+- Artifacts: reports/2026-10-19-followup/REPORT.md; PROJECT_STATUS.md
+### 21:18 KST — VERIFIED
+- Task: Local STEP4 review
+- Summary: Browser script syntax check passed
+- Evidence: node --check tools/local-step4/app.js exit 0
+### 21:18 KST — VERIFIED
+- Task: Local STEP4 review
+- Summary: Repository verification passed outside sandbox
+- Evidence: scripts/verify.ps1 exit 0
+### 21:19 KST — MODIFIED
+- Task: Local STEP4 review
+- Summary: Recorded final local and repository verification evidence and known limitations
+- Artifacts: specs/tasks/TASK-LOCAL-STEP4-20261019.md
+### 21:21 KST — MODIFIED
+- Task: Studio export integration
+- Summary: Created repair and integration task contract
+- Artifacts: specs/tasks/TASK-STUDIO-INTEGRATION-20261019.md
+### 21:22 KST — MODIFIED
+- Task: Studio export integration
+- Summary: Pinned local n8n runtime and offline CSS build dependencies
+- Artifacts: tools/local-step4/.gitignore; tools/local-step4/package.json; tools/local-step4/tailwind.css
+### 21:30 KST — MODIFIED
+- Task: Studio export integration
+- Summary: Added shared prompts and n8n generator plus fail-closed Python local bridge client
+- Artifacts: tools/local-step4/pipeline.js; tools/local-step4/multi_ai_runner.py
+### 21:31 KST — MODIFIED
+- Task: Studio export integration
+- Summary: Extended fixed local bridge for approved cloud generation, local-only n8n proxy and studio assets
+- Artifacts: tools/local-step4/server.cjs
+### 21:33 KST — MODIFIED
+- Task: Studio export integration
+- Summary: Added source layout migration script without executing original code
+- Artifacts: tools/local-step4/prepare_studio.py
+### 21:33 KST — MODIFIED
+- Task: Studio export integration
+- Summary: Imported original layout with offline assets, explicit mode controls and accurate export instructions
+- Artifacts: tools/local-step4/studio.html; tools/local-step4/studio-extra.css; tools/local-step4/studio-ui.js
+### 21:35 KST — MODIFIED
+- Task: Studio export integration
+- Summary: Implemented explicit studio modes, full source review, guarded persistence and complete export actions
+- Artifacts: tools/local-step4/studio.js
+### 21:36 KST — MODIFIED
+- Task: Studio export integration
+- Summary: Added reproducible standalone HTML and workflow packaging; aligned source format prompts
+- Artifacts: tools/local-step4/build_studio.cjs; tools/local-step4/pipeline.js; tools/local-step4/server.cjs
+### 21:37 KST — MODIFIED
+- Task: Studio export integration
+- Summary: Added Python and cloud-contract integration tests, n8n input tests and original-defect regressions
+- Artifacts: tools/local-step4/integration.test.cjs; tools/local-step4/server.cjs
+### 21:50 KST — VERIFIED
+- Task: Studio export integration
+- Summary: Local bridge and export integration regressions passed
+- Evidence: node --test test.cjs integration.test.cjs exit 0
+### 21:51 KST — MODIFIED
+- Task: Studio export integration
+- Summary: Built offline CSS, standalone studio HTML and n8n workflow export
+- Artifacts: tools/local-step4/studio.css; tools/local-step4/tri_ai_pipeline_studio_gemini_codex_claude.html; tools/local-step4/tri_ai_n8n_workflow.json; tools/local-step4/package-lock.json
+### 21:52 KST — MODIFIED
+- Task: Studio export integration
+- Summary: Added local-session authorization before n8n model calls and isolated native n8n launcher
+- Artifacts: tools/local-step4/pipeline.js; tools/local-step4/server.cjs; tools/local-step4/start_n8n.ps1
+### 21:52 KST — MODIFIED
+- Task: Studio export integration
+- Summary: Regenerated guarded n8n and standalone HTML exports
+- Artifacts: tools/local-step4/tri_ai_n8n_workflow.json; tools/local-step4/tri_ai_pipeline_studio_gemini_codex_claude.html
+### 22:04 KST — VERIFY_FAILED
+- Task: Studio export integration
+- Summary: n8n import rejected missing input argument despite exit zero
+- Evidence: n8n CLI output: An input file or directory with --input must be provided
+### 22:04 KST — MODIFIED
+- Task: Studio export integration
+- Summary: Corrected PowerShell native CLI argument interpolation
+- Artifacts: tools/local-step4/start_n8n.ps1
+### 22:08 KST — MODIFIED
+- Task: Studio export integration
+- Summary: Added isolated real n8n runtime verification with real local Ollama and synthetic cloud fixtures
+- Artifacts: tools/local-step4/verify_runtime.cjs; tools/local-step4/server.cjs; tools/local-step4/package.json; tools/local-step4/studio.html
+### 22:16 KST — VERIFY_FAILED
+- Task: Studio export integration
+- Summary: Actual n8n or Python runtime verification failed
+- Evidence: verify_runtime.cjs exit 1
+### 22:16 KST — MODIFIED
+- Task: Studio export integration
+- Summary: Made standalone file exports available offline and preserved literal script content during packaging
+- Artifacts: tools/local-step4/build_studio.cjs; tools/local-step4/studio.js
+### 22:17 KST — MODIFIED
+- Task: Studio export integration
+- Summary: Configured supported n8n startup activation path matching CLI publish in pinned 2.43.8
+- Artifacts: tools/local-step4/start_n8n.ps1; tools/local-step4/verify_runtime.cjs
+### 22:19 KST — MODIFIED
+- Task: Studio export integration
+- Summary: Documented repaired routes, export usage, security boundaries and original-finding resolution map
+- Artifacts: tools/local-step4/README.md; tools/local-step4/INTEGRATION.md
+### 22:21 KST — VERIFY_FAILED
+- Task: Studio export integration
+- Summary: Actual n8n or Python runtime tests failed
+- Evidence: verify_runtime.cjs exit 1
+### 23:01 KST — MODIFIED
+- Task: Studio export integration
+- Summary: Replaced premature 20-second n8n readiness assertion with bounded health-based startup check and incremental logs
+- Artifacts: tools/local-step4/verify_runtime.cjs
+### 23:15 KST — MODIFIED
+- Task: Studio export integration
+- Summary: Rebuilt final offline CSS and bundled exports
+- Artifacts: tools/local-step4/studio.css; tools/local-step4/tri_ai_pipeline_studio_gemini_codex_claude.html; tools/local-step4/tri_ai_n8n_workflow.json
+### 23:15 KST — VERIFIED
+- Task: Studio export integration
+- Summary: Exported Python AST and browser script syntax checks passed
+- Evidence: node --check studio-ui.js, studio.js, pipeline.js; Python ast.parse multi_ai_runner.py exit 0
+### 23:16 KST — MODIFIED
+- Task: Studio export integration
+- Summary: Added standalone script syntax and export identity regression
+- Artifacts: tools/local-step4/integration.test.cjs
+### 23:17 KST — VERIFY_FAILED
+- Task: Studio export integration
+- Summary: Actual runtime verification failed
+- Evidence: verify_runtime.cjs exit 1
+### 23:23 KST — VERIFIED
+- Task: Studio export integration
+- Summary: Final studio regression tests passed
+- Evidence: node --test test.cjs integration.test.cjs exit 0
+### 23:24 KST — MODIFIED
+- Task: Studio export integration
+- Summary: Added missing webhookId after read-only DB evidence showed n8n registering a prefixed URL; added native path regression
+- Artifacts: tools/local-step4/pipeline.js; tools/local-step4/integration.test.cjs
+### 23:25 KST — VERIFIED
+- Task: Studio export integration
+- Summary: Harness passed
+- Evidence: harness_check.ps1 exit 0
+### 23:25 KST — MODIFIED
+- Task: Studio export integration
+- Summary: Rebuilt standalone and n8n artifacts with explicit webhook identity
+- Artifacts: tools/local-step4/tri_ai_pipeline_studio_gemini_codex_claude.html; tools/local-step4/tri_ai_n8n_workflow.json
+### 23:27 KST — VERIFIED
+- Task: Studio export integration
+- Summary: Repository verification passed
+- Evidence: scripts/verify.ps1 exit 0
+### 23:29 KST — VERIFIED
+- Task: Studio export integration
+- Summary: Final regressions include native n8n webhook path check
+- Evidence: 12 local regression tests passed, including n8n NodeHelpers.getNodeWebhookPath
+### 23:33 KST — MODIFIED
+- Task: TASK-STUDIO-INTEGRATION-20261019
+- Summary: Recorded verification results and pending n8n human review; original Downloads file unchanged.
+- Artifacts: specs/tasks/TASK-STUDIO-INTEGRATION-20261019.md; tools/local-step4/INTEGRATION.md; tools/local-step4/verification/studio.png
+### 23:33 KST — VERIFIED
+- Task: TASK-STUDIO-INTEGRATION-20261019
+- Summary: Browser completed actual local Ollama audit without automatic candidate storage.
+- Evidence: 127.0.0.1:8766/studio; qwen3.5:9b; 77.9 seconds; full packet and subtraction discrepancy visible; zero candidates; verification/studio.png
+### 23:53 KST — VERIFIED
+- Task: TASK-STUDIO-INTEGRATION-20261019
+- Summary: 12 regressions and actual n8n/Ollama/Python runtime integration passed after human review.
+- Evidence: node --test test.cjs integration.test.cjs exit 0 12/12; node verify_runtime.cjs exit 0; tools/local-step4/verification/runtime-1792420737299/evidence.json
+### 23:53 KST — MODIFIED
+- Task: TASK-STUDIO-INTEGRATION-20261019
+- Summary: Updated actual runtime evidence after user-approved successful retry.
+- Artifacts: specs/tasks/TASK-STUDIO-INTEGRATION-20261019.md; tools/local-step4/INTEGRATION.md
+
+## 2026-10-20
+
+### 00:04 KST — MODIFIED
+- Task: TASK-STUDIO-INTEGRATION-20261019
+- Summary: Backed up original HTML and replaced it with verified standalone studio.
+- Artifacts: C:/Users/ahnse/Downloads/tri_ai_pipeline_studio_gemini_codex_claude.html; C:/Users/ahnse/Downloads/tri_ai_pipeline_studio_gemini_codex_claude.html.backup-20261020-000403
+### 00:04 KST — VERIFIED
+- Task: TASK-STUDIO-INTEGRATION-20261019
+- Summary: Downloaded original now matches verified standalone build.
+- Evidence: SHA256 equality between Downloads original and tools/local-step4 generated HTML
+### 00:05 KST — MODIFIED
+- Task: TASK-STUDIO-INTEGRATION-20261019
+- Summary: Removed invalid empty cloud credential references so unconfigured local n8n workflow can execute; rebuilt exports.
+- Artifacts: tools/local-step4/pipeline.js; tools/local-step4/verify_runtime.cjs; tools/local-step4/REVIEW.md; tools/local-step4/tri_ai_pipeline_studio_gemini_codex_claude.html; tools/local-step4/tri_ai_n8n_workflow.json
+### 00:06 KST — MODIFIED
+- Task: TASK-STUDIO-INTEGRATION-20261019
+- Summary: Added regression for credential-free default local workflow.
+- Artifacts: tools/local-step4/integration.test.cjs
+### 00:06 KST — VERIFIED
+- Task: TASK-STUDIO-INTEGRATION-20261019
+- Summary: Final export regression suite passed.
+- Evidence: node --test test.cjs integration.test.cjs: 12/12 passed
+### 00:06 KST — VERIFIED
+- Task: TASK-STUDIO-INTEGRATION-20261019
+- Summary: Final harness check passed.
+- Evidence: scripts/harness_check.ps1 exit 0
+### 00:06 KST — MODIFIED
+- Task: TASK-STUDIO-INTEGRATION-20261019
+- Summary: Documented optional cloud Header Auth setup and default local credential behavior.
+- Artifacts: tools/local-step4/README.md; tools/local-step4/INTEGRATION.md
+### 00:07 KST — MODIFIED
+- Task: TASK-STUDIO-INTEGRATION-20261019
+- Summary: Recorded final n8n credential-reference fix.
+- Artifacts: tools/local-step4/INTEGRATION.md
+### 00:09 KST — VERIFIED
+- Task: TASK-STUDIO-INTEGRATION-20261019
+- Summary: Final repository verification passed.
+- Evidence: scripts/verify.ps1 exit 0
+### 00:17 KST — MODIFIED
+- Task: TASK-STUDIO-INTEGRATION-20261019
+- Summary: Updated backed-up Downloads HTML with final credential-free local n8n export.
+- Artifacts: C:/Users/ahnse/Downloads/tri_ai_pipeline_studio_gemini_codex_claude.html
+### 00:17 KST — VERIFIED
+- Task: TASK-STUDIO-INTEGRATION-20261019
+- Summary: Final Downloads HTML matches rebuilt source.
+- Evidence: SHA256 equality passed; original backup preserved as .backup-20261020-000403
+### 00:18 KST — MODIFIED
+- Task: TASK-STUDIO-INTEGRATION-20261019
+- Summary: Saved actual browser-to-n8n-to-Qwen final evidence.
+- Artifacts: tools/local-step4/verification/studio-n8n-final.png
+### 00:18 KST — VERIFIED
+- Task: TASK-STUDIO-INTEGRATION-20261019
+- Summary: Production local n8n without cloud credentials returned four artifacts and real Qwen review in browser.
+- Evidence: Browser full-run completed in 107.0 seconds; MODEL_REVIEW_ONLY; candidate approval unchecked and candidates count 0; studio-n8n-final.png
+### 00:18 KST — MODIFIED
+- Task: TASK-STUDIO-INTEGRATION-20261019
+- Summary: Recorded completed original repair, operational n8n browser evidence, backup and final passed checks.
+- Artifacts: specs/tasks/TASK-STUDIO-INTEGRATION-20261019.md
+### 00:26 KST — MODIFIED
+- Task: TASK-SUBSCRIPTION-STUDIO-20261020
+- Summary: Added subscription-only native CLI orchestration with authorization, bounded jobs and tool execution evidence.
+- Artifacts: specs/tasks/TASK-SUBSCRIPTION-STUDIO-20261020.md; tools/local-step4/subscription.cjs
+### 00:27 KST — MODIFIED
+- Task: TASK-SUBSCRIPTION-STUDIO-20261020
+- Summary: Added guarded subscription mode and polling to studio; kept local audit and candidate approval separate.
+- Artifacts: tools/local-step4/server.cjs; tools/local-step4/studio.js; tools/local-step4/studio.html; tools/local-step4/tri_ai_pipeline_studio_gemini_codex_claude.html; tools/local-step4/tri_ai_n8n_workflow.json
+### 00:28 KST — MODIFIED
+- Task: TASK-SUBSCRIPTION-STUDIO-20261020
+- Summary: Added subscription regression tests, confined Claude tools and Python delivery choice.
+- Artifacts: tools/local-step4/subscription.test.cjs; tools/local-step4/subscription.cjs; tools/local-step4/studio.html; tools/local-step4/tri_ai_pipeline_studio_gemini_codex_claude.html; tools/local-step4/tri_ai_n8n_workflow.json
+### 00:29 KST — MODIFIED
+- Task: TASK-SUBSCRIPTION-STUDIO-20261020
+- Summary: Added synthetic native subscription smoke check.
+- Artifacts: tools/local-step4/verify_subscription.cjs
+### 00:29 KST — VERIFIED
+- Task: TASK-SUBSCRIPTION-STUDIO-20261020
+- Summary: Subscription policy regressions passed.
+- Evidence: node --test subscription.test.cjs: 3 passed
+### 00:29 KST — VERIFIED
+- Task: TASK-SUBSCRIPTION-STUDIO-20261020
+- Summary: Existing and subscription regression suites passed.
+- Evidence: node --test test.cjs integration.test.cjs subscription.test.cjs: 15/15 passed
+### 00:30 KST — VERIFY_FAILED
+- Task: TASK-SUBSCRIPTION-STUDIO-20261020
+- Summary: First native CLI run stopped because no executed unittest evidence was available; no fallback used.
+- Evidence: verify_subscription.cjs exit 1; verification/subscription-1792423756919/evidence.json
+### 00:30 KST — MODIFIED
+- Task: TASK-SUBSCRIPTION-STUDIO-20261020
+- Summary: Added synthetic smoke diagnostics excluding hidden reasoning and auth status.
+- Artifacts: tools/local-step4/verify_subscription.cjs
+### 00:31 KST — VERIFY_FAILED
+- Task: TASK-SUBSCRIPTION-STUDIO-20261020
+- Summary: Second synthetic native run confirmed Codex reported read-only filesystem and produced no files.
+- Evidence: verification/subscription-1792423827578/codex-diagnostic.json; no unittest commands; process stopped before Claude
+### 00:32 KST — MODIFIED
+- Task: TASK-SUBSCRIPTION-STUDIO-20261020
+- Summary: Preserved installed elevated Windows sandbox explicitly when ignoring user config.
+- Artifacts: tools/local-step4/subscription.cjs
+### 00:32 KST — VERIFIED
+- Task: TASK-SUBSCRIPTION-STUDIO-20261020
+- Summary: Direct sandbox file-write probe succeeded with managed policy included.
+- Evidence: codex sandbox --include-managed-config --permission-profile :workspace: sandbox-write-ok, exit 0
+### 00:32 KST — MODIFIED
+- Task: TASK-SUBSCRIPTION-STUDIO-20261020
+- Summary: Stored observable Claude test results and documented subscription automation boundaries.
+- Artifacts: tools/local-step4/subscription.cjs; tools/local-step4/README.md
+### 00:33 KST — VERIFY_FAILED
+- Task: TASK-SUBSCRIPTION-STUDIO-20261020
+- Summary: Codex produced artifacts and executed tests, then Claude CLI failed. Human approved further diagnosis.
+- Evidence: verification/subscription-1792423930432/evidence.json and codex-diagnostic.json
+### 00:33 KST — MODIFIED
+- Task: TASK-SUBSCRIPTION-STUDIO-20261020
+- Summary: Added sanitized CLI diagnostics and standalone synthetic Claude verification.
+- Artifacts: tools/local-step4/subscription.cjs; tools/local-step4/verify_claude.cjs; tools/local-step4/README.md
+### 00:38 KST — MODIFIED
+- Task: TASK-SUBSCRIPTION-STUDIO-20261020
+- Summary: Added actionable expired-login error and removed alternate API key override from CLI children.
+- Artifacts: tools/local-step4/subscription.cjs; tools/local-step4/subscription.test.cjs
+### 00:41 KST — VERIFIED
+- Task: TASK-SUBSCRIPTION-STUDIO-20261020
+- Summary: Claude subscription re-authentication succeeded and actual review reran seven synthetic tests successfully.
+- Evidence: node verify_claude.cjs exit 0; Claude tool_result Ran 7 tests OK; no API key source
+### 00:41 KST — MODIFIED
+- Task: TASK-SUBSCRIPTION-STUDIO-20261020
+- Summary: Synthetic Codex job generated four artifacts and execution evidence.
+- Artifacts: tools/local-step4/verification/subscription-1792423930432/45c654ab-df3a-4cde-9818-ac45d7df55c1
+### 00:42 KST — MODIFIED
+- Task: TASK-SUBSCRIPTION-STUDIO-20261020
+- Summary: Clarified studio stage labels for subscription versus API execution.
+- Artifacts: tools/local-step4/studio.html; tools/local-step4/tri_ai_pipeline_studio_gemini_codex_claude.html; tools/local-step4/tri_ai_n8n_workflow.json
+### 00:43 KST — MODIFIED
+- Task: TASK-SUBSCRIPTION-STUDIO-20261020
+- Summary: Clarified reviewer capability without denying upstream executed tests.
+- Artifacts: tools/local-step4/pipeline.js; tools/local-step4/tri_ai_pipeline_studio_gemini_codex_claude.html; tools/local-step4/tri_ai_n8n_workflow.json
+### 00:43 KST — VERIFIED
+- Task: TASK-SUBSCRIPTION-STUDIO-20261020
+- Summary: Final focused regression checks passed.
+- Evidence: 15 tests passed
+### 00:43 KST — VERIFIED
+- Task: TASK-SUBSCRIPTION-STUDIO-20261020
+- Summary: Harness check passed.
+- Evidence: scripts/harness_check.ps1 exit 0
+### 00:44 KST — MODIFIED
+- Task: TASK-SUBSCRIPTION-STUDIO-20261020
+- Summary: Locked preset buttons and guarded against source changes during subscription jobs.
+- Artifacts: tools/local-step4/studio.js; tools/local-step4/tri_ai_pipeline_studio_gemini_codex_claude.html; tools/local-step4/tri_ai_n8n_workflow.json
+### 00:44 KST — VERIFIED
+- Task: TASK-SUBSCRIPTION-STUDIO-20261020
+- Summary: Final post-lock-change regression suites passed.
+- Evidence: 15/15 focused tests passed
+### 00:44 KST — MODIFIED
+- Task: TASK-SUBSCRIPTION-STUDIO-20261020
+- Summary: Browser-triggered subscription job created synthetic artifacts, Codex evidence and Claude review with eight rerun tests.
+- Artifacts: tools/local-step4/data/jobs/dcd0dbc4-546c-4dc4-900a-7dd9769cd824
+### 00:48 KST — MODIFIED
+- Task: TASK-SUBSCRIPTION-STUDIO-20261020
+- Summary: Separated product delivery requirement from subscription execution label; saved completion proof.
+- Artifacts: tools/local-step4/studio.html; tools/local-step4/README.md; tools/local-step4/tri_ai_pipeline_studio_gemini_codex_claude.html; tools/local-step4/tri_ai_n8n_workflow.json; tools/local-step4/verification/subscription-complete.png
+### 00:48 KST — VERIFIED
+- Task: TASK-SUBSCRIPTION-STUDIO-20261020
+- Summary: Browser one-click subscription pipeline completed through actual local Qwen review.
+- Evidence: 293.8 seconds; stages 1-4 nonempty; Codex executed tests and Claude reran 8 tests OK; candidate count 0; verification/subscription-complete.png
+### 00:48 KST — VERIFIED
+- Task: TASK-SUBSCRIPTION-STUDIO-20261020
+- Summary: Repository verification passed.
+- Evidence: scripts/verify.ps1 exit 0
+### 00:48 KST — MODIFIED
+- Task: TASK-SUBSCRIPTION-STUDIO-20261020
+- Summary: Backed up current Downloads studio and updated it with verified subscription mode.
+- Artifacts: C:/Users/ahnse/Downloads/tri_ai_pipeline_studio_gemini_codex_claude.html; C:/Users/ahnse/Downloads/tri_ai_pipeline_studio_gemini_codex_claude.html.backup-subscription-20261020-004826
+### 00:48 KST — VERIFIED
+- Task: TASK-SUBSCRIPTION-STUDIO-20261020
+- Summary: Final generated bundle and Downloads copy verified.
+- Evidence: 15 regressions passed; SHA256 equality confirmed
+### 00:49 KST — MODIFIED
+- Task: TASK-SUBSCRIPTION-STUDIO-20261020
+- Summary: Recorded completed subscription automation, actual tool evidence, final checks, backup and limits.
+- Artifacts: specs/tasks/TASK-SUBSCRIPTION-STUDIO-20261020.md
+### 00:54 KST — MODIFIED
+- Task: Studio model selection
+- Summary: Pin requested subscription CLI models and assert invocation flags
+- Artifacts: tools/local-step4/subscription.cjs; tools/local-step4/subscription.test.cjs
+### 00:54 KST — MODIFIED
+- Task: Studio model selection
+- Summary: Add tool-free subscription model availability probe
+- Artifacts: tools/local-step4/verify_models.cjs
+### 00:56 KST — VERIFY_FAILED
+- Task: Studio model selection
+- Summary: Claude Sonnet 5.5 probe succeeded; Codex Luna rejected by subscription endpoint
+- Evidence: verify_models.cjs exit 1: gpt-6-luna unsupported with ChatGPT account; Claude canonicalModel claude-sonnet-5-5 success
+### 00:56 KST — MODIFIED
+- Task: Studio model selection
+- Summary: Set verified API defaults in studio and Python export; Gemini choice confirmed
+- Artifacts: tools/local-step4/studio.html; tools/local-step4/multi_ai_runner.py
+### 00:56 KST — MODIFIED
+- Task: Studio model selection
+- Summary: Rebuild standalone HTML and workflow exports
+- Artifacts: tools/local-step4/tri_ai_pipeline_studio_gemini_codex_claude.html; tools/local-step4/tri_ai_n8n_workflow.json
+### 00:58 KST — MODIFIED
+- Task: Studio model selection
+- Summary: Remove unsupported Codex subscription pin pending user model choice; retain Sonnet pin
+- Artifacts: tools/local-step4/subscription.cjs; tools/local-step4/subscription.test.cjs
+### 00:58 KST — VERIFY_FAILED
+- Task: Studio model selection
+- Summary: Sandbox blocked local socket regression tests; Astra live probe was not authorized
+- Evidence: node tests: WinError 10013 and EACCES loopback; Astra command rejected by user before execution
+### 00:59 KST — MODIFIED
+- Task: Studio model selection
+- Summary: Apply Terra, Flash 3.8 and Sonnet 5.5 across CLI, UI and Python defaults with explicit mode labels
+- Artifacts: tools/local-step4/subscription.cjs; tools/local-step4/subscription.test.cjs; tools/local-step4/studio.html; tools/local-step4/multi_ai_runner.py; tools/local-step4/verify_models.cjs
+### 01:00 KST — MODIFIED
+- Task: Studio model selection
+- Summary: Document model scope, evidence and remaining validation
+- Artifacts: tools/local-step4/README.md; specs/tasks/TASK-MODELS-20261020.md
+### 01:00 KST — VERIFIED
+- Task: Studio model selection
+- Summary: Terra and Sonnet live probes succeeded
+- Evidence: node tools/local-step4/verify_models.cjs exit 0; Codex turn.completed and Claude canonicalModel claude-sonnet-5-5 success
+### 01:00 KST — MODIFIED
+- Task: Studio model selection
+- Summary: Regenerate final standalone exports
+- Artifacts: tools/local-step4/tri_ai_pipeline_studio_gemini_codex_claude.html; tools/local-step4/tri_ai_n8n_workflow.json
+### 01:00 KST — VERIFIED
+- Task: Studio model selection
+- Summary: Studio regression tests
+- Evidence: node --test exit 0
+### 01:00 KST — VERIFIED
+- Task: Studio model selection
+- Summary: Required harness check
+- Evidence: harness_check.ps1 exit 0
+### 01:02 KST — VERIFIED
+- Task: Studio model selection
+- Summary: Required repository verification
+- Evidence: verify.ps1 exit 0
+### 01:02 KST — MODIFIED
+- Task: Studio model selection
+- Summary: Backed up and updated original Downloads HTML; hashes match
+- Artifacts: C:\Users\ahnse\Downloads\tri_ai_pipeline_studio_gemini_codex_claude.html; C:\Users\ahnse\Downloads\tri_ai_pipeline_studio_gemini_codex_claude.html.backup-models-20261020-010226
+### 01:02 KST — VERIFIED
+- Task: Studio model selection
+- Summary: Refreshed local studio serves all selected models
+- Evidence: HTTP /studio 200 with three defaults; restarted verified server PID 21276; original HTML SHA256 matches source
+### 01:02 KST — MODIFIED
+- Task: Studio model selection
+- Summary: Complete task record with actual call, regression, repository and deployed local server evidence
+- Artifacts: specs/tasks/TASK-MODELS-20261020.md
+### 01:05 KST — MODIFIED
+- Task: Business team setup
+- Summary: Create immediately usable team roster, model routing, approval boundaries and first local work contract
+- Artifacts: docs/business-team/OPERATING-CARD.md
+### 01:06 KST — MODIFIED
+- Task: Business team setup
+- Summary: Expose actionable business responsibilities and model routing in orchestration team registry with regression check
+- Artifacts: phi-worker/orchestration.py; phi-worker/test_orchestration.py
+### 01:06 KST — VERIFY_FAILED
+- Task: Business team setup
+- Summary: Team registry and orchestration regression tests
+- Evidence: pytest test_orchestration.py exit 1
+### 01:06 KST — MODIFIED
+- Task: Business team setup
+- Summary: Restore idempotency checks to their original test and isolate team registry test
+- Artifacts: phi-worker/test_orchestration.py
+### 01:06 KST — VERIFIED
+- Task: Business team setup
+- Summary: Business team orchestration regression suite
+- Evidence: pytest phi-worker/test_orchestration.py: 31 passed, exit 0
+### 01:06 KST — VERIFIED
+- Task: Business team setup
+- Summary: Team registry displays business roles and model routing
+- Evidence: orchestration.py teams returned business team roles: GPT-5.6 Terra production, Gemini 3.8 Flash research, Claude Sonnet 5.5 review, local Qwen QA
+### 01:06 KST — VERIFIED
+- Task: Business team setup
+- Summary: Required harness check
+- Evidence: harness_check.ps1 exit 0
+### 01:08 KST — VERIFIED
+- Task: Business team setup
+- Summary: Full repository verification
+- Evidence: verify.ps1 exit 0
+### 01:08 KST — VERIFY_FAILED
+- Task: Business team setup
+- Summary: Could not read operations Kill Switch status because configured PC queue share is unreachable; no automation state was changed
+- Evidence: automation_control.py status raised WinError 65 on \\Office\AleFrontier-PC-Queue\control\automation_state.json
+### 01:08 KST — MODIFIED
+- Task: Business team setup
+- Summary: Record validation results and queue activation blocker
+- Artifacts: docs/business-team/OPERATING-CARD.md
+### 01:08 KST — VERIFIED
+- Task: Business team setup
+- Summary: Required harness and full repository verification passed
+- Evidence: harness_check.ps1 exit 0; verify.ps1 exit 0; 294+18+1 Python, 32 product, 132 formula parity cases
+### 01:17 KST — MODIFIED
+- Task: 24-hour business teams automation
+- Summary: Record active four-hour local scheduler, first work and guardrails
+- Artifacts: docs/business-team/OPERATING-CARD.md
+### 01:17 KST — VERIFIED
+- Task: 24-hour business teams automation
+- Summary: Automation 24 created and read back in app
+- Evidence: automation_update mode=create returned automationId 24 status ACTIVE; mode=view rendered automation card
+### 01:23 KST — MODIFIED
+- Task: Business team dashboard
+- Summary: Added loopback-only dashboard UI with safe start/stop scripts and documented local usage.
+- Artifacts: tools/business-team-dashboard/server.py, tools/business-team-dashboard/web/index.html, tools/business-team-dashboard/web/style.css, tools/business-team-dashboard/web/app.js, tools/business-team-dashboard/start_business_team_dashboard.ps1, tools/business-team-dashboard/stop_business_team_dashboard.ps1, docs/business-team/OPERATING-CARD.md
+### 01:24 KST — VERIFY_FAILED
+- Task: Business team dashboard
+- Summary: Initial VERIFIED event logging was rejected because the required -Evidence argument was omitted; the dashboard launch itself returned its local URL.
+- Artifacts: tools/business-team-dashboard/start_business_team_dashboard.ps1
+- Evidence: Start script output: 사업팀 콘솔: http://127.0.0.1:8780/
+### 01:24 KST — VERIFIED
+- Task: Business team dashboard
+- Summary: Local-only dashboard started successfully; launcher confirmed HTTP 200 and returned the loopback URL.
+- Artifacts: tools/business-team-dashboard/start_business_team_dashboard.ps1
+- Evidence: Start script output: 사업팀 콘솔: http://127.0.0.1:8780/
+### 01:27 KST — MODIFIED
+- Task: Business team dashboard pages
+- Summary: Added a dedicated navigation entry and Kanban/performance page layout.
+- Artifacts: tools/business-team-dashboard/web/index.html
+### 01:28 KST — MODIFIED
+- Task: Business team dashboard pages
+- Summary: Added Kanban state classification and evidence-backed operational performance cards.
+- Artifacts: tools/business-team-dashboard/web/app.js
+### 01:28 KST — MODIFIED
+- Task: Business team dashboard pages
+- Summary: Styled responsive Kanban and performance pages.
+- Artifacts: tools/business-team-dashboard/web/style.css
+### 01:28 KST — VERIFIED
+- Task: Business team dashboard pages
+- Summary: Harness policy and required artifact check passed.
+- Artifacts: scripts/harness_check.ps1
+- Evidence: exit code 0: Harness check passed: 10 required artifacts and policy links verified.
+### 01:31 KST — VERIFY_FAILED
+- Task: Business team dashboard pages
+- Summary: Full repository verification began but was interrupted after pytest printed error markers; no complete traceback or final result was available.
+- Artifacts: scripts/verify.ps1
+- Evidence: Partial output: AleFrontier verification: 51 test files; pytest emitted 5 E markers, then was interrupted before summary. Harness check and product gate passed earlier.
+### 01:31 KST — VERIFIED
+- Task: Business team dashboard pages
+- Summary: Local browser preview rendered both requested views. Kanban showed empty 3-state columns; performance page showed 0 registered runs and unmeasured external outcomes.
+- Artifacts: tools/business-team-dashboard/web/index.html, tools/business-team-dashboard/web/app.js, tools/business-team-dashboard/web/style.css
+- Evidence: Browser preview at http://127.0.0.1:8780/#board showed 승인 대기/진행 중/완료; http://127.0.0.1:8780/#performance showed 0 tasks, 0 reports, and 매출·전환·사용자 미측정.
+### 01:32 KST — VERIFY_FAILED
+- Task: Business team dashboard pages
+- Summary: Second full verification attempt emitted 5 pytest error markers and then stopped producing output; interrupted after waiting because the run did not complete.
+- Artifacts: scripts/verify.ps1
+- Evidence: Harness exit 0; product checks passed (32/32, 132 formula cases); 51-file suite began then output 5 E markers. No traceback/final summary was emitted before interruption.
+### 01:32 KST — MODIFIED
+- Task: Business team dashboard pages
+- Summary: Documented board/performance pages and measurement boundaries in the business operating card.
+- Artifacts: docs/business-team/OPERATING-CARD.md
+### 01:36 KST — MODIFIED
+- Task: New business research 60
+- Summary: Updated active 4-hour local business discovery automation with the 2026-11-20 deadline, 30 short/30 long candidate targets, jurisdiction-specific legality screening, and KRW 3M net-profit model requirements.
+- Artifacts: Codex automation ID 24
+### 01:37 KST — MODIFIED
+- Task: New business research 60
+- Summary: Created one-month research task contract and local progress/source register with legal screens, 3M KRW net-profit criteria, and initial official-source signals.
+- Artifacts: specs/tasks/TASK-NEW-BUSINESS-60-20261020.md, docs/business-team/discovery/2026-10-20-research-plan.md
+### 01:40 KST — MODIFIED
+- Task: New business research 60
+- Summary: Expanded exclusions to cover planned productized template Gigs and B2B outbound, and added Korean operator compliance to candidate scope.
+- Artifacts: specs/tasks/TASK-NEW-BUSINESS-60-20261020.md, docs/business-team/discovery/2026-10-20-research-plan.md
+### 01:40 KST — MODIFIED
+- Task: New business research 60
+- Summary: Refined active local automation to exclude existing productized template Gigs and planned generic B2B outbound service.
+- Artifacts: Codex automation ID 24
+### 01:43 KST — MODIFIED
+- Task: New business research 60
+- Summary: Updated goal and acceptance economics to monthly after-tax personal take-home, including Korean taxes and applicable mandatory contributions.
+- Artifacts: specs/tasks/TASK-NEW-BUSINESS-60-20261020.md
+### 01:43 KST — MODIFIED
+- Task: New business research 60
+- Summary: Updated research tracker, tax assumptions, and official NTS/NPS/NHIS source register for after-tax income target.
+- Artifacts: docs/business-team/discovery/2026-10-20-research-plan.md
+### 01:43 KST — MODIFIED
+- Task: New business research 60
+- Summary: Updated recurring local research automation to screen opportunities against after-tax personal take-home target.
+- Artifacts: Codex automation ID 24
+### 01:43 KST — VERIFIED
+- Task: New business research 60
+- Summary: Harness validation passed.
+- Artifacts: scripts/harness_check.ps1
+- Evidence: exit 0; Harness check passed: 10 required artifacts and policy links verified.
+### 01:46 KST — VERIFY_FAILED
+- Task: New business research 60
+- Summary: verify.ps1 did not complete; output stalled after AleFrontier verification began with 5 errors among 51 test files. Interrupted after 150 seconds without further output.
+- Artifacts: scripts/verify.ps1
+- Evidence: Captured output: prior product gate and formula parity passed; then AleFrontier verification: 51 test files; .........EEEEE............................................; no further output for about 150 seconds; process interrupted, exit code 1.
+### 01:48 KST — MODIFIED
+- Task: New business research 60
+- Summary: Added one Korea-focused game content implementation service lead; status HOLD because paid demand and pricing evidence are insufficient, so not counted among 60.
+- Artifacts: docs/business-team/discovery/LEAD-ST-001-korean-game-content-implementation-support.md
+### 01:48 KST — MODIFIED
+- Task: New business research 60
+- Summary: Updated discovery tracker with one held lead and source register; qualified totals remain 0/60.
+- Artifacts: docs/business-team/discovery/2026-10-20-research-plan.md
+### 01:50 KST — MODIFIED
+- Task: New business research 60
+- Summary: Added a domestic app/web manual QA screen as excluded: market listings show real projects, but solo package economics and documented fit do not support the after-tax target.
+- Artifacts: docs/business-team/discovery/LEAD-ST-002-korean-app-release-qa.md
+### 01:50 KST — MODIFIED
+- Task: New business research 60
+- Summary: Updated tracker and source register; accepted count remains 0/60, with one lead on hold and one excluded.
+- Artifacts: docs/business-team/discovery/2026-10-20-research-plan.md
+### 01:51 KST — MODIFIED
+- Task: New business research 60
+- Summary: Added long-term FGT/playtest research lead based on public Korean game support programs and G2B tender; held because solo supplier eligibility, service pricing, costs, and after-tax path remain unproven.
+- Artifacts: docs/business-team/discovery/LEAD-LT-001-korean-indie-game-fgt-research.md
+### 01:51 KST — MODIFIED
+- Task: New business research 60
+- Summary: Updated tracker to two held and one rejected lead; qualified opportunities remain 0/60.
+- Artifacts: docs/business-team/discovery/2026-10-20-research-plan.md
+### 01:54 KST — MODIFIED
+- Task: 신사업 60개 발굴
+- Summary: UE5 레벨 블록아웃 단기 보류 리드와 한계 기록
+- Artifacts: docs/business-team/discovery/LEAD-ST-003-korean-ue5-level-design-blockout.md
+### 01:54 KST — MODIFIED
+- Task: 신사업 60개 발굴
+- Summary: 진행표에 보류 리드 1건과 출처 5건 추가
+- Artifacts: docs/business-team/discovery/2026-10-20-research-plan.md
+### 01:55 KST — MODIFIED
+- Task: 신사업 60개 발굴
+- Summary: Fab 기반 UE5 레벨 설계 자산 장기 보류 리드 기록
+- Artifacts: docs/business-team/discovery/LEAD-LT-002-fab-ue5-level-design-assets.md
+### 01:55 KST — MODIFIED
+- Task: 신사업 60개 발굴
+- Summary: 진행표에 Fab 장기 보류 리드와 Epic·Fab 출처 7건 추가
+- Artifacts: docs/business-team/discovery/2026-10-20-research-plan.md
+### 01:57 KST — MODIFIED
+- Task: 신사업 60개 발굴
+- Summary: 한국어 게임 레벨 디자인 강의 장기 보류 리드 문서화
+- Artifacts: docs/business-team/discovery/LEAD-LT-003-korean-game-level-design-course.md
+### 01:57 KST — MODIFIED
+- Task: 신사업 60개 발굴
+- Summary: 진행표에 게임 교육 리드와 가격·수강생·정산·준수 출처 추가
+- Artifacts: docs/business-team/discovery/2026-10-20-research-plan.md
+### 01:58 KST — MODIFIED
+- Task: 신사업 60개 발굴
+- Summary: 게임기획 1:1 멘토링의 거래·단가·시간 근거로 제외 기록
+- Artifacts: docs/business-team/discovery/LEAD-ST-004-korean-game-design-career-mentoring.md
+### 01:58 KST — MODIFIED
+- Task: 신사업 60개 발굴
+- Summary: 진행표에서 제외 1건을 추가하고 가격·법무 출처 추가
+- Artifacts: docs/business-team/discovery/2026-10-20-research-plan.md
+### 01:59 KST — MODIFIED
+- Task: 신사업 60개 발굴
+- Summary: 노션·시트·AI 업무시스템 구축을 기존 계획 중복으로 배제하고 시장 신호 기록
+- Artifacts: docs/business-team/discovery/2026-10-20-research-plan.md
+### 01:59 KST — MODIFIED
+- Task: 신사업 발굴 60개
+- Summary: 시니어 디지털 활용 교육 리드를 유료수요 근거 부족으로 보류 기록
+- Artifacts: docs/business-team/discovery/LEAD-ST-005-korean-senior-digital-literacy-support.md
+### 01:59 KST — MODIFIED
+- Task: 신사업 발굴 60개
+- Summary: 조사 현황과 출처 레지스터에 시니어 교육 검토 반영
+- Artifacts: docs/business-team/discovery/2026-10-20-research-plan.md
+### 02:00 KST — MODIFIED
+- Task: 신사업 발굴 60개
+- Summary: 게임 한국어 로컬라이제이션 QA 리드를 기관 수요 신호와 단가 미확인 사유를 구분해 보류 등록
+- Artifacts: docs/business-team/discovery/LEAD-ST-006-korean-game-localization-lqa.md
+### 02:00 KST — MODIFIED
+- Task: 신사업 발굴 60개
+- Summary: 현황·출처 레지스터에 게임 LQA 리드와 한국 법령 검토 출처 반영
+- Artifacts: docs/business-team/discovery/2026-10-20-research-plan.md
+### 02:01 KST — MODIFIED
+- Task: 신사업 발굴 60개
+- Summary: KOCCA·크몽 공개 LQA 요율과 청구시간 기반 매출 상한의 한계를 반영
+- Artifacts: docs/business-team/discovery/LEAD-ST-006-korean-game-localization-lqa.md
+### 02:01 KST — MODIFIED
+- Task: 신사업 발굴 60개
+- Summary: 출처 레지스터와 보류 사유에 공개 LQA 가격 및 플랫폼 공제구조 반영
+- Artifacts: docs/business-team/discovery/2026-10-20-research-plan.md
+### 02:03 KST — MODIFIED
+- Task: 신사업 발굴 60개
+- Summary: 인디게임 홍보 클립 편집은 지원사업 예산 신호만 확인되어 단가·반복 매출 미확인 보류 리드로 등록
+- Artifacts: docs/business-team/discovery/LEAD-ST-007-korean-indie-game-promo-video-editing.md
+### 02:03 KST — MODIFIED
+- Task: 신사업 발굴 60개
+- Summary: 진행 현황과 공식 지원사업 출처에 홍보영상 편집 리드 추가
+- Artifacts: docs/business-team/discovery/2026-10-20-research-plan.md
+### 02:05 KST — MODIFIED
+- Task: 신사업 발굴 60개
+- Summary: 한국어 AI 응답 평가 프리랜스 계약의 공식 시급·근무시간과 세후 시나리오를 기록하고 목표 미달 가능성으로 보류
+- Artifacts: docs/business-team/discovery/LEAD-ST-008-korean-ai-response-evaluation-contract.md
+### 02:05 KST — MODIFIED
+- Task: 신사업 발굴 60개
+- Summary: 진행 추적과 법률·세무·사회보험 공식 출처 레지스터에 AI 평가 계약 검토 추가
+- Artifacts: docs/business-team/discovery/2026-10-20-research-plan.md
+### 02:07 KST — MODIFIED
+- Task: 신사업 후보 조사
+- Summary: 국내 소상공인 랜딩페이지 리드를 근거 부족으로 보류 기록
+- Artifacts: docs/business-team/discovery/LEAD-ST-009-korean-small-business-landing-page-service.md
+### 02:07 KST — MODIFIED
+- Task: 신사업 후보 조사
+- Summary: 진행 계획서의 보류 리드 수와 ST-009 색인 갱신
+- Artifacts: docs/business-team/discovery/2026-10-20-research-plan.md
+### 02:07 KST — VERIFIED
+- Task: 신사업 후보 조사
+- Summary: 계획서 상태·리드 링크·보류 사유 read-back 점검 통과
+- Evidence: PowerShell read-back assertion: PASS
+### 02:08 KST — MODIFIED
+- Task: 신사업 후보 조사
+- Summary: 온라인 한국어 교습 리드를 수수료·시장가격 기준으로 보류 기록
+- Artifacts: docs/business-team/discovery/LEAD-ST-010-international-online-korean-tutoring.md
+### 02:08 KST — MODIFIED
+- Task: 신사업 후보 조사
+- Summary: 진행계획서에 ST-010과 갱신된 보류 수치 반영
+- Artifacts: docs/business-team/discovery/2026-10-20-research-plan.md
+### 02:08 KST — VERIFY_FAILED
+- Task: 신사업 후보 조사
+- Summary: 검증 스크립트 기대값을 2,353,267원으로 잘못 지정해 assertion 실패; 실제 산식 2,316,860원 확인
+- Evidence: PowerShell assertion output: calculated platform remainder=2316860
+### 02:08 KST — VERIFIED
+- Task: 신사업 후보 조사
+- Summary: ST-010 정확 수치·계획서 상태·인덱스 read-back 통과
+- Evidence: PowerShell assertions PASS; USD 19 x FX 1,400 x 30h/week x 52/12 x 67% = ₩2,316,860
+### 02:11 KST — MODIFIED
+- Task: 신사업 60개 발굴
+- Summary: 영국 공공부문 웹 접근성 감사 장기 후보를 수요·법률·경제성 근거와 함께 기록
+- Artifacts: docs/business-team/discovery/LEAD-LT-004-uk-public-sector-accessibility-audit.md
+### 02:11 KST — MODIFIED
+- Task: 신사업 60개 발굴
+- Summary: 잠정 장기 적격 후보 수를 1건으로 갱신하고 LT-004 링크 추가
+- Artifacts: docs/business-team/discovery/2026-10-20-research-plan.md
+### 02:11 KST — VERIFIED
+- Task: 신사업 60개 발굴
+- Summary: LT-004 링크·공고 수요·준수 출처·산식 read-back 통과
+- Evidence: PowerShell assertions PASS; 9 × £500 × ₩1,700 − ₩1,000,000; 50% reserve yields ₩3,325,000
+### 02:14 KST — MODIFIED
+- Task: 신사업 후보 조사
+- Summary: 영국 허가 기반 침투테스트 하청 후보 리드를 작성하고 수요·법률·단위경제 및 보류 근거를 기록함.
+- Artifacts: docs/business-team/discovery/LEAD-LT-005-uk-authorised-penetration-testing-subcontract.md
+### 02:14 KST — MODIFIED
+- Task: 신사업 후보 조사
+- Summary: 진행 현황을 12개 보류 리드로 갱신하고 후보·출처 레지스터에 LT-005 근거를 연결함.
+- Artifacts: docs/business-team/discovery/2026-10-20-research-plan.md
+### 02:14 KST — VERIFIED
+- Task: 신사업 후보 조사
+- Summary: LT-005 문서 링크, 보류 상태, 서면 허가 경계, 진행표 연결 및 저·기준·고 산식 검증 통과.
+- Artifacts: docs/business-team/discovery/LEAD-LT-005-uk-authorised-penetration-testing-subcontract.md
+- Evidence: PowerShell inline checks: all 8 assertions passed; low/base/high calculations matched ₩0.93m/₩3.14m/₩4.16m.
+- Next action: docs/business-team/discovery/2026-10-20-research-plan.md
+### 02:16 KST — MODIFIED
+- Task: 신사업 후보 조사
+- Summary: 국내 상업시설 시스템 냉난방기 분해세척 후보를 장기 보류로 기록하고 법률 경계·단위경제 검증 조건을 명시함.
+- Artifacts: docs/business-team/discovery/LEAD-LT-006-korean-commercial-hvac-cleaning.md
+### 02:16 KST — MODIFIED
+- Task: 신사업 후보 조사
+- Summary: 조사 현황의 보류 리드 집계와 공식·2차 자료 출처 레지스터를 갱신함.
+- Artifacts: docs/business-team/discovery/2026-10-20-research-plan.md
+### 02:16 KST — VERIFIED
+- Task: 신사업 후보 조사
+- Summary: LT-006 집계, 법률 출처/불확실성, 조달 근거 한계 및 단위경제 계산 검증 통과.
+- Artifacts: docs/business-team/discovery/LEAD-LT-006-korean-commercial-hvac-cleaning.md
+- Evidence: PowerShell inline checks: all 11 assertions passed; ₩7.7859m/88≈₩88,476 per unit; operating cost assumptions imply 85 or 95 units for the illustrative net target.
+- Next action: docs/business-team/discovery/2026-10-20-research-plan.md
+### 02:18 KST — MODIFIED
+- Task: 신사업 후보 조사
+- Summary: 외국인 근로자 고용기업 대상 직무 한국어 그룹교육을 장기 보류 리드로 작성하고 공공 수요·대체재·법률 경계·수익 근거 부재를 기록함.
+- Artifacts: docs/business-team/discovery/LEAD-LT-007-korean-workplace-language-training.md
+### 02:18 KST — MODIFIED
+- Task: 신사업 후보 조사
+- Summary: 집계·보류 후보 설명·출처 레지스터를 LT-007 반영 기준으로 갱신함.
+- Artifacts: docs/business-team/discovery/2026-10-20-research-plan.md
+### 02:18 KST — VERIFY_FAILED
+- Task: 신사업 후보 조사
+- Summary: LT-007 내용 자체에는 문제 없음; 문자열 검사에서 구매의사 문구를 지나치게 정확히 일치시켜 1개 assertion이 실패함.
+- Artifacts: docs/business-team/discovery/LEAD-LT-007-korean-workplace-language-training.md
+- Evidence: PowerShell check: 10 assertions passed, 1 failed because expected exact text differed from the documented equivalent caveat.
+- Next action: docs/business-team/discovery/2026-10-20-research-plan.md
+### 02:18 KST — VERIFIED
+- Task: 신사업 후보 조사
+- Summary: LT-007 재검증 통과; 초안 문구와 집계·법률 검토·산식 간 일치 확인.
+- Artifacts: docs/business-team/discovery/LEAD-LT-007-korean-workplace-language-training.md
+- Evidence: Corrected PowerShell inline check: 11/11 assertions passed; gross instructor-wage scenario = ₩2,598,000/month before expenses, supporting hold status.
+- Next action: docs/business-team/discovery/2026-10-20-research-plan.md
+### 02:20 KST — MODIFIED
+- Task: 신사업 후보 조사
+- Summary: AI 평가 계약 리드의 대체 공급자·공고상 시간과 동시계약 불확실성, 민감도 산식을 보강함.
+- Artifacts: docs/business-team/discovery/LEAD-ST-008-korean-ai-response-evaluation-contract.md
+### 02:20 KST — MODIFIED
+- Task: 신사업 후보 조사
+- Summary: 연구 계획의 출처 레지스터에 AI evaluator 대체 공고를 추가함.
+- Artifacts: docs/business-team/discovery/2026-10-20-research-plan.md
+### 02:20 KST — MODIFIED
+- Task: 신사업 후보 조사
+- Summary: ST-008 공급자별 요구 자격과 작업 배정 불확실성 보강함.
+- Artifacts: docs/business-team/discovery/LEAD-ST-008-korean-ai-response-evaluation-contract.md
+### 02:20 KST — VERIFIED
+- Task: 신사업 후보 조사
+- Summary: ST-008의 공급자별 공식 공고 요건, 병행 계약 불확실성, 달러 매출 민감도 및 기존 후보 집계를 검증함.
+- Artifacts: docs/business-team/discovery/LEAD-ST-008-korean-ai-response-evaluation-contract.md
+- Evidence: PowerShell inline checks: 11/11 passed; combined scenario gross ₩5.376m, 40% reserve ₩3.165m, 50% reserve ₩2.638m; all multi-platform hours are conditional, so candidate remains on hold.
+- Next action: docs/business-team/discovery/2026-10-20-research-plan.md
+### 02:24 KST — MODIFIED
+- Task: 신사업 발굴 리서치
+- Summary: UE5 블록아웃 리드에 공개 호가·개별 구매 후기·세후 스트레스 계산 근거 추가
+- Artifacts: docs/business-team/discovery/LEAD-ST-003-korean-ue5-level-design-blockout.md
+### 02:24 KST — MODIFIED
+- Task: 신사업 발굴 리서치
+- Summary: 신규 UE5 블록아웃 가격·수수료 출처를 조사 등록부에 추가
+- Artifacts: docs/business-team/discovery/2026-10-20-research-plan.md
+### 02:25 KST — VERIFIED
+- Task: 신사업 발굴 리서치
+- Summary: UE5 보류 판정·출처 88-93·1/60 집계 유지·단위경제 계산 검증 통과
+- Evidence: PowerShell assertion command: PASS (lead disposition, source registry 88-93, candidate count, and arithmetic)
+### 02:26 KST — MODIFIED
+- Task: 신사업 발굴 리서치
+- Summary: 한국어 모바일·웹앱 현지화 QA의 수요·법률·수익 검토서를 신규 보류 리드로 추가
+- Artifacts: docs/business-team/discovery/LEAD-ST-011-korean-app-localization-qa.md
+### 02:26 KST — MODIFIED
+- Task: 신사업 발굴 리서치
+- Summary: ST-011 보류 리드와 94-96번 출처를 등록하고 집계를 갱신
+- Artifacts: docs/business-team/discovery/2026-10-20-research-plan.md
+### 02:26 KST — MODIFIED
+- Task: 신사업 발굴 리서치
+- Summary: 주당 목표 유급시간 역산을 PowerShell 결과 32.1시간으로 정정
+- Artifacts: docs/business-team/discovery/LEAD-ST-011-korean-app-localization-qa.md
+### 02:26 KST — VERIFIED
+- Task: 신사업 발굴 리서치
+- Summary: ST-011 보류 판정·출처·집계·수익 산식 검증 통과
+- Evidence: PowerShell assertions PASS: candidate excluded from qualified totals; sources 94-96 present; totals 1/60 and holds/exclusions 17; monthly net and required-hours calculations correct.
+### 02:28 KST — MODIFIED
+- Task: 신사업 발굴 리서치
+- Summary: 국내 이커머스 제품 사진 촬영의 가격·법무·수익 검토서를 신규 보류 리드로 추가
+- Artifacts: docs/business-team/discovery/LEAD-ST-012-korean-ecommerce-product-photography.md
+### 02:28 KST — MODIFIED
+- Task: 신사업 발굴 리서치
+- Summary: ST-012 보류 집계와 출처 97-103번을 갱신
+- Artifacts: docs/business-team/discovery/2026-10-20-research-plan.md
+### 02:28 KST — VERIFIED
+- Task: 신사업 발굴 리서치
+- Summary: ST-012 판정·법무 체크·출처 등록·후보 집계·낮음/기준/높음 계산 검증 통과
+- Evidence: PowerShell assertions PASS: legal references and sources 97-103 present; totals 1/60 and hold/excluded 18; low/base/high outputs ₩1.80m/₩3.12m/₩4.22m reproduced.
+### 02:30 KST — MODIFIED
+- Task: 신사업 발굴 리서치
+- Summary: 국내 건축·인테리어 3D 시각화 외주 장기 리드의 수요·법무·경제성 보고서 추가
+- Artifacts: docs/business-team/discovery/LEAD-LT-008-korean-architectural-visualization.md
+### 02:30 KST — MODIFIED
+- Task: 신사업 발굴 리서치
+- Summary: 건축사·저작권 조문 링크를 공식 현행 출처로 정정
+- Artifacts: docs/business-team/discovery/LEAD-LT-008-korean-architectural-visualization.md
+### 02:30 KST — MODIFIED
+- Task: 신사업 발굴 리서치
+- Summary: LT-008 보류 리드와 출처 104-108번을 등록하고 집계를 갱신
+- Artifacts: docs/business-team/discovery/2026-10-20-research-plan.md
+### 02:30 KST — VERIFIED
+- Task: 신사업 발굴 리서치
+- Summary: LT-008 보류 판단·관할·법률 출처·누적 등록부·후보 집계 및 낮음/기준/상단 산식 검증 통과
+- Evidence: PowerShell assertions PASS: legal-scope checks and sources 104-108 present; candidate total 1/60 and hold/excluded 19; unit economics ₩0.50m/₩1.45m/₩3.10m reproduced.
+### 02:32 KST — MODIFIED
+- Task: 신사업 발굴 리서치
+- Summary: 한국어 OCR 데이터 품질관리 외주를 수요·법무·경제성 검토 후 사업성 제외 리드로 문서화
+- Artifacts: docs/business-team/discovery/LEAD-ST-013-korean-ocr-data-quality-control.md
+### 02:32 KST — MODIFIED
+- Task: 신사업 발굴 리서치
+- Summary: ST-013 사업성 제외와 출처 109-114번을 등록하고 집계를 조정
+- Artifacts: docs/business-team/discovery/2026-10-20-research-plan.md
+### 02:32 KST — VERIFIED
+- Task: 신사업 발굴 리서치
+- Summary: ST-013 사업성 제외 판정·한국 개인정보 준수 체크·출처 등록·후보 집계·단위경제 산식 검증 통과
+- Evidence: PowerShell assertions PASS: sources 109-114 present; candidate total 1/60, holds 17, exclusions 3; monthly economics $700 x 10 at 85% fee net ₩7,735,000 and 50% after ₩1m operating cost = ₩3,367,500.
+### 02:33 KST — MODIFIED
+- Task: 2026-10-20 business discovery
+- Summary: Added LT-009 Shopify accessibility remediation hold lead and updated discovery plan/source registry.
+- Artifacts: docs/business-team/discovery/LEAD-LT-009-ecommerce-accessibility-remediation.md
+### 02:33 KST — MODIFIED
+- Task: 2026-10-20 business discovery
+- Summary: Updated qualifying/hold counts, LT-009 tracking, and sources 115-119.
+- Artifacts: docs/business-team/discovery/2026-10-20-research-plan.md
+### 02:34 KST — VERIFIED
+- Task: 2026-10-20 business discovery
+- Summary: PowerShell assertions passed for LT-009 hold classification, BFSG caveat, candidate counts, and sources 115-119.
+- Artifacts: docs/business-team/discovery/2026-10-20-research-plan.md
+- Evidence: Command result: PASS: LT-009 hold status, German BFSG legal caveat, evidence limitations, plan counts, and sources 115-119.
+### 02:35 KST — MODIFIED
+- Task: 2026-10-20 business discovery
+- Summary: Corrected LT-014 scenario arithmetic after independent PowerShell calculation.
+- Artifacts: docs/business-team/discovery/LEAD-ST-014-korean-move-in-cleaning.md
+### 02:35 KST — MODIFIED
+- Task: 2026-10-20 business discovery
+- Summary: Added LT-014 short-term hold lead; updated progress counts and sources 120-126.
+- Artifacts: docs/business-team/discovery/2026-10-20-research-plan.md
+### 02:35 KST — VERIFIED
+- Task: 2026-10-20 business discovery
+- Summary: LT-014 report and plan assertions passed; arithmetic independently recomputed.
+- Artifacts: docs/business-team/discovery/LEAD-ST-014-korean-move-in-cleaning.md
+- Evidence: PASS: ST-014 classification, statutory scope, plan counts/source registry, and independent arithmetic (22 jobs ₩2.515m; 26 jobs ₩3.045m; low-price 52 jobs ₩3.032m).
+### 02:37 KST — MODIFIED
+- Task: 2026-10-20 business discovery
+- Summary: Added LT-010 wedding ceremony photography hold lead and official demand/legal sources.
+- Artifacts: docs/business-team/discovery/LEAD-LT-010-korean-wedding-ceremony-photography.md
+### 02:37 KST — MODIFIED
+- Task: 2026-10-20 business discovery
+- Summary: Updated candidate counts and source registry with LT-010 evidence.
+- Artifacts: docs/business-team/discovery/2026-10-20-research-plan.md
+### 02:37 KST — VERIFIED
+- Task: 2026-10-20 business discovery
+- Summary: LT-010 legal/source/count assertions and unit-economics scenarios passed.
+- Artifacts: docs/business-team/discovery/LEAD-LT-010-korean-wedding-ceremony-photography.md
+- Evidence: PASS: LT-010 disposition, legal checks, source registry 127-134, plan totals, and scenarios (9 bookings ₩3.325m; 6 ₩2.05m; 12 ₩4.6m; low-price 14 ₩3m after reserve).
+### 02:39 KST — MODIFIED
+- Task: 2026-10-20 business discovery
+- Summary: Added ST-015 residential organization business case exclusion and unit economics.
+- Artifacts: docs/business-team/discovery/LEAD-ST-015-korean-home-organization.md
+### 02:39 KST — MODIFIED
+- Task: 2026-10-20 business discovery
+- Summary: Updated counts and appended source register entries 135-143 for ST-015.
+- Artifacts: docs/business-team/discovery/2026-10-20-research-plan.md
+### 02:39 KST — VERIFIED
+- Task: 2026-10-20 business discovery
+- Summary: ST-015 exclusion, source/count assertions, and target arithmetic passed.
+- Artifacts: docs/business-team/discovery/LEAD-ST-015-korean-home-organization.md
+- Evidence: PASS: ST-015 exclusion, legal scope, source registry 135-143, updated totals, and scenario arithmetic (22 jobs ₩1.8m; 34 jobs ₩3.0m after reserve).
+### 02:41 KST — MODIFIED
+- Task: 2026-10-20 business discovery
+- Summary: Added LT-011 US Google Business Profile management hold lead with Google/FTC legal boundaries and economics.
+- Artifacts: docs/business-team/discovery/LEAD-LT-011-us-google-business-profile-management.md
+### 02:41 KST — MODIFIED
+- Task: 2026-10-20 business discovery
+- Summary: Updated hold and screened totals; appended sources 144-152.
+- Artifacts: docs/business-team/discovery/2026-10-20-research-plan.md
+### 02:41 KST — MODIFIED
+- Task: 2026-10-20 business discovery
+- Summary: Corrected LT-011 16-client sensitivity after recomputing monthly contribution margin.
+- Artifacts: docs/business-team/discovery/LEAD-LT-011-us-google-business-profile-management.md
+### 02:42 KST — VERIFIED
+- Task: 2026-10-20 business discovery
+- Summary: LT-011 source/count/legal assertions and monthly margin scenarios passed.
+- Artifacts: docs/business-team/discovery/LEAD-LT-011-us-google-business-profile-management.md
+- Evidence: PASS: LT-011 hold/legal boundaries, plan/source registry 144-152, totals, and economics (10 clients ₩2.0125m; 14 ₩3.0175m; 16 ₩3.52m).
+### 02:43 KST — MODIFIED
+- Task: 신사업 발굴 LT-012 팟캐스트 제작 후보 조사
+- Summary: 미국 팟캐스트 편집 후보 메모 작성
+- Artifacts: docs/business-team/discovery/LEAD-LT-012-us-podcast-editing-production.md
+### 02:43 KST — MODIFIED
+- Task: 신사업 발굴 LT-012 팟캐스트 제작 후보 조사
+- Summary: 진행표와 출처 레지스터를 갱신
+- Artifacts: docs/business-team/discovery/2026-10-20-research-plan.md
+### 02:44 KST — VERIFIED
+- Task: 신사업 발굴 LT-012 팟캐스트 제작 후보 조사
+- Summary: LT-012 산출식·진행상태·출처 필드 검증 통과
+- Artifacts: docs/business-team/discovery/LEAD-LT-012-us-podcast-editing-production.md
+- Evidence: PowerShell assertions passed: plan 1/60, holds 22, screened 26, source 160 present; base proxy KRW 3,920,000
+### 02:45 KST — MODIFIED
+- Task: 신사업 발굴 ST-016 국내 한영 행사 통역 조사
+- Summary: 통역 후보의 수요·합법 범위·조건부 수익 산식 기록
+- Artifacts: docs/business-team/discovery/LEAD-ST-016-korean-english-business-event-interpreting.md
+### 02:45 KST — MODIFIED
+- Task: 신사업 발굴 ST-016 국내 한영 행사 통역 조사
+- Summary: 진행 카운트와 출처 레지스터 갱신
+- Artifacts: docs/business-team/discovery/2026-10-20-research-plan.md
+### 02:45 KST — VERIFIED
+- Task: 신사업 발굴 ST-016 국내 한영 행사 통역 조사
+- Summary: ST-016 산식·진행상태·출처 필드 검증 통과
+- Artifacts: docs/business-team/discovery/LEAD-ST-016-korean-english-business-event-interpreting.md
+- Evidence: PowerShell assertions passed: plan 1/60, holds 23, screened 27, source IDs 161 and 166 present; base proxy KRW 3,360,000
+### 02:46 KST — MODIFIED
+- Task: 신사업 발굴 ST-017 한국어 상업 나레이션 조사
+- Summary: 보이스오버 사업 후보 메모 작성
+- Artifacts: docs/business-team/discovery/LEAD-ST-017-korean-commercial-voiceover.md
+### 02:46 KST — MODIFIED
+- Task: 신사업 발굴 ST-017 한국어 상업 나레이션 조사
+- Summary: 단위경제성 산식을 재계산해 정정
+- Artifacts: docs/business-team/discovery/LEAD-ST-017-korean-commercial-voiceover.md
+### 02:46 KST — MODIFIED
+- Task: 신사업 발굴 ST-017 한국어 상업 나레이션 조사
+- Summary: 진행 집계와 출처 레지스터에 ST-017 반영
+- Artifacts: docs/business-team/discovery/2026-10-20-research-plan.md
+### 02:46 KST — VERIFIED
+- Task: 신사업 발굴 ST-017 한국어 상업 나레이션 조사
+- Summary: ST-017 산식·진행상태·출처·권리 범위 검증 통과
+- Artifacts: docs/business-team/discovery/LEAD-ST-017-korean-commercial-voiceover.md
+- Evidence: PowerShell assertions passed: plan 1/60, holds 24, screened 28, sources 167–173 present; monthly 110 min yields modeled revenue KRW 8,470,000, operating proxy KRW 6,699,500, 50% reserve proxy KRW 3,349,750
+### 02:47 KST — MODIFIED
+- Task: 신사업 발굴 ST-018 3D프린팅 출력 후보 조사
+- Summary: 국내 시제품 출력대행 후보와 법적 관문·경제성 가설을 기록
+- Artifacts: docs/business-team/discovery/LEAD-ST-018-korean-3d-printing-prototype-service.md
+### 02:47 KST — MODIFIED
+- Task: 신사업 발굴 ST-018 3D프린팅 출력 후보 조사
+- Summary: 보류 집계와 출처 레지스터에 ST-018 반영
+- Artifacts: docs/business-team/discovery/2026-10-20-research-plan.md
+### 02:47 KST — VERIFY_FAILED
+- Task: 신사업 발굴 ST-018 3D프린팅 출력 후보 조사
+- Summary: PowerShell 숫자형 비교가 표시값과 달리 실패해 정밀 산식 검증을 재실행
+- Artifacts: docs/business-team/discovery/LEAD-ST-018-korean-3d-printing-prototype-service.md
+- Evidence: 첫 검증 명령은 기대값과 문자열 표시가 같았지만 숫자 비교 실패를 반환함; 실수형 반올림 영향 여부를 확인하기 위해 Decimal 산식으로 재검증 예정
+### 02:48 KST — VERIFIED
+- Task: 신사업 발굴 ST-018 3D프린팅 출력 후보 조사
+- Summary: ST-018 진행표·법적 출처·Decimal 단위경제성 검증 통과
+- Artifacts: docs/business-team/discovery/LEAD-ST-018-korean-3d-printing-prototype-service.md
+- Evidence: Initial floating-point comparison failed; Decimal rerun passed. Plan shows 1/60 qualified, 25 holds, 29 screened; sources 177/182 present; base revenue KRW 15,000,000, modeled operating profit KRW 6,750,000, 50% reserve proxy KRW 3,375,000
+### 02:49 KST — MODIFIED
+- Task: 신사업 발굴 ST-019 가구 조립 서비스 심사
+- Summary: 국내 플랫팩 가구 조립 서비스 심사 메모 작성
+- Artifacts: docs/business-team/discovery/LEAD-ST-019-korean-flatpack-furniture-assembly.md
+### 02:49 KST — MODIFIED
+- Task: 신사업 발굴 ST-019 가구 조립 서비스 심사
+- Summary: 단가 역산 표 산식을 재검산해 수정
+- Artifacts: docs/business-team/discovery/LEAD-ST-019-korean-flatpack-furniture-assembly.md
+### 02:49 KST — MODIFIED
+- Task: 신사업 발굴 ST-019 가구 조립 서비스 심사
+- Summary: 후보 집계와 출처 레지스터를 갱신
+- Artifacts: docs/business-team/discovery/2026-10-20-research-plan.md
+### 02:50 KST — VERIFIED
+- Task: 신사업 발굴 ST-019 가구 조립 서비스 심사
+- Summary: ST-019 법령/가격 출처·집계·목표 역산 검증 통과
+- Artifacts: docs/business-team/discovery/LEAD-ST-019-korean-flatpack-furniture-assembly.md
+- Evidence: PowerShell Decimal assertions passed: 188 jobs modeled KRW 3,014,040 after 50% reserve; 187 jobs KRW 2,997,210; plan 1 qualified, 25 holds, 5 business exclusions, 30 excluded/held candidates; sources 183–186 present
+### 02:52 KST — MODIFIED
+- Task: 신사업 발굴 LT-013 사무실 식물관리 구독 조사
+- Summary: 장기 반복계약 후보 메모 작성
+- Artifacts: docs/business-team/discovery/LEAD-LT-013-korean-office-plant-care-subscription.md
+### 02:52 KST — MODIFIED
+- Task: 신사업 발굴 LT-013 사무실 식물관리 구독 조사
+- Summary: 후보 상태와 출처 레지스터에 LT-013 반영
+- Artifacts: docs/business-team/discovery/2026-10-20-research-plan.md
+### 02:52 KST — VERIFIED
+- Task: 신사업 발굴 LT-013 사무실 식물관리 구독 조사
+- Summary: LT-013 상태·법적 출처·세 가지 Decimal 산식 검증 통과
+- Artifacts: docs/business-team/discovery/LEAD-LT-013-korean-office-plant-care-subscription.md
+- Evidence: PowerShell Decimal assertions passed: 32 candidate memos, 1/60 qualified, 26 holds, 5 business exclusions, 31 held/excluded; base revenue KRW 16,000,000, operating proxy KRW 7,300,000, 50% reserve proxy KRW 3,650,000; low/high scenarios and sources 187–194 present
+### 02:53 KST — MODIFIED
+- Task: 60개 신사업 발굴
+- Summary: 무자격 법정점검 및 근거 부족한 보조 SaaS 후보 제외 기록
+- Artifacts: docs/business-team/discovery/LEAD-ST-020-korean-fire-inspection-personal-service.md
+### 02:53 KST — MODIFIED
+- Task: 60개 신사업 발굴
+- Summary: 신사업 후보 현황과 출처 195-198 갱신
+- Artifacts: docs/business-team/discovery/2026-10-20-research-plan.md
+### 02:54 KST — VERIFY_FAILED
+- Task: 60개 신사업 발굴
+- Summary: 초기 일관성 검사가 기존 집계 32개를 신규 파일 포함 후에도 기대값으로 사용해 종료 코드 1을 반환함
+- Artifacts: docs/business-team/discovery/2026-10-20-research-plan.md
+- Evidence: PowerShell 검사 결과: 리드 파일 33개, 출처 195–198 4건, 상태·트래커·메모 인용은 정상; 기대 개수만 구식
+### 02:54 KST — VERIFIED
+- Task: 60개 신사업 발굴
+- Summary: 수정된 기대값으로 리드 파일·트래커·출처 번호·메모 참조 일관성 검사 통과
+- Artifacts: docs/business-team/discovery/2026-10-20-research-plan.md; docs/business-team/discovery/LEAD-ST-020-korean-fire-inspection-personal-service.md
+- Evidence: PowerShell assertions: PASS (33 lead files; 6 excluded; 4 numbered sources 195–198; source references match)
+### 02:54 KST — MODIFIED
+- Task: 60개 신사업 발굴
+- Summary: 국내 방문 산책 서비스 수요·법률·단위경제 검토를 보류 후보로 기록
+- Artifacts: docs/business-team/discovery/LEAD-ST-021-korean-dog-walking-visit-service.md
+### 02:54 KST — MODIFIED
+- Task: 60개 신사업 발굴
+- Summary: 신사업 후보 현황과 출처 199-201 갱신
+- Artifacts: docs/business-team/discovery/2026-10-20-research-plan.md
+### 02:55 KST — MODIFIED
+- Task: 60개 신사업 발굴
+- Summary: 후보 집계 행을 현행 27보류·6제외와 일치하도록 보정
+- Artifacts: docs/business-team/discovery/2026-10-20-research-plan.md
+### 02:55 KST — VERIFIED
+- Task: 60개 신사업 발굴
+- Summary: 리드·요약 집계·출처·후보 메모 및 단위경제 산술 검증 통과
+- Artifacts: docs/business-team/discovery/2026-10-20-research-plan.md; docs/business-team/discovery/LEAD-ST-021-korean-dog-walking-visit-service.md
+- Evidence: PowerShell assertions PASS; 34 lead files, 27 holds, 6 excluded, 3 source entries; ceiling(4,286,000/19,800)=217
+### 02:56 KST — MODIFIED
+- Task: 60개 신사업 발굴
+- Summary: 영국 공공기관 PDF 접근성 태깅·복구 서비스의 수요·법률·경제성 미검증 사항 기록
+- Artifacts: docs/business-team/discovery/LEAD-LT-014-uk-public-sector-pdf-accessibility-remediation.md
+### 02:56 KST — MODIFIED
+- Task: 60개 신사업 발굴
+- Summary: 신사업 후보 현황 및 출처 202-206 갱신
+- Artifacts: docs/business-team/discovery/2026-10-20-research-plan.md
+### 02:56 KST — VERIFIED
+- Task: 60개 신사업 발굴
+- Summary: LT-014 집계·출처·보류 판정과 손익 기준 계산 검증 통과
+- Artifacts: docs/business-team/discovery/2026-10-20-research-plan.md; docs/business-team/discovery/LEAD-LT-014-uk-public-sector-pdf-accessibility-remediation.md
+- Evidence: PowerShell PASS: 35 candidate files; 28 holds + 6 business exclusions; source entries 202-206; ceil(₩7,000,000/₩1,700)=£4,118
+### 02:57 KST — MODIFIED
+- Task: 60개 신사업 발굴
+- Summary: 공식 G-Cloud 과거 문서 접근성 시간당 £60 요율을 반영해 경제성 민감도 보완, 보류 유지
+- Artifacts: docs/business-team/discovery/LEAD-LT-014-uk-public-sector-pdf-accessibility-remediation.md
+### 02:57 KST — MODIFIED
+- Task: 60개 신사업 발굴
+- Summary: 출처 레지스트리에 역사적 공급자 요율표 출처 207 추가
+- Artifacts: docs/business-team/discovery/2026-10-20-research-plan.md
+### 02:57 KST — VERIFIED
+- Task: 60개 신사업 발굴
+- Summary: 역사적 £60 요율 민감도 계산과 출처 레지스트리 검증 통과; LT-014는 가격 현행성·수행량 미검증으로 보류 유지
+- Artifacts: docs/business-team/discovery/2026-10-20-research-plan.md; docs/business-team/discovery/LEAD-LT-014-uk-public-sector-pdf-accessibility-remediation.md
+- Evidence: PowerShell PASS: 69 billable hours × £60 × ₩1,700; ₩1m expenses; 50% reserve => ₩3.019m scenario take-home; source 207 listed once
+### 02:58 KST — MODIFIED
+- Task: 60개 신사업 발굴
+- Summary: 영국 공공기관 PDF 접근성 실무교육의 수요·공급자 요율·조건부 경제성 후보 기록
+- Artifacts: docs/business-team/discovery/LEAD-LT-015-uk-public-sector-accessible-pdf-training.md
+### 02:58 KST — MODIFIED
+- Task: 60개 신사업 발굴
+- Summary: LT-015 보류 후보와 출처 208 등록, 집계 갱신
+- Artifacts: docs/business-team/discovery/2026-10-20-research-plan.md
+### 02:58 KST — MODIFIED
+- Task: 60개 신사업 발굴
+- Summary: 트래커에 LT-015 영국 접근성 실무교육 보류 후보를 연결
+- Artifacts: docs/business-team/discovery/2026-10-20-research-plan.md
+### 02:58 KST — VERIFY_FAILED
+- Task: 60개 신사업 발굴
+- Summary: 첫 검증에서 PowerShell 내장 수학 타입 호출 오류로 산식 검증 실패
+- Artifacts: docs/business-team/discovery/LEAD-LT-015-uk-public-sector-accessible-pdf-training.md
+- Evidence: PowerShell: The term Math.Ceiling is not recognized; corrected expression uses [math]::Ceiling
+### 02:58 KST — VERIFIED
+- Task: 60개 신사업 발굴
+- Summary: LT-015 집계·출처·단위경제 조건부 산식 검증 통과; 적격수 제외 유지
+- Artifacts: docs/business-team/discovery/2026-10-20-research-plan.md; docs/business-team/discovery/LEAD-LT-015-uk-public-sector-accessible-pdf-training.md
+- Evidence: PowerShell PASS: 36 lead files; 29 holds + 6 exclusions; source 208 present; low-rate threshold 8 billable days; eight-day scenario after 50% reserve and ₩1m cost = ₩3.24m
+### 02:59 KST — MODIFIED
+- Task: 60개 신사업 발굴
+- Summary: 영국 공공서비스 콘텐츠 설계 계약의 수요·단가·법률·진입장벽 검토 기록
+- Artifacts: docs/business-team/discovery/LEAD-LT-016-uk-gov-content-design-contracting.md
+### 02:59 KST — MODIFIED
+- Task: 60개 신사업 발굴
+- Summary: LT-016 보류 집계와 출처 209-211 등록
+- Artifacts: docs/business-team/discovery/2026-10-20-research-plan.md
+### 03:00 KST — VERIFY_FAILED
+- Task: 60개 신사업 발굴
+- Summary: 첫 문서 일관성 검증의 마감기간 문자열 기대값에 단어 하나를 잘못 포함해 체크 실패
+- Artifacts: docs/business-team/discovery/LEAD-LT-016-uk-gov-content-design-contracting.md
+- Evidence: PowerShell matched 37 files, 3 sources, tracker and economics; validation searched for “월 3–9개월” while memo says “3–9개월”
+### 03:00 KST — VERIFIED
+- Task: 60개 신사업 발굴
+- Summary: LT-016 후보 집계·출처·경제성 산술 검사 통과; 신규 계약과 영어 역량 미검증으로 보류 유지
+- Artifacts: docs/business-team/discovery/2026-10-20-research-plan.md; docs/business-team/discovery/LEAD-LT-016-uk-gov-content-design-contracting.md
+- Evidence: PowerShell PASS: 37 candidate files; 30 holds + 6 exclusions; sources 209-211; 21 days at £198/day with ₩1m costs and 50% reserve => ₩3.0343m modeled take-home
+### 03:02 KST — MODIFIED
+- Task: 60개 신사업 발굴
+- Summary: 미국 로펌 한국어 intake 계약의 수요·UPL·개인정보·세후 수익성 검토 및 사업성 제외 기록
+- Artifacts: docs/business-team/discovery/LEAD-ST-022-us-law-firm-korean-client-intake-support.md
+### 03:02 KST — MODIFIED
+- Task: 60개 신사업 발굴
+- Summary: ST-022 사업성 제외 반영 및 출처 212-216 등록
+- Artifacts: docs/business-team/discovery/2026-10-20-research-plan.md
+### 03:03 KST — VERIFIED
+- Task: 60개 신사업 발굴
+- Summary: ST-022 제외 판정·합법 업무 경계·후보 집계·월 단위경제 산술 검증 통과
+- Artifacts: docs/business-team/discovery/2026-10-20-research-plan.md; docs/business-team/discovery/LEAD-ST-022-us-law-firm-korean-client-intake-support.md
+- Evidence: PowerShell PASS: 38 lead files; 30 holds, 7 exclusions; sources 212-216; 200h/mo at $16/h, 15% fee, ₩300k costs, 50% reserve => ₩1.754m; 331h needed for ₩3m
+### 03:04 KST — MODIFIED
+- Task: 사업기회 리서치
+- Summary: UE5 레벨 블록아웃 후보의 해외 공고와 공식 라이선스·저작권 출처를 기존 ST-003에 보강
+- Artifacts: docs/business-team/discovery/2026-10-20-research-plan.md
+### 03:04 KST — MODIFIED
+- Task: 사업기회 리서치
+- Summary: Upwork 최근 공고 상단단가 기준 세후 단위경제와 EULA 경계를 추가
+- Artifacts: docs/business-team/discovery/LEAD-ST-003-korean-ue5-level-design-blockout.md
+### 03:04 KST — MODIFIED
+- Task: 사업기회 리서치
+- Summary: 출처 레지스터 신규 번호 217–219로 정정하고 기존 출처 번호 보존
+- Artifacts: docs/business-team/discovery/2026-10-20-research-plan.md
+### 03:05 KST — VERIFIED
+- Task: 사업기회 리서치
+- Summary: ST-003 신규 공고·라이선스·세후 계산 및 후보 중복 없음 검증
+- Artifacts: docs/business-team/discovery/LEAD-ST-003-korean-ue5-level-design-blockout.md
+- Evidence: PowerShell assertions passed: correct Upwork job URL, sources 217–219, 38 lead files unchanged, computed take-home ₩1,535,000 and 365 billable hours, hold status retained.
+### 03:05 KST — VERIFIED
+- Task: 사업기회 리서치
+- Summary: 출처번호 보존·신규 근거·수익산식·중복처리 확인
+- Artifacts: docs/business-team/discovery/LEAD-ST-003-korean-ue5-level-design-blockout.md
+- Evidence: All PowerShell assertions passed: prior source 179 retained; new sources 217–219 unique and present; verified Upwork URL; ST-003 remains existing candidate, 38 lead files unchanged; take-home ₩1,535,000 and 365 hours/month.
+### 03:07 KST — MODIFIED
+- Task: 사업기회 리서치
+- Summary: 한국어 정성 인터뷰 리서치 리드와 단위경제·개인정보 경계를 문서화
+- Artifacts: docs/business-team/discovery/LEAD-ST-023-korean-qualitative-user-interview-fieldwork.md
+### 03:07 KST — MODIFIED
+- Task: 사업기회 리서치
+- Summary: ST-023 보류 리드를 추적표와 출처 레지스터에 추가하고 카운터 갱신
+- Artifacts: docs/business-team/discovery/2026-10-20-research-plan.md
+### 03:07 KST — MODIFIED
+- Task: 사업기회 리서치
+- Summary: 목표 달성 필요시간을 정밀 올림해 157시간 및 $30 기준 183시간으로 수정
+- Artifacts: docs/business-team/discovery/LEAD-ST-023-korean-qualitative-user-interview-fieldwork.md
+### 03:07 KST — MODIFIED
+- Task: 사업기회 리서치
+- Summary: ST-023 단기 보류 요약의 목표 필요시간을 157시간으로 동기화
+- Artifacts: docs/business-team/discovery/2026-10-20-research-plan.md
+### 03:07 KST — MODIFIED
+- Task: 사업기회 리서치
+- Summary: Upwork 공고 게시일 정보 불일치를 출처 레지스터에 표시
+- Artifacts: docs/business-team/discovery/2026-10-20-research-plan.md
+### 03:07 KST — VERIFIED
+- Task: 사업기회 리서치
+- Summary: ST-023 근거·출처·누적 카운터·단위경제 검증 통과
+- Artifacts: docs/business-team/discovery/LEAD-ST-023-korean-qualitative-user-interview-fieldwork.md
+- Evidence: PowerShell assertions passed: 39 lead files, 31 holds, aggregate 38, candidate remains unqualified; correct Upwork URLs and dated legal sources 220–223; net proxy ₩2,249,000; required 157h at $35 and 183h at $30; fixed projects 12 = ₩2.963m / 13 = ₩3.23075m after reserve.
+### 03:09 KST — MODIFIED
+- Task: 사업기회 리서치
+- Summary: 네이버 플레이스 운영의 기존 Google Business Profile 리드와 중복 근거·공식 정책 출처를 추가하고 중복 수를 갱신
+- Artifacts: docs/business-team/discovery/2026-10-20-research-plan.md
+### 03:09 KST — VERIFIED
+- Task: 사업기회 리서치
+- Summary: 네이버 플레이스 검토가 채널 중복 규칙에 따라 후보 미집계임을 검증
+- Artifacts: docs/business-team/discovery/2026-10-20-research-plan.md
+- Evidence: All assertions passed: 39 candidate lead files unchanged; duplicate exclusions now 2; candidate counts unchanged at 1/60; Naver Place points to LT-011 and source entries 224–229 are present; no duplicate candidate file created.
+### 03:11 KST — MODIFIED
+- Task: 사업기회 리서치
+- Summary: 수도권 360 행사 영상부스 대여 후보의 수요·초기비용·안전·개인정보·수익성을 기록
+- Artifacts: docs/business-team/discovery/LEAD-ST-024-korean-360-event-video-booth-rental.md
+### 03:11 KST — MODIFIED
+- Task: 사업기회 리서치
+- Summary: ST-024 단기 보류 리드·수익 시나리오·출처 230–233 및 카운터 반영
+- Artifacts: docs/business-team/discovery/2026-10-20-research-plan.md
+### 03:11 KST — MODIFIED
+- Task: 사업기회 리서치
+- Summary: 식별 가능한 행사 영상의 개인정보 법적 근거를 최신 시행법 조문에 연결
+- Artifacts: docs/business-team/discovery/LEAD-ST-024-korean-360-event-video-booth-rental.md
+### 03:11 KST — MODIFIED
+- Task: 사업기회 리서치
+- Summary: ST-024 전파법 URL 정정 및 개인정보 보호법 제2조 출처 234 추가
+- Artifacts: docs/business-team/discovery/2026-10-20-research-plan.md
+### 03:11 KST — VERIFIED
+- Task: 사업기회 리서치
+- Summary: ST-024 가격·법령·후보 카운터·세후 역산 검증 통과
+- Artifacts: docs/business-team/discovery/LEAD-ST-024-korean-360-event-video-booth-rental.md
+- Evidence: All assertions passed: 40 lead files; 32 holds; aggregate 39; source IDs 230–234 and exact official statute URL; event contribution ₩535,000; 12 events net proxy ₩2.96m; 13 events ₩3.2275m; lead remains hold and unqualified.
+### 03:13 KST — MODIFIED
+- Task: 사업기회 리서치
+- Summary: 미국 모바일 게임 대상 성인 포커스그룹 모더레이션 리드의 수요·영어 요건·개인정보·단위경제 기록
+- Artifacts: docs/business-team/discovery/LEAD-ST-025-us-mobile-game-audience-focus-group-moderation.md
+### 03:13 KST — MODIFIED
+- Task: 사업기회 리서치
+- Summary: ST-025 보류 추가, ST-023 필요시간 정정, 출처 235–240 기록 및 카운터 갱신
+- Artifacts: docs/business-team/discovery/2026-10-20-research-plan.md
+### 03:13 KST — MODIFIED
+- Task: 사업기회 리서치
+- Summary: 누적 보류 요약 행에 ST-024와 ST-025 설명을 빠짐없이 추가
+- Artifacts: docs/business-team/discovery/2026-10-20-research-plan.md
+### 03:14 KST — VERIFIED
+- Task: 사업기회 리서치
+- Summary: ST-025 수요·법률·누적 현황·세후 단위경제 검증 통과
+- Artifacts: docs/business-team/discovery/LEAD-ST-025-us-mobile-game-audience-focus-group-moderation.md
+- Evidence: All assertions passed: 41 lead files; 33 holds; aggregate 40 includes ST-024/ST-025; 235–240 source entries present; ST-023 157h correction retained; ST-025 remains unqualified; project contribution ₩852,000, 7-project take-home proxy ₩2.732m and 8-project proxy ₩3.158m.
+### 03:16 KST — MODIFIED
+- Task: 신사업 후보 조사
+- Summary: 소프트웨어 기술 문서화 LT-017 후보와 출처·경제성 검토를 기록함
+- Artifacts: docs/business-team/discovery/LEAD-LT-017-software-product-technical-documentation.md
+### 03:16 KST — MODIFIED
+- Task: 신사업 후보 조사
+- Summary: 신사업 조사 원장에 LT-017 보류 및 집계 변경을 반영함
+- Artifacts: docs/business-team/discovery/2026-10-20-research-plan.md
+### 03:16 KST — VERIFY_FAILED
+- Task: 신사업 후보 조사 검증
+- Summary: 첫 원장 검증식이 문서 전체의 일반 번호 목록까지 출처 ID로 세어 중복 오탐을 냄; 산식은 14건, 근사 세후 3082000원으로 계산됨
+- Evidence: PowerShell assertion returned FAIL dupes=4; missing=; expected=14; net=3082000. This check was overbroad and is being corrected.
+### 03:16 KST — VERIFY_FAILED
+- Task: 신사업 후보 조사 검증
+- Summary: 두 번째 확인식에서도 PowerShell 정규식 캡처를 잘못 열거해 출처 ID 중복 오탐이 남음
+- Evidence: PowerShell assertion returned FAIL dupes=4; missing=; expected=14; net=3082000. Correct capture enumeration required.
+### 03:17 KST — VERIFY_FAILED
+- Task: 신사업 후보 조사 검증
+- Summary: 두 번째 확인은 소스 레지스터 시작 헤딩 대신 일반 출처 헤딩을 분리 기준으로 사용해 본문 목록 일부를 함께 읽음
+- Evidence: PowerShell assertion reported duplicates 1–4 from non-source numbered lists; source numbering 1–247 is continuous. Correct section boundary is ## 초기 출처 레지스터.
+### 03:17 KST — VERIFIED
+- Task: 신사업 후보 조사 검증
+- Summary: LT-017 근거·원장 집계·단위경제 산식 확인 통과
+- Evidence: PowerShell assertion PASS: 247 unique source IDs; status counts 1/60, 34 holds, 41 excluded-or-held; $400 × 14 projects at ₩1,400/USD, 15% fee, ₩500,000 costs and 50% reserve yields ₩3,082,000. LT-017 remains held pending recurring demand/eligibility validation.
+### 03:19 KST — MODIFIED
+- Task: 신사업 후보 조사
+- Summary: 한국어 AI 음성 데이터 녹음 참여 ST-026을 검토하고 수요·개인정보·세후 경제성에 따라 사업 후보에서 제외함
+- Artifacts: docs/business-team/discovery/LEAD-ST-026-korean-ai-speech-data-recording.md
+### 03:19 KST — MODIFIED
+- Task: 신사업 후보 조사
+- Summary: 조사 원장에 ST-026 제외 근거와 출처 248–252 및 집계를 반영함
+- Artifacts: docs/business-team/discovery/2026-10-20-research-plan.md
+### 03:19 KST — VERIFIED
+- Task: 신사업 후보 조사 검증
+- Summary: ST-026 수요·법률·단위경제 기록 및 원장 집계 검증 통과
+- Evidence: PowerShell assertion PASS: 252 unique source IDs through 252; 34 held, 8 business/entry exclusions, 2 duplicates, 42 total held/excluded; ST-026 30-hour ceiling yields approx KRW 357,000 after 15% platform fee and 50% reserve; target requires 253 approved hours at same rate.
+### 03:21 KST — MODIFIED
+- Task: 신사업 후보 조사
+- Summary: 배리어프리 방송 자막 제작·검수 ST-027의 수요·법률·경제성 조건을 기록하고 보류함
+- Artifacts: docs/business-team/discovery/LEAD-ST-027-korean-accessible-broadcast-captioning.md
+### 03:21 KST — MODIFIED
+- Task: 신사업 후보 조사
+- Summary: 원장에 ST-027 보류 리드, 집계 및 출처 253–255 반영
+- Artifacts: docs/business-team/discovery/2026-10-20-research-plan.md
+### 03:21 KST — VERIFIED
+- Task: 신사업 후보 조사 검증
+- Summary: ST-027 공고·법령 출처·단위경제 및 원장 집계 검증 통과
+- Evidence: PowerShell assertion PASS: 255 unique source IDs; 35 held, 8 business/entry exclusions, 2 duplicates, total 43. The conditional ₩14,000/min scenario requires 465 billable min/month; posted unit, workload basis, and actual allocation remain explicitly UNKNOWN.
+### 03:22 KST — MODIFIED
+- Task: 신사업 후보 경제성 재검토
+- Summary: LT-017에 Upwork 구매자 요율 범위 $20–$45/h와 상단가 122시간 민감도 추가; 보류 유지
+- Artifacts: docs/business-team/discovery/LEAD-LT-017-software-product-technical-documentation.md
+### 03:22 KST — MODIFIED
+- Task: 신사업 후보 경제성 재검토
+- Summary: 출처 레지스터에 LT-017 시간당 요율 통계 출처 256 추가
+- Artifacts: docs/business-team/discovery/2026-10-20-research-plan.md
+### 03:23 KST — VERIFIED
+- Task: LT-017 요율·경제성 재검토
+- Summary: Upwork 기술작가 요율 근거 반영 및 수익 민감도 계산 검증 통과
+- Evidence: PowerShell assertion PASS: 256 unique source IDs; $20/h × 120h yields approx KRW 1,178,000, $45/h × 120h KRW 2,963,000, and 122 billed hours at $45/h KRW 3,016,550 under 15% platform fee, KRW 500,000 monthly costs, and 50% reserve. Rates are client-side historical marketplace benchmarks; LT-017 remains held.
+### 03:26 KST — MODIFIED
+- Task: 신사업 발굴
+- Summary: Added LT-018 evidence-backed hold assessment and linked primary sources.
+- Artifacts: docs/business-team/discovery/LEAD-LT-018-korean-sme-supply-chain-carbon-data-readiness.md
+### 03:26 KST — MODIFIED
+- Task: 신사업 발굴
+- Summary: Updated candidate counts, LT-018 tracking, and source registry entries 257–265.
+- Artifacts: docs/business-team/discovery/2026-10-20-research-plan.md
+### 03:27 KST — VERIFY_FAILED
+- Task: 신사업 발굴
+- Summary: Initial source-registry assertion counted four numbered items outside the registry section; this was a check-scope error, not a document defect. Re-running scoped to the registry heading.
+- Evidence: PowerShell found 269 numeric list markers globally, with 265 unique IDs.
+### 03:27 KST — VERIFIED
+- Task: 신사업 발굴
+- Summary: Scoped checks passed: registry IDs 1–265 unique/sequential; counts 1/60 qualified, 36 held, 44 held/excluded; LT-018 linked and held; illustrative net arithmetic equals ₩3,000,000.
+- Evidence: PowerShell assertions passed on 2026-10-20.
+### 03:28 KST — MODIFIED
+- Task: 신사업 발굴
+- Summary: Added ST-028 Korean product UGC video production hold assessment, updated tracking and source registry.
+- Artifacts: docs/business-team/discovery/LEAD-ST-028-korean-product-ugc-video-production.md; docs/business-team/discovery/2026-10-20-research-plan.md
+### 03:29 KST — MODIFIED
+- Task: 신사업 발굴
+- Summary: Clarified YouTube paid-promotion platform disclosure scope in ST-028.
+- Artifacts: docs/business-team/discovery/LEAD-ST-028-korean-product-ugc-video-production.md
+### 03:29 KST — VERIFIED
+- Task: 신사업 발굴
+- Summary: Custom checks passed: registry IDs 1–270 unique/sequential, tracker counts consistent, ST-028 linked and held, reverse-economics threshold arithmetic verified.
+- Evidence: PowerShell assertions passed 2026-10-20.
+### 03:30 KST — MODIFIED
+- Task: 신사업 판정 및 확장 로드맵
+- Summary: Created pass/hold/exclude decision rules, LT-004 conditional expansion gates, hold remediation paths, and final reporting format.
+- Artifacts: docs/business-team/discovery/2026-10-20-decision-and-growth-roadmap.md
+### 03:31 KST — MODIFIED
+- Task: 신사업 판정 및 확장 로드맵
+- Summary: Linked the decision/growth roadmap from the active discovery tracker.
+- Artifacts: docs/business-team/discovery/2026-10-20-research-plan.md
+### 03:31 KST — VERIFIED
+- Task: 신사업 판정 및 확장 로드맵
+- Summary: Custom validation passed: 28 short-term and 18 long-term lead files detected; roadmap includes status rules, LT-004 growth/validation gates, hold re-review path and 2026-11-20 report requirements; research tracker links to roadmap.
+- Evidence: PowerShell assertions passed 2026-10-20.
+### 03:32 KST — MODIFIED
+- Task: 신사업 발굴
+- Summary: Added LT-019 California bookkeeping lead as held with legal boundary, buyer evidence, economics and source registry; updated counts.
+- Artifacts: docs/business-team/discovery/LEAD-LT-019-california-small-business-bookkeeping.md; docs/business-team/discovery/2026-10-20-research-plan.md
+### 03:32 KST — MODIFIED
+- Task: 신사업 발굴
+- Summary: Clarified LT-019 buyer-location gap and non-equivalent optimistic wage comparison.
+- Artifacts: docs/business-team/discovery/LEAD-LT-019-california-small-business-bookkeeping.md
+### 03:32 KST — VERIFIED
+- Task: 신사업 발굴
+- Summary: Custom validation passed: source IDs 1–279 unique/sequential; 28 short/19 long lead docs; tracker reports 38 held and 46 combined held/excluded; LT-019 hold, links and work-hour economics present.
+- Evidence: PowerShell assertions passed 2026-10-20.
+### 03:34 KST — MODIFIED
+- Task: 신사업 발굴
+- Summary: Added ST-029 US e-commerce Korean customer support as held with US/California compliance, income ceiling, next evidence gates and sources.
+- Artifacts: docs/business-team/discovery/LEAD-ST-029-us-ecommerce-korean-customer-support.md; docs/business-team/discovery/2026-10-20-research-plan.md
+### 03:34 KST — VERIFY_FAILED
+- Task: 신사업 발굴
+- Summary: Initial LT-ST-029 arithmetic assertion used the wrong expected hours constant (219.0476); document rounds correctly to approximately 219. Rechecking with recalculated 218.49 hours.
+- Evidence: PowerShell source/count assertions completed before arithmetic assertion; target hours arithmetic re-evaluated.
+### 03:34 KST — VERIFIED
+- Task: 신사업 발굴
+- Summary: Custom checks passed: unique sequential sources 1–283; lead inventory 29 short/19 long; ST-029 held and linked; 218.49-hour (rounded 219) monthly threshold arithmetic verified.
+- Evidence: PowerShell assertions passed 2026-10-20.
+### 03:36 KST — MODIFIED
+- Task: 신사업 발굴 ST-030 조사
+- Summary: 서울 외국인 대상 유료 도보 체험 후보 문서 추가; 관광업 법적 분류와 반복 예약량 미검증으로 보류 기록
+- Artifacts: docs/business-team/discovery/LEAD-ST-030-seoul-paid-walking-experience-for-foreign-visitors.md
+### 03:36 KST — MODIFIED
+- Task: 신사업 발굴 ST-030 조사
+- Summary: 조사 원장에 보류 후보와 출처를 연결하고 현재 보류 수를 반영
+- Artifacts: docs/business-team/discovery/2026-10-20-research-plan.md
+### 03:36 KST — MODIFIED
+- Task: 신사업 발굴 판정 로드맵 갱신
+- Summary: 보류 후보 수와 단기·장기 리드 수 갱신; ST-030 전용 법률·역량·수요·경제성 게이트 추가
+- Artifacts: docs/business-team/discovery/2026-10-20-decision-and-growth-roadmap.md
+### 03:37 KST — MODIFIED
+- Task: 신사업 발굴 ST-030 조사
+- Summary: 시장가격·법령·수수료·환율 출처를 원장에 추가하고 보류 집계를 정합화
+- Artifacts: docs/business-team/discovery/2026-10-20-research-plan.md
+### 03:37 KST — MODIFIED
+- Task: 신사업 발굴 판정 로드맵 갱신
+- Summary: 현재 리드 수를 49건으로 맞추고 ST-030 전용 재검토 단계와 마감 기준을 추가
+- Artifacts: docs/business-team/discovery/2026-10-20-decision-and-growth-roadmap.md
+### 03:37 KST — VERIFY_FAILED
+- Task: 신사업 발굴 ST-030 검증
+- Summary: 첫 사용자 정의 검증에서 원장 출처 번호 개수와 예상치가 달라 확인 필요
+- Evidence: Assertion failed: source references parsed as 293 occurrences and 289 unique IDs; investigation required
+- Next action: Identify references also counted outside bibliography, refine check, rerun assertions
+### 03:37 KST — VERIFIED
+- Task: 신사업 발굴 ST-030 검증
+- Summary: 후보 수·출처 연번·교차링크·세션 역산 검증 통과
+- Evidence: Custom PowerShell assertion: ST=30, LT=19, 289 unique sequential refs, 26/55 sessions; exit 0
+### 03:37 KST — VERIFIED
+- Task: 신사업 발굴 문서 수정 검증
+- Summary: Harness 저장소 계약 검사 통과
+- Evidence: powershell -ExecutionPolicy Bypass -File .\scripts\harness_check.ps1: exit 0, 10 required artifacts and policy links verified
+### 03:40 KST — VERIFY_FAILED
+- Task: 신사업 발굴 저장소 전체 검증
+- Summary: verify.ps1에서 Harness와 제품 회귀 검사는 통과했으나 통합 테스트 출력 중 오류 5건이 발생했고 실행이 완료되지 않아 중단
+- Evidence: verify.ps1 output: Data Cleaning Toolkit 32/32, product verifier passed, formula parity 132 passed; AleFrontier verification: 51 test files then 5 E markers; process remained without final report and was interrupted, exit 1
+- Next action: Inspect and rerun the failing integration tests before claiming repository verification complete
+### 03:40 KST — VERIFY_FAILED
+- Task: 신사업 발굴 저장소 전체 검증
+- Summary: 첫 통합 테스트 실패 원인은 사용자 프로필 임시폴더에서 합성 Git 저장소를 만들 때 권한 거부
+- Evidence: pytest -x: 9 passed, 1 error; git init --bare failed in C:\Users\ahnse\AppData\Local\Packages\sandbox...\AC\Temp; unrelated auto_commit_snapshot fixture, exit 1
+- Next action: Request elevated rerun of mandated verifier so its isolated temporary Git repositories can be created
+### 09:18 KST — MODIFIED
+- Task: New business research 60
+- Summary: Recorded Kill Switch timeout stop in automation memory; no research performed.
+- Artifacts: C:\Users\ahnse\.codex\automations\24\memory.md
+### 11:22 KST — VERIFIED
+- Task: 신사업 발굴 저장소 전체 검증
+- Summary: 저장소 필수 verify 스크립트 전체 통과
+- Evidence: powershell -ExecutionPolicy Bypass -File .\scripts\verify.ps1: Harness passed; toolkit 32 tests + product verifier + formula parity 132; pytest 294 passed, 1 warning; Studio 18 passed, 1 deselected then isolated GUI test 1 passed; overall exit 0
+- Next action: Continue evidence-backed opportunity research; keep ST-030 on hold pending legal and economics gates
+### 11:23 KST — MODIFIED
+- Task: ST-030 현행 법령 인용 보정
+- Summary: 관광진흥법 제38조 인용을 2026-05-12 현행 조문 링크와 시행 법률로 갱신
+- Artifacts: docs/business-team/discovery/LEAD-ST-030-seoul-paid-walking-experience-for-foreign-visitors.md
+- Evidence: docs/business-team/discovery/2026-10-20-research-plan.md
+### 11:23 KST — VERIFIED
+- Task: 신사업 발굴 저장소 전체 검증
+- Summary: 관리자 실행 전체 verifier 통과
+- Evidence: powershell -ExecutionPolicy Bypass -File .\scripts\verify.ps1: Harness passed; toolkit 32/32 + product verifier + formula parity 132; 294 passed, 1 warning; studio 18 passed, isolated GUI 1 passed; exit 0
+### 11:23 KST — VERIFIED
+- Task: ST-030 현행 법령 인용 검증
+- Summary: 후보문서와 원장 모두 현행 관광진흥법 제38조 출처로 일치
+- Evidence: PowerShell assertion on source 286 effective statute no. 21087 and current law link: exit 0
+### 11:26 KST — MODIFIED
+- Task: 신사업 발굴 ST-031 조사
+- Summary: 한국 시장조사·채널 전략 단기 후보를 750달러 구매 공고 근거로 추가하고 월 8건 조건부 보류 기록
+- Artifacts: docs/business-team/discovery/LEAD-ST-031-korean-market-entry-research-and-channel-strategy.md
+### 11:26 KST — MODIFIED
+- Task: 신사업 발굴 ST-031 조사
+- Summary: 원장에 ST-031 판정 요약·출처 290-295·현재 보류 수 반영
+- Artifacts: docs/business-team/discovery/2026-10-20-research-plan.md
+### 11:26 KST — MODIFIED
+- Task: 신사업 발굴 판정 로드맵 갱신
+- Summary: 보류 41건·리드 50건 집계를 갱신하고 ST-031 재검증 게이트를 추가
+- Artifacts: docs/business-team/discovery/2026-10-20-decision-and-growth-roadmap.md
+### 11:26 KST — VERIFIED
+- Task: 신사업 발굴 ST-031 문서 검증
+- Summary: 후보 수·출처 연번·문서 집계·월 8건 역산 통과
+- Evidence: PowerShell assertions exit 0: ST=31 LT=19; unique source IDs 1..295; 7 projects net proxy ₩2650625, 8 projects ₩3065000
+### 11:29 KST — MODIFIED
+- Task: 신사업 후보 조사
+- Summary: ST-032 출장 차량 디테일링 후보를 보류로 등록하고 수요·법률·단위경제·재검토 기준을 기록
+- Artifacts: docs/business-team/discovery/LEAD-ST-032-korean-mobile-car-detailing.md
+### 11:29 KST — MODIFIED
+- Task: 신사업 조사 원장 갱신
+- Summary: ST-032 및 296-300 출처를 추가하고 리드·보류 집계를 51건·42건으로 갱신
+- Artifacts: docs/business-team/discovery/2026-10-20-research-plan.md
+### 11:30 KST — MODIFIED
+- Task: 신사업 판정 및 성장 로드맵
+- Summary: 보류 집계와 ST-032 전용 재개·판정 경로를 추가
+- Artifacts: docs/business-team/discovery/2026-10-20-decision-and-growth-roadmap.md
+### 11:30 KST — VERIFY_FAILED
+- Task: ST-032 후보 문서 검증
+- Summary: 검증 정규식이 본문 번호 목록까지 출처 번호로 잘못 집계해 실패; 문서 결함으로 단정하지 않고 출처 레지스터 범위로 검사 수정
+- Evidence: Custom PowerShell assertion: expected 300 registry rows, matched 304 whole-document numbered paragraphs; last registry IDs are 296-300
+### 11:30 KST — VERIFY_FAILED
+- Task: ST-032 후보 문서 검증
+- Summary: 두 번째 assertion에서 원장 파일에 없는 32/19 집계 표기를 기대함; 원장의 ST/ LT 실제 항목 수와 로드맵 집계를 따로 검증하도록 조정
+- Evidence: Custom PowerShell assertion: candidate and source registry checks passed up to the faulty cross-file string expectation; actual 51 leads and roadmap 32 short / 19 long present
+### 11:30 KST — VERIFY_FAILED
+- Task: ST-032 후보 문서 검증
+- Summary: 검증식이 원장 문서가 아닌 로드맵의 개별 리드 집계를 원장에서 찾으려 해 실패; 문서별 책임에 맞게 체크를 분리
+- Evidence: Custom PowerShell assertion: source numbering passed; research plan intentionally tracks active counts while roadmap holds total lead-file count
+### 11:30 KST — VERIFIED
+- Task: ST-032 후보·원장·로드맵 검증
+- Summary: 연속 출처 레지스터, 후보 파일 수, 보류 집계, ST-032 재개 일정 및 수익 산식 검증 통과
+- Evidence: Custom PowerShell assertions PASS: registry 1..300 unique/continuous; ST=32 LT=19; holds=42, exclusions=8, duplicates=2; monthly required jobs=124
+### 11:32 KST — MODIFIED
+- Task: 신사업 후보 조사
+- Summary: ST-033 AfterQuery 기계공학 CAD 평가 계약을 조건부 보류로 기록
+- Artifacts: docs/business-team/discovery/LEAD-ST-033-mechanical-cad-ai-evaluation-contract.md
+### 11:32 KST — MODIFIED
+- Task: 신사업 조사 원장 갱신
+- Summary: ST-033 및 301-304 출처를 추가하고 보류·제외 집계를 43건·51건으로 갱신
+- Artifacts: docs/business-team/discovery/2026-10-20-research-plan.md
+### 11:32 KST — MODIFIED
+- Task: 신사업 판정 및 성장 로드맵
+- Summary: 보류 집계를 43건으로 갱신하고 ST-033 재개·판정 절차 추가
+- Artifacts: docs/business-team/discovery/2026-10-20-decision-and-growth-roadmap.md
+### 11:32 KST — MODIFIED
+- Task: ST-033 경제성 정밀 검산
+- Summary: 계획 월평균 52/12주 환산으로 필요 작업량 68.73시간/월·15.86시간/주를 정밀화
+- Artifacts: docs/business-team/discovery/LEAD-ST-033-mechanical-cad-ai-evaluation-contract.md
+### 11:32 KST — MODIFIED
+- Task: 신사업 조사 원장 갱신
+- Summary: ST-033 시간당 산식의 주당 필요시간 표시를 15.86시간으로 정밀화
+- Artifacts: docs/business-team/discovery/2026-10-20-research-plan.md
+### 11:32 KST — VERIFY_FAILED
+- Task: ST-033 문서·집계 검증
+- Summary: 검증 조건에서 후보 본문과 다른 표현(월 10시간)을 기대해 실패; 실제 공고 표현인 주 10시간 하한으로 assertion을 수정
+- Evidence: Custom assertion passed counts, source sequence, roadmap, qualification, unknowns and arithmetic; failed only exact phrase mismatch
+### 11:33 KST — VERIFIED
+- Task: ST-033 후보·원장·로드맵 검증
+- Summary: 기계공학 CAD 계약의 자격·법률 미확인 사항, 산식, 연속 출처와 전체 집계 검증 통과
+- Evidence: Custom PowerShell assertions PASS: ST=33, LT=19; holds=43, 1 provisional pass, 8 business exclusions, 2 duplicates; source IDs 1..304 continuous; required=15.86 h/week; net proxy at 10 h/week ₩1,799,125 and 20 h/week ₩3,848,250
+### 11:33 KST — VERIFY_FAILED
+- Task: 후보 52건 품질 범위 감사
+- Summary: PowerShell의 foreach 객체 파이프 문법 오류로 1차 필드 감사 실행 실패; 쿼리 수정 후 재실행
+- Evidence: PowerShell parser error: unexpected token at Export-Csv pipeline; no candidate documents modified
+### 11:33 KST — VERIFIED
+- Task: 후보 52건 필드 범위 감사
+- Summary: 후보 파일 전수를 정규화 필드 표지어로 점검; 52건 존재 확인 및 일부 파일의 표준 필드 표지 누락 목록 도출
+- Evidence: PowerShell text audit: 52 files scanned; tagged missing jurisdiction/startup/first-revenue labels listed in console; semantic review is still needed because label matching can produce false positives
+### 11:35 KST — MODIFIED
+- Task: ST-005 후보 준수·착수 요건 보완
+- Summary: 관할, 시작 요건과 미확인 비용, 첫 매출 UNKNOWN, 세후 역산식 및 공식 교육·개인정보·사업자 자료를 보완
+- Artifacts: docs/business-team/discovery/LEAD-ST-005-korean-senior-digital-literacy-support.md
+### 11:35 KST — MODIFIED
+- Task: 신사업 출처 레지스터 갱신
+- Summary: ST-005 평생교육법·개인정보보호법 1차 자료를 출처 305-306으로 추가
+- Artifacts: docs/business-team/discovery/2026-10-20-research-plan.md
+### 11:35 KST — MODIFIED
+- Task: ST-005 문서 서식 수정
+- Summary: PowerShell 교체문에서 문자로 남은 개행 표기를 실제 줄바꿈으로 정리
+- Artifacts: docs/business-team/discovery/LEAD-ST-005-korean-senior-digital-literacy-support.md
+### 11:35 KST — VERIFIED
+- Task: ST-005 후보 필수 항목 보완 검증
+- Summary: 관할·공식 법률 경계·시작비용 및 첫 매출 미확인·세후 목표 역산식·출처 레지스터 연속성 확인
+- Evidence: Custom PowerShell assertions PASS: ST-005 required fields present, no literal newline tokens, primary sources 305-306 present, registry 1..306 continuous
+### 11:37 KST — MODIFIED
+- Task: 신사업 발굴 LT-004 수요 근거 보강
+- Summary: Oak National Academy 및 NHS England 원문 조달 공고를 추가하고, 시장수요 신호와 신규 진입·반복매출 증거를 분리했다.
+- Artifacts: docs/business-team/discovery/LEAD-LT-004-uk-public-sector-accessibility-audit.md
+### 11:37 KST — MODIFIED
+- Task: 신사업 발굴 조달 출처 레지스터 갱신
+- Summary: LT-004 관련 공공기관 계약 공고 두 건을 접근일과 검증 한계와 함께 출처 레지스터 307–308에 추가했다.
+- Artifacts: docs/business-team/discovery/2026-10-20-research-plan.md
+### 11:37 KST — VERIFIED
+- Task: LT-004 원문 근거 및 출처 레지스터 검증
+- Summary: 출처 레지스터 연속성 및 LT-004의 조달 근거·주장 경계를 확인했다.
+- Artifacts: docs/business-team/discovery/LEAD-LT-004-uk-public-sector-accessibility-audit.md
+- Evidence: PowerShell assertion passed: registry entries 1–308 are sequential; Oak 016449-2026 and NHS England 075705-2025 citations are present; text explicitly withholds claims about new-supplier win probability.
+- Next action: docs/business-team/discovery/2026-10-20-research-plan.md
+### 11:38 KST — MODIFIED
+- Task: 단기 신사업 ST-034 조사 기록
+- Summary: 미국·영국 고객용 PowerPoint 사업자료 재디자인 후보의 구매 신호, 준수 경계, 세후 목표 역산과 보류 사유를 기록했다.
+- Artifacts: docs/business-team/discovery/LEAD-ST-034-us-business-presentation-redesign.md
+### 11:39 KST — MODIFIED
+- Task: 신사업 원장 ST-034 추가
+- Summary: ST-034 보류 판정과 출처 309–315를 등록하고 후보 집계 및 원장 수를 갱신했다.
+- Artifacts: docs/business-team/discovery/2026-10-20-research-plan.md
+### 11:39 KST — MODIFIED
+- Task: 신사업 재검토 로드맵 ST-034 추가
+- Summary: PowerPoint 재디자인 후보의 개인 적합성, 샘플 시간, 신규자 수요와 단위경제 검증 단계를 추가했다.
+- Artifacts: docs/business-team/discovery/2026-10-20-decision-and-growth-roadmap.md
+### 11:39 KST — MODIFIED
+- Task: ST-034 단위경제 산식 수정
+- Summary: 월 세후 300만원 역산의 수수료·운영비·유보 산식을 검산해 USD 150 가정의 필요량을 43건에서 40건으로 바로잡았다.
+- Artifacts: docs/business-team/discovery/LEAD-ST-034-us-business-presentation-redesign.md
+### 11:39 KST — MODIFIED
+- Task: ST-034 로드맵 산식 정정
+- Summary: 재계산한 USD 150 기준 필요량 40건을 재개 로드맵에도 반영했다.
+- Artifacts: docs/business-team/discovery/2026-10-20-decision-and-growth-roadmap.md
+### 11:39 KST — VERIFIED
+- Task: ST-034 조사 문서 및 단위경제 검증
+- Summary: 후보 파일 수, 출처 레지스터, 가격 시나리오 필요 작업량을 PowerShell로 재계산했다.
+- Artifacts: docs/business-team/discovery/LEAD-ST-034-us-business-presentation-redesign.md; docs/business-team/discovery/2026-10-20-research-plan.md; docs/business-team/discovery/2026-10-20-decision-and-growth-roadmap.md
+- Evidence: Passed: 34 short-term and 19 long-term candidate files (53 total); registry IDs 1–315 sequential; at USD 500/unit, 12 jobs gives KRW 3,065,000 under conditional scenario; at observed USD 150 post, 40 jobs are required.
+### 11:43 KST — MODIFIED
+- Task: 장기 신사업 LT-020 조사 기록
+- Summary: 고양시 예약제 반려견 미용살롱의 수요 신호, 동물미용업 등록·교육·시설 기준과 사용자 적합성 UNKNOWN을 기록했다.
+- Artifacts: docs/business-team/discovery/LEAD-LT-020-korean-dog-grooming-salon.md
+### 11:44 KST — MODIFIED
+- Task: 신사업 원장 LT-020 및 법률 출처 추가
+- Summary: 장기 후보 수를 20건으로 갱신하고 농식품부·동물미용업 등록/시설/교육·가격표·최저임금 출처 316–322를 등록했다.
+- Artifacts: docs/business-team/discovery/2026-10-20-research-plan.md
+### 11:44 KST — MODIFIED
+- Task: LT-020 장기 사업 재검토 로드맵 추가
+- Summary: 개인 적합성, 고양시 등록 점포 사전 확인, 창업자본/기술, 수요 검증, 팀 단위경제 검토 단계와 기한을 추가했다.
+- Artifacts: docs/business-team/discovery/2026-10-20-decision-and-growth-roadmap.md
+### 11:44 KST — MODIFIED
+- Task: 신사업 출처 레지스터 순서 정리
+- Summary: PowerPoint 후보의 기존 출처 ID 309–315 중복을 제거하고 새 동물미용 근거를 연속 ID 316–322로 정렬했다.
+- Artifacts: docs/business-team/discovery/2026-10-20-research-plan.md
+### 11:44 KST — VERIFIED
+- Task: LT-020 경제성 및 신사업 원장 검증
+- Summary: 출처 레지스터 연속성, 문서 파일 집계, LT-020 법적 관문 표기, 세후 민감도 계산을 검증했다.
+- Artifacts: docs/business-team/discovery/LEAD-LT-020-korean-dog-grooming-salon.md; docs/business-team/discovery/2026-10-20-research-plan.md; docs/business-team/discovery/2026-10-20-decision-and-growth-roadmap.md
+- Evidence: Passed: registry 1–322 sequential and unique; candidate files 34 short-term/20 long-term (54 total); LT-020 take-home proxies: low ₩115,000, base ₩2,815,000, threshold case ₩3,445,000, with all uncertain assumptions labeled.
+### 11:46 KST — MODIFIED
+- Task: 신사업 발굴
+- Summary: ST-035 썸네일 디자인 후보 기록
+- Artifacts: docs/business-team/discovery/LEAD-ST-035-us-youtube-thumbnail-design.md
+### 11:46 KST — MODIFIED
+- Task: 신사업 발굴
+- Summary: 썸네일 후보 출처 및 리드 수 갱신
+- Artifacts: docs/business-team/discovery/2026-10-20-research-plan.md
+### 11:46 KST — MODIFIED
+- Task: 신사업 발굴
+- Summary: 보류 현황 및 ST-035 재검토 경로 갱신
+- Artifacts: docs/business-team/discovery/2026-10-20-decision-and-growth-roadmap.md
+### 11:47 KST — VERIFY_FAILED
+- Task: 신사업 발굴
+- Summary: 첫 검증 정규식이 본문 번호목록 1–4를 출처 ID로 오인
+- Evidence: PowerShell assertion failed: source_ids=331 duplicates=4; candidate counts were 35 short and 20 long.
+### 11:47 KST — VERIFIED
+- Task: 신사업 발굴
+- Summary: ST-035 반영 및 후보·출처 원장 검사 통과
+- Evidence: PowerShell assertions PASS: 55 lead files (35 short-term, 20 long-term); source IDs 5–327 unique sequential; registry status updated to 55 leads and 46 holds.
+### 11:48 KST — MODIFIED
+- Task: 신사업 발굴
+- Summary: ST-036 도서 조판 후보 추가
+- Artifacts: docs/business-team/discovery/LEAD-ST-036-us-uk-book-interior-typesetting.md
+### 11:48 KST — MODIFIED
+- Task: 신사업 발굴
+- Summary: 도서 조판 출처 및 후보 현황 업데이트
+- Artifacts: docs/business-team/discovery/2026-10-20-research-plan.md
+### 11:48 KST — MODIFIED
+- Task: 신사업 발굴
+- Summary: 보류 47건 및 ST-036 검증 경로 업데이트
+- Artifacts: docs/business-team/discovery/2026-10-20-decision-and-growth-roadmap.md
+### 11:48 KST — VERIFIED
+- Task: 신사업 발굴
+- Summary: ST-036 후보·출처·경제성 산식 검증 통과
+- Evidence: PowerShell assertions PASS: 56 lead files (36 short-term, 20 long-term); source IDs 5–332 unique sequential; $500/job assumptions require 13 jobs/month and produce KRW 3,191,250 after the 50% reserve.
+### 11:49 KST — MODIFIED
+- Task: 신사업 발굴
+- Summary: ST-037 웨딩 사진 후보 추가 및 법·가격 근거 기록
+- Artifacts: docs/business-team/discovery/LEAD-ST-037-korean-wedding-documentary-photography.md
+### 11:49 KST — MODIFIED
+- Task: 신사업 발굴
+- Summary: 혼인·가격·법률 원장 출처와 후보 수 갱신
+- Artifacts: docs/business-team/discovery/2026-10-20-research-plan.md
+### 11:49 KST — MODIFIED
+- Task: 신사업 발굴
+- Summary: 보류 현황 및 ST-037 재검토 로드맵 갱신
+- Artifacts: docs/business-team/discovery/2026-10-20-decision-and-growth-roadmap.md
+### 11:50 KST — MODIFIED
+- Task: 신사업 발굴
+- Summary: ST-037 KCA 가격표 해석 정정 및 산식 갱신
+- Artifacts: docs/business-team/discovery/LEAD-ST-037-korean-wedding-documentary-photography.md
+### 11:50 KST — MODIFIED
+- Task: 신사업 발굴
+- Summary: KCA 통계 수치 정정
+- Artifacts: docs/business-team/discovery/2026-10-20-research-plan.md
+### 11:50 KST — MODIFIED
+- Task: 신사업 발굴
+- Summary: ST-037 재검토 경제성 수치 정정
+- Artifacts: docs/business-team/discovery/2026-10-20-decision-and-growth-roadmap.md
+### 11:50 KST — VERIFIED
+- Task: 신사업 발굴
+- Summary: ST-037 웨딩사진 후보, 출처 ID 및 경제성 산식 검증 통과
+- Evidence: PowerShell PASS: 57 candidate files (37 short-term, 20 long-term); source IDs 5–337 unique sequential; corrected KCA average KRW 610,000, KRW 80,000 variable cost, KRW 500,000 fixed cost, 50% reserve require 13 jobs/month and yield KRW 3,195,000.
+### 11:51 KST — MODIFIED
+- Task: 신사업 발굴
+- Summary: ST-038 결혼식 MC의 경제성 기반 제외 기록
+- Artifacts: docs/business-team/discovery/LEAD-ST-038-korean-wedding-emcee.md
+### 11:51 KST — MODIFIED
+- Task: 신사업 발굴
+- Summary: MC 스크리닝 출처 및 집계 갱신
+- Artifacts: docs/business-team/discovery/2026-10-20-research-plan.md
+### 11:51 KST — MODIFIED
+- Task: 신사업 발굴
+- Summary: 제외 건수 및 ST-038 판정 사유 반영
+- Artifacts: docs/business-team/discovery/2026-10-20-decision-and-growth-roadmap.md
+### 11:51 KST — VERIFIED
+- Task: 신사업 발굴
+- Summary: ST-038 MC 사업성 스크리닝 및 집계 검증 통과
+- Evidence: PowerShell PASS: 58 lead documents (38 short-term, 20 long-term); source IDs 5–338 unique sequential; KCA ₩310k average less ₩40k variable and ₩300k fixed cost with 50% reserve needs 24 bookings/month, making the 1-person model unsuitable.
+### 11:53 KST — MODIFIED
+- Task: 신사업 발굴
+- Summary: LT-021 온라인 코딩 코호트 후보 추가 및 아동·교육 규정 확인
+- Artifacts: docs/business-team/discovery/LEAD-LT-021-korean-online-youth-coding-cohort.md
+### 11:53 KST — MODIFIED
+- Task: 신사업 발굴
+- Summary: 온라인 코딩 수요·가격·법령 출처 및 리드 집계 갱신
+- Artifacts: docs/business-team/discovery/2026-10-20-research-plan.md
+### 11:53 KST — MODIFIED
+- Task: 신사업 발굴
+- Summary: LT-021 보류 판정과 등록 확인 로드맵 추가
+- Artifacts: docs/business-team/discovery/2026-10-20-decision-and-growth-roadmap.md
+### 11:54 KST — VERIFIED
+- Task: 신사업 발굴
+- Summary: LT-021 온라인 코딩 사업 수요·법령·단위경제성 원장 검증 통과
+- Evidence: PowerShell PASS: 59 lead documents (38 short-term, 21 long-term); research-source IDs 5–345 unique sequential; 74 monthly students at modeled tuition/cost assumptions produces KRW 3,066,000 after 50% reserve.
+### 11:55 KST — MODIFIED
+- Task: 신사업 발굴
+- Summary: LT-022 FinOps 후보 추가, 보안·수익성 경계 기록
+- Artifacts: docs/business-team/discovery/LEAD-LT-022-korean-saas-aws-finops.md
+### 11:55 KST — MODIFIED
+- Task: 신사업 발굴
+- Summary: 국내 채용·원격 발주·AWS 보안·개인정보 법령 출처 추가
+- Artifacts: docs/business-team/discovery/2026-10-20-research-plan.md
+### 11:55 KST — MODIFIED
+- Task: 신사업 발굴
+- Summary: LT-022 보류 및 재검토 기준 추가
+- Artifacts: docs/business-team/discovery/2026-10-20-decision-and-growth-roadmap.md
+### 11:56 KST — VERIFIED
+- Task: 신사업 발굴
+- Summary: LT-022 AWS FinOps 법·수요 출처 및 수익 민감도 검증 통과
+- Evidence: PowerShell PASS: 60 lead documents (38 short-term, 22 long-term); source IDs 5–353 unique sequential; modeled billable thresholds 295h at $20, 184h at $32, 134h at $44 produce reserve-adjusted KRW 3,009,750 / 3,003,120 / 3,007,540 after assumed 15% platform fee and KRW 500k overhead.
+### 11:57 KST — MODIFIED
+- Task: 신사업 발굴
+- Summary: LT-023 생성형 AI 기업교육 후보 조사 문서 추가, 보류 판정 및 로드맵 기록
+- Artifacts: docs/business-team/discovery/LEAD-LT-023-korean-sme-generative-ai-training.md
+### 11:57 KST — MODIFIED
+- Task: 신사업 발굴
+- Summary: 연구계획에 LT-023 근거 4건과 후보 현황 61건 반영
+- Artifacts: docs/business-team/discovery/2026-10-20-research-plan.md
+### 11:57 KST — MODIFIED
+- Task: 신사업 발굴
+- Summary: 판정 로드맵에 LT-023 보류 근거 및 다음 재검토 단계 추가
+- Artifacts: docs/business-team/discovery/2026-10-20-decision-and-growth-roadmap.md
+### 11:58 KST — VERIFY_FAILED
+- Task: 신사업 발굴
+- Summary: 첫 검증 정규식이 본문 번호 목록까지 출처 ID로 오인해 중단됨; 출처 원장 범위를 제한해 재검증 필요
+- Evidence: PowerShell verification threw duplicate source ids because it scanned all numbered lines, including non-source lists; no candidate/source data assertion completed.
+### 12:01 KST — UPLOAD_ATTEMPTED
+- Task: Obsidian Vault 기록 재시도
+- Summary: 새 채팅에서 기존 기록 스크립트로 Vault 기록을 재시도함
+- Artifacts: docs/obsidian-updates/WORK_EVENT_LOG.md
+### 12:01 KST — VERIFIED
+- Task: Obsidian Vault 기록 재시도
+- Summary: Harness 검사 통과
+- Evidence: scripts/harness_check.ps1 exit 0
+### 12:03 KST — VERIFIED
+- Task: Obsidian Vault 기록 재시도
+- Summary: 승인된 실행으로 Vault 기록 저장 후 read-back 확인; 일반 sandbox 실행에서는 접근 거부 재현
+- Artifacts: docs/obsidian-updates/WORK_EVENT_LOG.md
+- Evidence: Vault 2026-10-20/WORK_EVENT_LOG.md에서 12:01 KST 재시도 항목 확인. harness_check.ps1 exit 0. 일반 권한 후속 기록: Access denied.
+### 12:04 KST — VERIFY_FAILED
+- Task: Obsidian Vault 기록 재시도
+- Summary: 전체 검증에서 EEEEE 오류 표시 후 장시간 출력이 없어 실행 중단; 전체 검증 미완료
+- Evidence: scripts/verify.ps1: product gate passed (32 JS tests, 132 parity cases); pytest 51 files started, EEEEE shown; interrupted, process exit 1. harness_check.ps1 passed separately.
+### 13:52 KST — MODIFIED
+- Task: Automation 24 business-opportunity scan
+- Summary: Recorded stop condition after Kill Switch state could not be read.
+- Artifacts: C:\Users\ahnse\.codex\automations\24\memory.md
+- Next action: Restore readable Kill Switch state before any ledger access or research.
+### 13:52 KST — VERIFIED
+- Task: Automation 24 business-opportunity scan
+- Summary: Harness integrity check passed after recording stop condition.
+- Evidence: scripts\harness_check.ps1 exited 0: 10 required artifacts and policy links verified.
+- Next action: Keep automation stopped until Kill Switch becomes readable.
+### 13:57 KST — VERIFY_FAILED
+- Task: Automation 24 business-opportunity scan
+- Summary: Repository verification was interrupted after stalling without completion.
+- Evidence: scripts\verify.ps1 was manually interrupted after sustained no-output period; prior output showed 32 Node tests passed and then pytest progress EEEEE.
+- Next action: Investigate the stalled verification separately; do not treat this run as complete.
+### 14:53 KST — UPLOAD_ATTEMPTED
+- Task: Jira new business review 2026-10-20
+- Summary: User-authorized roadmap comments for 25 review-column issues; proposals only.
+- Artifacts: https://raphaelahn777.atlassian.net/jira/software/projects/KAN/boards/1
+### 14:55 KST — UPLOADED
+- Task: Jira new business review 2026-10-20
+- Summary: 25 roadmap comments created; Jira returned success and comment IDs 10098 through 10122.
+- Artifacts: https://raphaelahn777.atlassian.net/jira/software/projects/KAN/boards/1
+- Evidence: addOrEditJiraIssueComment success receipts: 25 comments, IDs 10098-10122; no issue status changes.
+### 14:56 KST — VERIFIED
+- Task: Jira new business review 2026-10-20
+- Summary: Repository harness check passed.
+- Evidence: scripts/harness_check.ps1 exit 0; 10 required artifacts and policy links verified.
+### 14:56 KST — VERIFIED
+- Task: Jira new business review 2026-10-20
+- Summary: Jira roadmap comments read back for all 25 issues; second harness check passed.
+- Evidence: 25 comment IDs 10098-10122 confirmed by listJiraIssueComments; scripts/harness_check.ps1 exit 0.
+### 14:57 KST — MODIFIED
+- Task: Jira new business review 2026-10-20
+- Summary: Saved roadmap comments on 25 reviewed business candidates.
+- Artifacts: Jira KAN-135,80,87,90,91,94,95,101,104,105,107,108,109,110,112,121,122,124,125,128,129,130,132,133,134; comment IDs 10098-10122
+- Evidence: All 25 comments returned success and were independently read back.
+### 15:00 KST — VERIFY_FAILED
+- Task: Jira new business review 2026-10-20
+- Summary: Repository verify did not complete; interrupted after test setup errors and prolonged no progress. Jira comments independently confirmed.
+- Evidence: scripts/verify.ps1 exit 1 after interruption; JS 32 and formula parity 132 passed; Python suite showed EEEEE and then no further progress. No full verification pass claimed.
+### 17:52 KST — MODIFIED
+- Task: Automation 24 business-opportunity discovery
+- Summary: Recorded the Kill Switch UNKNOWN stop in automation memory; no research ran.
+- Artifacts: C:\Users\ahnse\.codex\automations\24\memory.md
+- Next action: Restore a readable NORMAL Kill Switch state before checking the ledger.
+### 22:29 KST — MODIFIED
+- Task: Automation 24 business discovery
+- Summary: Recorded Kill Switch UNKNOWN stop state in automation memory.
+- Artifacts: C:\Users\ahnse\.codex\automations\24\memory.md
+- Next action: Retry only after the configured Kill Switch returns a readable permitted state.
+
+## 2026-10-21
+
+### 15:35 KST — MODIFIED
+- Task: Automation 24 business opportunity discovery
+- Summary: Stopped because the configured Kill Switch was unreadable; recorded run state in automation memory.
+- Artifacts: C:\Users\ahnse\.codex\automations\24\memory.md
+### 18:30 KST — MODIFIED
+- Task: Automation 24 business opportunity discovery
+- Summary: Recorded Kill Switch UNKNOWN stop condition in automation memory; no ledger or candidate work performed.
+- Artifacts: C:\Users\ahnse\.codex\automations\24\memory.md
+- Next action: Retry only after the shared Kill Switch returns a readable allowed state.
+### 19:37 KST — MODIFIED
+- Task: 노을시 5부작 기획 기록
+- Summary: 대화에서 합의한 세계관, 5부 구성, 채팅 플레이 분량, 현실 참고 자료와 수정 가능 범위를 Obsidian 기획 노트로 정리
+- Artifacts: docs/obsidian-updates/노을시_막차_5부작_기획.md
+### 19:39 KST — MODIFIED
+- Task: 노을시 5부작 기획 기록
+- Summary: 대화에서 합의한 기획 노트를 Obsidian 보관함에 저장하고 읽기 확인
+- Artifacts: 노을시_막차_5부작_기획.md
+### 19:39 KST — VERIFIED
+- Task: 노을시 5부작 기획 기록
+- Summary: Obsidian 보관함 저장 파일을 UTF-8로 다시 읽어 기획 노트 제목 문자열을 확인
+- Artifacts: 노을시_막차_5부작_기획.md
+- Evidence: Read-back succeeded: C:\Users\ahnse\OneDrive\문서\Obsidian Vault\AleFrontier\노을시_막차_5부작_기획.md contains 노을시: 막차 이후
+### 20:14 KST — MODIFIED
+- Task: 노을시 막차 1부 상세 기획
+- Summary: 30~40분 채팅 플레이 기준으로 사건 흐름, 선택, 단서, 결말, QA 설계를 문서화
+- Artifacts: docs/obsidian-updates/노을시_막차_1부_상세기획.md
+### 20:16 KST — MODIFIED
+- Task: 노을시 막차 1부 상세 기획
+- Summary: 상세 기획 노트를 Obsidian 보관함에 저장
+- Artifacts: 노을시_막차_1부_상세기획.md
+### 20:16 KST — VERIFIED
+- Task: 노을시 막차 1부 상세 기획
+- Summary: Obsidian 보관함의 노트를 다시 읽어 C7 단서표와 후일담 섹션을 확인
+- Artifacts: 노을시_막차_1부_상세기획.md
+- Evidence: Read-back succeeded: C:\Users\ahnse\OneDrive\문서\Obsidian Vault\AleFrontier\노을시_막차_1부_상세기획.md contains C7 and 후일담
+### 20:36 KST — MODIFIED
+- Task: 시리즈 1-1 막차 2주 제작 일정
+- Summary: Notion 통합 일정 데이터베이스에 실제 제작 1주와 QA·수정 1주 일정을 추가
+- Artifacts: 'https://app.notion.com/p/400ae9408624816da3cbd74131ffac67','https://app.notion.com/p/400ae940862481b99ec9e80c0182c344'
+### 20:36 KST — VERIFIED
+- Task: 시리즈 1-1 막차 2주 제작 일정
+- Summary: Notion에서 두 일정의 제목, 날짜 범위, 작업 범위 및 완료 기준을 다시 읽어 확인
+- Artifacts: 'https://app.notion.com/p/400ae9408624816da3cbd74131ffac67','https://app.notion.com/p/400ae940862481b99ec9e80c0182c344'
+- Evidence: Notion fetch read-back: 제작 2026-10-21~2026-10-27; QA 및 수정 2026-10-28~2026-11-03; both content sections and completion criteria present
+### 20:37 KST — MODIFIED
+- Task: 시리즈 1-1 막차 제작 주간 체크리스트
+- Summary: Notion 제작 일정에 10월 21~27일 날짜별 업무와 산출물 체크리스트를 추가
+- Artifacts: https://app.notion.com/p/400ae9408624816da3cbd74131ffac67
+### 20:37 KST — VERIFIED
+- Task: 시리즈 1-1 막차 제작 주간 체크리스트
+- Summary: Notion 제작 일정 페이지를 다시 읽어 7일별 체크리스트, 산출물, QA 인계 완료 게이트를 확인
+- Artifacts: https://app.notion.com/p/400ae9408624816da3cbd74131ffac67
+- Evidence: Notion fetch read-back confirmed dated sections 2026-10-21 through 2026-10-27, checklist items, daily deliverables, scope rules, and QA handoff gate
+### 20:42 KST — MODIFIED
+- Task: 크랙 막차 스토리 제출 패키지 작성
+- Summary: 공식 빌더 입력 항목에 맞춰 제목, 소개, 프롬프트, 시작 상황, 단서, 엔딩, 등록 설정 초안 정리
+- Artifacts: docs/obsidian-updates/크랙_스토리_등록패키지_다섯개의현실_막차.md
+### 20:43 KST — MODIFIED
+- Task: 크랙 막차 스토리 제출 패키지 작성
+- Summary: 등록 패키지 노트를 Obsidian 보관함에 저장
+- Artifacts: 크랙_스토리_등록패키지_다섯개의현실_막차.md
+### 20:43 KST — VERIFIED
+- Task: 크랙 막차 스토리 제출 패키지 작성
+- Summary: 보관함 파일을 다시 읽고 등록 필드 글자 수 및 필수 섹션을 확인
+- Artifacts: 크랙_스토리_등록패키지_다섯개의현실_막차.md
+- Evidence: Read-back OK; title 15/30 characters; one-line introduction 28/30 characters; profile, story, start, ending, registration sections 5/5 present
+### 20:53 KST — MODIFIED
+- Task: 시리즈 1-1 막차 일별 Notion 체크리스트
+- Summary: 10월 21~27일 제작 작업을 날짜별 Notion 체크리스트 페이지 7개로 분리해 기록
+- Artifacts: 'https://app.notion.com/p/400ae940862481b8bbebe4cef71167ed','https://app.notion.com/p/400ae9408624813d9a27f0c9db0d4681','https://app.notion.com/p/400ae940862481c094a7d4122fb16662','https://app.notion.com/p/400ae9408624815294c5f352c135d408','https://app.notion.com/p/400ae9408624815bb97dfe49e7df28dc','https://app.notion.com/p/400ae9408624811882e7d0241def202e','https://app.notion.com/p/400ae9408624817f9b21dc3571ea57db'
+### 20:53 KST — VERIFIED
+- Task: 시리즈 1-1 막차 일별 Notion 체크리스트
+- Summary: 생성된 Notion 페이지 7개를 다시 읽어 날짜와 체크박스 존재를 확인
+- Artifacts: 'https://app.notion.com/p/400ae940862481b8bbebe4cef71167ed','https://app.notion.com/p/400ae9408624813d9a27f0c9db0d4681','https://app.notion.com/p/400ae940862481c094a7d4122fb16662','https://app.notion.com/p/400ae9408624815294c5f352c135d408','https://app.notion.com/p/400ae9408624815bb97dfe49e7df28dc','https://app.notion.com/p/400ae9408624811882e7d0241def202e','https://app.notion.com/p/400ae9408624817f9b21dc3571ea57db'
+- Evidence: Notion read-back: 7/7 pages returned; dates 2026-10-21 through 2026-10-27; each page contains 4 or 5 unchecked checklist items
+### 21:19 KST — MODIFIED
+- Task: 시리즈 1-1 막차 Notion 체크리스트 상세화
+- Summary: 기존 일별 작업 페이지 7개의 체크리스트를 세부 작업, 완료 기준, 산출물로 확장
+- Artifacts: 'https://app.notion.com/p/400ae940862481b8bbebe4cef71167ed','https://app.notion.com/p/400ae9408624813d9a27f0c9db0d4681','https://app.notion.com/p/400ae940862481c094a7d4122fb16662','https://app.notion.com/p/400ae9408624815294c5f352c135d408','https://app.notion.com/p/400ae9408624815bb97dfe49e7df28dc','https://app.notion.com/p/400ae9408624811882e7d0241def202e','https://app.notion.com/p/400ae9408624817f9b21dc3571ea57db'
+### 21:19 KST — VERIFIED
+- Task: 시리즈 1-1 막차 Notion 체크리스트 상세화
+- Summary: 7개 Notion 페이지를 읽어 날짜, 세부 체크박스, 완료 기준, 산출물을 확인
+- Artifacts: 'https://app.notion.com/p/400ae940862481b8bbebe4cef71167ed','https://app.notion.com/p/400ae9408624813d9a27f0c9db0d4681','https://app.notion.com/p/400ae940862481c094a7d4122fb16662','https://app.notion.com/p/400ae9408624815294c5f352c135d408','https://app.notion.com/p/400ae9408624815bb97dfe49e7df28dc','https://app.notion.com/p/400ae9408624811882e7d0241def202e','https://app.notion.com/p/400ae9408624817f9b21dc3571ea57db'
+- Evidence: Notion read-back confirmed 7 pages dated 2026-10-21 through 2026-10-27; each has detailed checkboxes (13-17), completion criteria, and deliverables
+### 21:22 KST — MODIFIED
+- Task: 시리즈 1-1 막차 Notion 체크리스트 세부 지침 추가
+- Summary: 일별 체크리스트 7개 페이지에 작성 양식, 경로별 결과 구조, 검수·완료 판정 지침을 추가
+- Artifacts: 'https://app.notion.com/p/400ae940862481b8bbebe4cef71167ed','https://app.notion.com/p/400ae9408624813d9a27f0c9db0d4681','https://app.notion.com/p/400ae940862481c094a7d4122fb16662','https://app.notion.com/p/400ae9408624815294c5f352c135d408','https://app.notion.com/p/400ae9408624815bb97dfe49e7df28dc','https://app.notion.com/p/400ae9408624811882e7d0241def202e','https://app.notion.com/p/400ae9408624817f9b21dc3571ea57db'
+### 21:22 KST — VERIFIED
+- Task: 시리즈 1-1 막차 Notion 체크리스트 세부 지침 추가
+- Summary: 7개 페이지를 다시 읽어 세부 지침, 완료 기준, 체크박스 상태를 확인
+- Artifacts: 'https://app.notion.com/p/400ae940862481b8bbebe4cef71167ed','https://app.notion.com/p/400ae9408624813d9a27f0c9db0d4681','https://app.notion.com/p/400ae940862481c094a7d4122fb16662','https://app.notion.com/p/400ae9408624815294c5f352c135d408','https://app.notion.com/p/400ae9408624815bb97dfe49e7df28dc','https://app.notion.com/p/400ae9408624811882e7d0241def202e','https://app.notion.com/p/400ae9408624817f9b21dc3571ea57db'
+- Evidence: Notion fetch read-back: all 7 pages include their new step-by-step guidance, retain acceptance criteria, and contain 16-21 unchecked task boxes
+### 21:24 KST — MODIFIED
+- Task: 종착역 막차 1일차 제작 기준 확정
+- Summary: Notion 오늘 업무 페이지에 기준 시트·연속성 표·채팅 규칙·등록 초안을 기록
+- Artifacts: https://app.notion.com/p/400ae940862481b8bbebe4cef71167ed
+### 21:24 KST — VERIFIED
+- Task: 종착역 막차 1일차 제작 기준 확정
+- Summary: harness_check.ps1 통과
+- Evidence: powershell -ExecutionPolicy Bypass -File .\scripts\harness_check.ps1: exit 0; 10 required artifacts and policy links verified
+### 21:28 KST — MODIFIED
+- Task: 종착역 막차 1일차 제작 기준 확정
+- Summary: 실제 작성 완료한 오늘 업무 체크리스트 11개 항목만 완료 처리
+- Artifacts: https://app.notion.com/p/400ae940862481b8bbebe4cef71167ed
+### 21:28 KST — VERIFIED
+- Task: 종착역 막차 1일차 제작 기준 확정
+- Summary: Notion 페이지 다시 읽기 완료, 기준 시트와 체크 상태 저장 확인
+- Evidence: notion_fetch 2026-10-21T12:28:34Z: 기준 시트 v0.1 및 완료 체크 11개 확인
+### 21:28 KST — VERIFY_FAILED
+- Task: 종착역 막차 1일차 제작 기준 확정
+- Summary: verify.ps1에서 Python 테스트 오류 5건 출력 후 최종 요약 없이 장시간 정체되어 중단; 전체 검증 미통과
+- Evidence: powershell -ExecutionPolicy Bypass -File .\scripts\verify.ps1: product gate and formula parity passed; Python run showed 5 E markers then stalled; interrupted, exit 1; final test summary unavailable
+### 21:50 KST — MODIFIED
+- Task: 종착역 막차 1일차 제작 기준 확정
+- Summary: 사용자 확정에 따라 우산 사건을 우묵역 보관함 열쇠 사건으로 교체; 핵심 시간표는 임시로 되돌리고 불일치 원인과 열쇠 관리 책임의 미정 사항을 명시
+- Artifacts: https://app.notion.com/p/400ae940862481b8bbebe4cef71167ed
+### 21:53 KST — MODIFIED
+- Task: 종착역 막차 1일차 제작 기준 확정
+- Summary: 사용자 발상에 따라 보관함 열쇠의 실제 기능과 진실 탐색 모티프를 사건 기능으로 연결하고 미정 설계 질문 기록
+- Artifacts: https://app.notion.com/p/400ae940862481b8bbebe4cef71167ed
+### 21:55 KST — MODIFIED
+- Task: 종착역 막차 1일차 제작 기준 확정
+- Summary: 사용자 확정 규칙을 기준 시트에 반영: 막차 도착 후 열차 내 잠긴 보관함 수색, 발견 물품을 역 물품 보관함으로 이동; 이상 발생 지점은 미정 처리
+- Artifacts: https://app.notion.com/p/400ae940862481b8bbebe4cef71167ed
+### 21:58 KST — MODIFIED
+- Task: 종착역 막차 1일차 제작 기준 확정
+- Summary: 반복 수색 규칙의 운영상 이유와 지정 보관함의 서사상 이유, 절차 순서 역전 단서 후보를 미확정 제안으로 기록
+- Artifacts: https://app.notion.com/p/400ae940862481b8bbebe4cef71167ed
+### 22:01 KST — MODIFIED
+- Task: 종착역 막차 1일차 제작 기준 확정
+- Summary: 사용자 확정 엔딩과 공개 범위 기록: 도진=U-0013, 실험 목적 화면 공개, 도진은 화면을 모름; 이후 실험 주체와 처분은 미정
+- Artifacts: https://app.notion.com/p/400ae940862481b8bbebe4cef71167ed
+### 22:02 KST — MODIFIED
+- Task: 종착역 막차 1일차 제작 기준 확정
+- Summary: 인식 아크 수정: 도진은 결말 직전 계획된 세계를 깨닫고 복수를 구상; U-0013 코드와 실험 목적은 마지막 화면으로 관객에게만 공개
+- Artifacts: https://app.notion.com/p/400ae940862481b8bbebe4cef71167ed
+### 22:04 KST — MODIFIED
+- Task: 종착역 막차 1일차 제작 기준 확정
+- Summary: 사용자 지정 엔딩 연출 추가: 도진의 복수 구상 직후 시점 후퇴, 적색 화면, U-0013 탈락, 실험 목적 노출; 채팅형 대체 연출 포함
+- Artifacts: https://app.notion.com/p/400ae940862481b8bbebe4cef71167ed
+### 22:13 KST — MODIFIED
+- Task: 종착역 막차 1일차 제작 기준 확정
+- Summary: 사용자 확정 동선 반영: 열차 수색 후 역무실 보관함에 모으고 이동 시 접수 코드 부여; U-0013 반복 기록 및 3일 공백·4일째 물품 발견 정리, 열차 내 보관함 가정 제거
+- Artifacts: https://app.notion.com/p/400ae940862481b8bbebe4cef71167ed
+### 22:14 KST — MODIFIED
+- Task: 종착역-막차 1일차 기획 기준 수정
+- Summary: 막차 수색 절차, U-0013 열쇠 번호, 4일 기록 패턴과 엔딩 인식을 반영하고 이전 모순 설정을 일부 정정
+- Artifacts: https://app.notion.com/p/400ae940862481b8bbebe4cef71167ed
+### 22:22 KST — MODIFIED
+- Task: 종착역-막차 반복 열쇠 설정 수정
+- Summary: 나흘간 U-0013 분실 열쇠 발견 및 해당 보관함 공실 반복, 도진의 의심 여부를 엔딩 실험 판정과 연결
+- Artifacts: https://app.notion.com/p/400ae940862481b8bbebe4cef71167ed
+### 22:50 KST — MODIFIED
+- Task: 다섯 개의 현실 전체 유니버스 구성 기록
+- Summary: 공개·제작 순서, 세계관 연결 순서, 각 시리즈 설정과 넥서스 연결을 Obsidian에 기록하고 읽어 확인
+- Artifacts: C:\Users\ahnse\OneDrive\문서\Obsidian Vault\AleFrontier\세계관\다섯 개의 현실 - 전체 유니버스 구성.md
+### 23:33 KST — MODIFIED
+- Task: 막차 엔딩 판정 문구 동적 이름 반영
+- Summary: 플레이어 입력 이름을 표시하는 U-0013 판정 문구로 제작 기준 페이지를 수정하고 읽기 검증
+- Artifacts: https://app.notion.com/p/400ae940862481b8bbebe4cef71167ed
+### 23:48 KST — MODIFIED
+- Task: Obsidian 지속 쓰기 경로 설정
+- Summary: Codex 사용자 config.toml의 writable_roots를 Obsidian AleFrontier 자동 기록 폴더에서 vault 루트로 확장하고 read-back 확인
+- Artifacts: C:\Users\ahnse\.codex\config.toml
+### 23:48 KST — VERIFIED
+- Task: Obsidian 지속 쓰기 경로 설정 검증
+- Summary: harness_check 통과: 필수 산출물 10개 및 정책 링크 확인
+- Artifacts: C:\Users\ahnse\.codex\config.toml
+- Evidence: powershell -ExecutionPolicy Bypass -File .\scripts\harness_check.ps1; exit 0
+### 23:49 KST — VERIFY_FAILED
+- Task: Obsidian 지속 쓰기 경로 설정 검증
+- Summary: verify.ps1이 제품 검증 32/32와 Formula parity를 통과했으나 AleFrontier 51개 테스트 구간에서 EEEEE 표시 후 멈춰 중단; 종료 코드 1
+- Artifacts: C:\Users\ahnse\.codex\config.toml
+- Evidence: powershell -ExecutionPolicy Bypass -File .\scripts\verify.ps1; exit 1 after Ctrl+C; output included AleFrontier verification: 51 test files and ............EEEEE..............
+### 23:51 KST — MODIFIED
+- Task: 다섯 개의 현실 및 막차 제작 기록
+- Summary: 공개·제작/연결 순서, 세 곡의 교차 연결, 플레이어 입력 이름, U-0013 4일 반복, 두 분기와 공통 엔딩을 Obsidian 노트에 추가하고 read-back 검증
+- Artifacts: C:\Users\ahnse\OneDrive\문서\Obsidian Vault\AleFrontier\세계관\다섯 개의 현실 - 전체 유니버스 구성.md
+
+## 2026-10-22
+
+### 02:22 KST — MODIFIED
+- Task: 막차 13일 분기 흐름 옵시디언 기록
+- Summary: 최신 분기 질문, 확정된 사건 순서, 작성된 1번 경로, 미작성 경로와 다음 작업을 상세 기획 노트에 추가했다.
+- Artifacts: docs/obsidian-updates/노을시_막차_1부_상세기획.md
+- Next action: 첫 번째 분기 2번 CCTV 경로와 두 번째 분기 2번 경로를 설계한다.
+### 02:22 KST — VERIFIED
+- Task: 막차 13일 분기 흐름 옵시디언 기록
+- Summary: 기록 파일을 다시 읽어 새 섹션과 첫 분기 문구가 저장된 것을 확인했다.
+- Artifacts: docs/obsidian-updates/노을시_막차_1부_상세기획.md
+- Evidence: Read-back check passed: section title and current first-branch question were present.
+### 02:24 KST — MODIFIED
+- Task: 막차 13일 분기 흐름 Obsidian Vault 반영
+- Summary: 최신 기획 문서를 실제 Obsidian Vault의 기존 상세기획 노트에 반영했다.
+- Artifacts: C:\Users\ahnse\OneDrive\문서\Obsidian Vault\AleFrontier\노을시_막차_1부_상세기획.md
+- Next action: 첫 번째 분기 2번 CCTV 경로와 두 번째 분기 2번 경로를 설계한다.
+### 02:24 KST — VERIFIED
+- Task: 막차 13일 분기 흐름 Obsidian Vault 반영
+- Summary: 실제 Obsidian Vault 파일을 다시 읽어 저장 내용 일치를 확인했다.
+- Artifacts: C:\Users\ahnse\OneDrive\문서\Obsidian Vault\AleFrontier\노을시_막차_1부_상세기획.md
+- Evidence: Repository source and live Obsidian note contents match; latest section title found.
+### 02:37 KST — MODIFIED
+- Task: Automation 24 new-business discovery
+- Summary: Recorded UNKNOWN shared Kill Switch result; no ledger or candidates accessed.
+- Artifacts: C:\Users\ahnse\.codex\automations\24\memory.md
+### 02:41 KST — MODIFIED
+- Task: 다섯 개의 현실 - 막차 기획 최신화
+- Summary: U-0013 코드명 복선, CCTV 분기 역할, 10~12일 기록 확인 순서, 찬장 속 네 열쇠, 우산 초안 폐기 및 윤서 후보 상태를 상세 기획 노트에 반영
+- Artifacts: docs/obsidian-updates/노을시_막차_1부_상세기획.md
+### 02:41 KST — MODIFIED
+- Task: 다섯 개의 현실 - 막차 기획 최신화
+- Summary: 라이브 Obsidian의 상세 기획 노트를 워크스페이스 최신본으로 동기화
+- Artifacts: 'docs/obsidian-updates/노을시_막차_1부_상세기획.md','C:\Users\ahnse\OneDrive\문서\Obsidian
+- Evidence: Vault\AleFrontier\노을시_막차_1부_상세기획.md'
+### 02:42 KST — VERIFIED
+- Task: 다섯 개의 현실 - 막차 기획 최신화
+- Summary: 필수 최신 결정 문구를 읽어 확인하고 워크스페이스 파일과 라이브 Obsidian 노트의 SHA256 일치를 검증
+- Artifacts: docs/obsidian-updates/노을시_막차_1부_상세기획.md
+- Evidence: Read-back passed: required decisions found; workspace/live vault SHA256 match.
+### 02:49 KST — MODIFIED
+- Task: 다섯 개의 현실 - 막차 Obsidian 이벤트 미러링 권한 수정
+- Summary: 승인된 외부 경로 접근으로 라이브 Obsidian 이벤트 로그 미러링 복구
+- Artifacts: docs/obsidian-updates/WORK_EVENT_LOG.md
+### 02:49 KST — VERIFIED
+- Task: 다섯 개의 현실 - 막차 Obsidian 이벤트 미러링 권한 수정
+- Summary: 승인된 실행으로 라이브 Obsidian 이벤트 로그가 기록된 것을 읽어 확인
+- Artifacts: docs/obsidian-updates/WORK_EVENT_LOG.md
+- Evidence: Read-back found the permission-fix event entry in the live Obsidian dated WORK_EVENT_LOG.md.
+### 02:51 KST — MODIFIED
+- Task: 다섯 개의 현실 - 막차 기획 업데이트
+- Summary: 문맥 검토 후속 정리 목록 다섯 항목과 우산 폐기·윤서 후보 상태를 작업 노트에 반영하고 라이브 Obsidian 금고로 동기화
+- Artifacts: docs/obsidian-updates/노을시_막차_1부_상세기획.md
+### 02:51 KST — VERIFY_FAILED
+- Task: 다섯 개의 현실 - 막차 Obsidian 확인
+- Summary: 첫 read-back 검사에서 확인 항목 일부가 문서의 실제 제목 표현과 달라 검사 조건이 불일치함을 확인; 노트 본문에는 후속 정리 다섯 항목이 존재함
+- Artifacts: docs/obsidian-updates/노을시_막차_1부_상세기획.md
+- Evidence: 검사 조건의 제목 문자열 불일치: 본문은 번호가 붙은 후속 정리 목록으로 저장되어 있었음
+### 02:51 KST — VERIFIED
+- Task: 다섯 개의 현실 - 막차 Obsidian 확인
+- Summary: 라이브 vault 문서를 다시 읽어 후속 정리 다섯 항목과 우산 폐기·윤서 후보 상태를 확인하고 저장소 원본과 SHA256 일치 확인
+- Artifacts: docs/obsidian-updates/노을시_막차_1부_상세기획.md
+- Evidence: Read-back passed: all five follow-up items and umbrella/Yunseo status are present; workspace and vault hashes match.
+### 03:17 KST — MODIFIED
+- Task: 막차 1부 FigJam 흐름 수정
+- Summary: 첫 분기 1번 문구, 두 번째 분기 질문·2번 경로, U-0013 보관함 열쇠 표기, 보관함 내부 물품 없음 표현, 날짜별 네 열쇠 이미지, CCTV 영상 누락 반응, 삽입 이미지 라벨을 FigJam에 반영
+- Artifacts: https://www.figma.com/board/HLgG2slk4JV3YBUw9WrxeJ
+### 03:18 KST — VERIFIED
+- Task: 막차 1부 FigJam 흐름 수정 검증
+- Summary: Figma FigJam 노드를 다시 읽어 사용자가 지정한 8개 변경 사항의 문구와 분기 연결을 확인
+- Artifacts: https://www.figma.com/board/HLgG2slk4JV3YBUw9WrxeJ
+- Evidence: Read-back confirmed updated node text for first branch, second branch prompt and outcome, U-0013 locker-key terminology, locker-empty wording, four separate daily keys, CCTV rationale, and inset-image label.
+### 03:33 KST — MODIFIED
+- Task: 막차 1부 FigJam 흐름 수정
+- Summary: 열쇠 태그에서 U-0013 확인, 야간 기록지 문구 및 2번 경로 기록 문구를 수정하고 삽입 이미지 연결선을 점선으로 변경
+- Artifacts: https://www.figma.com/board/HLgG2slk4JV3YBUw9WrxeJ
+### 03:34 KST — VERIFIED
+- Task: 막차 1부 FigJam 흐름 수정
+- Summary: FigJam 재조회로 9개 문구와 점선 연결선 반영을 확인함
+- Artifacts: https://www.figma.com/board/HLgG2slk4JV3YBUw9WrxeJ
+- Evidence: figma_use_figma read-back: updated text values matched; connector 17:99 dashPattern=[10,5], endpoints 1:12 -> 17:95
+### 03:35 KST — MODIFIED
+- Task: 막차 1부 FigJam 흐름 정리
+- Summary: 스토리 흐름이 아닌 제작 메모 박스(미작성 경로)를 도식에서 삭제함
+- Artifacts: https://www.figma.com/board/HLgG2slk4JV3YBUw9WrxeJ
+### 03:35 KST — VERIFIED
+- Task: 막차 1부 FigJam 흐름 정리
+- Summary: FigJam 재조회에서 제작 메모 박스 41:164가 사라졌고 전개 1 합류 박스 41:156은 유지됨을 확인함
+- Artifacts: https://www.figma.com/board/HLgG2slk4JV3YBUw9WrxeJ
+- Evidence: figma_get_figjam read-back: 41:164 absent, 41:156 present, no “미작성 경로” text
+### 03:37 KST — MODIFIED
+- Task: 막차 전개 구간 표시
+- Summary: 시작 지점부터 전개 1 합류 지점까지 무채움 외곽 테두리와 전개 제목을 추가함
+- Artifacts: https://www.figma.com/board/HLgG2slk4JV3YBUw9WrxeJ
+### 03:37 KST — VERIFIED
+- Task: 막차 전개 구간 표시
+- Summary: FigJam 재조회와 화면 캡처에서 시작부터 전개 1 합류까지 경계 및 제목을 확인함
+- Artifacts: https://www.figma.com/board/HLgG2slk4JV3YBUw9WrxeJ
+- Evidence: figjam screenshot node 0:1 shows outline surrounding start node 9:87 through merge node 41:156; getNode read-back: rectangle 59:181 fills=[], stroke #8A8A8A, 4px; title node 59:182 text=전개
+### 03:38 KST — MODIFIED
+- Task: 막차 발단 구간과 전개 시작점 분리
+- Summary: 구간 제목을 발단으로 바꾸고 전개 1 시작 박스를 테두리 밖으로 옮겨 분기 합류 화살표와 연결함
+- Artifacts: https://www.figma.com/board/HLgG2slk4JV3YBUw9WrxeJ
+### 03:39 KST — VERIFIED
+- Task: 막차 발단 구간과 전개 시작점 분리
+- Summary: 재조회로 발단 테두리 오른쪽 끝과 전개 시작 박스의 분리 및 양쪽 분기 화살표 연결을 확인함
+- Artifacts: https://www.figma.com/board/HLgG2slk4JV3YBUw9WrxeJ
+- Evidence: figma read-back: label=발단; boundary x=-232..8170; merge node 41:156 x=8390; connectors 41:160 from 39:151 and 49:192 from 49:184 both end at 41:156. Root screenshot confirms orange merge box outside boundary.
+### 03:42 KST — VERIFY_FAILED
+- Task: 전개 1 시작 장면 추가
+- Summary: 도식 생성 코드가 FigJam 텍스트 세로 정렬 속성 오류로 중단됨. 재조회에서 부분 생성 노드 없음 확인
+- Artifacts: https://www.figma.com/board/HLgG2slk4JV3YBUw9WrxeJ
+- Evidence: figma_use_figma returned TypeError: node.textAlignVertical has no such property on TEXT node; get_figjam read-back found no new sequence nodes.
+### 03:42 KST — MODIFIED
+- Task: 막차 전개 1 시작 장면 추가
+- Summary: 전개 1 시작 뒤에 U-0013 보관함 위치 확인, 번호 대조, 네 열쇠 개폐 확인, 빈 보관함 점검의 공통 장면을 연두색 박스와 화살표로 추가함
+- Artifacts: https://www.figma.com/board/HLgG2slk4JV3YBUw9WrxeJ
+### 03:43 KST — VERIFIED
+- Task: 막차 전개 1 시작 장면 추가
+- Summary: 전개 1 시작 뒤 다섯 박스의 문구와 연속 화살표 연결 및 화면 배치를 확인함
+- Artifacts: https://www.figma.com/board/HLgG2slk4JV3YBUw9WrxeJ
+- Evidence: figma_use_figma read-back: nodes 63:184, 63:188, 63:192, 63:196, 63:200 contain agreed sequence; connectors 63:204-63:220 chain from 41:156 through all five nodes with ARROW_LINES. Root screenshot confirms sequence lies outside 발단 boundary after orange merge.
+### 03:55 KST — MODIFIED
+- Task: FigJam 전개 1 분기 추가
+- Summary: 보관함 내부가 비어 있다는 장면 뒤에 기존 분기와 같은 파란색 마름모 질문을 추가하고 화살표를 연결함.
+- Artifacts: https://www.figma.com/board/HLgG2slk4JV3YBUw9WrxeJ
+### 03:55 KST — VERIFIED
+- Task: FigJam 전개 1 분기 확인
+- Summary: 새 분기 도형의 질문·색상·위치와 이전 5번 박스에서 들어오는 화살표 연결을 Figma API로 확인함.
+- Artifacts: https://www.figma.com/board/HLgG2slk4JV3YBUw9WrxeJ
+- Evidence: Shape 66:209 DIAMOND at x=10500 y=170 size 320x190; blue fill #A8DAFF and blue stroke #3DADFF; connector 66:213 starts at 63:200 RIGHT and ends at 66:209 LEFT with arrowhead.
+### 03:57 KST — MODIFIED
+- Task: FigJam 전개 1 선택지 추가
+- Summary: 빈 U-0013 보관함 결과 뒤의 파란 분기에서 두 개의 연두색 선택지 박스를 추가하고 각각 화살표로 연결함.
+- Artifacts: https://www.figma.com/board/HLgG2slk4JV3YBUw9WrxeJ
+### 03:57 KST — VERIFIED
+- Task: FigJam 전개 1 선택지 확인
+- Summary: 두 선택지 문구·연두색 스타일·분기 마름모 상단/하단에서 각 선택지로 향하는 연결을 확인하고 전체 보드 스크린샷으로 배치를 확인함.
+- Artifacts: https://www.figma.com/board/HLgG2slk4JV3YBUw9WrxeJ
+- Evidence: Choices 67:214 and 67:218 use same pale-green fill/stroke as 63:200; connectors 67:222 and 67:226 attach from branch 66:209 TOP/BOTTOM to each box LEFT, elbowed arrowheads. Whole-board screenshot rendered successfully.
+### 04:01 KST — MODIFIED
+- Task: FigJam 전개 1 기록 확인 결과 추가
+- Summary: 전개 1의 1번 선택지 뒤에 정비·열쇠 교체 기록이 없다는 결과 박스를 연두색으로 추가하고 화살표로 연결함.
+- Artifacts: https://www.figma.com/board/HLgG2slk4JV3YBUw9WrxeJ
+### 04:01 KST — VERIFIED
+- Task: FigJam 전개 1 기록 확인 결과 검증
+- Summary: 새 박스의 문구와 연두색 스타일, 1번 선택지에서 이어지는 화살표를 확인함.
+- Artifacts: https://www.figma.com/board/HLgG2slk4JV3YBUw9WrxeJ
+- Evidence: Node 68:224 contains requested text with pale-green fill/stroke; connector 68:228 starts at 67:214 RIGHT and ends at 68:224 LEFT with elbowed arrowhead.
+### 04:02 KST — MODIFIED
+- Task: FigJam 열쇠 관리 대장 결과 추가
+- Summary: 정비·교체 기록 확인 결과 뒤에 연두색 박스로 열쇠 관리 대장 내용을 추가하고 화살표로 연결함.
+- Artifacts: https://www.figma.com/board/HLgG2slk4JV3YBUw9WrxeJ
+### 04:02 KST — VERIFIED
+- Task: FigJam 열쇠 관리 대장 결과 검증
+- Summary: 새 박스 문구와 연두색 스타일, 앞선 확인 결과에서 나오는 화살표 연결을 확인함.
+- Artifacts: https://www.figma.com/board/HLgG2slk4JV3YBUw9WrxeJ
+- Evidence: Node 69:229 contains exact requested text with pale-green fill/stroke; connector 69:233 starts at 68:224 RIGHT and ends at 69:229 LEFT, elbowed arrowhead.
+### 04:04 KST — MODIFIED
+- Task: FigJam 열쇠 네 개 재확인 장면 추가
+- Summary: 열쇠 관리 대장 결과 뒤에 선반의 열쇠 네 개와 태그를 다시 확인하는 연두색 박스를 추가하고 연결함.
+- Artifacts: https://www.figma.com/board/HLgG2slk4JV3YBUw9WrxeJ
+### 04:04 KST — VERIFIED
+- Task: FigJam 열쇠 네 개 장면 검증
+- Summary: 새 박스 문구·연두색 스타일과 앞 박스에서 이어지는 화살표를 확인함.
+- Artifacts: https://www.figma.com/board/HLgG2slk4JV3YBUw9WrxeJ
+- Evidence: Node 70:234 contains requested proposal with pale-green fill/stroke; connector 70:238 starts at 69:229 RIGHT and ends at 70:234 LEFT, elbowed arrowhead.
+### 04:06 KST — MODIFIED
+- Task: FigJam 관리 기록과 접수 내역 불일치 추가
+- Summary: 열쇠 네 개 재확인 장면 뒤에 관리 대장과 접수표 기록 불일치를 설명하는 연두색 박스를 추가하고 연결함.
+- Artifacts: https://www.figma.com/board/HLgG2slk4JV3YBUw9WrxeJ
+### 04:06 KST — VERIFIED
+- Task: FigJam 기록 불일치 박스 검증
+- Summary: 새 박스의 요청 문구·연두색 스타일과 앞 장면에서 이어지는 화살표를 확인함.
+- Artifacts: https://www.figma.com/board/HLgG2slk4JV3YBUw9WrxeJ
+- Evidence: Node 71:239 contains exact requested text with pale-green fill/stroke; connector 71:243 starts at 70:234 RIGHT and ends at 71:239 LEFT with elbowed arrowhead.
+### 04:09 KST — MODIFIED
+- Task: FigJam 기록 불일치 분기문 추가
+- Summary: 관리 기록과 실제 접수 내역 불일치 뒤에 파란 분기 마름모와 지정 질문을 추가하고 연결함.
+- Artifacts: https://www.figma.com/board/HLgG2slk4JV3YBUw9WrxeJ
+### 04:09 KST — VERIFIED
+- Task: FigJam 기록 불일치 분기문 검증
+- Summary: 분기 질문, 기존 파란색 스타일, 앞 박스에서 이어지는 화살표 연결을 확인함.
+- Artifacts: https://www.figma.com/board/HLgG2slk4JV3YBUw9WrxeJ
+- Evidence: Node 72:244 is a DIAMOND containing exact requested question, using same blue fill/stroke as 66:209; connector 72:248 starts from 71:239 RIGHT and ends at 72:244 LEFT with arrowhead.
+### 04:11 KST — MODIFIED
+- Task: FigJam 기록 불일치 분기 선택지 추가
+- Summary: 분기문 뒤에 도진 혼자 수행하는 두 연두색 선택지 박스를 추가하고 위·아래 꼭짓점에서 각각 연결함.
+- Artifacts: https://www.figma.com/board/HLgG2slk4JV3YBUw9WrxeJ
+### 04:11 KST — VERIFIED
+- Task: FigJam 기록 불일치 분기 선택지 검증
+- Summary: 두 선택지 내용과 연두색 스타일, 분기 마름모 위·아래에서 이어지는 엘보 화살표를 확인함.
+- Artifacts: https://www.figma.com/board/HLgG2slk4JV3YBUw9WrxeJ
+- Evidence: Nodes 74:249 and 74:253 contain the two proposed choices in pale-green style. Connectors 74:257/74:261 originate at branch 72:244 TOP/BOTTOM and terminate at each choice LEFT with elbow arrowheads.
+### 04:13 KST — MODIFIED
+- Task: FigJam 야간 점검표 특이사항 결과 추가
+- Summary: 기록 불일치 분기 1번 선택 뒤에 야간 점검표 특이사항 결과를 연두색 박스로 추가하고 화살표로 연결함.
+- Artifacts: https://www.figma.com/board/HLgG2slk4JV3YBUw9WrxeJ
+### 04:13 KST — VERIFIED
+- Task: FigJam 야간 점검표 특이사항 검증
+- Summary: 요청 문구와 연두색 스타일, 1번 선택지에서 결과 박스로 이어지는 연결을 확인함.
+- Artifacts: https://www.figma.com/board/HLgG2slk4JV3YBUw9WrxeJ
+- Evidence: Node 75:259 contains exact checklist text with pale-green fill/stroke; connector 75:263 starts at 74:249 RIGHT and ends at 75:259 LEFT, elbowed arrowhead.
+### 04:16 KST — MODIFIED
+- Task: FigJam 원인 미확인 결과 추가
+- Summary: 야간 점검표 특이사항 뒤에 기록 보관과 원인 미확인 상태를 담은 연두색 박스를 추가하고 연결함.
+- Artifacts: https://www.figma.com/board/HLgG2slk4JV3YBUw9WrxeJ
+### 04:16 KST — VERIFIED
+- Task: FigJam 원인 미확인 결과 검증
+- Summary: 요청 문구·연두색 박스 스타일과 앞 박스에서 들어오는 화살표 연결을 확인함.
+- Artifacts: https://www.figma.com/board/HLgG2slk4JV3YBUw9WrxeJ
+- Evidence: Node 76:264 contains exact text with pale-green fill/stroke; connector 76:268 starts at 75:259 RIGHT and ends at 76:264 LEFT with elbowed arrowhead.
+### 04:20 KST — MODIFIED
+- Task: FigJam 전개 1 분기 2번 경로 추가
+- Summary: 두 번째 선택지 뒤에 열쇠 흔적을 날짜순으로 살피는 3개 연두색 박스를 순서대로 추가하고 화살표로 연결함.
+- Artifacts: https://www.figma.com/board/HLgG2slk4JV3YBUw9WrxeJ
+### 04:20 KST — VERIFIED
+- Task: FigJam 전개 1 분기 2번 경로 검증
+- Summary: 세 박스의 문구·연두색 스타일과 선택지부터 1→2→3 순서의 화살표 연결을 확인함.
+- Artifacts: https://www.figma.com/board/HLgG2slk4JV3YBUw9WrxeJ
+- Evidence: Nodes 77:269, 77:273, 77:277 contain the three agreed scene texts with pale-green style; connectors 77:281/285/289 chain 74:253→77:269→77:273→77:277 with elbow arrowheads.
+### 04:22 KST — MODIFIED
+- Task: FigJam 선택지 2 태그·잠금 흔적 경로 구성
+- Summary: 이미지의 2번 선택지에 맞춰 열쇠 태그와 보관함 잠금부 흔적을 조사하는 연두색 박스 3개를 순서대로 추가함.
+- Artifacts: https://www.figma.com/board/HLgG2slk4JV3YBUw9WrxeJ
+### 04:22 KST — VERIFIED
+- Task: FigJam 선택지 2 조사 경로 검증
+- Summary: 세 박스가 선택지 2에서 1→2→3으로 이어지고, 태그·잠금 흔적을 다루는 문구와 연두색 스타일이 저장됐음을 확인함.
+- Artifacts: https://www.figma.com/board/HLgG2slk4JV3YBUw9WrxeJ
+- Evidence: Nodes 79:269, 79:273, 79:277 use pale-green style and contain the corrected sequence; connectors 79:281/285/289 chain 74:253→79:269→79:273→79:277 with elbow arrowheads.
+### 04:23 KST — MODIFIED
+- Task: FigJam 첫 분기 2번 경로 연결 정정
+- Summary: 태그·잠금장치 흔적 조사 3개 박스를 두 번째 분기 선택지가 아니라 첫 번째 분기 2번 선택지 뒤로 옮기고 연결을 바로잡음.
+- Artifacts: https://www.figma.com/board/HLgG2slk4JV3YBUw9WrxeJ
+### 04:23 KST — VERIFIED
+- Task: FigJam 첫 분기 2번 경로 연결 확인
+- Summary: 세 박스의 위치와 내용, 첫 박스가 첫 번째 분기의 2번 선택지에서 출발하고 이후 1→2→3으로 이어지는 연결을 확인함.
+- Artifacts: https://www.figma.com/board/HLgG2slk4JV3YBUw9WrxeJ
+- Evidence: Choice 67:218 (x=11100,y=340) now connects to 79:269 at x=11520,y=325; chain 79:269→79:273→79:277 verified with elbow arrowheads and pale-green fills.
+### 04:25 KST — MODIFIED
+- Task: FigJam 첫 분기 2번 박스 색상 변경
+- Summary: 첫 번째 분기문의 2번 선택지 박스를 기존 연두색과 같은 채움색·테두리색으로 변경함.
+- Artifacts: https://www.figma.com/board/HLgG2slk4JV3YBUw9WrxeJ
+### 04:25 KST — VERIFIED
+- Task: FigJam 첫 분기 2번 박스 색상 검증
+- Summary: 2번 선택지 박스의 연두색 채움, 테두리와 선 두께를 확인함.
+- Artifacts: https://www.figma.com/board/HLgG2slk4JV3YBUw9WrxeJ
+- Evidence: Node 67:218 now has fill {r:0.84,g:0.95,b:0.84}, stroke {r:0.52,g:0.80,b:0.47}, strokeWeight 4, matching standard pale-green node 63:200.
+### 04:28 KST — MODIFIED
+- Task: FigJam branch box balance
+- Summary: 아래 분기 경로에 관리 대장과 접수표 대조 결과 연두색 박스를 추가하고, 기존 불일치 처리 분기점으로 연결했다.
+- Artifacts: https://www.figma.com/board/HLgG2slk4JV3YBUw9WrxeJ
+### 04:28 KST — VERIFIED
+- Task: FigJam branch box balance
+- Summary: Figma에서 신규 박스 82:284의 연두색 채움과 크기·위치를 확인했고, get_figjam 결과에서 연결선 82:288(79:277→82:284), 82:292(82:284→72:244)를 확인했다. 두 경로 모두 선택지 포함 다섯 박스다.
+- Artifacts: https://www.figma.com/board/HLgG2slk4JV3YBUw9WrxeJ
+- Evidence: Figma get_figjam 및 use_figma 노드 속성 조회 성공
+### 04:31 KST — MODIFIED
+- Task: FigJam branch 2 comparison result
+- Summary: 기록 불일치 처리 2번 선택지 뒤에 접수표 날짜·승강장 비교 결과를 연두색 박스로 추가하고 연결했다.
+- Artifacts: https://www.figma.com/board/HLgG2slk4JV3YBUw9WrxeJ
+### 04:31 KST — VERIFIED
+- Task: FigJam branch 2 comparison result
+- Summary: Figma 확인에서 결과 박스 83:299의 내용과 연두색 채움·테두리, 연결선 83:302(74:253 RIGHT→83:299 LEFT)의 직각 연결을 검증했다.
+- Artifacts: https://www.figma.com/board/HLgG2slk4JV3YBUw9WrxeJ
+- Evidence: figma_get_figjam 및 use_figma 노드·커넥터 속성 조회 성공
+### 04:32 KST — MODIFIED
+- Task: FigJam branch choice style
+- Summary: 기록 불일치 처리 2번 선택지 박스를 기존 연두색 채움과 테두리 색으로 변경했다.
+- Artifacts: https://www.figma.com/board/HLgG2slk4JV3YBUw9WrxeJ
+### 04:32 KST — VERIFIED
+- Task: FigJam branch choice style
+- Summary: Figma에서 노드 74:253의 채움 및 테두리 색상이 74:249와 같게 적용된 것을 확인했다.
+- Artifacts: https://www.figma.com/board/HLgG2slk4JV3YBUw9WrxeJ
+- Evidence: use_figma 노드 스타일 조회 성공
+### 04:33 KST — MODIFIED
+- Task: FigJam branch 2 record and preserve
+- Summary: 2번 경로의 대조 결과 뒤에 야간 점검표 기록 및 접수표 보관 박스를 연두색으로 추가하고 연결했다.
+- Artifacts: https://www.figma.com/board/HLgG2slk4JV3YBUw9WrxeJ
+### 04:33 KST — VERIFIED
+- Task: FigJam branch 2 record and preserve
+- Summary: Figma에서 노드 84:297의 본문과 연두색 채움·테두리, 연결선 84:300(83:299 RIGHT→84:297 LEFT)을 확인했다.
+- Artifacts: https://www.figma.com/board/HLgG2slk4JV3YBUw9WrxeJ
+- Evidence: use_figma 노드·커넥터 속성 조회 성공
+### 04:38 KST — MODIFIED
+- Task: FigJam discrepancy paths merge
+- Summary: 관리 기록 불일치 처리의 위아래 경로 끝에 공통 연두색 합류 박스를 추가하고 양쪽에서 화살표로 연결했다.
+- Artifacts: https://www.figma.com/board/HLgG2slk4JV3YBUw9WrxeJ
+### 04:38 KST — VERIFIED
+- Task: FigJam discrepancy paths merge
+- Summary: Figma에서 합류 박스 85:302의 연두색 스타일과 내용, 연결선 85:305(76:264→85:302), 85:309(84:297→85:302)을 검증했다.
+- Artifacts: https://www.figma.com/board/HLgG2slk4JV3YBUw9WrxeJ
+- Evidence: use_figma 노드·커넥터 조회 성공
+### 04:41 KST — MODIFIED
+- Task: FigJam third-branch setup scene
+- Summary: 합류 박스 다음에 14일 야간 근무 중 5-1 승강장에서 U-0013 태그 열쇠를 다시 발견하는 장면을 연두색 박스로 추가하고 연결했다.
+- Artifacts: https://www.figma.com/board/HLgG2slk4JV3YBUw9WrxeJ
+### 04:41 KST — VERIFIED
+- Task: FigJam third-branch setup scene
+- Summary: Figma 노드 86:310의 내용과 연두색 채움·테두리, 연결선 86:313(85:302 RIGHT→86:310 LEFT)을 확인했다.
+- Artifacts: https://www.figma.com/board/HLgG2slk4JV3YBUw9WrxeJ
+- Evidence: use_figma 노드·커넥터 속성 조회 성공
+### 04:43 KST — MODIFIED
+- Task: FigJam third branch point
+- Summary: 14일 반복 열쇠 발견 뒤 세 번째 분기 다이아몬드와 위아래 연두색 선택지 두 개를 추가하고 연결했다.
+- Artifacts: https://www.figma.com/board/HLgG2slk4JV3YBUw9WrxeJ
+### 04:43 KST — VERIFIED
+- Task: FigJam third branch point
+- Summary: Figma에서 세 번째 분기 다이아몬드 87:315, 선택지 87:318·87:321의 색상·문구와 연결선 87:324·87:328·87:332의 경로를 확인했다.
+- Artifacts: https://www.figma.com/board/HLgG2slk4JV3YBUw9WrxeJ
+- Evidence: use_figma 노드 및 커넥터 조회 성공
+### 04:45 KST — MODIFIED
+- Task: FigJam third branch choice 1 follow-up
+- Summary: 세 번째 분기 1번 뒤에 14일 열쇠 정식 접수·별도 접수번호·5-1 위치 기록·기존 네 건 옆 보관 내용을 연두색 박스로 추가하고 연결했다.
+- Artifacts: https://www.figma.com/board/HLgG2slk4JV3YBUw9WrxeJ
+### 04:45 KST — VERIFIED
+- Task: FigJam third branch choice 1 follow-up
+- Summary: Figma 노드 88:330의 문구와 연두색 채움·테두리, 연결선 88:333(87:318 RIGHT→88:330 LEFT)을 확인했다.
+- Artifacts: https://www.figma.com/board/HLgG2slk4JV3YBUw9WrxeJ
+- Evidence: use_figma 노드·커넥터 속성 조회 성공
+### 04:48 KST — MODIFIED
+- Task: FigJam third branch choice 1 shift ending
+- Summary: 요청한 14일 야간 점검 마무리 내용을 연두색 박스로 추가하고 세 번째 분기 1번 경로 끝에 연결했다.
+- Artifacts: https://www.figma.com/board/HLgG2slk4JV3YBUw9WrxeJ
+### 04:48 KST — VERIFIED
+- Task: FigJam third branch choice 1 shift ending
+- Summary: Figma 노드 89:335 문구와 연두색 채움·테두리, 연결선 89:338(88:330 RIGHT→89:335 LEFT)을 검증했다.
+- Artifacts: https://www.figma.com/board/HLgG2slk4JV3YBUw9WrxeJ
+- Evidence: use_figma 노드·커넥터 속성 조회 성공
+### 04:51 KST — MODIFIED
+- Task: FigJam branch 3 convergence and next clue
+- Summary: 세 번째 분기 2번 경로에 14일 정식 접수와 보관함 재확인·근무 종료 박스를 추가하고, 1·2번 경로를 15일 접수표 없는 U-0013 열쇠 장면으로 합류시켰다.
+- Artifacts: https://www.figma.com/board/HLgG2slk4JV3YBUw9WrxeJ
+### 04:51 KST — VERIFIED
+- Task: FigJam branch 3 convergence and next clue
+- Summary: Figma에서 추가된 세 박스의 내용과 연두색 스타일 및 연결선 90:349, 90:353, 90:357, 90:361의 양 경로 합류를 확인했다.
+- Artifacts: https://www.figma.com/board/HLgG2slk4JV3YBUw9WrxeJ
+- Evidence: use_figma 노드·커넥터 속성 조회 성공
+### 04:54 KST — MODIFIED
+- Task: FigJam 14th-night ending revision
+- Summary: 14일 근무 마무리 박스에서 접수표와 열쇠 보관 확인의 반복 문장을 덜어내고 간결한 종료 문구로 수정했다.
+- Artifacts: https://www.figma.com/board/HLgG2slk4JV3YBUw9WrxeJ
+### 04:54 KST — VERIFIED
+- Task: FigJam 14th-night ending revision
+- Summary: Figma 노드 89:335에 간결한 근무 종료 문구가 저장됐고 연두색 스타일이 유지된 것을 확인했다.
+- Artifacts: https://www.figma.com/board/HLgG2slk4JV3YBUw9WrxeJ
+- Evidence: use_figma 노드 텍스트·스타일 조회 성공
+### 04:57 KST — MODIFIED
+- Task: Figma story flow
+- Summary: Added and connected choice-2 U-0013 locker recheck and shift-end scene to the shared 15th-night event.
+- Artifacts: Figma board HLgG2slk4JV3YBUw9WrxeJ
+### 04:57 KST — VERIFIED
+- Task: Figma story flow
+- Summary: Confirmed the new green scene and both connectors in FigJam.
+- Artifacts: Figma board HLgG2slk4JV3YBUw9WrxeJ
+- Evidence: get_figjam read-back shows 87:321 -> 94:345 -> 90:346, with the intended Korean text in 94:345.
+### 04:58 KST — MODIFIED
+- Task: Figma story flow
+- Summary: Balanced the choice-2 route by splitting the combined locker recheck and shift-end content into two green boxes.
+- Artifacts: Figma board HLgG2slk4JV3YBUw9WrxeJ
+### 04:58 KST — VERIFIED
+- Task: Figma story flow
+- Summary: Verified matching three-box choice paths before convergence.
+- Artifacts: Figma board HLgG2slk4JV3YBUw9WrxeJ
+- Evidence: FigJam read-back confirms choice 2 -> locker recheck box -> record/return/end box -> shared 15th-night scene; both new boxes are green and connected.
+### 05:05 KST — MODIFIED
+- Task: Figma story flow
+- Summary: Reordered the third-branch choice-2 path so Dojin keeps the found key during the locker check and formally receives it after returning.
+- Artifacts: Figma board HLgG2slk4JV3YBUw9WrxeJ
+### 05:05 KST — VERIFIED
+- Task: Figma story flow
+- Summary: Verified choice-2 possession and intake order and its unchanged path to the 15th-night scene.
+- Artifacts: Figma board HLgG2slk4JV3YBUw9WrxeJ
+- Evidence: FigJam read-back shows choice 2 -> scene using the 14th-day found key -> record result, return to office, formally receive key, finish shift -> shared 15th-night scene.
+### 05:08 KST — MODIFIED
+- Task: Figma story flow
+- Summary: Added a matching orange Development 2 start marker after the last Development 1 scene and connected it with an arrow.
+- Artifacts: Figma board HLgG2slk4JV3YBUw9WrxeJ
+### 05:08 KST — VERIFIED
+- Task: Figma story flow
+- Summary: Verified Development 2 start marker and arrow from the final Development 1 scene.
+- Artifacts: Figma board HLgG2slk4JV3YBUw9WrxeJ
+- Evidence: FigJam read-back shows 90:346 (15th-night discovery) -> 99:358 (orange rounded-rectangle labeled Development 2 start) via connector 99:362.
+### 05:10 KST — MODIFIED
+- Task: Figma story flow
+- Summary: Added a large outline enclosing Development 1 from its start marker through the final 15th-night scene, with a Development 1 title.
+- Artifacts: Figma board HLgG2slk4JV3YBUw9WrxeJ
+### 05:10 KST — VERIFIED
+- Task: Figma story flow
+- Summary: Verified the Development 1 border bounds and label text through FigJam read-back.
+- Artifacts: Figma board HLgG2slk4JV3YBUw9WrxeJ
+- Evidence: get_figjam confirms border 100:363 spans x=8320..19720 and y=-270..580, with label node 100:364 at x=8350,y=-312; Development 2 starts at x=19800.
+### 05:10 KST — VERIFIED
+- Task: Figma story flow
+- Summary: Verified the outline is unfilled with a visible gray stroke and the heading reads Development 1.
+- Artifacts: Figma board HLgG2slk4JV3YBUw9WrxeJ
+- Evidence: use_figma inspection confirms node 100:363 has no fill and a 4px gray stroke; node 100:364 text is 전개 1.
+### 05:11 KST — MODIFIED
+- Task: Persistent story-writing rule
+- Summary: Recorded the user rule that all creative series use five-way decisions from Development 2 onward; existing Development 1 branches are not retroactively changed.
+- Artifacts: AGENTS.md
+### 05:11 KST — VERIFY_FAILED
+- Task: Persistent story-writing rule
+- Summary: Rootloom AGENTS validation could not launch Python in this shell.
+- Artifacts: AGENTS.md
+- Evidence: python '<rootloom skill path>\\scripts\\seed_project_guidance.py' validate --file AGENTS.md exited 1: WindowsApps python.exe failed to start due system access restrictions.
+### 05:12 KST — VERIFIED
+- Task: Persistent story-writing rule
+- Summary: Harness check passed after adding the creative-series branching rule.
+- Artifacts: AGENTS.md
+- Evidence: scripts/harness_check.ps1 passed: 10 required artifacts and policy links verified.
+### 05:15 KST — VERIFY_FAILED
+- Task: Persistent story-writing rule
+- Summary: Repository verification did not complete: it reached five errors in the 51-file test phase and was interrupted after output stalled.
+- Artifacts: AGENTS.md
+- Evidence: scripts/verify.ps1 reached AleFrontier verification: 51 test files and printed EEEEE before no further output; interrupted with Ctrl+C, exit code 1.
+### 05:16 KST — VERIFIED
+- Task: Persistent story-writing rule
+- Summary: Rootloom project-guidance validation passed using the bundled Python runtime.
+- Artifacts: AGENTS.md
+- Evidence: seed_project_guidance.py validate --file AGENTS.md returned valid=true with no errors.
+### 14:11 KST — MODIFIED
+- Task: Automation 24 business opportunity discovery
+- Summary: Kill Switch read timed out; recorded UNKNOWN stop in automation memory.
+- Artifacts: C:\Users\ahnse\.codex\automations\24\memory.md
+- Next action: Do not inspect ledger or research candidates until Kill Switch returns a readable permitted state.
+### 14:52 KST — MODIFIED
+- Task: Figma story flow
+- Summary: Added a green introductory scene after the Development 2 start marker; Dojin checks the unreceipted key tag and opens the night checklist.
+- Artifacts: Figma board HLgG2slk4JV3YBUw9WrxeJ
+### 14:53 KST — VERIFIED
+- Task: Figma story flow
+- Summary: Verified the Development 2 introductory scene is green and follows its start marker via an arrow.
+- Artifacts: Figma board HLgG2slk4JV3YBUw9WrxeJ
+- Evidence: FigJam read-back shows 99:358 Development 2 start -> connector 102:367 -> green scene 102:363 with the intended introductory text.
+### 15:02 KST — MODIFIED
+- Task: Figma story flow
+- Summary: Added only the Development 2 decision diamond after the introductory scene; no choice branches were added.
+- Artifacts: Figma board HLgG2slk4JV3YBUw9WrxeJ
+### 15:02 KST — VERIFIED
+- Task: Figma story flow
+- Summary: Verified the Development 2 decision question and incoming connector; no choice boxes exist yet.
+- Artifacts: Figma board HLgG2slk4JV3YBUw9WrxeJ
+- Evidence: FigJam read-back shows scene 102:363 -> connector 104:372 -> diamond 104:368 with text '접수표 없이 나타난 U-0013 열쇠를 어떻게 확인할까?'.
+### 15:09 KST — MODIFIED
+- Task: Figma story flow
+- Summary: 전개 2 분기문 뒤에 다섯 개의 연두색 선택지 박스와 연결선을 추가했다.
+- Artifacts: Figma board HLgG2slk4JV3YBUw9WrxeJ
+### 15:09 KST — VERIFIED
+- Task: Figma story flow
+- Summary: FigJam readback confirmed all five choice boxes and their connectors from decision 104:368 to target nodes 106:373, 106:377, 106:381, 106:385, and 106:389.
+- Artifacts: Figma board HLgG2slk4JV3YBUw9WrxeJ
+- Evidence: figma_get_figjam readback: connectors 106:393, 106:397, 106:401, 106:405, 106:409 each have connectorStart=104:368 and connectorEnd matching one of the five target nodes; all five green choice nodes are present.
+### 15:11 KST — MODIFIED
+- Task: Figma story flow
+- Summary: 전개 2의 1번 선택지 뒤에 열쇠 관리 대장 확인 결과 장면을 추가하고 연결했다.
+- Artifacts: Figma board HLgG2slk4JV3YBUw9WrxeJ
+### 15:11 KST — VERIFIED
+- Task: Figma story flow
+- Summary: FigJam readback confirmed the new green scene and arrow connector after option 1.
+- Artifacts: Figma board HLgG2slk4JV3YBUw9WrxeJ
+- Evidence: figma_get_figjam readback: node 107:398 exists at x=22600,y=-695,width=700,height=190 with the intended text; connector 107:401 starts at 106:373 and ends at 107:398 with ARROW_LINES end cap.
+### 15:48 KST — MODIFIED
+- Task: Figma story flow
+- Summary: 1번 경로 뒤에 날짜순 접수 기록 재대조 장면을 추가하고 연결했다.
+- Artifacts: Figma board HLgG2slk4JV3YBUw9WrxeJ
+### 15:48 KST — VERIFIED
+- Task: Figma story flow
+- Summary: FigJam readback confirmed the new green date-by-date comparison scene and its connector from the ledger result scene.
+- Artifacts: Figma board HLgG2slk4JV3YBUw9WrxeJ
+- Evidence: figma_get_figjam readback: node 110:403 contains the intended narrative at x=23580,y=-695,width=760,height=190; connector 110:406 starts at 107:398 and ends at 110:403 with ARROW_LINES end cap.
+### 15:53 KST — MODIFIED
+- Task: Figma story flow
+- Summary: 날짜별 접수 기록 대조 장면 뒤에 접수표에 적힌 열쇠의 실체를 확인하는 분기문을 추가하고 연결했다.
+- Artifacts: Figma board HLgG2slk4JV3YBUw9WrxeJ
+### 15:54 KST — VERIFIED
+- Task: Figma story flow
+- Summary: FigJam readback confirmed the new decision diamond and connector from the receipt-comparison scene.
+- Artifacts: Figma board HLgG2slk4JV3YBUw9WrxeJ
+- Evidence: figma_get_figjam readback: node 114:408 is a DIAMOND containing '접수표에 적힌 열쇠의 실체를 어떻게 확인할까?'; connector 114:411 starts at 110:403 and ends at 114:408 with ARROW_LINES end cap.
+### 17:49 KST — MODIFIED
+- Task: Figma story flow
+- Summary: 새 분기문 아래에 접수표 확인 방식 다섯 가지를 연두색 박스로 추가하고 각각 연결했다.
+- Artifacts: Figma board HLgG2slk4JV3YBUw9WrxeJ
+### 17:49 KST — VERIFIED
+- Task: Figma story flow
+- Summary: FigJam readback confirmed five green option boxes and five outgoing connectors from decision 114:408.
+- Artifacts: Figma board HLgG2slk4JV3YBUw9WrxeJ
+- Evidence: figma_get_figjam readback confirmed option nodes 117:413, 117:420, 117:427, 117:434, 117:441 and connectors 117:416, 117:423, 117:430, 117:437, 117:444 each with connectorStart=114:408 and matching connectorEnd option node IDs.
+### 18:01 KST — MODIFIED
+- Task: Figma story flow
+- Summary: 분기 1번 뒤에 날짜·시각·장소 대조 결과 장면을 연두색 박스로 추가하고 연결했다.
+- Artifacts: Figma board HLgG2slk4JV3YBUw9WrxeJ
+### 18:01 KST — VERIFIED
+- Task: Figma story flow
+- Summary: FigJam readback confirmed the new green outcome box and arrow after option 1.
+- Artifacts: Figma board HLgG2slk4JV3YBUw9WrxeJ
+- Evidence: figma_get_figjam readback: node 120:438 contains the date/time/location comparison result at x=26560,y=-1160,width=960,height=240; connector 120:441 starts at 117:413 and ends at 120:438 with ARROW_LINES end cap.
+### 18:05 KST — MODIFIED
+- Task: Figma story flow
+- Summary: 1번 대조 결과 장면 뒤에 접수표 기록만으로 열쇠 개수를 알 수 없다는 후속 분기문을 추가하고 연결했다.
+- Artifacts: Figma board HLgG2slk4JV3YBUw9WrxeJ
+### 18:05 KST — VERIFIED
+- Task: Figma story flow
+- Summary: FigJam readback confirmed the new decision diamond and its connector from the option-one outcome.
+- Artifacts: Figma board HLgG2slk4JV3YBUw9WrxeJ
+- Evidence: figma_get_figjam readback: node 121:443 is a DIAMOND with the intended question; connector 121:446 starts at 120:438 and ends at 121:443 with ARROW_LINES end cap.
+### 18:06 KST — MODIFIED
+- Task: Figma story flow
+- Summary: 분기 2번 뒤에 접수표 번호·작성 흔적 대조 결과 장면을 추가하고 연결했다.
+- Artifacts: Figma board HLgG2slk4JV3YBUw9WrxeJ
+### 18:06 KST — VERIFIED
+- Task: Figma story flow
+- Summary: FigJam readback confirmed the green outcome box and arrow after option 2.
+- Artifacts: Figma board HLgG2slk4JV3YBUw9WrxeJ
+- Evidence: figma_get_figjam readback: node 123:448 contains the intended narrative at x=26560,y=-880,width=960,height=240; connector 123:451 starts at 117:420 and ends at 123:448 with ARROW_LINES end cap.
+### 18:13 KST — MODIFIED
+- Task: Automation 24 business discovery
+- Summary: Recorded a Kill Switch UNKNOWN stop in automation memory.
+- Artifacts: C:\Users\ahnse\.codex\automations\24\memory.md
+- Next action: Wait for a readable Kill Switch state before checking the ledger or researching candidates.
+### 20:20 KST — MODIFIED
+- Task: Figma story flow
+- Summary: 2번 선택 결과를 기존 공통 후속 분기문에 합류하도록 연결했다.
+- Artifacts: Figma board HLgG2slk4JV3YBUw9WrxeJ
+### 20:20 KST — VERIFIED
+- Task: Figma story flow
+- Summary: FigJam readback confirmed the option-two result now connects to the same follow-up decision as option one.
+- Artifacts: Figma board HLgG2slk4JV3YBUw9WrxeJ
+- Evidence: figma_get_figjam readback: connector 126:453 starts at 123:448 and ends at shared decision 121:443 with ARROW_LINES end cap; connector 121:446 still joins option-one outcome 120:438 to the same decision.
+### 21:50 KST — MODIFIED
+- Task: Figma story flow
+- Summary: 분기 3번 뒤에 CCTV 확인 결과 장면을 연두색 박스로 추가하고 연결했다.
+- Artifacts: Figma board HLgG2slk4JV3YBUw9WrxeJ
+### 21:50 KST — VERIFIED
+- Task: Figma story flow
+- Summary: FigJam readback confirmed the CCTV outcome box and arrow after option three.
+- Artifacts: Figma board HLgG2slk4JV3YBUw9WrxeJ
+- Evidence: figma_get_figjam readback: node 129:456 contains the requested CCTV result at x=26560,y=-600,width=960,height=240; connector 129:459 starts at 117:427 and ends at 129:456 with ARROW_LINES end cap.
+### 22:00 KST — MODIFIED
+- Task: Figma story flow
+- Summary: 분기 4번 뒤에 U-0013 태그 및 열쇠 외형 대조 결과를 연두색 박스로 추가하고 연결했다.
+- Artifacts: Figma board HLgG2slk4JV3YBUw9WrxeJ
+### 22:00 KST — VERIFIED
+- Task: Figma story flow
+- Summary: FigJam readback confirmed the green outcome box and arrow after option four.
+- Artifacts: Figma board HLgG2slk4JV3YBUw9WrxeJ
+- Evidence: figma_get_figjam readback: node 132:461 contains the requested comparison outcome at x=26560,y=-320,width=960,height=240; connector 132:464 starts at 117:434 and ends at 132:461 with ARROW_LINES end cap.
+### 22:04 KST — MODIFIED
+- Task: Figma story flow
+- Summary: 5번 선택 뒤에 인계·보관 기록 확인 결과 박스를 추가하고, 결과를 공통 후속 분기문에 연결했다. 같은 결론을 보이는 3·4번 결과도 공통 분기문에 합류시켰다.
+- Artifacts: Figma board HLgG2slk4JV3YBUw9WrxeJ
+### 22:04 KST — VERIFIED
+- Task: Figma story flow
+- Summary: FigJam readback confirmed option-five outcome and the shared convergence links for options three through five.
+- Artifacts: Figma board HLgG2slk4JV3YBUw9WrxeJ
+- Evidence: figma_get_figjam readback: outcome node 133:466 is linked from option 117:441 by connector 133:469; connectors 133:473, 133:477, 133:481 link outcomes 129:456, 132:461, 133:466 respectively to shared decision 121:443.
+### 22:07 KST — MODIFIED
+- Task: Figma story flow
+- Summary: 초기 확인 분기 2번 뒤에 접수표와 새 열쇠 태그 대조 결과 박스를 추가하고 연결했다.
+- Artifacts: Figma board HLgG2slk4JV3YBUw9WrxeJ
+### 22:07 KST — VERIFIED
+- Task: Figma story flow
+- Summary: FigJam readback confirmed the green tag-comparison outcome box and arrow after the selected option two.
+- Artifacts: Figma board HLgG2slk4JV3YBUw9WrxeJ
+- Evidence: figma_get_figjam readback: node 135:480 contains the intended text at x=22600,y=-415,width=700,height=190; connector 135:483 starts at 106:377 and ends at 135:480 with ARROW_LINES end cap.
+### 22:10 KST — MODIFIED
+- Task: Figma story flow
+- Summary: 초기 분기 2번 결과 뒤에 날짜별 접수 기록과 관리 대조 장면을 추가하고 다음 공통 분기문에 연결했다.
+- Artifacts: Figma board HLgG2slk4JV3YBUw9WrxeJ
+### 22:10 KST — VERIFIED
+- Task: Figma story flow
+- Summary: FigJam readback confirmed the new green scene connected after option two and into the next shared decision.
+- Artifacts: Figma board HLgG2slk4JV3YBUw9WrxeJ
+- Evidence: figma_get_figjam readback: node 136:485 contains the intended date-by-date comparison text; connector 136:488 starts at 135:480 and ends at 136:485; connector 136:492 starts at 136:485 and ends at decision 114:408, both with ARROW_LINES end caps.
+### 22:11 KST — MODIFIED
+- Task: Automation 24 business-opportunity discovery
+- Summary: Stopped before ledger and research because required Kill Switch path was unreadable and therefore UNKNOWN.
+- Artifacts: C:\Users\ahnse\.codex\automations\24\memory.md
+- Next action: Retry the required Kill Switch read on the next scheduled run; proceed only with a readable permitted state.
+### 22:15 KST — MODIFIED
+- Task: Figma story flow
+- Summary: 초기 분기 3번 뒤에 철제 선반 CCTV 확인 결과 연두색 박스를 추가하고 연결했다.
+- Artifacts: Figma board HLgG2slk4JV3YBUw9WrxeJ
+### 22:15 KST — VERIFIED
+- Task: Figma story flow
+- Summary: FigJam readback으로 CCTV 결과 박스의 문구와 선택지 3번 연결을 확인했다.
+- Artifacts: Figma board HLgG2slk4JV3YBUw9WrxeJ
+- Evidence: Readback node 137:493 contains the intended CCTV narrative at x=22600,y=-135,size=760x220; connector 137:496 starts at option 106:381 and ends at 137:493 with ARROW_LINES.
+### 22:20 KST — MODIFIED
+- Task: Figma story flow
+- Summary: CCTV 확인 뒤 접수표와 보관 기록을 재대조하는 연두색 장면 박스를 추가하고 연결했다.
+- Artifacts: Figma board HLgG2slk4JV3YBUw9WrxeJ
+### 22:20 KST — VERIFIED
+- Task: Figma story flow
+- Summary: FigJam에서 접수표 재대조 장면 박스의 문구와 CCTV 결과 뒤 연결을 확인했다.
+- Artifacts: Figma board HLgG2slk4JV3YBUw9WrxeJ
+- Evidence: Readback node 139:498 contains the intended narrative at x=23480,y=-135,size=760x220; connector 139:501 starts at 137:493 and ends at 139:498 with ARROW_LINES.
+### 22:30 KST — MODIFIED
+- Task: Figma story flow
+- Summary: 4번 선택지 뒤에 U-0013 보관함 확인 결과 연두색 박스를 추가하고 선택지와 연결했다.
+- Artifacts: Figma board HLgG2slk4JV3YBUw9WrxeJ
+### 22:30 KST — MODIFIED
+- Task: Figma story flow
+- Summary: 4번 보관함 확인 결과를 후속 공통 확인 분기점에 합류시켰다.
+- Artifacts: Figma board HLgG2slk4JV3YBUw9WrxeJ
+### 22:30 KST — VERIFIED
+- Task: Figma story flow
+- Summary: FigJam 재조회로 연두색 결과 박스, 4번 선택지 연결, 후속 공통 분기점 합류를 확인했다.
+- Artifacts: Figma board HLgG2slk4JV3YBUw9WrxeJ
+- Evidence: Readback node 142:506 contains the intended locker narrative; connector 142:509 links option 106:385 to 142:506; connector 142:513 links 142:506 to decision 114:408, with ARROW_LINES end caps.
+### 22:37 KST — MODIFIED
+- Task: Figma story flow
+- Summary: U-0013 보관함 결과 뒤에 접수표와 빈 봉투를 대조하는 연두색 박스를 추가하고 공통 분기점까지 연결했다.
+- Artifacts: Figma board HLgG2slk4JV3YBUw9WrxeJ
+### 22:37 KST — VERIFIED
+- Task: Figma story flow
+- Summary: FigJam 재조회에서 새 장면 문구와 4번 결과 이후 공통 분기점까지의 연결을 확인했다.
+- Artifacts: Figma board HLgG2slk4JV3YBUw9WrxeJ
+- Evidence: Readback node 144:511 contains the intended receipt/envelope narrative; connector 144:514 links 142:506 to 144:511; connector 144:518 links 144:511 to decision 114:408, both with ARROW_LINES end caps.
+### 22:52 KST — MODIFIED
+- Task: Figma story flow
+- Summary: 5번 선택지 뒤에 발견 시각·위치 기록 장면을 연두색 박스로 추가하고 공통 확인 분기점에 연결했다.
+- Artifacts: Figma board HLgG2slk4JV3YBUw9WrxeJ
+### 22:52 KST — VERIFIED
+- Task: Figma story flow
+- Summary: FigJam에서 5번 결과 박스의 문구와 선택지 및 공통 분기점 연결을 확인했다.
+- Artifacts: Figma board HLgG2slk4JV3YBUw9WrxeJ
+- Evidence: Readback node 147:519 contains the intended narrative; connector 147:522 links 106:389 to 147:519; connector 147:526 links 147:519 to decision 114:408, with ARROW_LINES end caps.
+### 22:58 KST — MODIFIED
+- Task: Figma story flow
+- Summary: 5번 경로 뒤에 발견 기록 요약 연두색 박스를 추가하고 공통 분기점에 연결했다.
+- Artifacts: Figma board HLgG2slk4JV3YBUw9WrxeJ
+### 22:58 KST — VERIFIED
+- Task: Figma story flow
+- Summary: FigJam 재조회에서 요약 박스 문구와 5번 결과 및 공통 분기점 연결을 확인했다.
+- Artifacts: Figma board HLgG2slk4JV3YBUw9WrxeJ
+- Evidence: Readback node 149:524 contains the intended summary; connector 149:527 links 147:519 to 149:524; connector 149:531 links 149:524 to decision 114:408, both with ARROW_LINES end caps.
+### 23:04 KST — MODIFIED
+- Task: Figma story flow
+- Summary: 분기점 뒤에 다섯 개의 후속 확인 결과 연두색 박스를 만들고 각기 분기점에 연결했다.
+- Artifacts: Figma board HLgG2slk4JV3YBUw9WrxeJ
+### 23:04 KST — MODIFIED
+- Task: Figma story flow
+- Summary: 2번 후속 확인 박스의 중복 표현을 자연스러운 문장으로 수정했다.
+- Artifacts: Figma board HLgG2slk4JV3YBUw9WrxeJ
+### 23:04 KST — VERIFIED
+- Task: Figma story flow
+- Summary: FigJam 재조회로 다섯 결과 박스의 문구와 각 박스에서 분기점으로 향하는 연결을 확인했다.
+- Artifacts: Figma board HLgG2slk4JV3YBUw9WrxeJ
+- Evidence: Nodes 151:532, 151:539, 151:546, 151:553, and 151:560 were read back; connectors 151:535, 151:542, 151:549, 151:556, and 151:563 each start at decision 121:443 and end at the corresponding green box.
+### 23:12 KST — MODIFIED
+- Task: Figma story flow
+- Summary: 1번 후속 열쇠별 시험 기록 연두색 박스를 추가하고 앞선 결과와 연결했다.
+- Artifacts: Figma board HLgG2slk4JV3YBUw9WrxeJ
+### 23:12 KST — VERIFIED
+- Task: Figma story flow
+- Summary: FigJam readback에서 열쇠별 시험 기록 박스의 문구와 1번 결과 뒤 연결을 확인했다.
+- Artifacts: Figma board HLgG2slk4JV3YBUw9WrxeJ
+- Evidence: Readback node 153:557 contains the intended text at x=29580,y=-1680,size=760x240; connector 153:560 starts at 151:532 and ends at 153:557 with ARROW_LINES.
+### 23:22 KST — MODIFIED
+- Task: Figma story flow
+- Summary: 1번 경로 뒤에 열쇠 날과 마모 자국을 비교하는 연두색 박스를 추가하고 연결했다.
+- Artifacts: Figma board HLgG2slk4JV3YBUw9WrxeJ
+### 23:22 KST — VERIFIED
+- Task: Figma story flow
+- Summary: FigJam 재조회에서 열쇠 외형 비교 박스의 내용과 앞선 시험 기록 연결을 확인했다.
+- Artifacts: Figma board HLgG2slk4JV3YBUw9WrxeJ
+- Evidence: Readback node 156:562 contains the intended comparison narrative at x=30460,y=-1680,size=760x240; connector 156:565 starts at 153:557 and ends at 156:562 with ARROW_LINES.
+### 23:52 KST — MODIFIED
+- Task: Figma story flow
+- Summary: 열쇠 비교표 작성 및 관리 책임자 확인 요청 장면을 연두색 박스로 추가하고 외형 비교 뒤에 연결했다.
+- Artifacts: Figma board HLgG2slk4JV3YBUw9WrxeJ
+### 23:52 KST — VERIFIED
+- Task: Figma story flow
+- Summary: FigJam 재조회에서 비교표 및 확인 요청 박스의 내용과 앞선 비교 장면 연결을 확인했다.
+- Artifacts: Figma board HLgG2slk4JV3YBUw9WrxeJ
+- Evidence: Readback node 158:567 contains the intended narrative at x=31340,y=-1680,size=760x240; connector 158:570 starts at 156:562 and ends at 158:567 with ARROW_LINES.
+### 23:54 KST — MODIFIED
+- Task: Figma story flow
+- Summary: 글자가 보이지 않던 열쇠 비교표 박스에 한글 글꼴을 다시 적용해 내용을 표시되도록 수정했다.
+- Artifacts: Figma board HLgG2slk4JV3YBUw9WrxeJ
+### 23:54 KST — VERIFIED
+- Task: Figma story flow
+- Summary: 문제 박스의 캔버스 이미지를 다시 렌더링해 한글 내용이 정상 표시되는 것을 확인했다.
+- Artifacts: Figma board HLgG2slk4JV3YBUw9WrxeJ
+- Evidence: figma_get_figjam node 158:567 returned the intended full Korean text and an image render showing all lines legibly after applying NanumGothic Regular at 16px.
+### 23:57 KST — MODIFIED
+- Task: Figma story flow
+- Summary: 관리 책임자 언급을 제거해 도진 단독 행동으로 고치고, 대장·정비 기록 재대조 박스를 추가해 연결했다.
+- Artifacts: Figma board HLgG2slk4JV3YBUw9WrxeJ
+### 23:57 KST — VERIFIED
+- Task: Figma story flow
+- Summary: 두 박스의 렌더링된 한글 문구와 도진 단독 진행, 후속 화살표를 FigJam에서 확인했다.
+- Artifacts: Figma board HLgG2slk4JV3YBUw9WrxeJ
+- Evidence: Readback images of nodes 158:567 and 160:572 show legible Korean; source box has no manager character; connector 160:575 links 158:567 to 160:572 with ARROW_LINES.
+
+## 2026-10-23
+
+### 00:03 KST — MODIFIED
+- Task: Figma FigJam 전개 2의 2번 선택 후속 장면 추가
+- Summary: 도진이 열쇠 관리 대장과 별도 보관 기록을 대조하고 미확인 출처를 기록하는 연두색 박스를 추가해 2번 선택지와 연결함
+- Artifacts: Figma board HLgG2slk4JV3YBUw9WrxeJ, node 163:577; connector 163:580
+- Next action: FigJam 저장 및 내용 표시를 확인
+### 00:03 KST — VERIFIED
+- Task: Figma FigJam 전개 2의 2번 선택 후속 장면 추가
+- Summary: FigJam에서 새 박스의 표시 텍스트·연두색 채우기와 2번 분기에서 새 박스로 이어지는 연결을 확인함
+- Artifacts: Figma board HLgG2slk4JV3YBUw9WrxeJ, node 163:577; connector 163:580
+- Evidence: figma_get_figjam returned the Korean scene text and image; use_figma readback confirmed connector start 151:539 and end 163:577, with connector attached to the branch.
+### 00:04 KST — MODIFIED
+- Task: Figma FigJam 전개 2의 후속 장면 추가
+- Summary: 기록 불일치를 정리한 뒤 발견 메모와 야간 점검표의 순찰 시각 차이를 발견하는 연두색 박스를 추가하고 앞 장면과 연결함
+- Artifacts: Figma board HLgG2slk4JV3YBUw9WrxeJ, node 164:582; connector 164:585
+- Next action: FigJam의 텍스트 표시와 연결 상태를 읽어 확인
+### 00:04 KST — VERIFIED
+- Task: Figma FigJam 전개 2의 후속 장면 추가
+- Summary: 새 연두색 박스의 전체 텍스트 표시와 이전 장면에서 새 박스로 향하는 연결을 확인함
+- Artifacts: Figma board HLgG2slk4JV3YBUw9WrxeJ, node 164:582; connector 164:585
+- Evidence: figma_get_figjam image visually showed the complete Korean text; use_figma readback confirmed the light-green fill and connector endpoints 163:577 → 164:582.
+### 00:06 KST — MODIFIED
+- Task: Figma FigJam 위기 1 시작 장면 추가
+- Summary: 도진이 순찰 시각과 맞지 않는 발견 메모를 확인하기 위해 CCTV 누락 구간을 재검토하는 연두색 박스를 추가하고 직전 장면과 연결함
+- Artifacts: Figma board HLgG2slk4JV3YBUw9WrxeJ, node 165:587; connector 165:590
+- Next action: 박스 텍스트 및 연결 경로 시각 확인
+### 00:06 KST — VERIFIED
+- Task: Figma FigJam 위기 1 시작 장면 추가
+- Summary: 새 박스의 한글 텍스트 표시, 연두색 채우기, 직전 장면에서의 연결을 확인함
+- Artifacts: Figma board HLgG2slk4JV3YBUw9WrxeJ, node 165:587; connector 165:590
+- Evidence: figma_get_figjam returned an image showing the full text; use_figma confirmed connector endpoints 164:582 → 165:587 and light-green fill.
+### 00:10 KST — MODIFIED
+- Task: FigJam 전개 2 구간 테두리 표시
+- Summary: 전개 2 시작부터 현재 전개 2 분기 경로의 끝까지 기존 전개 1 테두리 스타일로 묶고 제목을 추가함; 위기 1 시작 박스는 경계 밖으로 옮김
+- Artifacts: Figma board HLgG2slk4JV3YBUw9WrxeJ, border 167:592; title 167:593; crisis node 165:587; connector 165:590
+- Next action: 경계가 모든 전개 2 경로를 포함하고 위기 1 박스는 제외하는지 확인
+### 00:10 KST — VERIFIED
+- Task: FigJam 전개 2 구간 테두리 표시
+- Summary: 전개 2 이름을 가진 41개 박스가 모두 테두리 안에 있고 위기 1 시작 박스는 경계 밖에 있음을 확인함
+- Artifacts: Figma board HLgG2slk4JV3YBUw9WrxeJ, border 167:592; title 167:593; crisis node 165:587
+- Evidence: use_figjam image confirmed the rounded gray border; use_figma readback found zero 전개 2 nodes outside bounds [19700,-1780]-[33100,730], and 위기 1 node begins at x=33500 outside the border.
+### 00:13 KST — MODIFIED
+- Task: FigJam 위기 1 시작 지점 추가 및 전개 2 경로 합류
+- Summary: 기존 연두색 박스와 동일한 760x240 크기의 주황색 위기 1 시작 박스를 전개 2 테두리 밖에 만들고 5개 경로의 마지막 박스와 연결했으며 CCTV 재확인 장면도 뒤에 연결함
+- Artifacts: Figma board HLgG2slk4JV3YBUw9WrxeJ, orange node 171:587; crisis scene 171:590; connectors 171:593, 171:597, 171:601, 171:605, 171:609, 171:613
+- Next action: 박스 크기, 경계 위치, 다섯 경로 합류 및 다음 장면 연결 확인
+### 00:14 KST — VERIFIED
+- Task: FigJam 위기 1 시작 지점 추가 및 전개 2 경로 합류
+- Summary: 주황색 시작 박스 크기와 경계 밖 위치, 다섯 갈래 합류, CCTV 장면으로의 후속 연결을 확인함
+- Artifacts: Figma board HLgG2slk4JV3YBUw9WrxeJ, orange node 171:587; crisis scene 171:590
+- Evidence: figma_get_figjam image showed the orange marker text; use_figma verified marker and green scene are both 760x240, marker x=33500 is beyond border right edge 33100, all five endpoint connectors lead into it, and connector 171:613 links it to the CCTV scene.
+### 00:18 KST — MODIFIED
+- Task: FigJam 전개 2 분기 박스 수 균등화
+- Summary: 2~5번 분기 후속 연두색 박스 14개를 추가하고, 각 분기 경로를 5개 박스로 맞춘 뒤 위기 1 시작 지점에 연결했다. 단독 등장인물 원칙에 맞게 선택지 문구도 다듬었다.
+- Artifacts: Figma FigJam board HLgG2slk4JV3YBUw9WrxeJ; nodes 174:634–174:673, connectors 174:676–174:744
+- Next action: 박스 개수, 연결선, 위기 1 연결을 읽어 검증한다.
+### 00:18 KST — VERIFIED
+- Task: FigJam 전개 2 분기 박스 수 균등화
+- Summary: FigJam read-back에서 5개 분기 모두 연두색 박스 5개를 확인했다. 새 상자 14개(각 760×240)와 18개 연결선의 출발·도착 노드가 저장됐고, 각 경로가 위기 1 시작 지점으로 합류하며 기존 위기 1 장면 연결도 유지된다.
+- Evidence: Figma FigJam board HLgG2slk4JV3YBUw9WrxeJ; options 151:532/539/546/553/560; additions 174:634–174:673; connectors 174:676–174:744; existing 171:593 and 171:613
+- Next action: 분기별 동일 박스 수 유지
+### 00:29 KST — MODIFIED
+- Task: FigJam 스토리 문맥 수정
+- Summary: 승인된 1·2·5·6·7·8·9번에 따라 문구 34개 수정, 연결 없는 중복 도형 14개 제거. 3·4번 선택안은 미적용.
+- Artifacts: https://www.figma.com/board/HLgG2slk4JV3YBUw9WrxeJ
+- Next action: 문구와 분기 수 및 연결 검증
+### 00:30 KST — VERIFIED
+- Task: FigJam 스토리 문맥 수정
+- Summary: 수정 문구 34개 저장 일치, 마지막 분기 각 5개 도형, 125개 연결 경로 모두 연두색 10개, 중복 도형 0개 확인. 수정된 마지막 장면 화면에서 텍스트 표시 확인. 3·4번은 선택 대기.
+- Evidence: Figma use_figma read-back: failures=[], rows=[5,5,5,5,5], paths=125, greenCounts=[10], orphanDuplicates=0
+- Next action: 사용자가 3번과 4번 안을 선택하면 반영
+### 00:33 KST — MODIFIED
+- Task: FigJam 선택안 3-1과 4-A 반영
+- Summary: 14일 두 분기 마감에 트레이 합동 보관과 식별기록 미작성 반영. 15일 대응관계 소실 인식, 빈 보관함 확인 후 역무실 복귀로 문구 5개 수정.
+- Artifacts: Figma HLgG2slk4JV3YBUw9WrxeJ nodes 89:335,96:353,90:346,142:506,144:511
+- Next action: 저장 문구와 박스 수 및 화면 확인
+### 00:34 KST — VERIFIED
+- Task: FigJam 선택안 3-1과 4-A 반영
+- Summary: 문구 5개 저장 일치, 봉투 언급 0건, 양쪽 14일 마감에서 15일 발견으로 연결 확인. 보관함 분기 연결 유지, 마지막 분기 각 5개, 125경로 모두 연두색 10개. 발견 장면 화면 글자 잘림 없음.
+- Evidence: Figma read-back failures=[]; lastRows=[5,5,5,5,5]; paths=125; greenCounts=[10]; screenshot 90:346
+- Next action: 선택안 반영 완료
+### 00:39 KST — MODIFIED
+- Task: FigJam 행동 동기와 긴장감 보강
+- Summary: 14일 접수 전 발견 표현 수정, 양쪽 합동 보관 경로에 날짜 기록에 대한 판단 착오 동기 반영. 다섯 마지막 경로에 자신의 글씨와 불확실한 작성 기억의 대비 및 반응 반영. 관련 문구 9개 수정.
+- Artifacts: Figma HLgG2slk4JV3YBUw9WrxeJ
+- Next action: 문구 저장과 연결 및 화면 확인
+### 00:40 KST — VERIFIED
+- Task: FigJam 행동 동기와 긴장감 보강
+- Summary: 수정 문구 9개 저장 일치, 이전 단정 표현 0건. 마지막 분기 각 5개 및 125경로 모두 연두색 10개 유지. 마감 장면과 마지막 장면 화면 글자 잘림 없음.
+- Evidence: Figma read-back failures=[]; lastRows=[5,5,5,5,5]; paths=125; greenCounts=[10]; obsoleteText=[]; screenshots 174:637,96:353
+- Next action: 보강 반영 완료
+### 00:43 KST — MODIFIED
+- Task: FigJam 위기 1 첫 장면 반영
+- Summary: 위기 1 시작에 연결된 기존 연두색 첫 장면 박스에 사용자가 확정한 CCTV와 기억 장면 전문 입력.
+- Artifacts: Figma HLgG2slk4JV3YBUw9WrxeJ node 171:590; connector 171:613
+- Next action: 내용 저장, 연결, 글자 표시 확인
+### 00:44 KST — VERIFIED
+- Task: FigJam 위기 1 첫 장면 반영
+- Summary: 확정 문구 전문 저장 일치, 연두색 배경과 위기 1 시작에서 첫 장면으로 향하는 화살표 확인. 화면에서 글자 잘림 없음.
+- Evidence: Figma textMatches=true; connector 171:587 RIGHT to 171:590 LEFT; ARROW_LINES; screenshot 171:590
+- Next action: 위기 1 첫 장면 반영 완료
+### 00:51 KST — MODIFIED
+- Task: FigJam 위기 1 두 번째 장면 추가
+- Summary: 기존 장면 오른쪽에 연두색 박스 760x240을 추가하고 확정 문구 입력. 앞 박스에서 새 박스로 화살표 연결.
+- Artifacts: Figma HLgG2slk4JV3YBUw9WrxeJ nodes 183:679,183:682
+- Next action: 저장 및 연결, 화면 확인
+### 00:51 KST — VERIFIED
+- Task: FigJam 위기 1 두 번째 장면 추가
+- Summary: 본문 전문 저장 일치, 연두색 박스 760x240, 앞 박스 171:590에서 새 박스 183:679로 연결 확인. 화면 글자 잘림 없음.
+- Evidence: Figma textMatches=true; connector 183:682; screenshot 183:679
+- Next action: 장면 추가 완료
+### 00:53 KST — MODIFIED
+- Task: FigJam 위기 1 세 번째 장면 추가
+- Summary: 앞 장면 오른쪽에 같은 연두색 760x240 박스 추가, 확정 문구 입력 및 화살표 연결.
+- Artifacts: Figma HLgG2slk4JV3YBUw9WrxeJ nodes 185:684,185:687
+- Next action: 저장 및 연결과 화면 확인
+### 00:54 KST — VERIFIED
+- Task: FigJam 위기 1 세 번째 장면 추가
+- Summary: 본문 저장 일치, 연두색 760x240, 앞 박스에서 새 박스로 화살표 연결 확인. 화면 글자 잘림 없음.
+- Evidence: Figma textMatches=true; 183:679 RIGHT to 185:684 LEFT; connector 185:687 ARROW_LINES; screenshot 185:684
+- Next action: 장면 추가 완료
+### 00:57 KST — MODIFIED
+- Task: FigJam 위기 1 네 번째 장면 추가
+- Summary: 앞 장면 오른쪽에 연두색 760x240 박스 추가, 확정 본문 입력 및 화살표 연결.
+- Artifacts: Figma HLgG2slk4JV3YBUw9WrxeJ nodes 186:689,186:692
+- Next action: 저장과 연결 및 화면 확인
+### 00:57 KST — VERIFIED
+- Task: FigJam 위기 1 네 번째 장면 추가
+- Summary: 본문 저장 일치, 연두색 760x240, 앞 박스에서 새 박스로 화살표 연결 확인. 화면 글자 잘림 없음.
+- Evidence: Figma textMatches=true; 185:684 RIGHT to 186:689 LEFT; connector 186:692 ARROW_LINES; screenshot 186:689
+- Next action: 장면 추가 완료
+### 01:02 KST — MODIFIED
+- Task: FigJam 위기 1 다섯 번째 장면 추가
+- Summary: 복도 CCTV와 사각 구간을 확인하는 본문을 새 연두색 760x240 박스에 입력하고 앞 장면에 연결. 다음 장면은 5지선다 분기 예정.
+- Artifacts: Figma HLgG2slk4JV3YBUw9WrxeJ nodes 187:694,187:697
+- Next action: 본문 저장, 연결, 화면 검증
+### 01:02 KST — VERIFIED
+- Task: FigJam 위기 1 다섯 번째 장면 추가
+- Summary: 본문 저장 일치, 연두색 760x240과 앞 장면에서 새 박스로 화살표 연결 확인. 화면 글자 잘림 없음.
+- Evidence: Figma textMatches=true; connector 187:697 from 186:689 RIGHT to 187:694 LEFT; screenshot 187:694
+- Next action: 다음 장면에서 5지선다 분기 구성
+### 01:04 KST — MODIFIED
+- Task: FigJam 위기 1 첫 5지선다 분기 추가
+- Summary: 파란색 분기문과 연두색 선택지 5개 및 연결선 6개 추가. 현장·영상·시계·소지품·기록의 서로 다른 확인 방법 구성.
+- Artifacts: Figma HLgG2slk4JV3YBUw9WrxeJ nodes 189:699–189:737
+- Next action: 5지선다 연결과 문구 및 화면 검증
+### 01:04 KST — VERIFIED
+- Task: FigJam 위기 1 첫 5지선다 분기 추가
+- Summary: 분기문과 5개 선택지 문구 저장 일치. 모든 선택지 760x240. 앞 장면에서 분기문 및 5개 선택지 연결 총 6개 확인. 분기문과 선택지 화면 글자 잘림 없음.
+- Evidence: Figma questionMatches=true; rows 5 match=true; edges 6; screenshots 189:699,189:708
+- Next action: 각 선택지 후속 장면 작성
+### 01:09 KST — MODIFIED
+- Task: FigJam 위기 1 1번 후속 장면 추가
+- Summary: 연두색 후속 박스와 선택지 연결 추가
+- Artifacts: Figma HLgG2slk4JV3YBUw9WrxeJ nodes 190:729,190:732
+- Next action: 저장 및 화면 확인
+### 01:09 KST — VERIFIED
+- Task: FigJam 위기 1 1번 후속 장면 추가
+- Summary: 본문과 연두색 760x240 박스 및 선택지 연결 확인. 스크린샷에서 글자 표시 확인.
+- Evidence: Figma 190:729 본문 readback; 190:732 connects 189:702 to 190:729; screenshot verified
+- Next action: 완료
+### 01:13 KST — MODIFIED
+- Task: FigJam 먼지 흔적 장면 추가
+- Summary: 연두색 박스와 앞 장면 연결 추가
+- Artifacts: Figma HLgG2slk4JV3YBUw9WrxeJ nodes 193:734,193:737
+- Next action: 화면 확인
+### 01:13 KST — VERIFIED
+- Task: FigJam 먼지 흔적 장면 추가
+- Summary: 본문 일치와 760x240 연두색 박스 및 앞 장면 연결 확인. 화면 글자 잘림 없음.
+- Evidence: 193:734 textMatches=true; 193:737 connects 190:729 to 193:734; screenshot verified
+- Next action: 완료
+### 01:15 KST — MODIFIED
+- Task: FigJam 기억나는 동작 장면 추가
+- Summary: 연두색 후속 박스와 앞 장면 연결 추가
+- Artifacts: Figma HLgG2slk4JV3YBUw9WrxeJ nodes 195:739,195:742
+- Next action: 화면 확인
+### 01:15 KST — VERIFIED
+- Task: FigJam 기억나는 동작 장면 추가
+- Summary: 본문 일치, 동일 크기 연두색 박스, 앞 장면 연결과 글자 표시 확인
+- Evidence: 195:739 textMatches=true 760x240; 195:742 connects 193:734 to 195:739; screenshot verified
+- Next action: 완료
+### 01:17 KST — MODIFIED
+- Task: FigJam CCTV 재확인 장면 추가
+- Summary: 연두색 후속 박스 및 앞 박스 연결 추가
+- Artifacts: Figma HLgG2slk4JV3YBUw9WrxeJ nodes 196:744,196:747
+- Next action: 화면 확인
+### 01:17 KST — VERIFIED
+- Task: FigJam CCTV 재확인 장면 추가
+- Summary: 본문 일치, 동일 크기 연두색 박스, 연결과 화면 글자 표시 확인
+- Evidence: 196:744 textMatches=true 760x240; 196:747 connects 195:739 to 196:744; screenshot verified
+- Next action: 완료
+### 01:18 KST — MODIFIED
+- Task: FigJam 손에 있던 물체 장면 추가
+- Summary: 연두색 후속 박스와 연결 추가
+- Artifacts: Figma HLgG2slk4JV3YBUw9WrxeJ nodes 197:749,197:752
+- Next action: 화면 확인
+### 01:19 KST — VERIFIED
+- Task: FigJam 손에 있던 물체 장면 추가
+- Summary: 본문 일치, 동일 크기 연두색 박스와 연결 및 글자 표시 확인
+- Evidence: 197:749 textMatches=true 760x240; 197:752 connects 196:744 to 197:749; screenshot verified
+- Next action: 완료
+### 01:20 KST — MODIFIED
+- Task: FigJam 금속빛 확인 장면 추가
+- Summary: 연두색 후속 박스와 앞 장면 연결 추가
+- Artifacts: Figma HLgG2slk4JV3YBUw9WrxeJ nodes 199:754,199:757
+- Next action: 화면 확인
+### 01:21 KST — VERIFIED
+- Task: FigJam 금속빛 확인 장면 추가
+- Summary: 본문 일치와 동일 크기 연두색 박스, 앞 장면 연결, 글자 표시 확인
+- Evidence: 199:754 textMatches=true 760x240; 199:757 connects 197:749 to 199:754; screenshot verified
+- Next action: 완료
+### 01:23 KST — MODIFIED
+- Task: FigJam 발견 기록 검증 분기 추가
+- Summary: 연두색 장면, 파란색 분기문, 연결 두 개 추가
+- Artifacts: Figma HLgG2slk4JV3YBUw9WrxeJ nodes 200:759,200:762,200:765,200:769
+- Next action: 표시 및 연결 검증
+### 01:23 KST — VERIFIED
+- Task: FigJam 발견 기록 검증 분기 추가
+- Summary: 본문 및 분기 질문 표시 확인. 앞 박스에서 연두색 박스를 거쳐 분기문으로 연결 확인.
+- Evidence: 200:759 textMatches=true; screenshots 200:759,200:762; connections 199:754 to 200:759 to 200:762
+- Next action: 완료
+### 01:24 KST — MODIFIED
+- Task: FigJam 2번 CCTV 비교 장면 추가
+- Summary: 연두색 후속 박스와 2번 선택지 연결 추가
+- Artifacts: Figma HLgG2slk4JV3YBUw9WrxeJ nodes 201:769,201:772
+- Next action: 화면 확인
+### 01:24 KST — VERIFIED
+- Task: FigJam 2번 CCTV 비교 장면 추가
+- Summary: 본문 일치, 동일 크기 연두색 박스와 2번 선택지 연결 및 글자 표시 확인
+- Evidence: 201:769 textMatches=true 760x240; 201:772 connects 189:705 to 201:769; screenshot verified
+- Next action: 완료
+### 01:26 KST — MODIFIED
+- Task: FigJam 주머니 시선 장면 추가
+- Summary: 2번 경로 후속 연두색 박스와 앞 박스 연결 추가
+- Artifacts: Figma HLgG2slk4JV3YBUw9WrxeJ nodes 202:774,202:777
+- Next action: 화면 확인
+### 01:26 KST — VERIFIED
+- Task: FigJam 주머니 시선 장면 추가
+- Summary: 본문 일치, 동일 크기 연두색 박스와 연결 및 글자 표시 확인
+- Evidence: 202:774 textMatches=true 760x240; 202:777 connects 201:769 to 202:774; screenshot verified
+- Next action: 완료
+### 01:27 KST — MODIFIED
+- Task: FigJam 손동작 추적 장면 추가
+- Summary: 2번 경로 연두색 후속 박스 및 연결 추가
+- Artifacts: Figma HLgG2slk4JV3YBUw9WrxeJ nodes 203:779,203:782
+- Next action: 화면 확인
+### 01:27 KST — VERIFIED
+- Task: FigJam 손동작 추적 장면 추가
+- Summary: 본문 일치, 동일 크기 연두색 박스, 앞 박스 연결과 글자 표시 확인
+- Evidence: 203:779 textMatches=true 760x240; 203:782 connects 202:774 to 203:779; screenshot verified
+- Next action: 완료
+### 01:34 KST — MODIFIED
+- Task: FigJam 가려진 오른손 장면 추가
+- Summary: 2번 경로 후속 연두색 박스와 연결 추가
+- Artifacts: Figma HLgG2slk4JV3YBUw9WrxeJ nodes 204:784,204:787
+- Next action: 화면 확인
+### 01:34 KST — VERIFIED
+- Task: FigJam 가려진 오른손 장면 추가
+- Summary: 본문 일치, 동일 크기 연두색 박스와 연결, 글자 표시 확인
+- Evidence: 204:784 textMatches=true 760x240; 204:787 connects 203:779 to 204:784; screenshot verified
+- Next action: 완료
+### 01:35 KST — MODIFIED
+- Task: FigJam 접촉 전후 금속빛 장면 추가
+- Summary: 2번 경로 연두색 후속 박스와 연결 추가
+- Artifacts: Figma HLgG2slk4JV3YBUw9WrxeJ nodes 206:789,206:792
+- Next action: 화면 확인
+### 01:36 KST — VERIFIED
+- Task: FigJam 접촉 전후 금속빛 장면 추가
+- Summary: 본문 일치, 동일 크기 연두색 박스, 앞 박스 연결과 글자 표시 확인
+- Evidence: 206:789 textMatches=true 760x240; 206:792 connects 204:784 to 206:789; screenshot verified
+- Next action: 완료
+### 01:40 KST — MODIFIED
+- Task: FigJam 발견 메모 작성 확인 장면 추가
+- Summary: 2번 경로 연두색 후속 박스와 연결 추가
+- Artifacts: Figma HLgG2slk4JV3YBUw9WrxeJ nodes 207:794,207:797
+- Next action: 화면 확인
+### 01:40 KST — VERIFIED
+- Task: FigJam 발견 메모 작성 확인 장면 추가
+- Summary: 본문 일치, 동일 크기 연두색 박스, 앞 박스 연결과 글자 표시 확인
+- Evidence: 207:794 textMatches=true 760x240; 207:797 connects 206:789 to 207:794; screenshot verified
+- Next action: 완료
+### 01:41 KST — MODIFIED
+- Task: FigJam 기록 작성 모습 장면 추가
+- Summary: 2번 경로 연두색 후속 박스와 연결 추가
+- Artifacts: Figma HLgG2slk4JV3YBUw9WrxeJ nodes 209:799,209:802
+- Next action: 화면 확인
+### 01:41 KST — VERIFIED
+- Task: FigJam 기록 작성 모습 장면 추가
+- Summary: 본문 일치, 동일 크기 연두색 박스, 앞 박스 연결과 글자 표시 확인
+- Evidence: 209:799 textMatches=true 760x240; 209:802 connects 207:794 to 209:799; screenshot verified
+- Next action: 완료
+### 01:44 KST — MODIFIED
+- Task: FigJam 2번 경로 분기 합류
+- Summary: 기존 마지막 박스 본문 수정 및 공통 분기문 연결
+- Artifacts: Figma HLgG2slk4JV3YBUw9WrxeJ nodes 209:799,210:804
+- Next action: 화면 확인
+### 01:45 KST — VERIFIED
+- Task: FigJam 2번 경로 분기 합류
+- Summary: 요청 본문 저장 및 글자 표시와 공통 분기 연결 확인. 기존 박스 수 유지.
+- Evidence: 209:799 textMatches=true; 210:804 connects 209:799 to 200:762; screenshot verified
+- Next action: 완료
+### 01:46 KST — MODIFIED
+- Task: FigJam 3번 시각 차이 장면 추가
+- Summary: 연두색 후속 박스와 3번 선택지 연결 추가
+- Artifacts: Figma HLgG2slk4JV3YBUw9WrxeJ nodes 211:807,211:810
+- Next action: 화면 확인
+### 01:46 KST — VERIFIED
+- Task: FigJam 3번 시각 차이 장면 추가
+- Summary: 본문 일치, 동일 크기 연두색 박스, 선택지 연결과 글자 표시 확인
+- Evidence: 211:807 textMatches=true 760x240; 211:810 connects 189:708 to 211:807; screenshot verified
+- Next action: 완료
+### 01:48 KST — MODIFIED
+- Task: FigJam 시각 조정 이력 장면 추가
+- Summary: 3번 경로 연두색 후속 박스와 연결 추가
+- Artifacts: Figma HLgG2slk4JV3YBUw9WrxeJ nodes 212:812,212:815
+- Next action: 화면 확인
+### 01:48 KST — VERIFIED
+- Task: FigJam 시각 조정 이력 장면 추가
+- Summary: 본문 일치, 동일 크기 연두색 박스, 앞 박스 연결과 글자 표시 확인
+- Evidence: 212:812 textMatches=true 760x240; 212:815 connects 211:807 to 212:812; screenshot verified
+- Next action: 완료
+### 01:50 KST — MODIFIED
+- Task: FigJam 손목 동작 장면 추가
+- Summary: 3번 경로 연두색 후속 박스와 연결 추가
+- Artifacts: Figma HLgG2slk4JV3YBUw9WrxeJ nodes 213:817,213:820
+- Next action: 화면 확인
+### 01:50 KST — VERIFIED
+- Task: FigJam 손목 동작 장면 추가
+- Summary: 본문 일치, 동일 크기 연두색 박스, 앞 박스 연결과 글자 표시 확인
+- Evidence: 213:817 textMatches=true 760x240; 213:820 connects 212:812 to 213:817; screenshot verified
+- Next action: 완료
+### 01:53 KST — MODIFIED
+- Task: FigJam 기록 시각 구분 장면 추가
+- Summary: 3번 경로 연두색 후속 박스와 연결 추가
+- Artifacts: Figma HLgG2slk4JV3YBUw9WrxeJ nodes 214:822,214:825
+- Next action: 화면 확인
+### 01:53 KST — VERIFIED
+- Task: FigJam 기록 시각 구분 장면 추가
+- Summary: 본문 일치, 동일 크기 연두색 박스, 앞 박스 연결과 글자 표시 확인
+- Evidence: 214:822 textMatches=true 760x240; 214:825 connects 213:817 to 214:822; screenshot verified
+- Next action: 완료
+### 01:55 KST — MODIFIED
+- Task: FigJam 순찰 시각 확인 장면 추가
+- Summary: 3번 경로 연두색 후속 박스 및 연결 추가
+- Artifacts: Figma HLgG2slk4JV3YBUw9WrxeJ nodes 216:827,216:830
+- Next action: 화면 확인
+### 01:55 KST — VERIFIED
+- Task: FigJam 순찰 시각 확인 장면 추가
+- Summary: 본문 일치, 연두색 박스 크기와 앞 박스 연결 및 화면 글자 확인
+- Evidence: 216:827 textMatches=true 760x240; 216:830 connects 214:822 to 216:827; screenshot verified
+- Next action: 완료
+### 01:57 KST — MODIFIED
+- Task: FigJam 기록 시점 확인 장면 추가
+- Summary: 3번 경로 연두색 후속 박스 및 연결 추가
+- Artifacts: Figma HLgG2slk4JV3YBUw9WrxeJ nodes 217:832,217:835
+- Next action: 화면 확인
+### 01:57 KST — VERIFIED
+- Task: FigJam 기록 시점 확인 장면 추가
+- Summary: 본문 일치, 같은 크기 연두색 박스와 앞 장면 연결 및 글자 표시 확인
+- Evidence: 217:832 textMatches=true 760x240; 217:835 connects 216:827 to 217:832; screenshot verified
+- Next action: 완료
+### 03:37 KST — MODIFIED
+- Task: Automation 24
+- Summary: Recorded Kill Switch stop outcome in automation memory.
+- Artifacts: C:\Users\ahnse\.codex\automations\24\memory.md
+- Next action: Wait for a readable Kill Switch state before checking the ledger.
+### 03:37 KST — VERIFY_FAILED
+- Task: Automation 24
+- Summary: Kill Switch gate could not read a valid state; research stopped.
+- Evidence: Get-Content \\성찬컴\AleFrontier-PC-Queue\control\automation_state.json: path does not exist.
+- Next action: Do not check ledger or research until the control file is readable and permits work.
+### 03:38 KST — MODIFIED
+- Task: Automation 24
+- Summary: Corrected the recorded run time for the Kill Switch stop outcome.
+- Artifacts: C:\Users\ahnse\.codex\automations\24\memory.md
+- Next action: Wait for a readable Kill Switch state before checking the ledger.
+### 12:34 KST — MODIFIED
+- Task: Automation 24 business opportunity discovery
+- Summary: Stopped before research because required Kill Switch path was unavailable; recorded run state in automation memory.
+- Artifacts: C:\Users\ahnse\.codex\automations\24\memory.md
+- Evidence: Get-Content direct read: automation_state.json path does not exist
+- Next action: Wait for a readable Kill Switch state before checking the ledger or researching candidates.
+### 16:35 KST — MODIFIED
+- Task: Business opportunity automation 24
+- Summary: Recorded Kill Switch UNKNOWN stop; no ledger or candidate research performed.
+- Artifacts: C:\Users\ahnse\.codex\automations\24\memory.md
+### 20:37 KST — MODIFIED
+- Task: Automation 24 business discovery
+- Summary: Recorded Kill Switch UNKNOWN stop; no ledger or candidate research performed.
+- Artifacts: C:\Users\ahnse\.codex\automations\24\memory.md
+
+## 2026-10-24
+
+### 00:36 KST — MODIFIED
+- Task: automation-24-business-discovery
+- Summary: Kill Switch unreadable; recorded UNKNOWN stop in automation memory. No ledger or candidate research performed.
+- Artifacts: C:\Users\ahnse\.codex\automations\24\memory.md
+- Evidence: Get-Content returned path does not exist for \\성찬컴\AleFrontier-PC-Queue\control\automation_state.json
+- Next action: Restore readable Kill Switch state before any future ledger access.
+### 12:27 KST — MODIFIED
+- Task: Automation 24 business opportunity discovery
+- Summary: Recorded required Kill Switch stop state in automation memory.
+- Artifacts: C:\Users\ahnse\.codex\automations\24\memory.md
+- Next action: Wait for a readable Kill Switch state before any ledger check or research.
+### 16:23 KST — MODIFIED
+- Task: Automation 24 business discovery
+- Summary: Kill Switch unreadable; recorded fail-closed stop in automation memory
+- Artifacts: C:\Users\ahnse\.codex\automations\24\memory.md
+### 20:27 KST — MODIFIED
+- Task: 사업팀·신사업 발굴팀 24시간 운영
+- Summary: Kill Switch UNKNOWN 중단 결과를 자동화 메모리에 기록
+- Artifacts: C:\Users\ahnse\.codex\automations\24\memory.md
+- Evidence: Get-Content of configured shared automation_state.json: path does not exist
+- Next action: 공유 Kill Switch가 읽힐 때까지 원장·후보 조사를 재개하지 않음
+
+## 2026-10-25
+
+### 00:24 KST — MODIFIED
+- Task: Automation 24 business discovery admission check
+- Summary: Stopped before research because shared Kill Switch read failed and discovery ledger is RUNNING.
+- Artifacts: C:\Users\ahnse\.codex\automations\24\memory.md
+- Evidence: automation_control.py status: exit 1, WinError 65 on shared queue control state
+- Next action: Restore read access and resolve the discovery ledger to a non-HOLD/non-RUNNING/non-UNKNOWN state before another run.
+### 17:12 KST — MODIFIED
+- Task: Automation 24 business discovery guard
+- Summary: Recorded stop: Kill Switch unreadable and discovery ledger remains RUNNING; no research performed
+- Artifacts: C:\Users\ahnse\.codex\automations\24\memory.md
+- Next action: Human must restore Kill Switch access and resolve the discovery ledger before another run.
+### 23:10 KST — MODIFIED
+- Task: Automation 24 business discovery
+- Summary: Stopped after unreadable Kill Switch status; recorded run outcome in automation memory
+- Artifacts: C:\Users\ahnse\.codex\automations\24\memory.md
+### 23:53 KST — MODIFIED
+- Task: FigJam 시간별 기록
+- Summary: 매시간 작업 기록 파일을 생성하고 자동화 설정을 기록함
+- Artifacts: docs/obsidian-updates/FIGJAM_HOURLY_WORK_LOG.md
+### 23:53 KST — VERIFIED
+- Task: FigJam 시간별 기록
+- Summary: Harness 검증 통과
+- Evidence: scripts/harness_check.ps1: 10 required artifacts and policy links verified
+### 23:56 KST — VERIFY_FAILED
+- Task: FigJam 시간별 기록
+- Summary: 전체 검증에서 오류 표시 후 장시간 응답이 없어 중단
+- Evidence: scripts/verify.ps1: 출력에 EEEEE 5건, 진행 정체 후 Ctrl+C, exit code 1
+- Next action: 기존 병합 충돌과 테스트 오류를 별도 조사
+
+## 2026-10-26
+
+### 00:30 KST — MODIFIED
+- Task: FigJam 위기 3 이어 쓰기
+- Summary: 잠정 판단 다음 판단문의 초안 박스와 연결선 추가; 박스와 연결 구조 및 화면 확인
+- Artifacts: https://www.figma.com/board/HLgG2slk4JV3YBUw9WrxeJ/?node-id=486-5782
+- Evidence: FigJam node 486:5782, connector 486:5785
+### 00:58 KST — MODIFIED
+- Task: FigJam 시간별 기록
+- Summary: 보드에서 확인한 위기 3 판단문의 초안 박스와 연결선을 시간별 기록에 추가
+- Artifacts: docs/obsidian-updates/FIGJAM_HOURLY_WORK_LOG.md
+- Evidence: FigJam nodes 486:5782 and 486:5785
+### 00:58 KST — VERIFIED
+- Task: FigJam 시간별 기록
+- Summary: Harness 검증 통과
+- Evidence: scripts/harness_check.ps1: 10 required artifacts and policy links verified
+### 01:00 KST — VERIFY_FAILED
+- Task: FigJam 시간별 기록
+- Summary: 전체 검증에서 기존 테스트 오류 표시 후 장시간 응답이 없어 중단
+- Evidence: scripts/verify.ps1: EEEEE 5건 표시, 이후 60초 이상 추가 출력 없음, Ctrl+C, exit code 1
+- Next action: 기존 테스트 오류와 병합 충돌을 별도 조사
+### 01:45 KST — MODIFIED
+- Task: FigJam 위기 3 이어 쓰기
+- Summary: 판단문의 초안 다음에 초안 검토 첫 반문 박스와 연결선 추가; 화면 확인
+- Artifacts: https://www.figma.com/board/HLgG2slk4JV3YBUw9WrxeJ/?node-id=487-5787
+- Evidence: FigJam node 487:5787, connector 487:5790
+### 12:17 KST — MODIFIED
+- Task: Automation 24
+- Summary: Recorded blocked Kill Switch status; no candidate research performed.
+- Artifacts: C:\Users\ahnse\.codex\automations\24\memory.md
+- Next action: Restore readable Kill Switch and resolve discovery ledger to non-RUNNING.
+### 12:17 KST — VERIFIED
+- Task: Automation 24
+- Summary: Verified current blocked-run record in automation memory.
+- Artifacts: C:\Users\ahnse\.codex\automations\24\memory.md
+- Evidence: Get-Content read-back found timestamp 2026-10-26T12:16:44+09:00.
+- Next action: Await restored Kill Switch access and a non-RUNNING ledger state.
+### 12:17 KST — MODIFIED
+- Task: Automation 24 business discovery safety gate
+- Summary: Stopped before research because shared Kill Switch status was unreadable; automation memory updated.
+- Artifacts: C:\Users\ahnse\.codex\automations\24\memory.md
+### 12:19 KST — MODIFIED
+- Task: Weekly job portfolio 2026-10-26
+- Summary: Saved synthetic finance portfolio brief for approved local build role
+- Artifacts: C:\Users\ahnse\.codex\automations\automation-2\2026-10-26\build_input.txt
+### 12:19 KST — VERIFIED
+- Task: Weekly job portfolio 2026-10-26
+- Summary: Harness contract check passed
+- Evidence: scripts/harness_check.ps1 exit 0; 10 required artifacts and policy links verified
+### 12:21 KST — VERIFY_FAILED
+- Task: Weekly job portfolio 2026-10-26
+- Summary: Full verification did not complete after Python test errors and stall
+- Evidence: scripts/verify.ps1 exit 1 after manual interrupt; JS 32 and formula 132 passed; Python 51 files output ............EEEEE......................................... then no progress for more than 60 seconds
+### 12:23 KST — MODIFIED
+- Task: Weekly job portfolio 2026-10-26
+- Summary: Saved public posting sample, model failure, verification and Git state
+- Artifacts: C:\Users\ahnse\.codex\automations\automation-2\2026-10-26\run_report.md
+### 12:23 KST — UPLOAD_ATTEMPTED
+- Task: Weekly job portfolio 2026-10-26
+- Summary: Created date page under approved Notion index
+- Artifacts: https://app.notion.com/p/405ae940862481d79740fa0aab9f51b1
+### 12:24 KST — UPLOADED
+- Task: Weekly job portfolio 2026-10-26
+- Summary: Notion date page saved and read back with incomplete status
+- Artifacts: https://app.notion.com/p/405ae940862481d79740fa0aab9f51b1
+- Evidence: Notion page id 405ae940-8624-81d7-9740-fa0aab9f51b1; read-back confirmed title, model failure, verification failure, Git state
+### 12:24 KST — MODIFIED
+- Task: Weekly job portfolio 2026-10-26
+- Summary: Added verified Notion receipt to local report
+- Artifacts: C:\Users\ahnse\.codex\automations\automation-2\2026-10-26\run_report.md
+### 12:24 KST — MODIFIED
+- Task: Weekly job portfolio 2026-10-26
+- Summary: Updated automation memory with run outcome and next blocker
+- Artifacts: C:\Users\ahnse\.codex\automations\automation-2\memory.md
+### 12:48 KST — MODIFIED
+- Task: Weekly job portfolio 2026-10-26
+- Summary: Qwen build draft saved but truncated before code
+- Artifacts: C:\Users\ahnse\.codex\automations\automation-2\2026-10-26\build_result.json
+### 12:48 KST — MODIFIED
+- Task: Weekly job portfolio 2026-10-26
+- Summary: Saved narrow Qwen correction input after truncated first draft
+- Artifacts: reports/2026-10-26-weekly-data-portfolio/build_retry_input.txt
+### 12:59 KST — MODIFIED
+- Task: Weekly job portfolio 2026-10-26
+- Summary: Saved final narrow Qwen correction input after second incomplete draft
+- Artifacts: reports/2026-10-26-weekly-data-portfolio/build_final_input.txt
+### 12:59 KST — MODIFIED
+- Task: Weekly job portfolio 2026-10-26
+- Summary: Qwen second draft saved; reviewed as syntactically invalid and truncated
+- Artifacts: reports/2026-10-26-weekly-data-portfolio/build_retry_result.json
+### 13:01 KST — MODIFIED
+- Task: Weekly job portfolio 2026-10-26
+- Summary: Qwen final draft saved after third build attempt
+- Artifacts: reports/2026-10-26-weekly-data-portfolio/build_final_result.json
+### 13:01 KST — VERIFY_FAILED
+- Task: Weekly job portfolio 2026-10-26
+- Summary: Qwen final code failed Python AST parse
+- Evidence: python ast.parse(build_final_result.json response) exit 1; SyntaxError line 13 at semicolon followed by with
+### 13:03 KST — VERIFIED
+- Task: Weekly job portfolio 2026-10-26
+- Summary: Full AleFrontier verification passed outside sandbox
+- Evidence: scripts/verify.ps1 exit 0; harness 10; JS 32; formula 132; Python 294 passed plus 18 passed 1 deselected plus isolated GUI 1 passed
+### 13:15 KST — MODIFIED
+- Task: Weekly job portfolio 2026-10-26
+- Summary: Saved resumed model-attempt audit and passing infrastructure verification
+- Artifacts: reports/2026-10-26-weekly-data-portfolio/resume_report.md
+### 13:16 KST — UPLOAD_ATTEMPTED
+- Task: Weekly job portfolio 2026-10-26
+- Summary: Updated approved Notion date page with resumed execution audit
+- Artifacts: https://app.notion.com/p/405ae940862481d79740fa0aab9f51b1
+### 13:16 KST — UPLOADED
+- Task: Weekly job portfolio 2026-10-26
+- Summary: Notion resumed audit saved and read back
+- Artifacts: https://app.notion.com/p/405ae940862481d79740fa0aab9f51b1
+- Evidence: Notion read-back confirmed three Qwen attempts, full verify pass, remote SHA and incomplete status
+### 13:16 KST — MODIFIED
+- Task: Weekly job portfolio 2026-10-26
+- Summary: Saved resumed run state to automation memory
+- Artifacts: C:\Users\ahnse\.codex\automations\automation-2\memory.md
+### 17:59 KST — MODIFIED
+- Task: FigJam 시간별 기록
+- Summary: 확인된 초안 검토 첫 반문 박스와 연결선을 시간별 기록에 추가
+- Artifacts: docs/obsidian-updates/FIGJAM_HOURLY_WORK_LOG.md
+- Evidence: FigJam nodes 487:5787 and 487:5790
+### 18:00 KST — VERIFIED
+- Task: FigJam 시간별 기록
+- Summary: Harness 검증 통과
+- Evidence: scripts/harness_check.ps1: 10 required artifacts and policy links verified
+### 18:48 KST — VERIFIED
+- Task: FigJam 시간별 기록
+- Summary: 전체 검증 통과
+- Evidence: scripts/verify.ps1: 294 passed, 1 warning; 18 passed, 1 deselected; final isolated GUI test 1 passed; AleFrontier verification passed
+### 20:28 KST — MODIFIED
+- Task: FigJam 위기 3 이어 쓰기
+- Summary: 초안 검토 다음 수정된 문장 박스와 연결선 추가; 화면 확인
+- Artifacts: https://www.figma.com/board/HLgG2slk4JV3YBUw9WrxeJ/?node-id=490-5792
+- Evidence: FigJam node 490:5792, connector 490:5795
+### 20:49 KST — MODIFIED
+- Task: FigJam 시간별 기록
+- Summary: 확인된 수정된 문장 박스와 연결선을 시간별 기록에 추가
+- Artifacts: docs/obsidian-updates/FIGJAM_HOURLY_WORK_LOG.md
+- Evidence: FigJam nodes 490:5792 and 490:5795
+### 20:50 KST — VERIFIED
+- Task: FigJam 시간별 기록
+- Summary: Harness 검증 통과
+- Evidence: scripts/harness_check.ps1: 10 required artifacts and policy links verified
+### 20:56 KST — VERIFIED
+- Task: FigJam 시간별 기록
+- Summary: 전체 검증 통과
+- Evidence: scripts/verify.ps1: 294 passed, 1 warning; 18 passed, 1 deselected; final isolated GUI test 1 passed; AleFrontier verification passed
+
+## 2026-10-27
+
+### 23:43 KST — MODIFIED
+- Task: FigJam 위기 3 이어 쓰기
+- Summary: 공백을 남긴 제출과 판단의 범위 자유 입력 박스 2개 및 연결선 2개 추가; 화면 확인
+- Artifacts: https://www.figma.com/board/HLgG2slk4JV3YBUw9WrxeJ/?node-id=494-5800
+- Evidence: FigJam nodes 494:5797, 494:5800; connectors 494:5803, 494:5807
+### 23:49 KST — MODIFIED
+- Task: FigJam 위기 3 이어 쓰기
+- Summary: 입력 해석 판단문 전달 준비 회색 박스와 연결선 추가 및 화면 확인
+- Artifacts: https://www.figma.com/board/HLgG2slk4JV3YBUw9WrxeJ/?node-id=495-5807
+- Evidence: FigJam node 495:5807, connector 495:5810
+### 23:51 KST — MODIFIED
+- Task: FigJam 위기 3 이어 쓰기
+- Summary: 판단문과 확인 요청서 박스와 연결선 추가 및 화면 확인
+- Artifacts: https://www.figma.com/board/HLgG2slk4JV3YBUw9WrxeJ/?node-id=496-5812
+- Evidence: FigJam node 496:5812, connector 496:5815
+### 23:54 KST — MODIFIED
+- Task: FigJam 위기 3 이어 쓰기
+- Summary: 판단문 전달과 남은 결정 박스와 연결선 추가 및 화면 확인
+- Artifacts: https://www.figma.com/board/HLgG2slk4JV3YBUw9WrxeJ/?node-id=497-5817
+- Evidence: FigJam node 497:5817, connector 497:5820
+
+## 2026-10-28
+
+### 00:01 KST — MODIFIED
+- Task: FigJam 위기 3 이어 쓰기
+- Summary: 전달할 설명의 초점 분기 1개와 연두색 경로 5개, 연결선 6개 추가 및 화면 확인
+- Artifacts: https://www.figma.com/board/HLgG2slk4JV3YBUw9WrxeJ/?node-id=498-5822
+- Evidence: decision 498:5822; branches 498:5825, 498:5828, 498:5831, 498:5834, 498:5837; connectors 498:5840, 498:5844, 498:5848, 498:5852, 498:5856, 498:5860
+### 00:03 KST — MODIFIED
+- Task: FigJam 위기 3 이어 쓰기
+- Summary: 설명 초점 다섯 경로에 검토 질문 박스 5개와 연결선 5개 추가 및 화면 확인
+- Artifacts: https://www.figma.com/board/HLgG2slk4JV3YBUw9WrxeJ/?node-id=500-5852
+- Evidence: nodes 500:5852, 500:5859, 500:5866, 500:5873, 500:5880; connectors 500:5855, 500:5862, 500:5869, 500:5876, 500:5883
+### 00:12 KST — MODIFIED
+- Task: FigJam 위기 3 마무리
+- Summary: 다섯 경로에 각 6개, 합류점 1개, 마무리 3개와 연결선 38개 추가; 각 경로 8개와 총 612개를 확인
+- Artifacts: https://www.figma.com/board/HLgG2slk4JV3YBUw9WrxeJ/?node-id=504-6087
+- Evidence: merge 504:6087, final 504:6124; 5 routes of 8 nodes, 34 added boxes, 38 connectors, 612 content boxes
+### 00:16 KST — MODIFIED
+- Task: FigJam 절정 시작
+- Summary: 위기 3 마지막 뒤 절정 시작 표시와 판단문을 넘기기 전 박스 및 연결선 2개 추가; 화면 확인
+- Artifacts: https://www.figma.com/board/HLgG2slk4JV3YBUw9WrxeJ/?node-id=506-6059
+- Evidence: nodes 506:6059, 506:6062; connectors 506:6065, 506:6069
+### 00:24 KST — MODIFIED
+- Task: FigJam 위기 3 구역 정리
+- Summary: 위기 3 도형 613개와 내부 연결선 629개를 원위치 그대로 구역에 묶고 테두리와 제목 추가; 절정은 구역 밖으로 유지
+- Artifacts: https://www.figma.com/board/HLgG2slk4JV3YBUw9WrxeJ/?node-id=509-6069
+- Evidence: section 509:6069, title 509:6070; bounds and endpoint validation passed; before/after absolute positions unchanged
+### 13:25 KST — MODIFIED
+- Task: FigJam 시간별 기록
+- Summary: 검증된 위기 3 마무리와 절정 시작을 시간별 Markdown에 기록
+- Artifacts: docs/obsidian-updates/FIGJAM_HOURLY_WORK_LOG.md
+- Evidence: FigJam section 509:6069; merge 504:6087; climax nodes 506:6059 and 506:6062
+### 13:29 KST — VERIFIED
+- Task: FigJam 시간별 기록
+- Summary: Harness 검증 통과
+- Evidence: scripts/harness_check.ps1: 10 required artifacts and policy links verified
+### 13:54 KST — VERIFIED
+- Task: FigJam 시간별 기록
+- Summary: 전체 검증 통과
+- Evidence: scripts/verify.ps1: 294 passed, 1 warning; 18 passed, 1 deselected; isolated GUI test 1 passed; AleFrontier verification passed
+### 14:11 KST — MODIFIED
+- Task: FigJam 절정 이어 쓰기
+- Summary: 절정의 판단 자유 입력 박스와 연결선 추가 및 화면 확인
+- Artifacts: https://www.figma.com/board/HLgG2slk4JV3YBUw9WrxeJ/?node-id=515-6069
+- Evidence: FigJam node 515:6069, connector 515:6072
+### 14:22 KST — MODIFIED
+- Task: FigJam 절정 이어 쓰기
+- Summary: 자유 입력 응답 전달과 조치 판정 박스와 연결선 추가 및 화면 확인
+- Artifacts: https://www.figma.com/board/HLgG2slk4JV3YBUw9WrxeJ/?node-id=516-6074
+- Evidence: FigJam node 516:6074, connector 516:6077
+### 14:24 KST — MODIFIED
+- Task: FigJam 절정 이어 쓰기
+- Summary: 전달과 조치의 초점 분기 1개와 연두색 경로 5개 및 연결선 6개 추가; 화면 확인
+- Artifacts: https://www.figma.com/board/HLgG2slk4JV3YBUw9WrxeJ/?node-id=517-6079
+- Evidence: decision 517:6079; branches 517:6082, 517:6085, 517:6088, 517:6091, 517:6094; connectors 517:6097, 517:6101, 517:6105, 517:6109, 517:6113, 517:6117
+### 15:04 KST — MODIFIED
+- Task: FigJam 시간별 기록
+- Summary: 검증된 절정 자유 입력과 다섯 갈래 분기를 시간별 Markdown에 기록
+- Artifacts: docs/obsidian-updates/FIGJAM_HOURLY_WORK_LOG.md
+- Evidence: FigJam nodes 515:6069, 516:6074, 517:6079 and five branches; eight connectors confirmed
+### 15:07 KST — VERIFIED
+- Task: FigJam 시간별 기록
+- Summary: Harness 검증 통과
+- Evidence: scripts/harness_check.ps1: 10 required artifacts and policy links verified
+### 15:10 KST — VERIFIED
+- Task: FigJam 시간별 기록
+- Summary: 전체 검증 통과
+- Evidence: scripts/verify.ps1: 294 passed, 1 warning; 18 passed, 1 deselected; isolated GUI test 1 passed; AleFrontier verification passed
+### 15:12 KST — MODIFIED
+- Task: FigJam 절정 이어 쓰기
+- Summary: 절정 다섯 경로에 후속 연두색 박스 5개와 연결선 5개 추가 및 화면 확인
+- Artifacts: https://www.figma.com/board/HLgG2slk4JV3YBUw9WrxeJ/?node-id=519-6109
+- Evidence: nodes 519:6109, 519:6116, 519:6123, 519:6130, 519:6137; connectors 519:6112, 519:6119, 519:6126, 519:6133, 519:6140
+### 15:14 KST — MODIFIED
+- Task: FigJam 절정 이어 쓰기
+- Summary: 절정 다섯 경로에 세 번째 연두색 박스 5개와 연결선 5개 추가 및 화면 확인
+- Artifacts: https://www.figma.com/board/HLgG2slk4JV3YBUw9WrxeJ/?node-id=520-6134
+- Evidence: nodes 520:6134, 520:6141, 520:6148, 520:6155, 520:6162; connectors 520:6137, 520:6144, 520:6151, 520:6158, 520:6165
+### 15:34 KST — MODIFIED
+- Task: FigJam 절정 확장
+- Summary: 절정 다섯 경로에 각 5개씩 총 25개 박스와 연결선 25개 추가; 각 경로 8개와 연결 방향 및 화면 확인
+- Artifacts: https://www.figma.com/board/HLgG2slk4JV3YBUw9WrxeJ/?node-id=524-6159
+- Evidence: five routes each 8 connected; new box range 524:6159 through 524:6327; 25 new connectors
+### 15:38 KST — MODIFIED
+- Task: FigJam 절정 이어 쓰기
+- Summary: 절정 다섯 경로의 합류점과 반복 기록 공통 항목 박스, 연결선 6개 추가 및 화면 확인
+- Artifacts: https://www.figma.com/board/HLgG2slk4JV3YBUw9WrxeJ/?node-id=526-6284
+- Evidence: merge 526:6284, next 526:6287; five incoming connectors 526:6290, 526:6294, 526:6298, 526:6302, 526:6306 and following connector 526:6310
+### 15:48 KST — MODIFIED
+- Task: FigJam 절정 이어 쓰기
+- Summary: 13일 접수표 뒷면 단서 박스와 연결선 추가 및 화면 확인
+- Artifacts: https://www.figma.com/board/HLgG2slk4JV3YBUw9WrxeJ/?node-id=527-6306
+- Evidence: FigJam node 527:6306, connector 527:6309
+### 15:54 KST — MODIFIED
+- Task: FigJam 시간별 기록
+- Summary: 검증된 절정 다섯 경로 확장과 합류 및 새 단서를 시간별 Markdown에 기록
+- Artifacts: docs/obsidian-updates/FIGJAM_HOURLY_WORK_LOG.md
+- Evidence: five 8-box routes, merge 526:6284, clue 527:6306; 38 boxes and 42 connectors confirmed
+### 15:54 KST — VERIFIED
+- Task: FigJam 시간별 기록
+- Summary: Harness 검증 통과
+- Evidence: scripts/harness_check.ps1: 10 required artifacts and policy links verified
+### 15:57 KST — VERIFIED
+- Task: FigJam 시간별 기록
+- Summary: 전체 검증 통과
+- Evidence: scripts/verify.ps1: 294 passed, 1 warning; 18 passed, 1 deselected; isolated GUI test 1 passed; AleFrontier verification passed
+### 16:02 KST — MODIFIED
+- Task: FigJam 절정 이어 쓰기
+- Summary: 하루 뒤를 가리키는 메모 박스와 연결선 추가 및 화면 확인
+- Artifacts: https://www.figma.com/board/HLgG2slk4JV3YBUw9WrxeJ/?node-id=530-6318
+- Evidence: FigJam node 530:6318, connector 530:6321
+### 16:04 KST — MODIFIED
+- Task: FigJam 절정 이어 쓰기
+- Summary: 접수표의 보관 이력 박스와 연결선 추가 및 화면 확인
+- Artifacts: https://www.figma.com/board/HLgG2slk4JV3YBUw9WrxeJ/?node-id=531-6316
+- Evidence: FigJam node 531:6316, connector 531:6319
+### 16:06 KST — MODIFIED
+- Task: FigJam 절정 이어 쓰기
+- Summary: 열람 기록의 빈칸 박스와 연결선 추가 및 화면 확인
+- Artifacts: https://www.figma.com/board/HLgG2slk4JV3YBUw9WrxeJ/?node-id=532-6321
+- Evidence: FigJam node 532:6321, connector 532:6324
+### 16:08 KST — MODIFIED
+- Task: FigJam 절정 이어 쓰기
+- Summary: 접수표의 이전 사본 박스와 연결선 추가 및 화면 확인
+- Artifacts: https://www.figma.com/board/HLgG2slk4JV3YBUw9WrxeJ/?node-id=533-6326
+- Evidence: FigJam node 533:6326, connector 533:6329
+### 16:11 KST — MODIFIED
+- Task: FigJam 절정 이어 쓰기
+- Summary: 사본에 남은 뒷면 박스와 연결선 추가 및 화면 확인
+- Artifacts: https://www.figma.com/board/HLgG2slk4JV3YBUw9WrxeJ/?node-id=534-6331
+- Evidence: FigJam node 534:6331, connector 534:6334
+### 16:13 KST — MODIFIED
+- Task: FigJam 절정 이어 쓰기
+- Summary: 스캔 기록의 시각 박스와 연결선 추가 및 화면 확인
+- Artifacts: https://www.figma.com/board/HLgG2slk4JV3YBUw9WrxeJ/?node-id=535-6336
+- Evidence: FigJam node 535:6336, connector 535:6339
+### 16:15 KST — MODIFIED
+- Task: FigJam 절정 이어 쓰기
+- Summary: 메모보다 앞선 기록 박스와 연결선 추가 및 화면 확인
+- Artifacts: https://www.figma.com/board/HLgG2slk4JV3YBUw9WrxeJ/?node-id=536-6341
+- Evidence: FigJam node 536:6341, connector 536:6344
+### 16:16 KST — MODIFIED
+- Task: FigJam 절정 이어 쓰기
+- Summary: 13일의 5-1 박스와 연결선 추가 및 화면 확인
+- Artifacts: https://www.figma.com/board/HLgG2slk4JV3YBUw9WrxeJ/?node-id=537-6346
+- Evidence: FigJam node 537:6346, connector 537:6349
+### 16:17 KST — MODIFIED
+- Task: FigJam 절정 이어 쓰기
+- Summary: 분류표의 5-1 박스와 연결선 추가 및 화면 확인
+- Artifacts: https://www.figma.com/board/HLgG2slk4JV3YBUw9WrxeJ/?node-id=538-6351
+- Evidence: FigJam node 538:6351, connector 538:6354
+### 16:18 KST — MODIFIED
+- Task: FigJam 절정 이어 쓰기
+- Summary: 5-1 보관 기록 박스와 연결선 추가 및 화면 확인
+- Artifacts: https://www.figma.com/board/HLgG2slk4JV3YBUw9WrxeJ/?node-id=539-6356
+- Evidence: FigJam node 539:6356, connector 539:6359
+### 16:20 KST — MODIFIED
+- Task: FigJam 절정 이어 쓰기
+- Summary: 13일 보관함 영상 박스와 연결선 추가 및 화면 확인
+- Artifacts: https://www.figma.com/board/HLgG2slk4JV3YBUw9WrxeJ/?node-id=541-6361
+- Evidence: FigJam node 541:6361, connector 541:6364
+### 16:21 KST — MODIFIED
+- Task: FigJam 절정 이어 쓰기
+- Summary: 보관함의 사진 박스와 연결선 추가 및 화면 확인
+- Artifacts: https://www.figma.com/board/HLgG2slk4JV3YBUw9WrxeJ/?node-id=542-6366
+- Evidence: FigJam node 542:6366, connector 542:6369
+### 16:22 KST — MODIFIED
+- Task: FigJam 절정 이어 쓰기
+- Summary: 사진 속 표기 박스와 연결선 추가 및 화면 확인
+- Artifacts: https://www.figma.com/board/HLgG2slk4JV3YBUw9WrxeJ/?node-id=543-6371
+- Evidence: FigJam node 543:6371, connector 543:6374
+### 16:23 KST — MODIFIED
+- Task: FigJam 절정 이어 쓰기
+- Summary: 보관 예정표 박스와 연결선 추가 및 화면 확인
+- Artifacts: https://www.figma.com/board/HLgG2slk4JV3YBUw9WrxeJ/?node-id=544-6376
+- Evidence: FigJam node 544:6376, connector 544:6379
+### 16:25 KST — MODIFIED
+- Task: FigJam 절정 이어 쓰기
+- Summary: 자유 입력 질문 메모의 출처 박스와 연결선 추가 및 화면 확인
+- Artifacts: https://www.figma.com/board/HLgG2slk4JV3YBUw9WrxeJ/?node-id=545-6381
+- Evidence: FigJam node 545:6381, connector 545:6384
+### 16:26 KST — MODIFIED
+- Task: FigJam 절정 조사 흐름 정리
+- Summary: 자유 입력 질문 2개와 응답 판정 2개 삽입, 기존 박스 재배치 및 연결 확인
+- Artifacts: https://www.figma.com/board/HLgG2slk4JV3YBUw9WrxeJ/?node-id=546-6386
+- Evidence: FigJam nodes 546:6386 546:6389 546:6392 546:6395; 19 nodes connected, no overlapping shapes found
+### 16:28 KST — MODIFIED
+- Task: FigJam 절정 조사 구간 배치
+- Summary: 조사 박스 21개를 7개씩 세 줄로 배치하고 연결선 방향 조정
+- Artifacts: https://www.figma.com/board/HLgG2slk4JV3YBUw9WrxeJ/?node-id=526-6287
+- Evidence: 21 nodes, 20 consecutive connectors verified, no shape overlaps
+### 16:30 KST — MODIFIED
+- Task: FigJam 절정 메모 출처 분기
+- Summary: 자유 입력 응답 판정과 다섯 경로 분기 박스 추가 및 연결 확인
+- Artifacts: https://www.figma.com/board/HLgG2slk4JV3YBUw9WrxeJ/?node-id=549-6409
+- Evidence: FigJam nodes 549:6406 549:6409, connectors 549:6412 549:6416
+### 16:32 KST — MODIFIED
+- Task: FigJam 절정 메모 출처 다섯 경로
+- Summary: 다섯 경로의 연두색 박스 각 1개와 분기 연결선 생성
+- Artifacts: https://www.figma.com/board/HLgG2slk4JV3YBUw9WrxeJ/?node-id=549-6409
+- Evidence: FigJam nodes 550:6416 550:6423 550:6430 550:6437 550:6444; 5 connectors
+### 16:33 KST — MODIFIED
+- Task: FigJam 절정 메모 출처 경로 확장
+- Summary: 다섯 조사 경로에 연두색 박스 각 1개 및 연결선 추가
+- Artifacts: https://www.figma.com/board/HLgG2slk4JV3YBUw9WrxeJ/?node-id=551-6441
+- Evidence: FigJam nodes 551:6441 551:6448 551:6455 551:6462 551:6469; five connectors
+### 17:58 KST — MODIFIED
+- Task: FigJam 절정 메모 출처 경로 확장
+- Summary: 다섯 조사 경로에 세 번째 연두색 박스와 연결선 추가
+- Artifacts: https://www.figma.com/board/HLgG2slk4JV3YBUw9WrxeJ/?node-id=552-6466
+- Evidence: FigJam nodes 552:6466 552:6473 552:6480 552:6487 552:6494; five connectors
+### 17:59 KST — MODIFIED
+- Task: FigJam 시간별 기록
+- Summary: 검증된 절정 메모 조사와 다섯 경로 36개 박스 기록
+- Artifacts: C:\AleFrontier\docs\obsidian-updates\FIGJAM_HOURLY_WORK_LOG.md
+- Evidence: FigJam nodes 530:6318 through 552:6494
+### 17:59 KST — VERIFIED
+- Task: FigJam 시간별 기록
+- Summary: harness_check.ps1 exit code 0
+- Artifacts: C:\AleFrontier\docs\obsidian-updates\FIGJAM_HOURLY_WORK_LOG.md
+- Evidence: exit code 0
+### 18:01 KST — VERIFIED
+- Task: FigJam 시간별 기록
+- Summary: verify.ps1 exit code 0
+- Artifacts: C:\AleFrontier\docs\obsidian-updates\FIGJAM_HOURLY_WORK_LOG.md
+- Evidence: exit code 0
+### 18:04 KST — MODIFIED
+- Task: FigJam 절정 메모 출처 조사 합류
+- Summary: 다섯 경로의 조사 결과 합류 박스와 연결선 추가 및 확인
+- Artifacts: https://www.figma.com/board/HLgG2slk4JV3YBUw9WrxeJ/?node-id=555-6491
+- Evidence: FigJam node 555:6491, connectors 555:6494 555:6498 555:6502 555:6506 555:6510
+### 18:06 KST — MODIFIED
+- Task: FigJam 절정 이어 쓰기
+- Summary: 익숙한 날짜 박스와 합류점 연결 추가 및 화면 확인
+- Artifacts: https://www.figma.com/board/HLgG2slk4JV3YBUw9WrxeJ/?node-id=556-6508
+- Evidence: FigJam node 556:6508, connector 556:6511
+### 18:09 KST — MODIFIED
+- Task: FigJam 절정 이어 쓰기
+- Summary: 수첩에 남은 동선 박스와 연결선 추가 및 화면 확인
+- Artifacts: https://www.figma.com/board/HLgG2slk4JV3YBUw9WrxeJ/?node-id=559-6513
+- Evidence: FigJam node 559:6513, connector 559:6516
+### 18:12 KST — MODIFIED
+- Task: FigJam 절정 이어 쓰기
+- Summary: 수첩 밖의 기록 박스와 연결선 추가 및 화면 확인
+- Artifacts: https://www.figma.com/board/HLgG2slk4JV3YBUw9WrxeJ/?node-id=560-6518
+- Evidence: FigJam node 560:6518, connector 560:6521
+### 18:14 KST — MODIFIED
+- Task: FigJam 절정 이어 쓰기
+- Summary: 다른 날짜의 막차 박스와 연결선 추가 및 화면 확인
+- Artifacts: https://www.figma.com/board/HLgG2slk4JV3YBUw9WrxeJ/?node-id=561-6523
+- Evidence: FigJam node 561:6523, connector 561:6526
+### 18:32 KST — MODIFIED
+- Task: FigJam 절정 이어 쓰기
+- Summary: 반복된 동선 자유 입력 질문 박스 및 연결선 추가
+- Artifacts: https://www.figma.com/board/HLgG2slk4JV3YBUw9WrxeJ/?node-id=563-6528
+- Evidence: FigJam node 563:6528, connector 563:6531
+### 18:32 KST — MODIFIED
+- Task: FigJam 절정 배치
+- Summary: 절정 시작부터 반복된 동선 질문까지 박스 90개 좌우 반전 및 연결 정리
+- Artifacts: https://www.figma.com/board/HLgG2slk4JV3YBUw9WrxeJ/?node-id=506-6059
+- Evidence: 90 nodes, 97 internal connectors, no overlaps
+### 18:32 KST — MODIFIED
+- Task: FigJam 절정 이어 쓰기
+- Summary: 동선 확인 대상 응답 박스 및 연결선 추가
+- Artifacts: https://www.figma.com/board/HLgG2slk4JV3YBUw9WrxeJ/?node-id=567-6533
+- Evidence: FigJam node 567:6533, connector 567:6536
+### 18:32 KST — MODIFIED
+- Task: FigJam 절정 이어 쓰기
+- Summary: 반복된 동선 조사 분기 박스 및 연결선 추가
+- Artifacts: https://www.figma.com/board/HLgG2slk4JV3YBUw9WrxeJ/?node-id=568-6538
+- Evidence: FigJam node 568:6538, connector 568:6541
+### 18:34 KST — MODIFIED
+- Task: FigJam 반복된 동선 다섯 경로
+- Summary: 다섯 조사 경로의 연두색 박스 각 1개와 분기 연결선 생성 및 확인
+- Artifacts: https://www.figma.com/board/HLgG2slk4JV3YBUw9WrxeJ/?node-id=568-6538
+- Evidence: FigJam nodes 570:6543 570:6550 570:6557 570:6564 570:6571; five connectors
+### 18:36 KST — MODIFIED
+- Task: FigJam 반복된 동선 경로 확장
+- Summary: 다섯 경로의 두 번째 연두색 박스 및 연결선 추가
+- Artifacts: https://www.figma.com/board/HLgG2slk4JV3YBUw9WrxeJ/?node-id=571-6568
+- Evidence: FigJam nodes 571:6568 571:6575 571:6582 571:6589 571:6596; five connectors
+### 18:37 KST — MODIFIED
+- Task: FigJam 반복된 동선 경로 확장
+- Summary: 다섯 경로의 세 번째 연두색 박스 및 연결선 추가
+- Artifacts: https://www.figma.com/board/HLgG2slk4JV3YBUw9WrxeJ/?node-id=573-6593
+- Evidence: FigJam nodes 573:6593 573:6600 573:6607 573:6614 573:6621; five connectors
+### 18:39 KST — MODIFIED
+- Task: FigJam 반복된 동선 조사 합류
+- Summary: 다섯 경로의 조사 결과 합류 박스와 연결선 추가 및 확인
+- Artifacts: https://www.figma.com/board/HLgG2slk4JV3YBUw9WrxeJ/?node-id=574-6618
+- Evidence: FigJam node 574:6618, connectors 574:6621 574:6625 574:6629 574:6633 574:6637
+### 18:40 KST — MODIFIED
+- Task: FigJam 절정 이어 쓰기
+- Summary: 같은 날의 두 기록 박스와 합류점 연결 추가 및 화면 확인
+- Artifacts: https://www.figma.com/board/HLgG2slk4JV3YBUw9WrxeJ/?node-id=576-6635
+- Evidence: FigJam node 576:6635, connector 576:6638
+### 18:42 KST — MODIFIED
+- Task: FigJam 절정 이어 쓰기
+- Summary: 13일의 업무 일정 박스와 연결선 추가 및 화면 확인
+- Artifacts: https://www.figma.com/board/HLgG2slk4JV3YBUw9WrxeJ/?node-id=577-6640
+- Evidence: FigJam node 577:6640, connector 577:6643
+### 18:43 KST — MODIFIED
+- Task: FigJam 절정 이어 쓰기
+- Summary: 13일 순찰 기록 박스와 연결선 추가 및 화면 확인
+- Artifacts: https://www.figma.com/board/HLgG2slk4JV3YBUw9WrxeJ/?node-id=578-6645
+- Evidence: FigJam node 578:6645, connector 578:6648
+### 18:44 KST — MODIFIED
+- Task: FigJam 절정 이어 쓰기
+- Summary: 현장 점검란 박스와 연결선 추가 및 화면 확인
+- Artifacts: https://www.figma.com/board/HLgG2slk4JV3YBUw9WrxeJ/?node-id=579-6650
+- Evidence: FigJam node 579:6650, connector 579:6653
+### 18:45 KST — MODIFIED
+- Task: FigJam 절정 이어 쓰기
+- Summary: 점검란의 작성 이력 박스와 연결선 추가 및 화면 확인
+- Artifacts: https://www.figma.com/board/HLgG2slk4JV3YBUw9WrxeJ/?node-id=580-6655
+- Evidence: FigJam node 580:6655, connector 580:6658
+### 18:47 KST — MODIFIED
+- Task: FigJam 절정 이어 쓰기
+- Summary: 최종 정리자의 답변 박스와 연결선 추가 및 화면 확인
+- Artifacts: https://www.figma.com/board/HLgG2slk4JV3YBUw9WrxeJ/?node-id=581-6660
+- Evidence: FigJam node 581:6660, connector 581:6663
+### 18:49 KST — MODIFIED
+- Task: FigJam 절정 이어 쓰기
+- Summary: 전달된 점검 메모 박스와 연결선 추가 및 화면 확인
+- Artifacts: https://www.figma.com/board/HLgG2slk4JV3YBUw9WrxeJ/?node-id=582-6665
+- Evidence: FigJam node 582:6665, connector 582:6668
+### 18:50 KST — MODIFIED
+- Task: FigJam 절정 이어 쓰기
+- Summary: 겹치는 시각 박스와 연결선 추가 및 화면 확인
+- Artifacts: https://www.figma.com/board/HLgG2slk4JV3YBUw9WrxeJ/?node-id=584-6670
+- Evidence: FigJam node 584:6670, connector 584:6673; 116 connected climax shapes
+### 18:53 KST — MODIFIED
+- Task: FigJam 절정 1 이어 쓰기
+- Summary: 현장에 남은 기록 박스와 연결선 추가 및 화면 확인
+- Artifacts: https://www.figma.com/board/HLgG2slk4JV3YBUw9WrxeJ/?node-id=585-6675
+- Evidence: FigJam node 585:6675, connector 585:6678
+### 18:55 KST — MODIFIED
+- Task: FigJam 절정 1 이어 쓰기
+- Summary: 점검 시각의 영상 박스와 연결선 추가 및 화면 확인
+- Artifacts: https://www.figma.com/board/HLgG2slk4JV3YBUw9WrxeJ/?node-id=587-6680
+- Evidence: FigJam node 587:6680, connector 587:6683
+### 18:56 KST — MODIFIED
+- Task: FigJam 절정 1 이어 쓰기
+- Summary: 점검 시각의 출입 기록 박스와 연결선 추가 및 화면 확인
+- Artifacts: https://www.figma.com/board/HLgG2slk4JV3YBUw9WrxeJ/?node-id=588-6685
+- Evidence: FigJam node 588:6685, connector 588:6688
+### 18:57 KST — MODIFIED
+- Task: FigJam 절정 1 이어 쓰기
+- Summary: 출입 수단의 인계 기록 박스와 연결선 추가 및 화면 확인
+- Artifacts: https://www.figma.com/board/HLgG2slk4JV3YBUw9WrxeJ/?node-id=589-6690
+- Evidence: FigJam node 589:6690, connector 589:6693
+### 19:00 KST — MODIFIED
+- Task: FigJam 절정 1 이어 쓰기
+- Summary: 인계 기록의 범위 박스와 연결선 추가 및 화면 확인
+- Artifacts: https://www.figma.com/board/HLgG2slk4JV3YBUw9WrxeJ/?node-id=591-6695
+- Evidence: FigJam node 591:6695, connector 591:6698
+### 19:06 KST — MODIFIED
+- Task: FigJam 시간별 기록
+- Summary: 검증된 절정 1 동선과 현장 조사 37개 박스 기록
+- Artifacts: C:\AleFrontier\docs\obsidian-updates\FIGJAM_HOURLY_WORK_LOG.md
+- Evidence: FigJam nodes 555:6491 through 591:6695
+### 19:06 KST — VERIFIED
+- Task: FigJam 시간별 기록
+- Summary: harness_check.ps1 exit code 0
+- Artifacts: C:\AleFrontier\docs\obsidian-updates\FIGJAM_HOURLY_WORK_LOG.md
+- Evidence: exit code 0
+### 19:08 KST — VERIFIED
+- Task: FigJam 시간별 기록
+- Summary: verify.ps1 exit code 0
+- Artifacts: C:\AleFrontier\docs\obsidian-updates\FIGJAM_HOURLY_WORK_LOG.md
+- Evidence: exit code 0
+### 19:19 KST — MODIFIED
+- Task: FigJam 절정 1 이어 쓰기
+- Summary: 현장의 인물 자유 입력 질문 박스와 연결선 추가 및 화면 확인
+- Artifacts: https://www.figma.com/board/HLgG2slk4JV3YBUw9WrxeJ/?node-id=594-6700
+- Evidence: FigJam node 594:6700, connector 594:6703
+### 19:22 KST — MODIFIED
+- Task: FigJam 절정 1 이어 쓰기
+- Summary: 인물 확인 대상 자유 입력 응답 박스와 연결선 추가 및 화면 확인
+- Artifacts: https://www.figma.com/board/HLgG2slk4JV3YBUw9WrxeJ/?node-id=596-6705
+- Evidence: FigJam node 596:6705, connector 596:6708
+### 19:24 KST — MODIFIED
+- Task: FigJam 절정 1 이어 쓰기
+- Summary: 현장의 인물 확인 분기 박스와 연결선 추가 및 화면 확인
+- Artifacts: https://www.figma.com/board/HLgG2slk4JV3YBUw9WrxeJ/?node-id=597-6710
+- Evidence: FigJam node 597:6710, connector 597:6713
+### 19:26 KST — MODIFIED
+- Task: FigJam 현장 인물 확인 다섯 경로
+- Summary: 다섯 조사 경로의 연두색 박스 각 1개와 분기 연결선 생성 및 확인
+- Artifacts: https://www.figma.com/board/HLgG2slk4JV3YBUw9WrxeJ/?node-id=597-6710
+- Evidence: FigJam nodes 598:6715 598:6722 598:6729 598:6736 598:6743; five connectors
+### 19:28 KST — MODIFIED
+- Task: FigJam 현장 인물 확인 경로 확장
+- Summary: 다섯 경로의 두 번째 연두색 박스 및 연결선 추가
+- Artifacts: https://www.figma.com/board/HLgG2slk4JV3YBUw9WrxeJ/?node-id=599-6740
+- Evidence: FigJam nodes 599:6740 599:6747 599:6754 599:6761 599:6768; five connectors
+### 19:30 KST — MODIFIED
+- Task: FigJam 현장 인물 확인 경로 확장
+- Summary: 다섯 경로의 세 번째 연두색 박스 및 연결선 추가
+- Artifacts: https://www.figma.com/board/HLgG2slk4JV3YBUw9WrxeJ/?node-id=600-6765
+- Evidence: FigJam nodes 600:6765 600:6772 600:6779 600:6786 600:6793; five connectors
+### 19:33 KST — MODIFIED
+- Task: FigJam 현장 인물 확인 합류
+- Summary: 다섯 경로의 인물 확인 결과 합류 박스와 연결선 추가 및 확인
+- Artifacts: https://www.figma.com/board/HLgG2slk4JV3YBUw9WrxeJ/?node-id=601-6790
+- Evidence: FigJam node 601:6790, connectors 601:6793 601:6797 601:6801 601:6805 601:6809
+### 19:37 KST — MODIFIED
+- Task: FigJam 절정 1 이어 쓰기
+- Summary: 기억나지 않는 점검 박스와 연결선 추가 및 화면 확인
+- Artifacts: https://www.figma.com/board/HLgG2slk4JV3YBUw9WrxeJ/?node-id=602-6810
+- Evidence: FigJam node 602:6810, connector 602:6813
+### 19:39 KST — MODIFIED
+- Task: FigJam 절정 1 이어 쓰기
+- Summary: 다른 날짜의 점검 박스와 연결선 추가 및 화면 확인
+- Artifacts: https://www.figma.com/board/HLgG2slk4JV3YBUw9WrxeJ/?node-id=603-6815
+- Evidence: FigJam node 603:6815, connector 603:6818
+### 19:41 KST — MODIFIED
+- Task: FigJam 절정 1 이어 쓰기
+- Summary: 반복된 점검 기록 박스와 연결선 추가 및 화면 확인
+- Artifacts: https://www.figma.com/board/HLgG2slk4JV3YBUw9WrxeJ/?node-id=604-6820
+- Evidence: FigJam node 604:6820, connector 604:6823
+### 19:43 KST — MODIFIED
+- Task: FigJam 절정 1 이어 쓰기
+- Summary: 근무표와 점검 지시 박스와 연결선 추가 및 화면 확인
+- Artifacts: https://www.figma.com/board/HLgG2slk4JV3YBUw9WrxeJ/?node-id=605-6825
+- Evidence: FigJam node 605:6825, connector 605:6828
+### 19:45 KST — MODIFIED
+- Task: FigJam 절정 1 이어 쓰기
+- Summary: 근무표 밖의 날짜 박스와 연결선 추가 및 화면 확인
+- Artifacts: https://www.figma.com/board/HLgG2slk4JV3YBUw9WrxeJ/?node-id=606-6830
+- Evidence: FigJam node 606:6830, connector 606:6833
+### 19:47 KST — MODIFIED
+- Task: FigJam 절정 1 이어 쓰기
+- Summary: 근무표의 차이 자유 입력 질문 박스와 연결선 추가 및 화면 확인
+- Artifacts: https://www.figma.com/board/HLgG2slk4JV3YBUw9WrxeJ/?node-id=608-6835
+- Evidence: FigJam node 608:6835, connector 608:6838
+### 19:50 KST — MODIFIED
+- Task: FigJam 절정 1 이어 쓰기
+- Summary: 근무 기록 확인 대상 자유 입력 응답 박스와 연결선 추가 및 화면 확인
+- Artifacts: https://www.figma.com/board/HLgG2slk4JV3YBUw9WrxeJ/?node-id=610-6840
+- Evidence: FigJam node 610:6840, connector 610:6843
+### 19:52 KST — MODIFIED
+- Task: FigJam 절정 1 이어 쓰기
+- Summary: 근무 기록의 차이 확인 분기 박스와 연결선 추가 및 화면 확인
+- Artifacts: https://www.figma.com/board/HLgG2slk4JV3YBUw9WrxeJ/?node-id=611-6845
+- Evidence: FigJam node 611:6845, connector 611:6848
+### 19:53 KST — MODIFIED
+- Task: FigJam 근무 기록 차이 다섯 경로
+- Summary: 다섯 조사 경로의 연두색 박스 각 1개와 분기 연결선 생성 및 확인
+- Artifacts: https://www.figma.com/board/HLgG2slk4JV3YBUw9WrxeJ/?node-id=611-6845
+- Evidence: FigJam nodes 612:6850 612:6857 612:6864 612:6871 612:6878; five connectors
+### 20:21 KST — MODIFIED
+- Task: FigJam 시간별 기록
+- Summary: 검증된 현장 인물과 근무 기록 차이 조사 32개 박스 기록
+- Artifacts: C:\AleFrontier\docs\obsidian-updates\FIGJAM_HOURLY_WORK_LOG.md
+- Evidence: FigJam nodes 594:6700 through 612:6878
+### 20:21 KST — VERIFIED
+- Task: FigJam 시간별 기록
+- Summary: harness_check.ps1 exit code 0
+- Artifacts: C:\AleFrontier\docs\obsidian-updates\FIGJAM_HOURLY_WORK_LOG.md
+- Evidence: exit code 0
+### 20:24 KST — VERIFIED
+- Task: FigJam 시간별 기록
+- Summary: verify.ps1 exit code 0
+- Artifacts: C:\AleFrontier\docs\obsidian-updates\FIGJAM_HOURLY_WORK_LOG.md
+- Evidence: exit code 0
+### 20:25 KST — MODIFIED
+- Task: FigJam 근무 기록 차이 경로 확장
+- Summary: 다섯 경로의 두 번째 연두색 박스 및 연결선 추가
+- Artifacts: https://www.figma.com/board/HLgG2slk4JV3YBUw9WrxeJ/?node-id=615-6875
+- Evidence: FigJam nodes 615:6875 615:6882 615:6889 615:6896 615:6903; five connectors
+### 20:27 KST — MODIFIED
+- Task: FigJam 근무 기록 차이 경로 확장
+- Summary: 다섯 경로의 세 번째 연두색 박스 및 연결선 추가
+- Artifacts: https://www.figma.com/board/HLgG2slk4JV3YBUw9WrxeJ/?node-id=616-6900
+- Evidence: FigJam nodes 616:6900 616:6907 616:6914 616:6921 616:6928; five connectors
+### 20:30 KST — MODIFIED
+- Task: FigJam 근무 기록 차이 조사 합류
+- Summary: 다섯 경로의 조사 결과 합류 박스와 연결선 추가 및 확인
+- Artifacts: https://www.figma.com/board/HLgG2slk4JV3YBUw9WrxeJ/?node-id=617-6925
+- Evidence: FigJam node 617:6925, connectors 617:6928 617:6932 617:6936 617:6940 617:6944
+### 20:33 KST — MODIFIED
+- Task: FigJam 절정 1 이어 쓰기
+- Summary: 다른 날짜의 차이 박스와 연결선 추가 및 화면 확인
+- Artifacts: https://www.figma.com/board/HLgG2slk4JV3YBUw9WrxeJ/?node-id=618-6942
+- Evidence: FigJam node 618:6942, connector 618:6945
+### 20:35 KST — MODIFIED
+- Task: FigJam 절정 1 이어 쓰기
+- Summary: 두 기록의 보관 목록 박스와 연결선 추가 및 화면 확인
+- Artifacts: https://www.figma.com/board/HLgG2slk4JV3YBUw9WrxeJ/?node-id=619-6947
+- Evidence: FigJam node 619:6947, connector 619:6950
+### 20:37 KST — MODIFIED
+- Task: FigJam 절정 1 이어 쓰기
+- Summary: 같은 정리란 박스와 연결선 추가 및 화면 확인
+- Artifacts: https://www.figma.com/board/HLgG2slk4JV3YBUw9WrxeJ/?node-id=621-6952
+- Evidence: FigJam node 621:6952, connector 621:6955
+### 20:39 KST — MODIFIED
+- Task: FigJam 절정 1 이어 쓰기
+- Summary: 정리자가 받은 자료 박스와 연결선 추가 및 화면 확인
+- Artifacts: https://www.figma.com/board/HLgG2slk4JV3YBUw9WrxeJ/?node-id=622-6957
+- Evidence: FigJam node 622:6957, connector 622:6960
+### 20:41 KST — MODIFIED
+- Task: FigJam 절정 1 이어 쓰기
+- Summary: 두 날짜의 인계 목록 박스와 연결선 추가 및 화면 확인
+- Artifacts: https://www.figma.com/board/HLgG2slk4JV3YBUw9WrxeJ/?node-id=623-6962
+- Evidence: FigJam node 623:6962, connector 623:6965
+### 20:43 KST — MODIFIED
+- Task: FigJam 절정 1 이어 쓰기
+- Summary: 참조 문서의 원본 박스와 연결선 추가 및 화면 확인
+- Artifacts: https://www.figma.com/board/HLgG2slk4JV3YBUw9WrxeJ/?node-id=625-6967
+- Evidence: FigJam node 625:6967, connector 625:6970
+### 20:44 KST — MODIFIED
+- Task: FigJam 절정 1 이어 쓰기
+- Summary: 두 사본의 담당자 박스와 연결선 추가 및 화면 확인
+- Artifacts: https://www.figma.com/board/HLgG2slk4JV3YBUw9WrxeJ/?node-id=626-6972
+- Evidence: FigJam node 626:6972, connector 626:6975
+### 20:47 KST — MODIFIED
+- Task: FigJam 절정 1 이어 쓰기
+- Summary: 사본의 발신처 박스와 연결선 추가 및 화면 확인
+- Artifacts: https://www.figma.com/board/HLgG2slk4JV3YBUw9WrxeJ/?node-id=627-6977
+- Evidence: FigJam node 627:6977, connector 627:6980
+### 20:50 KST — MODIFIED
+- Task: FigJam 절정 1 이어 쓰기
+- Summary: 문서함의 이전 목록과 목록의 작성 시점 박스 및 연결선 추가와 화면 확인
+- Artifacts: https://www.figma.com/board/HLgG2slk4JV3YBUw9WrxeJ/?node-id=628-6982
+- Evidence: FigJam nodes 628:6982 628:6989, connectors 628:6985 628:6992
+### 21:46 KST — MODIFIED
+- Task: FigJam 시간별 기록
+- Summary: 검증된 근무 기록 차이와 공통 문서 조사 21개 박스 기록
+- Artifacts: C:\AleFrontier\docs\obsidian-updates\FIGJAM_HOURLY_WORK_LOG.md
+- Evidence: FigJam nodes 615:6875 through 628:6989
+### 21:50 KST — VERIFIED
+- Task: FigJam 시간별 기록
+- Summary: harness_check.ps1 exit code 0
+- Artifacts: C:\AleFrontier\docs\obsidian-updates\FIGJAM_HOURLY_WORK_LOG.md
+- Evidence: exit code 0
+### 21:56 KST — VERIFIED
+- Task: FigJam 시간별 기록
+- Summary: verify.ps1 exit code 0
+- Artifacts: C:\AleFrontier\docs\obsidian-updates\FIGJAM_HOURLY_WORK_LOG.md
+- Evidence: exit code 0
+### 22:39 KST — MODIFIED
+- Task: FigJam 절정 1 이어 쓰기
+- Summary: 막차 예정 시각 자유 입력 질문 박스와 연결선 추가 및 화면 확인
+- Artifacts: https://www.figma.com/board/HLgG2slk4JV3YBUw9WrxeJ/?node-id=632-6992
+- Evidence: FigJam node 632:6992, connector 632:6995
+### 22:44 KST — MODIFIED
+- Task: FigJam 절정 1 이어 쓰기
+- Summary: 예정 시각 확인 대상 자유 입력 응답 박스와 연결선 추가 및 화면 확인
+- Artifacts: https://www.figma.com/board/HLgG2slk4JV3YBUw9WrxeJ/?node-id=634-6997
+- Evidence: FigJam node 634:6997, connector 634:7000
+### 22:45 KST — MODIFIED
+- Task: FigJam 절정 1 이어 쓰기
+- Summary: 막차 예정 시각의 출처 분기 박스와 연결선 추가 및 화면 확인
+- Artifacts: https://www.figma.com/board/HLgG2slk4JV3YBUw9WrxeJ/?node-id=635-7002
+- Evidence: FigJam node 635:7002, connector 635:7005
+### 22:48 KST — MODIFIED
+- Task: FigJam 막차 예정 시각 다섯 경로
+- Summary: 다섯 조사 경로의 연두색 박스 각 1개와 분기 연결선 생성 및 확인
+- Artifacts: https://www.figma.com/board/HLgG2slk4JV3YBUw9WrxeJ/?node-id=635-7002
+- Evidence: FigJam nodes 637:7007 637:7014 637:7021 637:7028 637:7035; five connectors
+### 22:50 KST — MODIFIED
+- Task: FigJam 막차 예정 시각 경로 확장
+- Summary: 다섯 경로의 두 번째 연두색 박스 및 연결선 추가
+- Artifacts: https://www.figma.com/board/HLgG2slk4JV3YBUw9WrxeJ/?node-id=638-7032
+- Evidence: FigJam nodes 638:7032 638:7039 638:7046 638:7053 638:7060; five connectors
+### 22:51 KST — MODIFIED
+- Task: FigJam 막차 예정 시각 경로 확장
+- Summary: 다섯 경로의 세 번째 연두색 박스 및 연결선 추가
+- Artifacts: https://www.figma.com/board/HLgG2slk4JV3YBUw9WrxeJ/?node-id=639-7057
+- Evidence: FigJam nodes 639:7057 639:7064 639:7071 639:7078 639:7085; five connectors
+### 22:56 KST — MODIFIED
+- Task: FigJam 막차 예정 시각 조사 합류
+- Summary: 다섯 경로의 조사 결과 합류 박스와 연결선 추가 및 확인
+- Artifacts: https://www.figma.com/board/HLgG2slk4JV3YBUw9WrxeJ/?node-id=640-7082
+- Evidence: FigJam node 640:7082, connectors 640:7085 640:7089 640:7093 640:7097 640:7101
+### 22:58 KST — MODIFIED
+- Task: FigJam 절정 1 이어 쓰기
+- Summary: 목록에 남은 다른 날 박스와 합류점 연결 추가 및 화면 확인
+- Artifacts: https://www.figma.com/board/HLgG2slk4JV3YBUw9WrxeJ/?node-id=641-7099
+- Evidence: FigJam node 641:7099, connector 641:7102
+### 23:00 KST — MODIFIED
+- Task: FigJam 절정 1 이어 쓰기
+- Summary: 두 번째 날짜의 막차 박스와 연결선 추가 및 화면 확인
+- Artifacts: https://www.figma.com/board/HLgG2slk4JV3YBUw9WrxeJ/?node-id=644-7104
+- Evidence: FigJam node 644:7104, connector 644:7107
+### 23:01 KST — MODIFIED
+- Task: FigJam 절정 1 이어 쓰기
+- Summary: 같은 곳에서 온 두 항목 박스와 연결선 추가 및 화면 확인
+- Artifacts: https://www.figma.com/board/HLgG2slk4JV3YBUw9WrxeJ/?node-id=645-7109
+- Evidence: FigJam node 645:7109, connector 645:7112
+### 23:06 KST — MODIFIED
+- Task: FigJam 절정 1 이어 쓰기
+- Summary: 문서함에 남은 이전 일정 박스와 연결선 추가 및 화면 확인
+- Artifacts: https://www.figma.com/board/HLgG2slk4JV3YBUw9WrxeJ/?node-id=647-7114
+- Evidence: FigJam node 647:7114, connector 647:7117
+### 23:08 KST — MODIFIED
+- Task: FigJam 절정 1 이어 쓰기
+- Summary: 일정과 방문 기록 박스와 연결선 추가 및 화면 확인
+- Artifacts: https://www.figma.com/board/HLgG2slk4JV3YBUw9WrxeJ/?node-id=648-7119
+- Evidence: FigJam node 648:7119, connector 648:7122
+### 23:10 KST — MODIFIED
+- Task: FigJam 절정 1 이어 쓰기
+- Summary: 예정된 방문 자유 입력 질문 박스와 연결선 추가 및 화면 확인
+- Artifacts: https://www.figma.com/board/HLgG2slk4JV3YBUw9WrxeJ/?node-id=649-7124
+- Evidence: FigJam node 649:7124, connector 649:7127
+### 23:11 KST — MODIFIED
+- Task: FigJam 시간별 기록
+- Summary: 검증된 막차 예정 시각과 이전 일정 조사 25개 박스 기록
+- Artifacts: C:\AleFrontier\docs\obsidian-updates\FIGJAM_HOURLY_WORK_LOG.md
+- Evidence: FigJam nodes 632:6992 through 649:7124
+### 23:11 KST — VERIFIED
+- Task: FigJam 시간별 기록
+- Summary: harness_check.ps1 exit code 0
+- Artifacts: C:\AleFrontier\docs\obsidian-updates\FIGJAM_HOURLY_WORK_LOG.md
+- Evidence: exit code 0
+### 23:14 KST — VERIFIED
+- Task: FigJam 시간별 기록
+- Summary: verify.ps1 exit code 0
+- Artifacts: C:\AleFrontier\docs\obsidian-updates\FIGJAM_HOURLY_WORK_LOG.md
+- Evidence: exit code 0
+### 23:17 KST — MODIFIED
+- Task: FigJam 절정 1 이어 쓰기
+- Summary: 예정된 방문 확인 자유 입력 응답 박스와 연결선 추가 및 화면 확인
+- Artifacts: https://www.figma.com/board/HLgG2slk4JV3YBUw9WrxeJ/?node-id=651-7129
+- Evidence: FigJam node 651:7129, connector 651:7132
+
+## 2026-10-29
+
+### 14:29 KST — MODIFIED
+- Task: FigJam 시간별 기록
+- Summary: 검증된 예정된 방문 입력 응답 박스 1개 기록
+- Artifacts: C:\AleFrontier\docs\obsidian-updates\FIGJAM_HOURLY_WORK_LOG.md
+- Evidence: FigJam node 651:7129 connector 651:7132
+### 14:31 KST — VERIFIED
+- Task: FigJam 시간별 기록
+- Summary: harness_check.ps1 exit code 0
+- Artifacts: C:\AleFrontier\docs\obsidian-updates\FIGJAM_HOURLY_WORK_LOG.md
+- Evidence: exit code 0
+### 14:33 KST — VERIFIED
+- Task: FigJam 시간별 기록
+- Summary: verify.ps1 exit code 0
+- Artifacts: C:\AleFrontier\docs\obsidian-updates\FIGJAM_HOURLY_WORK_LOG.md
+- Evidence: exit code 0
+### 15:09 KST — MODIFIED
+- Task: FigJam 절정 1 이어 쓰기
+- Summary: 예정된 방문 확인 분기 박스와 연결선 추가 및 화면 확인
+- Artifacts: https://www.figma.com/board/HLgG2slk4JV3YBUw9WrxeJ/?node-id=654-7134
+- Evidence: FigJam node 654:7134, connector 654:7137
+### 15:17 KST — MODIFIED
+- Task: FigJam 예정된 방문 다섯 경로
+- Summary: 다섯 조사 경로의 연두색 박스 각 1개와 분기 연결선 생성 및 확인
+- Artifacts: https://www.figma.com/board/HLgG2slk4JV3YBUw9WrxeJ/?node-id=654-7134
+- Evidence: FigJam nodes 655:7139 655:7146 655:7153 655:7160 655:7167; five connectors
+### 15:33 KST — MODIFIED
+- Task: FigJam 예정된 방문 조사 이어 쓰기
+- Summary: 다섯 경로에 연두색 박스 각 1개와 연결선 추가
+- Artifacts: https://www.figma.com/board/HLgG2slk4JV3YBUw9WrxeJ/?node-id=657-7164
+- Evidence: FigJam nodes 657:7164 657:7171 657:7178 657:7185 657:7192; five connectors
+### 15:38 KST — MODIFIED
+- Task: FigJam 시간별 작업 기록
+- Summary: 예정된 방문 다섯 경로의 확인된 변경 기록
+- Artifacts: C:\AleFrontier\docs\obsidian-updates\FIGJAM_HOURLY_WORK_LOG.md
+- Evidence: FigJam nodes 654:7134, 655:7139-7167, 657:7164-7192 and ten connectors
+### 16:33 KST — VERIFIED
+- Task: FigJam 시간별 작업 기록
+- Summary: harness_check.ps1 통과, 종료 코드 0
+- Artifacts: C:\AleFrontier\docs\obsidian-updates\FIGJAM_HOURLY_WORK_LOG.md
+- Evidence: Harness check passed: 10 required artifacts and policy links verified.
+### 16:38 KST — VERIFIED
+- Task: FigJam 시간별 작업 기록
+- Summary: verify.ps1 통과, 종료 코드 0
+- Artifacts: C:\AleFrontier\docs\obsidian-updates\FIGJAM_HOURLY_WORK_LOG.md
+- Evidence: 294 passed, 1 warning; 18 passed, 1 deselected; isolated GUI 1 passed; AleFrontier verification passed.
+### 16:44 KST — MODIFIED
+- Task: FigJam 예정된 방문 다섯 경로 후속
+- Summary: 다섯 조사 경로에 연두색 박스 각 1개와 연결선 추가
+- Artifacts: https://www.figma.com/board/HLgG2slk4JV3YBUw9WrxeJ/?node-id=660-7189
+- Evidence: FigJam nodes 660:7189 660:7196 660:7203 660:7210 660:7217 and five connectors
+### 16:51 KST — MODIFIED
+- Task: FigJam 예정된 방문 조사 합류
+- Summary: 다섯 경로 합류 박스와 일정이 알려진 때 박스를 만들고 연결
+- Artifacts: https://www.figma.com/board/HLgG2slk4JV3YBUw9WrxeJ/?node-id=662-7214
+- Evidence: FigJam nodes 662:7214 662:7217 and six connectors
+### 17:03 KST — MODIFIED
+- Task: FigJam 일정 인지 경위
+- Summary: 일정이 적힌 수첩과 자유 입력 질문 박스를 추가하고 연결
+- Artifacts: https://www.figma.com/board/HLgG2slk4JV3YBUw9WrxeJ/?node-id=664-7239
+- Evidence: FigJam nodes 664:7236 664:7239 and connectors 664:7242 664:7246
+### 17:24 KST — MODIFIED
+- Task: FigJam 일정 전달 경위 분기
+- Summary: 자유 입력 응답과 분기, 다섯 경로 첫 장면 및 연결선 추가
+- Artifacts: https://www.figma.com/board/HLgG2slk4JV3YBUw9WrxeJ/?node-id=665-7249
+- Evidence: FigJam nodes 665:7246 665:7249 665:7252 665:7255 665:7258 665:7261 665:7264; seven connectors
+### 17:51 KST — MODIFIED
+- Task: FigJam 시간별 작업 기록
+- Summary: 방문 조사 합류와 일정 전달 분기 기록
+- Artifacts: C:\AleFrontier\docs\obsidian-updates\FIGJAM_HOURLY_WORK_LOG.md
+- Evidence: FigJam nodes 660:7189 through 665:7264; 20 connectors checked
+### 17:54 KST — VERIFIED
+- Task: FigJam 시간별 작업 기록
+- Summary: harness_check.ps1 통과, 종료 코드 0
+- Artifacts: C:\AleFrontier\docs\obsidian-updates\FIGJAM_HOURLY_WORK_LOG.md
+- Evidence: Harness check passed: 10 required artifacts and policy links verified.
+### 17:57 KST — VERIFIED
+- Task: FigJam 시간별 작업 기록
+- Summary: verify.ps1 통과, 종료 코드 0
+- Artifacts: C:\AleFrontier\docs\obsidian-updates\FIGJAM_HOURLY_WORK_LOG.md
+- Evidence: 294 passed, 1 warning; 18 passed, 1 deselected; isolated GUI 1 passed; AleFrontier verification passed.
+### 18:02 KST — MODIFIED
+- Task: FigJam 일정 전달 다섯 경로
+- Summary: 다섯 경로에 후속 연두색 박스 각 1개와 연결선 추가
+- Artifacts: https://www.figma.com/board/HLgG2slk4JV3YBUw9WrxeJ/?node-id=667-7281
+- Evidence: FigJam nodes 667:7281 667:7288 667:7295 667:7302 667:7309 and five connectors
+### 18:07 KST — MODIFIED
+- Task: FigJam 일정 전달 경위 조사 합류
+- Summary: 다섯 경로에 연두색 박스 각 1개와 합류 박스 및 연결선 추가
+- Artifacts: https://www.figma.com/board/HLgG2slk4JV3YBUw9WrxeJ/?node-id=669-7306
+- Evidence: FigJam nodes 669:7306 669:7309 669:7320 669:7331 669:7342 669:7353; ten connectors
+### 22:33 KST — MODIFIED
+- Task: FigJam 시간별 작업 기록
+- Summary: 일정 전달 경위 다섯 경로와 합류 기록
+- Artifacts: C:\AleFrontier\docs\obsidian-updates\FIGJAM_HOURLY_WORK_LOG.md
+- Evidence: FigJam nodes 667:7281 to 669:7353 and 15 verified connectors
+### 23:00 KST — VERIFIED
+- Task: FigJam 시간별 작업 기록
+- Summary: harness_check.ps1 통과, 종료 코드 0
+- Artifacts: C:\AleFrontier\docs\obsidian-updates\FIGJAM_HOURLY_WORK_LOG.md
+- Evidence: Harness check passed: 10 required artifacts and policy links verified.
+### 23:40 KST — VERIFIED
+- Task: FigJam 시간별 작업 기록
+- Summary: verify.ps1 통과, 종료 코드 0
+- Artifacts: C:\AleFrontier\docs\obsidian-updates\FIGJAM_HOURLY_WORK_LOG.md
+- Evidence: 294 passed, 1 warning; 18 passed, 1 deselected; isolated GUI 1 passed; AleFrontier verification passed.
+
+## 2026-10-30
+
+### 00:18 KST — MODIFIED
+- Task: FigJam 일정 전달 후속
+- Summary: 두 시점 사이와 목록의 수신 기록 박스 및 연결선 추가
+- Artifacts: https://www.figma.com/board/HLgG2slk4JV3YBUw9WrxeJ/?node-id=672-7348
+- Evidence: FigJam nodes 672:7348 672:7351 and connectors 672:7354 672:7358
+### 00:43 KST — MODIFIED
+- Task: FigJam 수신 기록 후속
+- Summary: 수신처에 남은 질문 박스와 연결선 추가
+- Artifacts: https://www.figma.com/board/HLgG2slk4JV3YBUw9WrxeJ/?node-id=675-7358
+- Evidence: FigJam node 675:7358 and connector 675:7361
+### 00:50 KST — MODIFIED
+- Task: FigJam 절정 1 마무리
+- Summary: 자유 입력과 다섯 조사 경로 각 3개, 합류와 절정 1 마지막 장면 추가
+- Artifacts: https://www.figma.com/board/HLgG2slk4JV3YBUw9WrxeJ/?node-id=679-7526
+- Evidence: FigJam nodes 679:7363 679:7370 679:7377 through 679:7526; 22 boxes and 26 connectors
+### 00:52 KST — MODIFIED
+- Task: FigJam 시간별 작업 기록
+- Summary: 절정 1 후속 조사와 마무리 기록
+- Artifacts: C:\AleFrontier\docs\obsidian-updates\FIGJAM_HOURLY_WORK_LOG.md
+- Evidence: 25 FigJam nodes and 29 connectors verified through node 679:7526
+### 01:36 KST — VERIFIED
+- Task: FigJam 시간별 작업 기록
+- Summary: harness_check.ps1 통과, 종료 코드 0
+- Artifacts: C:\AleFrontier\docs\obsidian-updates\FIGJAM_HOURLY_WORK_LOG.md
+- Evidence: Harness check passed: 10 required artifacts and policy links verified.
+### 02:33 KST — VERIFIED
+- Task: FigJam 시간별 작업 기록
+- Summary: verify.ps1 통과, 종료 코드 0
+- Artifacts: C:\AleFrontier\docs\obsidian-updates\FIGJAM_HOURLY_WORK_LOG.md
+- Evidence: 294 passed, 1 warning; 18 passed, 1 deselected; isolated GUI 1 passed; AleFrontier verification passed.
+
+## 2026-10-31
+
+### 20:51 KST — MODIFIED
+- Task: FigJam 절정 2 시작
+- Summary: 절정 2 시작과 도착한 이전 자료 박스 및 연결선 추가
+- Artifacts: https://www.figma.com/board/HLgG2slk4JV3YBUw9WrxeJ/?node-id=685-7485
+- Evidence: FigJam nodes 685:7485 685:7488 and connectors 685:7491 685:7495
+### 21:15 KST — MODIFIED
+- Task: FigJam 절정 1 구역 표시
+- Summary: 절정 1 전체 범위에 테두리와 절정 1 제목 추가
+- Artifacts: https://www.figma.com/board/HLgG2slk4JV3YBUw9WrxeJ/?node-id=687-7495
+- Evidence: FigJam section 687:7495 and text 687:7496
+### 21:17 KST — MODIFIED
+- Task: FigJam 절정 2 이전 사본
+- Summary: 사본에 적힌 일정과 자유 입력 질문 박스 및 연결선 추가
+- Artifacts: https://www.figma.com/board/HLgG2slk4JV3YBUw9WrxeJ/?node-id=690-7498
+- Evidence: FigJam nodes 690:7495 690:7498 and connectors 690:7501 690:7505
+### 21:27 KST — MODIFIED
+- Task: FigJam 절정 2 사본 시점 분기
+- Summary: 자유 입력 응답과 다섯 방향 분기 박스 및 연결선 추가
+- Artifacts: https://www.figma.com/board/HLgG2slk4JV3YBUw9WrxeJ/?node-id=691-7508
+- Evidence: FigJam nodes 691:7505 691:7508 and connectors 691:7511 691:7515
+### 21:28 KST — MODIFIED
+- Task: FigJam 이전 사본 시점 다섯 경로
+- Summary: 다섯 경로의 연두색 박스 각 1개와 분기 연결선 추가
+- Artifacts: https://www.figma.com/board/HLgG2slk4JV3YBUw9WrxeJ/?node-id=691-7508
+- Evidence: FigJam nodes 692:7515 692:7522 692:7529 692:7536 692:7543 and five connectors
+### 21:29 KST — MODIFIED
+- Task: FigJam 이전 사본 다섯 경로 후속
+- Summary: 다섯 경로의 연두색 박스 각 1개와 이전 박스 연결선 추가
+- Artifacts: https://www.figma.com/board/HLgG2slk4JV3YBUw9WrxeJ/?node-id=693-7540
+- Evidence: FigJam nodes 693:7540 693:7547 693:7554 693:7561 693:7568 and five connectors
+### 21:30 KST — MODIFIED
+- Task: FigJam 이전 사본 다섯 경로 세 번째 장면
+- Summary: 다섯 경로의 연두색 박스 각 1개와 연결선 추가
+- Artifacts: https://www.figma.com/board/HLgG2slk4JV3YBUw9WrxeJ/?node-id=694-7565
+- Evidence: FigJam nodes 694:7565 694:7572 694:7579 694:7586 694:7593 and five connectors
+### 21:32 KST — MODIFIED
+- Task: FigJam 이전 사본 시점 조사 합류
+- Summary: 다섯 경로 합류와 시간선 위의 두 기록 박스 및 연결선 추가
+- Artifacts: https://www.figma.com/board/HLgG2slk4JV3YBUw9WrxeJ/?node-id=695-7590
+- Evidence: FigJam nodes 695:7590 695:7593 and six connectors
+### 21:34 KST — MODIFIED
+- Task: FigJam 절정 2 예정된 동선
+- Summary: 예정과 실제의 대조 및 자유 입력 질문 박스와 연결선 추가
+- Artifacts: https://www.figma.com/board/HLgG2slk4JV3YBUw9WrxeJ/?node-id=697-7615
+- Evidence: FigJam nodes 697:7612 697:7615 and connectors 697:7618 697:7622
+### 21:35 KST — MODIFIED
+- Task: FigJam 절정 2 예정된 동선 분기
+- Summary: 자유 입력 응답과 예정된 동선 확인 분기 및 연결선 추가
+- Artifacts: https://www.figma.com/board/HLgG2slk4JV3YBUw9WrxeJ/?node-id=698-7625
+- Evidence: FigJam nodes 698:7622 698:7625 and connectors 698:7628 698:7632
+### 21:56 KST — MODIFIED
+- Task: FigJam 시간별 작업 기록
+- Summary: 절정 1 구역 표시와 절정 2 이전 사본 조사 기록
+- Artifacts: C:\AleFrontier\docs\obsidian-updates\FIGJAM_HOURLY_WORK_LOG.md
+- Evidence: FigJam nodes 685:7485 through 698:7625 and section 687:7495
+### 21:57 KST — VERIFIED
+- Task: FigJam 시간별 작업 기록
+- Summary: harness_check.ps1 통과, 종료 코드 0
+- Artifacts: C:\AleFrontier\docs\obsidian-updates\FIGJAM_HOURLY_WORK_LOG.md
+- Evidence: Harness check passed: 10 required artifacts and policy links verified.
+### 21:59 KST — VERIFIED
+- Task: FigJam 시간별 작업 기록
+- Summary: verify.ps1 통과, 종료 코드 0
+- Artifacts: C:\AleFrontier\docs\obsidian-updates\FIGJAM_HOURLY_WORK_LOG.md
+- Evidence: 294 passed, 1 warning; 18 passed, 1 deselected; isolated GUI 1 passed; AleFrontier verification passed.
+### 21:59 KST — MODIFIED
+- Task: FigJam 예정된 동선 다섯 경로
+- Summary: 다섯 경로의 연두색 박스 각 1개와 분기 연결선 추가
+- Artifacts: https://www.figma.com/board/HLgG2slk4JV3YBUw9WrxeJ/?node-id=698-7625
+- Evidence: FigJam nodes 702:7632 702:7639 702:7646 702:7653 702:7660 and five connectors
+### 22:01 KST — MODIFIED
+- Task: FigJam 예정된 동선 다섯 경로 후속
+- Summary: 다섯 경로에 연두색 박스 각 1개와 연결선 추가
+- Artifacts: https://www.figma.com/board/HLgG2slk4JV3YBUw9WrxeJ/?node-id=703-7657
+- Evidence: FigJam nodes 703:7657 703:7664 703:7671 703:7678 703:7685 and five connectors
+### 22:03 KST — MODIFIED
+- Task: FigJam 예정된 동선 다섯 경로 세 번째 장면
+- Summary: 다섯 경로의 연두색 박스 각 1개와 연결선 추가
+- Artifacts: https://www.figma.com/board/HLgG2slk4JV3YBUw9WrxeJ/?node-id=704-7682
+- Evidence: FigJam nodes 704:7682 704:7689 704:7696 704:7703 704:7710 and five connectors
+### 22:05 KST — MODIFIED
+- Task: FigJam 예정된 동선 조사 합류
+- Summary: 다섯 경로 합류와 일치보다 앞선 날짜 박스 및 연결선 추가
+- Artifacts: https://www.figma.com/board/HLgG2slk4JV3YBUw9WrxeJ/?node-id=705-7707
+- Evidence: FigJam nodes 705:7707 705:7710 and six connectors
+### 22:06 KST — MODIFIED
+- Task: FigJam 절정 2 반복된 일치
+- Summary: 두 번째 날짜의 비교와 자유 입력 질문 박스 및 연결선 추가
+- Artifacts: https://www.figma.com/board/HLgG2slk4JV3YBUw9WrxeJ/?node-id=706-7732
+- Evidence: FigJam nodes 706:7729 706:7732 and connectors 706:7735 706:7739
+### 22:07 KST — MODIFIED
+- Task: FigJam 절정 2 반복 일치 분기
+- Summary: 자유 입력 응답과 반복된 일치 확인 분기 및 연결선 추가
+- Artifacts: https://www.figma.com/board/HLgG2slk4JV3YBUw9WrxeJ/?node-id=707-7742
+- Evidence: FigJam nodes 707:7739 707:7742 and connectors 707:7745 707:7749
+### 22:09 KST — MODIFIED
+- Task: FigJam 반복된 일치 다섯 경로
+- Summary: 다섯 경로의 연두색 박스 각 1개와 분기 연결선 추가
+- Artifacts: https://www.figma.com/board/HLgG2slk4JV3YBUw9WrxeJ/?node-id=707-7742
+- Evidence: FigJam nodes 708:7749 708:7756 708:7763 708:7770 708:7777 and five connectors
+### 22:10 KST — MODIFIED
+- Task: FigJam 반복된 일치 다섯 경로 후속
+- Summary: 다섯 경로에 연두색 후속 박스 각 1개와 연결선 추가
+- Artifacts: https://www.figma.com/board/HLgG2slk4JV3YBUw9WrxeJ/?node-id=709-7774
+- Evidence: FigJam nodes 709:7774 709:7781 709:7788 709:7795 709:7802 and five connectors
+### 22:11 KST — MODIFIED
+- Task: FigJam 반복된 일치 다섯 경로 세 번째 장면
+- Summary: 다섯 경로의 연두색 박스 각 1개와 연결선 추가
+- Artifacts: https://www.figma.com/board/HLgG2slk4JV3YBUw9WrxeJ/?node-id=710-7799
+- Evidence: FigJam nodes 710:7799 710:7806 710:7813 710:7820 710:7827 and five connectors
+### 22:13 KST — MODIFIED
+- Task: FigJam 반복된 일치 조사 합류
+- Summary: 다섯 경로 합류와 반복이 보여 주는 범위 박스 및 연결선 추가
+- Artifacts: https://www.figma.com/board/HLgG2slk4JV3YBUw9WrxeJ/?node-id=711-7824
+- Evidence: FigJam nodes 711:7824 711:7827 and six connectors
+### 22:15 KST — MODIFIED
+- Task: FigJam 절정 2 목록의 용도
+- Summary: 목록의 분류 항목과 자유 입력 질문 박스 및 연결선 추가
+- Artifacts: https://www.figma.com/board/HLgG2slk4JV3YBUw9WrxeJ/?node-id=712-7849
+- Evidence: FigJam nodes 712:7846 712:7849 and connectors 712:7852 712:7856
+### 22:17 KST — MODIFIED
+- Task: FigJam 절정 2 목록 용도 분기
+- Summary: 자유 입력 응답과 목록의 용도 확인 분기 및 연결선 추가
+- Artifacts: https://www.figma.com/board/HLgG2slk4JV3YBUw9WrxeJ/?node-id=714-7859
+- Evidence: FigJam nodes 714:7856 714:7859 and connectors 714:7862 714:7866
+### 22:22 KST — MODIFIED
+- Task: FigJam 목록 용도 다섯 경로
+- Summary: 다섯 경로의 연두색 박스 각 1개와 분기 연결선 추가
+- Artifacts: https://www.figma.com/board/HLgG2slk4JV3YBUw9WrxeJ/?node-id=714-7859
+- Evidence: FigJam nodes 715:7866 715:7873 715:7880 715:7887 715:7894 and five connectors
+### 22:23 KST — MODIFIED
+- Task: FigJam 목록 용도 다섯 경로 후속
+- Summary: 다섯 경로에 연두색 후속 박스 각 1개와 연결선 추가
+- Artifacts: https://www.figma.com/board/HLgG2slk4JV3YBUw9WrxeJ/?node-id=716-7891
+- Evidence: FigJam nodes 716:7891 716:7898 716:7905 716:7912 716:7919 and five connectors
+### 22:24 KST — MODIFIED
+- Task: FigJam 목록 용도 조사 합류
+- Summary: 다섯 경로에 연두색 박스 각 1개와 조사 결과 합류 및 연결선 추가
+- Artifacts: https://www.figma.com/board/HLgG2slk4JV3YBUw9WrxeJ/?node-id=717-7916
+- Evidence: FigJam nodes 717:7916 717:7919 717:7930 717:7941 717:7952 717:7963 and ten connectors
+### 22:25 KST — MODIFIED
+- Task: FigJam 목록 설명과 일정
+- Summary: 설명과 일정의 관계 박스와 연결선 추가
+- Artifacts: https://www.figma.com/board/HLgG2slk4JV3YBUw9WrxeJ/?node-id=718-7958
+- Evidence: FigJam node 718:7958 and connector 718:7961
+### 22:26 KST — MODIFIED
+- Task: FigJam 절정 2 목록의 대상
+- Summary: 목록의 대상과 자유 입력 질문 박스 및 연결선 추가
+- Artifacts: https://www.figma.com/board/HLgG2slk4JV3YBUw9WrxeJ/?node-id=719-7966
+- Evidence: FigJam nodes 719:7963 719:7966 and connectors 719:7969 719:7973
+### 22:29 KST — MODIFIED
+- Task: FigJam 절정 2 목록 대상 분기
+- Summary: 자유 입력 응답과 목록의 대상 확인 분기 및 연결선 추가
+- Artifacts: https://www.figma.com/board/HLgG2slk4JV3YBUw9WrxeJ/?node-id=720-7976
+- Evidence: FigJam nodes 720:7973 720:7976 and connectors 720:7979 720:7983
+### 22:30 KST — MODIFIED
+- Task: FigJam 목록 대상 다섯 경로
+- Summary: 다섯 경로의 연두색 박스 각 1개와 분기 연결선 추가
+- Artifacts: https://www.figma.com/board/HLgG2slk4JV3YBUw9WrxeJ/?node-id=720-7976
+- Evidence: FigJam nodes 721:7983 721:7990 721:7997 721:8004 721:8011 and five connectors
+### 22:38 KST — MODIFIED
+- Task: FigJam 목록 대상 다섯 경로 후속
+- Summary: 다섯 경로에 연두색 후속 박스 각 1개와 연결선 추가
+- Artifacts: https://www.figma.com/board/HLgG2slk4JV3YBUw9WrxeJ/?node-id=722-8008
+- Evidence: FigJam nodes 722:8008 722:8015 722:8022 722:8029 722:8036 and five connectors
+### 22:45 KST — MODIFIED
+- Task: FigJam 목록 대상 다섯 경로 세 번째 장면
+- Summary: 다섯 경로의 연두색 박스 각 1개와 연결선 추가
+- Artifacts: https://www.figma.com/board/HLgG2slk4JV3YBUw9WrxeJ/?node-id=724-8033
+- Evidence: FigJam nodes 724:8033 724:8040 724:8047 724:8054 724:8061 and five connectors
+### 22:57 KST — MODIFIED
+- Task: FigJam 목록 대상 조사 합류
+- Summary: 다섯 경로 합류와 목록에 이어진 날짜들 박스 및 연결선 추가
+- Artifacts: https://www.figma.com/board/HLgG2slk4JV3YBUw9WrxeJ/?node-id=726-8058
+- Evidence: FigJam nodes 726:8058 726:8061 and six connectors
+### 22:59 KST — MODIFIED
+- Task: FigJam 시간별 작업 기록
+- Summary: 절정 2 동선과 목록 대상 조사 기록
+- Artifacts: C:\AleFrontier\docs\obsidian-updates\FIGJAM_HOURLY_WORK_LOG.md
+- Evidence: 80 boxes and 96 connectors verified through FigJam node 726:8061
+### 22:59 KST — VERIFIED
+- Task: FigJam 시간별 작업 기록
+- Summary: harness_check.ps1 통과, 종료 코드 0
+- Artifacts: C:\AleFrontier\docs\obsidian-updates\FIGJAM_HOURLY_WORK_LOG.md
+- Evidence: Harness check passed: 10 required artifacts and policy links verified.
+### 23:01 KST — VERIFIED
+- Task: FigJam 시간별 작업 기록
+- Summary: verify.ps1 통과, 종료 코드 0
+- Artifacts: C:\AleFrontier\docs\obsidian-updates\FIGJAM_HOURLY_WORK_LOG.md
+- Evidence: 294 passed, 1 warning; 18 passed, 1 deselected; isolated GUI 1 passed; AleFrontier verification passed.
+### 23:02 KST — MODIFIED
+- Task: FigJam 절정 2 날짜별 대상
+- Summary: 날짜를 잇는 기준과 자유 입력 질문 박스 및 연결선 추가
+- Artifacts: https://www.figma.com/board/HLgG2slk4JV3YBUw9WrxeJ/?node-id=729-8083
+- Evidence: FigJam nodes 729:8080 729:8083 and connectors 729:8086 729:8090
+### 23:03 KST — MODIFIED
+- Task: FigJam 절정 2 날짜별 대상 분기
+- Summary: 자유 입력 응답과 날짜별 대상 확인 분기 및 연결선 추가
+- Artifacts: https://www.figma.com/board/HLgG2slk4JV3YBUw9WrxeJ/?node-id=730-8093
+- Evidence: FigJam nodes 730:8090 730:8093 and connectors 730:8096 730:8100
+### 23:06 KST — MODIFIED
+- Task: FigJam 날짜별 대상 다섯 경로
+- Summary: 다섯 경로의 연두색 박스 각 1개와 분기 연결선 추가
+- Artifacts: https://www.figma.com/board/HLgG2slk4JV3YBUw9WrxeJ/?node-id=730-8093
+- Evidence: FigJam nodes 731:8100 731:8107 731:8114 731:8121 731:8128 and five connectors
+### 23:07 KST — MODIFIED
+- Task: FigJam 날짜별 대상 다섯 경로 후속
+- Summary: 다섯 경로에 연두색 후속 박스 각 1개와 연결선 추가
+- Artifacts: https://www.figma.com/board/HLgG2slk4JV3YBUw9WrxeJ/?node-id=732-8125
+- Evidence: FigJam nodes 732:8125 732:8132 732:8139 732:8146 732:8153 and five connectors
+### 23:10 KST — MODIFIED
+- Task: FigJam 날짜별 대상 다섯 경로 세 번째 장면
+- Summary: 다섯 경로의 연두색 박스 각 1개와 연결선 추가
+- Artifacts: https://www.figma.com/board/HLgG2slk4JV3YBUw9WrxeJ/?node-id=734-8150
+- Evidence: FigJam nodes 734:8150 734:8157 734:8164 734:8171 734:8178 and five connectors
+### 23:36 KST — MODIFIED
+- Task: FigJam 날짜별 대상 조사 합류
+- Summary: 다섯 경로 합류와 확인된 날짜의 범위 박스 및 연결선 추가
+- Artifacts: https://www.figma.com/board/HLgG2slk4JV3YBUw9WrxeJ/?node-id=735-8175
+- Evidence: FigJam nodes 735:8175 735:8178 and six connectors
+### 23:45 KST — MODIFIED
+- Task: FigJam 절정 2 기록된 하루
+- Summary: 목록 밖의 하루와 자유 입력 질문 박스 및 연결선 추가
+- Artifacts: https://www.figma.com/board/HLgG2slk4JV3YBUw9WrxeJ/?node-id=737-8200
+- Evidence: FigJam nodes 737:8197 737:8200 and connectors 737:8203 737:8207
+
+## 2026-11-01
+
+### 00:03 KST — MODIFIED
+- Task: FigJam 시간별 작업 기록
+- Summary: 절정 2 날짜별 대상과 기록된 하루 변경 기록
+- Artifacts: C:\AleFrontier\docs\obsidian-updates\FIGJAM_HOURLY_WORK_LOG.md
+- Evidence: 23 boxes and 27 connector endpoints verified through FigJam node 737:8200
+### 00:11 KST — VERIFIED
+- Task: FigJam 시간별 작업 기록
+- Summary: harness_check.ps1 통과, 종료 코드 0
+- Artifacts: C:\AleFrontier\docs\obsidian-updates\FIGJAM_HOURLY_WORK_LOG.md
+- Evidence: Harness check passed: 10 required artifacts and policy links verified.
+### 00:16 KST — VERIFIED
+- Task: FigJam 시간별 작업 기록
+- Summary: verify.ps1 통과, 종료 코드 0
+- Artifacts: C:\AleFrontier\docs\obsidian-updates\FIGJAM_HOURLY_WORK_LOG.md
+- Evidence: 294 passed, 1 warning; 18 passed, 1 deselected; isolated GUI 1 passed; AleFrontier verification passed.
+### 00:17 KST — MODIFIED
+- Task: FigJam 절정 2 기록된 하루 분기
+- Summary: 자유 입력 응답과 기록된 하루 확인 분기 및 연결선 추가
+- Artifacts: https://www.figma.com/board/HLgG2slk4JV3YBUw9WrxeJ/?node-id=739-8210
+- Evidence: FigJam nodes 739:8207 739:8210 and connectors 739:8213 739:8217
+### 00:19 KST — MODIFIED
+- Task: FigJam 기록된 하루 다섯 경로
+- Summary: 다섯 경로의 연두색 박스 각 1개와 분기 연결선 추가
+- Artifacts: https://www.figma.com/board/HLgG2slk4JV3YBUw9WrxeJ/?node-id=739-8210
+- Evidence: FigJam nodes 740:8217 740:8224 740:8231 740:8238 740:8245 and five connectors
+### 00:22 KST — MODIFIED
+- Task: FigJam 기록된 하루 다섯 경로 후속
+- Summary: 다섯 경로에 연두색 후속 박스 각 1개와 연결선 추가
+- Artifacts: https://www.figma.com/board/HLgG2slk4JV3YBUw9WrxeJ/?node-id=741-8242
+- Evidence: FigJam nodes 741:8242 741:8249 741:8256 741:8263 741:8270 and five connectors
+### 00:29 KST — MODIFIED
+- Task: FigJam 기록된 하루 조사 합류
+- Summary: 다섯 경로에 연두색 박스 각 1개와 조사 결과 합류 및 연결선 추가
+- Artifacts: https://www.figma.com/board/HLgG2slk4JV3YBUw9WrxeJ/?node-id=742-8267
+- Evidence: FigJam nodes 742:8267 742:8270 742:8281 742:8292 742:8303 742:8314 and ten connectors
+### 00:33 KST — MODIFIED
+- Task: FigJam 절정 2 목록의 기록 범위
+- Summary: 하루를 나누는 항목과 자유 입력 질문 박스 및 연결선 추가
+- Artifacts: https://www.figma.com/board/HLgG2slk4JV3YBUw9WrxeJ/?node-id=744-8312
+- Evidence: FigJam nodes 744:8309 744:8312 and connectors 744:8315 744:8319
+### 00:36 KST — MODIFIED
+- Task: FigJam 절정 2 목록 기록 범위 분기
+- Summary: 자유 입력 응답과 목록 기록 범위 확인 분기 및 연결선 추가
+- Artifacts: https://www.figma.com/board/HLgG2slk4JV3YBUw9WrxeJ/?node-id=745-8322
+- Evidence: FigJam nodes 745:8319 745:8322 and connectors 745:8325 745:8329
+### 00:46 KST — MODIFIED
+- Task: FigJam 목록 기록 범위 다섯 경로
+- Summary: 다섯 경로의 연두색 박스 각 1개와 분기 연결선 추가
+- Artifacts: https://www.figma.com/board/HLgG2slk4JV3YBUw9WrxeJ/?node-id=745-8322
+- Evidence: FigJam nodes 747:8329 747:8336 747:8343 747:8350 747:8357 and five connectors
+### 00:46 KST — MODIFIED
+- Task: FigJam 목록 기록 범위 다섯 경로 후속
+- Summary: 다섯 경로에 연두색 후속 박스 각 1개와 연결선 추가
+- Artifacts: https://www.figma.com/board/HLgG2slk4JV3YBUw9WrxeJ/?node-id=747-8364
+- Evidence: FigJam nodes 747:8364 747:8371 747:8378 747:8385 747:8392 and five connectors
+### 00:48 KST — MODIFIED
+- Task: FigJam 목록 기록 범위 다섯 경로 세 번째 장면
+- Summary: 다섯 경로의 연두색 박스 각 1개와 연결선 추가
+- Artifacts: https://www.figma.com/board/HLgG2slk4JV3YBUw9WrxeJ/?node-id=748-8379
+- Evidence: FigJam nodes 748:8379 748:8386 748:8393 748:8400 748:8407 and five connectors
+### 00:50 KST — MODIFIED
+- Task: FigJam 목록 기록 범위 조사 합류
+- Summary: 다섯 경로 합류와 기록된 생활의 범위 박스 및 연결선 추가
+- Artifacts: https://www.figma.com/board/HLgG2slk4JV3YBUw9WrxeJ/?node-id=749-8404
+- Evidence: FigJam nodes 749:8404 749:8407 and six connectors
+### 00:55 KST — MODIFIED
+- Task: FigJam 절정 2 반복된 목록의 기준
+- Summary: 날짜마다 같은 칸과 자유 입력 질문 박스 및 연결선 추가
+- Artifacts: https://www.figma.com/board/HLgG2slk4JV3YBUw9WrxeJ/?node-id=750-8429
+- Evidence: FigJam nodes 750:8426 750:8429 and connectors 750:8432 750:8436
+### 00:56 KST — MODIFIED
+- Task: FigJam 절정 2 반복된 목록 기준 분기
+- Summary: 자유 입력 응답과 반복된 목록의 기준 확인 분기 및 연결선 추가
+- Artifacts: https://www.figma.com/board/HLgG2slk4JV3YBUw9WrxeJ/?node-id=752-8439
+- Evidence: FigJam nodes 752:8436 752:8439 and connectors 752:8442 752:8446
+### 00:59 KST — MODIFIED
+- Task: FigJam 반복된 목록 기준 다섯 경로
+- Summary: 다섯 경로의 연두색 박스 각 1개와 분기 연결선 추가
+- Artifacts: https://www.figma.com/board/HLgG2slk4JV3YBUw9WrxeJ/?node-id=752-8439
+- Evidence: FigJam nodes 753:8446 753:8453 753:8460 753:8467 753:8474 and five connectors
+### 01:00 KST — MODIFIED
+- Task: FigJam 시간별 작업 기록
+- Summary: 절정 2 하루 기록과 목록 작성 기준 조사 기록
+- Artifacts: C:\AleFrontier\docs\obsidian-updates\FIGJAM_HOURLY_WORK_LOG.md
+- Evidence: 48 boxes and 56 connector endpoints verified through FigJam node 753:8474
+### 01:00 KST — VERIFIED
+- Task: FigJam 시간별 작업 기록
+- Summary: harness_check.ps1 통과, 종료 코드 0
+- Artifacts: C:\AleFrontier\docs\obsidian-updates\FIGJAM_HOURLY_WORK_LOG.md
+- Evidence: Harness check passed: 10 required artifacts and policy links verified.
+### 01:02 KST — VERIFIED
+- Task: FigJam 시간별 작업 기록
+- Summary: verify.ps1 통과, 종료 코드 0
+- Artifacts: C:\AleFrontier\docs\obsidian-updates\FIGJAM_HOURLY_WORK_LOG.md
+- Evidence: 294 passed, 1 warning; 18 passed, 1 deselected; isolated GUI 1 passed; AleFrontier verification passed.
+### 01:03 KST — MODIFIED
+- Task: FigJam 반복된 목록 기준 다섯 경로 후속
+- Summary: 다섯 경로에 연두색 후속 박스 각 1개와 연결선 추가
+- Artifacts: https://www.figma.com/board/HLgG2slk4JV3YBUw9WrxeJ/?node-id=756-8471
+- Evidence: FigJam nodes 756:8471 756:8478 756:8485 756:8492 756:8499 and five connectors
+### 01:05 KST — MODIFIED
+- Task: FigJam 반복된 목록 기준 다섯 경로 세 번째 장면
+- Summary: 다섯 경로의 연두색 박스 각 1개와 연결선 추가
+- Artifacts: https://www.figma.com/board/HLgG2slk4JV3YBUw9WrxeJ/?node-id=758-8496
+- Evidence: FigJam nodes 758:8496 758:8503 758:8510 758:8517 758:8524 and five connectors
+### 01:08 KST — MODIFIED
+- Task: FigJam 반복된 목록 기준 조사 합류
+- Summary: 다섯 경로 합류와 기준이 적용된 일정 박스 및 연결선 추가
+- Artifacts: https://www.figma.com/board/HLgG2slk4JV3YBUw9WrxeJ/?node-id=760-8521
+- Evidence: FigJam nodes 760:8521 760:8524 and six connectors
+### 01:13 KST — MODIFIED
+- Task: FigJam 절정 2 행동보다 앞선 일정
+- Summary: 세 기록이 만나는 날과 자유 입력 질문 박스 및 연결선 추가
+- Artifacts: https://www.figma.com/board/HLgG2slk4JV3YBUw9WrxeJ/?node-id=761-8546
+- Evidence: FigJam nodes 761:8543 761:8546 and connectors 761:8549 761:8553
+### 01:14 KST — MODIFIED
+- Task: FigJam 절정 2 행동보다 앞선 일정 분기
+- Summary: 자유 입력 응답과 선행 일정 확인 분기 및 연결선 추가
+- Artifacts: https://www.figma.com/board/HLgG2slk4JV3YBUw9WrxeJ/?node-id=764-8556
+- Evidence: FigJam nodes 764:8553 764:8556 and connectors 764:8559 764:8563
+### 01:16 KST — MODIFIED
+- Task: FigJam 선행 일정 다섯 경로
+- Summary: 다섯 경로의 연두색 박스 각 1개와 분기 연결선 추가
+- Artifacts: https://www.figma.com/board/HLgG2slk4JV3YBUw9WrxeJ/?node-id=764-8556
+- Evidence: FigJam nodes 765:8563 765:8570 765:8577 765:8584 765:8591 and five connectors
+### 01:18 KST — MODIFIED
+- Task: FigJam 선행 일정 다섯 경로 후속
+- Summary: 다섯 경로에 연두색 후속 박스 각 1개와 연결선 추가
+- Artifacts: https://www.figma.com/board/HLgG2slk4JV3YBUw9WrxeJ/?node-id=766-8588
+- Evidence: FigJam nodes 766:8588 766:8595 766:8602 766:8609 766:8616 and five connectors
+### 01:24 KST — MODIFIED
+- Task: FigJam 선행 일정 조사 합류
+- Summary: 다섯 경로에 연두색 박스 각 1개와 조사 결과 합류 및 연결선 추가
+- Artifacts: https://www.figma.com/board/HLgG2slk4JV3YBUw9WrxeJ/?node-id=767-8613
+- Evidence: FigJam nodes 767:8613 767:8616 767:8627 767:8638 767:8649 767:8660 and ten connectors
+### 13:48 KST — MODIFIED
+- Task: FigJam 시간별 작업 기록
+- Summary: 절정 2 선행 일정 조사와 합류 기록
+- Artifacts: C:\AleFrontier\docs\obsidian-updates\FIGJAM_HOURLY_WORK_LOG.md
+- Evidence: 32 boxes and 40 connector endpoints verified through FigJam node 767:8613
+### 13:50 KST — VERIFIED
+- Task: FigJam 시간별 작업 기록
+- Summary: harness_check.ps1 통과, 종료 코드 0
+- Artifacts: C:\AleFrontier\docs\obsidian-updates\FIGJAM_HOURLY_WORK_LOG.md
+- Evidence: Harness check passed: 10 required artifacts and policy links verified.
+### 13:53 KST — VERIFIED
+- Task: FigJam 시간별 작업 기록
+- Summary: verify.ps1 통과, 종료 코드 0
+- Artifacts: C:\AleFrontier\docs\obsidian-updates\FIGJAM_HOURLY_WORK_LOG.md
+- Evidence: 294 passed, 1 warning; 18 passed, 1 deselected; isolated GUI 1 passed; AleFrontier verification passed.
+### 14:07 KST — MODIFIED
+- Task: FigJam 절정 2 내가 알기 전의 일정
+- Summary: 행동보다 먼저 남은 기록과 자유 입력 질문 박스 및 연결선 추가
+- Artifacts: https://www.figma.com/board/HLgG2slk4JV3YBUw9WrxeJ/?node-id=771-8658
+- Evidence: FigJam nodes 771:8655 771:8658 and connectors 771:8661 771:8665
+### 14:11 KST — MODIFIED
+- Task: FigJam 절정 2 일정 인지 시점 분기
+- Summary: 자유 입력 응답과 내가 알기 전의 일정 확인 분기 및 연결선 추가
+- Artifacts: https://www.figma.com/board/HLgG2slk4JV3YBUw9WrxeJ/?node-id=773-8668
+- Evidence: FigJam nodes 773:8665 773:8668 and connectors 773:8671 773:8675
+### 14:14 KST — MODIFIED
+- Task: FigJam 일정 인지 시점 다섯 경로
+- Summary: 다섯 경로의 연두색 박스 각 1개와 분기 연결선 추가
+- Artifacts: https://www.figma.com/board/HLgG2slk4JV3YBUw9WrxeJ/?node-id=773-8668
+- Evidence: FigJam nodes 775:8675 775:8682 775:8689 775:8696 775:8703 and five connectors
+### 14:30 KST — MODIFIED
+- Task: FigJam 일정 인지 시점 다섯 경로 후속
+- Summary: 다섯 경로에 연두색 후속 박스 각 1개와 연결선 추가
+- Artifacts: https://www.figma.com/board/HLgG2slk4JV3YBUw9WrxeJ/?node-id=777-8700
+- Evidence: FigJam nodes 777:8700 777:8707 777:8714 777:8721 777:8728 and five connectors
+### 14:42 KST — MODIFIED
+- Task: FigJam 일정 인지 시점 다섯 경로
+- Summary: 다섯 경로에 연두색 박스 5개와 연결선 5개 추가
+- Artifacts: https://www.figma.com/board/HLgG2slk4JV3YBUw9WrxeJ/?node-id=779-8725
+- Evidence: nodes 779:8725, 779:8732, 779:8739, 779:8746, 779:8753; connectors verified
+### 14:50 KST — MODIFIED
+- Task: FigJam 일정 인지 시점 조사 합류
+- Summary: 다섯 경로 합류 박스와 이어지는 장면 박스 및 연결선 6개 추가
+- Artifacts: https://www.figma.com/board/HLgG2slk4JV3YBUw9WrxeJ/?node-id=780-8750
+- Evidence: FigJam nodes 780:8750 and 780:8753; connectors 780:8756, 780:8760, 780:8764, 780:8768, 780:8772, 780:8776
+### 15:01 KST — MODIFIED
+- Task: FigJam 시간별 기록
+- Summary: 검증된 절정 2 박스 21개와 연결선 25개 기록
+- Artifacts: C:\AleFrontier\docs\obsidian-updates\FIGJAM_HOURLY_WORK_LOG.md
+### 15:05 KST — VERIFIED
+- Task: FigJam 시간별 기록
+- Summary: harness_check.ps1 통과
+- Artifacts: C:\AleFrontier\docs\obsidian-updates\FIGJAM_HOURLY_WORK_LOG.md
+- Evidence: exit 0: Harness check passed, 10 required artifacts and policy links verified
+### 15:09 KST — VERIFIED
+- Task: FigJam 시간별 기록
+- Summary: verify.ps1 통과
+- Artifacts: C:\AleFrontier\docs\obsidian-updates\FIGJAM_HOURLY_WORK_LOG.md
+- Evidence: exit 0: 294 passed, 18 passed, 1 GUI test passed, AleFrontier verification passed
+### 15:12 KST — MODIFIED
+- Task: FigJam 수첩의 표시
+- Summary: 다음 장의 표시와 자유 입력 질문 박스 및 연결선 추가
+- Artifacts: https://www.figma.com/board/HLgG2slk4JV3YBUw9WrxeJ/?node-id=783-8772
+- Evidence: FigJam nodes 783:8772, 783:8775; connectors 783:8778, 783:8782
+### 15:16 KST — MODIFIED
+- Task: FigJam 수첩 표시 조사 분기
+- Summary: 자유 입력 응답과 다섯 방향 분기 박스 및 연결선 추가
+- Artifacts: https://www.figma.com/board/HLgG2slk4JV3YBUw9WrxeJ/?node-id=784-8782
+- Evidence: FigJam nodes 784:8782 and 784:8785; connectors 784:8788 and 784:8792
+### 15:18 KST — MODIFIED
+- Task: FigJam 수첩 표시 다섯 경로
+- Summary: 수첩 표시 확인 분기에 연두색 박스 5개와 연결선 5개 추가
+- Artifacts: https://www.figma.com/board/HLgG2slk4JV3YBUw9WrxeJ/?node-id=785-8792
+- Evidence: nodes 785:8792, 785:8799, 785:8806, 785:8813, 785:8820; five branch connections verified
+### 15:20 KST — MODIFIED
+- Task: FigJam 수첩 표시 경로 후속
+- Summary: 다섯 경로의 후속 연두색 박스 5개와 연결선 5개 추가
+- Artifacts: https://www.figma.com/board/HLgG2slk4JV3YBUw9WrxeJ/?node-id=786-8817
+- Evidence: nodes 786:8817, 786:8824, 786:8831, 786:8838, 786:8845; five connectors verified
+### 15:24 KST — MODIFIED
+- Task: FigJam 수첩 표시 조사 후속
+- Summary: 다섯 경로의 세 번째 연두색 박스 5개와 연결선 5개 추가
+- Artifacts: https://www.figma.com/board/HLgG2slk4JV3YBUw9WrxeJ/?node-id=787-8842
+- Evidence: nodes 787:8842, 787:8849, 787:8856, 787:8863, 787:8870; five connectors verified
+### 15:25 KST — MODIFIED
+- Task: FigJam 수첩 표시 조사 합류
+- Summary: 다섯 경로 합류 및 표시 옆의 빈칸 박스와 연결선 6개 추가
+- Artifacts: https://www.figma.com/board/HLgG2slk4JV3YBUw9WrxeJ/?node-id=788-8867
+- Evidence: nodes 788:8867 and 788:8870; connectors 788:8873, 788:8877, 788:8881, 788:8885, 788:8889, 788:8893
+### 15:28 KST — MODIFIED
+- Task: FigJam 두 기록의 관계
+- Summary: 다음 페이지의 날짜와 자유 입력 질문 박스 및 연결선 추가
+- Artifacts: https://www.figma.com/board/HLgG2slk4JV3YBUw9WrxeJ/?node-id=789-8889
+- Evidence: nodes 789:8889 and 789:8892; connectors 789:8895 and 789:8899
+### 15:30 KST — MODIFIED
+- Task: FigJam 두 기록의 관계 분기
+- Summary: 자유 입력 응답과 다섯 방향 분기 박스 및 연결선 추가
+- Artifacts: https://www.figma.com/board/HLgG2slk4JV3YBUw9WrxeJ/?node-id=790-8902
+- Evidence: nodes 790:8899 and 790:8902; connectors 790:8905 and 790:8909
+### 15:32 KST — MODIFIED
+- Task: FigJam 두 기록의 관계 다섯 경로
+- Summary: 다섯 경로에 연두색 박스 10개와 연결선 10개 추가
+- Artifacts: https://www.figma.com/board/HLgG2slk4JV3YBUw9WrxeJ/?node-id=791-8909
+- Evidence: nodes 791:8909 through 791:8968; all five branch and follow-up connections verified
+### 15:35 KST — MODIFIED
+- Task: FigJam 두 기록 다섯 경로 후속
+- Summary: 다섯 경로의 세 번째 연두색 박스 5개와 연결선 5개 추가
+- Artifacts: https://www.figma.com/board/HLgG2slk4JV3YBUw9WrxeJ/?node-id=792-8959
+- Evidence: nodes 792:8959, 792:8966, 792:8973, 792:8980, 792:8987; five connections verified
+### 15:37 KST — MODIFIED
+- Task: FigJam 두 기록 관계 조사 합류
+- Summary: 두 기록 조사 다섯 경로의 합류 박스와 연결선 5개 추가
+- Artifacts: https://www.figma.com/board/HLgG2slk4JV3YBUw9WrxeJ/?node-id=793-8984
+- Evidence: node 793:8984; connectors 793:8987, 793:8991, 793:8995, 793:8999, 793:9003 verified
+### 15:41 KST — MODIFIED
+- Task: FigJam 기록을 남긴 이유
+- Summary: 나란히 놓인 기록과 자유 입력 질문 박스 및 연결선 추가
+- Artifacts: https://www.figma.com/board/HLgG2slk4JV3YBUw9WrxeJ/?node-id=794-9001
+- Evidence: nodes 794:9001 and 794:9004; connectors 794:9007 and 794:9011
+### 15:43 KST — MODIFIED
+- Task: FigJam 수첩 기록 경위 분기
+- Summary: 자유 입력 응답과 다섯 방향 분기 박스 및 연결선 추가
+- Artifacts: https://www.figma.com/board/HLgG2slk4JV3YBUw9WrxeJ/?node-id=795-9014
+- Evidence: nodes 795:9011 and 795:9014; connectors 795:9017 and 795:9021
+### 15:46 KST — MODIFIED
+- Task: FigJam 수첩 기록 경위 다섯 경로
+- Summary: 수첩 기록 경위 분기에 연두색 박스 5개와 연결선 5개 추가
+- Artifacts: https://www.figma.com/board/HLgG2slk4JV3YBUw9WrxeJ/?node-id=796-9021
+- Evidence: nodes 796:9021, 796:9028, 796:9035, 796:9042, 796:9049; five branch connections verified
+### 15:49 KST — MODIFIED
+- Task: FigJam 수첩 기록 경위 후속
+- Summary: 다섯 경로에 후속 연두색 박스 5개와 연결선 5개 추가
+- Artifacts: https://www.figma.com/board/HLgG2slk4JV3YBUw9WrxeJ/?node-id=797-9046
+- Evidence: nodes 797:9046, 797:9053, 797:9060, 797:9067, 797:9074; five connections verified
+### 15:51 KST — MODIFIED
+- Task: FigJam 수첩 기록 경위 조사 후속
+- Summary: 다섯 경로의 세 번째 연두색 박스 5개와 연결선 5개 추가
+- Artifacts: https://www.figma.com/board/HLgG2slk4JV3YBUw9WrxeJ/?node-id=798-9071
+- Evidence: nodes 798:9071, 798:9078, 798:9085, 798:9092, 798:9099; five connections verified
+### 15:54 KST — MODIFIED
+- Task: FigJam 수첩 기록 경위 조사 합류
+- Summary: 다섯 경로 합류와 문장 뒤에 남은 기억 박스 및 연결선 6개 추가
+- Artifacts: https://www.figma.com/board/HLgG2slk4JV3YBUw9WrxeJ/?node-id=799-9096
+- Evidence: nodes 799:9096 and 799:9099; five incoming connections and one outgoing connection verified
+### 15:58 KST — MODIFIED
+- Task: FigJam 시간별 기록
+- Summary: 절정 2 박스 62개와 연결선 74개 기록
+- Artifacts: C:\AleFrontier\docs\obsidian-updates\FIGJAM_HOURLY_WORK_LOG.md
+### 15:59 KST — VERIFIED
+- Task: FigJam 시간별 기록
+- Summary: harness_check.ps1 통과
+- Artifacts: C:\AleFrontier\docs\obsidian-updates\FIGJAM_HOURLY_WORK_LOG.md
+- Evidence: exit 0: Harness check passed, 10 required artifacts and policy links verified
+### 16:00 KST — VERIFIED
+- Task: FigJam 시간별 기록
+- Summary: verify.ps1 통과
+- Artifacts: C:\AleFrontier\docs\obsidian-updates\FIGJAM_HOURLY_WORK_LOG.md
+- Evidence: exit 0: 294 passed, 18 passed, 1 GUI test passed, AleFrontier verification passed
+### 16:05 KST — MODIFIED
+- Task: FigJam 떠오른 장소 질문
+- Summary: 자유 입력 질문 박스와 연결선 추가
+- Artifacts: https://www.figma.com/board/HLgG2slk4JV3YBUw9WrxeJ/?node-id=801-9118
+- Evidence: node 801:9118; connector 801:9121 from 799:9099 verified
+### 16:07 KST — MODIFIED
+- Task: FigJam 떠오른 장소 확인 분기
+- Summary: 자유 입력 응답과 다섯 방향 분기 박스 및 연결선 추가
+- Artifacts: https://www.figma.com/board/HLgG2slk4JV3YBUw9WrxeJ/?node-id=802-9126
+- Evidence: nodes 802:9123 and 802:9126; connectors 802:9129 and 802:9133
+### 16:08 KST — MODIFIED
+- Task: FigJam 떠오른 장소 다섯 경로
+- Summary: 장소 확인 분기에 연두색 박스 5개와 연결선 5개 추가
+- Artifacts: https://www.figma.com/board/HLgG2slk4JV3YBUw9WrxeJ/?node-id=803-9133
+- Evidence: nodes 803:9133, 803:9140, 803:9147, 803:9154, 803:9161; five branch connections verified
+### 16:11 KST — MODIFIED
+- Task: FigJam 떠오른 장소 조사 후속
+- Summary: 다섯 경로 후속 연두색 박스 5개와 연결선 5개 추가
+- Artifacts: https://www.figma.com/board/HLgG2slk4JV3YBUw9WrxeJ/?node-id=804-9158
+- Evidence: nodes 804:9158, 804:9165, 804:9172, 804:9179, 804:9186; five connections verified
+### 16:13 KST — MODIFIED
+- Task: FigJam 절정 2 좌우 배치 반전
+- Summary: 절정 2 박스 306개 좌우 배치 반전 및 연결선 362개 끝점 방향 조정
+- Artifacts: https://www.figma.com/board/HLgG2slk4JV3YBUw9WrxeJ/?node-id=685-7485
+- Evidence: start 685:7485 x=11420, last 804:9158 x=-106300; connector endpoints and readable text verified
+### 16:15 KST — MODIFIED
+- Task: FigJam 떠오른 장소 조사 후속
+- Summary: 다섯 경로의 세 번째 연두색 박스 5개와 왼쪽 방향 연결선 5개 추가
+- Artifacts: https://www.figma.com/board/HLgG2slk4JV3YBUw9WrxeJ/?node-id=806-9183
+- Evidence: nodes 806:9183, 806:9190, 806:9197, 806:9204, 806:9211; five connections verified
+### 16:24 KST — MODIFIED
+- Task: FigJam 떠오른 장소 조사 합류
+- Summary: 다섯 경로 합류와 장소에 남은 단서 박스 및 연결선 6개 추가
+- Artifacts: https://www.figma.com/board/HLgG2slk4JV3YBUw9WrxeJ/?node-id=807-9208
+- Evidence: nodes 807:9208 and 807:9211; five incoming and one outgoing connection verified
+### 16:33 KST — MODIFIED
+- Task: FigJam 장소에 남은 목록
+- Summary: 장소에 남은 목록과 자유 입력 질문 박스 및 연결선 추가
+- Artifacts: https://www.figma.com/board/HLgG2slk4JV3YBUw9WrxeJ/?node-id=808-9230
+- Evidence: nodes 808:9230 and 808:9233; connectors 808:9236 and 808:9240 verified
+### 16:36 KST — MODIFIED
+- Task: FigJam 장소 목록 기록 확인 분기
+- Summary: 자유 입력 응답과 다섯 방향 분기 박스 및 연결선 추가
+- Artifacts: https://www.figma.com/board/HLgG2slk4JV3YBUw9WrxeJ/?node-id=809-9243
+- Evidence: nodes 809:9240 and 809:9243; connectors 809:9246 and 809:9250
+### 16:38 KST — MODIFIED
+- Task: FigJam 장소 목록 기록 다섯 경로
+- Summary: 장소 목록 분기에 연두색 박스 5개와 연결선 5개 추가
+- Artifacts: https://www.figma.com/board/HLgG2slk4JV3YBUw9WrxeJ/?node-id=810-9250
+- Evidence: nodes 810:9250, 810:9257, 810:9264, 810:9271, 810:9278; five branch connections verified
+### 16:43 KST — MODIFIED
+- Task: FigJam 장소 목록 조사 후속
+- Summary: 다섯 경로 후속 연두색 박스 5개와 연결선 5개 추가
+- Artifacts: https://www.figma.com/board/HLgG2slk4JV3YBUw9WrxeJ/?node-id=811-9275
+- Evidence: nodes 811:9275, 811:9282, 811:9289, 811:9296, 811:9303; five connections verified
+### 16:51 KST — MODIFIED
+- Task: FigJam 장소 목록 조사 후속
+- Summary: 다섯 경로의 세 번째 연두색 박스 5개와 연결선 5개 추가
+- Artifacts: https://www.figma.com/board/HLgG2slk4JV3YBUw9WrxeJ/?node-id=812-9300
+- Evidence: nodes 812:9300, 812:9307, 812:9314, 812:9321, 812:9328; five connections verified
+### 16:53 KST — MODIFIED
+- Task: FigJam 장소 목록 조사 합류
+- Summary: 다섯 경로 합류와 목록 옆에 놓인 수첩 박스 및 연결선 6개 추가
+- Artifacts: https://www.figma.com/board/HLgG2slk4JV3YBUw9WrxeJ/?node-id=813-9325
+- Evidence: nodes 813:9325 and 813:9328; five incoming and one outgoing connection verified
+### 17:02 KST — MODIFIED
+- Task: FigJam 처음 알게 된 순간
+- Summary: 목록이 만들어진 날과 자유 입력 질문 박스 및 연결선 추가
+- Artifacts: https://www.figma.com/board/HLgG2slk4JV3YBUw9WrxeJ/?node-id=814-9347
+- Evidence: nodes 814:9347 and 814:9350; connectors 814:9353 and 814:9357 verified
+### 17:05 KST — MODIFIED
+- Task: FigJam 시간별 기록
+- Summary: 절정 2 박스 43개와 배치 변경 기록
+- Artifacts: C:\AleFrontier\docs\obsidian-updates\FIGJAM_HOURLY_WORK_LOG.md
+### 17:10 KST — VERIFIED
+- Task: FigJam 시간별 기록
+- Summary: harness_check.ps1 통과
+- Artifacts: C:\AleFrontier\docs\obsidian-updates\FIGJAM_HOURLY_WORK_LOG.md
+- Evidence: exit 0: Harness check passed, 10 required artifacts and policy links verified
+### 17:13 KST — VERIFIED
+- Task: FigJam 시간별 기록
+- Summary: verify.ps1 통과
+- Artifacts: C:\AleFrontier\docs\obsidian-updates\FIGJAM_HOURLY_WORK_LOG.md
+- Evidence: exit 0: 294 passed, 18 passed, 1 GUI test passed, AleFrontier verification passed
+### 17:17 KST — MODIFIED
+- Task: FigJam 일정 이후 행동 분기
+- Summary: 자유 입력 응답과 다섯 방향 분기 박스 및 연결선 추가
+- Artifacts: https://www.figma.com/board/HLgG2slk4JV3YBUw9WrxeJ/?node-id=817-9360
+- Evidence: nodes 817:9357 and 817:9360; connectors 817:9363 and 817:9367 verified
+### 17:21 KST — MODIFIED
+- Task: FigJam 일정 이후 행동 다섯 경로
+- Summary: 다섯 경로에 연두색 박스 10개와 연결선 10개 추가
+- Artifacts: https://www.figma.com/board/HLgG2slk4JV3YBUw9WrxeJ/?node-id=818-9367
+- Evidence: nodes 818:9367 through 818:9426; five branch and five follow-up connections verified
+### 17:23 KST — MODIFIED
+- Task: FigJam 일정 이후 행동 조사 후속
+- Summary: 다섯 경로의 세 번째 연두색 박스 5개와 연결선 5개 추가
+- Artifacts: https://www.figma.com/board/HLgG2slk4JV3YBUw9WrxeJ/?node-id=819-9417
+- Evidence: nodes 819:9417, 819:9424, 819:9431, 819:9438, 819:9445; five connections verified
+### 17:26 KST — MODIFIED
+- Task: FigJam 일정 이후 행동 조사 합류
+- Summary: 다섯 경로 합류와 확인된 행동 앞에서 박스 및 연결선 6개 추가
+- Artifacts: https://www.figma.com/board/HLgG2slk4JV3YBUw9WrxeJ/?node-id=820-9442
+- Evidence: nodes 820:9442 and 820:9445; five incoming and one outgoing connection verified
+### 17:28 KST — MODIFIED
+- Task: FigJam 기록과 기억 사이 질문
+- Summary: 자유 입력 질문 박스와 연결선 추가
+- Artifacts: https://www.figma.com/board/HLgG2slk4JV3YBUw9WrxeJ/?node-id=821-9464
+- Evidence: node 821:9464; connector 821:9467 from 820:9445 verified
+### 17:34 KST — MODIFIED
+- Task: FigJam 기록과 기억 판단문 분기
+- Summary: 자유 입력 응답과 판단문 다섯 방향 분기 박스 및 연결선 추가
+- Artifacts: https://www.figma.com/board/HLgG2slk4JV3YBUw9WrxeJ/?node-id=822-9472
+- Evidence: nodes 822:9469 and 822:9472; connectors 822:9475 and 822:9479 verified
+### 17:38 KST — MODIFIED
+- Task: FigJam 판단문 다섯 경로
+- Summary: 판단문 분기에 연두색 박스 5개와 연결선 5개 추가
+- Artifacts: https://www.figma.com/board/HLgG2slk4JV3YBUw9WrxeJ/?node-id=823-9479
+- Evidence: nodes 823:9479, 823:9486, 823:9493, 823:9500, 823:9507; five branch connections verified
+### 17:51 KST — MODIFIED
+- Task: FigJam 판단문 다섯 경로 후속
+- Summary: 다섯 경로 후속 연두색 박스 5개와 연결선 5개 추가
+- Artifacts: https://www.figma.com/board/HLgG2slk4JV3YBUw9WrxeJ/?node-id=824-9504
+- Evidence: nodes 824:9504, 824:9511, 824:9518, 824:9525, 824:9532; five connections verified
+### 18:08 KST — MODIFIED
+- Task: FigJam 시간별 기록
+- Summary: 절정 2 박스 32개와 연결선 36개 기록
+- Artifacts: C:\AleFrontier\docs\obsidian-updates\FIGJAM_HOURLY_WORK_LOG.md
+### 18:11 KST — VERIFIED
+- Task: FigJam 시간별 기록
+- Summary: harness_check.ps1 통과
+- Artifacts: C:\AleFrontier\docs\obsidian-updates\FIGJAM_HOURLY_WORK_LOG.md
+- Evidence: exit 0: Harness check passed, 10 required artifacts and policy links verified
+### 18:13 KST — VERIFIED
+- Task: FigJam 시간별 기록
+- Summary: verify.ps1 통과
+- Artifacts: C:\AleFrontier\docs\obsidian-updates\FIGJAM_HOURLY_WORK_LOG.md
+- Evidence: exit 0: 294 passed, 18 passed, 1 GUI test passed, AleFrontier verification passed
+### 18:22 KST — MODIFIED
+- Task: FigJam 결말 2 강한 의심 작성
+- Summary: 결말 2 시작부터 관객 전용 실험 기록과 종료까지 박스 10개 및 연결선 9개 작성
+- Artifacts: https://www.figma.com/board/HLgG2slk4JV3YBUw9WrxeJ/?node-id=827-9529
+- Evidence: nodes 827:9529 through 827:9556; nine internal links verified; entrance pending climax and ending selection
+### 19:01 KST — MODIFIED
+- Task: FigJam 시간별 기록
+- Summary: 결말 2 박스 10개와 내부 연결선 9개 기록
+- Artifacts: C:\AleFrontier\docs\obsidian-updates\FIGJAM_HOURLY_WORK_LOG.md
+### 19:03 KST — VERIFIED
+- Task: FigJam 시간별 기록
+- Summary: harness_check.ps1 통과
+- Artifacts: C:\AleFrontier\docs\obsidian-updates\FIGJAM_HOURLY_WORK_LOG.md
+- Evidence: exit 0: Harness check passed, 10 required artifacts and policy links verified
+### 19:06 KST — VERIFIED
+- Task: FigJam 시간별 기록
+- Summary: verify.ps1 통과
+- Artifacts: C:\AleFrontier\docs\obsidian-updates\FIGJAM_HOURLY_WORK_LOG.md
+- Evidence: exit 0: 294 passed, 18 passed, 1 GUI test passed, AleFrontier verification passed
+### 19:19 KST — MODIFIED
+- Task: FigJam 판단문부터 결말 2 연결
+- Summary: 다섯 경로 후속 장면과 합류·감시 근거·결말 진입을 작성하고 기존 결말 2까지 연결
+- Artifacts: https://www.figma.com/board/HLgG2slk4JV3YBUw9WrxeJ/?node-id=831-9611
+- Evidence: 10 new boxes, 15 connectors, 10 existing ending boxes repositioned; five paths and chain through 827:9556 verified
+### 19:25 KST — MODIFIED
+- Task: FigJam 절정 2 구간 정정
+- Summary: 잘못 추가한 결말 2 박스 10개와 연결선 10개를 제거하고 절정 2 마지막 박스로 수정
+- Artifacts: https://www.figma.com/board/HLgG2slk4JV3YBUw9WrxeJ/?node-id=831-9655
+- Evidence: node 831:9655 incoming 831:9658 verified; prior erroneous nodes removed; ending 1 entry not found
+### 19:28 KST — MODIFIED
+- Task: FigJam 절정 2 전체 구역 표시
+- Summary: 절정 2 시작부터 마지막까지 전체 테두리와 절정 2 텍스트 추가
+- Artifacts: https://www.figma.com/board/HLgG2slk4JV3YBUw9WrxeJ/?node-id=834-9591
+- Evidence: section 834:9591 and label 834:9592; 378 connected boxes covered; start and end inside verified
+### 19:45 KST — MODIFIED
+- Task: FigJam 결말 시작
+- Summary: 절정 2 마지막에 결말 시작과 판단문이 건너간 뒤 박스 및 연결선 추가
+- Artifacts: https://www.figma.com/board/HLgG2slk4JV3YBUw9WrxeJ/?node-id=837-9591
+- Evidence: nodes 837:9591 and 837:9594; connectors 837:9597 and 837:9601 verified
+### 20:15 KST — MODIFIED
+- Task: FigJam 시간별 기록
+- Summary: 절정 2 정정 및 결말 시작 기록
+- Artifacts: C:\AleFrontier\docs\obsidian-updates\FIGJAM_HOURLY_WORK_LOG.md
+### 20:16 KST — VERIFIED
+- Task: FigJam 시간별 기록
+- Summary: harness_check.ps1 통과
+- Artifacts: C:\AleFrontier\docs\obsidian-updates\FIGJAM_HOURLY_WORK_LOG.md
+- Evidence: exit 0: Harness check passed, 10 required artifacts and policy links verified
+### 20:19 KST — VERIFIED
+- Task: FigJam 시간별 기록
+- Summary: verify.ps1 통과
+- Artifacts: C:\AleFrontier\docs\obsidian-updates\FIGJAM_HOURLY_WORK_LOG.md
+- Evidence: exit 0: 294 passed, 18 passed, 1 GUI test passed, AleFrontier verification passed
+### 22:49 KST — MODIFIED
+- Task: FigJam 전체 흐름 문맥 수정
+- Summary: 확인된 단계 연결 2개 정정, 중복 구역선 제거, 5-1 표기와 검토자·자료 출처 및 반복 질문 수정
+- Artifacts: https://www.figma.com/board/HLgG2slk4JV3YBUw9WrxeJ/?node-id=538-6351
+- Evidence: eleven narrative nodes and connectors 595:6889, 685:7491 verified; section connector 595:6884 removed
+### 23:14 KST — MODIFIED
+- Task: FigJam 전체 흐름 및 결말 수정
+- Summary: 위기 3 마지막과 절정 시작 연결, 검토자 첫 등장 보완, 5방향 반응 판정과 세 결말 작성
+- Artifacts: https://www.figma.com/board/HLgG2slk4JV3YBUw9WrxeJ/?node-id=846-9612
+- Evidence: connector 506:6065 and node 487:5787 updated; 16 ending boxes and 20 connectors created; all stages and three outcomes verified
+### 23:15 KST — MODIFIED
+- Task: FigJam 흐름 수정과 버전 확인
+- Summary: 위기 구간 내부 원본 확인, 구간 전환 연결 방향과 일정 이후 중복 질문 정리, 버전별 비교 복사본 생성
+- Artifacts: https://www.figma.com/board/HLgG2slk4JV3YBUw9WrxeJ/?node-id=506-6065
+- Evidence: nested sections 352:2377 and 509:6069 contain 332 and 613 shapes; start-to-ending reachability verified; comparison copy KiM8AsH43yG7xY6zW9dxA2
+### 23:28 KST — MODIFIED
+- Task: FigJam 시간별 기록
+- Summary: 전체 흐름 정정과 세 결말 작업 기록
+- Artifacts: C:\AleFrontier\docs\obsidian-updates\FIGJAM_HOURLY_WORK_LOG.md
+### 23:39 KST — VERIFIED
+- Task: FigJam 시간별 기록
+- Summary: harness_check.ps1 통과
+- Artifacts: C:\AleFrontier\docs\obsidian-updates\FIGJAM_HOURLY_WORK_LOG.md
+- Evidence: exit 0: Harness check passed, 10 required artifacts and policy links verified
+### 23:47 KST — VERIFIED
+- Task: FigJam 시간별 기록
+- Summary: verify.ps1 통과
+- Artifacts: C:\AleFrontier\docs\obsidian-updates\FIGJAM_HOURLY_WORK_LOG.md
+- Evidence: exit 0: 294 passed, 18 passed, 1 GUI test passed, AleFrontier verification passed
+
+## 2026-11-02
+
+### 01:09 KST — MODIFIED
+- Task: 다섯 개의 현실 제목 확정
+- Summary: 일과 제목 결정 기록
+- Artifacts: C:\AleFrontier\docs\obsidian-updates\크랙_스토리_등록패키지_다섯개의현실_막차.md
+### 01:09 KST — MODIFIED
+- Task: 다섯 개의 현실 제목 확정
+- Summary: 일과 제목 결정 기록
+- Artifacts: C:\Users\ahnse\OneDrive\문서\Obsidian Vault\AleFrontier\크랙_스토리_등록패키지_다섯개의현실_막차.md
+### 01:09 KST — MODIFIED
+- Task: 다섯 개의 현실 제목 확정
+- Summary: 일과 제목 결정 기록
+- Artifacts: C:\Users\ahnse\OneDrive\문서\Obsidian Vault\AleFrontier\세계관\다섯 개의 현실 - 전체 유니버스 구성.md
+### 01:09 KST — VERIFIED
+- Task: 다섯 개의 현실 제목 확정
+- Summary: 필수 검증
+- Evidence: harness_check.ps1 exit code 0
+### 01:11 KST — VERIFIED
+- Task: 다섯 개의 현실 제목 확정
+- Summary: 필수 검증
+- Evidence: verify.ps1 exit code 0
+### 01:50 KST — MODIFIED
+- Task: Automation 24 business discovery guard check
+- Summary: Automation memory updated after mandatory stop
+- Artifacts: C:\Users\ahnse\.codex\automations\24\memory.md
+- Next action: Restore readable Kill Switch and resolve ledger state before research
+### 14:38 KST — MODIFIED
+- Task: weekly-data-portfolio-2026-11-02
+- Summary: Saved scoped synthetic build brief
+- Artifacts: C:\Users\ahnse\.codex\automations\automation-2\2026-11-02\build_input.txt
+### 14:38 KST — VERIFIED
+- Task: weekly-data-portfolio-2026-11-02
+- Summary: Harness check result
+- Evidence: harness_check.ps1 exit 0
+### 14:39 KST — VERIFY_FAILED
+- Task: weekly-data-portfolio-2026-11-02
+- Summary: Full verify interrupted after stalled Python errors
+- Evidence: verify.ps1: JS 32, formula 132, product gate passed; Python showed EEEEE and stalled >60s; interrupted exit 1
+### 14:40 KST — UPLOAD_ATTEMPTED
+- Task: weekly-data-portfolio-2026-11-02
+- Summary: Created dated Notion partial-status page
+- Artifacts: https://app.notion.com/p/40cae940862481ad9d8ff013c945b831
+### 14:40 KST — UPLOADED
+- Task: weekly-data-portfolio-2026-11-02
+- Summary: Notion dated page read back
+- Artifacts: https://app.notion.com/p/40cae940862481ad9d8ff013c945b831
+- Evidence: https://app.notion.com/p/40cae940862481ad9d8ff013c945b831
+### 14:40 KST — MODIFIED
+- Task: weekly-data-portfolio-2026-11-02
+- Summary: Updated automation run memory
+- Artifacts: C:\Users\ahnse\.codex\automations\automation-2\memory.md
+
+## 2026-11-03
+
+### 00:34 KST — MODIFIED
+- Task: 메가존클라우드 실무면접 숙지 노트
+- Summary: 노션 새 페이지 작성 및 저장 내용 확인
+- Artifacts: https://app.notion.com/p/40cae940862481a386a0d61f0f88e5f3
+- Evidence: 새 페이지 1~8번 항목 및 출처 링크 읽기 확인
+### 00:35 KST — VERIFIED
+- Task: 메가존클라우드 실무면접 숙지 노트
+- Summary: harness_check.ps1 통과
+- Artifacts: https://app.notion.com/p/40cae940862481a386a0d61f0f88e5f3
+- Evidence: Harness check passed: 10 required artifacts and policy links verified.
+### 00:40 KST — VERIFY_FAILED
+- Task: 메가존클라우드 실무면접 숙지 노트
+- Summary: verify.ps1 테스트 오류 출력 후 장시간 정지하여 중단
+- Artifacts: https://app.notion.com/p/40cae940862481a386a0d61f0f88e5f3
+- Evidence: 51 test files 단계에서 EEEEE 출력, 추가 출력 없이 약 3분 정지; 중단 후 종료 코드 1
+### 00:43 KST — VERIFIED
+- Task: 메가존클라우드 실무면접 숙지 노트
+- Summary: verify.ps1 통과
+- Artifacts: https://app.notion.com/p/40cae940862481a386a0d61f0f88e5f3
+- Evidence: 권한을 높여 재실행: 294 passed, 18 passed, GUI 1 passed, JS 32 passed, formula parity 132 passed; exit 0
+
+## 2026-11-04
+
+### 01:33 KST — MODIFIED
+- Task: 블로그 영문 채널 변경
+- Summary: 블로그 운영 문서에 영문 게임 분석 기획 채널 변경 반영
+- Artifacts: docs/blog-channel-operating-model.md
+### 01:33 KST — MODIFIED
+- Task: 블로그 영문 채널 변경
+- Summary: 현재 상태에 영문 채널 변경과 이전 일정의 기록 성격 명시
+- Artifacts: PROJECT_STATUS.md
+### 01:33 KST — VERIFIED
+- Task: 블로그 영문 채널 변경
+- Summary: 하네스 검사 통과
+- Artifacts: scripts/harness_check.ps1
+- Evidence: exit 0; Harness check passed: 10 required artifacts and policy links verified.
+### 01:34 KST — VERIFY_FAILED
+- Task: 블로그 영문 채널 변경
+- Summary: 전체 검증 중 오류 표시 후 진행이 멈춰 중단
+- Artifacts: scripts/verify.ps1
+- Evidence: Interrupted; exit 1; Python test output included five errors; detailed errors not emitted before interruption. Product gate passed.
+### 01:40 KST — MODIFIED
+- Task: 블로그 장기 운영 방향
+- Summary: 채널별 1년 이후 운영 방향과 영문 채널 한국어 작성 수정
+- Artifacts: docs/blog-channel-operating-model.md
+### 01:40 KST — MODIFIED
+- Task: 블로그 장기 운영 방향
+- Summary: 프로젝트 현황에 영문 채널 한국어와 1년 이후 운영 문서 반영
+- Artifacts: PROJECT_STATUS.md
+### 01:40 KST — VERIFIED
+- Task: 블로그 장기 운영 방향
+- Summary: 하네스 검사 통과
+- Artifacts: scripts/harness_check.ps1
+- Evidence: exit 0; Harness check passed: 10 required artifacts and policy links verified.
+### 01:42 KST — VERIFY_FAILED
+- Task: 블로그 장기 운영 방향
+- Summary: 전체 테스트에서 오류 표시 후 진행 지연으로 중단
+- Artifacts: scripts/verify.ps1
+- Evidence: Interrupted, exit 1; five pytest errors displayed without details before interruption; product gate passed with 32 JS tests and 132 formula cases.
+### 01:44 KST — MODIFIED
+- Task: 블로그 2년 차 주차 계획
+- Summary: 8개 채널과 허브 구상의 52주 주제 및 산출물 계획 작성
+- Artifacts: docs/blog-year2-weekly-roadmap.md
+### 01:44 KST — MODIFIED
+- Task: 블로그 2년 차 주차 계획
+- Summary: 운영 원칙에서 2년 차 주간 로드맵 연결
+- Artifacts: docs/blog-channel-operating-model.md
+### 01:44 KST — MODIFIED
+- Task: 블로그 2년 차 주차 계획
+- Summary: 현재 상태에 2년 차 로드맵과 미확정 사항 연결
+- Artifacts: PROJECT_STATUS.md
+### 01:45 KST — VERIFY_FAILED
+- Task: 블로그 2년 차 주차 계획
+- Summary: 주차 구조 검사 명령 인용 오류
+- Artifacts: docs/blog-year2-weekly-roadmap.md
+- Evidence: exit 1; PowerShell ParserError before Python execution.
+### 01:45 KST — VERIFIED
+- Task: 블로그 2년 차 주차 계획
+- Summary: 채널별 주차 구조 확인
+- Artifacts: docs/blog-year2-weekly-roadmap.md
+- Evidence: PowerShell section and sequence check exit 0; 8 sections each contain W01 through W52 in order.
+### 01:45 KST — VERIFIED
+- Task: 블로그 2년 차 주차 계획
+- Summary: 하네스 검사 통과
+- Artifacts: scripts/harness_check.ps1
+- Evidence: exit 0; Harness check passed: 10 required artifacts and policy links verified.
+### 01:46 KST — VERIFY_FAILED
+- Task: 블로그 2년 차 주차 계획
+- Summary: 전체 테스트 오류 표시 후 진행 지연으로 중단
+- Artifacts: scripts/verify.ps1
+- Evidence: Interrupted exit 1; pytest displayed five errors without details; product gate passed: 32 JS tests and 132 formula cases.
+### 02:26 KST — MODIFIED
+- Task: 노트북 실험실 준비
+- Summary: 실험 공간 안내 작성
+- Artifacts: lab/README.md
+### 02:26 KST — MODIFIED
+- Task: 노트북 실험실 준비
+- Summary: 합성 데이터 점검 실험 작성
+- Artifacts: lab/data-cleaning-smoke/smoke.py
+### 02:26 KST — MODIFIED
+- Task: 노트북 실험실 준비
+- Summary: 가상환경 생성 중 ensurepip 실패로 부분 생성
+- Artifacts: lab/.venv
+### 02:26 KST — MODIFIED
+- Task: 노트북 실험실 준비
+- Summary: 표준 라이브러리 실험용 pip 없는 가상환경 구성
+- Artifacts: lab/.venv
+### 02:26 KST — VERIFIED
+- Task: 노트북 실험실 준비
+- Summary: 독립 가상환경 합성 데이터 실험 통과
+- Artifacts: lab/data-cleaning-smoke/smoke.py
+- Evidence: exit 0; rows=4, missing_customer=1, duplicate_order_id=1, missing_order_id=1
+### 02:27 KST — VERIFIED
+- Task: 노트북 실험실 준비
+- Summary: Ubuntu WSL 실행 확인
+- Artifacts: WSL Ubuntu
+- Evidence: wsl -d Ubuntu --exec sh exit 0; WSL_OK; kernel 6.18.33.2-microsoft-standard-WSL2
+### 02:27 KST — MODIFIED
+- Task: 노트북 실험실 준비
+- Summary: 독립 Python 환경에 기본 제공 pip 구성
+- Artifacts: lab/.venv
+### 02:30 KST — MODIFIED
+- Task: 노트북 실험실 준비
+- Summary: Docker Desktop 시작 요청
+- Artifacts: Docker Desktop process
+### 02:30 KST — VERIFIED
+- Task: 노트북 실험실 준비
+- Summary: Docker 실험 컨테이너 실행 확인
+- Artifacts: Docker Desktop
+- Evidence: docker info server 29.8.0; docker run existing postgres:16 with network none exit 0: DOCKER_LAB_OK
+### 02:30 KST — VERIFIED
+- Task: 노트북 실험실 준비
+- Summary: Python 가상환경과 pip 분리 확인
+- Artifacts: lab/.venv
+- Evidence: exit 0; pip 25.0.1; sys.prefix lab/.venv differs from base_prefix; venv ignored by git.
+### 02:31 KST — MODIFIED
+- Task: 노트북 실험실 준비
+- Summary: 초기 실행 결과와 미확인 범위 기록
+- Artifacts: lab/README.md
+### 02:31 KST — VERIFIED
+- Task: 노트북 실험실 준비
+- Summary: 하네스 검사 통과
+- Artifacts: scripts/harness_check.ps1
+- Evidence: exit 0; 10 required artifacts and policy links verified
+### 02:32 KST — VERIFY_FAILED
+- Task: 노트북 실험실 준비
+- Summary: 전체 테스트 오류 표시 후 진행 지연으로 중단
+- Artifacts: scripts/verify.ps1
+- Evidence: Interrupted exit 1; pytest showed five errors without details; product gate passed 32 JS tests and 132 formula cases.
+### 02:35 KST — VERIFY_FAILED
+- Task: 실험실 엔진 검증 진단
+- Summary: 전체 검증 첫 오류 분리
+- Artifacts: phi-worker/test_auto_commit_snapshot.py
+- Evidence: pytest -x: 9 passed, 1 setup error; git init --bare returned exit 128 in isolated temporary directory.
+### 02:35 KST — VERIFIED
+- Task: 실험실 엔진 검증 진단
+- Summary: 격리 Git 테스트 권한 비교
+- Artifacts: phi-worker/test_auto_commit_snapshot.py
+- Evidence: Outside sandbox pytest -x -v test_auto_commit_snapshot.py: 5 passed; sandbox first fixture git init returned 128.
+### 02:36 KST — MODIFIED
+- Task: 실험실 엔진 검증 진단
+- Summary: Unity와 Unreal 격리 스모크 프로젝트 생성
+- Artifacts: 'lab/engine-smoke/unity','lab/engine-smoke/unreal/LabSmoke.uproject'
+### 02:36 KST — VERIFY_FAILED
+- Task: 실험실 엔진 검증 진단
+- Summary: Unity 배치 실행 종료 근거 미확인
+- Artifacts: lab/engine-smoke/unity-smoke.log
+- Evidence: Unity 6000.3.24 initialized with Null device, log ended at Begin MonoManager ReloadAssembly; launch returned before editor exit and success was not established.
+### 02:37 KST — VERIFIED
+- Task: 실험실 엔진 검증 진단
+- Summary: Unity 격리 프로젝트 배치 실행 성공
+- Artifacts: lab/engine-smoke/unity-smoke-2.log
+- Evidence: Unity 6000.3.24f1 exit 0; log Exiting batchmode successfully; -nographics uses Null device.
+### 02:40 KST — VERIFIED
+- Task: 실험실 엔진 검증 진단
+- Summary: 하네스 검사 통과
+- Artifacts: scripts/harness_check.ps1
+- Evidence: exit 0; 10 required artifacts and policy links verified
+### 02:42 KST — MODIFIED
+- Task: 실험실 엔진 검증 진단
+- Summary: Unreal 명령이 엔진 기본 콘텐츠를 재저장하여 중단
+- Artifacts: C:\Program Files\Epic Games\UE_5.8\Engine\Content
+- Evidence: unreal-smoke.log contains 3992 correctly saved entries; process interrupted; restore not attempted.
+### 02:42 KST — VERIFY_FAILED
+- Task: 실험실 엔진 검증 진단
+- Summary: Unreal 재저장 명령 범위 오류로 중단
+- Artifacts: lab/engine-smoke/unreal-smoke.log
+- Evidence: Commandlet saved engine assets beyond test project; interrupted exit 1; 3992 saved log entries.
+### 02:42 KST — VERIFIED
+- Task: 실험실 엔진 검증 진단
+- Summary: 전체 검증 샌드박스 밖에서 통과
+- Artifacts: scripts/verify.ps1
+- Evidence: exit 0; JS 32; formula 132; pytest 294 + 18 + 1 passed; one DeprecationWarning.
+### 02:43 KST — VERIFIED
+- Task: 실험실 엔진 검증 진단
+- Summary: Unity에서 Intel GPU 초기화 확인
+- Artifacts: lab/engine-smoke/unity-gpu.log
+- Evidence: Unity batch exit 0; Direct3D 12 level 12.2; renderer Intel Arc B390.
+### 02:43 KST — MODIFIED
+- Task: 실험실 엔진 검증 진단
+- Summary: Unreal 기본 자산 재저장 사고 및 영향 확인 범위 기록
+- Artifacts: lab/engine-smoke/INCIDENT.md
+### 02:43 KST — VERIFIED
+- Task: 실험실 엔진 검증 진단
+- Summary: 하네스 검사 통과
+- Artifacts: scripts/harness_check.ps1
+- Evidence: exit 0; 10 required artifacts and policy links verified
+### 02:45 KST — VERIFIED
+- Task: 실험실 엔진 검증 진단
+- Summary: 최종 전체 검증 통과
+- Artifacts: scripts/verify.ps1
+- Evidence: exit 0; JS 32; formula 132; pytest 294 + 18 + 1 passed; one DeprecationWarning.
+### 03:18 KST — MODIFIED
+- Task: Unreal 설치 복구
+- Summary: 사용자 승인으로 UE 5.8 업데이트 시작; 런처 초기화 중
+- Artifacts: C:\Program Files\Epic Games\UE_5.8
+### 03:30 KST — MODIFIED
+- Task: Unreal 설치 복구
+- Summary: Unreal Engine 5.8.4 업데이트 완료
+- Artifacts: C:\Program Files\Epic Games\UE_5.8
+- Evidence: Launcher completed; Build.version patch 4 changelist 58902052.
+### 03:56 KST — VERIFIED
+- Task: Unreal 설치 복구
+- Summary: UE 5.8.4 런처 설치 검증 완료
+- Artifacts: C:\Program Files\Epic Games\UE_5.8
+- Evidence: Launcher verify reached completion; UE_5.8 HandleTaskComplete AlertCode ok IncompleteInstall 0; launcher shows 5.8.4 Launch.
+### 03:56 KST — MODIFIED
+- Task: Unreal 설치 복구
+- Summary: 런처가 UE 5.8 연관 플러그인 업데이트 완료
+- Artifacts: C:\Program Files\Epic Games\UE_5.8\Engine\Plugins
+- Evidence: Launcher logs show QuixelBridge_5.8 and FabPlugin_5.8 tasks completed ok.
+### 03:57 KST — VERIFIED
+- Task: Unreal 설치 복구
+- Summary: UE 5.8.4 격리 프로젝트 실행 성공
+- Artifacts: lab/engine-smoke/unreal-runtime.log
+- Evidence: UnrealEditor-Cmd game nullrhi exit 0; Engine initialized; RequestExit 0; no LogSavePackage lines.
+### 03:58 KST — VERIFIED
+- Task: Unreal 설치 복구
+- Summary: UE 5.8.4 Intel GPU 초기화 확인
+- Artifacts: lab/engine-smoke/unreal-gpu.log
+- Evidence: UnrealEditor-Cmd isolated project -game -d3d12 exit 0; selected adapter Intel Arc B390; no project or engine package save requested.
+### 03:58 KST — MODIFIED
+- Task: Unreal 설치 복구
+- Summary: 엔진 업데이트 검증 및 격리 GPU 실행 결과 기록
+- Artifacts: lab/engine-smoke/INCIDENT.md
+### 03:59 KST — VERIFIED
+- Task: Unreal 설치 복구
+- Summary: 하네스 검사 통과
+- Artifacts: scripts/harness_check.ps1
+- Evidence: exit 0; 10 required artifacts and policy links verified
+### 04:01 KST — MODIFIED
+- Task: Unreal 설치 복구
+- Summary: 격리 Unity 프로젝트 화면 실행 시작
+- Artifacts: lab/engine-smoke/unity
+### 04:02 KST — VERIFIED
+- Task: Unreal 설치 복구
+- Summary: Unity 빈 프로젝트 편집기 화면 확인
+- Artifacts: lab/engine-smoke/unity
+- Evidence: Unity 6.3.24f1 DX12 window showed Scene and Game views; Input Manager deprecation warning displayed; gameplay untested.
+### 04:02 KST — MODIFIED
+- Task: Unreal 설치 복구
+- Summary: 격리 Unreal 프로젝트 편집기 화면 실행 시작
+- Artifacts: lab/engine-smoke/unreal
+### 04:02 KST — VERIFIED
+- Task: Unreal 설치 복구
+- Summary: 저장소 전체 검증 통과
+- Artifacts: scripts/verify.ps1
+- Evidence: exit 0; Python 294+18+1 passed; JS 32 and formula 132 passed; one deprecation warning.
+### 04:07 KST — MODIFIED
+- Task: 실험실 PC 간 동기화
+- Summary: 이전 대상과 제외 대상 및 Windows 재현 절차 작성
+- Artifacts: lab/TRANSFER.md
+### 04:08 KST — MODIFIED
+- Task: 실험실 PC 간 동기화
+- Summary: 합성 실험 및 빈 엔진 프로젝트 최소 전달본 작성
+- Artifacts: lab/transfer-preview.zip
+### 04:08 KST — VERIFY_FAILED
+- Task: 실험실 PC 간 동기화
+- Summary: 전달본 복원 검사 임시 폴더 접근 거부
+- Artifacts: lab/transfer-preview.zip
+- Evidence: exit 1; archive integrity check passed; extraction to sandbox temp PermissionError WinError 5.
+### 04:08 KST — VERIFIED
+- Task: 실험실 PC 간 동기화
+- Summary: 최소 전달본 복원 및 합성 실험 확인
+- Artifacts: lab/transfer-preview.zip
+- Evidence: exit 0; ZIP integrity passed; 6 entries; restored synthetic experiment PASS 4 rows, 1 missing customer, 1 duplicate, 1 missing order ID.
+### 04:09 KST — VERIFIED
+- Task: 실험실 PC 간 동기화
+- Summary: 하네스 검사 통과
+- Artifacts: scripts/harness_check.ps1
+- Evidence: exit 0; 10 required artifacts and policy links verified
+### 04:12 KST — VERIFIED
+- Task: 실험실 PC 간 동기화
+- Summary: 저장소 전체 검증 통과
+- Artifacts: scripts/verify.ps1
+- Evidence: exit 0; Python 294+18+1 passed; JS 32 and formula 132 passed; one deprecation warning.
+### 04:18 KST — MODIFIED
+- Task: 실험실 PC 간 동기화
+- Summary: 이전 검증된 최소 전달본을 분리된 미리보기 폴더에 준비
+- Artifacts: lab/sync-preview
+### 04:19 KST — MODIFIED
+- Task: 실험실 PC 간 동기화
+- Summary: 별도 저장소 미리보기에서 캐시와 비밀 파일 제외 규칙 작성
+- Artifacts: lab/sync-preview/.gitignore
+### 04:19 KST — MODIFIED
+- Task: 실험실 PC 간 동기화
+- Summary: 실험실 미리보기 사용 범위와 재현 절차 작성
+- Artifacts: lab/sync-preview/README.md
+### 04:19 KST — VERIFIED
+- Task: 실험실 PC 간 동기화
+- Summary: 비공개 저장소 초기 미리보기 실행 확인
+- Artifacts: lab/sync-preview
+- Evidence: exit 0; copied synthetic smoke PASS; preview contains 8 listed files including exclude rules, no venv or engine cache.
+### 04:24 KST — VERIFIED
+- Task: 실험실 PC 간 동기화
+- Summary: 하네스 검사 통과
+- Artifacts: scripts/harness_check.ps1
+- Evidence: exit 0; 10 required artifacts and policy links verified
+### 04:28 KST — VERIFIED
+- Task: 실험실 PC 간 동기화
+- Summary: 저장소 전체 검증 통과
+- Artifacts: scripts/verify.ps1
+- Evidence: exit 0; Python 294+18+1 passed; JS 32 and formula 132 passed; one deprecation warning.
+### 04:30 KST — MODIFIED
+- Task: 실험실 PC 간 동기화
+- Summary: 사용자 승인으로 비공개 실험실 GitHub 저장소 생성
+- Artifacts: https://github.com/alefrontierwork-commits/experiment-lab
+### 04:31 KST — MODIFIED
+- Task: 실험실 PC 간 동기화
+- Summary: 사용자 승인으로 Google Drive 실험실 폴더 생성
+- Artifacts: https://drive.google.com/drive/folders/1NT7qIQsoHwzZ7LVOtbKmkFdfKUtSP9Wc
+### 04:32 KST — MODIFIED
+- Task: 실험실 PC 간 동기화
+- Summary: 실험실 미리보기 폴더에 별도 Git 저장소 초기화
+- Artifacts: lab/sync-preview/.git
+### 04:32 KST — MODIFIED
+- Task: 실험실 PC 간 동기화
+- Summary: 실제 GitHub와 Drive 사용 경로 및 수동 동기화 경계 기록
+- Artifacts: lab/sync-preview/README.md
+### 04:32 KST — MODIFIED
+- Task: 실험실 PC 간 동기화
+- Summary: 다른 PC 복원과 충돌 방지 절차 갱신
+- Artifacts: lab/sync-preview/lab/TRANSFER.md
+### 04:34 KST — MODIFIED
+- Task: 실험실 PC 간 동기화
+- Summary: 실험실 초기 파일 8개 별도 저장소에 커밋
+- Artifacts: lab/sync-preview/.git
+- Evidence: commit 8710d38
+### 04:35 KST — MODIFIED
+- Task: 실험실 PC 간 동기화
+- Summary: 별도 실험실 저장소의 원격 주소 연결
+- Artifacts: lab/sync-preview/.git/config
+### 04:35 KST — UPLOAD_ATTEMPTED
+- Task: 실험실 PC 간 동기화
+- Summary: 비공개 실험실 저장소 초기 파일 8개 push 시도
+- Artifacts: https://github.com/alefrontierwork-commits/experiment-lab
+- Evidence: git push exit 0; main branch created; commit 8710d38
+### 04:37 KST — UPLOADED
+- Task: 실험실 PC 간 동기화
+- Summary: 비공개 저장소 초기 커밋 원격 확인
+- Artifacts: https://github.com/alefrontierwork-commits/experiment-lab
+- Evidence: GitHub API private true; main SHA 8710d38fb84c4eead58ce24b05adffcd450cbc40.
+### 04:37 KST — VERIFIED
+- Task: 실험실 PC 간 동기화
+- Summary: 원격 GitHub와 Google Drive 폴더 읽기 확인
+- Artifacts: 'https://github.com/alefrontierwork-commits/experiment-lab','https://drive.google.com/drive/folders/1NT7qIQsoHwzZ7LVOtbKmkFdfKUtSP9Wc'
+- Evidence: GitHub private true and main SHA verified; Drive folder list returned empty successfully.
+### 04:37 KST — MODIFIED
+- Task: 실험실 PC 간 동기화
+- Summary: 원격 복원 검증용 별도 복제본 생성
+- Artifacts: lab/remote-restore-check
+### 04:38 KST — VERIFIED
+- Task: 실험실 PC 간 동기화
+- Summary: 별도 복제본에서 원격 커밋과 합성 실험 확인
+- Artifacts: lab/remote-restore-check
+- Evidence: git clone exit 0; HEAD 8710d38fb84c4eead58ce24b05adffcd450cbc40; synthetic smoke PASS; clean working tree.
+### 04:38 KST — VERIFIED
+- Task: 실험실 PC 간 동기화
+- Summary: 하네스 검사 통과
+- Artifacts: scripts/harness_check.ps1
+- Evidence: exit 0; 10 required artifacts and policy links verified
+### 04:40 KST — VERIFIED
+- Task: 실험실 PC 간 동기화
+- Summary: 원격 연결 후 저장소 전체 검증 통과
+- Artifacts: scripts/verify.ps1
+- Evidence: exit 0; Python 294+18+1 passed; JS 32 and formula 132 passed; one deprecation warning.
+### 04:42 KST — VERIFIED
+- Task: 실험실 자동 동기화
+- Summary: 예약 커밋 전 Obsidian 상태 복사 및 읽기 확인 통과
+- Artifacts: scripts/mirror_status_to_obsidian.ps1
+- Evidence: exit 0; PROJECT_STATUS mirrored and read-back verified by script.
+### 04:46 KST — UPLOAD_ATTEMPTED
+- Task: 실험실 자동 동기화
+- Summary: Google Drive 동기화 확인용 이전 안내 파일 업로드
+- Artifacts: lab/sync-preview/lab/TRANSFER.md
+- Evidence: Drive upload returned success and file ID 1djgfmAMda1uTw5k6yfC9gnGOiWGFmkoH.
+### 04:46 KST — UPLOADED
+- Task: 실험실 자동 동기화
+- Summary: Google Drive 이전 안내 파일 업로드 확인
+- Artifacts: https://drive.google.com/file/d/1djgfmAMda1uTw5k6yfC9gnGOiWGFmkoH/view
+- Evidence: Drive upload returned success and file ID 1djgfmAMda1uTw5k6yfC9gnGOiWGFmkoH.
+### 04:46 KST — VERIFIED
+- Task: 실험실 자동 동기화
+- Summary: Drive 웹 업로드와 데스크톱 G 드라이브 파일 일치 확인
+- Artifacts: G:\내 드라이브\AleFrontier Lab\TRANSFER.md
+- Evidence: SHA256 source and Drive desktop file matched; exit 0.
+### 04:48 KST — MODIFIED
+- Task: 실험실 자동 동기화
+- Summary: 격리 실험실 텍스트 파일 자동 동기화 스크립트 작성
+- Artifacts: lab/auto_sync.py
+### 04:48 KST — MODIFIED
+- Task: 실험실 자동 동기화
+- Summary: 자동 동기화 파일 범위와 원격 변경 중단 검사 추가
+- Artifacts: lab/test_auto_sync.py
+### 04:48 KST — VERIFY_FAILED
+- Task: 실험실 자동 동기화
+- Summary: 안전 검사 테스트의 샌드박스 임시 폴더 접근 실패
+- Artifacts: lab/test_auto_sync.py
+- Evidence: 2 tests: 1 passed, 1 error; PermissionError WinError 5 in sandbox TemporaryDirectory.
+### 04:49 KST — VERIFIED
+- Task: 실험실 자동 동기화
+- Summary: 파일 범위 및 원격 변경 중단 테스트 통과
+- Artifacts: lab/test_auto_sync.py
+- Evidence: unittest exit 0; 2 passed outside sandbox.
+### 04:50 KST — MODIFIED
+- Task: 실험실 자동 동기화
+- Summary: 자동 커밋 이벤트 기록 추가
+- Artifacts: lab/auto_sync.py
+### 04:50 KST — MODIFIED
+- Task: 실험실 자동 동기화
+- Summary: 실제 동기화 검증용 비민감 파일 작성
+- Artifacts: lab/sync-preview/lab/sync-check.md
+### 12:49 KST — VERIFIED
+- Task: 실험실 자동 동기화
+- Summary: 자동 동기화 안전 테스트 재통과
+- Artifacts: lab/test_auto_sync.py
+- Evidence: unittest exit 0; 2 passed.
+### 12:50 KST — MODIFIED
+- Task: 실험실 자동 동기화
+- Summary: 격리 실험실 변경 커밋
+- Artifacts: C:\AleFrontier\lab\sync-preview\.git
+### 12:50 KST — UPLOAD_ATTEMPTED
+- Task: 실험실 자동 동기화
+- Summary: 실험실 커밋 push 시도
+- Artifacts: https://github.com/alefrontierwork-commits/experiment-lab
+### 12:50 KST — UPLOADED
+- Task: 실험실 자동 동기화
+- Summary: 실험실 커밋 원격 확인
+- Artifacts: https://github.com/alefrontierwork-commits/experiment-lab
+- Evidence: Remote commit 4958dec5087674411fd779c8cf569f4c13c8ed01
+### 12:51 KST — VERIFIED
+- Task: 실험실 자동 동기화
+- Summary: 실제 테스트 파일 자동 GitHub 전송 확인
+- Artifacts: https://github.com/alefrontierwork-commits/experiment-lab
+- Evidence: auto_sync.py exit 0; remote commit 4958dec5087674411fd779c8cf569f4c13c8ed01 matched.
+### 12:51 KST — MODIFIED
+- Task: 실험실 자동 동기화
+- Summary: 예약 실행 상태 로그 래퍼 작성
+- Artifacts: lab/run_auto_sync.ps1
+### 12:51 KST — MODIFIED
+- Task: 실험실 자동 동기화
+- Summary: 동기화 범위와 다른 PC 수신 한계 기록
+- Artifacts: lab/sync-preview/lab/TRANSFER.md
+### 12:51 KST — MODIFIED
+- Task: 실험실 자동 동기화
+- Summary: 실험실 자동 전송 안내 갱신
+- Artifacts: lab/sync-preview/README.md
+### 12:52 KST — MODIFIED
+- Task: 실험실 자동 동기화
+- Summary: 실험실 README를 동기화 범위에 추가
+- Artifacts: lab/auto_sync.py
+### 17:04 KST — VERIFIED
+- Task: 실험실 자동 동기화
+- Summary: 안전 테스트 통과
+- Artifacts: lab/test_auto_sync.py
+- Evidence: unittest exit 0; 2 passed.
+### 17:04 KST — MODIFIED
+- Task: 실험실 자동 동기화
+- Summary: 격리 실험실 변경 커밋
+- Artifacts: C:\AleFrontier\lab\sync-preview\.git
+### 17:04 KST — UPLOAD_ATTEMPTED
+- Task: 실험실 자동 동기화
+- Summary: 실험실 커밋 push 시도
+- Artifacts: https://github.com/alefrontierwork-commits/experiment-lab
+### 17:04 KST — UPLOADED
+- Task: 실험실 자동 동기화
+- Summary: 실험실 커밋 원격 확인
+- Artifacts: https://github.com/alefrontierwork-commits/experiment-lab
+- Evidence: Remote commit 54b497dd3b50780a3ee5a0a9b1c27ab6306a88cf
+### 17:04 KST — VERIFIED
+- Task: 실험실 자동 동기화
+- Summary: 예약 실행 래퍼의 실제 GitHub 전송 확인
+- Artifacts: lab/auto-sync.log
+- Evidence: run_auto_sync.ps1 exit 0; remote commit 54b497dd3b50780a3ee5a0a9b1c27ab6306a88cf; working tree clean.
+### 17:48 KST — MODIFIED
+- Task: 실험실 자동 동기화
+- Summary: 사용자 요청에 따라 15분 간격 실험실 GitHub 동기화 예약
+- Artifacts: Windows Task Scheduler/AleFrontier-Lab-Sync
+### 17:54 KST — VERIFIED
+- Task: 실험실 자동 동기화
+- Summary: 예약 동기화 실행 로그 확인
+- Artifacts: lab/auto-sync.log
+- Evidence: After Start-ScheduledTask, log records No lab changes to sync; exit code 0.
+### 17:54 KST — VERIFIED
+- Task: 실험실 자동 동기화
+- Summary: 하네스 검사 통과
+- Artifacts: scripts/harness_check.ps1
+- Evidence: exit 0; 10 required artifacts and policy links verified.
+### 18:02 KST — VERIFIED
+- Task: 실험실 자동 동기화
+- Summary: 전체 검증 통과
+- Artifacts: scripts/verify.ps1
+- Evidence: exit 0; Python 294+18+1 passed; JS 32 and formula 132 passed; one deprecation warning.
+### 18:02 KST — MODIFIED
+- Task: 실험실 자동 동기화
+- Summary: Google Drive 상향 동기화 검증용 합성 파일 생성
+- Artifacts: lab/drive-sync-check.txt
+### 18:03 KST — UPLOAD_ATTEMPTED
+- Task: 실험실 자동 동기화
+- Summary: Drive 데스크톱 상향 동기화 테스트 시도
+- Artifacts: lab/drive-sync-check.txt
+- Evidence: Copy-Item exit 1; G drive was not available in this process.
+### 18:03 KST — VERIFY_FAILED
+- Task: 실험실 자동 동기화
+- Summary: Drive 데스크톱 상향 동기화 검증 미완료
+- Artifacts: lab/drive-sync-check.txt
+- Evidence: Copy-Item exit 1; Cannot find drive G.
+### 19:50 KST — MODIFIED
+- Task: 실험실 자동 동기화
+- Summary: 격리 실험실 변경 커밋
+- Artifacts: C:\AleFrontier\lab\sync-preview\.git
+### 19:50 KST — MODIFIED
+- Task: 실험실 잔여 작업 검증
+- Summary: 새 자동 동기화 테스트 파일 생성
+- Artifacts: lab/sync-preview/lab/sync-check-20261104.txt
+### 19:50 KST — UPLOAD_ATTEMPTED
+- Task: 실험실 자동 동기화
+- Summary: 실험실 커밋 push 시도
+- Artifacts: https://github.com/alefrontierwork-commits/experiment-lab
+### 19:50 KST — UPLOADED
+- Task: 실험실 자동 동기화
+- Summary: 실험실 커밋 원격 확인
+- Artifacts: https://github.com/alefrontierwork-commits/experiment-lab
+- Evidence: Remote commit a3a96f300b0c40246ed810d8660864d9c5bb6073
+### 19:51 KST — VERIFIED
+- Task: 실험실 잔여 작업 검증
+- Summary: 예약 실행으로 새 테스트 파일 GitHub 전송 확인
+- Artifacts: lab/sync-preview/lab/sync-check-20261104.txt
+- Evidence: auto-sync.log scheduled at 19:50; exit 0; remote-matched commit a3a96f300b0c40246ed810d8660864d9c5bb6073.
+### 20:00 KST — UPLOAD_ATTEMPTED
+- Task: 실험실 잔여 작업 검증
+- Summary: Drive 데스크톱 폴더에 합성 테스트 파일 저장
+- Artifacts: lab/drive-sync-check.txt
+- Evidence: Copy-Item exit 0; cloud receipt pending.
+### 20:01 KST — UPLOADED
+- Task: 실험실 잔여 작업 검증
+- Summary: Drive 데스크톱의 합성 테스트 파일 클라우드 도착 확인
+- Artifacts: https://drive.google.com/file/d/1t7m2wWhCm2QfaAs35yK3dL-k6e5ZzsDQ/view
+- Evidence: Drive folder readback lists drive-sync-check.txt ID 1t7m2wWhCm2QfaAs35yK3dL-k6e5ZzsDQ, size 83 bytes.
+### 20:01 KST — VERIFIED
+- Task: 실험실 잔여 작업 검증
+- Summary: GitHub 수신 PC 자동 도착 사용자 보고
+- Artifacts: lab/sync-preview/lab/sync-check-20261104.txt
+- Evidence: User reports receiver log 2026-11-04 19:59:26 UPDATED a3a96f3, matching HEAD and file presence; scheduled result 0.
+### 20:01 KST — MODIFIED
+- Task: 실험실 잔여 작업 검증
+- Summary: 실험실 저장소 이력의 독립 Git 백업 파일 생성
+- Artifacts: lab/backups/experiment-lab-20261104-a3a96f3.bundle
+### 20:02 KST — MODIFIED
+- Task: 실험실 잔여 작업 검증
+- Summary: Git 백업에서 별도 복원 검사본 생성
+- Artifacts: lab/backups/restore-check-a3a96f3
+### 20:02 KST — VERIFIED
+- Task: 실험실 잔여 작업 검증
+- Summary: Git 백업 복원 및 합성 실험 재실행 통과
+- Artifacts: lab/backups/experiment-lab-20261104-a3a96f3.bundle
+- Evidence: Restored HEAD a3a96f300b0c40246ed810d8660864d9c5bb6073; synthetic smoke PASS; working tree clean.
+### 20:02 KST — MODIFIED
+- Task: 실험실 잔여 작업 검증
+- Summary: Google Drive에 별도 실험실 백업 폴더 생성
+- Artifacts: https://drive.google.com/drive/folders/12-wnYZbETT8SOREsAjuJ6vOTinwtmszq
+### 20:06 KST — UPLOAD_ATTEMPTED
+- Task: 실험실 잔여 작업 검증
+- Summary: 실험실 Git 백업을 별도 Drive 폴더에 업로드
+- Artifacts: lab/backups/experiment-lab-20261104-a3a96f3.bundle
+- Evidence: Upload returned file ID 1tPErZRgJ74NM00V9LJFTx7K05YDzRw9t.
+### 20:06 KST — UPLOADED
+- Task: 실험실 잔여 작업 검증
+- Summary: 실험실 Git 백업 업로드 영수증 확인
+- Artifacts: https://drive.google.com/file/d/1tPErZRgJ74NM00V9LJFTx7K05YDzRw9t/view
+- Evidence: Drive upload success file ID 1tPErZRgJ74NM00V9LJFTx7K05YDzRw9t.
+### 20:06 KST — VERIFIED
+- Task: 실험실 잔여 작업 검증
+- Summary: Google Drive 테스트 파일 상대 PC 자동 수신 및 해시 일치 확인
+- Artifacts: lab/drive-sync-check.txt
+- Evidence: Local SHA256 DD7B058CAABD712BA2D8F2305D858C9A5CC42B9E5E9918686138EFC82BDA4AE7 matches receiver-reported SHA256; no manual download reported.
+### 20:07 KST — VERIFIED
+- Task: 실험실 잔여 작업 검증
+- Summary: Drive 백업과 복원 검증 원본의 해시 일치
+- Artifacts: https://drive.google.com/file/d/1tPErZRgJ74NM00V9LJFTx7K05YDzRw9t/view
+- Evidence: SHA256 Drive desktop file equals local bundle; local bundle restored HEAD a3a96f3 and passed synthetic smoke.
+### 20:08 KST — MODIFIED
+- Task: 실험실 잔여 작업 검증
+- Summary: 격리 Unreal 빈 프로젝트 편집기 화면 실행
+- Artifacts: lab/engine-smoke/unreal
+### 20:09 KST — VERIFIED
+- Task: 실험실 잔여 작업 검증
+- Summary: Unreal 격리 프로젝트 편집기 화면 표시 확인
+- Artifacts: lab/engine-smoke/unreal/LabSmoke.uproject
+- Evidence: Unreal Editor LabSmoke window opened and rendered a landscape viewport; no user project opened or asset save command issued.
+### 20:12 KST — VERIFIED
+- Task: 실험실 잔여 작업 검증
+- Summary: 하네스 검사 통과
+- Artifacts: scripts/harness_check.ps1
+- Evidence: exit 0; 10 required artifacts and policy links verified.
+### 20:14 KST — VERIFIED
+- Task: 실험실 잔여 작업 검증
+- Summary: 필수 전체 검증 통과
+- Artifacts: scripts/verify.ps1
+- Evidence: exit 0; Python 294+18+1 passed; JS 32; formula 132; one deprecation warning.
+### 20:14 KST — MODIFIED
+- Task: 실험실 잔여 작업 검증
+- Summary: 백업 대상과 범위 복원 절차 및 한계 기록
+- Artifacts: lab/backups/README.md
+### 20:37 KST — MODIFIED
+- Task: Git 충돌 보존 해결
+- Summary: 수정 전 충돌 파일 원본 사본 생성
+- Artifacts: 'lab/conflict-preservation-20261104/PROJECT_STATUS.before.md','lab/conflict-preservation-20261104/WORK_EVENT_LOG.before.md'
+### 20:38 KST — MODIFIED
+- Task: Git 충돌 보존 해결
+- Summary: 프로젝트 현황의 양쪽 기록을 보존하고 충돌 표시 제거
+- Artifacts: PROJECT_STATUS.md
+### 20:38 KST — MODIFIED
+- Task: Git 충돌 보존 해결
+- Summary: 이벤트 로그 양쪽 기록 보존 및 두 번째 기록 묶음의 날짜 복원
+- Artifacts: docs/obsidian-updates/WORK_EVENT_LOG.md
+### 20:38 KST — VERIFIED
+- Task: Git 충돌 보존 해결
+- Summary: 수정 전 전체 줄 보존 및 충돌 표시 제거 확인
+- Artifacts: 'PROJECT_STATUS.md','docs/obsidian-updates/WORK_EVENT_LOG.md'
+- Evidence: Line subsequence comparison PASS: PROJECT_STATUS 922 original lines; event log 46309 original lines; no conflict markers.
+### 20:38 KST — VERIFIED
+- Task: Git 충돌 보존 해결
+- Summary: 하네스 검사 통과
+- Artifacts: scripts/harness_check.ps1
+- Evidence: exit 0; 10 required artifacts and policy links verified.
+### 20:41 KST — VERIFIED
+- Task: Git 충돌 보존 해결
+- Summary: 전체 검증 통과
+- Artifacts: scripts/verify.ps1
+- Evidence: exit 0; Python 294+18+1 passed; JS 32 and formula 132 passed; one deprecation warning.
+### 20:44 KST — VERIFIED
+- Task: Git 충돌 보존 해결
+- Summary: Git 충돌 해결 및 두 파일 인덱스 검사 통과
+- Artifacts: 'PROJECT_STATUS.md','docs/obsidian-updates/WORK_EVENT_LOG.md'
+- Evidence: git ls-files -u returned no entries; git diff --cached --check for both files exit 0; status M for both.
+### 21:08 KST — VERIFY_FAILED
+- Task: Obsidian 기록 복구
+- Summary: 로그 대조 명령 실행 실패
+- Evidence: python 실행 별칭 접근 불가; 저장소 가상환경 Python으로 재시도 예정
+### 21:08 KST — VERIFY_FAILED
+- Task: Obsidian 기록 복구
+- Summary: 로그 대조 결과 출력 실패
+- Evidence: 가상환경 실행은 성공했으나 콘솔 cp949 출력 인코딩 오류; 원본 파일은 수정하지 않음
+### 21:08 KST — MODIFIED
+- Task: Obsidian 기록 복구
+- Summary: 기존 로그 백업 후 누락 이벤트만 보충하는 복구 스크립트 준비
+- Artifacts: lab/reconcile_obsidian_20261104.py
+### 21:09 KST — MODIFIED
+- Task: Obsidian 기록 복구
+- Summary: 보관함 원본 백업 후 누락 기록 추가
+- Artifacts: lab/obsidian-recovery-20261104/vault-before.md
+- Evidence: C:\Users\ahnse\OneDrive\문서\Obsidian Vault\AleFrontier\자동 커밋 기록\2026-11-04\WORK_EVENT_LOG.md
+### 21:09 KST — MODIFIED
+- Task: 현재 상태 정리
+- Summary: 현재 실험실 및 저장소 상태를 맨 앞에 기록
+- Artifacts: PROJECT_STATUS.md
+### 21:09 KST — MODIFIED
+- Task: 변경사항 분류
+- Summary: 기존 변경사항 검토와 커밋 전 분류 기록
+- Artifacts: lab/change-review-20261104.md
+### 21:10 KST — VERIFIED
+- Task: Obsidian 기록 및 변경사항 정리
+- Summary: 하네스 검사 통과
+- Evidence: scripts/harness_check.ps1 exit 0; 10 required artifacts and policy links verified
+### 21:22 KST — MODIFIED
+- Task: Obsidian 기록 복구
+- Summary: 복구 후 누락 항목 판정의 다중 집합 비교 수정
+- Artifacts: lab/reconcile_obsidian_20261104.py
+### 21:23 KST — MODIFIED
+- Task: 현재 상태 정리
+- Summary: 현재 상태 첫 섹션을 Obsidian에 복사
+- Artifacts: C:\Users\ahnse\OneDrive\문서\Obsidian Vault\AleFrontier\자동 커밋 기록\2026-11-04\2123 PROJECT_STATUS.md
+### 21:23 KST — VERIFIED
+- Task: 현재 상태 정리
+- Summary: Obsidian 상태 복사 후 읽기 검증 통과
+- Evidence: scripts/mirror_status_to_obsidian.ps1 exit 0; 2123 PROJECT_STATUS.md read-back matched
+### 21:23 KST — VERIFIED
+- Task: Obsidian 기록 및 변경사항 정리
+- Summary: 전체 검사 통과; 이후 복구 판정 수정으로 재검증 예정
+- Evidence: scripts/verify.ps1 exit 0; Python 294+18+1, JS 32, formula 132 passed
+### 21:23 KST — VERIFIED
+- Task: Obsidian 기록 및 변경사항 정리
+- Summary: 최종 수정 후 하네스 검사 통과
+- Evidence: scripts/harness_check.ps1 exit 0; 10 required artifacts and policy links verified
+### 21:25 KST — VERIFIED
+- Task: Obsidian 기록 및 변경사항 정리
+- Summary: 최종 전체 검사 통과
+- Evidence: scripts/verify.ps1 exit 0; Python 294+18+1, JS 32, formula 132 passed; audioop deprecation warning
+### 21:25 KST — VERIFY_FAILED
+- Task: Obsidian 기록 복구
+- Summary: 복구 후 자동 비교 실패
+- Evidence: 재실행 종료 1; CRLF 줄바꿈 처리 확인 중; 쓰기 전 백업 vault-before-final.md 보존
+### 21:25 KST — MODIFIED
+- Task: Obsidian 기록 복구
+- Summary: 복구 검증 시 Windows 줄바꿈 정규화
+- Artifacts: lab/reconcile_obsidian_20261104.py
+### 21:26 KST — VERIFIED
+- Task: Obsidian 기록 복구
+- Summary: 줄바꿈 수정 후 하네스 검사 통과
+- Evidence: scripts/harness_check.ps1 exit 0
+### 21:27 KST — VERIFIED
+- Task: Obsidian 기록 복구
+- Summary: 줄바꿈 수정 후 전체 검사 통과
+- Evidence: scripts/verify.ps1 exit 0; Python 294+18+1, JS 32, formula 132 passed; audioop deprecation warning
+### 21:27 KST — MODIFIED
+- Task: Obsidian 기록 복구
+- Summary: 추가 누락 기록 보충 및 재시도 전 백업 보존
+- Artifacts: lab/obsidian-recovery-20261104/vault-before-retry.md
+### 21:27 KST — VERIFIED
+- Task: Obsidian 기록 복구
+- Summary: 기존 기록 보존 및 누락 이벤트 보충 후 읽기 검증 통과
+- Evidence: 복구 재실행 exit 0; 기존 161건 보존 및 누락 4건 추가; read-back passed
+### 21:29 KST — VERIFY_FAILED
+- Task: Git 변경 묶음 검토
+- Summary: 블로그 계획 주차 출력 실패
+- Evidence: 주차 검사 콘솔 cp949 인코딩 오류; 원본 수정 없음
+### 21:29 KST — VERIFIED
+- Task: Git 변경 묶음 검토
+- Summary: 블로그 2년 계획 주차 확인
+- Evidence: 8개 채널별 표 모두 W01-W52 순서대로 52개; 종료 0
+### 21:29 KST — VERIFY_FAILED
+- Task: Git 변경 묶음 검토
+- Summary: 블로그 문서 공백 검사 실패
+- Evidence: git diff --check: docs/blog-channel-operating-model.md line 4 trailing whitespace
+### 21:29 KST — MODIFIED
+- Task: Git 변경 묶음 검토
+- Summary: 블로그 운영 문서 공백 검사 오류 수정
+- Artifacts: docs/blog-channel-operating-model.md
+### 21:30 KST — VERIFIED
+- Task: Git 변경 묶음 검토
+- Summary: 블로그 운영 문서 공백 검사 통과
+- Evidence: git diff --check for docs/blog-channel-operating-model.md exit 0
+### 21:30 KST — VERIFIED
+- Task: Git 변경 묶음 검토
+- Summary: 하네스 검사 통과
+- Evidence: scripts/harness_check.ps1 exit 0; 10 required artifacts and policy links verified
+### 21:32 KST — VERIFIED
+- Task: Git 변경 묶음 검토
+- Summary: 전체 검사 통과
+- Evidence: scripts/verify.ps1 exit 0; Python 294+18+1, JS 32, formula 132 passed; audioop deprecation warning
+### 21:33 KST — MODIFIED
+- Task: Git 변경 묶음 정리
+- Summary: 블로그 운영 문서와 2년 계획만 Git 인덱스에 추가
+- Artifacts: .git/index
+### 21:33 KST — VERIFIED
+- Task: Git 변경 묶음 정리
+- Summary: 두 블로그 파일의 스테이징 공백 검사 통과
+- Evidence: git diff --cached --check selected paths exit 0
+### 21:33 KST — MODIFIED
+- Task: Git 변경 묶음 정리
+- Summary: 블로그 운영 문서 두 개를 로컬 커밋
+- Artifacts: .git
+- Evidence: commit 74f5c1e4; push 없음
+### 21:34 KST — VERIFIED
+- Task: Git 변경 묶음 정리
+- Summary: 커밋 범위 및 기존 스테이징 보존 확인
+- Evidence: git show HEAD: 블로그 문서 2개; 기존 staged 8개 유지; git ls-files -u 비어 있음
+### 21:36 KST — VERIFIED
+- Task: Obsidian 재시작 후 확인
+- Summary: 재시작 후 이벤트 기록 및 보관함 자동 반영 확인
+- Evidence: 이 이벤트의 저장소 기록 및 보관함 기록 결과 확인
+### 21:36 KST — VERIFY_FAILED
+- Task: Obsidian 재시작 후 확인
+- Summary: 보관함 자동 기록 접근 거부
+- Evidence: 재시작 후 기본 권한 실행에서 저장소 기록 성공, 보관함 파일 열기 Access denied
+### 21:39 KST — MODIFIED
+- Task: Git 변경사항 정리
+- Summary: 기존 스테이징 보존 및 작업별 파일 묶음과 보류 조건 기록
+- Artifacts: lab/change-review-20261104.md
+### 21:40 KST — VERIFIED
+- Task: Git 변경사항 정리
+- Summary: 하네스 검사 통과
+- Evidence: scripts/harness_check.ps1 exit 0; 10 required artifacts and policy links verified
+### 21:48 KST — VERIFIED
+- Task: Git 변경사항 정리
+- Summary: 전체 검사 통과
+- Evidence: scripts/verify.ps1 exit 0; Python 294+18+1, JS 32, formula 132 passed; audioop deprecation warning
+### 21:48 KST — VERIFIED
+- Task: Git 변경사항 정리
+- Summary: 상품 04 별도 테스트 통과
+- Evidence: python -m unittest -v test_workflow_checker; 5 tests passed
+
+## 2026-11-05
+
+### 13:54 KST — MODIFIED
+- Task: Automation 24 business-opportunity discovery
+- Summary: Recorded the blocked-run state in automation memory; no candidate research was performed.
+- Artifacts: C:\Users\ahnse\.codex\automations\24\memory.md
+- Next action: Restore readable Kill Switch status and resolve the discovery ledger to a non-RUNNING state.
+### 13:54 KST — VERIFY_FAILED
+- Task: Automation 24 Kill Switch and discovery-ledger gate
+- Summary: Candidate research stopped because Kill Switch status could not be read and the ledger remains RUNNING.
+- Evidence: py -3 .\phi-worker\automation_control.py status: ResourceUnavailable (StandardErrorEncoding is only supported when standard error is redirected); ledger status: 조사 진행 중.
+- Next action: Human must restore Kill Switch access and set the ledger to a non-RUNNING state before any research.
+### 13:54 KST — VERIFIED
+- Task: Automation 24 required harness check
+- Summary: Harness policy and required artifacts passed after the blocked control gate.
+- Evidence: .\scripts\harness_check.ps1 exited 0: Harness check passed: 10 required artifacts and policy links verified.
+- Next action: Keep candidate research stopped until Kill Switch and ledger gates are resolved.
+### 13:56 KST — MODIFIED
+- Task: Automation 24 business-opportunity discovery
+- Summary: Updated automation memory with the required verification outcomes; no candidate record changed.
+- Artifacts: C:\Users\ahnse\.codex\automations\24\memory.md
+- Next action: Keep research stopped until control gates are resolved.
+### 13:56 KST — VERIFY_FAILED
+- Task: Automation 24 required full verification
+- Summary: Full verification did not complete in the command runtime and is not accepted as a pass.
+- Evidence: .\scripts\verify.ps1 reached AleFrontier verification: 51 test files and emitted .........EEEEE............................................; command runner ended at about 30 seconds without an exit code.
+- Next action: Run .\scripts\verify.ps1 to a conclusive exit after the control gates are restored.
+
+## 2026-11-06
+
+### 21:40 KST — VERIFIED
+- Task: hourly-status-sync
+- Summary: harness_check 및 verify 통과 (Python 294+18+1)
+- Evidence: harness_check exit 0, verify.ps1 exit 0
+### 21:40 KST — MODIFIED
+- Task: hourly-status-sync
+- Summary: 2026-11-06 시간별 동기화: 로컬 후속 산출물과 lab 반영, 엔진 캐시 gitignore 추가
+- Artifacts: PROJECT_STATUS.md, .gitignore

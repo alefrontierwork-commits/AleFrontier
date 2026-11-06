@@ -15,7 +15,17 @@ from automation_control import ensure_automation_allowed
 
 TEAMS = {
     "operations": {"name": "운영팀", "workflows": ["operations"]},
-    "business": {"name": "사업팀", "workflows": ["business", "blog"], "responsibility": "재무·관리"},
+    "business": {
+        "name": "사업팀", "workflows": ["business", "blog"],
+        "responsibility": "제품 상품화·채널·가격 가설·콘텐츠·성과·재무 관리",
+        "roles": ["사업 리드·제품 기획", "상품·채널 담당", "콘텐츠·성과 담당", "재무·관리 담당"],
+        "models": {
+            "production": "GPT-5.6 Terra (Codex 구독 CLI)",
+            "research": "Gemini 3.8 Flash (API 모드, 승인 및 키 필요)",
+            "review": "Claude Sonnet 5.5 (구독 CLI)",
+            "local_qa": "Qwen (로컬 STEP 4)",
+        },
+    },
     "cs": {"name": "CS팀", "workflows": ["cs"]},
     "discovery": {"name": "신사업 발굴팀", "workflows": ["discovery"]},
     "research": {"name": "연구팀", "workflows": ["research"]},

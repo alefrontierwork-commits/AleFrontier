@@ -1,0 +1,173 @@
+Harness check passed: 10 required artifacts and policy links verified.
+Data Cleaning Toolkit product gate: 3 verification commands
+✔ dot separator parses as DD.MM.YYYY (European) and does not roll over the year (4.0594ms)
+✔ REVIEW accepts the only calendar-valid slash interpretation (0.3052ms)
+✔ REVIEW accepts DD/MM when MM/DD is calendar-invalid (0.1165ms)
+✔ REVIEW accepts MM/DD when DD/MM is calendar-invalid (0.0975ms)
+✔ ISO YYYY-MM-DD passes through unchanged (0.5444ms)
+✔ D-Mon-YY text format still parses via the native fallback (0.4059ms)
+✔ two-digit year normalizes into the 2000s (0.446ms)
+✔ impossible day-of-month (Feb 31) is rejected instead of rolling into March (0.1041ms)
+✔ Feb 29 on a non-leap year is rejected instead of rolling into March 1 (0.1173ms)
+✔ Feb 29 on a leap year is accepted (0.4267ms)
+✔ invalid ISO month is rejected instead of rolling into the next year (0.247ms)
+✔ unparseable text returns null (0.1228ms)
+✔ a real Date object is formatted directly (0.7617ms)
+✔ genuinely ambiguous slash date is rejected rather than assigned a default (0.1871ms)
+✔ MM/DD resolves an ambiguous slash date consistently (0.1083ms)
+✔ DD/MM resolves an ambiguous slash date consistently (0.1373ms)
+✔ an invalid convention falls back to REVIEW (0.1701ms)
+✔ unambiguous slash date (day > 12) is not flagged even though it was swapped (0.0874ms)
+✔ dot-separated DD.MM.YYYY is not flagged (fixed convention, not a guess) (0.0957ms)
+✔ same day and month number is not ambiguous (0.0991ms)
+✔ ISO dates are never flagged as ambiguous (0.1323ms)
+✔ unparseable dates are not flagged as ambiguous (0.0699ms)
+✔ titleCaseName capitalizes after an apostrophe (surname prefix) (0.6338ms)
+✔ titleCaseName capitalizes after a hyphen (0.1018ms)
+✔ titleCaseName normalizes all-caps input (0.0654ms)
+✔ titleCaseName collapses repeated internal whitespace (0.0571ms)
+✔ blank OrderIDs are kept rather than treated as duplicate records (2.1109ms)
+✔ nonblank row with missing OrderID and customer name is retained for review (0.9313ms)
+✔ prototype-like OrderIDs remain distinct records instead of inherited object keys (0.852ms)
+✔ runCleaning end-to-end: normalizes rows and tallies the Change Log correctly (1.2474ms)
+✔ runCleaning expands a small Cleaned tab before writing a larger result (0.6835ms)
+✔ runCleaning applies the Settings date convention to every row (0.5384ms)
+ℹ tests 32
+ℹ suites 0
+ℹ pass 32
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 29.4238
+Product verification passed: 13 source artifacts and a current three-file buyer ZIP, 5 workbook tabs, matching 33-row synthetic CSV and workbook samples, 27,000 formulas for 1,000-row QA coverage, Settings date convention, Date Note output, and usage-guide contract.
+Formula parity passed: 132 workbook/App Script cases.
+Data Cleaning Toolkit product gate passed.
+AleFrontier verification: 51 test files
+.........E.............................................................. [ 24%]
+........................................................................ [ 49%]
+........................................................................ [ 73%]
+........................................................................ [ 98%]
+.....                                                                    [100%]
+=================================== ERRORS ====================================
+_ ERROR at setup of test_pull_precedes_snapshot_and_preserves_all_local_changes _
+
+tmp_path = WindowsPath('C:/Users/ahnse/AppData/Local/Temp/pytest-alefrontier-9ab9d4952c6a4ef2bed61dda73204038/test_pull_precedes_snapshot_an0')
+monkeypatch = <_pytest.monkeypatch.MonkeyPatch object at 0x000001EB7EDC6330>
+
+    @pytest.fixture
+    def repos(tmp_path, monkeypatch):
+        # Ignore developer Git hooks, signing, and global settings in synthetic repos.
+        monkeypatch.setenv('GIT_CONFIG_GLOBAL', str(tmp_path / 'empty.gitconfig'))
+        monkeypatch.setenv('GIT_CONFIG_NOSYSTEM', '1')
+        monkeypatch.setenv('GIT_TERMINAL_PROMPT', '0')
+        remote = tmp_path / 'remote.git'
+        git(tmp_path, 'init', '--bare', '--initial-branch=main', str(remote))
+        local = tmp_path / 'local'
+        peer = tmp_path / 'peer'
+        for repo in (local, peer):
+            git(tmp_path, 'clone', str(remote), str(repo))
+            git(repo, 'config', 'user.name', 'Synthetic Test')
+            git(repo, 'config', 'user.email', 'test@example.invalid')
+            git(repo, 'config', 'commit.gpgsign', 'false')
+            git(repo, 'config', 'core.autocrlf', 'false')
+        commit(local, 'shared.txt', 'base\n')
+        git(local, 'push', '-u', 'origin', 'main')
+>       git(peer, 'pull', 'origin', 'main')
+
+phi-worker\test_auto_commit_snapshot.py:42: 
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _
+phi-worker\test_auto_commit_snapshot.py:12: in git
+    return subprocess.run(
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _
+
+input = None, capture_output = True, timeout = 30, check = True
+popenargs = (['git', '-C', 'C:\\Users\\ahnse\\AppData\\Local\\Temp\\pytest-alefrontier-9ab9d4952c6a4ef2bed61dda73204038\\test_pull_precedes_snapshot_an0\\peer', 'pull', 'origin', 'main'],)
+kwargs = {'text': True, 'encoding': 'utf-8', 'errors': 'replace', 'stdout': -1, ...}
+
+    def run(*popenargs,
+            input=None, capture_output=False, timeout=None, check=False, **kwargs):
+        """Run command with arguments and return a CompletedProcess instance.
+    
+        The returned instance will have attributes args, returncode, stdout and
+        stderr. By default, stdout and stderr are not captured, and those attributes
+        will be None. Pass stdout=PIPE and/or stderr=PIPE in order to capture them,
+        or pass capture_output=True to capture both.
+    
+        If check is True and the exit code was non-zero, it raises a
+        CalledProcessError. The CalledProcessError object will have the return code
+        in the returncode attribute, and output & stderr attributes if those streams
+        were captured.
+    
+        If timeout (seconds) is given and the process takes too long,
+         a TimeoutExpired exception will be raised.
+    
+        There is an optional argument "input", allowing you to
+        pass bytes or a string to the subprocess's stdin.  If you use this argument
+        you may not also use the Popen constructor's "stdin" argument, as
+        it will be used internally.
+    
+        By default, all communication is in bytes, and therefore any "input" should
+        be bytes, and the stdout and stderr will be bytes. If in text mode, any
+        "input" should be a string, and stdout and stderr will be strings decoded
+        according to locale encoding, or by "encoding" if set. Text mode is
+        triggered by setting any of text, encoding, errors or universal_newlines.
+    
+        The other arguments are the same as for the Popen constructor.
+        """
+        if input is not None:
+            if kwargs.get('stdin') is not None:
+                raise ValueError('stdin and input arguments may not both be used.')
+            kwargs['stdin'] = PIPE
+    
+        if capture_output:
+            if kwargs.get('stdout') is not None or kwargs.get('stderr') is not None:
+                raise ValueError('stdout and stderr arguments may not be used '
+                                 'with capture_output.')
+            kwargs['stdout'] = PIPE
+            kwargs['stderr'] = PIPE
+    
+        with Popen(*popenargs, **kwargs) as process:
+            try:
+                stdout, stderr = process.communicate(input, timeout=timeout)
+            except TimeoutExpired as exc:
+                process.kill()
+                if _mswindows:
+                    # Windows accumulates the output in a single blocking
+                    # read() call run on child threads, with the timeout
+                    # being done in a join() on those threads.  communicate()
+                    # _after_ kill() is required to collect that and add it
+                    # to the exception.
+                    exc.stdout, exc.stderr = process.communicate()
+                else:
+                    # POSIX _communicate already populated the output so
+                    # far into the TimeoutExpired exception.
+                    process.wait()
+                raise
+            except:  # Including KeyboardInterrupt, communicate handled that.
+                process.kill()
+                # We don't call process.wait() as .__exit__ does that for us.
+                raise
+            retcode = process.poll()
+            if check and retcode:
+>               raise CalledProcessError(retcode, process.args,
+                                         output=stdout, stderr=stderr)
+E               subprocess.CalledProcessError: Command '['git', '-C', 'C:\\Users\\ahnse\\AppData\\Local\\Temp\\pytest-alefrontier-9ab9d4952c6a4ef2bed61dda73204038\\test_pull_precedes_snapshot_an0\\peer', 'pull', 'origin', 'main']' returned non-zero exit status 1.
+
+C:\Users\ahnse\AppData\Local\Python\pythoncore-3.12-64\Lib\subprocess.py:571: CalledProcessError
+============================== warnings summary ===============================
+phi-worker/test_discord_status_bot.py::test_adapter_commands_auth_and_ephemeral_reply
+  C:\AleFrontier\phi-worker\.venv\Lib\site-packages\discord\player.py:30: DeprecationWarning: 'audioop' is deprecated and slated for removal in Python 3.13
+    import audioop
+
+-- Docs: https://docs.pytest.org/en/stable/how-to/capture-warnings.html
+=========================== short test summary info ===========================
+ERROR phi-worker/test_auto_commit_snapshot.py::test_pull_precedes_snapshot_and_preserves_all_local_changes
+292 passed, 1 warning, 1 error in 102.63s (0:01:42)
+Exception: C:\AleFrontier\scripts\verify.ps1:74
+Line |
+  74 |          throw "Non-Studio verification failed with pytest exit code $ …
+     |          ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+     | Non-Studio verification failed with pytest exit code 1.
+
+

@@ -1,0 +1,26 @@
+[
+  {
+    "file": "budget-tracker-local-review.zip",
+    "sha256": "b3ab81fcda2e28c0a1d689cf69715a7a1c4207160823e8cc5af01ce501c9f39d",
+    "members": [
+      "budget_expense_tracker.xlsx",
+      "budget_tracker_script.gs",
+      "QUICK_START.md"
+    ],
+    "extraction": "BYTE_IDENTICAL",
+    "delivery": "LOCAL_ONLY_NOT_SENT"
+  },
+  {
+    "file": "automation-starter-local-review.zip",
+    "sha256": "2d8aee04b744cc62af869db086d961419cb9cc23a4688e50c024eb2da54c1145",
+    "members": [
+      "workflow_checker.py",
+      "workflow_template.json",
+      "QUICK_START.md",
+      "PROMPT_LIBRARY.md",
+      "EXAMPLES.md"
+    ],
+    "extraction": "BYTE_IDENTICAL",
+    "delivery": "LOCAL_ONLY_NOT_SENT"
+  }
+]

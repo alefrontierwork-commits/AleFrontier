@@ -1,0 +1,548 @@
+{
+  "articles": [
+    {
+      "id": "NV-W05-1",
+      "body_chars": 1964,
+      "passed": true,
+      "warnings": [
+        "연도 일관성: '2026년' 기준 표기 없음"
+      ]
+    },
+    {
+      "id": "NV-W05-2",
+      "body_chars": 1907,
+      "passed": true,
+      "warnings": [
+        "연도 일관성: '2026년' 기준 표기 없음"
+      ]
+    },
+    {
+      "id": "NV-W05-3",
+      "body_chars": 1910,
+      "passed": true,
+      "warnings": [
+        "연도 일관성: '2026년' 기준 표기 없음",
+        "UI 경로 표기: '[메뉴] → [옵션]' 형식 경로 없음"
+      ]
+    },
+    {
+      "id": "NV-W05-4",
+      "body_chars": 1922,
+      "passed": true,
+      "warnings": [
+        "연도 일관성: '2026년' 기준 표기 없음",
+        "UI 경로 표기: '[메뉴] → [옵션]' 형식 경로 없음"
+      ]
+    },
+    {
+      "id": "NV-W05-5",
+      "body_chars": 1937,
+      "passed": true,
+      "warnings": [
+        "연도 일관성: '2026년' 기준 표기 없음",
+        "UI 경로 표기: '[메뉴] → [옵션]' 형식 경로 없음"
+      ]
+    },
+    {
+      "id": "NV-W06-1",
+      "body_chars": 1800,
+      "passed": true,
+      "warnings": [
+        "연도 일관성: '2026년' 기준 표기 없음"
+      ]
+    },
+    {
+      "id": "NV-W06-2",
+      "body_chars": 1849,
+      "passed": true,
+      "warnings": [
+        "연도 일관성: '2026년' 기준 표기 없음"
+      ]
+    },
+    {
+      "id": "NV-W06-3",
+      "body_chars": 1783,
+      "passed": true,
+      "warnings": [
+        "연도 일관성: '2026년' 기준 표기 없음"
+      ]
+    },
+    {
+      "id": "NV-W06-4",
+      "body_chars": 1807,
+      "passed": true,
+      "warnings": [
+        "연도 일관성: '2026년' 기준 표기 없음"
+      ]
+    },
+    {
+      "id": "NV-W06-5",
+      "body_chars": 1854,
+      "passed": true,
+      "warnings": [
+        "연도 일관성: '2026년' 기준 표기 없음"
+      ]
+    },
+    {
+      "id": "AI-W05-1",
+      "body_chars": 1924,
+      "passed": true,
+      "warnings": [
+        "연도 일관성: '2026년' 기준 표기 없음",
+        "UI 경로 표기: '[메뉴] → [옵션]' 형식 경로 없음"
+      ]
+    },
+    {
+      "id": "AI-W05-2",
+      "body_chars": 1935,
+      "passed": true,
+      "warnings": [
+        "연도 일관성: '2026년' 기준 표기 없음",
+        "UI 경로 표기: '[메뉴] → [옵션]' 형식 경로 없음"
+      ]
+    },
+    {
+      "id": "AI-W05-3",
+      "body_chars": 1891,
+      "passed": true,
+      "warnings": [
+        "연도 일관성: '2026년' 기준 표기 없음",
+        "UI 경로 표기: '[메뉴] → [옵션]' 형식 경로 없음"
+      ]
+    },
+    {
+      "id": "AI-W05-4",
+      "body_chars": 1893,
+      "passed": true,
+      "warnings": [
+        "연도 일관성: '2026년' 기준 표기 없음",
+        "UI 경로 표기: '[메뉴] → [옵션]' 형식 경로 없음"
+      ]
+    },
+    {
+      "id": "AI-W05-5",
+      "body_chars": 1917,
+      "passed": true,
+      "warnings": [
+        "연도 일관성: '2026년' 기준 표기 없음",
+        "UI 경로 표기: '[메뉴] → [옵션]' 형식 경로 없음"
+      ]
+    },
+    {
+      "id": "AI-W06-1",
+      "body_chars": 1997,
+      "passed": true,
+      "warnings": [
+        "연도 일관성: '2026년' 기준 표기 없음",
+        "UI 경로 표기: '[메뉴] → [옵션]' 형식 경로 없음"
+      ]
+    },
+    {
+      "id": "AI-W06-2",
+      "body_chars": 3822,
+      "passed": true,
+      "warnings": [
+        "연도 일관성: '2026년' 기준 표기 없음",
+        "UI 경로 표기: '[메뉴] → [옵션]' 형식 경로 없음"
+      ]
+    },
+    {
+      "id": "AI-W06-3",
+      "body_chars": 3696,
+      "passed": true,
+      "warnings": [
+        "연도 일관성: '2026년' 기준 표기 없음",
+        "UI 경로 표기: '[메뉴] → [옵션]' 형식 경로 없음"
+      ]
+    },
+    {
+      "id": "AI-W06-4",
+      "body_chars": 3752,
+      "passed": true,
+      "warnings": [
+        "연도 일관성: '2026년' 기준 표기 없음",
+        "UI 경로 표기: '[메뉴] → [옵션]' 형식 경로 없음"
+      ]
+    },
+    {
+      "id": "AI-W06-5",
+      "body_chars": 3749,
+      "passed": true,
+      "warnings": [
+        "연도 일관성: '2026년' 기준 표기 없음",
+        "UI 경로 표기: '[메뉴] → [옵션]' 형식 경로 없음"
+      ]
+    },
+    {
+      "id": "GAME-W05-1",
+      "body_chars": 2204,
+      "passed": true,
+      "warnings": [
+        "연도 일관성: '2026년' 기준 표기 없음"
+      ]
+    },
+    {
+      "id": "GAME-W05-2",
+      "body_chars": 3056,
+      "passed": true,
+      "warnings": [
+        "연도 일관성: '2026년' 기준 표기 없음"
+      ]
+    },
+    {
+      "id": "GAME-W05-3",
+      "body_chars": 3110,
+      "passed": true,
+      "warnings": [
+        "연도 일관성: '2026년' 기준 표기 없음"
+      ]
+    },
+    {
+      "id": "GAME-W05-4",
+      "body_chars": 3226,
+      "passed": true,
+      "warnings": [
+        "연도 일관성: '2026년' 기준 표기 없음"
+      ]
+    },
+    {
+      "id": "GAME-W05-5",
+      "body_chars": 3048,
+      "passed": true,
+      "warnings": [
+        "연도 일관성: '2026년' 기준 표기 없음"
+      ]
+    },
+    {
+      "id": "GAME-W06-1",
+      "body_chars": 1888,
+      "passed": true,
+      "warnings": [
+        "연도 일관성: '2026년' 기준 표기 없음"
+      ]
+    },
+    {
+      "id": "GAME-W06-2",
+      "body_chars": 1846,
+      "passed": true,
+      "warnings": [
+        "연도 일관성: '2026년' 기준 표기 없음"
+      ]
+    },
+    {
+      "id": "GAME-W06-3",
+      "body_chars": 1808,
+      "passed": true,
+      "warnings": [
+        "연도 일관성: '2026년' 기준 표기 없음",
+        "UI 경로 표기: '[메뉴] → [옵션]' 형식 경로 없음"
+      ]
+    },
+    {
+      "id": "GAME-W06-4",
+      "body_chars": 1891,
+      "passed": true,
+      "warnings": [
+        "연도 일관성: '2026년' 기준 표기 없음",
+        "UI 경로 표기: '[메뉴] → [옵션]' 형식 경로 없음"
+      ]
+    },
+    {
+      "id": "GAME-W06-5",
+      "body_chars": 1875,
+      "passed": true,
+      "warnings": [
+        "연도 일관성: '2026년' 기준 표기 없음",
+        "UI 경로 표기: '[메뉴] → [옵션]' 형식 경로 없음"
+      ]
+    },
+    {
+      "id": "DE-W05-1",
+      "body_chars": 2376,
+      "passed": true,
+      "warnings": [
+        "연도 일관성: '2026년' 기준 표기 없음",
+        "UI 경로 표기: '[메뉴] → [옵션]' 형식 경로 없음"
+      ]
+    },
+    {
+      "id": "DE-W05-2",
+      "body_chars": 2327,
+      "passed": true,
+      "warnings": [
+        "연도 일관성: '2026년' 기준 표기 없음",
+        "UI 경로 표기: '[메뉴] → [옵션]' 형식 경로 없음"
+      ]
+    },
+    {
+      "id": "DE-W05-3",
+      "body_chars": 2391,
+      "passed": true,
+      "warnings": [
+        "연도 일관성: '2026년' 기준 표기 없음",
+        "UI 경로 표기: '[메뉴] → [옵션]' 형식 경로 없음"
+      ]
+    },
+    {
+      "id": "DE-W05-4",
+      "body_chars": 2371,
+      "passed": true,
+      "warnings": [
+        "연도 일관성: '2026년' 기준 표기 없음",
+        "UI 경로 표기: '[메뉴] → [옵션]' 형식 경로 없음"
+      ]
+    },
+    {
+      "id": "DE-W05-5",
+      "body_chars": 2430,
+      "passed": true,
+      "warnings": [
+        "연도 일관성: '2026년' 기준 표기 없음",
+        "UI 경로 표기: '[메뉴] → [옵션]' 형식 경로 없음"
+      ]
+    },
+    {
+      "id": "DE-W06-1",
+      "body_chars": 2367,
+      "passed": true,
+      "warnings": [
+        "연도 일관성: '2026년' 기준 표기 없음",
+        "UI 경로 표기: '[메뉴] → [옵션]' 형식 경로 없음"
+      ]
+    },
+    {
+      "id": "DE-W06-2",
+      "body_chars": 2419,
+      "passed": true,
+      "warnings": [
+        "연도 일관성: '2026년' 기준 표기 없음",
+        "UI 경로 표기: '[메뉴] → [옵션]' 형식 경로 없음"
+      ]
+    },
+    {
+      "id": "DE-W06-3",
+      "body_chars": 2414,
+      "passed": true,
+      "warnings": [
+        "연도 일관성: '2026년' 기준 표기 없음",
+        "UI 경로 표기: '[메뉴] → [옵션]' 형식 경로 없음"
+      ]
+    },
+    {
+      "id": "DE-W06-4",
+      "body_chars": 2520,
+      "passed": true,
+      "warnings": [
+        "연도 일관성: '2026년' 기준 표기 없음",
+        "UI 경로 표기: '[메뉴] → [옵션]' 형식 경로 없음"
+      ]
+    },
+    {
+      "id": "DE-W06-5",
+      "body_chars": 2522,
+      "passed": true,
+      "warnings": [
+        "연도 일관성: '2026년' 기준 표기 없음",
+        "UI 경로 표기: '[메뉴] → [옵션]' 형식 경로 없음"
+      ]
+    },
+    {
+      "id": "GK-W05-1",
+      "body_chars": 1822,
+      "passed": true,
+      "warnings": [
+        "연도 일관성: '2026년' 기준 표기 없음",
+        "UI 경로 표기: '[메뉴] → [옵션]' 형식 경로 없음"
+      ]
+    },
+    {
+      "id": "GK-W05-2",
+      "body_chars": 1757,
+      "passed": true,
+      "warnings": [
+        "연도 일관성: '2026년' 기준 표기 없음",
+        "UI 경로 표기: '[메뉴] → [옵션]' 형식 경로 없음"
+      ]
+    },
+    {
+      "id": "GK-W05-3",
+      "body_chars": 1790,
+      "passed": true,
+      "warnings": [
+        "연도 일관성: '2026년' 기준 표기 없음",
+        "UI 경로 표기: '[메뉴] → [옵션]' 형식 경로 없음"
+      ]
+    },
+    {
+      "id": "GK-W05-4",
+      "body_chars": 1772,
+      "passed": true,
+      "warnings": [
+        "연도 일관성: '2026년' 기준 표기 없음",
+        "UI 경로 표기: '[메뉴] → [옵션]' 형식 경로 없음"
+      ]
+    },
+    {
+      "id": "GK-W05-5",
+      "body_chars": 1841,
+      "passed": true,
+      "warnings": [
+        "연도 일관성: '2026년' 기준 표기 없음",
+        "UI 경로 표기: '[메뉴] → [옵션]' 형식 경로 없음"
+      ]
+    },
+    {
+      "id": "GK-W06-1",
+      "body_chars": 1765,
+      "passed": true,
+      "warnings": [
+        "연도 일관성: '2026년' 기준 표기 없음",
+        "UI 경로 표기: '[메뉴] → [옵션]' 형식 경로 없음"
+      ]
+    },
+    {
+      "id": "GK-W06-2",
+      "body_chars": 1802,
+      "passed": true,
+      "warnings": [
+        "연도 일관성: '2026년' 기준 표기 없음",
+        "UI 경로 표기: '[메뉴] → [옵션]' 형식 경로 없음"
+      ]
+    },
+    {
+      "id": "GK-W06-3",
+      "body_chars": 1788,
+      "passed": true,
+      "warnings": [
+        "연도 일관성: '2026년' 기준 표기 없음",
+        "UI 경로 표기: '[메뉴] → [옵션]' 형식 경로 없음"
+      ]
+    },
+    {
+      "id": "GK-W06-4",
+      "body_chars": 1812,
+      "passed": true,
+      "warnings": [
+        "연도 일관성: '2026년' 기준 표기 없음",
+        "UI 경로 표기: '[메뉴] → [옵션]' 형식 경로 없음"
+      ]
+    },
+    {
+      "id": "GK-W06-5",
+      "body_chars": 1871,
+      "passed": true,
+      "warnings": [
+        "연도 일관성: '2026년' 기준 표기 없음",
+        "UI 경로 표기: '[메뉴] → [옵션]' 형식 경로 없음"
+      ]
+    },
+    {
+      "id": "SEC-W05-1",
+      "body_chars": 1876,
+      "passed": true,
+      "warnings": [
+        "연도 일관성: '2026년' 기준 표기 없음",
+        "UI 경로 표기: '[메뉴] → [옵션]' 형식 경로 없음"
+      ]
+    },
+    {
+      "id": "SEC-W05-2",
+      "body_chars": 1847,
+      "passed": true,
+      "warnings": [
+        "연도 일관성: '2026년' 기준 표기 없음",
+        "UI 경로 표기: '[메뉴] → [옵션]' 형식 경로 없음"
+      ]
+    },
+    {
+      "id": "SEC-W05-3",
+      "body_chars": 1891,
+      "passed": true,
+      "warnings": [
+        "연도 일관성: '2026년' 기준 표기 없음",
+        "UI 경로 표기: '[메뉴] → [옵션]' 형식 경로 없음"
+      ]
+    },
+    {
+      "id": "SEC-W05-4",
+      "body_chars": 1919,
+      "passed": true,
+      "warnings": [
+        "연도 일관성: '2026년' 기준 표기 없음",
+        "UI 경로 표기: '[메뉴] → [옵션]' 형식 경로 없음"
+      ]
+    },
+    {
+      "id": "SEC-W05-5",
+      "body_chars": 1945,
+      "passed": true,
+      "warnings": [
+        "연도 일관성: '2026년' 기준 표기 없음",
+        "UI 경로 표기: '[메뉴] → [옵션]' 형식 경로 없음"
+      ]
+    },
+    {
+      "id": "SEC-W06-1",
+      "body_chars": 1902,
+      "passed": true,
+      "warnings": [
+        "연도 일관성: '2026년' 기준 표기 없음",
+        "UI 경로 표기: '[메뉴] → [옵션]' 형식 경로 없음"
+      ]
+    },
+    {
+      "id": "SEC-W06-2",
+      "body_chars": 1958,
+      "passed": true,
+      "warnings": [
+        "연도 일관성: '2026년' 기준 표기 없음",
+        "UI 경로 표기: '[메뉴] → [옵션]' 형식 경로 없음"
+      ]
+    },
+    {
+      "id": "SEC-W06-3",
+      "body_chars": 1908,
+      "passed": true,
+      "warnings": [
+        "연도 일관성: '2026년' 기준 표기 없음",
+        "UI 경로 표기: '[메뉴] → [옵션]' 형식 경로 없음"
+      ]
+    },
+    {
+      "id": "SEC-W06-4",
+      "body_chars": 1945,
+      "passed": true,
+      "warnings": [
+        "연도 일관성: '2026년' 기준 표기 없음",
+        "UI 경로 표기: '[메뉴] → [옵션]' 형식 경로 없음"
+      ]
+    },
+    {
+      "id": "SEC-W06-5",
+      "body_chars": 1980,
+      "passed": true,
+      "warnings": [
+        "연도 일관성: '2026년' 기준 표기 없음",
+        "UI 경로 표기: '[메뉴] → [옵션]' 형식 경로 없음"
+      ]
+    }
+  ],
+  "cli_checks": [
+    "add trims title",
+    "persistent list",
+    "quoted title",
+    "done existing",
+    "done repeated",
+    "reject ('add', '   ')",
+    "reject ('add', 'xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx')",
+    "reject ('done', '0')",
+    "reject ('done', 'abc')",
+    "reject ('done', '999999')",
+    "failed commands preserve data",
+    "corrupt file preserved"
+  ],
+  "sql_checks": 10,
+  "sql_engine": "SQLite in-memory parity check, NOT PostgreSQL execution",
+  "arithmetic_checks": 5,
+  "scope": "No Excel/PowerPoint/Unity/Unreal/Linux/network/LLM comparison execution claimed"
+}

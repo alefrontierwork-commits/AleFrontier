@@ -13,7 +13,13 @@ def validate(workflow: dict) -> list[str]:
     errors = []
     for field in REQUIRED:
         value = workflow.get(field)
-        if not value or (isinstance(value, list) and not all(isinstance(item, str) and item.strip() for item in value)):
+        valid = (
+            isinstance(value, list) and bool(value)
+            and all(isinstance(item, str) and item.strip() for item in value)
+        ) if field in ("source_facts", "review_rules") else (
+            isinstance(value, str) and bool(value.strip())
+        )
+        if not valid:
             errors.append(f"Missing or invalid {field}.")
     return errors
 
@@ -30,11 +36,18 @@ def checklist(workflow: dict) -> str:
 def main() -> None:
     if len(sys.argv) != 3:
         raise SystemExit("Usage: python workflow_checker.py input.json output.md")
-    workflow = json.loads(Path(sys.argv[1]).read_text(encoding="utf-8"))
+    source, target = map(Path, sys.argv[1:])
+    if source.resolve() == target.resolve():
+        raise SystemExit("Input and output must be different files.")
+    try:
+        workflow = json.loads(source.read_text(encoding="utf-8"))
+    except (OSError, ValueError) as exc:
+        raise SystemExit(f"Cannot read workflow: {exc}") from exc
     errors = validate(workflow)
     if errors:
         raise SystemExit("\n".join(errors))
-    Path(sys.argv[2]).write_text(checklist(workflow), encoding="utf-8")
+    with target.open("x", encoding="utf-8") as output:
+        output.write(checklist(workflow))
     print(f"Wrote checklist: {sys.argv[2]}")
 
 

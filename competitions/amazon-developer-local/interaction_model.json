@@ -1,0 +1,17 @@
+{
+  "interactionModel": {
+    "languageModel": {
+      "invocationName": "frontier helper",
+      "intents": [
+        {"name": "CompleteNextTaskIntent", "slots": [], "samples": ["complete next task", "mark next task done"]},
+        {"name": "GetHistoryIntent", "slots": [], "samples": ["history", "what did I finish"]},
+        {"name": "GetTodayPlanIntent", "slots": [], "samples": ["today's plan", "tell me my plan", "what are the demo tasks"]},
+        {"name": "AMAZON.HelpIntent", "samples": []},
+        {"name": "AMAZON.StopIntent", "samples": []},
+        {"name": "AMAZON.CancelIntent", "samples": []},
+        {"name": "AMAZON.FallbackIntent", "samples": []}
+      ],
+      "types": []
+    }
+  }
+}

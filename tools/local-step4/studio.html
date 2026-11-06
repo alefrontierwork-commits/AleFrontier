@@ -1,0 +1,546 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Tri-AI Pipeline Studio — Gemini · Codex · Claude 통합 워크스페이스</title>
+  <link rel="stylesheet" href="/studio.css"><link rel="stylesheet" href="/studio-extra.css">
+</head>
+<body class="min-h-screen flex flex-col selection:bg-sky-500 selection:text-white">
+
+  <!-- Toast Notification -->
+  <div id="toastContainer" class="fixed bottom-5 right-5 z-50 flex flex-col gap-2 pointer-events-none"></div>
+
+  <!-- Top Header & Live Status Bar -->
+  <header class="bg-slate-900/95 border-b border-slate-800 sticky top-0 z-40 backdrop-blur">
+    <div class="max-w-7xl mx-auto px-4 py-3 flex flex-wrap items-center justify-between gap-3">
+      <!-- Brand -->
+      <div class="flex items-center gap-3">
+        <div class="w-10 h-10 rounded-xl bg-gradient-to-br from-sky-500 via-emerald-500 to-amber-500 p-0.5 flex items-center justify-center shadow-lg">
+          <div class="w-full h-full bg-slate-950 rounded-[10px] flex items-center justify-center font-bold text-sm tracking-tighter text-white">
+            3AI
+          </div>
+        </div>
+        <div>
+          <div class="flex items-center gap-2">
+            <h1 class="text-base sm:text-lg font-bold text-white tracking-tight">Tri-AI Pipeline Studio</h1>
+            <span class="text-[11px] font-semibold px-2 py-0.5 rounded-full bg-sky-500/15 text-sky-300 border border-sky-500/30">Gemini · Codex · Claude</span>
+          </div>
+          <p class="text-xs text-slate-400">기획(Gemini) → 구현·패키징(Codex) → 매뉴얼·상세페이지(Claude) 통합 실행 및 진행률 관리</p>
+        </div>
+      </div>
+
+      <!-- Right Status Controls: 3h Daily Timer + Monthly 3M KRW Goal + API Status -->
+      <div class="flex flex-wrap items-center gap-3">
+        <!-- 3-Hour Daily Focus Timer -->
+        <div class="bg-slate-800/90 border border-slate-700 rounded-xl px-3 py-1.5 flex items-center gap-2.5">
+          <div>
+            <div class="text-[10px] text-slate-400 font-medium">오늘의 3시간 집중 타이머</div>
+            <div class="flex items-center gap-1.5">
+              <span id="timerDisplay" class="font-mono text-sm font-bold text-emerald-400">03:00:00</span>
+              <span id="timerPhaseBadge" class="text-[10px] px-1.5 py-0.5 rounded bg-slate-700 text-slate-300">대기</span>
+            </div>
+          </div>
+          <div class="flex items-center gap-1">
+            <button id="btnToggleTimer" type="button" class="px-2 py-1 rounded-lg bg-emerald-600 hover:bg-emerald-500 text-white text-xs font-medium transition">시작</button>
+            <button id="btnResetTimer" type="button" class="px-2 py-1 rounded-lg bg-slate-700 hover:bg-slate-600 text-slate-300 text-xs transition">리셋</button>
+          </div>
+        </div>
+
+        <!-- Monthly 3,000,000 KRW Goal Gauge -->
+        <div class="bg-slate-800/90 border border-slate-700 rounded-xl px-3.5 py-1.5 min-w-[190px]">
+          <div class="flex items-center justify-between text-[11px] mb-1">
+            <span class="text-slate-400 font-medium">월 300만 원 달성률</span>
+            <span id="headerRevenueText" class="font-bold text-amber-400">125만 / 300만 (42%)</span>
+          </div>
+          <div class="w-full h-2 bg-slate-950 rounded-full overflow-hidden">
+            <div id="headerRevenueBar" class="h-full bg-gradient-to-r from-sky-500 via-emerald-400 to-amber-400 transition-all duration-500" style="width: 42%"></div>
+          </div>
+        </div>
+
+        <!-- Mode Indicator Button -->
+        <button id="btnOpenSettingsQuick" type="button" class="px-3 py-2 rounded-xl bg-slate-800 hover:bg-slate-700 border border-slate-700 text-xs font-medium flex items-center gap-2 transition">
+          <span id="apiStatusDot" class="w-2 h-2 rounded-full bg-amber-400"></span>
+          <span id="apiStatusLabel" class="text-slate-200">로컬 연결 확인 중</span>
+        </button>
+      </div>
+    </div>
+
+    <!-- Navigation Tabs -->
+    <div class="max-w-7xl mx-auto px-4 flex items-center gap-1 overflow-x-auto border-t border-slate-800/80 pt-1">
+      <button type="button" data-tab="pipeline" class="nav-tab-btn px-4 py-2.5 text-xs sm:text-sm font-semibold border-b-2 border-sky-400 text-sky-400 whitespace-nowrap transition flex items-center gap-2">
+        <span>1. 3-AI 통합 파이프라인 실행기</span>
+        <span id="navPipelineBadge" class="text-[11px] px-1.5 py-0.5 rounded-full bg-sky-500/20 text-sky-300">대기</span>
+      </button>
+      <button type="button" data-tab="tracker" class="nav-tab-btn px-4 py-2.5 text-xs sm:text-sm font-medium border-b-2 border-transparent text-slate-400 hover:text-slate-200 whitespace-nowrap transition flex items-center gap-2">
+        <span>2. 프로젝트 & 수익 진행 트래커</span>
+        <span id="navTrackerCount" class="text-[11px] px-1.5 py-0.5 rounded-full bg-slate-800 text-slate-300">4건</span>
+      </button>
+      <button type="button" data-tab="python" class="nav-tab-btn px-4 py-2.5 text-xs sm:text-sm font-medium border-b-2 border-transparent text-slate-400 hover:text-slate-200 whitespace-nowrap transition">
+        <span>3. 내 PC용 통합 파이썬 코드 생성기 (.py)</span>
+      </button>
+      <button type="button" data-tab="settings" class="nav-tab-btn px-4 py-2.5 text-xs sm:text-sm font-medium border-b-2 border-transparent text-slate-400 hover:text-slate-200 whitespace-nowrap transition">
+        <span>4. API 키 연동 & 외부 툴 가이드</span>
+      </button>
+      <button type="button" data-tab="n8n" class="nav-tab-btn px-4 py-2.5 text-xs sm:text-sm font-medium border-b-2 border-transparent text-emerald-400 hover:text-emerald-300 whitespace-nowrap transition flex items-center gap-1.5">
+        <span>⚡ 5. n8n 워크플로우 직결 허브</span>
+        <span id="navN8nBadge" class="text-[10px] px-1.5 py-0.5 rounded-full bg-emerald-500/20 text-emerald-300 border border-emerald-500/30">추천</span>
+      </button>
+    </div>
+  </header>
+
+  <!-- Main Workspace Container -->
+  <main class="flex-1 max-w-7xl w-full mx-auto px-4 py-5">
+
+    <!-- TAB 1: 3-AI INTEGRATED PIPELINE ORCHESTRATOR -->
+    <section id="tab-pipeline" class="space-y-5">
+<div id="localConnection" class="p-4 bg-slate-900 border border-sky-700 rounded-xl" role="status">연결 확인 중…</div>
+<div class="p-4 bg-slate-900 border border-slate-700 rounded-xl space-y-3">
+<label>실행 모드 <select id="executionMode" class="bg-slate-950 p-2 rounded"><option value="local">로컬 검토 · 완료된 1~3단계 원문 사용</option><option value="subscription">구독 CLI · Codex 제작 → Claude 검수 → 로컬 검토</option><option value="cloud">API 1~3단계 생성 후 로컬 검토</option></select></label>
+<label class="block"><input id="studioSanitized" type="checkbox"> 비밀정보·개인정보·고객 원본 데이터를 제거했습니다.</label>
+<label class="block"><input id="cloudApproved" type="checkbox"> 클라우드 모드에서 요구사항·설계·코드가 Gemini / OpenAI / Anthropic으로 전송됨을 승인합니다.</label>
+<label class="block"><input id="executionApproved" type="checkbox"> 구독 CLI 모드에서 요구사항·산출물을 OpenAI와 Anthropic에 전송하고, 전용 작업 폴더에 생성된 Python 코드·테스트를 실행하는 데 동의합니다. 구독 사용량이 차감됩니다.</label>
+<p>구독 CLI 자동화는 작은 단일 파일 Python 도구(표준 라이브러리)용입니다. Codex가 설계·코드·매뉴얼·테스트를 만들고 Claude가 테스트 재실행과 최종 검수를 맡습니다. 설치·배포·GUI 패키징은 자동 수행하지 않습니다. 이 모드는 n8n을 거치지 않습니다.</p>
+<label class="block"><input id="candidateApproved" type="checkbox"> 검토 의견과 현재 원문을 확인했으며 미검증 후보의 로컬 평문 저장을 승인합니다.</label>
+<p class="text-xs text-slate-400">로컬 검토 입력 최대 12KB. 모델 검토는 실행 테스트를 대체하지 않습니다. 모드 변경 시 승인은 초기화됩니다. 클라우드 키는 탭 메모리에만 유지됩니다.</p>
+<button id="btnDownloadPacket" class="px-3 py-2 rounded bg-slate-700">현재 원문 패킷 JSON 다운로드</button>
+</div>
+
+      <!-- Top Control & Project Spec Card -->
+      <div class="bg-slate-900 border border-slate-800 rounded-2xl p-4 sm:p-5 shadow-xl">
+        <div class="flex flex-wrap items-center justify-between gap-3 mb-4">
+          <div>
+            <h2 class="text-base sm:text-lg font-bold text-white flex items-center gap-2">
+              <span>원클릭 3-AI 파이프라인 워크스페이스</span>
+              <span class="text-xs font-normal text-slate-400">(1단계 출력이 2단계로, 2단계 출력이 3단계로 자동 전달됩니다)</span>
+            </h2>
+          </div>
+          <!-- Preset Selector Buttons -->
+          <div class="flex flex-wrap items-center gap-1.5">
+            <span class="text-xs text-slate-400 mr-1">실전 프리셋 불러오기:</span>
+            <button type="button" data-preset="news" class="preset-btn px-2.5 py-1.5 rounded-lg bg-slate-800 hover:bg-slate-700 text-sky-300 border border-slate-700 text-xs font-medium transition">
+              뉴스 수집·시트 요약기
+            </button>
+            <button type="button" data-preset="review" class="preset-btn px-2.5 py-1.5 rounded-lg bg-slate-800 hover:bg-slate-700 text-emerald-300 border border-slate-700 text-xs font-medium transition">
+              쇼핑몰 리뷰 엑셀 분류기
+            </button>
+            <button type="button" data-preset="pdf" class="preset-btn px-2.5 py-1.5 rounded-lg bg-slate-800 hover:bg-slate-700 text-amber-300 border border-slate-700 text-xs font-medium transition">
+              대량 PDF 청구서 추출기
+            </button>
+          </div>
+        </div>
+
+        <!-- Project Inputs Grid -->
+        <div class="grid grid-cols-1 lg:grid-cols-12 gap-4">
+          <div class="lg:col-span-4 space-y-3">
+            <div>
+              <label for="projectTitle" class="block text-xs font-semibold text-slate-300 mb-1">프로젝트 / 자동화 툴 이름</label>
+              <input id="projectTitle" type="text" value="키워드 뉴스 자동 수집 및 엑셀/구글시트 요약 생성기" class="w-full px-3 py-2 rounded-xl bg-slate-950 border border-slate-700 text-sm text-white focus:outline-none focus:border-sky-500" />
+            </div>
+            <div class="grid grid-cols-2 gap-2.5">
+              <div>
+                <label for="deliveryFormat" class="block text-xs font-semibold text-slate-300 mb-1">무배포 납품 형태</label>
+                <select id="deliveryFormat" class="w-full px-2.5 py-2 rounded-xl bg-slate-950 border border-slate-700 text-xs sm:text-sm text-white focus:outline-none focus:border-sky-500">
+                  <option value="python">단일 Python 모듈 + unittest</option>
+                  <option value="exe">PyInstaller 단일 .exe (GUI)</option>
+                  <option value="gas">구글 시트 + Apps Script</option>
+                  <option value="colab">Google Colab 노트북</option>
+                  <option value="streamlit">Streamlit 로컬/클라우드 앱</option>
+                </select>
+              </div>
+              <div>
+                <label for="projectPrice" class="block text-xs font-semibold text-slate-300 mb-1">목표 외주/상품 단가 (만원)</label>
+                <input id="projectPrice" type="number" min="1" max="1000" value="40" class="w-full px-3 py-2 rounded-xl bg-slate-950 border border-slate-700 text-sm text-white focus:outline-none focus:border-sky-500" />
+              </div>
+            </div>
+          </div>
+
+          <div class="lg:col-span-5">
+            <label for="projectRequirements" class="block text-xs font-semibold text-slate-300 mb-1">고객 요구사항 / 처리할 데이터 설명</label>
+            <textarea id="projectRequirements" rows="4" class="w-full px-3 py-2 rounded-xl bg-slate-950 border border-slate-700 text-xs sm:text-sm text-slate-200 focus:outline-none focus:border-sky-500 custom-scroll">사용자가 입력한 검색 키워드(최대 5개)로 최신 뉴스 기사 제목, 링크, 본문 요약을 30건씩 수집한 뒤, 중복 기사를 제거하고 핵심 시사점 3줄 요약과 함께 엑셀(.xlsx) 파일로 저장하는 데스크톱 프로그램. 비개발자 고객이 버튼 하나만 누르면 작동해야 함.</textarea>
+          </div>
+
+          <!-- Action Buttons Column -->
+          <div class="lg:col-span-3 flex flex-col justify-between gap-2 bg-slate-950/70 p-3 rounded-xl border border-slate-800">
+            <div class="text-xs text-slate-400 flex items-center justify-between">
+              <span>실행 엔진 상태:</span>
+              <span id="engineModeTag" class="font-semibold text-sky-400">로컬 연결 확인 중</span>
+            </div>
+            <button id="btnRunAllPipeline" type="button" class="w-full py-2.5 px-4 rounded-xl bg-gradient-to-r from-sky-500 via-emerald-500 to-amber-500 hover:opacity-95 text-slate-950 font-bold text-sm shadow-lg transition flex items-center justify-center gap-2">
+              <span>선택한 모드 실행</span>
+            </button>
+            <div class="grid grid-cols-2 gap-2">
+              <button id="btnAddProjectToTracker" type="button" class="py-1.5 px-2.5 rounded-lg bg-slate-800 hover:bg-slate-700 text-slate-200 text-xs font-medium border border-slate-700 transition">
+                + 수익 트래커에 등록
+              </button>
+              <button id="btnDownloadAllBundle" type="button" class="py-1.5 px-2.5 rounded-lg bg-slate-800 hover:bg-slate-700 text-amber-300 text-xs font-medium border border-slate-700 transition">
+                전체 산출물 저장 (.md)
+              </button>
+            </div>
+            <button id="btnJumpToN8nHub" type="button" class="w-full py-1.5 px-2.5 rounded-lg bg-emerald-950/80 hover:bg-emerald-900/80 text-emerald-300 text-xs font-semibold border border-emerald-700/60 transition flex items-center justify-center gap-1.5">
+              <span>⚡ n8n 웹훅 연결 & 워크플로우 JSON 받기</span>
+            </button>
+          </div>
+        </div>
+
+        <!-- Master Pipeline Progress Monitor -->
+        <div class="mt-5 pt-4 border-t border-slate-800">
+          <div class="flex flex-wrap items-center justify-between gap-2 mb-2">
+            <div class="flex items-center gap-2">
+              <span class="text-xs font-bold uppercase tracking-wider text-slate-400">실시간 파이프라인 진행률</span>
+              <span id="masterProgressStatus" class="text-xs font-semibold px-2 py-0.5 rounded-md bg-slate-800 text-slate-300">실행 대기 중</span>
+            </div>
+            <div class="flex items-center gap-4 text-xs">
+              <span class="text-slate-400">누적 경과 시간: <strong id="pipelineElapsed" class="text-white font-mono">0.0초</strong></span>
+              <span id="masterProgressPercent" class="text-sm font-bold text-sky-400">0%</span>
+            </div>
+          </div>
+          <!-- Progress Bar -->
+          <div class="w-full h-3 bg-slate-950 rounded-full overflow-hidden p-0.5 border border-slate-800">
+            <div id="masterProgressBar" class="h-full rounded-full bg-gradient-to-r from-sky-500 via-emerald-400 to-amber-400 transition-all duration-300" style="width: 0%"></div>
+          </div>
+
+          <!-- Visual 4-Step Node Indicator -->
+          <div class="grid grid-cols-2 sm:grid-cols-4 gap-2 mt-3">
+            <div id="nodeStep1" class="flex items-center gap-2 p-2 rounded-xl bg-slate-950 border border-slate-800">
+              <span id="dotStep1" class="w-2.5 h-2.5 rounded-full bg-slate-600"></span>
+              <div class="min-w-0">
+                <div class="text-xs font-bold text-sky-400 truncate">1단계: 설계·예외분석</div>
+                <div id="subStatusStep1" class="text-[11px] text-slate-400 truncate">대기 중 · 권장 30분</div>
+              </div>
+            </div>
+            <div id="nodeStep2" class="flex items-center gap-2 p-2 rounded-xl bg-slate-950 border border-slate-800">
+              <span id="dotStep2" class="w-2.5 h-2.5 rounded-full bg-slate-600"></span>
+              <div class="min-w-0">
+                <div class="text-xs font-bold text-emerald-400 truncate">2단계: Codex 코드 제작</div>
+                <div id="subStatusStep2" class="text-[11px] text-slate-400 truncate">대기 중 · 권장 90분</div>
+              </div>
+            </div>
+            <div id="nodeStep3" class="flex items-center gap-2 p-2 rounded-xl bg-slate-950 border border-slate-800">
+              <span id="dotStep3" class="w-2.5 h-2.5 rounded-full bg-slate-600"></span>
+              <div class="min-w-0">
+                <div class="text-xs font-bold text-amber-400 truncate">3단계: 매뉴얼·Claude 검수</div>
+                <div id="subStatusStep3" class="text-[11px] text-slate-400 truncate">대기 중 · 권장 40분</div>
+              </div>
+            </div>
+            <div id="nodeStep4" class="flex items-center gap-2 p-2 rounded-xl bg-slate-950 border border-purple-500/30">
+              <span id="dotStep4" class="w-2.5 h-2.5 rounded-full bg-slate-600"></span>
+              <div class="min-w-0">
+                <div class="text-xs font-bold text-purple-400 truncate">4단계: Local LLM (원문 검토)</div>
+                <div id="subStatusStep4" class="text-[11px] text-slate-400 truncate">대기 중 · 권장 20분</div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- 3-Column AI Stage Workbenches -->
+      <div class="grid grid-cols-1 lg:grid-cols-3 gap-4">
+
+        <!-- STAGE 1: GEMINI -->
+        <div id="cardStep1" class="bg-slate-900 border border-slate-800 rounded-2xl p-4 flex flex-col justify-between shadow-lg transition-all">
+          <div>
+            <div class="flex items-center justify-between gap-2 pb-3 border-b border-slate-800">
+              <div class="flex items-center gap-2">
+                <span class="px-2 py-0.5 rounded-md bg-sky-500/20 text-sky-300 font-bold text-xs border border-sky-500/30">STEP 1 · 설계</span>
+                <h3 class="text-sm font-bold text-white">데이터 구조 & 예외 명세</h3>
+              </div>
+              <span id="badgeStep1" class="text-[11px] px-2 py-0.5 rounded-full bg-slate-800 text-slate-400">대기</span>
+            </div>
+
+            <div class="mt-3">
+              <div class="flex items-center justify-between text-xs text-slate-400 mb-1">
+                <span>1단계 자동 생성 프롬프트</span>
+                <button type="button" data-copy-target="promptStep1" class="copy-btn text-sky-400 hover:text-sky-300 font-medium">프롬프트 복사</button>
+              </div>
+              <textarea readonly id="promptStep1" rows="3" class="w-full p-2.5 rounded-xl bg-slate-950 border border-slate-800 text-xs text-slate-300 custom-scroll focus:outline-none focus:border-sky-500"></textarea>
+            </div>
+
+            <div class="mt-3">
+              <div class="flex items-center justify-between text-xs text-slate-400 mb-1">
+                <span>설계 결과 (API: Gemini / 구독: Codex)</span>
+                <button type="button" data-copy-target="outputStep1" class="copy-btn text-slate-300 hover:text-white">결과 복사</button>
+              </div>
+              <textarea id="outputStep1" rows="11" placeholder="실행 버튼을 누르거나 Gemini 웹 채팅 결과를 여기에 붙여넣으세요..." class="w-full p-3 rounded-xl bg-slate-950 border border-slate-800 text-xs text-slate-100 font-mono leading-relaxed custom-scroll focus:outline-none focus:border-sky-500"></textarea>
+            </div>
+          </div>
+
+          <div class="mt-3 pt-3 border-t border-slate-800 flex items-center justify-between gap-2">
+            <button type="button" data-run-step="1" class="run-step-btn flex-1 py-2 px-3 rounded-xl bg-sky-600 hover:bg-sky-500 text-white font-semibold text-xs transition">
+              1단계 Gemini API 단독 실행
+            </button>
+            <button type="button" data-pass-step="1" class="pass-step-btn py-2 px-3 rounded-xl bg-slate-800 hover:bg-slate-700 text-sky-300 text-xs font-medium border border-slate-700 transition">
+              2단계로 전달 →
+            </button>
+          </div>
+        </div>
+
+        <!-- STAGE 2: CODEX -->
+        <div id="cardStep2" class="bg-slate-900 border border-slate-800 rounded-2xl p-4 flex flex-col justify-between shadow-lg transition-all">
+          <div>
+            <div class="flex items-center justify-between gap-2 pb-3 border-b border-slate-800">
+              <div class="flex items-center gap-2">
+                <span class="px-2 py-0.5 rounded-md bg-emerald-500/20 text-emerald-300 font-bold text-xs border border-emerald-500/30">STEP 2 · Codex</span>
+                <h3 class="text-sm font-bold text-white">파이썬 구현 및 검증</h3>
+              </div>
+              <span id="badgeStep2" class="text-[11px] px-2 py-0.5 rounded-full bg-slate-800 text-slate-400">대기</span>
+            </div>
+
+            <div class="mt-3">
+              <div class="flex items-center justify-between text-xs text-slate-400 mb-1">
+                <span>2단계 체이닝 프롬프트 (1단계 명세 포함)</span>
+                <button type="button" data-copy-target="promptStep2" class="copy-btn text-emerald-400 hover:text-emerald-300 font-medium">프롬프트 복사</button>
+              </div>
+              <textarea readonly id="promptStep2" rows="3" class="w-full p-2.5 rounded-xl bg-slate-950 border border-slate-800 text-xs text-slate-300 custom-scroll focus:outline-none focus:border-emerald-500"></textarea>
+            </div>
+
+            <div class="mt-3">
+              <div class="flex items-center justify-between text-xs text-slate-400 mb-1">
+                <span>Codex 생성 소스 코드</span>
+                <div class="flex items-center gap-2">
+                  <button type="button" data-copy-target="outputStep2" class="copy-btn text-slate-300 hover:text-white">코드 복사</button>
+                  <button id="btnDownloadStep2Py" type="button" class="text-emerald-400 hover:text-emerald-300 font-semibold">소스 원문 저장</button>
+                </div>
+              </div>
+              <textarea id="outputStep2" rows="11" placeholder="1단계 완료 후 자동 생성되거나 Codex 결과를 붙여넣을 수 있습니다..." class="w-full p-3 rounded-xl bg-slate-950 border border-slate-800 text-xs text-emerald-200 font-mono leading-relaxed custom-scroll focus:outline-none focus:border-emerald-500"></textarea>
+            </div>
+          </div>
+
+          <div class="mt-3 pt-3 border-t border-slate-800 flex items-center justify-between gap-2">
+            <button type="button" data-run-step="2" class="run-step-btn flex-1 py-2 px-3 rounded-xl bg-emerald-600 hover:bg-emerald-500 text-white font-semibold text-xs transition">
+              2단계 OpenAI API 단독 실행
+            </button>
+            <button type="button" data-pass-step="2" class="pass-step-btn py-2 px-3 rounded-xl bg-slate-800 hover:bg-slate-700 text-emerald-300 text-xs font-medium border border-slate-700 transition">
+              3단계로 전달 →
+            </button>
+          </div>
+        </div>
+
+        <!-- STAGE 3: CLAUDE -->
+        <div id="cardStep3" class="bg-slate-900 border border-slate-800 rounded-2xl p-4 flex flex-col justify-between shadow-lg transition-all">
+          <div>
+            <div class="flex items-center justify-between gap-2 pb-3 border-b border-slate-800">
+              <div class="flex items-center gap-2">
+                <span class="px-2 py-0.5 rounded-md bg-amber-500/20 text-amber-300 font-bold text-xs border border-amber-500/30">STEP 3 · Claude</span>
+                <h3 class="text-sm font-bold text-white">납품 매뉴얼 & 판매 상세페이지</h3>
+              </div>
+              <span id="badgeStep3" class="text-[11px] px-2 py-0.5 rounded-full bg-slate-800 text-slate-400">대기</span>
+            </div>
+
+            <div class="mt-3">
+              <div class="flex items-center justify-between text-xs text-slate-400 mb-1">
+                <span>3단계 체이닝 프롬프트 (1·2단계 결과 포함)</span>
+                <button type="button" data-copy-target="promptStep3" class="copy-btn text-amber-400 hover:text-amber-300 font-medium">프롬프트 복사</button>
+              </div>
+              <textarea readonly id="promptStep3" rows="3" class="w-full p-2.5 rounded-xl bg-slate-950 border border-slate-800 text-xs text-slate-300 custom-scroll focus:outline-none focus:border-amber-500"></textarea>
+            </div>
+
+            <div class="mt-3">
+              <div class="flex items-center justify-between text-xs text-slate-400 mb-1">
+                <span>매뉴얼 및 Claude 검수 결과</span>
+                <div class="flex items-center gap-2">
+                  <button type="button" data-copy-target="outputStep3" class="copy-btn text-slate-300 hover:text-white">문서 복사</button>
+                  <button id="btnDownloadStep3Md" type="button" class="text-amber-400 hover:text-amber-300 font-semibold">.md 저장</button>
+                </div>
+              </div>
+              <textarea id="outputStep3" rows="11" placeholder="2단계 완료 후 고객용 매뉴얼과 템플릿 상세페이지 카피가 생성됩니다..." class="w-full p-3 rounded-xl bg-slate-950 border border-slate-800 text-xs text-slate-100 font-mono leading-relaxed custom-scroll focus:outline-none focus:border-amber-500"></textarea>
+            </div>
+          </div>
+
+          <div class="mt-3 pt-3 border-t border-slate-800 flex items-center justify-between gap-2">
+            <button type="button" data-run-step="3" class="run-step-btn flex-1 py-2 px-3 rounded-xl bg-amber-600 hover:bg-amber-500 text-slate-950 font-bold text-xs transition">
+              3단계 Claude API 단독 실행
+            </button>
+            <button type="button" data-pass-step="3" class="pass-step-btn py-2 px-2.5 rounded-xl bg-slate-800 hover:bg-slate-700 text-purple-300 text-xs font-medium border border-slate-700 transition">
+              4단계로 전달 →
+            </button>
+            <button id="btnCompletePipeline" type="button" class="py-2 px-2.5 rounded-xl bg-slate-800 hover:bg-slate-700 text-amber-300 text-xs font-medium border border-slate-700 transition">
+              검토 의견 확인 기록
+            </button>
+          </div>
+        </div>
+
+      </div>
+
+      <!-- STAGE 4: LOCAL LLM ANALYZER & CONTINUOUS FINE-TUNING / RAG TRAINER -->
+      <div id="cardStep4" class="bg-slate-900 border border-purple-500/40 rounded-2xl p-4 sm:p-5 shadow-xl transition-all">
+        <div class="flex flex-wrap items-center justify-between gap-3 pb-3 border-b border-slate-800">
+          <div class="flex flex-wrap items-center gap-2">
+            <span class="px-2.5 py-0.5 rounded-md bg-purple-500/20 text-purple-300 font-bold text-xs border border-purple-500/30">STEP 4 · Local LLM (최종 공정)</span>
+            <h3 class="text-sm sm:text-base font-bold text-white">1~3단계 원문 검토 및 미검증 학습 후보 보관</h3>
+            <span id="badgeStep4" class="text-[11px] px-2 py-0.5 rounded-full bg-slate-800 text-slate-400">대기</span>
+          </div>
+          <div class="flex flex-wrap items-center gap-2">
+            <label for="localModelSelect" class="text-xs text-slate-400">로컬 모델:</label>
+            <select id="localModelSelect" class="px-2.5 py-1 rounded-lg bg-slate-950 border border-slate-700 text-xs text-purple-300 font-mono"><option value="qwen3.5:9b">Ollama · qwen3.5:9b</option></select>
+            <span id="datasetCountBadge" class="text-xs font-bold px-2.5 py-1 rounded-lg bg-purple-950/90 text-purple-300 border border-purple-700/60">누적 후보: 확인 중</span>
+          </div>
+        </div>
+
+        <div class="grid grid-cols-1 lg:grid-cols-12 gap-4 mt-4">
+          <!-- Left: Step 4 Prompt & Local LLM QA Audit Output -->
+          <div class="lg:col-span-6 space-y-3">
+            <div>
+              <div class="flex items-center justify-between text-xs text-slate-400 mb-1">
+                <span>4단계 원문 검토 입력 미리보기</span>
+                <button type="button" data-copy-target="promptStep4" class="copy-btn text-purple-400 hover:text-purple-300 font-medium">프롬프트 복사</button>
+              </div>
+              <textarea readonly id="promptStep4" rows="3" class="w-full p-2.5 rounded-xl bg-slate-950 border border-slate-800 text-xs text-slate-300 custom-scroll focus:outline-none focus:border-purple-500"></textarea>
+            </div>
+            <div>
+              <div class="flex items-center justify-between text-xs text-slate-400 mb-1">
+                <span>Local LLM 검토 의견 · 실행 검증 아님</span>
+                <button type="button" data-copy-target="outputStep4" class="copy-btn text-slate-300 hover:text-white">분석 결과 복사</button>
+              </div>
+              <textarea readonly id="outputStep4" rows="8" placeholder="원문과 검토 지시가 로컬 Ollama로 전달됩니다. 응답은 테스트 통과나 보안 인증이 아닙니다." class="w-full p-3 rounded-xl bg-slate-950 border border-slate-800 text-xs text-purple-200 font-mono leading-relaxed custom-scroll focus:outline-none focus:border-purple-500"></textarea>
+            </div>
+          </div>
+
+          <!-- Right: Generated JSONL Fine-Tuning Dataset & Ollama Modelfile Preview -->
+          <div class="lg:col-span-6 space-y-3">
+            <div>
+              <div class="flex items-center justify-between text-xs text-slate-400 mb-1">
+                <span>후보 저장 상태 (실제 학습은 별도 승인·검증 필요)</span>
+                <div class="flex items-center gap-2">
+                  <button type="button" data-copy-target="localTrainingJsonlBox" class="copy-btn text-purple-400 hover:text-purple-300 font-medium">JSONL 복사</button>
+                </div>
+              </div>
+              <textarea readonly id="localTrainingJsonlBox" rows="12" class="w-full p-3 rounded-xl bg-slate-950 border border-slate-800 text-[11px] text-emerald-300 font-mono leading-relaxed custom-scroll focus:outline-none focus:border-purple-500"></textarea>
+            </div>
+          </div>
+        </div>
+
+        <div class="mt-4 pt-3 border-t border-slate-800 flex flex-wrap items-center justify-between gap-2">
+          <div class="flex flex-wrap items-center gap-2">
+            <button type="button" data-run-step="4" class="run-step-btn py-2 px-4 rounded-xl bg-purple-600 hover:bg-purple-500 text-white font-bold text-xs transition">
+              4단계 로컬 원문 검토
+            </button>
+            <button id="btnAppendTrainingDataset" type="button" class="py-2 px-3.5 rounded-xl bg-slate-800 hover:bg-slate-700 text-purple-300 font-semibold text-xs border border-purple-500/40 transition">
+              + 검토한 원문을 미검증 후보로 저장
+            </button>
+          </div>
+          <div class="flex flex-wrap items-center gap-2">
+            <button id="btnDownloadJsonlDataset" type="button" class="py-2 px-3 rounded-xl bg-emerald-600/90 hover:bg-emerald-500 text-white font-semibold text-xs transition">
+              후보 .jsonl 다운로드
+            </button>
+            <button id="btnDownloadOllamaModelfile" type="button" class="py-2 px-3 rounded-xl bg-slate-800 hover:bg-slate-700 text-amber-300 font-semibold text-xs border border-slate-700 transition">
+              프롬프트 설정 Modelfile 다운로드
+            </button>
+          </div>
+        </div>
+      </div>
+
+      <!-- Live Execution Timeline Log -->
+      <div class="bg-slate-900 border border-slate-800 rounded-2xl p-4">
+        <div class="flex items-center justify-between mb-2">
+          <h3 class="text-xs font-bold uppercase tracking-wider text-slate-400">실시간 파이프라인 실행 로그 (Execution Timeline)</h3>
+          <button id="btnClearLog" type="button" class="text-xs text-slate-400 hover:text-slate-200">로그 비우기</button>
+        </div>
+        <div id="executionLogBox" class="h-32 overflow-y-auto bg-slate-950 rounded-xl p-3 font-mono text-xs text-slate-300 space-y-1.5 border border-slate-800 custom-scroll">
+          <div class="text-slate-400">[시스템 준비 완료] 프리셋을 선택하거나 요구사항을 입력한 뒤 '3-AI 전체 파이프라인 실행' 버튼을 눌러보세요.</div>
+        </div>
+      </div>
+    </section>
+
+    <!-- TAB 2: PROJECT & MONTHLY 3M KRW REVENUE TRACKER -->
+    <section id="tab-tracker" class="hidden space-y-5">
+      <!-- KPI Summary Cards -->
+      <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-4">
+        <div class="bg-slate-900 border border-slate-800 rounded-2xl p-4">
+          <div class="text-xs text-slate-400">현재 월 총 예상/확정 수익</div>
+          <div id="kpiTotalRevenue" class="text-2xl font-bold text-white mt-1">125만 원</div>
+          <div class="text-xs text-emerald-400 mt-1">목표 300만 원 대비 <span id="kpiPercentText">42%</span></div>
+        </div>
+        <div class="bg-slate-900 border border-slate-800 rounded-2xl p-4">
+          <div class="text-xs text-slate-400">트랙 1: 자동화 외주 수익</div>
+          <div id="kpiFreelanceRevenue" class="text-2xl font-bold text-sky-400 mt-1">85만 원</div>
+          <div class="text-xs text-slate-400 mt-1">목표: 월 150만~200만 원 (4~5건)</div>
+        </div>
+        <div class="bg-slate-900 border border-slate-800 rounded-2xl p-4">
+          <div class="text-xs text-slate-400">트랙 2: 템플릿·가이드북 수익</div>
+          <div id="kpiTemplateRevenue" class="text-2xl font-bold text-amber-400 mt-1">40만 원</div>
+          <div class="text-xs text-slate-400 mt-1">목표: 월 100만~150만 원 (20~30건)</div>
+        </div>
+        <div class="bg-slate-900 border border-slate-800 rounded-2xl p-4">
+          <div class="text-xs text-slate-400">파이프라인 단계별 현황</div>
+          <div id="kpiStageSummary" class="text-sm font-semibold text-slate-200 mt-2">기획 1 · 개발 1 · 패키징 1 · 완료 1</div>
+          <div class="text-xs text-slate-400 mt-1">각 카드의 단계를 바꾸면 진행률이 반영됩니다</div>
+        </div>
+      </div>
+
+      <!-- Add New Project & Filter Bar -->
+      <div class="bg-slate-900 border border-slate-800 rounded-2xl p-4 space-y-4">
+        <div class="flex flex-wrap items-center justify-between gap-3">
+          <h2 class="text-base font-bold text-white">내 외주 & 템플릿 파이프라인 진행 보드</h2>
+          <div class="flex flex-wrap items-center gap-1.5">
+            <button type="button" data-filter="all" class="tracker-filter-btn px-3 py-1 rounded-lg bg-sky-600 text-white text-xs font-medium">전체 보기</button>
+            <button type="button" data-filter="freelance" class="tracker-filter-btn px-3 py-1 rounded-lg bg-slate-800 text-slate-300 hover:bg-slate-700 text-xs font-medium">트랙 1: 외주</button>
+            <button type="button" data-filter="template" class="tracker-filter-btn px-3 py-1 rounded-lg bg-slate-800 text-slate-300 hover:bg-slate-700 text-xs font-medium">트랙 2: 템플릿</button>
+            <button type="button" data-filter="done" class="tracker-filter-btn px-3 py-1 rounded-lg bg-slate-800 text-slate-300 hover:bg-slate-700 text-xs font-medium">납품·출시 완료</button>
+          </div>
+        </div>
+
+        <!-- Quick Add Form -->
+        <div class="grid grid-cols-1 sm:grid-cols-12 gap-2.5 pt-2 border-t border-slate-800">
+          <div class="sm:col-span-4">
+            <input id="newProjName" type="text" placeholder="새 프로젝트 또는 템플릿 상품명 입력..." class="w-full px-3 py-2 rounded-xl bg-slate-950 border border-slate-700 text-xs sm:text-sm text-white" />
+          </div>
+          <div class="sm:col-span-2">
+            <select id="newProjTrack" class="w-full px-2.5 py-2 rounded-xl bg-slate-950 border border-slate-700 text-xs sm:text-sm text-white">
+              <option value="freelance">트랙 1: 외주 개발</option>
+              <option value="template">트랙 2: 템플릿 판매</option>
+            </select>
+          </div>
+          <div class="sm:col-span-2">
+            <input id="newProjUnitPrice" type="number" min="1" max="1000" value="40" placeholder="단가(만원)" class="w-full px-3 py-2 rounded-xl bg-slate-950 border border-slate-700 text-xs sm:text-sm text-white" />
+          </div>
+          <div class="sm:col-span-2">
+            <input id="newProjCount" type="number" min="1" max="500" value="1" placeholder="건수/판매량" class="w-full px-3 py-2 rounded-xl bg-slate-950 border border-slate-700 text-xs sm:text-sm text-white" />
+          </div>
+          <div class="sm:col-span-2">
+            <button id="btnCreateProjectCard" type="button" class="w-full py-2 px-3 rounded-xl bg-emerald-600 hover:bg-emerald-500 text-white font-semibold text-xs sm:text-sm transition">
+              + 보드에 추가
+            </button>
+          </div>
+        </div>
+      </div>
+
+      <!-- Project Cards Container -->
+      <div id="trackerCardsGrid" class="grid grid-cols-1 md:grid-cols-2 gap-4"></div>
+    </section>
+
+    <!-- TAB 3: LOCAL PYTHON ORCHESTRATOR GENERATOR -->
+    <section id="tab-python" class="hidden space-y-5">
+<div class="p-5 bg-slate-900 border border-slate-700 rounded-xl space-y-3"><h2 class="font-bold text-lg">Python 실행기 · 동일한 로컬 STEP 4 서버 사용</h2>
+<p>표준 라이브러리만 사용합니다. 먼저 스튜디오 서버를 실행하고 원문 패킷 JSON을 내려받으세요.</p>
+<pre class="p-3 bg-slate-950 overflow-x-auto">python multi_ai_runner.py --input artifacts.json --sanitized</pre>
+<p>후보 저장은 <code>--save-candidate</code>, 클라우드 생성은 <code>--cloud</code>를 명시적으로 추가합니다. 클라우드 사용 시 세 공급자의 API_KEY 환경변수가 필요합니다. 모델 기본값은 설정된 모델을 사용하며 MODEL 환경변수로 변경할 수 있습니다. 생성 코드는 실행·패키징하지 않습니다.</p>
+<button id="btnDownloadOrchestratorPy" class="px-4 py-2 bg-sky-700 rounded">multi_ai_runner.py 다운로드</button>
+<button data-copy-target="pythonOrchestratorCode" class="copy-btn px-4 py-2 bg-slate-700 rounded">코드 복사</button>
+<textarea id="pythonOrchestratorCode" readonly rows="24" class="w-full bg-slate-950 p-3 font-mono text-xs"></textarea></div></section>
+
+        <!-- TAB N8N: N8N WORKFLOW INTEGRATION HUB -->
+    <section id="tab-n8n" class="hidden space-y-5">
+<div class="p-5 bg-slate-900 border border-slate-700 rounded-xl space-y-3"><h2 class="font-bold text-lg">n8n · 로컬 STEP 4 워크플로우</h2>
+<p>호스트 PC에서 실행하는 n8n용입니다. Docker·n8n Cloud용 주소로 변경하지 마세요. 서버를 외부 인터페이스에 열거나 CORS 전체 허용을 설정할 필요가 없습니다.</p>
+<p>기본 로컬 경로: Webhook → 입력 검사 → 로컬 세션 → 원문 → Local Audit → 선택적 후보 저장 → 1~4단계 응답. Ping은 모델을 호출하지 않습니다.</p>
+<p>클라우드 모드에는 Gemini·Codex·Claude 노드 각각의 Header Auth 자격증명이 필요합니다. 헤더 이름은 <code>X-Provider-Key</code>입니다. API 키를 JSON이나 노드 본문에 넣지 마세요. 모델 ID는 설정 탭에서 입력합니다.</p>
+<p>성공·실패·수동 실행 데이터 저장은 워크플로우에서 비활성화됩니다. n8n 실행 화면과 메모리에는 입력이 존재하며, PC 백업·외부 동기화까지 차단하지는 않습니다.</p>
+<button id="btnDownloadN8nJson" class="px-4 py-2 bg-emerald-700 rounded">tri_ai_n8n_workflow.json 다운로드</button>
+<button data-copy-target="n8nWorkflowJsonBox" class="copy-btn px-4 py-2 bg-slate-700 rounded">JSON 복사</button>
+<label class="block">로컬 Webhook URL<input id="inputN8nWebhookUrl" type="url" placeholder="http://127.0.0.1:5678/webhook/tri-ai-pipeline" class="block w-full bg-slate-950 p-2"></label>
+<button id="btnSaveN8nWebhook" class="px-3 py-2 bg-emerald-700 rounded">이 탭에서 연동 사용</button>
+<button id="btnTestN8nWebhook" class="px-3 py-2 bg-sky-700 rounded">모델 호출 없는 Ping</button>
+<button id="btnClearN8nWebhook" class="px-3 py-2 bg-slate-700 rounded">연동 해제</button>
+<p id="n8nTestResultBox" role="status">미연결</p><span id="n8nConnStatusTag">미연결</span>
+<textarea id="n8nWorkflowJsonBox" readonly rows="24" class="w-full bg-slate-950 p-3 font-mono text-xs"></textarea></div></section>
+
+    <!-- TAB 4: API KEYS & EXTERNAL MULTI-AI TOOLS GUIDE -->
+    <section id="tab-settings" class="hidden space-y-5"><div class="p-5 bg-slate-900 border border-slate-700 rounded-xl space-y-4">
+<h2 class="font-bold text-lg">선택적 클라우드 생성 설정</h2><p>키는 저장장치에 기록하지 않습니다. 새로고침하면 소실됩니다. 실행 시에만 로컬 서버를 거쳐 해당 공급자의 API에 전송됩니다. 클라우드 모델 ID는 이용 가능한 값을 직접 지정하세요.</p>
+<label class="block">Gemini API 키<input id="inputGeminiKey" type="password" autocomplete="off" class="block w-full p-2 bg-slate-950"></label><label class="block">Gemini 모델 ID<input id="modelGemini" value="gemini-3.8-flash" autocomplete="off" class="block w-full p-2 bg-slate-950"></label><label class="block">OpenAI API 키<input id="inputOpenaiKey" type="password" autocomplete="off" class="block w-full p-2 bg-slate-950"></label><label class="block">OpenAI 모델 ID<input id="modelCodex" value="gpt-5.6-terra" autocomplete="off" class="block w-full p-2 bg-slate-950"></label><label class="block">Anthropic API 키<input id="inputClaudeKey" type="password" autocomplete="off" class="block w-full p-2 bg-slate-950"></label><label class="block">Anthropic 모델 ID<input id="modelClaude" value="claude-sonnet-5-5" autocomplete="off" class="block w-full p-2 bg-slate-950"></label><p>구독 CLI: GPT-5.6 Terra 제작 → Claude Sonnet 5.5 검수. 위 모델 입력은 API·n8n 모드에 적용됩니다. Gemini는 API 모드에서 사용합니다.</p><p>로컬 검토는 고정된 127.0.0.1:8766 서버와 설치된 qwen3.5:9b를 사용합니다.</p><button id="btnClearApiKeys" class="px-3 py-2 bg-slate-700 rounded">현재 탭의 키 지우기</button></div></section>
+
+  </main>
+
+<script defer src="/pipeline.js"></script><script defer src="/studio-ui.js"></script><script defer src="/studio.js"></script>
+</body></html>

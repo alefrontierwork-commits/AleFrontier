@@ -1,5 +1,25 @@
 # AleFrontier 현재 상태
 
+## 2026-11-06 20:30 시간별 동기화
+
+- 최근 시간별 동기화(10/20 이후)에서 미커밋으로 쌓인 작업을 한 번에 반영한다: 로컬 해커톤 준비(`competitions/amazon-developer-local/`, hack-apertus·monad-metropolis 오프라인 실험/리허설 스크립트와 테스트), 상품 04 workflow_checker 개선·EXAMPLES·테스트, 상품 지원 문서(BUYER_SUPPORT_PLAYBOOK, LOCAL_LISTING_SUPPLEMENT), 10/19~10/26 보고서 폴더 3종과 빌드·검증 스크립트, 블로그 초안 3종, 사업팀 문서·대시보드(`docs/business-team/`, `tools/business-team-dashboard/`), `lab/`, `tools/local-step4/`, 신규 TASK 스펙 8건.
+- 11-04 섹션의 '커밋·푸시하지 않은 기존 변경사항'이 이번에 함께 올라간다. WORK_EVENT_LOG.md는 약 7,100줄 증가분이 포함된다. 기존 보류·게이트(제출·게시·계정 실측 등 사람 실행 항목)는 해제하지 않았다.
+- 제외: 비밀정보·50MB 초과·Unity/Unreal 캐시 폴더 해당 없음.
+
+## 2026-11-06 20:12 시간별 동기화
+
+- 10/19~10/20 로컬 후속 작업 산출물(오프라인 실험 스크립트, `competitions/amazon-developer-local/`, 상품 04 테스트·EXAMPLES, `products/BUYER_SUPPORT_PLAYBOOK.md`·`LOCAL_LISTING_SUPPLEMENT.md`, `reports/2026-10-19-*`, `reports/2026-10-26-weekly-data-portfolio/`, `tools/business-team-dashboard/`·`tools/local-step4/`, `docs/business-team/`, 관련 `specs/tasks/TASK-*`)과 11/04 실험실 `lab/`를 저장소에 함께 반영했다. 이전에 "커밋하지 않음"으로 보류했던 항목이 이번 자동 동기화로 처음 커밋된다.
+- 이전 10/19 verify 실패(Qwen 워커 스모크)는 이번 실행에서 재현되지 않았다. harness_check 종료 0, verify.ps1 종료 0(Python 294+18+1 통과).
+- `lab/engine-smoke/`의 Unity `Library/`, Unreal `Intermediate/` 등 엔진 캐시는 .gitignore에 추가해 제외했다.
+
+## 2026-11-04 실험실과 저장소 현황
+
+- 노트북 실험실을 구성하고 Unity·Unreal 및 GPU 실행을 확인했다. VR 기기가 없어 실기기 검증은 보류했다.
+- 비공개 experiment-lab 저장소와 Google Drive를 통한 다른 Windows PC의 자동 수신을 시험 파일로 확인했다. Git 백업은 해당 시점까지만 보관했으며 별도 독립 백업과 자동 백업은 미완료다.
+- AWS 사용 예산은 0원이며 로그인·기존 과금 상태 확인은 보류했다. 유료 자원을 생성하지 않았다.
+- AleFrontier 저장소의 충돌 두 건은 양쪽 내용을 보존해 해결했고 전체 검증을 통과했다. 다른 기존 변경사항은 보존 중이며 커밋·푸시하지 않았다.
+- Obsidian 11월 4일 이벤트는 기존 기록을 보존하면서 저장소에만 있던 항목을 보충했다. 향후 작업에서는 최신 현황을 이 문서 맨 위의 새 섹션으로 기록해야 상태 복사 스크립트가 최신 항목을 가져간다.
+
 ## 2026-10-20 15:00 시간별 동기화
 - DE·QA 90일 학습: D43(2026-10-20) 일일 점검 보고(`reports/2026-10-20/`)가 생성됐다. 활성 일정 0건, D42 회고의 G2/G3 보류와 U01/U02 재개 결정 대기가 유지되며 판정은 차단, 기능 개발·테스트는 미실행이다. 10/14~10/19 보고 폴더와 계획 문서 3종의 D42 회고 추가도 이번에 함께 반영했다. 기존 보류 결정은 해제하지 않았다.
 - 구직: `job-hunt-skill-20261020.html`(2026-10-20 지원 가능 공고 재확인)과 `skills/resume-ref-add/`(이력서 참고자료 스킬, AGENTS.md에 문서 포인터 추가), 메가존클라우드 Game Sales 지원 산출물(`outputs/megazone_game_sales_20261017/`, 수정본 PDF·PPTX, `specs/tasks/TASK-MEGAZONE-GAME-SALES-APPLICATION-DRAFT.md`)을 저장소에 반영했다. 제출은 성찬님이 직접 한다. `.lo_megazone_verify/`는 LibreOffice 임시 프로필(cache/crash/user)이다.
@@ -15,6 +35,26 @@
 ## 2026-10-17 AICE 도식 요약 페이지 (Notion)
 - (추가) 초급·중급·고급 도식 요약+정정표를 'AICE 정리' 최상단 페이지에 직접 넣고(하위 페이지 신규 생성 중단), 3개 하위 페이지의 오류·오탈자도 본문에서 수정함(AdaBoost 가중치 합, base_estimator→estimator, 문제번호 겹침, 독립/상관 표현 등).
 - 'AICE 정리' 하위에 '🗺️ AICE 한눈에 보기 (도식 요약)' 생성(본문 0~7장+교재 오류를 mermaid·표로 재구성). 같은 내용의 HTML 버전은 Claude Artifact로 별도 게시(비공개). 초급·중급·고급·연습문제는 포함하지 않음.
+## 2026-10-19 블로그 제외 후속 로컬 작업
+
+- 사용자 지시: 가능한 후속 업무를 순서대로 수행하되 블로그 제외, 노션 수정 금지, 로컬 결과만 유지. 기존 노션 진행 기록 초안은 반영하지 않기로 확정했다.
+- 수행: 판매 카드 PNG/SVG 4종과 정확한 구성의 검토 ZIP 4개, N3 세션 이력·중복 완료 처리와 7단계 재생, N1 합성 결정 재생, N2 로컬 실험 실행기와 실패 원인 기록, 추가 상품 QA, G 기획안, D3 단독 HTML 포트폴리오, 사람 실행 체크리스트.
+- 확인: N3 11건, N1/N2 준비 각 2건, 자동화 5건 통과. verify_local_followup.ps1 최종 종료 0. harness_check.ps1 후 verify.ps1 최종 종료 0(Python 293+18+1, JS32, 수식132). 최초 Git 테스트 준비 오류는 보존했고, 분리 5건과 전체 재검사가 통과했다. N2 실제 생성은 Ollama 채팅 템플릿 파서 오류로 실패해 미완료다. G는 미등록·제품 미선정으로 구현하지 않았다.
+- 근거: reports/2026-10-19-followup/REPORT.md 및 명령별 로그. 실제 계정/Sheets/게시/제출 게이트는 남아 있다. 전체 저장소 검증 결과는 후속 보고서의 최종 기록을 따른다.
+
+## 2026-10-19 블로그 제외 기한 업무 실행
+
+- 실행: 노션 미완료 후보 122개와 전체 계획 2개를 읽고 블로그·포기 대회·중복·사람 실행 조건을 구분했다. N1/N2는 사용자 확인에 따라 로컬 준비만, G는 미등록·제품 미정으로 요건·기획만 진행했다.
+- 산출물: N3 로컬 대화 처리기·모델·테스트, N1 합성 피드백 초안, N2 합성 실험 입력, B5 입력 검증·덮어쓰기 방지 수정과 프롬프트/복구 예시, 예산·자동화 검토 ZIP, 공통 고객 대응·FAQ, 크몽 초안과 이커머스 포트폴리오 근거.
+- 검증: N3 8건, N1/N2 각 2건, B5 5건, B3 재계산 53건·파서 9건, B4 패턴 16건 통과. harness_check.ps1 후 verify.ps1 최종 종료 0(Python 293+18+1, JS32, 수식132). 최초 샌드박스 오류와 서버 미실행 실패를 보존하고, 승인 후 기존 Ollama 서버를 시작해 설치된 기본 alefrontier-qwen:latest로 검증했다.
+- 미완료: B1 계정 실측·KYC·정산, 실제 Google Sheets 릴리스 검수, 판매 이미지·채널 게시 승인, N1/N2 외부 실행·제출, G 실제 개발은 완료가 아니다. 노션 11개 페이지 진행 기록은 로컬 초안이며 승인 전 외부 반영하지 않았다. 블로그·고객 발송·결제·게시·Git 업로드는 실행하지 않았다.
+- 근거: reports/2026-10-19-due-work/REPORT.md, coverage.json, verify-final.txt, package_receipts.json. 전체 일정 완료가 아닌 로컬 진행·검증 결과다.
+
+## 2026-10-19 20:15 시간별 동기화 (이벤트 로그 충돌 정리)
+- 완료: 10/12 이후 남아 있던 `docs/obsidian-updates/WORK_EVENT_LOG.md` autostash 충돌을 사용자 지시로 정리했다. 원격·로컬 양쪽 항목을 모두 보존하고(원격 블록 → 로컬 블록 순) 충돌 마커만 제거했으며, 반영 확인 후 autostash 2건을 삭제했다. 원격 `31ffee74`(10/14)까지 fast-forward 했다.
+- 반영: W3-W4·W5-W6 블로그 원고 작업 산출물(`docs/blog-drafts/w03-w04-20261012/`, `docs/blog-drafts/w05-w06-20261012/`, `docs/blog-drafts/nv-w01-3-sample/`)과 작업 명세 `specs/tasks/TASK-BLOG-W03-W04-20261012.md`, `TASK-BLOG-W05-W06-20261012.md`. Notion 게시는 초안 저장까지이며 공개 블로그 발행은 하지 않았다.
+- 제외(진행 중): `specs/tasks/TASK-DUE-NONBLOG-20261019.md` 작업이 다른 세션에서 진행 중이고 명세에 "No commit or push"가 적혀 있어, 그 산출물(`competitions/amazon-developer-local/`, `competitions/hack-apertus-2026/offline_experiment.py` 등, `competitions/monad-metropolis-2026/offline_feedback.py` 등, `products/04-ai-automation-starter/` 변경·테스트, `products/BUYER_SUPPORT_PLAYBOOK.md`)은 이번 커밋에 넣지 않았다.
+- 검증·보류: `scripts/harness_check.ps1` 종료 0, `scripts/verify.ps1`는 2회 연속 종료 1(292 통과, 1 실패: `phi-worker/test_pc_execution_smoke.py::test_real_qwen_worker_writes_one_final_result_to_an_isolated_queue`, 워커 결과 status FAILED). 규칙에 따라 커밋·push를 보류했고, 위 정리 결과는 로컬 작업 트리에만 있다. 로컬 Qwen 워커 상태 확인 후 verify가 통과하면 다음 동기화에서 커밋한다.
 
 ## 2026-10-14 시간별 동기화
 - 77ST 제출 영상 교체·문서 v9 재구성 결과와 `outputs/77st_ld_20261012/`(UE 프로젝트 소스·증거, 빌드 산출물은 .gitignore 제외), 학습 evidence.json(10/06~10/13), `outputs/ebook_aice/`를 저장소에 반영했다. 이번 동기화에서 UE 재빌드·검증은 하지 않았고, 기존 보류 결정은 변경하지 않았다.
@@ -425,6 +465,7 @@
 
 ## 블로그 전체 일정 개편 (2026-09-30)
 
+- 2026-11-04 사용자 변경: 블로그스팟 영문 채널의 주제를 데이터 엔지니어링 번역에서 게임 분석·기획으로 완전히 전환하고 **한국어로** 작성한다. 한글 Unity·Unreal 구현 채널은 별개로 유지한다. 기존 1년 계획은 정해져 있으며 아래 9/30 채널 구성은 당시 결정 기록이다. 1년 이후 방향은 [블로그 운영 원칙](docs/blog-channel-operating-model.md)에, 채널별 52주 기획안은 [2년 차 주간 로드맵](docs/blog-year2-weekly-roadmap.md)에 정리했다. 실제 시작일·발행량과 추가 WordPress 개설은 미정이며 Notion에는 반영하지 않았다.
 - 사용자 결정: 모든 블로그를 2026-10-05(월)~2027-10-04(월) 한 일정으로 재편. 월~금만 채널당 하루 1편, 주말 미발행. 매주 소규모 프로젝트 1개 완료, 쉬운 것→어려운 것 순서.
 - 채널 5개: 네이버(업무·제작 도구 주간 시리즈), 티스토리(AI), 블로그스팟 한글_1(데이터 엔지니어링), 블로그스팟 영어(한글_1 번역), 블로그스팟 한글_2(보안·클라우드·서버).
 - 기준 문서: Notion 통합 일정 DB의 [전체 블로그 관리](https://app.notion.com/p/3ebae9408624810db8dfe8c63acd828b). 52주 프로젝트표 포함. 기존 채널별 로드맵(9/14·9/28 시작)은 참고 자료이며 아직 수정·보관 처리하지 않음.

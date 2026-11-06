@@ -1,0 +1,889 @@
+{
+  "index": "3f7ae940-8624-8157-93da-c602ebf0417b",
+  "groups": {
+    "NV": "3f7ae940-8624-8130-bcda-eddd8042c54f",
+    "AI": "3f7ae940-8624-81cb-8630-ef984856a02b",
+    "GAME": "3f7ae940-8624-811f-95c4-c1aaa96786da",
+    "DE": "3f7ae940-8624-8187-971b-d4bc5f9417d1",
+    "GK": "3f7ae940-8624-81ef-9e13-e216b036dc3b",
+    "SEC": "3f7ae940-8624-81bf-aeb5-db999c87c217"
+  },
+  "pages": [
+    {
+      "id": "3f7ae940-8624-81f2-870f-c8cf9ec3b1af",
+      "url": "https://app.notion.com/p/3f7ae940862481f2870fc8cf9ec3b1af?pvs=204",
+      "properties": {
+        "title": "NV-W05-1 · 11/02(월) · Excel 가계부 만들기: 수입·지출 입력 규칙부터 정하기"
+      },
+      "articleId": "NV-W05-1"
+    },
+    {
+      "id": "3f7ae940-8624-819c-af0c-da6ad1bde766",
+      "url": "https://app.notion.com/p/3f7ae9408624819caf0cda6ad1bde766?pvs=204",
+      "properties": {
+        "title": "NV-W05-2 · 11/03(화) · Excel 표 만들기: 새 지출이 빠지지 않는 가계부 범위"
+      },
+      "articleId": "NV-W05-2"
+    },
+    {
+      "id": "3f7ae940-8624-8133-a03d-c8531fec8c27",
+      "url": "https://app.notion.com/p/3f7ae94086248133a03dc8531fec8c27?pvs=204",
+      "properties": {
+        "title": "NV-W05-3 · 11/04(수) · Excel SUMIF 가계부: 수입·지출·잔액을 따로 계산하기"
+      },
+      "articleId": "NV-W05-3"
+    },
+    {
+      "id": "3f7ae940-8624-814d-b677-e42a58867e94",
+      "url": "https://app.notion.com/p/3f7ae9408624814db677e42a58867e94?pvs=204",
+      "properties": {
+        "title": "NV-W05-4 · 11/05(목) · Excel 가계부 합계 오류: 숫자처럼 보이는 텍스트 찾기"
+      },
+      "articleId": "NV-W05-4"
+    },
+    {
+      "id": "3f7ae940-8624-81d8-ab93-c007e758c93e",
+      "url": "https://app.notion.com/p/3f7ae940862481d8ab93c007e758c93e?pvs=204",
+      "properties": {
+        "title": "NV-W05-5 · 11/06(금) · Excel 월 가계부 완성: 추가 거래와 재사용 검수하기"
+      },
+      "articleId": "NV-W05-5"
+    },
+    {
+      "id": "3f7ae940-8624-8123-85aa-e1f3f0ddb8e4",
+      "url": "https://app.notion.com/p/3f7ae9408624812385aae1f3f0ddb8e4?pvs=204",
+      "properties": {
+        "title": "NV-W06-1 · 11/09(월) · PowerPoint 발표 구성: 다섯 장의 제목으로 흐름 만들기"
+      },
+      "articleId": "NV-W06-1"
+    },
+    {
+      "id": "3f7ae940-8624-81b6-9021-eaee7d6afce0",
+      "url": "https://app.notion.com/p/3f7ae940862481b69021eaee7d6afce0?pvs=204",
+      "properties": {
+        "title": "NV-W06-2 · 11/10(화) · PowerPoint 레이아웃: 제목과 본문 위치 통일하기"
+      },
+      "articleId": "NV-W06-2"
+    },
+    {
+      "id": "3f7ae940-8624-8157-a805-d4a2c7c91fa7",
+      "url": "https://app.notion.com/p/3f7ae94086248157a805d4a2c7c91fa7?pvs=204",
+      "properties": {
+        "title": "NV-W06-3 · 11/11(수) · PowerPoint 표와 숫자: 가계부 예시를 한 장으로 설명하기"
+      },
+      "articleId": "NV-W06-3"
+    },
+    {
+      "id": "3f7ae940-8624-81a2-a9fc-dbf7c2765836",
+      "url": "https://app.notion.com/p/3f7ae940862481a2a9fcdbf7c2765836?pvs=204",
+      "properties": {
+        "title": "NV-W06-4 · 11/12(목) · PowerPoint 발표 검수: 작은 글씨와 넘치는 문장 고치기"
+      },
+      "articleId": "NV-W06-4"
+    },
+    {
+      "id": "3f7ae940-8624-811c-986c-e47cc8ca9d1f",
+      "url": "https://app.notion.com/p/3f7ae9408624811c986ce47cc8ca9d1f?pvs=204",
+      "properties": {
+        "title": "NV-W06-5 · 11/13(금) · PowerPoint 발표 자료 완성: PPTX·PDF와 발표 노트 확인하기"
+      },
+      "articleId": "NV-W06-5"
+    },
+    {
+      "id": "3f7ae940-8624-8123-8c72-ed4dcc228812",
+      "url": "https://app.notion.com/p/3f7ae940862481238c72ed4dcc228812?pvs=204",
+      "properties": {
+        "title": "AI-W05-1 · 11/02(월) · ChatGPT·Claude 비교 방법: 같은 공지문으로 평가 기준 정하기"
+      },
+      "articleId": "AI-W05-1"
+    },
+    {
+      "id": "3f7ae940-8624-81d3-9065-c4feacadd282",
+      "url": "https://app.notion.com/p/3f7ae940862481d39065c4feacadd282?pvs=204",
+      "properties": {
+        "title": "AI-W05-2 · 11/03(화) · ChatGPT·Claude 비교 실습: 입력과 대화 조건을 맞추는 법"
+      },
+      "articleId": "AI-W05-2"
+    },
+    {
+      "id": "3f7ae940-8624-81e3-90e6-f67f8c8c95e5",
+      "url": "https://app.notion.com/p/3f7ae940862481e390e6f67f8c8c95e5?pvs=204",
+      "properties": {
+        "title": "AI-W05-3 · 11/04(수) · AI 답변 평가표 만들기: 사실 오류와 형식 오류 나누기"
+      },
+      "articleId": "AI-W05-3"
+    },
+    {
+      "id": "3f7ae940-8624-8181-b00f-e77b17e11542",
+      "url": "https://app.notion.com/p/3f7ae94086248181b00fe77b17e11542?pvs=204",
+      "properties": {
+        "title": "AI-W05-4 · 11/05(목) · AI 비교 결과가 달라질 때: 반복 실행과 실패 사례 기록"
+      },
+      "articleId": "AI-W05-4"
+    },
+    {
+      "id": "3f7ae940-8624-818d-a4a6-e94422350229",
+      "url": "https://app.notion.com/p/3f7ae9408624818da4a6e94422350229?pvs=204",
+      "properties": {
+        "title": "AI-W05-5 · 11/06(금) · ChatGPT·Claude 비교 리포트: 승자보다 작업 선택 기준 남기기"
+      },
+      "articleId": "AI-W05-5"
+    },
+    {
+      "id": "3f7ae940-8624-814c-bcda-ee8b46be1c69",
+      "url": "https://app.notion.com/p/3f7ae9408624814cbcdaee8b46be1c69?pvs=204",
+      "properties": {
+        "title": "AI-W06-1 · 11/09(월) · AI 코딩 요청서 작성: 할 일 CLI의 입력·출력 정하기"
+      },
+      "articleId": "AI-W06-1"
+    },
+    {
+      "id": "3f7ae940-8624-8128-8176-d56c4c364a8a",
+      "url": "https://app.notion.com/p/3f7ae940862481288176d56c4c364a8a?pvs=204",
+      "properties": {
+        "title": "AI-W06-2 · 11/10(화) · Python 할 일 CLI 만들기: add와 list를 파일 저장에 연결하기"
+      },
+      "articleId": "AI-W06-2"
+    },
+    {
+      "id": "3f7ae940-8624-81ed-a919-fbf3747a43fa",
+      "url": "https://app.notion.com/p/3f7ae940862481eda919fbf3747a43fa?pvs=204",
+      "properties": {
+        "title": "AI-W06-3 · 11/11(수) · Python 할 일 완료 처리: 작업 번호와 상태 검증하기"
+      },
+      "articleId": "AI-W06-3"
+    },
+    {
+      "id": "3f7ae940-8624-814a-8308-f158881c8dc5",
+      "url": "https://app.notion.com/p/3f7ae9408624814a8308f158881c8dc5?pvs=204",
+      "properties": {
+        "title": "AI-W06-4 · 11/12(목) · AI 생성 코드 검수: 빈 제목과 잘못된 번호 막기"
+      },
+      "articleId": "AI-W06-4"
+    },
+    {
+      "id": "3f7ae940-8624-81d1-a172-dc5c9b6383c6",
+      "url": "https://app.notion.com/p/3f7ae940862481d1a172dc5c9b6383c6?pvs=204",
+      "properties": {
+        "title": "AI-W06-5 · 11/13(금) · 할 일 CLI 완성: 재실행 검사와 사용 설명 남기기"
+      },
+      "articleId": "AI-W06-5"
+    },
+    {
+      "id": "3f7ae940-8624-8160-8d33-ed2b709ab898",
+      "url": "https://app.notion.com/p/3f7ae940862481608d33ed2b709ab898?pvs=204",
+      "properties": {
+        "title": "GAME-W05-1 · 11/02(월) · Unity 2D 이동 준비: 스프라이트와 물리 몸체 구분하기"
+      },
+      "articleId": "GAME-W05-1"
+    },
+    {
+      "id": "3f7ae940-8624-81f4-913c-cb0b55f1a615",
+      "url": "https://app.notion.com/p/3f7ae940862481f4913ccb0b55f1a615?pvs=204",
+      "properties": {
+        "title": "GAME-W05-2 · 11/03(화) · Unity 2D WASD 이동: 대각선 속도까지 맞추는 방법"
+      },
+      "articleId": "GAME-W05-2"
+    },
+    {
+      "id": "3f7ae940-8624-81ff-85ca-f67c03126504",
+      "url": "https://app.notion.com/p/3f7ae940862481ff85caf67c03126504?pvs=204",
+      "properties": {
+        "title": "GAME-W05-3 · 11/04(수) · Unity 2D 벽 충돌: 통과하는 원인을 순서대로 찾기"
+      },
+      "articleId": "GAME-W05-3"
+    },
+    {
+      "id": "3f7ae940-8624-81c1-a2ba-f7e0c64c8252",
+      "url": "https://app.notion.com/p/3f7ae940862481c1a2baf7e0c64c8252?pvs=204",
+      "properties": {
+        "title": "GAME-W05-4 · 11/05(목) · Unity Animator 연결: 대기·걷기를 Speed로 바꾸기"
+      },
+      "articleId": "GAME-W05-4"
+    },
+    {
+      "id": "3f7ae940-8624-81a0-bfc3-cb1560a586ce",
+      "url": "https://app.notion.com/p/3f7ae940862481a0bfc3cb1560a586ce?pvs=204",
+      "properties": {
+        "title": "GAME-W05-5 · 11/06(금) · Unity 2D 연습장 완성: 이동·충돌·애니메이션 함께 검수하기"
+      },
+      "articleId": "GAME-W05-5"
+    },
+    {
+      "id": "3f7ae940-8624-818f-839a-d21a4c8ca29e",
+      "url": "https://app.notion.com/p/3f7ae9408624818f839ad21a4c8ca29e?pvs=204",
+      "properties": {
+        "title": "GAME-W06-1 · 11/09(월) · Unreal 장애물 코스 설계: 이동·점프·카메라 검사 구간 나누기"
+      },
+      "articleId": "GAME-W06-1"
+    },
+    {
+      "id": "3f7ae940-8624-8196-9684-e082c4de0e02",
+      "url": "https://app.notion.com/p/3f7ae940862481969684e082c4de0e02?pvs=204",
+      "properties": {
+        "title": "GAME-W06-2 · 11/10(화) · Unreal 이동 충돌 확인: 높은 벽을 통과하지 않게 검사하기"
+      },
+      "articleId": "GAME-W06-2"
+    },
+    {
+      "id": "3f7ae940-8624-810f-baa9-e1d47a283779",
+      "url": "https://app.notion.com/p/3f7ae9408624810fbaa9e1d47a283779?pvs=204",
+      "properties": {
+        "title": "GAME-W06-3 · 11/11(수) · Unreal 점프 코스: 단상 높이와 출발 위치를 고정해 비교하기"
+      },
+      "articleId": "GAME-W06-3"
+    },
+    {
+      "id": "3f7ae940-8624-8110-b97f-f24187071228",
+      "url": "https://app.notion.com/p/3f7ae94086248110b97ff24187071228?pvs=204",
+      "properties": {
+        "title": "GAME-W06-4 · 11/12(목) · Unreal 카메라 점검: 좁은 통로에서 벽 가림 확인하기"
+      },
+      "articleId": "GAME-W06-4"
+    },
+    {
+      "id": "3f7ae940-8624-813d-a1a4-fb1b72aa6e46",
+      "url": "https://app.notion.com/p/3f7ae9408624813da1a4fb1b72aa6e46?pvs=204",
+      "properties": {
+        "title": "GAME-W06-5 · 11/13(금) · Unreal 장애물 코스 완성: 세 구간 회귀 검사 정리하기"
+      },
+      "articleId": "GAME-W06-5"
+    },
+    {
+      "id": "3f7ae940-8624-81e7-a2e6-cc3fa20d5bb9",
+      "url": "https://app.notion.com/p/3f7ae940862481e7a2e6cc3fa20d5bb9?pvs=204",
+      "properties": {
+        "title": "DE-W05-1 · 11/02(월) · PostgreSQL COUNT·SUM 비교: 행 수와 금액 있는 주문 수 구분하기"
+      },
+      "articleId": "DE-W05-1"
+    },
+    {
+      "id": "3f7ae940-8624-8162-a64a-ebf7541dd203",
+      "url": "https://app.notion.com/p/3f7ae94086248162a64aebf7541dd203?pvs=204",
+      "properties": {
+        "title": "DE-W05-2 · 11/03(화) · PostgreSQL WHERE 집계: 결제 주문만 매출에 포함하기"
+      },
+      "articleId": "DE-W05-2"
+    },
+    {
+      "id": "3f7ae940-8624-8155-9cf6-c71bb2eb78da",
+      "url": "https://app.notion.com/p/3f7ae940862481559cf6c71bb2eb78da?pvs=204",
+      "properties": {
+        "title": "DE-W05-3 · 11/04(수) · PostgreSQL GROUP BY: 일별 매출 두 행 만들기"
+      },
+      "articleId": "DE-W05-3"
+    },
+    {
+      "id": "3f7ae940-8624-81f8-ada5-d8656c38f3be",
+      "url": "https://app.notion.com/p/3f7ae940862481f8ada5d8656c38f3be?pvs=204",
+      "properties": {
+        "title": "DE-W05-4 · 11/05(목) · PostgreSQL HAVING: 집계한 매출로 날짜 거르기"
+      },
+      "articleId": "DE-W05-4"
+    },
+    {
+      "id": "3f7ae940-8624-8145-ace9-c2297cf6dbf5",
+      "url": "https://app.notion.com/p/3f7ae94086248145ace9c2297cf6dbf5?pvs=204",
+      "properties": {
+        "title": "DE-W05-5 · 11/06(금) · PostgreSQL 일별 매출 보고서: 전체 합계로 검산하기"
+      },
+      "articleId": "DE-W05-5"
+    },
+    {
+      "id": "3f7ae940-8624-8109-a2ae-fc47a165da6b",
+      "url": "https://app.notion.com/p/3f7ae94086248109a2aefc47a165da6b?pvs=204",
+      "properties": {
+        "title": "DE-W06-1 · 11/09(월) · PostgreSQL JOIN 준비: 주문과 고객의 연결 키 확인하기"
+      },
+      "articleId": "DE-W06-1"
+    },
+    {
+      "id": "3f7ae940-8624-81e6-a096-feab1235e86d",
+      "url": "https://app.notion.com/p/3f7ae940862481e6a096feab1235e86d?pvs=204",
+      "properties": {
+        "title": "DE-W06-2 · 11/10(화) · PostgreSQL INNER JOIN: 연결되는 주문만 남는 이유"
+      },
+      "articleId": "DE-W06-2"
+    },
+    {
+      "id": "3f7ae940-8624-819e-8bdf-dfb8f9170573",
+      "url": "https://app.notion.com/p/3f7ae9408624819e8bdfdfb8f9170573?pvs=204",
+      "properties": {
+        "title": "DE-W06-3 · 11/11(수) · PostgreSQL LEFT JOIN 누락 찾기: 연결되지 않은 주문 추출하기"
+      },
+      "articleId": "DE-W06-3"
+    },
+    {
+      "id": "3f7ae940-8624-815a-8014-dc6daf1575a6",
+      "url": "https://app.notion.com/p/3f7ae9408624815a8014dc6daf1575a6?pvs=204",
+      "properties": {
+        "title": "DE-W06-4 · 11/12(목) · PostgreSQL JOIN 중복 오류: 고객 한 줄이 매출을 늘리는 경우"
+      },
+      "articleId": "DE-W06-4"
+    },
+    {
+      "id": "3f7ae940-8624-815c-b1f1-c4134621fcc5",
+      "url": "https://app.notion.com/p/3f7ae9408624815cb1f1c4134621fcc5?pvs=204",
+      "properties": {
+        "title": "DE-W06-5 · 11/13(금) · PostgreSQL 고객별 주문 보고서: 주문 없는 고객도 0으로 남기기"
+      },
+      "articleId": "DE-W06-5"
+    },
+    {
+      "id": "3f7ae940-8624-81ff-9fcf-f1b59bc3c82e",
+      "url": "https://app.notion.com/p/3f7ae940862481ff9fcff1b59bc3c82e?pvs=204",
+      "properties": {
+        "title": "GK-W05-1 · 11/02(월) · 게임을 끝내려다가 다시 시작하게 되는 순간"
+      },
+      "articleId": "GK-W05-1"
+    },
+    {
+      "id": "3f7ae940-8624-813f-a70c-f5359d8d4a47",
+      "url": "https://app.notion.com/p/3f7ae9408624813fa70cf5359d8d4a47?pvs=204",
+      "properties": {
+        "title": "GK-W05-2 · 11/03(화) · 행동하고 결과를 얻고 다시 도전하는 반복"
+      },
+      "articleId": "GK-W05-2"
+    },
+    {
+      "id": "3f7ae940-8624-8132-a714-ced8d4324460",
+      "url": "https://app.notion.com/p/3f7ae94086248132a714ced8d4324460?pvs=204",
+      "properties": {
+        "title": "GK-W05-3 · 11/04(수) · 짧은 목표와 긴 목표는 어떻게 연결될까?"
+      },
+      "articleId": "GK-W05-3"
+    },
+    {
+      "id": "3f7ae940-8624-81e9-9a46-f5f209b5cf89",
+      "url": "https://app.notion.com/p/3f7ae940862481e99a46f5f209b5cf89?pvs=204",
+      "properties": {
+        "title": "GK-W05-4 · 11/05(목) · 같은 행동을 반복해도 지루하지 않은 조건"
+      },
+      "articleId": "GK-W05-4"
+    },
+    {
+      "id": "3f7ae940-8624-811f-afd7-c9f758749880",
+      "url": "https://app.notion.com/p/3f7ae9408624811fafd7c9f758749880?pvs=204",
+      "properties": {
+        "title": "GK-W05-5 · 11/06(금) · 좋아하는 게임의 반복 구조를 한 장으로 그리기"
+      },
+      "articleId": "GK-W05-5"
+    },
+    {
+      "id": "3f7ae940-8624-81c3-aecc-c94a9378937c",
+      "url": "https://app.notion.com/p/3f7ae940862481c3aeccc94a9378937c?pvs=204",
+      "properties": {
+        "title": "GK-W06-1 · 11/09(월) · 선택지가 많으면 선택하는 재미도 커질까?"
+      },
+      "articleId": "GK-W06-1"
+    },
+    {
+      "id": "3f7ae940-8624-8102-a8c3-e4fc09fd10d3",
+      "url": "https://app.notion.com/p/3f7ae94086248102a8c3e4fc09fd10d3?pvs=204",
+      "properties": {
+        "title": "GK-W06-2 · 11/10(화) · 정답이 분명한 선택과 고민하게 만드는 선택"
+      },
+      "articleId": "GK-W06-2"
+    },
+    {
+      "id": "3f7ae940-8624-81d1-9326-cf2d09d57dd2",
+      "url": "https://app.notion.com/p/3f7ae940862481d19326cf2d09d57dd2?pvs=204",
+      "properties": {
+        "title": "GK-W06-3 · 11/11(수) · 선택하기 전에 무엇을 알아야 납득할 수 있을까?"
+      },
+      "articleId": "GK-W06-3"
+    },
+    {
+      "id": "3f7ae940-8624-819c-8774-ec2dea342f22",
+      "url": "https://app.notion.com/p/3f7ae9408624819c8774ec2dea342f22?pvs=204",
+      "properties": {
+        "title": "GK-W06-4 · 11/12(목) · 되돌릴 수 있는 선택과 없는 선택의 차이"
+      },
+      "articleId": "GK-W06-4"
+    },
+    {
+      "id": "3f7ae940-8624-81dd-a9b9-e6304a9014b4",
+      "url": "https://app.notion.com/p/3f7ae940862481dda9b9e6304a9014b4?pvs=204",
+      "properties": {
+        "title": "GK-W06-5 · 11/13(금) · 서로 다른 장단점이 있는 선택 세 가지 만들기"
+      },
+      "articleId": "GK-W06-5"
+    },
+    {
+      "id": "3f7ae940-8624-81c0-85c0-cf385663ee8a",
+      "url": "https://app.notion.com/p/3f7ae940862481c085c0cf385663ee8a?pvs=204",
+      "properties": {
+        "title": "SEC-W05-1 · 11/02(월) · Ubuntu IP 진단 준비: 인터페이스와 주소를 기록하기"
+      },
+      "articleId": "SEC-W05-1"
+    },
+    {
+      "id": "3f7ae940-8624-81c7-8d19-d6d7f0701d97",
+      "url": "https://app.notion.com/p/3f7ae940862481c78d19d6d7f0701d97?pvs=204",
+      "properties": {
+        "title": "SEC-W05-2 · 11/03(화) · Ubuntu 기본 경로 확인: default와 게이트웨이 읽기"
+      },
+      "articleId": "SEC-W05-2"
+    },
+    {
+      "id": "3f7ae940-8624-8129-bdee-fdc0888ea033",
+      "url": "https://app.notion.com/p/3f7ae94086248129bdeefdc0888ea033?pvs=204",
+      "properties": {
+        "title": "SEC-W05-3 · 11/04(수) · Ubuntu ping 진단: 응답과 무응답을 해석하는 방법"
+      },
+      "articleId": "SEC-W05-3"
+    },
+    {
+      "id": "3f7ae940-8624-8142-94e2-ee3fd6a71c5e",
+      "url": "https://app.notion.com/p/3f7ae9408624814294e2ee3fd6a71c5e?pvs=204",
+      "properties": {
+        "title": "SEC-W05-4 · 11/05(목) · Ubuntu 연결 문제 구분: IP 경로와 이름 해석을 나누기"
+      },
+      "articleId": "SEC-W05-4"
+    },
+    {
+      "id": "3f7ae940-8624-819c-9a6c-e8fd0ff7b748",
+      "url": "https://app.notion.com/p/3f7ae9408624819c9a6ce8fd0ff7b748?pvs=204",
+      "properties": {
+        "title": "SEC-W05-5 · 11/06(금) · IP·라우팅 진단 체크리스트 완성: 원인보다 근거 먼저 쓰기"
+      },
+      "articleId": "SEC-W05-5"
+    },
+    {
+      "id": "3f7ae940-8624-81aa-b2f8-da36a57be79d",
+      "url": "https://app.notion.com/p/3f7ae940862481aab2f8da36a57be79d?pvs=204",
+      "properties": {
+        "title": "SEC-W06-1 · 11/09(월) · DNS 조회 시작: dig에서 이름과 A 레코드 읽기"
+      },
+      "articleId": "SEC-W06-1"
+    },
+    {
+      "id": "3f7ae940-8624-813a-8541-f9d3e5d890af",
+      "url": "https://app.notion.com/p/3f7ae9408624813a8541f9d3e5d890af?pvs=204",
+      "properties": {
+        "title": "SEC-W06-2 · 11/10(화) · DNS와 시스템 이름 해석 비교: dig·getent 결과가 다른 이유"
+      },
+      "articleId": "SEC-W06-2"
+    },
+    {
+      "id": "3f7ae940-8624-81d9-881e-f417c9cd0106",
+      "url": "https://app.notion.com/p/3f7ae940862481d9881ef417c9cd0106?pvs=204",
+      "properties": {
+        "title": "SEC-W06-3 · 11/11(수) · DNS TTL 관찰: 같은 이름을 다시 물었을 때 달라지는 값"
+      },
+      "articleId": "SEC-W06-3"
+    },
+    {
+      "id": "3f7ae940-8624-8151-8198-f70a400d7720",
+      "url": "https://app.notion.com/p/3f7ae940862481518198f70a400d7720?pvs=204",
+      "properties": {
+        "title": "SEC-W06-4 · 11/12(목) · DNS 실패 구분: NXDOMAIN·빈 응답·timeout 기록하기"
+      },
+      "articleId": "SEC-W06-4"
+    },
+    {
+      "id": "3f7ae940-8624-81e8-beb9-eb79942534d2",
+      "url": "https://app.notion.com/p/3f7ae940862481e8beb9eb79942534d2?pvs=204",
+      "properties": {
+        "title": "SEC-W06-5 · 11/13(금) · DNS 이름 해석 추적 보고서: 재귀 조회와 위임 경로 연결하기"
+      },
+      "articleId": "SEC-W06-5"
+    }
+  ],
+  "navigation": [
+    {
+      "channel": "NV",
+      "count": 10,
+      "chronological": true
+    },
+    {
+      "channel": "AI",
+      "count": 10,
+      "chronological": true
+    },
+    {
+      "channel": "GAME",
+      "count": 10,
+      "chronological": true
+    },
+    {
+      "channel": "DE",
+      "count": 10,
+      "chronological": true
+    },
+    {
+      "channel": "GK",
+      "count": 10,
+      "chronological": true
+    },
+    {
+      "channel": "SEC",
+      "count": 10,
+      "chronological": true
+    }
+  ],
+  "shortcut": "## 바로가기\n<page url=\"https://app.notion.com/p/3ebae940862481b59072cdf4ea5f5bf4\">W1–W2 원고 · 2026-10-05 – 10-16</page>\n<mention-page url=\"https://app.notion.com/p/3f7ae9408624810b96e5dfd51164af8c\">W3–W4 원고 · 2026-10-19 – 10-30</mention-page>\n<mention-page url=\"https://app.notion.com/p/3f7ae9408624815793dac602ebf0417b\">W5–W6 원고 · 2026-11-02(월) – 11-13(금)</mention-page>\n- 발행 기록: <mention-page url=\"https://app.notion.com/p/3e9ae9408624803bb29dc59eb87423ae\">블로그 글 작성</mention-page>\n",
+  "readback": [
+    {
+      "id": "NV-W05-1",
+      "page_id": "3f7ae940-8624-81f2-870f-c8cf9ec3b1af",
+      "titleMatch": true,
+      "contentMatch": true
+    },
+    {
+      "id": "NV-W05-2",
+      "page_id": "3f7ae940-8624-819c-af0c-da6ad1bde766",
+      "titleMatch": true,
+      "contentMatch": true
+    },
+    {
+      "id": "NV-W05-3",
+      "page_id": "3f7ae940-8624-8133-a03d-c8531fec8c27",
+      "titleMatch": true,
+      "contentMatch": true
+    },
+    {
+      "id": "NV-W05-4",
+      "page_id": "3f7ae940-8624-814d-b677-e42a58867e94",
+      "titleMatch": true,
+      "contentMatch": true
+    },
+    {
+      "id": "NV-W05-5",
+      "page_id": "3f7ae940-8624-81d8-ab93-c007e758c93e",
+      "titleMatch": true,
+      "contentMatch": true
+    },
+    {
+      "id": "NV-W06-1",
+      "page_id": "3f7ae940-8624-8123-85aa-e1f3f0ddb8e4",
+      "titleMatch": true,
+      "contentMatch": true
+    },
+    {
+      "id": "NV-W06-2",
+      "page_id": "3f7ae940-8624-81b6-9021-eaee7d6afce0",
+      "titleMatch": true,
+      "contentMatch": true
+    },
+    {
+      "id": "NV-W06-3",
+      "page_id": "3f7ae940-8624-8157-a805-d4a2c7c91fa7",
+      "titleMatch": true,
+      "contentMatch": true
+    },
+    {
+      "id": "NV-W06-4",
+      "page_id": "3f7ae940-8624-81a2-a9fc-dbf7c2765836",
+      "titleMatch": true,
+      "contentMatch": true
+    },
+    {
+      "id": "NV-W06-5",
+      "page_id": "3f7ae940-8624-811c-986c-e47cc8ca9d1f",
+      "titleMatch": true,
+      "contentMatch": true
+    },
+    {
+      "id": "AI-W05-1",
+      "page_id": "3f7ae940-8624-8123-8c72-ed4dcc228812",
+      "titleMatch": true,
+      "contentMatch": true
+    },
+    {
+      "id": "AI-W05-2",
+      "page_id": "3f7ae940-8624-81d3-9065-c4feacadd282",
+      "titleMatch": true,
+      "contentMatch": true
+    },
+    {
+      "id": "AI-W05-3",
+      "page_id": "3f7ae940-8624-81e3-90e6-f67f8c8c95e5",
+      "titleMatch": true,
+      "contentMatch": true
+    },
+    {
+      "id": "AI-W05-4",
+      "page_id": "3f7ae940-8624-8181-b00f-e77b17e11542",
+      "titleMatch": true,
+      "contentMatch": true
+    },
+    {
+      "id": "AI-W05-5",
+      "page_id": "3f7ae940-8624-818d-a4a6-e94422350229",
+      "titleMatch": true,
+      "contentMatch": true
+    },
+    {
+      "id": "AI-W06-1",
+      "page_id": "3f7ae940-8624-814c-bcda-ee8b46be1c69",
+      "titleMatch": true,
+      "contentMatch": true
+    },
+    {
+      "id": "AI-W06-2",
+      "page_id": "3f7ae940-8624-8128-8176-d56c4c364a8a",
+      "titleMatch": true,
+      "contentMatch": true
+    },
+    {
+      "id": "AI-W06-3",
+      "page_id": "3f7ae940-8624-81ed-a919-fbf3747a43fa",
+      "titleMatch": true,
+      "contentMatch": true
+    },
+    {
+      "id": "AI-W06-4",
+      "page_id": "3f7ae940-8624-814a-8308-f158881c8dc5",
+      "titleMatch": true,
+      "contentMatch": true
+    },
+    {
+      "id": "AI-W06-5",
+      "page_id": "3f7ae940-8624-81d1-a172-dc5c9b6383c6",
+      "titleMatch": true,
+      "contentMatch": true
+    },
+    {
+      "id": "GAME-W05-1",
+      "page_id": "3f7ae940-8624-8160-8d33-ed2b709ab898",
+      "titleMatch": true,
+      "contentMatch": true
+    },
+    {
+      "id": "GAME-W05-2",
+      "page_id": "3f7ae940-8624-81f4-913c-cb0b55f1a615",
+      "titleMatch": true,
+      "contentMatch": true
+    },
+    {
+      "id": "GAME-W05-3",
+      "page_id": "3f7ae940-8624-81ff-85ca-f67c03126504",
+      "titleMatch": true,
+      "contentMatch": true
+    },
+    {
+      "id": "GAME-W05-4",
+      "page_id": "3f7ae940-8624-81c1-a2ba-f7e0c64c8252",
+      "titleMatch": true,
+      "contentMatch": true
+    },
+    {
+      "id": "GAME-W05-5",
+      "page_id": "3f7ae940-8624-81a0-bfc3-cb1560a586ce",
+      "titleMatch": true,
+      "contentMatch": true
+    },
+    {
+      "id": "GAME-W06-1",
+      "page_id": "3f7ae940-8624-818f-839a-d21a4c8ca29e",
+      "titleMatch": true,
+      "contentMatch": true
+    },
+    {
+      "id": "GAME-W06-2",
+      "page_id": "3f7ae940-8624-8196-9684-e082c4de0e02",
+      "titleMatch": true,
+      "contentMatch": true
+    },
+    {
+      "id": "GAME-W06-3",
+      "page_id": "3f7ae940-8624-810f-baa9-e1d47a283779",
+      "titleMatch": true,
+      "contentMatch": true
+    },
+    {
+      "id": "GAME-W06-4",
+      "page_id": "3f7ae940-8624-8110-b97f-f24187071228",
+      "titleMatch": true,
+      "contentMatch": true
+    },
+    {
+      "id": "GAME-W06-5",
+      "page_id": "3f7ae940-8624-813d-a1a4-fb1b72aa6e46",
+      "titleMatch": true,
+      "contentMatch": true
+    },
+    {
+      "id": "DE-W05-1",
+      "page_id": "3f7ae940-8624-81e7-a2e6-cc3fa20d5bb9",
+      "titleMatch": true,
+      "contentMatch": true
+    },
+    {
+      "id": "DE-W05-2",
+      "page_id": "3f7ae940-8624-8162-a64a-ebf7541dd203",
+      "titleMatch": true,
+      "contentMatch": true
+    },
+    {
+      "id": "DE-W05-3",
+      "page_id": "3f7ae940-8624-8155-9cf6-c71bb2eb78da",
+      "titleMatch": true,
+      "contentMatch": true
+    },
+    {
+      "id": "DE-W05-4",
+      "page_id": "3f7ae940-8624-81f8-ada5-d8656c38f3be",
+      "titleMatch": true,
+      "contentMatch": true
+    },
+    {
+      "id": "DE-W05-5",
+      "page_id": "3f7ae940-8624-8145-ace9-c2297cf6dbf5",
+      "titleMatch": true,
+      "contentMatch": true
+    },
+    {
+      "id": "DE-W06-1",
+      "page_id": "3f7ae940-8624-8109-a2ae-fc47a165da6b",
+      "titleMatch": true,
+      "contentMatch": true
+    },
+    {
+      "id": "DE-W06-2",
+      "page_id": "3f7ae940-8624-81e6-a096-feab1235e86d",
+      "titleMatch": true,
+      "contentMatch": true
+    },
+    {
+      "id": "DE-W06-3",
+      "page_id": "3f7ae940-8624-819e-8bdf-dfb8f9170573",
+      "titleMatch": true,
+      "contentMatch": true
+    },
+    {
+      "id": "DE-W06-4",
+      "page_id": "3f7ae940-8624-815a-8014-dc6daf1575a6",
+      "titleMatch": true,
+      "contentMatch": true
+    },
+    {
+      "id": "DE-W06-5",
+      "page_id": "3f7ae940-8624-815c-b1f1-c4134621fcc5",
+      "titleMatch": true,
+      "contentMatch": true
+    },
+    {
+      "id": "GK-W05-1",
+      "page_id": "3f7ae940-8624-81ff-9fcf-f1b59bc3c82e",
+      "titleMatch": true,
+      "contentMatch": true
+    },
+    {
+      "id": "GK-W05-2",
+      "page_id": "3f7ae940-8624-813f-a70c-f5359d8d4a47",
+      "titleMatch": true,
+      "contentMatch": true
+    },
+    {
+      "id": "GK-W05-3",
+      "page_id": "3f7ae940-8624-8132-a714-ced8d4324460",
+      "titleMatch": true,
+      "contentMatch": true
+    },
+    {
+      "id": "GK-W05-4",
+      "page_id": "3f7ae940-8624-81e9-9a46-f5f209b5cf89",
+      "titleMatch": true,
+      "contentMatch": true
+    },
+    {
+      "id": "GK-W05-5",
+      "page_id": "3f7ae940-8624-811f-afd7-c9f758749880",
+      "titleMatch": true,
+      "contentMatch": true
+    },
+    {
+      "id": "GK-W06-1",
+      "page_id": "3f7ae940-8624-81c3-aecc-c94a9378937c",
+      "titleMatch": true,
+      "contentMatch": true
+    },
+    {
+      "id": "GK-W06-2",
+      "page_id": "3f7ae940-8624-8102-a8c3-e4fc09fd10d3",
+      "titleMatch": true,
+      "contentMatch": true
+    },
+    {
+      "id": "GK-W06-3",
+      "page_id": "3f7ae940-8624-81d1-9326-cf2d09d57dd2",
+      "titleMatch": true,
+      "contentMatch": true
+    },
+    {
+      "id": "GK-W06-4",
+      "page_id": "3f7ae940-8624-819c-8774-ec2dea342f22",
+      "titleMatch": true,
+      "contentMatch": true
+    },
+    {
+      "id": "GK-W06-5",
+      "page_id": "3f7ae940-8624-81dd-a9b9-e6304a9014b4",
+      "titleMatch": true,
+      "contentMatch": true
+    },
+    {
+      "id": "SEC-W05-1",
+      "page_id": "3f7ae940-8624-81c0-85c0-cf385663ee8a",
+      "titleMatch": true,
+      "contentMatch": true
+    },
+    {
+      "id": "SEC-W05-2",
+      "page_id": "3f7ae940-8624-81c7-8d19-d6d7f0701d97",
+      "titleMatch": true,
+      "contentMatch": true
+    },
+    {
+      "id": "SEC-W05-3",
+      "page_id": "3f7ae940-8624-8129-bdee-fdc0888ea033",
+      "titleMatch": true,
+      "contentMatch": true
+    },
+    {
+      "id": "SEC-W05-4",
+      "page_id": "3f7ae940-8624-8142-94e2-ee3fd6a71c5e",
+      "titleMatch": true,
+      "contentMatch": true
+    },
+    {
+      "id": "SEC-W05-5",
+      "page_id": "3f7ae940-8624-819c-9a6c-e8fd0ff7b748",
+      "titleMatch": true,
+      "contentMatch": true
+    },
+    {
+      "id": "SEC-W06-1",
+      "page_id": "3f7ae940-8624-81aa-b2f8-da36a57be79d",
+      "titleMatch": true,
+      "contentMatch": true
+    },
+    {
+      "id": "SEC-W06-2",
+      "page_id": "3f7ae940-8624-813a-8541-f9d3e5d890af",
+      "titleMatch": true,
+      "contentMatch": true
+    },
+    {
+      "id": "SEC-W06-3",
+      "page_id": "3f7ae940-8624-81d9-881e-f417c9cd0106",
+      "titleMatch": true,
+      "contentMatch": true
+    },
+    {
+      "id": "SEC-W06-4",
+      "page_id": "3f7ae940-8624-8151-8198-f70a400d7720",
+      "titleMatch": true,
+      "contentMatch": true
+    },
+    {
+      "id": "SEC-W06-5",
+      "page_id": "3f7ae940-8624-81e8-beb9-eb79942534d2",
+      "titleMatch": true,
+      "contentMatch": true
+    }
+  ],
+  "normalization": "Whitespace, Markdown escaping and code language labels only; 60 full bodies equal after normalization."
+}

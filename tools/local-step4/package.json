@@ -1,0 +1,14 @@
+{
+  "name": "alefrontier-local-step4",
+  "version": "1.0.0",
+  "private": true,
+  "scripts": {
+    "start": "node server.cjs",
+    "test": "node --test test.cjs integration.test.cjs",
+    "css": "tailwindcss -i tailwind.css -o studio.css --content studio.html,studio.js,studio-ui.js --minify"
+  },
+  "devDependencies": {
+    "n8n": "2.43.8",
+    "tailwindcss": "3.4.17"
+  }
+}

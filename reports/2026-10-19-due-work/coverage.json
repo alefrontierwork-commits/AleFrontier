@@ -1,0 +1,874 @@
+{
+  "as_of": "2026-10-19 Asia/Seoul",
+  "scope": "Initial candidates; body-level exclusions and shared deliverables are explicit. Not completion count.",
+  "items": [
+    {
+      "date": null,
+      "title": "90일 데이터 엔지니어링·Extreme QA — 전체 계획",
+      "url": "https://app.notion.com/3ccae940862481f9ab95caa7f3e9e353",
+      "state": "REFERENCE",
+      "next_action": "전체 계획은 일별 정본과 중복; 완료 처리하지 않음"
+    },
+    {
+      "date": null,
+      "title": "해커톤 준비 — 전체 계획",
+      "url": "https://app.notion.com/3ceae94086248185bef6f8ea46e22557",
+      "state": "REFERENCE",
+      "next_action": "전체 계획은 일별 정본과 중복; 완료 처리하지 않음"
+    },
+    {
+      "date": "2026-09-23",
+      "title": "Project N1 — Monad Metropolis · 제작 D02 · 무료 개발 환경",
+      "url": "https://app.notion.com/3ddae94086248145b138fd50399e4759",
+      "state": "LOCAL_ONLY",
+      "next_action": "미제출·미준비 확인; offline_feedback.py 테스트, 체인·지갑·제출 미실행"
+    },
+    {
+      "date": "2026-09-23",
+      "title": "Project N2 — Hack Apertus · HF_TOKEN 발급 + 스모크 테스트",
+      "url": "https://app.notion.com/3dfae9408624814dbb5bf044d748420a",
+      "state": "LOCAL_ONLY",
+      "next_action": "미제출·미준비 확인; offline_experiment.py 준비; 모델·접수·실측 평가 미실행"
+    },
+    {
+      "date": "2026-09-25",
+      "title": "프로젝트 AleFrontier",
+      "url": "https://app.notion.com/3caae94086248125b9d7c1d4af91ce3d",
+      "state": "EXCLUDED_BLOG",
+      "next_action": "사용자 제외 범위"
+    },
+    {
+      "date": "2026-09-25",
+      "title": "Project N1 — Monad Metropolis · 제작 D04 · 핵심 컨트랙트",
+      "url": "https://app.notion.com/3ddae94086248144a4b9f930d08ec542",
+      "state": "LOCAL_ONLY",
+      "next_action": "미제출·미준비 확인; offline_feedback.py 테스트, 체인·지갑·제출 미실행"
+    },
+    {
+      "date": "2026-09-26",
+      "title": "Project N1 — Monad Metropolis · 제작 D05 · 단위 테스트",
+      "url": "https://app.notion.com/3ddae9408624814a9902e3ce12fca66a",
+      "state": "LOCAL_ONLY",
+      "next_action": "미제출·미준비 확인; offline_feedback.py 테스트, 체인·지갑·제출 미실행"
+    },
+    {
+      "date": "2026-09-27",
+      "title": "해커톤 D27 · 공통 · 주간 회고",
+      "url": "https://app.notion.com/3d6ae94086248137bf31f23c5cb9e0f6",
+      "state": "WITHDRAWN_OR_MIXED",
+      "next_action": "참가 포기 유지; 혼합 회고는 남은 N1 N2 상태만 검토"
+    },
+    {
+      "date": "2026-09-27",
+      "title": "Project N1 — Monad Metropolis · 제작 D06 · 지갑 연결 UI",
+      "url": "https://app.notion.com/3ddae9408624812295e7fb5c4d8abebc",
+      "state": "LOCAL_ONLY",
+      "next_action": "미제출·미준비 확인; offline_feedback.py 테스트, 체인·지갑·제출 미실행"
+    },
+    {
+      "date": "2026-09-28",
+      "title": "Project N1 — Monad Metropolis · 제작 D07 · 테스트넷 통합",
+      "url": "https://app.notion.com/3ddae9408624815c98c8d06a4bed48c6",
+      "state": "LOCAL_ONLY",
+      "next_action": "미제출·미준비 확인; offline_feedback.py 테스트, 체인·지갑·제출 미실행"
+    },
+    {
+      "date": "2026-09-29",
+      "title": "Project N1 — Monad Metropolis · 제작 D08 · 결과·이력 화면",
+      "url": "https://app.notion.com/3ddae9408624810983afe24484c8ceba",
+      "state": "LOCAL_ONLY",
+      "next_action": "미제출·미준비 확인; offline_feedback.py 테스트, 체인·지갑·제출 미실행"
+    },
+    {
+      "date": "2026-09-30",
+      "title": "프로젝트 G · Galuxium Nexus V2 · 개발 1일차 — 규정·범위 확정",
+      "url": "https://app.notion.com/3ddae9408624815a9e5bdf29729e774a",
+      "state": "PLANNING_ONLY",
+      "next_action": "사용자 확인: 미등록·제품 미정; 요건·기획만, 구현·사용자 검증·배포 미완료"
+    },
+    {
+      "date": "2026-09-30",
+      "title": "Project N1 — Monad Metropolis · 제작 D09 · 예외 처리",
+      "url": "https://app.notion.com/3ddae940862481eb8325c2b8738f38a5",
+      "state": "LOCAL_ONLY",
+      "next_action": "미제출·미준비 확인; offline_feedback.py 테스트, 체인·지갑·제출 미실행"
+    },
+    {
+      "date": "2026-10-01",
+      "title": "프로젝트 A",
+      "url": "https://app.notion.com/3caae94086248143a2c7ccb8a4412072",
+      "state": "LOCAL_ONLY",
+      "next_action": "미제출·미준비 확인; offline_experiment.py 준비; 모델·접수·실측 평가 미실행"
+    },
+    {
+      "date": "2026-10-01",
+      "title": "프로젝트 B-3",
+      "url": "https://app.notion.com/3caae940862481619a24de4c60d5d53e",
+      "state": "PRODUCT_VALIDATION",
+      "next_action": "예산 상품 재계산·스크립트·패키지 점검; 실제 Sheets 미검증"
+    },
+    {
+      "date": "2026-10-01",
+      "title": "프로젝트 AleFrontier",
+      "url": "https://app.notion.com/3caae940862481ecb00bd814539a0393",
+      "state": "EXCLUDED_BLOG",
+      "next_action": "사용자 제외 범위"
+    },
+    {
+      "date": "2026-10-01",
+      "title": "해커톤 D31 · Hack Apertus · 선택한 트랙과 저장소",
+      "url": "https://app.notion.com/3d6ae940862481eabd9cff50ce61d5d8",
+      "state": "LOCAL_ONLY",
+      "next_action": "미제출·미준비 확인; offline_experiment.py 준비; 모델·접수·실측 평가 미실행"
+    },
+    {
+      "date": "2026-10-01",
+      "title": "Project N1 — Monad Metropolis · 제작 D10 · 흐름 통합",
+      "url": "https://app.notion.com/3ddae9408624816fb91cec13e074047d",
+      "state": "LOCAL_ONLY",
+      "next_action": "미제출·미준비 확인; offline_feedback.py 테스트, 체인·지갑·제출 미실행"
+    },
+    {
+      "date": "2026-10-01",
+      "title": "프로젝트 G · Galuxium Nexus V2 · 개발 2일차 — 사용자 흐름·기능 우선순위",
+      "url": "https://app.notion.com/3ddae940862481c6820bf09a90cbaaec",
+      "state": "PLANNING_ONLY",
+      "next_action": "사용자 확인: 미등록·제품 미정; 요건·기획만, 구현·사용자 검증·배포 미완료"
+    },
+    {
+      "date": "2026-10-02",
+      "title": "프로젝트 A-3",
+      "url": "https://app.notion.com/3caae940862481228d56d86f46845d88",
+      "state": "LOCAL_ONLY",
+      "next_action": "미제출·미준비 확인; offline_feedback.py 테스트, 체인·지갑·제출 미실행"
+    },
+    {
+      "date": "2026-10-02",
+      "title": "프로젝트 B-3",
+      "url": "https://app.notion.com/3caae94086248174b01dcf1d9562c28a",
+      "state": "PRODUCT_VALIDATION",
+      "next_action": "예산 상품 재계산·스크립트·패키지 점검; 실제 Sheets 미검증"
+    },
+    {
+      "date": "2026-10-02",
+      "title": "해커톤 D32 · Hack Apertus · 환경 실행 기록",
+      "url": "https://app.notion.com/3d6ae940862481b1b584cf1b90fee2cb",
+      "state": "LOCAL_ONLY",
+      "next_action": "미제출·미준비 확인; offline_experiment.py 준비; 모델·접수·실측 평가 미실행"
+    },
+    {
+      "date": "2026-10-02",
+      "title": "Project N1 — Monad Metropolis · 제작 D11 · UX 보완",
+      "url": "https://app.notion.com/3ddae94086248193a014c5a083fdf499",
+      "state": "LOCAL_ONLY",
+      "next_action": "미제출·미준비 확인; offline_feedback.py 테스트, 체인·지갑·제출 미실행"
+    },
+    {
+      "date": "2026-10-02",
+      "title": "프로젝트 G · Galuxium Nexus V2 · 개발 3일차 — 저장소·배포 기반",
+      "url": "https://app.notion.com/3ddae940862481bca057e422666cce69",
+      "state": "PLANNING_ONLY",
+      "next_action": "사용자 확인: 미등록·제품 미정; 요건·기획만, 구현·사용자 검증·배포 미완료"
+    },
+    {
+      "date": "2026-10-03",
+      "title": "프로젝트 AleFrontier",
+      "url": "https://app.notion.com/3caae940862481139d56fbf99d18777d",
+      "state": "PRODUCT_VALIDATION",
+      "next_action": "예산 상품 재계산·스크립트·패키지 점검; 실제 Sheets 미검증"
+    },
+    {
+      "date": "2026-10-03",
+      "title": "프로젝트 A-6",
+      "url": "https://app.notion.com/3caae9408624814c9e10c49313528f5b",
+      "state": "WITHDRAWN_OR_MIXED",
+      "next_action": "참가 포기 유지; 혼합 회고는 남은 N1 N2 상태만 검토"
+    },
+    {
+      "date": "2026-10-03",
+      "title": "프로젝트 B-3",
+      "url": "https://app.notion.com/3caae9408624814f9a8bd31ad7c65d77",
+      "state": "PRODUCT_VALIDATION",
+      "next_action": "예산 상품 재계산·스크립트·패키지 점검; 실제 Sheets 미검증"
+    },
+    {
+      "date": "2026-10-03",
+      "title": "해커톤 D33 · MapleStory Worlds · 공개 설정 증빙",
+      "url": "https://app.notion.com/3d6ae940862481959c9ce332e8d786fa",
+      "state": "WITHDRAWN_OR_MIXED",
+      "next_action": "참가 포기 유지; 혼합 회고는 남은 N1 N2 상태만 검토"
+    },
+    {
+      "date": "2026-10-03",
+      "title": "Project N1 — Monad Metropolis · 제작 D12 · 문서화",
+      "url": "https://app.notion.com/3ddae9408624810e9390fdb5b5b725b7",
+      "state": "LOCAL_ONLY",
+      "next_action": "미제출·미준비 확인; offline_feedback.py 테스트, 체인·지갑·제출 미실행"
+    },
+    {
+      "date": "2026-10-03",
+      "title": "Project N2 — Hack Apertus · 제작 D03 · 기준선 측정",
+      "url": "https://app.notion.com/3ddae940862481cbbf85c533116832bb",
+      "state": "LOCAL_ONLY",
+      "next_action": "미제출·미준비 확인; offline_experiment.py 준비; 모델·접수·실측 평가 미실행"
+    },
+    {
+      "date": "2026-10-03",
+      "title": "프로젝트 G · Galuxium Nexus V2 · 개발 4일차 — 핵심 입력 흐름",
+      "url": "https://app.notion.com/3ddae940862481f591a0f0b3f0b56f58",
+      "state": "PLANNING_ONLY",
+      "next_action": "사용자 확인: 미등록·제품 미정; 요건·기획만, 구현·사용자 검증·배포 미완료"
+    },
+    {
+      "date": "2026-10-04",
+      "title": "프로젝트 G · Galuxium Nexus V2 · 개발 5일차 — AI·자동화 처리 연결",
+      "url": "https://app.notion.com/3ddae94086248116833dc59eb227c409",
+      "state": "PLANNING_ONLY",
+      "next_action": "사용자 확인: 미등록·제품 미정; 요건·기획만, 구현·사용자 검증·배포 미완료"
+    },
+    {
+      "date": "2026-10-04",
+      "title": "Project N1 — Monad Metropolis · 제작 D13 · 데모 초안",
+      "url": "https://app.notion.com/3ddae940862481ac9609d74152287123",
+      "state": "LOCAL_ONLY",
+      "next_action": "미제출·미준비 확인; offline_feedback.py 테스트, 체인·지갑·제출 미실행"
+    },
+    {
+      "date": "2026-10-04",
+      "title": "Project N2 — Hack Apertus · 제작 D04 · 평가 파이프라인",
+      "url": "https://app.notion.com/3ddae940862481cd803ee7e1dc4c13a7",
+      "state": "LOCAL_ONLY",
+      "next_action": "미제출·미준비 확인; offline_experiment.py 준비; 모델·접수·실측 평가 미실행"
+    },
+    {
+      "date": "2026-10-05",
+      "title": "프로젝트 AleFrontier",
+      "url": "https://app.notion.com/3caae9408624819abba2cf56da5be1e4",
+      "state": "LOCAL_PREPARED",
+      "next_action": "기존 Marketplace launch pack 활용; 크몽 초안·미리보기 준비; 외부 게시 미실행"
+    },
+    {
+      "date": "2026-10-05",
+      "title": "프로젝트 A",
+      "url": "https://app.notion.com/3caae9408624819bb77fde61b03ff9ae",
+      "state": "WITHDRAWN_OR_MIXED",
+      "next_action": "참가 포기 유지; 혼합 회고는 남은 N1 N2 상태만 검토"
+    },
+    {
+      "date": "2026-10-05",
+      "title": "프로젝트 B-4",
+      "url": "https://app.notion.com/3caae940862481cf9703f5d6180085d7",
+      "state": "PRODUCT_VALIDATION",
+      "next_action": "이커머스 제품 검증·데이터 모델 대조; 공개 미실행"
+    },
+    {
+      "date": "2026-10-05",
+      "title": "해커톤 D35 · MapleStory Worlds · 평가 기준 대조표",
+      "url": "https://app.notion.com/3d6ae94086248189b203d180f6546825",
+      "state": "WITHDRAWN_OR_MIXED",
+      "next_action": "참가 포기 유지; 혼합 회고는 남은 N1 N2 상태만 검토"
+    },
+    {
+      "date": "2026-10-05",
+      "title": "FirstHack 2026 — 준비 시작",
+      "url": "https://app.notion.com/3d6ae940862481d59948f02ef7d548e3",
+      "state": "HUMAN_GATE",
+      "next_action": "유료 등록·UPI 조건 및 시간대 확인 필요; 등록·결제 미실행"
+    },
+    {
+      "date": "2026-10-05",
+      "title": "Project N2 — Hack Apertus · 제작 D05 · 첫 실험",
+      "url": "https://app.notion.com/3ddae9408624810b83c2c4b095baffb0",
+      "state": "LOCAL_ONLY",
+      "next_action": "미제출·미준비 확인; offline_experiment.py 준비; 모델·접수·실측 평가 미실행"
+    },
+    {
+      "date": "2026-10-05",
+      "title": "Project N1 — Monad Metropolis · 제작 D14 · 릴리스 후보",
+      "url": "https://app.notion.com/3ddae9408624811187b5dcf9b5d92d8a",
+      "state": "LOCAL_ONLY",
+      "next_action": "미제출·미준비 확인; offline_feedback.py 테스트, 체인·지갑·제출 미실행"
+    },
+    {
+      "date": "2026-10-05",
+      "title": "프로젝트 G · Galuxium Nexus V2 · 개발 6일차 — 핵심 결과 화면",
+      "url": "https://app.notion.com/3ddae94086248176926ced91ba48b4d6",
+      "state": "PLANNING_ONLY",
+      "next_action": "사용자 확인: 미등록·제품 미정; 요건·기획만, 구현·사용자 검증·배포 미완료"
+    },
+    {
+      "date": "2026-10-06",
+      "title": "프로젝트 A-4",
+      "url": "https://app.notion.com/3caae9408624811292fedee80a829d40",
+      "state": "WITHDRAWN_OR_MIXED",
+      "next_action": "참가 포기 유지; 혼합 회고는 남은 N1 N2 상태만 검토"
+    },
+    {
+      "date": "2026-10-06",
+      "title": "프로젝트 AleFrontier",
+      "url": "https://app.notion.com/3caae9408624819fa6fef661eca11aec",
+      "state": "LOCAL_PREPARED",
+      "next_action": "기존 Marketplace launch pack 활용; 크몽 초안·미리보기 준비; 외부 게시 미실행"
+    },
+    {
+      "date": "2026-10-06",
+      "title": "프로젝트 B-4",
+      "url": "https://app.notion.com/3caae940862481ccac69cecf371b47a3",
+      "state": "PRODUCT_VALIDATION",
+      "next_action": "이커머스 제품 검증·데이터 모델 대조; 공개 미실행"
+    },
+    {
+      "date": "2026-10-06",
+      "title": "해커톤 D36 · MapleStory Worlds · 최종 출품 체크리스트",
+      "url": "https://app.notion.com/3d6ae940862481c4ac33e636e2b6be0d",
+      "state": "WITHDRAWN_OR_MIXED",
+      "next_action": "참가 포기 유지; 혼합 회고는 남은 N1 N2 상태만 검토"
+    },
+    {
+      "date": "2026-10-06",
+      "title": "Project N2 — Hack Apertus · 제작 D06 · 핵심 개선 기능",
+      "url": "https://app.notion.com/3ddae940862481a9b91ff0b97c9815fd",
+      "state": "LOCAL_ONLY",
+      "next_action": "미제출·미준비 확인; offline_experiment.py 준비; 모델·접수·실측 평가 미실행"
+    },
+    {
+      "date": "2026-10-06",
+      "title": "프로젝트 G · Galuxium Nexus V2 · 개발 7일차 — 오류·빈 상태",
+      "url": "https://app.notion.com/3ddae940862481c19e47c12b463fc04c",
+      "state": "PLANNING_ONLY",
+      "next_action": "사용자 확인: 미등록·제품 미정; 요건·기획만, 구현·사용자 검증·배포 미완료"
+    },
+    {
+      "date": "2026-10-07",
+      "title": "프로젝트 A",
+      "url": "https://app.notion.com/3caae940862481628575d95d675e9b94",
+      "state": "WITHDRAWN_OR_MIXED",
+      "next_action": "참가 포기 유지; 혼합 회고는 남은 N1 N2 상태만 검토"
+    },
+    {
+      "date": "2026-10-07",
+      "title": "프로젝트 AleFrontier",
+      "url": "https://app.notion.com/3caae940862481c9bf54f09d0942517d",
+      "state": "LOCAL_PREPARED",
+      "next_action": "products/BUYER_SUPPORT_PLAYBOOK.md 및 납품 리허설; 발송·판매 미실행"
+    },
+    {
+      "date": "2026-10-07",
+      "title": "프로젝트 B-4",
+      "url": "https://app.notion.com/3caae940862481efba68d438de56cef4",
+      "state": "PRODUCT_VALIDATION",
+      "next_action": "이커머스 제품 검증·데이터 모델 대조; 공개 미실행"
+    },
+    {
+      "date": "2026-10-07",
+      "title": "해커톤 D37 · MapleStory Worlds · 출품 접수 증빙",
+      "url": "https://app.notion.com/3d6ae940862481359974eccd94ea5df7",
+      "state": "WITHDRAWN_OR_MIXED",
+      "next_action": "참가 포기 유지; 혼합 회고는 남은 N1 N2 상태만 검토"
+    },
+    {
+      "date": "2026-10-07",
+      "title": "Project N2 — Hack Apertus · 제작 D07 · 비교 실험",
+      "url": "https://app.notion.com/3ddae940862481618199c8c8f32ba197",
+      "state": "LOCAL_ONLY",
+      "next_action": "미제출·미준비 확인; offline_experiment.py 준비; 모델·접수·실측 평가 미실행"
+    },
+    {
+      "date": "2026-10-07",
+      "title": "프로젝트 G · Galuxium Nexus V2 · 개발 8일차 — 핵심 루프 통합",
+      "url": "https://app.notion.com/3ddae940862481c3a7c3ec3d43ed092f",
+      "state": "PLANNING_ONLY",
+      "next_action": "사용자 확인: 미등록·제품 미정; 요건·기획만, 구현·사용자 검증·배포 미완료"
+    },
+    {
+      "date": "2026-10-08",
+      "title": "프로젝트 B-4",
+      "url": "https://app.notion.com/3caae94086248168b618ef9481641230",
+      "state": "PRODUCT_VALIDATION",
+      "next_action": "이커머스 제품 검증·데이터 모델 대조; 공개 미실행"
+    },
+    {
+      "date": "2026-10-08",
+      "title": "프로젝트 AleFrontier",
+      "url": "https://app.notion.com/3caae9408624818e9b87c590518d7277",
+      "state": "LOCAL_PREPARED",
+      "next_action": "기존 Marketplace launch pack 활용; 크몽 초안·미리보기 준비; 외부 게시 미실행"
+    },
+    {
+      "date": "2026-10-08",
+      "title": "프로젝트 A-3",
+      "url": "https://app.notion.com/3caae940862481df9855dab3632a3a9d",
+      "state": "LOCAL_ONLY",
+      "next_action": "미제출·미준비 확인; offline_feedback.py 테스트, 체인·지갑·제출 미실행"
+    },
+    {
+      "date": "2026-10-08",
+      "title": "해커톤 D38 · Hack Apertus · 첫 실행 결과",
+      "url": "https://app.notion.com/3d6ae940862481adba36d5ce77dd1528",
+      "state": "LOCAL_ONLY",
+      "next_action": "미제출·미준비 확인; offline_experiment.py 준비; 모델·접수·실측 평가 미실행"
+    },
+    {
+      "date": "2026-10-08",
+      "title": "프로젝트 G · Galuxium Nexus V2 · 개발 9일차 — 사용성 보완",
+      "url": "https://app.notion.com/3ddae94086248101a292eb45c673029a",
+      "state": "PLANNING_ONLY",
+      "next_action": "사용자 확인: 미등록·제품 미정; 요건·기획만, 구현·사용자 검증·배포 미완료"
+    },
+    {
+      "date": "2026-10-08",
+      "title": "Project N2 — Hack Apertus · 제작 D08 · 결과 시각화",
+      "url": "https://app.notion.com/3ddae940862481fda52ec37beb8acea3",
+      "state": "LOCAL_ONLY",
+      "next_action": "미제출·미준비 확인; offline_experiment.py 준비; 모델·접수·실측 평가 미실행"
+    },
+    {
+      "date": "2026-10-09",
+      "title": "프로젝트 AleFrontier",
+      "url": "https://app.notion.com/3caae9408624814fa8d3e0d46c2b4e4e",
+      "state": "HUMAN_GATE",
+      "next_action": "docs/channel-account-status.md; 13개 채널 실측 UNKNOWN 유지"
+    },
+    {
+      "date": "2026-10-09",
+      "title": "프로젝트 A-3",
+      "url": "https://app.notion.com/3caae94086248169859dc0c31ddf2815",
+      "state": "LOCAL_ONLY",
+      "next_action": "미제출·미준비 확인; offline_feedback.py 테스트, 체인·지갑·제출 미실행"
+    },
+    {
+      "date": "2026-10-09",
+      "title": "프로젝트 B-4",
+      "url": "https://app.notion.com/3caae940862481d98c38cae05d469147",
+      "state": "PRODUCT_VALIDATION",
+      "next_action": "이커머스 제품 검증·데이터 모델 대조; 공개 미실행"
+    },
+    {
+      "date": "2026-10-09",
+      "title": "해커톤 D39 · Hack Apertus · 통합 실행 기록",
+      "url": "https://app.notion.com/3d6ae94086248146a8e7ce974f53c8a7",
+      "state": "LOCAL_ONLY",
+      "next_action": "미제출·미준비 확인; offline_experiment.py 준비; 모델·접수·실측 평가 미실행"
+    },
+    {
+      "date": "2026-10-09",
+      "title": "프로젝트 G · Galuxium Nexus V2 · 개발 10일차 — 신뢰성·권한 점검",
+      "url": "https://app.notion.com/3ddae9408624811ab675f9c0e7a2e9ed",
+      "state": "PLANNING_ONLY",
+      "next_action": "사용자 확인: 미등록·제품 미정; 요건·기획만, 구현·사용자 검증·배포 미완료"
+    },
+    {
+      "date": "2026-10-09",
+      "title": "Project N2 — Hack Apertus · 제작 D09 · 재현 자동화",
+      "url": "https://app.notion.com/3ddae94086248159aa1de7b899ea38ec",
+      "state": "LOCAL_ONLY",
+      "next_action": "미제출·미준비 확인; offline_experiment.py 준비; 모델·접수·실측 평가 미실행"
+    },
+    {
+      "date": "2026-10-10",
+      "title": "프로젝트 A",
+      "url": "https://app.notion.com/3caae9408624812aa80cc677c920ee18",
+      "state": "LOCAL_ONLY",
+      "next_action": "미제출·미준비 확인; offline_experiment.py 준비; 모델·접수·실측 평가 미실행"
+    },
+    {
+      "date": "2026-10-10",
+      "title": "프로젝트 AleFrontier",
+      "url": "https://app.notion.com/3caae9408624812e8512f1de74bad860",
+      "state": "PRODUCT_VALIDATION",
+      "next_action": "예산 상품 재계산·스크립트·패키지 점검; 실제 Sheets 미검증"
+    },
+    {
+      "date": "2026-10-10",
+      "title": "프로젝트 B-4",
+      "url": "https://app.notion.com/3caae9408624813eb167fde3c0b7bb0c",
+      "state": "PRODUCT_VALIDATION",
+      "next_action": "이커머스 제품 검증·데이터 모델 대조; 공개 미실행"
+    },
+    {
+      "date": "2026-10-10",
+      "title": "프로젝트 G · Galuxium Nexus V2 · 개발 11일차 — 제출용 시나리오",
+      "url": "https://app.notion.com/3ddae94086248127ae4fdbb7b8a34158",
+      "state": "PLANNING_ONLY",
+      "next_action": "사용자 확인: 미등록·제품 미정; 요건·기획만, 구현·사용자 검증·배포 미완료"
+    },
+    {
+      "date": "2026-10-10",
+      "title": "Project N2 — Hack Apertus · 제작 D10 · 한계·윤리 문서화",
+      "url": "https://app.notion.com/3ddae940862481bd93bbeb71074b9eab",
+      "state": "LOCAL_ONLY",
+      "next_action": "미제출·미준비 확인; offline_experiment.py 준비; 모델·접수·실측 평가 미실행"
+    },
+    {
+      "date": "2026-10-11",
+      "title": "해커톤 D41 · 공통 · 주간 회고",
+      "url": "https://app.notion.com/3d6ae9408624811fa188f6002113e691",
+      "state": "WITHDRAWN_OR_MIXED",
+      "next_action": "참가 포기 유지; 혼합 회고는 남은 N1 N2 상태만 검토"
+    },
+    {
+      "date": "2026-10-11",
+      "title": "프로젝트 G · Galuxium Nexus V2 · 개발 12일차 — 기능 완성",
+      "url": "https://app.notion.com/3ddae940862481658254f2ea58d5237b",
+      "state": "PLANNING_ONLY",
+      "next_action": "사용자 확인: 미등록·제품 미정; 요건·기획만, 구현·사용자 검증·배포 미완료"
+    },
+    {
+      "date": "2026-10-11",
+      "title": "Project N2 — Hack Apertus · 제작 D11 · 공개 저장소 정리",
+      "url": "https://app.notion.com/3ddae940862481bfaabbfd92ea2e05ad",
+      "state": "LOCAL_ONLY",
+      "next_action": "미제출·미준비 확인; offline_experiment.py 준비; 모델·접수·실측 평가 미실행"
+    },
+    {
+      "date": "2026-10-12",
+      "title": "프로젝트 B-4",
+      "url": "https://app.notion.com/3caae94086248115b338f88709f2aa20",
+      "state": "PRODUCT_VALIDATION",
+      "next_action": "이커머스 제품 검증·데이터 모델 대조; 공개 미실행"
+    },
+    {
+      "date": "2026-10-12",
+      "title": "프로젝트 AleFrontier",
+      "url": "https://app.notion.com/3caae94086248121be9bc5a280855ca9",
+      "state": "PRODUCT_VALIDATION",
+      "next_action": "예산 상품 재계산·스크립트·패키지 점검; 실제 Sheets 미검증"
+    },
+    {
+      "date": "2026-10-12",
+      "title": "프로젝트 B-1",
+      "url": "https://app.notion.com/3d0ae9408624819a86ade6c0b0d44c5c",
+      "state": "HUMAN_GATE",
+      "next_action": "docs/channel-account-status.md; 13개 채널 실측 UNKNOWN 유지"
+    },
+    {
+      "date": "2026-10-12",
+      "title": "해커톤 D42 · Hack Apertus · README 초안",
+      "url": "https://app.notion.com/3d6ae940862481739decf3a8d360059c",
+      "state": "LOCAL_ONLY",
+      "next_action": "미제출·미준비 확인; offline_experiment.py 준비; 모델·접수·실측 평가 미실행"
+    },
+    {
+      "date": "2026-10-12",
+      "title": "Project N2 — Hack Apertus · 제작 D12 · README 완성",
+      "url": "https://app.notion.com/3ddae9408624810f8903e5015e06e4bd",
+      "state": "LOCAL_ONLY",
+      "next_action": "미제출·미준비 확인; offline_experiment.py 준비; 모델·접수·실측 평가 미실행"
+    },
+    {
+      "date": "2026-10-12",
+      "title": "프로젝트 G · Galuxium Nexus V2 · 개발 13일차 — 통합 실행·문서 초안",
+      "url": "https://app.notion.com/3ddae9408624813c9d5cd1560eb21bda",
+      "state": "PLANNING_ONLY",
+      "next_action": "사용자 확인: 미등록·제품 미정; 요건·기획만, 구현·사용자 검증·배포 미완료"
+    },
+    {
+      "date": "2026-10-13",
+      "title": "프로젝트 B-4",
+      "url": "https://app.notion.com/3caae9408624812a87e7c676b844dd45",
+      "state": "PRODUCT_VALIDATION",
+      "next_action": "이커머스 제품 검증·데이터 모델 대조; 공개 미실행"
+    },
+    {
+      "date": "2026-10-13",
+      "title": "프로젝트 AleFrontier",
+      "url": "https://app.notion.com/3caae940862481d2bf92d600350e2191",
+      "state": "EXCLUDED_BLOG",
+      "next_action": "사용자 제외 범위"
+    },
+    {
+      "date": "2026-10-13",
+      "title": "프로젝트 B-1",
+      "url": "https://app.notion.com/3d0ae940862481cc95b9c90f76fb7815",
+      "state": "HUMAN_GATE",
+      "next_action": "docs/channel-account-status.md; 13개 채널 실측 UNKNOWN 유지"
+    },
+    {
+      "date": "2026-10-13",
+      "title": "해커톤 D43 · Hack Apertus · 재현 실행 로그",
+      "url": "https://app.notion.com/3d6ae940862481fab1bedb4e210c87c8",
+      "state": "LOCAL_ONLY",
+      "next_action": "미제출·미준비 확인; offline_experiment.py 준비; 모델·접수·실측 평가 미실행"
+    },
+    {
+      "date": "2026-10-13",
+      "title": "Project N2 — Hack Apertus · 제작 D13 · 데모·발표 자료",
+      "url": "https://app.notion.com/3ddae94086248186bfbfde6fe25ea42a",
+      "state": "LOCAL_ONLY",
+      "next_action": "미제출·미준비 확인; offline_experiment.py 준비; 모델·접수·실측 평가 미실행"
+    },
+    {
+      "date": "2026-10-13",
+      "title": "프로젝트 G · Galuxium Nexus V2 · 개발 14일차 — 기능 동결·QA 인계",
+      "url": "https://app.notion.com/3ddae94086248199b29af6b7265ea726",
+      "state": "PLANNING_ONLY",
+      "next_action": "사용자 확인: 미등록·제품 미정; 요건·기획만, 구현·사용자 검증·배포 미완료"
+    },
+    {
+      "date": "2026-10-13",
+      "title": "N1 — Monad Metropolis 제출 마감",
+      "url": "https://app.notion.com/3dfae940862481dea50ae3d7e6ace9c2",
+      "state": "LOCAL_ONLY",
+      "next_action": "미제출·미준비 확인; offline_feedback.py 테스트, 체인·지갑·제출 미실행"
+    },
+    {
+      "date": "2026-10-14",
+      "title": "프로젝트 AleFrontier",
+      "url": "https://app.notion.com/3caae9408624818fa01bc108a46c8007",
+      "state": "EXCLUDED_BLOG",
+      "next_action": "사용자 제외 범위"
+    },
+    {
+      "date": "2026-10-14",
+      "title": "프로젝트 B-4",
+      "url": "https://app.notion.com/3caae940862481c8b9e4d667dca8a0cb",
+      "state": "PRODUCT_VALIDATION",
+      "next_action": "이커머스 제품 검증·데이터 모델 대조; 공개 미실행"
+    },
+    {
+      "date": "2026-10-14",
+      "title": "프로젝트 B-1",
+      "url": "https://app.notion.com/3d0ae94086248110ba16d1bb050413a0",
+      "state": "HUMAN_GATE",
+      "next_action": "docs/channel-account-status.md; 13개 채널 실측 UNKNOWN 유지"
+    },
+    {
+      "date": "2026-10-14",
+      "title": "해커톤 D44 · Hack Apertus · 제출 패키지 초안",
+      "url": "https://app.notion.com/3d6ae94086248147aee3ea429bba103a",
+      "state": "LOCAL_ONLY",
+      "next_action": "미제출·미준비 확인; offline_experiment.py 준비; 모델·접수·실측 평가 미실행"
+    },
+    {
+      "date": "2026-10-14",
+      "title": "프로젝트 G · Galuxium Nexus V2 · 개발 15일차 — 실제 사용자 검증",
+      "url": "https://app.notion.com/3ddae9408624810393d2cf432948de90",
+      "state": "PLANNING_ONLY",
+      "next_action": "사용자 확인: 미등록·제품 미정; 요건·기획만, 구현·사용자 검증·배포 미완료"
+    },
+    {
+      "date": "2026-10-14",
+      "title": "Project N2 — Hack Apertus · 제작 D14 · 기능 동결",
+      "url": "https://app.notion.com/3ddae9408624810688aec94f2c514cd3",
+      "state": "LOCAL_ONLY",
+      "next_action": "미제출·미준비 확인; offline_experiment.py 준비; 모델·접수·실측 평가 미실행"
+    },
+    {
+      "date": "2026-10-15",
+      "title": "프로젝트 B-4",
+      "url": "https://app.notion.com/3caae94086248119bb06c6e329101071",
+      "state": "PRODUCT_VALIDATION",
+      "next_action": "이커머스 제품 검증·데이터 모델 대조; 공개 미실행"
+    },
+    {
+      "date": "2026-10-15",
+      "title": "프로젝트 A-3",
+      "url": "https://app.notion.com/3caae94086248124a6cfcf7aaee50188",
+      "state": "LOCAL_ONLY",
+      "next_action": "미제출·미준비 확인; offline_feedback.py 테스트, 체인·지갑·제출 미실행"
+    },
+    {
+      "date": "2026-10-15",
+      "title": "프로젝트 AleFrontier",
+      "url": "https://app.notion.com/3caae9408624816da8e0e1f649fbd84a",
+      "state": "PRODUCT_VALIDATION",
+      "next_action": "예산 상품 재계산·스크립트·패키지 점검; 실제 Sheets 미검증"
+    },
+    {
+      "date": "2026-10-15",
+      "title": "프로젝트 B-1",
+      "url": "https://app.notion.com/3d0ae94086248108890bfd2f1ad8045e",
+      "state": "HUMAN_GATE",
+      "next_action": "docs/channel-account-status.md; 13개 채널 실측 UNKNOWN 유지"
+    },
+    {
+      "date": "2026-10-15",
+      "title": "해커톤 D45 · Hack Apertus · 최종 체크리스트",
+      "url": "https://app.notion.com/3d6ae940862481a6a3f0f3550f4fdd9c",
+      "state": "LOCAL_ONLY",
+      "next_action": "미제출·미준비 확인; offline_experiment.py 준비; 모델·접수·실측 평가 미실행"
+    },
+    {
+      "date": "2026-10-15",
+      "title": "크런치 QA: Data Cleaning Toolkit 출시 전 최종 검수 (사람 실행)",
+      "url": "https://app.notion.com/3daae940862481b3a68acb893f8d3770",
+      "state": "HUMAN_GATE",
+      "next_action": "TK-006 실제 Sheets·TK-007 채택·게시 승인 필요; 로컬 제품 게이트 별도"
+    },
+    {
+      "date": "2026-10-15",
+      "title": "프로젝트 G · Galuxium Nexus V2 · 개발 16일차 — 결과 품질 보완",
+      "url": "https://app.notion.com/3ddae9408624813dbcd6d9d1a4e60348",
+      "state": "PLANNING_ONLY",
+      "next_action": "사용자 확인: 미등록·제품 미정; 요건·기획만, 구현·사용자 검증·배포 미완료"
+    },
+    {
+      "date": "2026-10-16",
+      "title": "프로젝트 B-4",
+      "url": "https://app.notion.com/3caae94086248123b77cd0d2825a20d7",
+      "state": "PRODUCT_VALIDATION",
+      "next_action": "이커머스 제품 검증·데이터 모델 대조; 공개 미실행"
+    },
+    {
+      "date": "2026-10-16",
+      "title": "프로젝트 D-3",
+      "url": "https://app.notion.com/3caae9408624813a82c5d600174d5a92",
+      "state": "PRODUCT_VALIDATION",
+      "next_action": "이커머스 제품 검증·데이터 모델 대조; 공개 미실행"
+    },
+    {
+      "date": "2026-10-16",
+      "title": "프로젝트 AleFrontier",
+      "url": "https://app.notion.com/3caae940862481cf8bd3fe99d766277a",
+      "state": "LOCAL_PREPARED",
+      "next_action": "products/BUYER_SUPPORT_PLAYBOOK.md 및 납품 리허설; 발송·판매 미실행"
+    },
+    {
+      "date": "2026-10-16",
+      "title": "프로젝트 A",
+      "url": "https://app.notion.com/3caae940862481eca25bf84a238fd2a7",
+      "state": "LOCAL_ONLY",
+      "next_action": "미제출·미준비 확인; offline_experiment.py 준비; 모델·접수·실측 평가 미실행"
+    },
+    {
+      "date": "2026-10-16",
+      "title": "프로젝트 A-6",
+      "url": "https://app.notion.com/3cdae940862481979e6dee6f41b87c5d",
+      "state": "WITHDRAWN_OR_MIXED",
+      "next_action": "참가 포기 유지; 혼합 회고는 남은 N1 N2 상태만 검토"
+    },
+    {
+      "date": "2026-10-16",
+      "title": "프로젝트 B-1",
+      "url": "https://app.notion.com/3d0ae940862481fca440f6fc9b51750c",
+      "state": "HUMAN_GATE",
+      "next_action": "docs/channel-account-status.md; 13개 채널 실측 UNKNOWN 유지"
+    },
+    {
+      "date": "2026-10-16",
+      "title": "해커톤 D46 · Hack Apertus · Hack Apertus 접수 증빙",
+      "url": "https://app.notion.com/3d6ae940862481d99f31c2ef3164c1b5",
+      "state": "WITHDRAWN_OR_MIXED",
+      "next_action": "참가 포기 유지; 혼합 회고는 남은 N1 N2 상태만 검토"
+    },
+    {
+      "date": "2026-10-16",
+      "title": "프로젝트 G · Galuxium Nexus V2 · 개발 17일차 — 통합·회귀 점검",
+      "url": "https://app.notion.com/3ddae940862481ba8d9def0e1d7b7615",
+      "state": "PLANNING_ONLY",
+      "next_action": "사용자 확인: 미등록·제품 미정; 요건·기획만, 구현·사용자 검증·배포 미완료"
+    },
+    {
+      "date": "2026-10-16",
+      "title": "N2 — Hack Apertus 제출 마감",
+      "url": "https://app.notion.com/3dfae9408624817a82d6f8cfbb96fdb0",
+      "state": "LOCAL_ONLY",
+      "next_action": "미제출·미준비 확인; offline_experiment.py 준비; 모델·접수·실측 평가 미실행"
+    },
+    {
+      "date": "2026-10-17",
+      "title": "프로젝트 A",
+      "url": "https://app.notion.com/3caae94086248165bbe7dfa6a3fcbb37",
+      "state": "WITHDRAWN_OR_MIXED",
+      "next_action": "참가 포기 유지; 혼합 회고는 남은 N1 N2 상태만 검토"
+    },
+    {
+      "date": "2026-10-17",
+      "title": "프로젝트 AleFrontier",
+      "url": "https://app.notion.com/3caae940862481a9857ded6de1dd90b0",
+      "state": "LOCAL_PREPARED",
+      "next_action": "products/BUYER_SUPPORT_PLAYBOOK.md 및 납품 리허설; 발송·판매 미실행"
+    },
+    {
+      "date": "2026-10-17",
+      "title": "프로젝트 B-4",
+      "url": "https://app.notion.com/3caae940862481dc9ad4e5830213be8c",
+      "state": "PRODUCT_VALIDATION",
+      "next_action": "이커머스 제품 검증·데이터 모델 대조; 공개 미실행"
+    },
+    {
+      "date": "2026-10-17",
+      "title": "프로젝트 B-1",
+      "url": "https://app.notion.com/3d0ae940862481d9b560dd2261c2e3a9",
+      "state": "HUMAN_GATE",
+      "next_action": "docs/channel-account-status.md; 13개 채널 실측 UNKNOWN 유지"
+    },
+    {
+      "date": "2026-10-17",
+      "title": "프로젝트 G · Galuxium Nexus V2 · 개발 18일차 — 배포 안정화",
+      "url": "https://app.notion.com/3ddae9408624813fbccccb1dc69c40a6",
+      "state": "PLANNING_ONLY",
+      "next_action": "사용자 확인: 미등록·제품 미정; 요건·기획만, 구현·사용자 검증·배포 미완료"
+    },
+    {
+      "date": "2026-10-17",
+      "title": "Project N3 — Amazon Developer · 제작 D02 · 개발 환경 검증",
+      "url": "https://app.notion.com/3ddae940862481688b8cf3b36a332674",
+      "state": "LOCAL_IMPLEMENTED",
+      "next_action": "N3 로컬 테스트 8건 통과; 실제 콘솔 및 계정 검증은 미완료"
+    },
+    {
+      "date": "2026-10-17",
+      "title": "Project N3 — Amazon Developer · 제작 D03 · 사용자 흐름 설계",
+      "url": "https://app.notion.com/3ddae940862481739431f85c0ef927bc",
+      "state": "LOCAL_IMPLEMENTED",
+      "next_action": "N3 로컬 흐름·대화 모델 작성 및 테스트 8건 통과"
+    },
+    {
+      "date": "2026-10-18",
+      "title": "프로젝트 G · Galuxium Nexus V2 · 개발 19일차 — 데모 흐름 완성",
+      "url": "https://app.notion.com/3ddae940862481cea982c43b0082b807",
+      "state": "PLANNING_ONLY",
+      "next_action": "사용자 확인: 미등록·제품 미정; 요건·기획만, 구현·사용자 검증·배포 미완료"
+    },
+    {
+      "date": "2026-10-19",
+      "title": "프로젝트 AleFrontier",
+      "url": "https://app.notion.com/3caae9408624818ba8a1db7d53a1bf09",
+      "state": "LOCAL_PREPARED",
+      "next_action": "products/BUYER_SUPPORT_PLAYBOOK.md 및 납품 리허설; 발송·판매 미실행"
+    },
+    {
+      "date": "2026-10-19",
+      "title": "프로젝트 B-5",
+      "url": "https://app.notion.com/3caae940862481d3bb28e1aee088df7e",
+      "state": "LOCAL_IMPLEMENTED",
+      "next_action": "입력 타입·덮어쓰기 방지 수정 및 테스트 5건 통과; 출시 전체 완료 아님"
+    },
+    {
+      "date": "2026-10-19",
+      "title": "프로젝트 B-1",
+      "url": "https://app.notion.com/3d0ae940862481a3984ef8376db8a787",
+      "state": "HUMAN_GATE",
+      "next_action": "docs/channel-account-status.md; 13개 채널 실측 UNKNOWN 유지"
+    },
+    {
+      "date": "2026-10-19",
+      "title": "해커톤 D49 · SustainableFinance · 핵심 흐름",
+      "url": "https://app.notion.com/3d6ae94086248107b80cd6d6fe4a600b",
+      "state": "WITHDRAWN_OR_MIXED",
+      "next_action": "참가 포기 유지; 혼합 회고는 남은 N1 N2 상태만 검토"
+    },
+    {
+      "date": "2026-10-19",
+      "title": "프로젝트 G · Galuxium Nexus V2 · 개발 20일차 — 문서·제출물 초안",
+      "url": "https://app.notion.com/3ddae94086248107b6d9d35b28d634c3",
+      "state": "PLANNING_ONLY",
+      "next_action": "사용자 확인: 미등록·제품 미정; 요건·기획만, 구현·사용자 검증·배포 미완료"
+    },
+    {
+      "date": "2026-10-19",
+      "title": "Project N3 — Amazon Developer · 제작 D04 · 최소 동작 구현",
+      "url": "https://app.notion.com/3ddae9408624816da672ce77efa57110",
+      "state": "LOCAL_IMPLEMENTED",
+      "next_action": "N3 최소 입력·출력 구현 및 테스트 8건 통과; 실제 콘솔 미검증"
+    },
+    {
+      "date": "2026-10-19",
+      "title": "Project N3 — Amazon Developer · 제작 D05 · 핵심 처리 구현",
+      "url": "https://app.notion.com/3ddae9408624817a83d5e9a6c45c21a2",
+      "state": "LOCAL_IMPLEMENTED",
+      "next_action": "N3 핵심 처리 구현 및 테스트 8건 통과; 실제 콘솔 미검증"
+    }
+  ]
+}

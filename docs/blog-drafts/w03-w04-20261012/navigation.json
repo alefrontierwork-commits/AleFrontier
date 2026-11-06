@@ -1,0 +1,45 @@
+[
+  {
+    "id": "3f7ae940-8624-810b-96e5-dfd51164af8c",
+    "title": "W3–W4 원고 · 변경된 6개 채널 · 60편",
+    "children": 6,
+    "existingMention": false,
+    "validationPresent": true
+  },
+  {
+    "id": "3f7ae940-8624-8196-ba86-d99c8c704355",
+    "title": "네이버 · W3 Canva · W4 Word",
+    "children": 9,
+    "existingMention": true
+  },
+  {
+    "id": "3f7ae940-8624-81c3-be65-f76497d59d7f",
+    "title": "티스토리 AI · W3 사실 확인 · W4 개인정보 가리기",
+    "children": 10,
+    "existingMention": false
+  },
+  {
+    "id": "3f7ae940-8624-81ab-b87b-c4b4477bbdf7",
+    "title": "Unity·Unreal · W3 이동·정지 · W4 열쇠와 문",
+    "children": 10,
+    "existingMention": false
+  },
+  {
+    "id": "3f7ae940-8624-8179-8fd0-eb26bf87c6b7",
+    "title": "데이터 엔지니어링 · W3 PostgreSQL · W4 주문 조회",
+    "children": 10,
+    "existingMention": false
+  },
+  {
+    "id": "3f7ae940-8624-81aa-af93-d7f5c88ccaaa",
+    "title": "게임 분석 · W3 조작의 재미 · W4 튜토리얼",
+    "children": 10,
+    "existingMention": false
+  },
+  {
+    "id": "3f7ae940-8624-810f-b205-f3dc5753dc37",
+    "title": "보안·클라우드·서버 · W3 공유 권한 · W4 systemd",
+    "children": 10,
+    "existingMention": false
+  }
+]

@@ -1,0 +1,112 @@
+[
+  {
+    "page_id": "3caae9408624816da8e0e1f649fbd84a",
+    "title": "프로젝트 AleFrontier",
+    "date": "2026-10-15",
+    "command": "insert_content",
+    "position": {
+      "type": "end"
+    },
+    "content": "## 2026-10-19 실행 기록\nproducts/BUYER_SUPPORT_PLAYBOOK.md에 공통 FAQ, 한영 1차 문의·다운로드 실패·오류·범위 밖 응답문을 작성했습니다. 예산·자동화 스타터 로컬 검토 ZIP 2개를 생성하고 CRC·명시적 파일 목록·재추출 바이트 동일성을 확인했습니다. 실제 고객 발송·결제·마켓 전달은 하지 않았습니다.\n최종 harness_check.ps1 및 verify.ps1 종료 0: Python 293+18+1, JS32, 수식132. 근거: reports/2026-10-19-due-work/REPORT.md 및 verify-final.txt. 기존 완료 체크는 변경하지 않습니다."
+  },
+  {
+    "page_id": "3caae9408624813a82c5d600174d5a92",
+    "title": "프로젝트 D-3",
+    "date": "2026-10-16",
+    "command": "insert_content",
+    "position": {
+      "type": "end"
+    },
+    "content": "## 2026-10-19 실행 기록\n이커머스 구조 검증과 합성 패턴 16건을 통과했습니다. reports/2026-10-19-due-work/ECOMMERCE_PORTFOLIO_EVIDENCE.md에 주문 라인 단위·집계 제외·재고 위험·공개 범위를 기록했습니다. 실제 Google Sheets 및 외부 공개는 미실행입니다.\n최종 harness_check.ps1 및 verify.ps1 종료 0: Python 293+18+1, JS32, 수식132. 근거: reports/2026-10-19-due-work/REPORT.md 및 verify-final.txt. 기존 완료 체크는 변경하지 않습니다."
+  },
+  {
+    "page_id": "3caae940862481cf8bd3fe99d766277a",
+    "title": "프로젝트 AleFrontier",
+    "date": "2026-10-16",
+    "command": "insert_content",
+    "position": {
+      "type": "end"
+    },
+    "content": "## 2026-10-19 실행 기록\nproducts/BUYER_SUPPORT_PLAYBOOK.md에 공통 FAQ, 한영 1차 문의·다운로드 실패·오류·범위 밖 응답문을 작성했습니다. 예산·자동화 스타터 로컬 검토 ZIP 2개를 생성하고 CRC·명시적 파일 목록·재추출 바이트 동일성을 확인했습니다. 실제 고객 발송·결제·마켓 전달은 하지 않았습니다.\n최종 harness_check.ps1 및 verify.ps1 종료 0: Python 293+18+1, JS32, 수식132. 근거: reports/2026-10-19-due-work/REPORT.md 및 verify-final.txt. 기존 완료 체크는 변경하지 않습니다."
+  },
+  {
+    "page_id": "3caae940862481a9857ded6de1dd90b0",
+    "title": "프로젝트 AleFrontier",
+    "date": "2026-10-17",
+    "command": "insert_content",
+    "position": {
+      "type": "end"
+    },
+    "content": "## 2026-10-19 실행 기록\nproducts/BUYER_SUPPORT_PLAYBOOK.md에 공통 FAQ, 한영 1차 문의·다운로드 실패·오류·범위 밖 응답문을 작성했습니다. 예산·자동화 스타터 로컬 검토 ZIP 2개를 생성하고 CRC·명시적 파일 목록·재추출 바이트 동일성을 확인했습니다. 실제 고객 발송·결제·마켓 전달은 하지 않았습니다.\n최종 harness_check.ps1 및 verify.ps1 종료 0: Python 293+18+1, JS32, 수식132. 근거: reports/2026-10-19-due-work/REPORT.md 및 verify-final.txt. 기존 완료 체크는 변경하지 않습니다."
+  },
+  {
+    "page_id": "3ddae940862481688b8cf3b36a332674",
+    "title": "Project N3 — Amazon Developer · 제작 D02 · 개발 환경 검증",
+    "date": "2026-10-17",
+    "command": "insert_content",
+    "position": {
+      "type": "end"
+    },
+    "content": "## 2026-10-19 실행 기록\n확정된 10/17 재개 일정에 따라 competitions/amazon-developer-local에 로컬 요청 처리기·대화 모델·테스트를 작성했습니다. 합성 요청 테스트 8건 통과. 최소 입력·처리·응답 흐름은 구현했으나 실제 Alexa 콘솔·음성 인식·계정 검증은 미실행입니다.\n최종 harness_check.ps1 및 verify.ps1 종료 0: Python 293+18+1, JS32, 수식132. 근거: reports/2026-10-19-due-work/REPORT.md 및 verify-final.txt. 기존 완료 체크는 변경하지 않습니다."
+  },
+  {
+    "page_id": "3ddae940862481739431f85c0ef927bc",
+    "title": "Project N3 — Amazon Developer · 제작 D03 · 사용자 흐름 설계",
+    "date": "2026-10-17",
+    "command": "insert_content",
+    "position": {
+      "type": "end"
+    },
+    "content": "## 2026-10-19 실행 기록\n확정된 10/17 재개 일정에 따라 competitions/amazon-developer-local에 로컬 요청 처리기·대화 모델·테스트를 작성했습니다. 합성 요청 테스트 8건 통과. 최소 입력·처리·응답 흐름은 구현했으나 실제 Alexa 콘솔·음성 인식·계정 검증은 미실행입니다.\n최종 harness_check.ps1 및 verify.ps1 종료 0: Python 293+18+1, JS32, 수식132. 근거: reports/2026-10-19-due-work/REPORT.md 및 verify-final.txt. 기존 완료 체크는 변경하지 않습니다."
+  },
+  {
+    "page_id": "3caae9408624818ba8a1db7d53a1bf09",
+    "title": "프로젝트 AleFrontier",
+    "date": "2026-10-19",
+    "command": "insert_content",
+    "position": {
+      "type": "end"
+    },
+    "content": "## 2026-10-19 실행 기록\nproducts/BUYER_SUPPORT_PLAYBOOK.md에 공통 FAQ, 한영 1차 문의·다운로드 실패·오류·범위 밖 응답문을 작성했습니다. 예산·자동화 스타터 로컬 검토 ZIP 2개를 생성하고 CRC·명시적 파일 목록·재추출 바이트 동일성을 확인했습니다. 실제 고객 발송·결제·마켓 전달은 하지 않았습니다.\n최종 harness_check.ps1 및 verify.ps1 종료 0: Python 293+18+1, JS32, 수식132. 근거: reports/2026-10-19-due-work/REPORT.md 및 verify-final.txt. 기존 완료 체크는 변경하지 않습니다."
+  },
+  {
+    "page_id": "3caae940862481d3bb28e1aee088df7e",
+    "title": "프로젝트 B-5",
+    "date": "2026-10-19",
+    "command": "insert_content",
+    "position": {
+      "type": "end"
+    },
+    "content": "## 2026-10-19 실행 기록\n자동화 스타터의 필드 타입 검증과 기존 파일 덮어쓰기 방지를 수정하고 테스트 5건을 통과했습니다. 합성 프롬프트 예시 10개와 실패 복구 예시 5개, 로컬 검토 ZIP을 준비했습니다. 외부 AI 호출·판매·무인 실행은 하지 않았습니다.\n최종 harness_check.ps1 및 verify.ps1 종료 0: Python 293+18+1, JS32, 수식132. 근거: reports/2026-10-19-due-work/REPORT.md 및 verify-final.txt. 기존 완료 체크는 변경하지 않습니다."
+  },
+  {
+    "page_id": "3ddae94086248107b6d9d35b28d634c3",
+    "title": "프로젝트 G · Galuxium Nexus V2 · 개발 20일차 — 문서·제출물 초안",
+    "date": "2026-10-19",
+    "command": "insert_content",
+    "position": {
+      "type": "end"
+    },
+    "content": "## 2026-10-19 실행 기록\n사용자 확인: 아직 미등록·제품 미정이므로 요건·기획 준비만 진행. 공식 규정과 로컬 기획 제안을 reports/2026-10-19-due-work/DECISIONS.md에 기록했습니다. 개발 1~20일차의 구현·배포·사용자 검증 완료를 주장하지 않습니다.\n최종 harness_check.ps1 및 verify.ps1 종료 0: Python 293+18+1, JS32, 수식132. 근거: reports/2026-10-19-due-work/REPORT.md 및 verify-final.txt. 기존 완료 체크는 변경하지 않습니다."
+  },
+  {
+    "page_id": "3ddae9408624816da672ce77efa57110",
+    "title": "Project N3 — Amazon Developer · 제작 D04 · 최소 동작 구현",
+    "date": "2026-10-19",
+    "command": "insert_content",
+    "position": {
+      "type": "end"
+    },
+    "content": "## 2026-10-19 실행 기록\n확정된 10/17 재개 일정에 따라 competitions/amazon-developer-local에 로컬 요청 처리기·대화 모델·테스트를 작성했습니다. 합성 요청 테스트 8건 통과. 최소 입력·처리·응답 흐름은 구현했으나 실제 Alexa 콘솔·음성 인식·계정 검증은 미실행입니다.\n최종 harness_check.ps1 및 verify.ps1 종료 0: Python 293+18+1, JS32, 수식132. 근거: reports/2026-10-19-due-work/REPORT.md 및 verify-final.txt. 기존 완료 체크는 변경하지 않습니다."
+  },
+  {
+    "page_id": "3ddae9408624817a83d5e9a6c45c21a2",
+    "title": "Project N3 — Amazon Developer · 제작 D05 · 핵심 처리 구현",
+    "date": "2026-10-19",
+    "command": "insert_content",
+    "position": {
+      "type": "end"
+    },
+    "content": "## 2026-10-19 실행 기록\n확정된 10/17 재개 일정에 따라 competitions/amazon-developer-local에 로컬 요청 처리기·대화 모델·테스트를 작성했습니다. 합성 요청 테스트 8건 통과. 최소 입력·처리·응답 흐름은 구현했으나 실제 Alexa 콘솔·음성 인식·계정 검증은 미실행입니다.\n최종 harness_check.ps1 및 verify.ps1 종료 0: Python 293+18+1, JS32, 수식132. 근거: reports/2026-10-19-due-work/REPORT.md 및 verify-final.txt. 기존 완료 체크는 변경하지 않습니다."
+  }
+]

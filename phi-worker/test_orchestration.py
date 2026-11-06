@@ -6,7 +6,7 @@ from concurrent.futures import ThreadPoolExecutor
 import pytest
 
 from automation_control import AutomationBlocked, set_state
-from orchestration import Conflict, Coordinator
+from orchestration import Conflict, Coordinator, TEAMS
 
 
 @pytest.fixture
@@ -56,6 +56,16 @@ def test_idempotency_and_dependency_validation(setup):
     with pytest.raises(ValueError):
         add(c, "b", prerequisites=["missing"])
     assert len(c.snapshot()) == 5
+
+
+def test_business_team_has_actionable_responsibilities_and_model_routes():
+    team = TEAMS["business"]
+    assert team["workflows"] == ["business", "blog"]
+    assert "제품 상품화" in team["responsibility"]
+    assert team["models"]["production"] == "GPT-5.6 Terra (Codex 구독 CLI)"
+    assert team["models"]["review"] == "Claude Sonnet 5.5 (구독 CLI)"
+    assert "API 모드" in team["models"]["research"]
+    assert "로컬" in team["models"]["local_qa"]
 
 
 def test_concurrent_claims_allow_one_writer(setup):

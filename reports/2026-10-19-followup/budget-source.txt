@@ -1,0 +1,1 @@
+PASS: workbook structure, 99 synthetic rows, 13 published August rows, 12 categories, KPI formulas and cached values, monthly reconciliation, formula error scan

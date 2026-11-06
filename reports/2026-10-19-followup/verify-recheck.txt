@@ -1,0 +1,64 @@
+Harness check passed: 10 required artifacts and policy links verified.
+Data Cleaning Toolkit product gate: 3 verification commands
+✔ dot separator parses as DD.MM.YYYY (European) and does not roll over the year (1.9598ms)
+✔ REVIEW accepts the only calendar-valid slash interpretation (0.18ms)
+✔ REVIEW accepts DD/MM when MM/DD is calendar-invalid (0.0855ms)
+✔ REVIEW accepts MM/DD when DD/MM is calendar-invalid (0.0802ms)
+✔ ISO YYYY-MM-DD passes through unchanged (0.0898ms)
+✔ D-Mon-YY text format still parses via the native fallback (0.2465ms)
+✔ two-digit year normalizes into the 2000s (0.2638ms)
+✔ impossible day-of-month (Feb 31) is rejected instead of rolling into March (0.098ms)
+✔ Feb 29 on a non-leap year is rejected instead of rolling into March 1 (0.0991ms)
+✔ Feb 29 on a leap year is accepted (0.1443ms)
+✔ invalid ISO month is rejected instead of rolling into the next year (0.1675ms)
+✔ unparseable text returns null (0.0707ms)
+✔ a real Date object is formatted directly (0.468ms)
+✔ genuinely ambiguous slash date is rejected rather than assigned a default (0.0881ms)
+✔ MM/DD resolves an ambiguous slash date consistently (0.0545ms)
+✔ DD/MM resolves an ambiguous slash date consistently (0.068ms)
+✔ an invalid convention falls back to REVIEW (0.0543ms)
+✔ unambiguous slash date (day > 12) is not flagged even though it was swapped (0.1527ms)
+✔ dot-separated DD.MM.YYYY is not flagged (fixed convention, not a guess) (0.0892ms)
+✔ same day and month number is not ambiguous (0.048ms)
+✔ ISO dates are never flagged as ambiguous (0.0395ms)
+✔ unparseable dates are not flagged as ambiguous (0.0468ms)
+✔ titleCaseName capitalizes after an apostrophe (surname prefix) (0.3617ms)
+✔ titleCaseName capitalizes after a hyphen (0.0562ms)
+✔ titleCaseName normalizes all-caps input (0.038ms)
+✔ titleCaseName collapses repeated internal whitespace (0.0311ms)
+✔ blank OrderIDs are kept rather than treated as duplicate records (0.945ms)
+✔ nonblank row with missing OrderID and customer name is retained for review (0.5072ms)
+✔ prototype-like OrderIDs remain distinct records instead of inherited object keys (0.526ms)
+✔ runCleaning end-to-end: normalizes rows and tallies the Change Log correctly (0.8768ms)
+✔ runCleaning expands a small Cleaned tab before writing a larger result (0.7578ms)
+✔ runCleaning applies the Settings date convention to every row (0.4949ms)
+ℹ tests 32
+ℹ suites 0
+ℹ pass 32
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 15.772
+Product verification passed: 13 source artifacts and a current three-file buyer ZIP, 5 workbook tabs, matching 33-row synthetic CSV and workbook samples, 27,000 formulas for 1,000-row QA coverage, Settings date convention, Date Note output, and usage-guide contract.
+Formula parity passed: 132 workbook/App Script cases.
+Data Cleaning Toolkit product gate passed.
+AleFrontier verification: 51 test files
+........................................................................ [ 24%]
+........................................................................ [ 49%]
+........................................................................ [ 73%]
+........................................................................ [ 98%]
+.....                                                                    [100%]
+============================== warnings summary ===============================
+phi-worker/test_discord_status_bot.py::test_adapter_commands_auth_and_ephemeral_reply
+  C:\AleFrontier\phi-worker\.venv\Lib\site-packages\discord\player.py:30: DeprecationWarning: 'audioop' is deprecated and slated for removal in Python 3.13
+    import audioop
+
+-- Docs: https://docs.pytest.org/en/stable/how-to/capture-warnings.html
+293 passed, 1 warning in 87.57s (0:01:27)
+..................                                                       [100%]
+18 passed, 1 deselected in 2.66s
+Studio isolation: the one deselected GUI test is intentionally executed in the next fresh-process phase.
+.                                                                        [100%]
+1 passed in 1.06s
+AleFrontier verification passed.

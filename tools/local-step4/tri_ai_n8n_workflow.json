@@ -1,0 +1,632 @@
+{
+  "id": "alefrontier-local-step4",
+  "name": "Tri-AI Studio - Local STEP4 guarded pipeline",
+  "nodes": [
+    {
+      "id": "Studio-Webhook",
+      "name": "Studio Webhook",
+      "type": "n8n-nodes-base.webhook",
+      "typeVersion": 2,
+      "parameters": {
+        "httpMethod": "POST",
+        "path": "tri-ai-pipeline",
+        "responseMode": "responseNode",
+        "options": {}
+      },
+      "position": [
+        0,
+        300
+      ],
+      "webhookId": "3b9cc2b0-a9fb-41bd-9e45-f59173c6b014"
+    },
+    {
+      "id": "Input",
+      "name": "Input",
+      "type": "n8n-nodes-base.code",
+      "typeVersion": 2,
+      "parameters": {
+        "jsCode": "const normalize = function normalize(body) {\n    if (!body || typeof body !== 'object') throw Error('Input must be an object');\n    if (body.ping === true) return { ping: true };\n    const mode = body.mode || 'local';\n    if (!['local', 'cloud'].includes(mode)) throw Error('mode must be local or cloud');\n    if (body.sanitized !== true) throw Error('sanitized confirmation required');\n    if (mode === 'cloud' && body.cloudApproved !== true) throw Error('Explicit cloud approval required');\n    const fields = mode === 'local' ? ['requirements', 'design', 'code', 'manual'] : ['requirements'];\n    for (const key of fields) if (typeof body[key] !== 'string' || !body[key].trim()) throw Error('Missing ' + key);\n    return { mode, sanitized: true, cloudApproved: body.cloudApproved === true,\n      confirmCandidate: body.confirmCandidate === true, requirements: body.requirements,\n      design: body.design || '', code: body.code || '', manual: body.manual || '', models: body.models || {} };\n  }; return [{json: normalize($input.first().json.body)}];"
+      },
+      "position": [
+        220,
+        300
+      ]
+    },
+    {
+      "id": "Ping",
+      "name": "Ping",
+      "type": "n8n-nodes-base.if",
+      "typeVersion": 2.2,
+      "parameters": {
+        "conditions": {
+          "options": {
+            "caseSensitive": true,
+            "typeValidation": "strict",
+            "version": 2
+          },
+          "conditions": [
+            {
+              "id": "Ping",
+              "leftValue": "={{ $json.ping === true }}",
+              "rightValue": true,
+              "operator": {
+                "type": "boolean",
+                "operation": "true",
+                "singleValue": true
+              }
+            }
+          ],
+          "combinator": "and"
+        },
+        "options": {}
+      },
+      "position": [
+        440,
+        300
+      ]
+    },
+    {
+      "id": "Ready",
+      "name": "Ready",
+      "type": "n8n-nodes-base.respondToWebhook",
+      "typeVersion": 1.1,
+      "parameters": {
+        "respondWith": "json",
+        "responseBody": "={{ {status: \"ready\", mode: \"local-step4\"} }}",
+        "options": {}
+      },
+      "position": [
+        660,
+        300
+      ]
+    },
+    {
+      "id": "Session",
+      "name": "Session",
+      "type": "n8n-nodes-base.httpRequest",
+      "typeVersion": 4.2,
+      "parameters": {
+        "url": "http://127.0.0.1:8766/api/session",
+        "options": {
+          "timeout": 10000,
+          "redirect": {
+            "redirect": {
+              "followRedirects": false
+            }
+          }
+        }
+      },
+      "position": [
+        880,
+        300
+      ]
+    },
+    {
+      "id": "Authorize",
+      "name": "Authorize",
+      "type": "n8n-nodes-base.code",
+      "typeVersion": 2,
+      "parameters": {
+        "jsCode": "const supplied = $('Studio Webhook').first().json.headers?.['x-local-token']; if (!supplied || supplied !== $('Session').first().json.token) throw Error('Local session authorization required'); return $input.all();"
+      },
+      "position": [
+        1100,
+        300
+      ]
+    },
+    {
+      "id": "Cloud-Mode",
+      "name": "Cloud Mode",
+      "type": "n8n-nodes-base.if",
+      "typeVersion": 2.2,
+      "parameters": {
+        "conditions": {
+          "options": {
+            "caseSensitive": true,
+            "typeValidation": "strict",
+            "version": 2
+          },
+          "conditions": [
+            {
+              "id": "Cloud Mode",
+              "leftValue": "={{ $('Input').first().json.mode === 'cloud' }}",
+              "rightValue": true,
+              "operator": {
+                "type": "boolean",
+                "operation": "true",
+                "singleValue": true
+              }
+            }
+          ],
+          "combinator": "and"
+        },
+        "options": {}
+      },
+      "position": [
+        1320,
+        300
+      ]
+    },
+    {
+      "id": "Gemini",
+      "name": "Gemini",
+      "type": "n8n-nodes-base.httpRequest",
+      "typeVersion": 4.2,
+      "parameters": {
+        "method": "POST",
+        "url": "http://127.0.0.1:8766/api/cloud",
+        "sendHeaders": true,
+        "headerParameters": {
+          "parameters": [
+            {
+              "name": "X-Local-Token",
+              "value": "={{ $('Session').first().json.token }}"
+            }
+          ]
+        },
+        "sendBody": true,
+        "specifyBody": "json",
+        "jsonBody": "={{ JSON.stringify({...$('Input').first().json, step: 1, model: $('Input').first().json.models.gemini}) }}",
+        "options": {
+          "timeout": 200000,
+          "redirect": {
+            "redirect": {
+              "followRedirects": false
+            }
+          }
+        }
+      },
+      "position": [
+        1540,
+        300
+      ],
+      "notes": "Cloud only: configure Generic Credential Type > Header Auth with X-Provider-Key before use. Local mode needs no credentials."
+    },
+    {
+      "id": "Codex",
+      "name": "Codex",
+      "type": "n8n-nodes-base.httpRequest",
+      "typeVersion": 4.2,
+      "parameters": {
+        "method": "POST",
+        "url": "http://127.0.0.1:8766/api/cloud",
+        "sendHeaders": true,
+        "headerParameters": {
+          "parameters": [
+            {
+              "name": "X-Local-Token",
+              "value": "={{ $('Session').first().json.token }}"
+            }
+          ]
+        },
+        "sendBody": true,
+        "specifyBody": "json",
+        "jsonBody": "={{ JSON.stringify({...$('Input').first().json, step: 2, model: $('Input').first().json.models.codex, design: $('Gemini').first().json.text}) }}",
+        "options": {
+          "timeout": 200000,
+          "redirect": {
+            "redirect": {
+              "followRedirects": false
+            }
+          }
+        }
+      },
+      "position": [
+        1760,
+        300
+      ],
+      "notes": "Cloud only: configure Generic Credential Type > Header Auth with X-Provider-Key before use. Local mode needs no credentials."
+    },
+    {
+      "id": "Claude",
+      "name": "Claude",
+      "type": "n8n-nodes-base.httpRequest",
+      "typeVersion": 4.2,
+      "parameters": {
+        "method": "POST",
+        "url": "http://127.0.0.1:8766/api/cloud",
+        "sendHeaders": true,
+        "headerParameters": {
+          "parameters": [
+            {
+              "name": "X-Local-Token",
+              "value": "={{ $('Session').first().json.token }}"
+            }
+          ]
+        },
+        "sendBody": true,
+        "specifyBody": "json",
+        "jsonBody": "={{ JSON.stringify({...$('Input').first().json, step: 3, model: $('Input').first().json.models.claude, design: $('Gemini').first().json.text, code: $('Codex').first().json.text}) }}",
+        "options": {
+          "timeout": 200000,
+          "redirect": {
+            "redirect": {
+              "followRedirects": false
+            }
+          }
+        }
+      },
+      "position": [
+        1980,
+        300
+      ],
+      "notes": "Cloud only: configure Generic Credential Type > Header Auth with X-Provider-Key before use. Local mode needs no credentials."
+    },
+    {
+      "id": "Cloud-Artifacts",
+      "name": "Cloud Artifacts",
+      "type": "n8n-nodes-base.code",
+      "typeVersion": 2,
+      "parameters": {
+        "jsCode": "return [{json: {...$('Input').first().json, design: $('Gemini').first().json.text, code: $('Codex').first().json.text, manual: $('Claude').first().json.text}}];"
+      },
+      "position": [
+        2200,
+        300
+      ]
+    },
+    {
+      "id": "Local-Artifacts",
+      "name": "Local Artifacts",
+      "type": "n8n-nodes-base.code",
+      "typeVersion": 2,
+      "parameters": {
+        "jsCode": "return [{json: $('Input').first().json}];"
+      },
+      "position": [
+        2420,
+        300
+      ]
+    },
+    {
+      "id": "Artifacts",
+      "name": "Artifacts",
+      "type": "n8n-nodes-base.code",
+      "typeVersion": 2,
+      "parameters": {
+        "jsCode": "return $input.all();"
+      },
+      "position": [
+        2640,
+        300
+      ]
+    },
+    {
+      "id": "Local-Audit",
+      "name": "Local Audit",
+      "type": "n8n-nodes-base.httpRequest",
+      "typeVersion": 4.2,
+      "parameters": {
+        "method": "POST",
+        "url": "http://127.0.0.1:8766/api/audit",
+        "sendHeaders": true,
+        "headerParameters": {
+          "parameters": [
+            {
+              "name": "X-Local-Token",
+              "value": "={{ $('Session').first().json.token }}"
+            }
+          ]
+        },
+        "sendBody": true,
+        "specifyBody": "json",
+        "jsonBody": "={{ JSON.stringify($json) }}",
+        "options": {
+          "timeout": 200000,
+          "redirect": {
+            "redirect": {
+              "followRedirects": false
+            }
+          }
+        }
+      },
+      "position": [
+        2860,
+        300
+      ]
+    },
+    {
+      "id": "Save-Candidate",
+      "name": "Save Candidate",
+      "type": "n8n-nodes-base.if",
+      "typeVersion": 2.2,
+      "parameters": {
+        "conditions": {
+          "options": {
+            "caseSensitive": true,
+            "typeValidation": "strict",
+            "version": 2
+          },
+          "conditions": [
+            {
+              "id": "Save Candidate",
+              "leftValue": "={{ $('Artifacts').first().json.confirmCandidate === true }}",
+              "rightValue": true,
+              "operator": {
+                "type": "boolean",
+                "operation": "true",
+                "singleValue": true
+              }
+            }
+          ],
+          "combinator": "and"
+        },
+        "options": {}
+      },
+      "position": [
+        3080,
+        300
+      ]
+    },
+    {
+      "id": "Candidate",
+      "name": "Candidate",
+      "type": "n8n-nodes-base.httpRequest",
+      "typeVersion": 4.2,
+      "parameters": {
+        "method": "POST",
+        "url": "http://127.0.0.1:8766/api/candidate",
+        "sendHeaders": true,
+        "headerParameters": {
+          "parameters": [
+            {
+              "name": "X-Local-Token",
+              "value": "={{ $('Session').first().json.token }}"
+            }
+          ]
+        },
+        "sendBody": true,
+        "specifyBody": "json",
+        "jsonBody": "={{ JSON.stringify({...$('Artifacts').first().json, id: $('Local Audit').first().json.id, confirmCandidate: true}) }}",
+        "options": {
+          "timeout": 200000,
+          "redirect": {
+            "redirect": {
+              "followRedirects": false
+            }
+          }
+        }
+      },
+      "position": [
+        3300,
+        300
+      ]
+    },
+    {
+      "id": "Result",
+      "name": "Result",
+      "type": "n8n-nodes-base.code",
+      "typeVersion": 2,
+      "parameters": {
+        "jsCode": "const p = $('Artifacts').first().json, audit = $('Local Audit').first().json; if (audit.status !== 'MODEL_REVIEW_ONLY' || !audit.review || !audit.id) throw Error('Incomplete audit'); return [{json: {status: audit.status, id: audit.id, model: audit.model, step1: p.design, step2: p.code, step3: p.manual, step4: audit.review, candidate: p.confirmCandidate ? $input.first().json : null}}];"
+      },
+      "position": [
+        3520,
+        300
+      ]
+    },
+    {
+      "id": "Respond",
+      "name": "Respond",
+      "type": "n8n-nodes-base.respondToWebhook",
+      "typeVersion": 1.1,
+      "parameters": {
+        "respondWith": "json",
+        "responseBody": "={{ $json }}",
+        "options": {}
+      },
+      "position": [
+        3740,
+        300
+      ]
+    }
+  ],
+  "connections": {
+    "Studio Webhook": {
+      "main": [
+        [
+          {
+            "node": "Input",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Input": {
+      "main": [
+        [
+          {
+            "node": "Ping",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Ping": {
+      "main": [
+        [
+          {
+            "node": "Ready",
+            "type": "main",
+            "index": 0
+          }
+        ],
+        [
+          {
+            "node": "Session",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Session": {
+      "main": [
+        [
+          {
+            "node": "Authorize",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Authorize": {
+      "main": [
+        [
+          {
+            "node": "Cloud Mode",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Cloud Mode": {
+      "main": [
+        [
+          {
+            "node": "Gemini",
+            "type": "main",
+            "index": 0
+          }
+        ],
+        [
+          {
+            "node": "Local Artifacts",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Gemini": {
+      "main": [
+        [
+          {
+            "node": "Codex",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Codex": {
+      "main": [
+        [
+          {
+            "node": "Claude",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Claude": {
+      "main": [
+        [
+          {
+            "node": "Cloud Artifacts",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Cloud Artifacts": {
+      "main": [
+        [
+          {
+            "node": "Artifacts",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Local Artifacts": {
+      "main": [
+        [
+          {
+            "node": "Artifacts",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Artifacts": {
+      "main": [
+        [
+          {
+            "node": "Local Audit",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Local Audit": {
+      "main": [
+        [
+          {
+            "node": "Save Candidate",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Save Candidate": {
+      "main": [
+        [
+          {
+            "node": "Candidate",
+            "type": "main",
+            "index": 0
+          }
+        ],
+        [
+          {
+            "node": "Result",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Candidate": {
+      "main": [
+        [
+          {
+            "node": "Result",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Result": {
+      "main": [
+        [
+          {
+            "node": "Respond",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    }
+  },
+  "active": false,
+  "settings": {
+    "executionOrder": "v1",
+    "executionTimeout": 900,
+    "saveDataErrorExecution": "none",
+    "saveDataSuccessExecution": "none",
+    "saveManualExecutions": false,
+    "saveExecutionProgress": false
+  }
+}

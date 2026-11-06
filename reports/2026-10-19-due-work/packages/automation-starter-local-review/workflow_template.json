@@ -1,0 +1,13 @@
+{
+  "workflow_name": "Weekly synthetic store update",
+  "trigger": "Every Friday after reviewing the local order export",
+  "source_facts": [
+    "Use only the approved local summary",
+    "Mark unknown values as UNKNOWN"
+  ],
+  "output": "A concise weekly operations update",
+  "review_rules": [
+    "Keep names and amounts synthetic in the example",
+    "Do not claim completion without evidence"
+  ]
+}

@@ -1,0 +1,10 @@
+test_cli_does_not_overwrite (test_workflow_checker.WorkflowTests.test_cli_does_not_overwrite) ... ok
+test_invalid_json_creates_no_output (test_workflow_checker.WorkflowTests.test_invalid_json_creates_no_output) ... ok
+test_list_fields_reject_strings (test_workflow_checker.WorkflowTests.test_list_fields_reject_strings) ... ok
+test_template (test_workflow_checker.WorkflowTests.test_template) ... ok
+test_wrong_types_and_empty_values (test_workflow_checker.WorkflowTests.test_wrong_types_and_empty_values) ... ok
+
+----------------------------------------------------------------------
+Ran 5 tests in 0.688s
+
+OK

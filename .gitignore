@@ -80,3 +80,17 @@ outputs/dough_to_journey_unity/source-web/
 # 독립 git 저장소(주간 포트폴리오 자동화)는 제외
 Git_portfolio/data-portfolio-weekly-automation-20261006/
 Git_portfolio/data-portfolio-weekly-automation-20261012/
+
+# lab 엔진 스모크 테스트 캐시 (Unity/Unreal 생성물)
+lab/engine-smoke/**/Library/
+lab/engine-smoke/**/Temp/
+lab/engine-smoke/**/obj/
+lab/engine-smoke/**/Logs/
+lab/engine-smoke/**/UserSettings/
+lab/engine-smoke/**/Build/
+lab/engine-smoke/**/Builds/
+lab/engine-smoke/**/Intermediate/
+lab/engine-smoke/**/Saved/
+lab/engine-smoke/**/DerivedDataCache/
+lab/engine-smoke/**/Binaries/
+lab/__pycache__/
