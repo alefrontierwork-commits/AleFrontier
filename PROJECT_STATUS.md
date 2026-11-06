@@ -2,6 +2,12 @@
 
 ## 2026-11-06 20:30 시간별 동기화
 
+- 신규/변경 반영: 로컬 후속 산출물(`tools/local-step4/`, `tools/business-team-dashboard/`, `docs/business-team/`, `lab/`), 대회 오프라인 실험 스크립트(hack-apertus, monad-metropolis, amazon-developer-local), 블로그 초안 3종과 `reports/2026-10-19-*`·`2026-10-26-weekly-data-portfolio/`, 신규 TASK 명세 8건, 상품 보조문서(BUYER_SUPPORT_PLAYBOOK, LOCAL_LISTING_SUPPLEMENT, EXAMPLES), phi-worker orchestration·workflow_checker 수정.
+- 검증: harness_check.ps1 통과, verify.ps1 종료 0(Python 294+18+1 통과). 비밀정보·50MB 초과·엔진 캐시 폴더 해당 없음.
+- 이전(11-04) 기록의 '커밋·푸시하지 않음' 보류분은 이번 자동 동기화로 함께 커밋된다. 외부 게시·제출·결제 게이트는 여전히 미해제.
+
+## 2026-11-06 20:30 시간별 동기화
+
 - 최근 시간별 동기화(10/20 이후)에서 미커밋으로 쌓인 작업을 한 번에 반영한다: 로컬 해커톤 준비(`competitions/amazon-developer-local/`, hack-apertus·monad-metropolis 오프라인 실험/리허설 스크립트와 테스트), 상품 04 workflow_checker 개선·EXAMPLES·테스트, 상품 지원 문서(BUYER_SUPPORT_PLAYBOOK, LOCAL_LISTING_SUPPLEMENT), 10/19~10/26 보고서 폴더 3종과 빌드·검증 스크립트, 블로그 초안 3종, 사업팀 문서·대시보드(`docs/business-team/`, `tools/business-team-dashboard/`), `lab/`, `tools/local-step4/`, 신규 TASK 스펙 8건.
 - 11-04 섹션의 '커밋·푸시하지 않은 기존 변경사항'이 이번에 함께 올라간다. WORK_EVENT_LOG.md는 약 7,100줄 증가분이 포함된다. 기존 보류·게이트(제출·게시·계정 실측 등 사람 실행 항목)는 해제하지 않았다.
 - 제외: 비밀정보·50MB 초과·Unity/Unreal 캐시 폴더 해당 없음.
