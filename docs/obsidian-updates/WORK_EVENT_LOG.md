@@ -46583,3 +46583,142 @@ This log records observable modification, upload, and verification outcomes; it 
 - Task: 자동 동기화 창 숨김
 - Summary: 숨김 래퍼 실행 및 종료 코드 전달 시험 통과
 - Evidence: isolated fixture marker=True exit=17; unrestricted execution exit 0
+### 23:56 KST — UPLOADED
+- Task: hourly-status-sync
+- Summary: main push 완료 (중복 섹션 정리 커밋)
+- Evidence: push exit 0; remote c8e39108
+### 23:57 KST — VERIFIED
+- Task: 자동 동기화 창 숨김
+- Summary: 전체 검증 통과
+- Evidence: scripts/verify.ps1 exit 0: 294+18+1 tests passed, product gates passed, one warning
+### 23:57 KST — VERIFY_FAILED
+- Task: 자동 동기화 창 숨김
+- Summary: 실험실 단위 테스트 샌드박스 임시 폴더 접근 실패
+- Evidence: lab python -m unittest -v test_auto_sync: 1 passed, 1 PermissionError
+### 23:57 KST — VERIFIED
+- Task: 자동 동기화 창 숨김
+- Summary: 실험실 동기화 단위 테스트 통과
+- Evidence: lab python -m unittest -v test_auto_sync: 2 passed
+### 23:57 KST — VERIFIED
+- Task: 자동 동기화 창 숨김
+- Summary: 실제 예약 실행과 창 표시 감시 확인
+- Evidence: scheduled sync 22:50, 23:05, 23:20, 23:35, 23:50 exit 0; no console show event after wrapper installed; no changes to sync
+### 23:57 KST — UPLOADED
+- Task: hourly-status-sync
+- Summary: pushed to origin/main
+- Evidence: push exit 0, remote 6726aa65
+
+## 2026-11-07
+
+### 00:03 KST — MODIFIED
+- Task: Obsidian 기록 복구
+- Summary: 11월 6일 자동 동기화 창 수정 관련 누락 기록 10건 복원
+- Artifacts: Obsidian Vault/AleFrontier/자동 커밋 기록/2026-11-06/WORK_EVENT_LOG.md
+### 00:04 KST — VERIFIED
+- Task: Obsidian 기록 복구
+- Summary: 누락 항목 복원과 양쪽 기록 확인
+- Evidence: 2026-11-06 task entries: source 10 restored 10 missing 0; vault mirror recorded
+### 00:04 KST — VERIFIED
+- Task: Obsidian 기록 복구
+- Summary: Harness 검사 통과
+- Evidence: scripts/harness_check.ps1 exit 0
+### 00:06 KST — VERIFIED
+- Task: Obsidian 기록 복구
+- Summary: 전체 검증 통과
+- Evidence: scripts/verify.ps1 exit 0: 294+18+1 passed, product gates passed
+### 00:14 KST — MODIFIED
+- Task: Obsidian 프로젝트 쓰기 권한
+- Summary: AleFrontier 프로젝트에 자동 커밋 기록 폴더 추가
+- Artifacts: Obsidian Vault/AleFrontier/자동 커밋 기록
+### 00:14 KST — VERIFY_FAILED
+- Task: Obsidian 프로젝트 쓰기 권한
+- Summary: 기존 채팅의 샌드박스 쓰기 시험 거부
+- Evidence: File.WriteAllText Access denied; probe shell incorrectly returned 0, no test file created
+### 00:16 KST — VERIFY_FAILED
+- Task: Obsidian 프로젝트 쓰기 권한
+- Summary: 기존 테스트 채팅 재실행에서 보관함 쓰기 거부
+- Evidence: follow-up sandbox exit 1, access denied; Obsidian absent from writable roots
+### 00:17 KST — VERIFIED
+- Task: Obsidian 프로젝트 쓰기 권한
+- Summary: 새 채팅 기본 샌드박스 쓰기 검증 통과
+- Evidence: new project chat: Obsidian root present, create/read/delete passed, exit 0; harness_check exit 0
+### 00:19 KST — VERIFIED
+- Task: Obsidian 프로젝트 쓰기 권한
+- Summary: 전체 검증 통과
+- Evidence: scripts/verify.ps1 exit 0: 294+18+1 passed, product gates passed
+### 00:20 KST — VERIFIED
+- Task: Obsidian 실제 기록 검증 20261107 A1
+- Summary: 기본 샌드박스에서 Obsidian 이벤트 기록 검증
+- Evidence: 스크립트 출력 및 저장된 일지 항목 확인
+### 00:26 KST — MODIFIED
+- Task: 예약 작업 일일 노트 권한
+- Summary: AleFrontier 프로젝트 보조 폴더로 일일 노트 추가
+- Artifacts: Obsidian Vault/AleFrontier/0. 일일 노트
+### 00:26 KST — VERIFIED
+- Task: 예약 작업 일일 노트 권한
+- Summary: Harness 검사 통과
+- Evidence: scripts/harness_check.ps1 exit 0
+### 00:28 KST — VERIFIED
+- Task: 예약 작업 일일 노트 권한
+- Summary: 전체 검증 통과
+- Evidence: scripts/verify.ps1 exit 0: 294+18+1 passed; product gates passed
+### 01:22 KST — VERIFY_FAILED
+- Task: 예약 작업 일일 노트 권한
+- Summary: 예약 실행이 DNS 오류로 일일 노트 기록 전 중단
+- Evidence: 2026-11-07 01시 예약 실행: git fetch github.com DNS failure; no Obsidian note write attempted
+### 01:28 KST — VERIFIED
+- Task: 예약 작업 일일 노트 권한
+- Summary: DNS 접근 범위 비교
+- Evidence: sandbox Resolve-DnsName github.com access denied; unrestricted DNS query succeeded; scheduled git fetch reported DNS failure
+### 01:33 KST — MODIFIED
+- Task: 예약 작업 GitHub 네트워크
+- Summary: AleFrontier 프로젝트에 GitHub 허용 프록시 설정 추가
+- Artifacts: C:\AleFrontier\.codex\config.toml
+### 01:33 KST — VERIFIED
+- Task: 예약 작업 GitHub 네트워크
+- Summary: 프로젝트 설정 TOML 구조 검사 통과
+- Evidence: Python tomllib parse passed; network enabled, proxy enabled, github.com only
+### 01:34 KST — VERIFIED
+- Task: 예약 작업 GitHub 네트워크
+- Summary: Harness 검사 통과
+- Evidence: scripts/harness_check.ps1 exit 0
+### 01:36 KST — VERIFIED
+- Task: 예약 작업 GitHub 네트워크
+- Summary: 전체 검증 통과
+- Evidence: scripts/verify.ps1 exit 0; 294+18+1 tests passed; product gates passed
+### 01:37 KST — MODIFIED
+- Task: 예약 작업 GitHub 네트워크
+- Summary: 새 채팅에서 적용되지 않은 실험용 프로젝트 설정 제거
+- Artifacts: C:\AleFrontier\.codex\config.toml
+### 01:37 KST — VERIFY_FAILED
+- Task: 예약 작업 GitHub 네트워크
+- Summary: 새 프로젝트 채팅에서 GitHub 네트워크 시험 실패
+- Evidence: git ls-remote github.com and curl example.com both exit 1, could not resolve host; no escalation
+### 01:38 KST — VERIFIED
+- Task: 예약 작업 GitHub 네트워크
+- Summary: 설정 원복 후 Harness 검사 통과
+- Evidence: scripts/harness_check.ps1 exit 0
+### 01:39 KST — VERIFIED
+- Task: 예약 작업 GitHub 네트워크
+- Summary: 설정 원복 후 전체 검증 통과
+- Evidence: scripts/verify.ps1 exit 0; 294+18+1 tests passed; product gates passed
+### 01:40 KST — VERIFIED
+- Task: 예약 작업 Git 실행 규칙 검토
+- Summary: 실행 규칙 접두 일치 범위 검사
+- Evidence: codex execpolicy check x3: intended push and same prefix with --force or --upload-pack=bad all matched allow; no actual Git operation
+### 01:43 KST — VERIFIED
+- Task: Git 명령 전체 제한 검토
+- Summary: 고정 URL과 옵션 종료 기호를 포함한 규칙 시험
+- Evidence: execpolicy check x2: fixed command and extra force refspec both matched allow; no Git push executed
+### 01:44 KST — VERIFY_FAILED
+- Task: 예약 작업 Git 명령 전체 제한
+- Summary: 안전한 전체 인자 일치 규칙을 확인하지 못해 적용 보류
+- Evidence: execpolicy prefix test: fixed URL and -- still allowed appended force refspec; no policy change or push; scheduled note write not tested
+### 01:45 KST — VERIFIED
+- Task: hourly-status-sync
+- Summary: harness_check/verify 통과 (294+18+1)
+- Evidence: harness exit 0, verify exit 0
+### 01:45 KST — MODIFIED
+- Task: hourly-status-sync
+- Summary: PROJECT_STATUS 자동 동기화 점검 추가, 이벤트 로그 반영
+- Artifacts: PROJECT_STATUS.md
