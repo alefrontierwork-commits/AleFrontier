@@ -948,3 +948,7 @@ Hugging Face 로그인이 필요해 사람이 직접 해야 하는 작업이라 
 ### 자동 동기화 점검 (2026-11-07)
 
 - 변경은 `docs/obsidian-updates/WORK_EVENT_LOG.md`(직전 주기 VERIFIED/UPLOADED 기록 24줄)뿐. harness_check·verify 종료 0 (Python 294+18+1 통과).
+
+### 자동 동기화 점검 (2026-11-07 21:30)
+
+- Unity 연습 프로젝트(`Practice_Blog/Unity_Unreal_Practice/Unity_Practice/Assets`)에서 `Prefab/` 폴더가 `Prefabs/`로 이름 변경됨(Pedestal.prefab 이동, .meta 포함). Materials(M_Floor, M_Item) 신규 추가.
