@@ -46722,3 +46722,27 @@ This log records observable modification, upload, and verification outcomes; it 
 - Task: hourly-status-sync
 - Summary: PROJECT_STATUS 자동 동기화 점검 추가, 이벤트 로그 반영
 - Artifacts: PROJECT_STATUS.md
+### 01:45 KST — UPLOADED
+- Task: hourly-status-sync
+- Summary: pushed to origin/main
+- Evidence: push exit 0, remote 1b1564ec
+### 01:45 KST — VERIFY_FAILED
+- Task: 예약 작업 GitHub 제한 대안 검토
+- Summary: 안전한 자동 설정 미확인으로 인적 검토 필요
+- Evidence: Prior scheduled fetch DNS denied; project GitHub proxy config did not enable network in new chat; fixed URL prefix accepted extra force refspec; managed proxy alone limits domain not repo or argv; scheduled daily note not verified
+### 01:49 KST — VERIFIED
+- Task: 예약 GitHub 보안 범위 검토
+- Summary: 대상 저장소 권한·브랜치 상태 및 기능 제약 확인
+- Evidence: owner account admin=true; repository private; main protected=false; rulesets API HTTP 403 requires Pro or public; existing owner CLI token reports repo and delete_repo scopes
+### 01:50 KST — VERIFY_FAILED
+- Task: 예약 작업 안전 네트워크 적용
+- Summary: 비공개 저장소 보호 기능과 네트워크 제어 적용 보류
+- Evidence: owner admin=true, main protected=false; GitHub rulesets API returned 403 Pro or public required; owner token scopes include repo and delete_repo; no policy or credential changed; daily note not tested
+### 19:45 KST — VERIFIED
+- Task: hourly-status-sync
+- Summary: harness_check 통과, verify 1차 실패(pytest 1건) 후 재실행 통과
+- Evidence: harness exit 0; verify retry exit 0 (294+18+1 passed)
+### 19:45 KST — MODIFIED
+- Task: hourly-status-sync
+- Summary: 직전 주기 이벤트 로그 반영 (PROJECT_STATUS 신규 내용 없음, 중복 방지)
+- Artifacts: docs/obsidian-updates/WORK_EVENT_LOG.md
