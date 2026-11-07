@@ -952,3 +952,7 @@ Hugging Face 로그인이 필요해 사람이 직접 해야 하는 작업이라 
 ### 자동 동기화 점검 (2026-11-07 21:30)
 
 - Unity 연습 프로젝트(`Practice_Blog/Unity_Unreal_Practice/Unity_Practice/Assets`)에서 `Prefab/` 폴더가 `Prefabs/`로 이름 변경됨(Pedestal.prefab 이동, .meta 포함). Materials(M_Floor, M_Item) 신규 추가.
+
+### 자동 동기화 점검 (2026-11-08 00:08)
+
+- Unity 연습 프로젝트: 신규 씬 `Showroom_Final.unity`(+.meta) 추가, 기존 `CompositionLab.unity`에 오브젝트 약 114줄 추가(쇼룸 구성 작업). 그 외 변경은 `WORK_EVENT_LOG.md`의 직전 UPLOADED 기록뿐.
