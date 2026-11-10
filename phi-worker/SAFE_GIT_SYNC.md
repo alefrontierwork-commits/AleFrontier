@@ -1,17 +1,18 @@
 # 안전한 Git 동기화
 
-현재 공유 브랜치는 `main`이다. 사용자가 승인한 예약 작업은 **3시간마다 pull → commit → push** 순서로 실행한다. 아래 수동 `sync_git_safely.ps1` 도구는 별도로 유지한다.
+현재 공유 브랜치는 `main`이다. 3시간 예약 작업은 승인 목록에 고정된 파일만 수신·커밋·전송한다. 아래 수동 `sync_git_safely.ps1` 도구는 별도로 유지한다.
 
 ## 3시간 자동 동기화
 
 - 작업 이름: `AleFrontier Auto Commit Snapshot`
 - 실행 경로: `run_auto_commit_snapshot.cmd` → `auto_commit_snapshot.ps1`
-- `git pull --no-rebase --ff --autostash --no-edit`로 upstream을 먼저 병합한다. 로컬 커밋을 재작성하거나 강제 push하지 않는다.
-- 추적 중인 미커밋 변경은 Git autostash로 임시 보관 후 복원한다. 미추적 파일은 그대로 두며, 원격 파일과 충돌하면 pull이 중단된다.
-- pull 성공 및 충돌 없음 확인 후 기존 방식대로 `git add -A`, 변경 시 스냅샷 커밋, `git push`를 실행한다. 변경이 없어도 pull/push는 수행한다.
-- pull 실패, 병합 충돌, autostash 복원 충돌, 진행 중인 Git 작업이 있으면 커밋·push를 중단한다. `git status`와 `git stash list`를 확인하고 사람이 해결한다. 자동 reset·stash 삭제·충돌 해결은 하지 않는다.
+- 실행 엔진은 `approved_snapshot.py`이다. 승인 목록은 저장소·OneDrive 밖 `%LOCALAPPDATA%\AleFrontier\auto-snapshot\approved.json`에 둔다. 빈 목록에서는 커밋·push하지 않는다.
+- 승인 항목은 현재 `main` 커밋, 추적 중인 UTF-8 파일의 상대 경로, 바이트 수, SHA-256을 고정한다. 5MB를 넘거나 삭제·비밀정보 형식이 의심되는 파일은 거부한다. 승인된 경로만 스테이징한 뒤 실제 스테이징 범위와 Git blob을 재검사한다.
+- 기존 스테이징·충돌·추적 파일 삭제·미전송 로컬 커밋이 있으면 중단한다. 원격에 새 커밋이 있고 로컬 변경도 있으면 병합하지 않고 중단한다. 로컬이 깨끗할 때만 원격을 fast-forward로 받는다.
+- push 실패 시 로컬 커밋을 보존한다. 성공 후 사용한 승인 목록을 로컬에 보관하고 활성 목록은 비운다. 실행 결과와 중단 코드는 `%LOCALAPPDATA%\AleFrontier\auto-snapshot\snapshot.jsonl`에 남긴다. 로그에는 파일 본문과 인증정보를 넣지 않는다.
+- 재검토할 파일은 사람이 변경 내용을 확인한 뒤 승인 목록의 경로·바이트 수·SHA-256을 갱신해야 한다. 목록을 편집하는 행위가 전송 승인이다. 자동 reset·clean·force push는 없다.
 - 기존 예약 주기와 실행 조건은 유지한다. 현재 PC 작업은 로그인 세션과 전원 조건의 영향을 받으며, 중복 실행은 `IgnoreNew`로 막는다.
-- 저장소 전체 스냅샷이므로 `.gitignore`와 Git 추적 파일 관리가 적용된다. 이 작업은 제품 출시 승인이나 검증 완료를 의미하지 않는다.
+- 이 작업은 제품 출시 승인이나 검증 완료를 의미하지 않는다. 미추적 파일은 자동 전송 대상이 아니다.
 
 ## 수동 동기화 도구의 원칙
 
