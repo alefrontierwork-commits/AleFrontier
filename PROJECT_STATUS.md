@@ -1,5 +1,11 @@
 # AleFrontier 현재 상태
 
+## 2026-11-10 13:11 시간별 동기화
+- OneDrive 이전 작업(`specs/tasks/TASK-onedrive-migration-20261109.md`, 진행 중): PC1·연구소 PC 보존 ZIP과 목록이 Google Drive에 도착한 것을 확인했고, 일부 ZIP은 해시를 대조했다. PC2 저장소는 OneDrive 밖으로 옮겼다. 이벤트 기록·상태 미러링 스크립트에 `ALEFRONTIER_VAULT_LOG_ROOT` 지원을 추가했다(`scripts/log_obsidian_event.ps1`, `scripts/mirror_status_to_obsidian.ps1`, `docs/runbook.md`, 테스트 `phi-worker/test_obsidian_vault_root.py`). 실제 환경 변수 전환은 아직 하지 않았고 OneDrive fallback을 유지한다.
+- 실험실 양방향 동기화(`specs/tasks/TASK-lab-bidirectional-sync-20261109.md`): `lab/auto_sync.py`에 fast-forward 수신을 추가하고, 후보 스크립트와 테스트(`lab/auto_sync_bidirectional_candidate.py`)를 추가했다. 세 PC 송수신 확인 기록이 있으며 `lab/sync-preview` 서브모듈 포인터를 갱신했다.
+- 기타: 블로그 썸네일 `outputs/blog-thumbnails/google-sheets-raw-staging-clean.png`, 줄바꿈 백업 `lab/line-ending-backup-20261109/`를 추가했다.
+- 2026-11-10 18:11 커밋: 위 13:11 정리분은 그때 커밋되지 않았고, 이번 실행에서 커밋했다. 13:11 이후 새 작업 기록은 없다. 검증: `harness_check.ps1` 종료 0, `verify.ps1` 종료 0(Python 297+18+1 통과).
+
 ## 2026-11-06 21:51 시간별 동기화
 - 검증: `harness_check.ps1` 종료 0, `verify.ps1` 종료 0(Python 294+18+1 통과).
 - 동시 실행 확인: 같은 시간대의 다른 동기화 실행이 20:30에 작업 파일 전체(10/19 로컬 작업 산출물 포함)를 이미 push했다(원격 `94e1d382`, 중복 정리 `c8e39108`). 이번 실행 시작 시점의 판단(`TASK-DUE-NONBLOG-20261019.md`의 "No commit or push" 명시로 해당 산출물 보류)과 달리 결과적으로 이미 원격에 올라가 있다. 외부 게시·제출·결제 게이트는 여전히 미해제이며, 해당 명세의 "No commit or push" 문구 정리는 사용자 결정 필요.

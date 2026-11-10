@@ -1,7 +1,8 @@
-"""Sync approved text files from the isolated lab repository, without merging."""
+"""Candidate: send approved text or fast-forward a clean lab checkout."""
 from __future__ import annotations
 
 import os
+import msvcrt
 from pathlib import Path
 import re
 import subprocess
@@ -38,17 +39,54 @@ def check_file(path: str) -> None:
         raise ValueError(f"Possible credential detected; sync stopped: {path}")
 
 
-def main() -> int:
+def check_staged(path: str) -> None:
+    result = subprocess.run(["git", "show", f":{path}"], cwd=REPO, capture_output=True)
+    if result.returncode or len(result.stdout) > 5_000_000:
+        raise ValueError(f"Unable to validate staged file; sync stopped: {path}")
+    try:
+        content = result.stdout.decode("utf-8")
+    except UnicodeDecodeError as exc:
+        raise ValueError(f"Staged binary file requires review: {path}") from exc
+    if SECRET.search(content):
+        raise ValueError(f"Possible staged credential detected; sync stopped: {path}")
+
+
+def sync_once() -> int:
     if run("git", "remote", "get-url", "origin") != EXPECTED_REMOTE or run("git", "branch", "--show-current") != "main":
         raise RuntimeError("Unexpected repository or branch; sync stopped")
     if run("git", "diff", "--cached", "--name-only"):
         raise RuntimeError("Staged changes already exist; sync stopped")
-    if run("git", "ls-files", "--deleted", "--", "lab", "README.md"):
+    if run("git", "ls-files", "--deleted"):
         raise RuntimeError("Deleted files require manual review; sync stopped")
     changed = run("git", "ls-files", "-m", "-o", "--exclude-standard", "-z", "--", "lab", "README.md")
     paths = [p for p in changed.split("\0") if p]
+    all_changed = run("git", "ls-files", "-m", "-o", "--exclude-standard", "-z")
+    if set(p for p in all_changed.split("\0") if p) != set(paths):
+        raise RuntimeError("Local changes outside the sync scope; sync stopped")
     if not paths:
-        print("No lab changes to sync")
+        if run("git", "status", "--porcelain=v1", "--untracked-files=all"):
+            raise RuntimeError("Local changes outside the sync scope; receive stopped")
+        token = run("gh", "auth", "token", "--user", "alefrontierwork-commits")
+        env = os.environ.copy()
+        env["GH_TOKEN"] = token
+        env["GIT_TERMINAL_PROMPT"] = "0"
+        env["GCM_INTERACTIVE"] = "Never"
+        git_auth = ("git", "-c", "credential.helper=", "-c", "credential.helper=!gh auth git-credential")
+        before = run("git", "rev-parse", "HEAD")
+        run(*git_auth, "fetch", "--no-tags", "origin", "main", env=env)
+        if run("git", "status", "--porcelain=v1", "--untracked-files=all"):
+            raise RuntimeError("Local changes appeared during fetch; receive stopped")
+        if run("git", "rev-parse", "HEAD") != before:
+            raise RuntimeError("Local HEAD changed during fetch; receive stopped")
+        target = run("git", "rev-parse", "FETCH_HEAD")
+        if target == before:
+            print("No lab changes to sync")
+            return 0
+        run("git", "merge-base", "--is-ancestor", "HEAD", "FETCH_HEAD")
+        run("git", "merge", "--ff-only", "FETCH_HEAD")
+        logger = ["powershell", "-NoProfile", "-ExecutionPolicy", "Bypass", "-File", str(ROOT / "scripts" / "log_obsidian_event.ps1")]
+        run(*logger, "-Event", "MODIFIED", "-Task", "실험실 자동 동기화", "-Summary", "실험실 원격 변경 fast-forward 수신", "-Artifact", str(REPO))
+        print("Received commit " + run("git", "rev-parse", "HEAD"))
         return 0
     for path in paths:
         check_file(path)
@@ -62,6 +100,13 @@ def main() -> int:
     artifact = "https://github.com/alefrontierwork-commits/experiment-lab"
     logger = ["powershell", "-NoProfile", "-ExecutionPolicy", "Bypass", "-File", str(ROOT / "scripts" / "log_obsidian_event.ps1")]
     run("git", "add", "--ignore-removal", "--", *paths)
+    staged = run("git", "diff", "--cached", "--name-only", "-z")
+    if set(p for p in staged.split("\0") if p) != set(paths):
+        raise RuntimeError("Staged files changed unexpectedly; sync stopped")
+    for path in paths:
+        check_staged(path)
+    if run("git", "ls-files", "-m", "-o", "--exclude-standard", "-z"):
+        raise RuntimeError("Working tree changed during staging; sync stopped")
     run("git", "commit", "-m", "lab sync " + datetime.now().strftime("%Y-%m-%d %H:%M"))
     run(*logger, "-Event", "MODIFIED", "-Task", "실험실 자동 동기화", "-Summary", "격리 실험실 변경 커밋", "-Artifact", str(REPO / ".git"))
     try:
@@ -75,6 +120,22 @@ def main() -> int:
     run(*logger, "-Event", "UPLOADED", "-Task", "실험실 자동 동기화", "-Summary", "실험실 커밋 원격 확인", "-Artifact", artifact, "-Evidence", "Remote commit " + sha)
     print("Synced commit " + sha)
     return 0
+
+
+def main() -> int:
+    lock_dir = ROOT / "lab" / "__pycache__"
+    lock_dir.mkdir(exist_ok=True)
+    with (lock_dir / "auto-sync.lock").open("a+b") as lock:
+        lock.seek(0)
+        try:
+            msvcrt.locking(lock.fileno(), msvcrt.LK_NBLCK, 1)
+        except OSError as exc:
+            raise RuntimeError("Another lab sync is active; stopped") from exc
+        try:
+            return sync_once()
+        finally:
+            lock.seek(0)
+            msvcrt.locking(lock.fileno(), msvcrt.LK_UNLCK, 1)
 
 
 if __name__ == "__main__":

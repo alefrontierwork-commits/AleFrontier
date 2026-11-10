@@ -25,7 +25,7 @@ class SyncSafetyTests(unittest.TestCase):
                     auto_sync.check_file("lab/asset.bin")
 
     def test_remote_mismatch_stops_before_staging(self):
-        responses = iter([auto_sync.EXPECTED_REMOTE, "main", "", "", "lab/example.py\0", "token", "different refs/heads/main", "local"])
+        responses = iter([auto_sync.EXPECTED_REMOTE, "main", "", "", "lab/example.py\0", "lab/example.py\0", "token", "different refs/heads/main", "local"])
         with patch.object(auto_sync, "run", side_effect=lambda *a, **k: next(responses)), patch.object(auto_sync, "check_file"):
             with self.assertRaisesRegex(RuntimeError, "Remote changed"):
                 auto_sync.main()

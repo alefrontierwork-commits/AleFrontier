@@ -39,6 +39,14 @@ powershell -ExecutionPolicy Bypass -File .\scripts\log_obsidian_event.ps1 `
 requires at least one `-Artifact`. Use `UPLOAD_ATTEMPTED` for a submitted but
 unconfirmed external action.
 
+Set `ALEFRONTIER_VAULT_LOG_ROOT` to the existing `자동 커밋 기록` folder to
+place events and status mirrors in its current KST date subfolder. The existing
+`ALEFRONTIER_VAULT_LOG_DIR` exact-directory override takes precedence. If the
+configured root is unavailable, the event stays in the repository with a warning
+and status mirroring fails; do not commit or push an hourly sync. The OneDrive
+fallback remains temporarily during migration and must not be interpreted as a
+completed cutover.
+
 ## Verification
 
 `scripts/harness_check.ps1` verifies the agent-facing repository contract

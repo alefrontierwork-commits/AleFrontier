@@ -121,8 +121,17 @@ Write-Output "Obsidian event recorded: $targetFile [$Event]"
 if ([string]::IsNullOrWhiteSpace($VaultPath)) {
     $mirror = $env:ALEFRONTIER_VAULT_LOG_DIR
     if ([string]::IsNullOrWhiteSpace($mirror)) {
-        $base = Get-ChildItem -Directory -Path (Join-Path $env:USERPROFILE 'OneDrive\*\Obsidian Vault\AleFrontier\자동 커밋 기록') -ErrorAction SilentlyContinue | Select-Object -First 1
-        if ($base) { $mirror = Join-Path $base.FullName $now.ToString('yyyy-MM-dd') }
+        $root = $env:ALEFRONTIER_VAULT_LOG_ROOT
+        if ([string]::IsNullOrWhiteSpace($root)) {
+            $base = Get-ChildItem -Directory -Path (Join-Path $env:USERPROFILE 'OneDrive\*\Obsidian Vault\AleFrontier\자동 커밋 기록') -ErrorAction SilentlyContinue | Select-Object -First 1
+            if ($base) { $root = $base.FullName }
+        }
+        if ($root) {
+            if (Test-Path -LiteralPath $root -PathType Container) {
+                $mirror = Join-Path $root $now.ToString('yyyy-MM-dd')
+            }
+            else { Write-Warning "Vault log root is unavailable (repo log kept): $root" }
+        }
     }
     if ($mirror) {
         try {

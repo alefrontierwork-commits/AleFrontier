@@ -46900,3 +46900,643 @@ This log records observable modification, upload, and verification outcomes; it 
 - Task: hourly-status-sync
 - Summary: 11:15 점검 항목(WORK_EVENT_LOG 변경 요약)을 PROJECT_STATUS.md에 반영
 - Artifacts: PROJECT_STATUS.md
+### 16:38 KST — UPLOADED
+- Task: hourly-status-sync
+- Summary: main push 완료
+- Evidence: push exit 0, remote caf4d6ea
+### 16:38 KST — MODIFIED
+- Task: Google Sheets 데이터 파이프라인 썸네일
+- Summary: 흰색 배경 제목과 Google Sheets 로고 썸네일 저장
+- Artifacts: C:\AleFrontier\outputs\blog-thumbnails\google-sheets-raw-staging-clean.png
+- Evidence: PNG 1069639 bytes
+### 16:38 KST — VERIFIED
+- Task: Google Sheets 데이터 파이프라인 썸네일
+- Summary: Harness 검사 통과
+- Artifacts: C:\AleFrontier\outputs\blog-thumbnails\google-sheets-raw-staging-clean.png
+- Evidence: scripts/harness_check.ps1 exit 0; 10 required artifacts and policy links verified
+### 16:41 KST — VERIFY_FAILED
+- Task: Google Sheets 데이터 파이프라인 썸네일
+- Summary: 전체 검증 중 테스트 오류 및 장시간 무응답으로 중단
+- Artifacts: C:\AleFrontier\outputs\blog-thumbnails\google-sheets-raw-staging-clean.png
+- Evidence: scripts/verify.ps1: 51 test files; output contained EEEEE; no further output for over 2 minutes; interrupted; exit 1
+### 16:42 KST — VERIFIED
+- Task: Google Sheets 데이터 파이프라인 썸네일
+- Summary: PNG 파일 열기 및 크기 확인
+- Artifacts: C:\AleFrontier\outputs\blog-thumbnails\google-sheets-raw-staging-clean.png
+- Evidence: System.Drawing.Image.FromFile succeeded; 1672x941 PNG
+### 18:34 KST — VERIFIED
+- Task: 실험실 PC 파일 전달 확인
+- Summary: 사전 저장소 계약 검사 통과
+- Evidence: scripts/harness_check.ps1 exit 0; 10 artifacts and policy links
+### 18:37 KST — VERIFY_FAILED
+- Task: 실험실 PC 파일 전달 확인
+- Summary: 공통 검증 실행 중 오류 표시 후 진행 중단
+- Evidence: scripts/verify.ps1 exit 1 after interrupt; pytest displayed 5 errors and stalled before details
+### 18:37 KST — VERIFY_FAILED
+- Task: 실험실 PC 파일 전달 확인
+- Summary: 첫 오류 진단 테스트 실패
+- Evidence: pytest -x phi-worker: 9 passed, 1 setup error; git init --bare exited 128 in sandbox temp
+### 18:39 KST — VERIFIED
+- Task: 실험실 PC 파일 전달 확인
+- Summary: 정상 권한 공통 검증 통과
+- Evidence: scripts/verify.ps1 exit 0; pytest 294+18+1 passed, JS 32 passed, formula parity 132
+### 18:39 KST — MODIFIED
+- Task: 실험실 PC 파일 전달 확인
+- Summary: GitHub 전달 확인용 텍스트 생성
+- Artifacts: lab/sync-preview/lab/connection-test-20261109.txt
+### 18:39 KST — VERIFIED
+- Task: 실험실 PC 파일 전달 확인
+- Summary: 확인용 파일 생성 후 계약 검사 통과
+- Evidence: scripts/harness_check.ps1 exit 0; 10 artifacts and policy links
+### 18:41 KST — VERIFIED
+- Task: 실험실 PC 파일 전달 확인
+- Summary: 확인용 파일 생성 후 공통 검증 통과
+- Evidence: scripts/verify.ps1 exit 0; pytest 294+18+1 passed, JS 32 passed, formula parity 132
+### 18:42 KST — MODIFIED
+- Task: 실험실 자동 동기화
+- Summary: 격리 실험실 변경 커밋
+- Artifacts: C:\AleFrontier\lab\sync-preview\.git
+### 18:42 KST — UPLOAD_ATTEMPTED
+- Task: 실험실 자동 동기화
+- Summary: 실험실 커밋 push 시도
+- Artifacts: https://github.com/alefrontierwork-commits/experiment-lab
+### 18:42 KST — UPLOADED
+- Task: 실험실 자동 동기화
+- Summary: 실험실 커밋 원격 확인
+- Artifacts: https://github.com/alefrontierwork-commits/experiment-lab
+- Evidence: Remote commit dc414ec5bfa20bdfddcbdc6ff451b18f0041d3ec
+### 18:43 KST — UPLOAD_ATTEMPTED
+- Task: 실험실 PC 파일 전달 확인
+- Summary: Google Drive 확인용 파일 업로드 시도
+- Artifacts: https://drive.google.com/drive/folders/1NT7qIQsoHwzZ7LVOtbKmkFdfKUtSP9Wc
+### 18:43 KST — UPLOADED
+- Task: 실험실 PC 파일 전달 확인
+- Summary: Google Drive 확인용 파일 업로드 완료
+- Artifacts: https://drive.google.com/file/d/1WztweTJsiEYDq7Zns5JlPpIaYCUGsBfX/view
+- Evidence: Drive upload returned file ID 1WztweTJsiEYDq7Zns5JlPpIaYCUGsBfX
+### 19:20 KST — MODIFIED
+- Task: 실험실 PC2 파일 전달 확인
+- Summary: PC2 전용 확인용 텍스트 생성
+- Artifacts: lab/sync-preview/lab/connection-test-pc2-20261109.txt
+### 19:20 KST — VERIFIED
+- Task: 실험실 PC2 파일 전달 확인
+- Summary: 계약 검사 통과
+- Evidence: scripts/harness_check.ps1 exit 0; 10 artifacts and policy links
+### 19:20 KST — MODIFIED
+- Task: 실험실 자동 동기화
+- Summary: 격리 실험실 변경 커밋
+- Artifacts: C:\AleFrontier\lab\sync-preview\.git
+### 19:20 KST — UPLOAD_ATTEMPTED
+- Task: 실험실 자동 동기화
+- Summary: 실험실 커밋 push 시도
+- Artifacts: https://github.com/alefrontierwork-commits/experiment-lab
+### 19:20 KST — UPLOADED
+- Task: 실험실 자동 동기화
+- Summary: 실험실 커밋 원격 확인
+- Artifacts: https://github.com/alefrontierwork-commits/experiment-lab
+- Evidence: Remote commit 699143ff774fee846204c8fa3658ecb021ec7b32
+### 19:22 KST — VERIFIED
+- Task: 실험실 PC2 파일 전달 확인
+- Summary: 공통 검증 통과
+- Evidence: scripts/verify.ps1 exit 0; pytest 294+18+1 passed, JS 32 passed, formula parity 132
+### 19:22 KST — UPLOAD_ATTEMPTED
+- Task: 실험실 PC2 파일 전달 확인
+- Summary: PC2 Drive 확인 파일 업로드 시도
+- Artifacts: https://drive.google.com/drive/folders/1NT7qIQsoHwzZ7LVOtbKmkFdfKUtSP9Wc
+### 19:22 KST — UPLOADED
+- Task: 실험실 PC2 파일 전달 확인
+- Summary: PC2 Drive 확인 파일 업로드 완료
+- Artifacts: https://drive.google.com/file/d/1_JOj7IhfpBbDDMoMh6myX5E-e0MLKZij/view
+- Evidence: Drive upload returned file ID 1_JOj7IhfpBbDDMoMh6myX5E-e0MLKZij
+### 19:51 KST — MODIFIED
+- Task: 실험실 PC2 줄바꿈 전달 검증
+- Summary: PC2 LF 확인 파일 생성
+- Artifacts: lab/sync-preview/lab/connection-test-pc2-lf-20261109.txt
+### 19:51 KST — VERIFIED
+- Task: 실험실 PC2 줄바꿈 전달 검증
+- Summary: 계약 검사 통과
+- Evidence: scripts/harness_check.ps1 exit 0; 10 artifacts and policy links
+### 19:52 KST — VERIFIED
+- Task: 실험실 PC2 줄바꿈 전달 검증
+- Summary: 공통 검증 통과
+- Evidence: scripts/verify.ps1 exit 0; pytest 294+18+1 passed, JS 32 passed, formula parity 132
+### 19:53 KST — MODIFIED
+- Task: 실험실 자동 동기화
+- Summary: 격리 실험실 변경 커밋
+- Artifacts: C:\AleFrontier\lab\sync-preview\.git
+### 19:53 KST — UPLOAD_ATTEMPTED
+- Task: 실험실 자동 동기화
+- Summary: 실험실 커밋 push 시도
+- Artifacts: https://github.com/alefrontierwork-commits/experiment-lab
+### 19:53 KST — UPLOADED
+- Task: 실험실 자동 동기화
+- Summary: 실험실 커밋 원격 확인
+- Artifacts: https://github.com/alefrontierwork-commits/experiment-lab
+- Evidence: Remote commit b432ddb7707cf75ca23cdf317b5ed4d9c506eec3
+### 20:50 KST — MODIFIED
+- Task: 실험실 양방향 자동 동기화
+- Summary: 작업 범위 및 검증 기준 기록
+- Artifacts: specs/tasks/TASK-lab-bidirectional-sync-20261109.md
+### 20:51 KST — MODIFIED
+- Task: 실험실 양방향 자동 동기화
+- Summary: 기존 전송 로직의 격리 후보 생성
+- Artifacts: lab/auto_sync_bidirectional_candidate.py
+### 20:51 KST — MODIFIED
+- Task: 실험실 양방향 자동 동기화
+- Summary: 연구소 수신 후보에 깨끗한 작업 트리 fast-forward 경로 추가
+- Artifacts: lab/auto_sync_bidirectional_candidate.py
+### 20:52 KST — MODIFIED
+- Task: 실험실 양방향 자동 동기화
+- Summary: 격리 Git 저장소 기반 안전 테스트 추가
+- Artifacts: lab/test_auto_sync_bidirectional_candidate.py
+### 20:52 KST — VERIFIED
+- Task: 실험실 양방향 자동 동기화
+- Summary: 격리 Git 동기화 후보 안전 테스트 통과
+- Evidence: lab/.venv/Scripts/python.exe -m unittest -v test_auto_sync_bidirectional_candidate: 4 passed, exit 0
+### 20:53 KST — MODIFIED
+- Task: 실험실 양방향 자동 동기화
+- Summary: 삭제·先行 커밋·전송 검증 추가
+- Artifacts: lab/test_auto_sync_bidirectional_candidate.py
+### 20:54 KST — VERIFIED
+- Task: 실험실 양방향 자동 동기화
+- Summary: 격리 Git 양방향 후보 테스트 통과
+- Evidence: lab/.venv/Scripts/python.exe -m unittest -v test_auto_sync_bidirectional_candidate: 7 passed, exit 0
+### 20:54 KST — MODIFIED
+- Task: 실험실 양방향 자동 동기화
+- Summary: 연구소 후보의 중복 실행 잠금 추가
+- Artifacts: lab/auto_sync_bidirectional_candidate.py
+### 20:54 KST — MODIFIED
+- Task: 실험실 양방향 자동 동기화
+- Summary: 중복 실행 중단 테스트 추가
+- Artifacts: lab/test_auto_sync_bidirectional_candidate.py
+### 20:55 KST — VERIFIED
+- Task: 실험실 양방향 자동 동기화
+- Summary: 중복 실행과 격리 송수신 검증 통과
+- Evidence: lab/.venv/Scripts/python.exe -m unittest -v test_auto_sync_bidirectional_candidate: 8 passed, exit 0
+### 20:55 KST — MODIFIED
+- Task: 실험실 양방향 자동 동기화
+- Summary: 전송 범위 외 변경과 모든 추적 삭제 시 중단
+- Artifacts: lab/auto_sync_bidirectional_candidate.py
+### 20:55 KST — MODIFIED
+- Task: 실험실 양방향 자동 동기화
+- Summary: 범위 안팎 변경 동시 존재 시 중단 테스트 추가
+- Artifacts: lab/test_auto_sync_bidirectional_candidate.py
+### 20:56 KST — VERIFIED
+- Task: 실험실 양방향 자동 동기화
+- Summary: 범위 외 변경 중단을 포함한 격리 Git 검증 통과
+- Evidence: lab/.venv/Scripts/python.exe -m unittest -v test_auto_sync_bidirectional_candidate: 9 passed, exit 0
+### 20:56 KST — VERIFIED
+- Task: 실험실 양방향 자동 동기화
+- Summary: 저장소 계약 검사 통과
+- Evidence: scripts/harness_check.ps1 exit 0; 10 artifacts and policy links
+### 20:58 KST — VERIFIED
+- Task: 실험실 양방향 자동 동기화
+- Summary: 공통 검증 통과
+- Evidence: scripts/verify.ps1 exit 0; pytest 294+18+1 passed, JS 32 passed, formula parity 132
+### 20:58 KST — MODIFIED
+- Task: 실험실 양방향 자동 동기화
+- Summary: 스테이징된 실제 내용과 변경 경합 확인 추가
+- Artifacts: lab/auto_sync_bidirectional_candidate.py
+### 20:59 KST — MODIFIED
+- Task: 실험실 양방향 자동 동기화
+- Summary: 검사 후 파일 변경 시 스테이징 검증 테스트 추가
+- Artifacts: lab/test_auto_sync_bidirectional_candidate.py
+### 20:59 KST — VERIFIED
+- Task: 실험실 양방향 자동 동기화
+- Summary: 스테이징 후 내용 검사 포함 격리 송수신 테스트 통과
+- Evidence: lab/.venv/Scripts/python.exe -m unittest -v test_auto_sync_bidirectional_candidate: 10 passed, exit 0
+### 20:59 KST — VERIFIED
+- Task: 실험실 양방향 자동 동기화
+- Summary: 최종 후보 저장소 계약 검사 통과
+- Evidence: scripts/harness_check.ps1 exit 0; 10 artifacts and policy links
+### 21:01 KST — VERIFIED
+- Task: 실험실 양방향 자동 동기화
+- Summary: 최종 후보 공통 검증 통과
+- Evidence: scripts/verify.ps1 exit 0; pytest 294+18+1 passed, JS 32 passed, formula parity 132
+### 21:06 KST — MODIFIED
+- Task: 실험실 양방향 자동 동기화
+- Summary: 검증 후보를 연구소 자동 동기화에 반영하고 이전 코드 백업
+- Artifacts: 'lab/auto_sync.py','lab/auto_sync.before_bidirectional.py.bak'
+### 21:06 KST — MODIFIED
+- Task: 실험실 양방향 자동 동기화
+- Summary: 기존 전송 테스트에 변경 범위 검사 반영
+- Artifacts: lab/test_auto_sync.py
+### 21:06 KST — VERIFIED
+- Task: 실험실 양방향 자동 동기화
+- Summary: 기존 및 격리 송수신 테스트 통과
+- Evidence: lab/.venv/Scripts/python.exe -m unittest -v test_auto_sync test_auto_sync_bidirectional_candidate: 12 passed, exit 0
+### 21:07 KST — VERIFIED
+- Task: 실험실 양방향 자동 동기화
+- Summary: 반영 후 계약 검사 통과
+- Evidence: scripts/harness_check.ps1 exit 0; 10 artifacts and policy links
+### 21:08 KST — VERIFIED
+- Task: 실험실 양방향 자동 동기화
+- Summary: 반영 후 공통 검증 통과
+- Evidence: scripts/verify.ps1 exit 0; pytest 294+18+1 passed, JS 32 passed, formula parity 132
+### 21:09 KST — VERIFIED
+- Task: 실험실 양방향 자동 동기화
+- Summary: 연구소 실제 GitHub 무변경 동기화 실행 성공
+- Evidence: lab/run_auto_sync.ps1 exit 0; 2026-11-09 21:08:52 KST No lab changes to sync; actual incoming update not yet tested
+### 21:09 KST — MODIFIED
+- Task: 실험실 양방향 자동 동기화
+- Summary: 연구소 PC 적용 결과와 남은 PC별 검증 기록
+- Artifacts: specs/tasks/TASK-lab-bidirectional-sync-20261109.md
+### 21:09 KST — VERIFIED
+- Task: 실험실 양방향 자동 동기화
+- Summary: 작업 기록 갱신 후 계약 검사 통과
+- Evidence: scripts/harness_check.ps1 exit 0; 10 artifacts and policy links
+### 21:11 KST — VERIFIED
+- Task: 실험실 양방향 자동 동기화
+- Summary: 작업 기록 갱신 후 공통 검증 통과
+- Evidence: scripts/verify.ps1 exit 0; pytest 294+18+1 passed, JS 32 passed, formula parity 132
+### 21:35 KST — MODIFIED
+- Task: 실험실 자동 동기화
+- Summary: 실험실 원격 변경 fast-forward 수신
+- Artifacts: C:\AleFrontier\lab\sync-preview
+### 21:36 KST — VERIFIED
+- Task: 실험실 양방향 자동 동기화
+- Summary: PC1에서 GitHub를 거쳐 연구소 PC로 예약 자동 수신 확인
+- Evidence: 2026-11-09 21:35:38 KST auto-sync exit 0; HEAD e25a8f79e3121d1a35bfba20770607749c3d3fba; marker content matches PC1 report; worktree SHA256 6B8168E51BF861B13505128A47ED62AD1A4CAD722E15458E2F735FCD5C703EE5; git status clean
+### 21:50 KST — MODIFIED
+- Task: 실험실 자동 동기화
+- Summary: 실험실 원격 변경 fast-forward 수신
+- Artifacts: C:\AleFrontier\lab\sync-preview
+### 21:51 KST — VERIFIED
+- Task: 실험실 양방향 자동 동기화
+- Summary: PC2에서 GitHub를 거쳐 연구소 PC로 예약 자동 수신 확인
+- Evidence: 2026-11-09 21:50:38 KST auto-sync exit 0; HEAD 6b78870f501b00339c9ae56299f12b8964b85fd7; Git blob SHA256 46E2FD5DAF7CB883557386CCBA93700EB08DFEAEEA93C5F7F6DB649319DCA9E6 matches PC2; worktree CRLF SHA256 ED3DF1241C8D459C4C3C75873DB80D5E5A36A07AC8E8508376110481464BDF01; status clean
+### 22:02 KST — VERIFIED
+- Task: 실험실 양방향 자동 동기화
+- Summary: 연구소 PC의 PC1 및 PC2 전송 커밋 수신과 작업 상태 재확인
+- Evidence: auto-sync.log: e25a8f79 received 21:35:38 KST, 6b78870f received 21:50:38 KST, both exit 0; git status clean; both marker contents readable; PC1 receiving PC2 reported by user
+### 22:10 KST — MODIFIED
+- Task: 실험실 세 PC 양방향 전달 검증
+- Summary: 연구소 발신 확인 텍스트 생성
+- Artifacts: lab/sync-preview/lab/connection-test-research-bidirectional.txt
+### 22:10 KST — VERIFIED
+- Task: 실험실 세 PC 양방향 전달 검증
+- Summary: 확인 파일 생성 후 계약 검사 통과
+- Evidence: scripts/harness_check.ps1 exit 0; 10 artifacts and policy links
+### 22:13 KST — VERIFIED
+- Task: 실험실 세 PC 양방향 전달 검증
+- Summary: 확인 파일 생성 후 공통 검증 통과
+- Evidence: scripts/verify.ps1 exit 0; pytest 294+18+1 passed, JS 32 passed, formula parity 132
+### 22:20 KST — MODIFIED
+- Task: 실험실 자동 동기화
+- Summary: 격리 실험실 변경 커밋
+- Artifacts: C:\AleFrontier\lab\sync-preview\.git
+### 22:20 KST — UPLOAD_ATTEMPTED
+- Task: 실험실 자동 동기화
+- Summary: 실험실 커밋 push 시도
+- Artifacts: https://github.com/alefrontierwork-commits/experiment-lab
+### 22:20 KST — UPLOADED
+- Task: 실험실 자동 동기화
+- Summary: 실험실 커밋 원격 확인
+- Artifacts: https://github.com/alefrontierwork-commits/experiment-lab
+- Evidence: Remote commit 33ae5452da3bad032e53dcd453684ae91126c085
+### 22:37 KST — VERIFIED
+- Task: 실험실 세 PC 양방향 전달 검증
+- Summary: 연구소 발신 파일의 예약 전송과 후속 무변경 실행 확인
+- Evidence: 2026-11-09 22:20:42 KST scheduled sync exit 0; remote receipt 33ae5452da3bad032e53dcd453684ae91126c085; later manual run 22:37:25 exit 0, no changes; commit contains lab/connection-test-research-bidirectional.txt
+### 22:50 KST — MODIFIED
+- Task: 실험실 자동 동기화
+- Summary: 실험실 원격 변경 fast-forward 수신
+- Artifacts: C:\AleFrontier\lab\sync-preview
+### 22:50 KST — VERIFIED
+- Task: 실험실 세 PC 양방향 전달 검증
+- Summary: PC1 확인 파일의 연구소 예약 수신 확인
+- Evidence: 2026-11-09 22:50:38 KST auto-sync exit 0; HEAD cc55dd2877e402446f6ec46772648c0e5a376163; Git blob SHA256 BBF88A81E5F3F0BD6031056DA16F496DE9FBF34F00C25451E26D475840D55997; worktree CRLF SHA256 53EA9D018CD4192BA2CD5256403380DB78DB839FF0E71CC0A541DF42FAD84356; content matches PC1 report
+### 22:54 KST — MODIFIED
+- Task: 실험실 양방향 자동 동기화
+- Summary: 세 PC 자동 전달 증거와 남은 제한 기록
+- Artifacts: specs/tasks/TASK-lab-bidirectional-sync-20261109.md
+### 22:54 KST — VERIFIED
+- Task: 실험실 양방향 자동 동기화
+- Summary: 최종 기록 저장 후 계약 검사 통과
+- Evidence: scripts/harness_check.ps1 exit 0; 10 artifacts and policy links
+### 22:56 KST — VERIFIED
+- Task: 실험실 양방향 자동 동기화
+- Summary: 최종 기록 저장 후 공통 검증 통과
+- Evidence: scripts/verify.ps1 exit 0; pytest 294+18+1 passed, JS 32 passed, formula parity 132
+### 22:58 KST — VERIFY_FAILED
+- Task: 실험실 줄바꿈 및 PC 환경 문제 해결
+- Summary: 연구소 작업 파일과 Git 원본 바이트 비교
+- Evidence: Python byte comparison exit 1: 3 test files differ only by LF-to-CRLF conversion
+### 22:58 KST — MODIFIED
+- Task: 실험실 줄바꿈 및 PC 환경 문제 해결
+- Summary: 줄바꿈 수정 전 세 확인 파일 백업
+- Artifacts: lab/line-ending-backup-20261109
+### 22:58 KST — MODIFIED
+- Task: 실험실 줄바꿈 및 PC 환경 문제 해결
+- Summary: 실험실 저장소에만 core.autocrlf=input 설정
+- Artifacts: lab/sync-preview/.git/config
+### 22:58 KST — MODIFIED
+- Task: 실험실 줄바꿈 및 PC 환경 문제 해결
+- Summary: 검증된 확인 파일을 Git 원본 LF로 복원
+- Artifacts: C:\AleFrontier\lab\sync-preview\lab\connection-test-pc1-bidirectional-20261109.txt
+### 22:58 KST — MODIFIED
+- Task: 실험실 줄바꿈 및 PC 환경 문제 해결
+- Summary: 검증된 확인 파일을 Git 원본 LF로 복원
+- Artifacts: C:\AleFrontier\lab\sync-preview\lab\connection-test-pc1-to-pc2.txt
+### 22:58 KST — MODIFIED
+- Task: 실험실 줄바꿈 및 PC 환경 문제 해결
+- Summary: 검증된 확인 파일을 Git 원본 LF로 복원
+- Artifacts: C:\AleFrontier\lab\sync-preview\lab\connection-test-pc2-bidirectional-20261109.txt
+### 22:59 KST — VERIFIED
+- Task: 실험실 줄바꿈 및 PC 환경 문제 해결
+- Summary: 연구소 확인 파일과 Git 원본 바이트 비교 통과
+- Evidence: Python byte comparison exit 0: 3 of 3 files match Git blobs exactly
+### 23:00 KST — VERIFY_FAILED
+- Task: 실험실 줄바꿈 및 PC 환경 문제 해결
+- Summary: Git 인덱스 기본 새로고침에서 이전 파일 상태 유지
+- Evidence: git update-index --refresh exit 1, three files need update; raw blob hashes match working files and git diff is empty
+### 23:02 KST — MODIFIED
+- Task: 실험실 줄바꿈 및 PC 환경 문제 해결
+- Summary: 검증된 세 파일의 Git 인덱스 통계 새로고침
+- Artifacts: lab/sync-preview/.git/index
+### 23:05 KST — MODIFIED
+- Task: 실험실 줄바꿈 및 PC 환경 문제 해결
+- Summary: 원본과 일치하는 세 파일의 Git 인덱스 갱신
+- Artifacts: lab/sync-preview/.git/index
+### 23:06 KST — VERIFIED
+- Task: 실험실 줄바꿈 및 PC 환경 문제 해결
+- Summary: 줄바꿈 수정 후 Git 작업 트리와 스테이징 확인
+- Evidence: git status --short --branch: main...origin/main clean; git diff --cached --exit-code 0; local core.autocrlf=input
+### 23:06 KST — VERIFIED
+- Task: 실험실 줄바꿈 및 PC 환경 문제 해결
+- Summary: 별도 경로 신규 체크아웃의 LF 바이트 확인
+- Evidence: git checkout-index with repository local setting: output equals Git blob, SHA256 BBF88A81E5F3F0BD6031056DA16F496DE9FBF34F00C25451E26D475840D55997, exit 0
+### 23:06 KST — VERIFIED
+- Task: 실험실 줄바꿈 및 PC 환경 문제 해결
+- Summary: 줄바꿈 설정 변경 후 계약 검사 통과
+- Evidence: scripts/harness_check.ps1 exit 0; 10 artifacts and policy links
+### 23:10 KST — VERIFIED
+- Task: 실험실 줄바꿈 및 PC 환경 문제 해결
+- Summary: 줄바꿈 수정 후 공통 검증 통과
+- Evidence: scripts/verify.ps1 exit 0; pytest 294+18+1 passed, JS 32 passed, formula parity 132
+### 23:10 KST — VERIFY_FAILED
+- Task: 실험실 줄바꿈 및 PC 환경 문제 해결
+- Summary: 줄바꿈 수정 중 예약 동기화가 안전 조건으로 중단
+- Evidence: 2026-11-09 23:05:38 KST auto-sync exit 1; Staged files changed unexpectedly; no commit; subsequent git status clean
+### 23:11 KST — VERIFIED
+- Task: 실험실 줄바꿈 및 PC 환경 문제 해결
+- Summary: 줄바꿈 수정 후 실제 동기화 재실행 정상
+- Evidence: lab/run_auto_sync.ps1 exit 0; 2026-11-09 23:10:52 KST No lab changes to sync; Git status clean
+### 23:21 KST — VERIFIED
+- Task: 실험실 줄바꿈 및 PC 환경 문제 해결
+- Summary: 줄바꿈 수정 후 예약 동기화 정상 실행 확인
+- Evidence: 2026-11-09 23:20:38 KST auto-sync scheduled exit 0; No lab changes to sync; repository clean
+### 23:32 KST — UPLOAD_ATTEMPTED
+- Task: OneDrive 사용 중단 및 Obsidian 이전
+- Summary: Obsidian vault를 새 Google Drive 폴더로 복사 시작
+- Artifacts: G:\내 드라이브\Obsidian Vault
+### 23:33 KST — MODIFIED
+- Task: OneDrive 사용 중단 및 Obsidian 이전
+- Summary: Obsidian vault를 Google Drive 로컬 마운트의 새 폴더에 복사
+- Artifacts: G:\내 드라이브\Obsidian Vault
+### 23:34 KST — UPLOADED
+- Task: OneDrive 사용 중단 및 Obsidian 이전
+- Summary: Google Drive에서 새 Obsidian 폴더 생성 확인, 전체 파일 동기화는 검증 중
+- Artifacts: https://drive.google.com/drive/folders/1Q2cKEBQln3XHL3JJr_Ct1iIKHQxFiRb4
+- Evidence: Drive metadata folder ID 1Q2cKEBQln3XHL3JJr_Ct1iIKHQxFiRb4; full upload not verified
+### 23:34 KST — VERIFY_FAILED
+- Task: OneDrive 사용 중단 및 Obsidian 이전
+- Summary: 보관함 복사본 파일 수 일치, 전체 크기 불일치
+- Evidence: OneDrive source 4539 files, 1181088855 bytes; Google Drive local mount 4539 files, 1181088642 bytes; source event log changed during migration; full copy not verified
+### 23:48 KST — VERIFY_FAILED
+- Task: OneDrive 사용 중단 및 Obsidian 이전
+- Summary: 복사본 SHA-256 대조: 1개 이벤트 로그가 복사 후 갱신됨
+- Evidence: Source and target 4539 files each; 4538 hashes match, 1 daily WORK_EVENT_LOG.md differs; no missing or extra files, no read errors; comparison exit 1
+### 23:50 KST — MODIFIED
+- Task: OneDrive 사용 중단 및 Obsidian 이전
+- Summary: PC별 의존성과 이전 검증 범위 기록
+- Artifacts: specs/tasks/TASK-onedrive-migration-20261109.md
+### 23:51 KST — VERIFIED
+- Task: OneDrive 사용 중단 및 Obsidian 이전
+- Summary: 이전 작업 기록 후 계약 검사 통과
+- Evidence: scripts/harness_check.ps1 exit 0; 10 artifacts and policy links
+### 23:53 KST — VERIFIED
+- Task: OneDrive 사용 중단 및 Obsidian 이전
+- Summary: 이전 작업 기록 후 공통 검증 통과
+- Evidence: scripts/verify.ps1 exit 0; pytest 294+18+1 passed, JS 32 passed, formula parity 132
+
+## 2026-11-10
+
+### 00:04 KST — MODIFIED
+- Task: OneDrive 사용 중단 및 Obsidian 이전
+- Summary: PC별 보관함 비교와 보존 위치 선택 기록
+- Artifacts: specs/tasks/TASK-onedrive-migration-20261109.md
+### 00:04 KST — VERIFIED
+- Task: OneDrive 사용 중단 및 Obsidian 이전
+- Summary: PC별 비교 결과 기록 후 계약 검사 통과
+- Evidence: scripts/harness_check.ps1 exit 0; 10 artifacts and policy links
+### 00:06 KST — VERIFIED
+- Task: OneDrive 사용 중단 및 Obsidian 이전
+- Summary: PC별 비교 결과 기록 후 공통 검증 통과
+- Evidence: scripts/verify.ps1 exit 0; pytest 294+18+1 passed, JS 32 passed, formula parity 132
+### 00:22 KST — MODIFIED
+- Task: OneDrive 사용 중단 및 Obsidian 이전
+- Summary: 이벤트 기록에 날짜별 vault 루트 환경 변수 지원 추가
+- Artifacts: scripts/log_obsidian_event.ps1
+### 00:22 KST — MODIFIED
+- Task: OneDrive 사용 중단 및 Obsidian 이전
+- Summary: 상태 미러링에 날짜별 vault 루트 환경 변수 지원 추가
+- Artifacts: scripts/mirror_status_to_obsidian.ps1
+### 00:23 KST — MODIFIED
+- Task: OneDrive 사용 중단 및 Obsidian 이전
+- Summary: 날짜별 새 vault 루트와 기존 재정의 우선순위 검증 추가
+- Artifacts: phi-worker/test_obsidian_vault_root.py
+### 00:23 KST — VERIFIED
+- Task: OneDrive 사용 중단 및 Obsidian 이전
+- Summary: 격리 vault 루트 및 기존 날짜 경로 우선순위 검사 통과
+- Evidence: pytest phi-worker/test_obsidian_vault_root.py: 2 passed, exit 0; fixture checks both event and status paths
+### 00:24 KST — MODIFIED
+- Task: OneDrive 사용 중단 및 Obsidian 이전
+- Summary: vault 루트 부재 시 임의 폴더 생성 방지
+- Artifacts: scripts/log_obsidian_event.ps1
+### 00:24 KST — MODIFIED
+- Task: OneDrive 사용 중단 및 Obsidian 이전
+- Summary: 상태 미러링은 대상 루트가 없으면 실패 처리
+- Artifacts: scripts/mirror_status_to_obsidian.ps1
+### 00:24 KST — MODIFIED
+- Task: OneDrive 사용 중단 및 Obsidian 이전
+- Summary: vault 루트 부재 시 경고 및 미러링 중단 검증 추가
+- Artifacts: phi-worker/test_obsidian_vault_root.py
+### 00:25 KST — VERIFIED
+- Task: OneDrive 사용 중단 및 Obsidian 이전
+- Summary: 대상 루트 선택 및 부재 시 중단 검사 통과
+- Evidence: pytest phi-worker/test_obsidian_vault_root.py: 3 passed, exit 0; isolated fixture tests event, status and missing root
+### 00:25 KST — VERIFIED
+- Task: OneDrive 사용 중단 및 Obsidian 이전
+- Summary: 새 vault 루트 지원 후 계약 검사 통과
+- Evidence: scripts/harness_check.ps1 exit 0; 10 artifacts and policy links
+### 00:28 KST — VERIFIED
+- Task: OneDrive 사용 중단 및 Obsidian 이전
+- Summary: 새 vault 루트 지원 후 공통 검증 통과
+- Evidence: scripts/verify.ps1 exit 0; pytest 297+18+1 passed, JS 32 passed, formula parity 132
+### 00:28 KST — MODIFIED
+- Task: OneDrive 사용 중단 및 Obsidian 이전
+- Summary: 새 vault 기록 루트와 이전 중 fallback 동작 설명
+- Artifacts: docs/runbook.md
+### 00:28 KST — MODIFIED
+- Task: OneDrive 사용 중단 및 Obsidian 이전
+- Summary: 새 기록 루트 준비와 PC1 차단·PC2 이전 결과 기록
+- Artifacts: specs/tasks/TASK-onedrive-migration-20261109.md
+### 00:29 KST — VERIFIED
+- Task: OneDrive 사용 중단 및 Obsidian 이전
+- Summary: 경로 지원과 이전 기록 후 계약 검사 통과
+- Evidence: scripts/harness_check.ps1 exit 0; 10 artifacts and policy links
+### 00:30 KST — VERIFIED
+- Task: OneDrive 사용 중단 및 Obsidian 이전
+- Summary: 새 vault 루트 및 작업 기록 최종 공통 검증 통과
+- Evidence: scripts/verify.ps1 exit 0; pytest 297+18+1 passed, JS 32 passed, formula parity 132
+### 00:37 KST — VERIFIED
+- Task: OneDrive 사용 중단 및 Obsidian 이전
+- Summary: 변경된 기록 스크립트 및 runbook 공백 검사 통과
+- Evidence: git diff --check -- scripts/log_obsidian_event.ps1 scripts/mirror_status_to_obsidian.ps1 docs/runbook.md exit 0
+### 01:05 KST — MODIFIED
+- Task: 실험실 자동 동기화
+- Summary: 실험실 원격 변경 fast-forward 수신
+- Artifacts: C:\AleFrontier\lab\sync-preview
+### 01:14 KST — VERIFIED
+- Task: OneDrive 사용 중단 및 Obsidian 이전
+- Summary: PC2 OneDrive 밖 새 저장소에서 연구소 PC로 자동 전달 확인
+- Evidence: 2026-11-10 01:05:38 KST scheduled sync exit 0; HEAD 3063b364dbe0fe6c9474c7daa7906ce2cdb9928f; content and SHA256 F83AEA8593E01432A9DED2169894282BACFDA20DCC002DDA6FF7E80223E0FC5A match PC2 report; worktree clean
+### 01:41 KST — MODIFIED
+- Task: OneDrive 사용 중단 및 Obsidian 이전
+- Summary: PC1 보존 진행 및 PC2 전송 확인 결과 기록
+- Artifacts: specs/tasks/TASK-onedrive-migration-20261109.md
+### 01:41 KST — VERIFIED
+- Task: OneDrive 사용 중단 및 Obsidian 이전
+- Summary: 보존 진행 기록 후 계약 검사 통과
+- Evidence: scripts/harness_check.ps1 exit 0; 10 artifacts and policy links
+### 01:43 KST — VERIFIED
+- Task: OneDrive 사용 중단 및 Obsidian 이전
+- Summary: 보존 진행 기록 후 공통 검증 통과
+- Evidence: scripts/verify.ps1 exit 0; pytest 297+18+1 passed, JS 32 passed, formula parity 132
+### 01:48 KST — VERIFIED
+- Task: OneDrive 사용 중단 및 Obsidian 이전
+- Summary: 연구소 보존 작업 위치가 Git 제외 대상인지 확인
+- Evidence: git check-ignore .test-tmp/onedrive-research-archive-20261110/manifest.jsonl matched; OneDrive root has no direct files
+### 01:49 KST — MODIFIED
+- Task: OneDrive 연구소 PC 보존
+- Summary: 연구소 PC OneDrive 원본 보존 ZIP 생성
+- Artifacts: C:\AleFrontier\.test-tmp\onedrive-research-archive-20261110\group-01.zip
+### 01:49 KST — MODIFIED
+- Task: OneDrive 연구소 PC 보존
+- Summary: 연구소 PC OneDrive 원본 보존 ZIP 생성
+- Artifacts: C:\AleFrontier\.test-tmp\onedrive-research-archive-20261110\group-02.zip
+### 01:51 KST — VERIFIED
+- Task: OneDrive 사용 중단 및 Obsidian 이전
+- Summary: PC2 보관함 별도 보존 폴더의 클라우드 파일 목록 확인
+- Evidence: Drive folder 1_j1PJorU52sUPhl4guKBU6ktamKSLfSv contains one note and .obsidian subfolder with five files; PC2 reported six cloud byte hashes match source
+### 01:56 KST — VERIFY_FAILED
+- Task: OneDrive 연구소 PC 보존
+- Summary: 보존 작업 진행 정체로 중단; 원본과 부분 ZIP 보존
+- Evidence: archive process interrupted exit 1 after group-01 and group-02 internal hash verification; group-03 incomplete, manifest not complete; no cloud upload attempted
+### 01:57 KST — VERIFY_FAILED
+- Task: OneDrive 연구소 PC 보존
+- Summary: 바탕 화면 원본 1바이트 읽기 검사 진행 정체
+- Evidence: read-only probe passed 14000 files then stalled; interrupted exit 1; no source modifications; file attributes showed no offline flags
+### 01:58 KST — VERIFY_FAILED
+- Task: OneDrive 연구소 PC 보존
+- Summary: 읽기 정체를 단일 파일로 좁힘
+- Evidence: read-only per-file probe progressed beyond 14500 files then blocked on a 201743-byte HTML source file; interrupted exit 1; no source content logged
+### 01:59 KST — VERIFIED
+- Task: OneDrive 연구소 PC 보존
+- Summary: 정체 파일의 승인된 권한 읽기 확인
+- Evidence: one-byte read of the previously stalled source file returned READ_OK under approved elevated execution, exit 0; file content not logged
+### 02:00 KST — MODIFIED
+- Task: OneDrive 연구소 PC 보존
+- Summary: 연구소 PC OneDrive 원본 보존 ZIP 생성
+- Artifacts: C:\AleFrontier\.test-tmp\onedrive-research-archive-20261110-approved\group-01.zip
+### 02:00 KST — MODIFIED
+- Task: OneDrive 연구소 PC 보존
+- Summary: 연구소 PC OneDrive 원본 보존 ZIP 생성
+- Artifacts: C:\AleFrontier\.test-tmp\onedrive-research-archive-20261110-approved\group-02.zip
+### 02:04 KST — MODIFIED
+- Task: OneDrive 연구소 PC 보존
+- Summary: 연구소 PC OneDrive 원본 보존 ZIP 생성
+- Artifacts: C:\AleFrontier\.test-tmp\onedrive-research-archive-20261110-approved\group-03.zip
+### 02:04 KST — MODIFIED
+- Task: OneDrive 연구소 PC 보존
+- Summary: 연구소 PC OneDrive 원본 보존 ZIP 생성
+- Artifacts: C:\AleFrontier\.test-tmp\onedrive-research-archive-20261110-approved\group-04.zip
+### 02:04 KST — MODIFIED
+- Task: OneDrive 연구소 PC 보존
+- Summary: 연구소 PC OneDrive 파일별 SHA-256 목록 생성
+- Artifacts: C:\AleFrontier\.test-tmp\onedrive-research-archive-20261110-approved\manifest.jsonl
+### 02:05 KST — VERIFIED
+- Task: OneDrive 연구소 PC 보존
+- Summary: 승인된 권한으로 전체 시점별 ZIP 내부 해시 대조 통과
+- Evidence: 4 archives; 24293 files; 2520321046 source bytes; SHA-256 for every archived file matched source during capture; process exit 0; source may change after capture
+### 02:05 KST — MODIFIED
+- Task: OneDrive 연구소 PC 보존
+- Summary: 보존 ZIP과 파일 목록의 SHA-256 기록 생성
+- Artifacts: .test-tmp/onedrive-research-archive-20261110-approved/archive-sha256.json
+### 02:06 KST — UPLOAD_ATTEMPTED
+- Task: OneDrive 연구소 PC 보존
+- Summary: 검증된 보존 ZIP과 해시 목록을 Google Drive 마운트에 복사
+- Artifacts: G:\내 드라이브\OneDrive-Archive-Research-20261110
+### 02:06 KST — MODIFIED
+- Task: OneDrive 연구소 PC 보존
+- Summary: 새 Google Drive 폴더에 로컬 보존 ZIP 복사
+- Artifacts: G:\내 드라이브\OneDrive-Archive-Research-20261110
+### 02:07 KST — VERIFIED
+- Task: OneDrive 연구소 PC 보존
+- Summary: 연구소 보존 ZIP 및 목록의 Google Drive 마운트 대조 통과
+- Evidence: four ZIPs and two manifest files match local source by SHA-256 or bytes; comparison exit 0; cloud upload completion not yet established
+### 02:07 KST — UPLOADED
+- Task: OneDrive 연구소 PC 보존
+- Summary: Google Drive 보존 폴더와 일부 파일 클라우드 확인; 전체 전송은 진행 중
+- Artifacts: https://drive.google.com/drive/folders/1A_ECpdvGeQ7tSUNYNlHHrs13u3Eva4ez
+- Evidence: Drive folder ID 1A_ECpdvGeQ7tSUNYNlHHrs13u3Eva4ez lists archive-sha256.json and group-01.zip; four other files not yet confirmed
+### 02:10 KST — MODIFIED
+- Task: OneDrive 사용 중단 및 Obsidian 이전
+- Summary: 연구소 PC 및 PC2 보존 결과 기록
+- Artifacts: specs/tasks/TASK-onedrive-migration-20261109.md
+### 02:11 KST — MODIFIED
+- Task: OneDrive 사용 중단 및 Obsidian 이전
+- Summary: 연구소 자료 보존 선택에 맞게 작업 기록 정정
+- Artifacts: specs/tasks/TASK-onedrive-migration-20261109.md
+### 02:16 KST — UPLOADED
+- Task: OneDrive 연구소 PC 보존
+- Summary: 연구소 보존 ZIP 4개와 목록 2개 클라우드 도착 확인
+- Artifacts: https://drive.google.com/drive/folders/1A_ECpdvGeQ7tSUNYNlHHrs13u3Eva4ez
+- Evidence: Drive folder lists all six expected files with matching local sizes; Drive app reports latest version and no attention items; local Drive mount SHA-256 matched; cloud ZIP bytes not independently re-downloaded
+### 02:17 KST — VERIFY_FAILED
+- Task: OneDrive 연구소 PC 보존
+- Summary: 클라우드 소형 ZIP 해시 계산 첫 시도 실행기 오류
+- Evidence: python executable WindowsApps alias unavailable, exit 1; no archive modified
+### 02:17 KST — VERIFIED
+- Task: OneDrive 연구소 PC 보존
+- Summary: 클라우드 작업 큐 ZIP 바이트 재조회 해시 일치
+- Evidence: Drive fetched group-01.zip SHA256 b0448a83e16d0c371888701ab740fcdf33ea0e6b2c062a763db35909d2515638 matches local archive; other ZIP bytes not independently re-downloaded
+### 12:21 KST — VERIFIED
+- Task: OneDrive 연구소 PC 보존
+- Summary: 보존 이후 원본 메타데이터 변경 대조
+- Evidence: 24293 snapshot and current files; 0 new, 0 missing, 1 changed daily WORK_EVENT_LOG.md, 0 scan errors; current log continues to change
+### 12:23 KST — MODIFIED
+- Task: OneDrive 사용 중단 및 Obsidian 이전
+- Summary: PC1과 연구소 보존 파일의 클라우드 도착 및 검증 범위 기록
+- Artifacts: specs/tasks/TASK-onedrive-migration-20261109.md
+### 12:23 KST — VERIFIED
+- Task: OneDrive 사용 중단 및 Obsidian 이전
+- Summary: 클라우드 도착 기록 후 계약 검사 통과
+- Evidence: scripts/harness_check.ps1 exit 0; 10 artifacts and policy links
+### 12:28 KST — VERIFIED
+- Task: OneDrive 사용 중단 및 Obsidian 이전
+- Summary: 연구소 및 PC1 클라우드 보존 기록 후 공통 검증 통과
+- Evidence: scripts/verify.ps1 exit 0; pytest 297+18+1 passed, JS 32 passed, formula parity 132
+### 12:35 KST — MODIFIED
+- Task: 실험실 자동 동기화
+- Summary: 실험실 원격 변경 fast-forward 수신
+- Artifacts: C:\AleFrontier\lab\sync-preview
+### 18:35 KST — VERIFIED
+- Task: hourly-status-sync
+- Summary: 시간별 동기화 전 검증 통과
+- Evidence: harness_check exit 0; verify exit 0 (pytest 297+18+1 passed)
+### 18:35 KST — MODIFIED
+- Task: hourly-status-sync
+- Summary: 13:11 미커밋 상태 정리분과 OneDrive 이전·실험실 동기화 작업 파일 커밋 준비
+- Artifacts: PROJECT_STATUS.md
