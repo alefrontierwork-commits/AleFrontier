@@ -123,12 +123,12 @@ if ([string]::IsNullOrWhiteSpace($VaultPath)) {
     if ([string]::IsNullOrWhiteSpace($mirror)) {
         $root = $env:ALEFRONTIER_VAULT_LOG_ROOT
         if ([string]::IsNullOrWhiteSpace($root)) {
-            $base = Get-ChildItem -Directory -Path (Join-Path $env:USERPROFILE 'OneDrive\*\Obsidian Vault\AleFrontier\자동 커밋 기록') -ErrorAction SilentlyContinue | Select-Object -First 1
-            if ($base) { $root = $base.FullName }
+            $root = [Environment]::GetEnvironmentVariable('ALEFRONTIER_VAULT_LOG_ROOT', 'User')
         }
+        if ([string]::IsNullOrWhiteSpace($root)) { Write-Warning 'Vault log root is not configured (repo log kept).' }
         if ($root) {
             if (Test-Path -LiteralPath $root -PathType Container) {
-                $mirror = Join-Path $root $now.ToString('yyyy-MM-dd')
+                $mirror = Join-Path ([System.IO.Path]::GetFullPath($root)) $now.ToString('yyyy-MM-dd')
             }
             else { Write-Warning "Vault log root is unavailable (repo log kept): $root" }
         }
