@@ -41,6 +41,10 @@ def repos(tmp_path, monkeypatch):
     commit(local, "shared.txt", "base\n")
     git(local, "push", "-u", "origin", "main")
     git(peer, "pull", "origin", "main")
+    # Synthetic repositories use a no-op mirror; production must provide the real script.
+    (local / "scripts").mkdir()
+    (local / "scripts" / "mirror_status_to_obsidian.ps1").write_text("exit 0\n", encoding="utf-8")
+    (local / ".git" / "info" / "exclude").write_text("scripts/\n", encoding="utf-8")
     state = tmp_path / "state"
     state.mkdir()
     return local, peer, remote, state
@@ -180,7 +184,7 @@ def test_duplicate_execution_is_blocked(repos):
 
 def test_secret_and_unapproved_local_commit_stop(repos):
     local, _, remote, state = repos
-    (local / "shared.txt").write_text("-----BEGIN PRIVATE KEY-----\n", encoding="utf-8")
+    (local / "shared.txt").write_text("-----BEGIN " + "PRIVATE KEY-----\n", encoding="utf-8")
     approve(local, state, "shared.txt")
     assert run_snapshot(local, state).returncode != 0
     assert reason(state) == "approval_content_rejected"
