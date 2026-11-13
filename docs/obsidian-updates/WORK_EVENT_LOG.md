@@ -50486,3 +50486,171 @@ This log records observable modification, upload, and verification outcomes; it 
 - Task: hourly-status-sync
 - Summary: 미커밋 블로그 문서·프로젝트 패키지·Unity 경로 이동 커밋, Unity IDE 생성 파일 gitignore 추가, 상태 23:56 줄 추가
 - Artifacts: PROJECT_STATUS.md,.gitignore
+### 23:59 KST — UPLOADED
+- Task: hourly-status-sync
+- Summary: 시간별 동기화 커밋 push 완료 (372개 파일)
+- Evidence: git push exit 0; origin/main 4a505d441998bddce6146cd040e91f2386dcfe42
+
+## 2026-11-14
+
+### 00:46 KST — UPLOAD_ATTEMPTED
+- Task: 언리얼 Blueprint 연재
+- Summary: 1편 Notion 저장 요청
+- Artifacts: https://app.notion.com/p/417ae940862481b994efedd56af515fe
+### 00:46 KST — UPLOADED
+- Task: 언리얼 Blueprint 연재
+- Summary: 1편 Notion 페이지 생성 및 본문 조회 확인
+- Artifacts: https://app.notion.com/p/417ae940862481b994efedd56af515fe
+- Evidence: Notion page 417ae940-8624-81b9-94ef-edd56af515fe
+### 01:31 KST — MODIFIED
+- Task: 언리얼 Blueprint 연재
+- Summary: 기존 11월 16일 Unreal 원고에 새 1편 연결
+- Artifacts: https://app.notion.com/p/416ae9408624816098fcd4adf92d498b
+### 01:31 KST — MODIFIED
+- Task: 언리얼 Blueprint 연재
+- Summary: 11월 16일 일정과 2주 목록의 Unreal 링크를 새 1편으로 변경
+- Artifacts: https://app.notion.com/p/416ae9408624801ca9e6f11ba62ab697
+### 01:36 KST — UPLOAD_ATTEMPTED
+- Task: 언리얼 Blueprint 연재
+- Summary: 02편 Notion 원고 생성 요청
+- Artifacts: https://app.notion.com/p/416ae94086248105b442cf3144ac7e60
+### 01:36 KST — UPLOADED
+- Task: 언리얼 Blueprint 연재
+- Summary: 02편 Notion 원고 생성
+- Artifacts: https://app.notion.com/p/417ae940862481568e61dc11c2cef65d
+- Evidence: Notion page 417ae940-8624-8156-8e61-dc11c2cef65d
+### 01:36 KST — UPLOAD_ATTEMPTED
+- Task: 언리얼 Blueprint 연재
+- Summary: 03편 Notion 원고 생성 요청
+- Artifacts: https://app.notion.com/p/416ae9408624817a86c4e1772acf94b6
+### 01:36 KST — UPLOADED
+- Task: 언리얼 Blueprint 연재
+- Summary: 03편 Notion 원고 생성
+- Artifacts: https://app.notion.com/p/417ae9408624810a98ffecf6e4c3379c
+- Evidence: Notion page 417ae940-8624-810a-98ff-ecf6e4c3379c
+### 01:36 KST — UPLOAD_ATTEMPTED
+- Task: 언리얼 Blueprint 연재
+- Summary: 04편 Notion 원고 생성 요청
+- Artifacts: https://app.notion.com/p/416ae940862481d1895add9be6bd1398
+### 01:36 KST — UPLOADED
+- Task: 언리얼 Blueprint 연재
+- Summary: 04편 Notion 원고 생성
+- Artifacts: https://app.notion.com/p/417ae940862481db88abe44fc8bc165c
+- Evidence: Notion page 417ae940-8624-81db-88ab-e44fc8bc165c
+### 01:36 KST — UPLOAD_ATTEMPTED
+- Task: 언리얼 Blueprint 연재
+- Summary: 05편 Notion 원고 생성 요청
+- Artifacts: https://app.notion.com/p/416ae940862481a1bb92e04eb780d0b5
+### 01:36 KST — UPLOADED
+- Task: 언리얼 Blueprint 연재
+- Summary: 05편 Notion 원고 생성
+- Artifacts: https://app.notion.com/p/417ae940862481188f88c455863c8a5a
+- Evidence: Notion page 417ae940-8624-8118-8f88-c455863c8a5a
+### 01:36 KST — UPLOAD_ATTEMPTED
+- Task: 언리얼 Blueprint 연재
+- Summary: 06편 Notion 원고 생성 요청
+- Artifacts: https://app.notion.com/p/416ae9408624816a8fdfe2f0371b4bea
+### 01:36 KST — UPLOADED
+- Task: 언리얼 Blueprint 연재
+- Summary: 06편 Notion 원고 생성
+- Artifacts: https://app.notion.com/p/417ae94086248102919ad8e1a9937f4f
+- Evidence: Notion page 417ae940-8624-8102-919a-d8e1a9937f4f
+### 01:36 KST — UPLOAD_ATTEMPTED
+- Task: 언리얼 Blueprint 연재
+- Summary: 07편 Notion 원고 생성 요청
+- Artifacts: https://app.notion.com/p/416ae940862481738074fc18002253ff
+### 01:36 KST — UPLOADED
+- Task: 언리얼 Blueprint 연재
+- Summary: 07편 Notion 원고 생성
+- Artifacts: https://app.notion.com/p/417ae94086248112a293e92432c329ce
+- Evidence: Notion page 417ae940-8624-8112-a293-e92432c329ce
+### 01:36 KST — UPLOAD_ATTEMPTED
+- Task: 언리얼 Blueprint 연재
+- Summary: 08편 Notion 원고 생성 요청
+- Artifacts: https://app.notion.com/p/416ae940862481828dbccc88dbce6f00
+### 01:36 KST — UPLOADED
+- Task: 언리얼 Blueprint 연재
+- Summary: 08편 Notion 원고 생성
+- Artifacts: https://app.notion.com/p/417ae9408624813b9cb3f5056c737825
+- Evidence: Notion page 417ae940-8624-813b-9cb3-f5056c737825
+### 01:36 KST — UPLOAD_ATTEMPTED
+- Task: 언리얼 Blueprint 연재
+- Summary: 09편 Notion 원고 생성 요청
+- Artifacts: https://app.notion.com/p/416ae940862481e4b615cdc29db8806f
+### 01:36 KST — UPLOADED
+- Task: 언리얼 Blueprint 연재
+- Summary: 09편 Notion 원고 생성
+- Artifacts: https://app.notion.com/p/417ae9408624816485daebac2044a935
+- Evidence: Notion page 417ae940-8624-8164-85da-ebac2044a935
+### 01:36 KST — UPLOAD_ATTEMPTED
+- Task: 언리얼 Blueprint 연재
+- Summary: 10편 Notion 원고 생성 요청
+- Artifacts: https://app.notion.com/p/416ae940862481e6b7b0fde838b2be96
+### 01:36 KST — UPLOADED
+- Task: 언리얼 Blueprint 연재
+- Summary: 10편 Notion 원고 생성
+- Artifacts: https://app.notion.com/p/417ae9408624814c8d48fe46ce163d5c
+- Evidence: Notion page 417ae940-8624-814c-8d48-fe46ce163d5c
+### 01:36 KST — MODIFIED
+- Task: 언리얼 Blueprint 연재
+- Summary: 02편 날짜별 Unreal 원고 링크 수정
+- Artifacts: https://app.notion.com/p/416ae94086248105b442cf3144ac7e60
+### 01:36 KST — MODIFIED
+- Task: 언리얼 Blueprint 연재
+- Summary: 03편 날짜별 Unreal 원고 링크 수정
+- Artifacts: https://app.notion.com/p/416ae9408624817a86c4e1772acf94b6
+### 01:36 KST — MODIFIED
+- Task: 언리얼 Blueprint 연재
+- Summary: 04편 날짜별 Unreal 원고 링크 수정
+- Artifacts: https://app.notion.com/p/416ae940862481d1895add9be6bd1398
+### 01:36 KST — MODIFIED
+- Task: 언리얼 Blueprint 연재
+- Summary: 05편 날짜별 Unreal 원고 링크 수정
+- Artifacts: https://app.notion.com/p/416ae940862481a1bb92e04eb780d0b5
+### 01:36 KST — MODIFIED
+- Task: 언리얼 Blueprint 연재
+- Summary: 06편 날짜별 Unreal 원고 링크 수정
+- Artifacts: https://app.notion.com/p/416ae9408624816a8fdfe2f0371b4bea
+### 01:36 KST — MODIFIED
+- Task: 언리얼 Blueprint 연재
+- Summary: 07편 날짜별 Unreal 원고 링크 수정
+- Artifacts: https://app.notion.com/p/416ae940862481738074fc18002253ff
+### 01:36 KST — MODIFIED
+- Task: 언리얼 Blueprint 연재
+- Summary: 08편 날짜별 Unreal 원고 링크 수정
+- Artifacts: https://app.notion.com/p/416ae940862481828dbccc88dbce6f00
+### 01:36 KST — MODIFIED
+- Task: 언리얼 Blueprint 연재
+- Summary: 09편 날짜별 Unreal 원고 링크 수정
+- Artifacts: https://app.notion.com/p/416ae940862481e4b615cdc29db8806f
+### 01:36 KST — MODIFIED
+- Task: 언리얼 Blueprint 연재
+- Summary: 10편 날짜별 Unreal 원고 링크 수정
+- Artifacts: https://app.notion.com/p/416ae940862481e6b7b0fde838b2be96
+### 01:37 KST — MODIFIED
+- Task: 언리얼 Blueprint 연재
+- Summary: 2주 전체 목록의 Unreal 2편부터 10편 링크 수정
+- Artifacts: https://app.notion.com/p/416ae9408624801ca9e6f11ba62ab697
+### 01:37 KST — VERIFY_FAILED
+- Task: 언리얼 Blueprint 연재
+- Summary: rule_checks 실행 실패
+- Artifacts: https://app.notion.com/p/416ae9408624801ca9e6f11ba62ab697
+- Evidence: Python command exit 1: packaged pwsh cannot launch in sandbox
+### 01:37 KST — VERIFY_FAILED
+- Task: 언리얼 Blueprint 연재
+- Summary: Python 실행 환경 확인 실패
+- Artifacts: C:\AleFrontier\phi-worker\blog_generator_app\rule_checks.py
+- Evidence: python --version exit 1: WindowsApps python.exe inaccessible
+### 01:38 KST — VERIFIED
+- Task: 언리얼 Blueprint 연재
+- Summary: Notion 2-10편 및 날짜별 목록 링크, 메타 설명, 라벨, FAQ와 분량 확인
+- Artifacts: https://app.notion.com/p/416ae9408624801ca9e6f11ba62ab697
+- Evidence: Notion read-back: 9 of 9 links and metadata; JavaScript check: FAQ 3 and pre-FAQ 1500+ chars for 9 drafts
+### 02:36 KST — VERIFIED
+- Task: hourly-status-sync
+- Summary: harness_check 통과, verify 통과 (pytest 301+18+1 passed)
+- Evidence: harness_check exit 0; verify exit 0
+### 02:36 KST — MODIFIED
+- Task: hourly-status-sync
+- Summary: PROJECT_STATUS에 11-14 02:11 섹션 추가 (언리얼 Blueprint 연재 Notion 작업 요약), 작업 이벤트 로그 반영
+- Artifacts: PROJECT_STATUS.md,docs/obsidian-updates/WORK_EVENT_LOG.md
