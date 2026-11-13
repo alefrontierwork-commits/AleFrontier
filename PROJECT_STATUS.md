@@ -1,5 +1,50 @@
 # AleFrontier 현재 상태
 
+## 2026-11-13 22:44 시간별 동기화
+- 20:46 실행에서 정리한 아래 변경분은 커밋되지 않은 채 남아 있었다(21:59 다른 자동화 실행은 원격 사전 점검 실패로 스테이징 없이 종료). 이번 실행에서 같은 변경분(Unity 연습 프로젝트 경로 이동 85개 삭제·새 경로 추가, 블로그 문서·프로젝트 패키지·작업 명세, `.gitignore` 캐시 패턴)을 커밋한다. 원격 신규 커밋 없음.
+- 새 경로 안에 중첩 폴더 `Practice_Blog/Unity_Practice/Unity_Practice/`(Assets·ProjectSettings와 IDE 생성 `.csproj`·`.slnx` 포함)가 있다. 캐시 폴더는 `.gitignore` 패턴으로 제외됐다. 중첩 구조가 의도된 것인지는 사용자 확인이 필요하다.
+- 22:58 재실행: 22:44 실행이 준비한 변경분이 여전히 미커밋이어서 같은 변경분을 다시 검증해 커밋한다. 원격 신규 커밋 없음. 미추적 파일 372개에서 비밀정보 패턴과 50MB 초과 파일은 찾지 못했다.
+- 23:56 재실행: 22:44·22:58 실행은 검증·이벤트 기록 후 커밋 전에 멈춰 변경분이 그대로 남아 있었다. 이번 실행에서 커밋·push한다. 원격 신규 커밋 없음. Unity가 자동 생성하는 `.csproj`·`.sln`·`.slnx`는 `.gitignore`에 `Practice_Blog/**/` 패턴으로 추가해 제외했다.
+
+## 2026-11-13 20:46 시간별 동기화
+- 11-12~11-13에 쌓인 미커밋 작업을 이번에 커밋한다: 블로그 2주·50편·첫해 운영 문서(`docs/blog-*-20261116.md`, `docs/naver-template-weekly-plan-20261112.md`), 프로젝트 패키지 3개(`projects/blog-20261116/`, `projects/blog-demand-20261116/`, `projects/robotics-blog-20261116/`), 작업 명세 8개(`specs/tasks/*-20261112.md`, `TASK-BLOG-PROJECTS-20261116.md`), `phi-worker/control_center_profile.json`.
+- Unity 연습 프로젝트를 `Practice_Blog/Unity_Unreal_Practice/`에서 `Practice_Blog/Unity_Practice/`로 옮긴 변경(기존 경로 85개 삭제)을 반영했다. 새 경로의 Unity 캐시(Library·Temp·Logs·UserSettings·.vs 등 약 4만 개)는 `.gitignore`에 `Practice_Blog/**/` 패턴으로 추가해 제외했다.
+- 이전 보류 사유(`ALEFRONTIER_VAULT_LOG_ROOT` 미설정)는 여전하다. 갱신된 자동 작업 지침에 따라 저장소 내부 `docs/obsidian-updates/WORK_EVENT_LOG.md` 기록을 Obsidian 기록으로 보고 커밋을 진행했다.
+
+## 2026-11-12 전담 블로그 발행 빈도 정정
+- 티스토리와 블로그스팟 4곳은 **각각 평일 매일 1편**, 합계 하루 5편·주 25편·2주 50편을 작성·발행 목표로 한다. 기존 10편 표는 채널당 주 1개 프로젝트를 뜻하며 글 10편을 뜻하지 않는다. [50편 주제표](docs/blog-demand-first-50-post-calendar-20261116.md)에 평일별 독립 검색 질문을 정리했다. 아직 50편 원고를 작성하거나 발행하지 않았다.
+
+## 2026-11-12 월 300만 원 반복 수익 기준으로 주제 재선정
+- 전체 블로그 합산 **매월 300만 원 이상**이 1차 수익 목표다. 누적 수익이 아니다. 네이버 일 방문자는 약 100명 안팎이고 다른 전담 블로그는 조회 기반이 사실상 없다. 실제 RPM·검색량·전환율이 없어 목표 달성 시점은 예측하지 않는다.
+- 11/16~11/29의 신규 프로젝트 후보를 검색 문제 해결형으로 재배정했다. [수요 우선 2주 주제표](docs/blog-demand-first-two-week-plan-20261116.md)의 10개 후보는 실측 수요 확인 전 가설이며, 로보틱스 프로젝트·원고 10편은 기술 학습 초안으로 보관한다. 네이버와 워드프레스 운영은 유지한다.
+
+## 2026-11-12 로보틱스 중심 2주 전환
+- 실물 로봇 없이 가상 2륜 차동구동 이동 로봇을 공통 주제로 삼아 2026-11-16~11-29의 전담 블로그 5곳 프로젝트 10개와 한국어 원고 초안 10편을 `projects/robotics-blog-20261116/`에 준비했다. 세부 순서는 `docs/blog-robotics-two-week-plan-20261116.md`를 따른다.
+- Python 로컬 검사 7건과 원고 구조 검사 10편, Unity 에디터 배치 검사, Unreal 5.8 Editor C++ 빌드를 확인했다. Play Mode, UMG 화면, Claude 실제 응답, AWS 배포, ROS 2·Isaac Sim 실연동은 확인하지 않았다. 외부 블로그 발행은 하지 않았다.
+- 아래 `projects/blog-20261116/` 범용 패키지는 이전 기획 기록으로 보존한다. 첫 2주 실제 제작 기준은 로보틱스 패키지와 갱신된 Notion `전체 블로그 관리` 일정이다.
+
+## 2026-11-12 전담 블로그 2주 프로젝트·원고 초안
+- `projects/blog-20261116/`에 티스토리(Anthropic), Unity, NVIDIA, AWS, Unreal 전담 채널의 2주치 프로젝트 10개와 한국어 원고 초안 10편을 준비했다. 프로젝트별 코드·합성 입력·검증 상태는 패키지 `README.md`와 `specs/tasks/TASK-BLOG-PROJECTS-20261116.md`에 기록했다.
+- Python 로컬 검사 7건과 원고 기본 규칙 검사 10편 통과. Unity 저장 기능은 에디터 배치 검사, Unreal C++은 5.8 에디터 모듈 빌드로 확인했다. Claude 모델 응답, AWS 실제 정책·배포, NVIDIA GPU 측정, Unity/Unreal 플레이 검증은 아직 완료되지 않았다. 외부 블로그 발행도 하지 않았다.
+- 기존 `docs/blog-two-week-plan-20261116.md`의 주제표는 초기 기획 기록이며 최신 Notion `전체 블로그 관리` 일정과 이번 프로젝트 패키지가 제작 기준이다. 2주차 NVIDIA 주제는 실제 산출물에 맞춰 행렬 연산 시간 비교로 좁혔다.
+
+## 2026-11-12 블로그 채널 운영 변경
+- 첫해 방향 확정: 2026-11-16~2027-11-15에는 NVIDIA·Unreal·AWS·Anthropic 네 분야의 공식 인정·강사 프로그램에 도전할 기술 글과 커뮤니티 기여 근거를 쌓는다. Unity 블로그의 주간 운영은 유지한다. [첫해 운영안](docs/blog-year1-recognition-plan-20261116.md)은 지원·선발 완료를 뜻하지 않는다.
+- 사용자 추가 제약: 초기 2주는 새 지출 0원으로 시작한다. Claude API 종량제 호출, AWS 리소스 생성, 유료 에셋·라이선스·도메인 구매를 2주 운영안에서 제외했다. Claude·AWS 글은 로컬 검증 범위를 명시하고 NVIDIA는 기존 GPU 유무에 따라 실제 측정 또는 합성 사례를 구분한다.
+- 11/16~11/29 전담 블로그 5곳에 채널별 주 1개씩, 총 10개 작은 프로젝트와 글을 배정한 [2주 운영안](docs/blog-two-week-plan-20261116.md)을 작성했다. 날짜는 게시 후보이며 실제 발행·수익 발생을 뜻하지 않는다. 엔진·GPU 실행 환경과 NVIDIA·Unreal 공개 주소는 착수 전 확인이 필요하다.
+- 추가 목표: 각 전담 블로그에서 개발자 수요가 큰 문제를 주 1개 프로젝트로 구현·검증해 글을 발행한다. 단기 수익은 운영 중인 전체 블로그 합산 월 300만 원 이상, 중기는 지속적인 월 500만 원 이상을 목표로 한다. 중기에는 AWS Hero 등 전담 분야 최상위 앰배서더 도전의 기반을 마련하고, 장기에는 실제 선발 이후 고급 기술 시리즈와 커뮤니티 활동으로 역할을 지속한다. 모두 목표이며 달성·선발 사실이 아니다. 상세 기준은 [블로그 채널 운영 원칙](docs/blog-channel-operating-model.md)에 기록했다.
+- 채널 연결 정정: 티스토리 Anthropic은 `raphaelstory777.tistory.com`, 블로그스팟 1 Unity는 `ochosblogg.blogspot.com`, 블로그스팟 3 AWS는 `raphaelcomsatstation.blogspot.com`을 사용자 제공 주소로 기록했다. 블로그스팟 2 NVIDIA는 Blogger 관리 ID `3808850431409373122`, 블로그스팟 4 Unreal은 관리 ID `8873194940901951088`이다. 네이버 링크는 개인 블로그가 아닌 블로그 홈이다. NVIDIA·Unreal 공개 주소는 미확인. 상세 범위는 [블로그 채널 운영 원칙](docs/blog-channel-operating-model.md)을 따른다.
+- 사용자 최종 정정: 네이버와 WordPress는 기존 방식 유지. 티스토리는 Anthropic·Claude 전담, 블로그스팟 1 Unity, 2 NVIDIA, 3 AWS, 4 Unreal 전담이다. 앞서 기록한 별도 Anthropic 블로그스팟과 번호 미정 NVIDIA 채널은 현재 구성에 없다.
+- 기존 1·2년 차 로드맵과 미발행 초안은 당시 기획 기록으로 보존한다. NVIDIA·Unreal 공개 주소, 기존 초안 재배정은 미확정이며 게시·Notion 변경은 하지 않았다.
+
+## 2026-11-12 00:29 시간별 동기화 (커밋·push 보류)
+- 11-10 커밋 반영: PC1 3시간 자동 스냅샷을 승인 파일 목록 방식으로 제한했다(`phi-worker/approved_snapshot.py`, `specs/tasks/TASK-2026-APPROVED-SNAPSHOT.md`, `phi-worker/SAFE_GIT_SYNC.md`). 런북에서 OneDrive fallback을 없애고 PC마다 `ALEFRONTIER_VAULT_LOG_ROOT`를 직접 설정하도록 바꿨다.
+- 11-11 새벽 작업(이벤트 로그 기준): PC 큐 경로를 `live-20261111` 공유 폴더로 바꾸고 `phi-worker/control_center_profile.json`(새 파일)을 만들었다. 노트북1→데스크톱 큐 테스트 요청 1건이 COMPLETED로 돌아왔다. 샌드박스에서는 `verify.ps1` pytest 9건 오류로 멈췄지만, 일반 PC 환경에서는 통과했다(301+18+1).
+- 보류 사유: 이 PC에 `ALEFRONTIER_VAULT_LOG_ROOT`가 설정돼 있지 않아 `mirror_status_to_obsidian.ps1`이 종료 1로 실패했다. 런북 규칙("do not commit or push an hourly sync")에 따라 이번 실행은 커밋·push하지 않았다. 이 PC에 Vault 경로를 설정해야 다음 동기화에서 커밋할 수 있다.
+- 2026-11-12 22:03 재확인: `ALEFRONTIER_VAULT_LOG_ROOT`(프로세스·User·Machine)와 `ALEFRONTIER_VAULT_LOG_DIR`이 여전히 비어 있어 같은 이유로 커밋·push를 보류했다. 그 사이 블로그 2주 계획·프로젝트 패키지(`projects/*-20261116/`), 작업 명세 8개(`specs/tasks/*-20261112.md`)가 추가됐으나 모두 미커밋 상태다.
+- 2026-11-12 23:13 재확인: Vault 경로 변수 3곳 모두 여전히 비어 있어 커밋·push 보류를 유지했다. 그 사이 추가된 50편 주제표·수요 우선 2주 주제표·Figma 썸네일(`projects/blog-demand-20261116/`)도 미커밋 상태다.
+- 2026-11-13 01:05 재확인: 원격 신규 커밋 없음, 23:43 이후 새 파일 변경 없음. Vault 경로 변수가 여전히 비어 있어 보류를 유지했다.
+
 ## 2026-11-10 13:11 시간별 동기화
 - OneDrive 이전 작업(`specs/tasks/TASK-onedrive-migration-20261109.md`, 진행 중): PC1·연구소 PC 보존 ZIP과 목록이 Google Drive에 도착한 것을 확인했고, 일부 ZIP은 해시를 대조했다. PC2 저장소는 OneDrive 밖으로 옮겼다. 이벤트 기록·상태 미러링 스크립트에 `ALEFRONTIER_VAULT_LOG_ROOT` 지원을 추가했다(`scripts/log_obsidian_event.ps1`, `scripts/mirror_status_to_obsidian.ps1`, `docs/runbook.md`, 테스트 `phi-worker/test_obsidian_vault_root.py`). 실제 환경 변수 전환은 아직 하지 않았고 OneDrive fallback을 유지한다.
 - 실험실 양방향 동기화(`specs/tasks/TASK-lab-bidirectional-sync-20261109.md`): `lab/auto_sync.py`에 fast-forward 수신을 추가하고, 후보 스크립트와 테스트(`lab/auto_sync_bidirectional_candidate.py`)를 추가했다. 세 PC 송수신 확인 기록이 있으며 `lab/sync-preview` 서브모듈 포인터를 갱신했다.

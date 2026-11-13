@@ -1,0 +1,7 @@
+{
+  "FileVersion": 3,
+  "EngineAssociation": "5.8",
+  "Category": "Samples",
+  "Description": "Two-week door and pause HUD teaching sample",
+  "Modules": [{"Name": "BlogProjects", "Type": "Runtime", "LoadingPhase": "Default"}]
+}

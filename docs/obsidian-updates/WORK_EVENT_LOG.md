@@ -47540,3 +47540,2949 @@ This log records observable modification, upload, and verification outcomes; it 
 - Task: hourly-status-sync
 - Summary: 13:11 미커밋 상태 정리분과 OneDrive 이전·실험실 동기화 작업 파일 커밋 준비
 - Artifacts: PROJECT_STATUS.md
+### 18:40 KST — UPLOADED
+- Task: hourly-status-sync
+- Summary: 시간별 동기화 커밋을 origin main에 push
+- Artifacts: PROJECT_STATUS.md
+- Evidence: git push exit 0; remote main 4b5eeb52
+
+## 2026-11-11
+
+### 00:47 KST — MODIFIED
+- Task: PC queue route switch
+- Summary: Saved pre-change backup
+- Artifacts: C:\Users\ahnse\AleFrontier\Data\backups\pc-queue-route-20261111\settings.json
+### 00:47 KST — MODIFIED
+- Task: PC queue route switch
+- Summary: Saved pre-change backup
+- Artifacts: C:\Users\ahnse\AleFrontier\Data\backups\pc-queue-route-20261111\user-environment.json
+### 00:47 KST — MODIFIED
+- Task: PC queue route switch
+- Summary: Saved pre-change backup
+- Artifacts: C:\Users\ahnse\AleFrontier\Data\backups\pc-queue-route-20261111\profile-absence.txt
+### 00:48 KST — MODIFIED
+- Task: PC queue route switch
+- Summary: Changed local Control Center settings queue_root
+- Artifacts: C:\Users\ahnse\AleFrontier\Data\settings.json
+### 00:48 KST — MODIFIED
+- Task: PC queue route switch
+- Summary: Changed user ALEFRONTIER_PC_QUEUE value
+- Artifacts: User environment: ALEFRONTIER_PC_QUEUE
+### 00:48 KST — MODIFIED
+- Task: PC queue route switch
+- Summary: Created local Control Center startup profile with new queue path
+- Artifacts: phi-worker/control_center_profile.json
+### 00:49 KST — MODIFIED
+- Task: PC queue route switch
+- Summary: Saved startup profile with UTF-8 BOM for Windows PowerShell loader
+- Artifacts: phi-worker/control_center_profile.json
+### 00:50 KST — VERIFIED
+- Task: PC queue route switch
+- Summary: Harness check passed
+- Evidence: scripts/harness_check.ps1: 10 required artifacts and policy links verified
+### 00:54 KST — VERIFY_FAILED
+- Task: PC queue route switch
+- Summary: Full verify emitted nine pytest errors and stalled; interrupted for diagnosis
+- Evidence: scripts/verify.ps1: product gate passed; pytest showed EEEEEEEEE then no output for more than three minutes; interrupted with exit code 1
+### 00:56 KST — VERIFIED
+- Task: PC queue route switch
+- Summary: Full verification passed in normal PC context
+- Evidence: scripts/verify.ps1: product gate passed; 301 passed, 18 passed, 1 isolated GUI passed; exit 0
+### 00:56 KST — VERIFY_FAILED
+- Task: PC queue route switch
+- Summary: Final queue count differs from required zero processing
+- Evidence: New queue control state PAUSED; requests files 0; processing files 3
+### 00:59 KST — VERIFIED
+- Task: PC queue route switch
+- Summary: Final new queue state confirmed
+- Evidence: PAUSED; requests 0; IN_PROGRESS 0; processing folder contains 3 old COMPLETED JSON files
+### 01:32 KST — UPLOAD_ATTEMPTED
+- Task: Laptop1 desktop queue connection test
+- Summary: Submitted one approved non-sensitive test request through pc_sync.dispatch_payload
+- Artifacts: \\성찬컴\AleFrontier-PC-Queue\live-20261111\requests\pc-queue-check-20261111-laptop1-desktop-0130.json
+- Evidence: dispatch_payload returned task ID pc-queue-check-20261111-laptop1-desktop-0130
+### 01:33 KST — MODIFIED
+- Task: Laptop1 desktop queue connection test
+- Summary: Created one approved non-sensitive PC queue request
+- Artifacts: \\성찬컴\AleFrontier-PC-Queue\live-20261111\requests\pc-queue-check-20261111-laptop1-desktop-0130.json
+### 01:33 KST — UPLOADED
+- Task: Laptop1 desktop queue connection test
+- Summary: Shared queue accepted request and desktop returned a result
+- Artifacts: \\성찬컴\AleFrontier-PC-Queue\live-20261111\results\pc-queue-check-20261111-laptop1-desktop-0130.json
+- Evidence: Result file for pc-queue-check-20261111-laptop1-desktop-0130 read back with status COMPLETED
+### 01:33 KST — VERIFIED
+- Task: Laptop1 desktop queue connection test
+- Summary: Harness check passed
+- Evidence: scripts/harness_check.ps1: exit 0, 10 required artifacts and policy links verified
+### 01:35 KST — VERIFY_FAILED
+- Task: Laptop1 desktop queue connection test
+- Summary: Sandbox verification showed nine pytest errors and stalled; interrupted
+- Evidence: scripts/verify.ps1: product gate passed; pytest showed EEEEEEEEE then no output for over one minute; interrupted with exit 1
+### 01:37 KST — VERIFIED
+- Task: Laptop1 desktop queue connection test
+- Summary: Full verification passed in normal PC context
+- Evidence: scripts/verify.ps1: exit 0; 301 passed, 18 passed, 1 isolated GUI passed; product gate passed
+
+## 2026-11-12
+
+### 12:35 KST — MODIFIED
+- Task: PC2 SSH 연결
+- Summary: SSH 연결 작업 명세 추가
+- Artifacts: specs/tasks/TASK-SSH-PC2-20261112.md
+### 12:35 KST — MODIFIED
+- Task: PC2 SSH 연결
+- Summary: 관리자 권한 설치 단계 스크립트 준비
+- Artifacts: .test-tmp/ssh-pc2/install_stage.ps1
+### 12:35 KST — VERIFIED
+- Task: PC2 SSH 연결
+- Summary: 설치 단계 스크립트 구문 확인
+- Evidence: PowerShell Parser ParseFile: Parse OK; exit 0
+### 12:46 KST — MODIFIED
+- Task: PC2 SSH 연결
+- Summary: 관리자 권한 SSH 설정 단계 스크립트 준비
+- Artifacts: .test-tmp/ssh-pc2/configure_host.ps1
+### 12:46 KST — VERIFIED
+- Task: PC2 SSH 연결
+- Summary: SSH 설정 스크립트 구문 확인
+- Evidence: PowerShell Parser ParseFile: Parse OK; exit 0
+### 12:46 KST — MODIFIED
+- Task: PC2 SSH 연결
+- Summary: Windows OpenSSH 서버 설치; 서비스 수동·중지, 기본 SSH 방화벽 허용 비활성
+- Artifacts: C:\Windows\System32\OpenSSH\sshd.exe
+### 12:46 KST — VERIFIED
+- Task: PC2 SSH 연결
+- Summary: SSH 서버 설치 후 안전한 대기 상태 확인
+- Evidence: install_receipt.json: staged, sshd Stopped/Manual, default rule False; TCP 22 not listening
+### 12:50 KST — MODIFIED
+- Task: PC2 SSH 연결
+- Summary: 노트북2 공개키를 임시 입력 파일로 저장; 개인키 제외
+- Artifacts: .test-tmp/ssh-pc2/pc2_public_key.pub
+### 12:50 KST — VERIFIED
+- Task: PC2 SSH 연결
+- Summary: 공개키 형식과 사용자 보고 지문 일치
+- Evidence: ssh-keygen -lf: SHA256 fingerprint matched user report; exit 0
+### 12:54 KST — MODIFIED
+- Task: PC2 SSH 연결
+- Summary: SSH 설정·노트북2 공개키·PC2 한정 방화벽 규칙 생성; 서비스 시작 실패 후 규칙 비활성
+- Artifacts: C:\ProgramData\ssh\sshd_config
+### 12:54 KST — VERIFY_FAILED
+- Task: PC2 SSH 연결
+- Summary: SSH 서비스 시작 실패; 안전하게 중단
+- Evidence: configure_host.ps1 exit 1 at Start-Service sshd; sshd Stopped, scoped/default firewall rules False, TCP 22 not listening
+### 12:57 KST — MODIFIED
+- Task: PC2 SSH 연결
+- Summary: SSH 서비스 기동 실패 진단 스크립트 작성
+- Artifacts: .test-tmp/ssh-pc2/debug_sshd.ps1
+### 12:57 KST — VERIFIED
+- Task: PC2 SSH 연결
+- Summary: SSH 진단 스크립트 구문 확인
+- Evidence: PowerShell Parser ParseFile: Parse OK; exit 0
+### 12:58 KST — MODIFIED
+- Task: PC2 SSH 연결
+- Summary: OpenSSH 권한 진단 스크립트 작성
+- Artifacts: .test-tmp/ssh-pc2/inspect_acl.ps1
+### 12:58 KST — VERIFIED
+- Task: PC2 SSH 연결
+- Summary: ACL 진단 스크립트 구문 확인
+- Evidence: PowerShell Parser ParseFile: Parse OK; exit 0
+### 13:02 KST — VERIFIED
+- Task: PC2 SSH 연결
+- Summary: OpenSSH 폴더 ACL 검토
+- Evidence: ACL inspection exit 0: ssh and logs folders give SYSTEM/Administrators full control, no non-admin write; authorized key ACL admin/SYSTEM only
+### 13:05 KST — MODIFIED
+- Task: PC2 SSH 연결
+- Summary: 호스트 키 ACL 제한 후 서비스 재시도 스크립트 작성
+- Artifacts: .test-tmp/ssh-pc2/restrict_host_keys_and_start.ps1
+### 13:05 KST — VERIFIED
+- Task: PC2 SSH 연결
+- Summary: 호스트 키 ACL 재시도 스크립트 구문 확인
+- Evidence: PowerShell Parser ParseFile: Parse OK; exit 0
+### 13:08 KST — VERIFY_FAILED
+- Task: PC2 SSH 연결
+- Summary: 방화벽 사전 검사에서 문자열 인코딩 불일치로 재시도 중단
+- Evidence: restrict_host_keys_and_start.ps1 exit 1 at preflight; sshd Stopped, both firewall rules False
+### 13:08 KST — MODIFIED
+- Task: PC2 SSH 연결
+- Summary: 방화벽 사전 검사에서 인터페이스 이름을 시스템 조회값으로 비교하도록 수정
+- Artifacts: .test-tmp/ssh-pc2/restrict_host_keys_and_start.ps1
+### 13:08 KST — VERIFIED
+- Task: PC2 SSH 연결
+- Summary: 수정된 SSH 재시도 스크립트 구문 확인
+- Evidence: PowerShell Parser ParseFile: Parse OK; exit 0
+### 13:09 KST — VERIFY_FAILED
+- Task: PC2 SSH 연결
+- Summary: 호스트 키 ACL 제한 후 SSH 서비스 시작 재실패
+- Evidence: retry script exit 1 at Start-Service; Windows service error 1067; sshd Stopped, scoped/default firewall rules False
+### 13:10 KST — MODIFIED
+- Task: PC2 SSH 연결
+- Summary: 세 번의 시도와 안전 중단 상태를 작업 기록에 반영
+- Artifacts: specs/tasks/TASK-SSH-PC2-20261112.md
+### 13:10 KST — VERIFIED
+- Task: PC2 SSH 연결
+- Summary: 필수 harness_check 통과
+- Evidence: scripts/harness_check.ps1: exit 0; 10 required artifacts and policy links verified
+### 13:12 KST — VERIFY_FAILED
+- Task: PC2 SSH 연결
+- Summary: 샌드박스 verify에서 Python 테스트 오류 후 중단
+- Evidence: scripts/verify.ps1: product gate passed; pytest printed 9 errors and then stalled; interrupted; exit 1
+### 13:51 KST — VERIFIED
+- Task: PC2 SSH 연결
+- Summary: 일반 Windows 권한 전체 검증 통과
+- Evidence: scripts/verify.ps1 exit 0; product gate; 32 JS tests; 132 formula parity; 301 Python tests; 18 studio tests; 1 isolated GUI test
+### 13:51 KST — VERIFIED
+- Task: PC2 SSH 연결
+- Summary: SSH 노출 차단 상태 최종 확인
+- Evidence: sshd Stopped/Manual; OpenSSH-Server-In-TCP and AleFrontier-PC2-SSH disabled; TCP 22 listener count 0
+### 13:51 KST — MODIFIED
+- Task: PC2 SSH 연결
+- Summary: 검증 결과와 최종 안전 상태를 작업 기록에 반영
+- Artifacts: specs/tasks/TASK-SSH-PC2-20261112.md
+### 14:02 KST — MODIFIED
+- Task: PC2 SSH 연결
+- Summary: SSH 서비스 일회성 로그 진단 스크립트 작성
+- Artifacts: .test-tmp/ssh-pc2/diagnose_service_log.ps1
+### 14:02 KST — VERIFIED
+- Task: PC2 SSH 연결
+- Summary: SSH 로그 진단 스크립트 구문 검사 통과
+- Evidence: PowerShell Parser.ParseFile: 0 syntax errors
+### 14:04 KST — VERIFY_FAILED
+- Task: PC2 SSH 연결
+- Summary: 관리자 승인 취소로 서비스 로그 진단 미실행
+- Evidence: Start-Process RunAs returned user canceled; receipt absent; sshd Stopped; both SSH firewall rules disabled; TCP 22 listener count 0
+### 14:05 KST — MODIFIED
+- Task: PC2 SSH 연결
+- Summary: 원격 UAC 제한과 서비스 진단 증거를 작업 기록에 반영
+- Artifacts: specs/tasks/TASK-SSH-PC2-20261112.md
+### 14:05 KST — VERIFIED
+- Task: PC2 SSH 연결
+- Summary: 추가 진단 기록 후 harness_check 통과
+- Evidence: scripts/harness_check.ps1 exit 0; 10 required artifacts and policy links verified
+### 14:07 KST — VERIFIED
+- Task: PC2 SSH 연결
+- Summary: 추가 진단 기록 후 전체 verify 통과
+- Evidence: scripts/verify.ps1 exit 0; product gate; 32 JS tests; 132 formula parity cases; 301 Python tests; 18 studio tests; 1 isolated GUI test
+### 14:09 KST — VERIFY_FAILED
+- Task: PC2 SSH 연결
+- Summary: 원격 접속 중 관리자 승인 불가로 SSH 진단 중단
+- Evidence: UAC approval unavailable remotely; diagnostic receipt absent; sshd Stopped; both SSH firewall rules disabled; no TCP 22 listener
+### 14:51 KST — MODIFIED
+- Task: PC2 SSH 연결
+- Summary: SYSTEM 계정 SSH 디버그용 임시 스크립트 작성
+- Artifacts: '.test-tmp/ssh-pc2/system_debug_runner.ps1','.test-tmp/ssh-pc2/run_system_debug.ps1'
+### 14:51 KST — VERIFIED
+- Task: PC2 SSH 연결
+- Summary: SYSTEM 디버그 스크립트 구문 검증 통과
+- Evidence: PowerShell Parser.ParseFile: both scripts 0 syntax errors
+### 14:53 KST — MODIFIED
+- Task: PC2 SSH 연결
+- Summary: 호스트 키 소유자 수정과 제한 방화벽 검증 스크립트 작성
+- Artifacts: .test-tmp/ssh-pc2/fix_host_key_owner.ps1
+### 14:53 KST — VERIFIED
+- Task: PC2 SSH 연결
+- Summary: 호스트 키 수정 스크립트 구문 검증 통과
+- Evidence: PowerShell Parser.ParseFile: 0 syntax errors
+### 14:55 KST — VERIFIED
+- Task: PC2 SSH 연결
+- Summary: 호스트 키 소유자 수정 후 SSH 서비스와 방화벽 범위 확인
+- Evidence: sshd Running; key contents unchanged; SYSTEM owns 3 host keys; scoped rule True for 192.168.0.2 to 192.168.0.165:22; default rule False; host key scan fingerprint matched
+### 14:55 KST — MODIFIED
+- Task: PC2 SSH 연결
+- Summary: SSH 서비스 오류 원인과 복구 결과를 작업 기록에 반영
+- Artifacts: specs/tasks/TASK-SSH-PC2-20261112.md
+### 14:56 KST — VERIFIED
+- Task: PC2 SSH 연결
+- Summary: 호스트 서비스 복구 후 harness_check 통과
+- Evidence: scripts/harness_check.ps1 exit 0; 10 required artifacts and policy links verified
+### 15:00 KST — VERIFIED
+- Task: PC2 SSH 연결
+- Summary: 호스트 서비스 복구 후 전체 verify 통과
+- Evidence: scripts/verify.ps1 exit 0; product gate; 32 JS tests; 132 formula parity cases; 301 Python tests; 18 studio tests; 1 isolated GUI test
+### 15:03 KST — MODIFIED
+- Task: PC2 SSH 연결
+- Summary: 노트북2 TCP 22 접속 실패와 호스트 측 진단 결과를 기록
+- Artifacts: specs/tasks/TASK-SSH-PC2-20261112.md
+### 15:03 KST — VERIFY_FAILED
+- Task: PC2 SSH 연결
+- Summary: 노트북2에서 호스트 TCP 22 접속 실패
+- Evidence: User-reported Test-NetConnection 192.168.0.165 -Port 22: TcpTestSucceeded False; host sshd Running and listening with scoped firewall rule enabled
+### 15:03 KST — VERIFIED
+- Task: PC2 SSH 연결
+- Summary: 노트북2 접속 실패 기록 후 harness_check 통과
+- Evidence: scripts/harness_check.ps1 exit 0; 10 required artifacts and policy links verified
+### 15:20 KST — MODIFIED
+- Task: PC2 SSH 연결
+- Summary: 노트북2 Codex 검사 제한과 호스트 원격 실행 준비 상태 기록
+- Artifacts: specs/tasks/TASK-SSH-PC2-20261112.md
+### 15:20 KST — VERIFIED
+- Task: PC2 SSH 연결
+- Summary: 네트워크 진단 기록 후 harness_check 통과
+- Evidence: scripts/harness_check.ps1 exit 0; 10 required artifacts and policy links verified
+### 15:23 KST — VERIFIED
+- Task: PC2 SSH 연결
+- Summary: 노트북2 직접 PowerShell에서 LAN과 SSH TCP 접속 확인
+- Evidence: User-reported direct PowerShell: ping 192.168.0.1 4/4; Test-NetConnection 192.168.0.165:22 TcpTestSucceeded True; SourceAddress 192.168.0.2
+### 15:24 KST — MODIFIED
+- Task: PC2 SSH 연결
+- Summary: 노트북2 직접 TCP 접속 성공을 작업 기록에 반영
+- Artifacts: specs/tasks/TASK-SSH-PC2-20261112.md
+### 15:26 KST — VERIFY_FAILED
+- Task: PC2 SSH 연결
+- Summary: 노트북2 공개키 SSH 로그인 실패
+- Evidence: User-reported SSH command returned Permission denied (publickey); TCP 22 was reachable from 192.168.0.2
+### 15:26 KST — MODIFIED
+- Task: PC2 SSH 연결
+- Summary: 공개키 인증 설정 읽기 전용 관리자 검사 스크립트 작성
+- Artifacts: .test-tmp/ssh-pc2/inspect_auth.ps1
+### 15:26 KST — VERIFIED
+- Task: PC2 SSH 연결
+- Summary: 공개키 인증 검사 스크립트 구문 통과
+- Evidence: PowerShell Parser.ParseFile: 0 syntax errors
+### 15:27 KST — MODIFIED
+- Task: PC2 SSH 연결
+- Summary: 공개키 인증 실패와 서버 측 인증 설정 검증 결과 기록
+- Artifacts: specs/tasks/TASK-SSH-PC2-20261112.md
+### 15:27 KST — VERIFIED
+- Task: PC2 SSH 연결
+- Summary: 공개키 인증 진단 기록 후 harness_check 통과
+- Evidence: scripts/harness_check.ps1 exit 0; 10 required artifacts and policy links verified
+### 15:29 KST — VERIFIED
+- Task: PC2 SSH 연결
+- Summary: 서버 측 공개키 지문·ACL·유효 인증 설정 확인
+- Evidence: admin inspection: PC2 fingerprint match; administrators_authorized_keys SYSTEM/Admin only; sshd -T publickeyauthentication yes, passwordauthentication no, allowusers ahnse, expected authorizedkeysfile
+### 15:32 KST — VERIFIED
+- Task: PC2 SSH 연결
+- Summary: 노트북2 개인키로 현재 PC SSH 로그인 성공
+- Evidence: User-reported interactive SSH login returned remote whoami account; server accepted PC2 public key; no private key or passphrase was transferred
+### 15:33 KST — MODIFIED
+- Task: PC2 SSH 연결
+- Summary: 노트북2 SSH 로그인 성공과 Codex 연결 대기 상태 기록
+- Artifacts: specs/tasks/TASK-SSH-PC2-20261112.md
+### 15:34 KST — VERIFIED
+- Task: PC2 SSH 연결
+- Summary: 노트북2 SSH 별칭으로 현재 PC 로그인 성공
+- Evidence: User-reported ssh alefrontier-pc1 whoami returned remote account name; cmd.exe /c codex --version on host returned codex-cli 0.154.0
+### 15:40 KST — MODIFIED
+- Task: PC2 채팅 접근
+- Summary: 공식 Codex 독립 실행판 설치 스크립트를 실행 없이 보관
+- Artifacts: .test-tmp/ssh-pc2/codex-install.ps1
+### 15:40 KST — VERIFIED
+- Task: PC2 채팅 접근
+- Summary: 공식 Codex 설치 스크립트 서명 검증
+- Evidence: Get-AuthenticodeSignature status Valid; signer OpenAI OpCo, LLC; script inspected for target directories, checksum verification, prompts, and PATH changes
+### 15:41 KST — MODIFIED
+- Task: PC2 채팅 접근
+- Summary: 공식 Codex CLI 독립 실행판 0.167.2 사용자 계정에 설치
+- Artifacts: C:\Users\ahnse\.codex\packages\standalone\current\bin\codex.exe
+### 15:41 KST — VERIFIED
+- Task: PC2 채팅 접근
+- Summary: Codex CLI 독립 실행판 설치 확인
+- Evidence: OpenAI signed installer exit 0; C:\Users\ahnse\.codex\packages\standalone\current\bin\codex.exe --version returned codex-cli 0.167.2; existing npm install preserved
+### 15:45 KST — VERIFY_FAILED
+- Task: PC2 채팅 접근
+- Summary: 노트북2 SSH 통한 Codex 채팅 목록 실행 실패
+- Evidence: User-reported ssh -t alefrontier-pc1 codex resume --all produced an error; exact error pending; no key or passphrase shared
+### 15:49 KST — MODIFIED
+- Task: PC2 채팅 접근
+- Summary: 기기 제어 PIN 불일치와 SSH CLI 기존 채팅 목록 접근 결과 기록
+- Artifacts: specs/tasks/TASK-SSH-PC2-20261112.md
+### 15:49 KST — VERIFIED
+- Task: PC2 채팅 접근
+- Summary: 노트북2 SSH CLI에서 현재 PC 기존 채팅 목록 확인
+- Evidence: User-reported codex resume --all list visible through direct-IP SSH; host OpenSSH event accepted PC2 ED25519 public key at 15:48 KST
+### 15:49 KST — VERIFIED
+- Task: PC2 채팅 접근
+- Summary: CLI 설치와 작업 기록 후 harness_check 통과
+- Evidence: scripts/harness_check.ps1 exit 0; 10 required artifacts and policy links verified
+### 15:51 KST — VERIFIED
+- Task: PC2 채팅 접근
+- Summary: CLI 설치와 채팅 접근 진단 후 전체 verify 통과
+- Evidence: scripts/verify.ps1 exit 0; product gate; 32 JS tests; 132 formula parity cases; 301 Python tests; 18 studio tests; 1 isolated GUI test
+### 15:52 KST — MODIFIED
+- Task: PC2 채팅 접근
+- Summary: 채팅 본문 확인 범위와 앱 업데이트 조회 결과 기록
+- Artifacts: specs/tasks/TASK-SSH-PC2-20261112.md
+### 15:53 KST — VERIFIED
+- Task: PC2 채팅 접근
+- Summary: 현재 PC Codex 앱의 Store 업데이트 없음
+- Evidence: winget upgrade --id 9PLM9XGG6VKS --source msstore returned No available upgrade found; installed app package 26.1106.6628.0
+### 15:53 KST — VERIFIED
+- Task: PC2 채팅 접근
+- Summary: 최종 작업 기록 후 harness_check 통과
+- Evidence: scripts/harness_check.ps1 exit 0; 10 required artifacts and policy links verified; prior scripts/verify.ps1 exit 0 after operational changes
+### 15:56 KST — VERIFY_FAILED
+- Task: PC2 채팅 접근
+- Summary: 노트북2 지정 채팅 ID 원격 명령 인수 오류
+- Evidence: User-reported codex resume <session ID> over ssh -tt returned tip to pass -t as value and closed; no transcript verification; split SSH shell and CLI commands planned
+### 15:59 KST — MODIFIED
+- Task: PC2 채팅 접근
+- Summary: 원격 지정 채팅 명령 실패와 분리 실행 대기 상태 기록
+- Artifacts: specs/tasks/TASK-SSH-PC2-20261112.md
+### 15:59 KST — VERIFIED
+- Task: PC2 채팅 접근
+- Summary: 최종 진단 기록 후 harness_check 통과
+- Evidence: scripts/harness_check.ps1 exit 0; 10 required artifacts and policy links verified; full verify passed earlier after operational changes
+### 16:02 KST — MODIFIED
+- Task: PC2 채팅 접근
+- Summary: 노트북2 원격 셸에서 사용자 실행 Codex npm CLI 업데이트
+- Artifacts: C:\Users\ahnse\AppData\Roaming\npm\node_modules\@openai\codex
+### 16:02 KST — VERIFIED
+- Task: PC2 채팅 접근
+- Summary: npm 업데이트 후 두 CLI 버전 확인
+- Evidence: codex.cmd --version and standalone codex.exe --version both returned codex-cli 0.167.2; git status had no new workspace file changes
+### 16:10 KST — MODIFIED
+- Task: PC2 SSH 채팅 접근
+- Summary: 의도치 않게 추가된 rootloom 훅 신뢰 항목 제거 및 읽기 검증
+- Artifacts: C:\Users\ahnse\.codex\config.toml
+- Evidence: rootloom session_start trust stanza removed; readback passed
+### 16:10 KST — MODIFIED
+- Task: PC2 SSH 채팅 접근
+- Summary: CLI 채팅 본문 확인 범위와 훅 신뢰 복구 사실 기록
+- Artifacts: specs/tasks/TASK-SSH-PC2-20261112.md
+### 16:10 KST — VERIFIED
+- Task: PC2 SSH 채팅 접근
+- Summary: Harness 정책 및 필수 산출물 검사 통과
+- Evidence: powershell -ExecutionPolicy Bypass -File .\scripts\harness_check.ps1: exit 0, 10 required artifacts and policy links
+### 16:12 KST — VERIFY_FAILED
+- Task: PC2 SSH 채팅 접근
+- Summary: 제한된 실행 환경의 전체 검증이 Python 검사 오류에서 중단됨
+- Evidence: powershell -ExecutionPolicy Bypass -File .\scripts\verify.ps1: exit 1 after nine Python test errors; interrupted after no progress
+### 16:14 KST — VERIFIED
+- Task: PC2 SSH 채팅 접근
+- Summary: 전체 저장소 검증 통과
+- Evidence: powershell -ExecutionPolicy Bypass -File .\scripts\verify.ps1 with normal Windows permissions: exit 0; 32 JS, 132 formula parity, 301 Python, 18 studio, 1 isolated GUI test passed
+### 16:53 KST — MODIFIED
+- Task: PC2 앱 채팅 연동
+- Summary: 호스트 페어링 UI 문자 입력 시험과 중복 CLI 데몬 종료 상태 기록
+- Artifacts: specs/tasks/TASK-SSH-PC2-20261112.md
+- Evidence: PC1 app accepted A and b in pairing form; diagnostic daemon stop returned stopped
+### 16:54 KST — VERIFIED
+- Task: PC2 앱 채팅 연동
+- Summary: Harness 검사 통과
+- Evidence: powershell -ExecutionPolicy Bypass -File .\scripts\harness_check.ps1 exit 0, 10 required artifacts and policy links
+### 16:58 KST — VERIFIED
+- Task: PC2 앱 채팅 연동
+- Summary: 저장소 전체 검증 통과
+- Evidence: powershell -ExecutionPolicy Bypass -File .\scripts\verify.ps1 exit 0; 32 JS, 132 formula parity, 301 Python, 18 studio and 1 isolated GUI test passed
+### 17:11 KST — MODIFIED
+- Task: PC2 앱 채팅 연동
+- Summary: 노트북2 페어링 완료 보고와 PC1 Windows 기기 등록 증거 기록
+- Artifacts: specs/tasks/TASK-SSH-PC2-20261112.md
+- Evidence: PC1 Control this PC list shows newly paired Windows NT 10.0 x64 with recent connection
+### 17:11 KST — VERIFIED
+- Task: PC2 앱 채팅 연동
+- Summary: Harness 검사 통과
+- Evidence: powershell -ExecutionPolicy Bypass -File .\scripts\harness_check.ps1 exit 0, 10 required artifacts and policy links
+### 17:12 KST — MODIFIED
+- Task: PC2 앱 채팅 연동
+- Summary: 노트북2 앱의 기존 채팅 제목과 본문 표시 확인을 완료 기록에 반영
+- Artifacts: specs/tasks/TASK-SSH-PC2-20261112.md
+- Evidence: PC2 user confirmed existing host chat titles and prior message bodies visible in desktop app
+### 17:13 KST — VERIFIED
+- Task: PC2 앱 채팅 연동
+- Summary: 연동 완료 후 전체 저장소 검증 통과
+- Evidence: powershell -ExecutionPolicy Bypass -File .\scripts\verify.ps1 exit 0; 32 JS, 132 formula parity, 301 Python, 18 studio, 1 isolated GUI test passed
+### 17:19 KST — MODIFIED
+- Task: PC2 CLI 제외 후 SSH 종료
+- Summary: 승인된 SSH 규칙과 서비스만 비활성화하는 관리자용 임시 명령 준비
+- Artifacts: .test-tmp/ssh-pc2-cleanup/disable_ssh.ps1
+### 17:19 KST — VERIFIED
+- Task: PC2 CLI 제외 후 SSH 종료
+- Summary: 관리자용 명령 PowerShell 구문 검사 통과
+- Evidence: PowerShell Parser.ParseFile on .test-tmp/ssh-pc2-cleanup/disable_ssh.ps1: exit 0, no errors
+### 17:21 KST — MODIFIED
+- Task: PC2 앱 연동 유지, CLI 제외
+- Summary: 승인된 SSH 규칙 비활성화와 서비스 중지 결과를 기록
+- Artifacts: specs/tasks/TASK-SSH-PC2-20261112.md
+- Evidence: Administrator receipt and independent readback: rule False, sshd Stopped, port 22 not listening
+### 17:21 KST — MODIFIED
+- Task: PC2 앱 연동 유지, CLI 제외
+- Summary: SSH 중지 후 노트북2 앱의 기존 채팅 제목과 본문 표시 확인 기록
+- Artifacts: specs/tasks/TASK-SSH-PC2-20261112.md
+- Evidence: PC2 user confirmed app titles and prior messages remain visible after SSH shutdown
+### 17:21 KST — VERIFIED
+- Task: PC2 앱 연동 유지, CLI 제외
+- Summary: Harness 검사 통과
+- Evidence: powershell -ExecutionPolicy Bypass -File .\scripts\harness_check.ps1 exit 0; 10 required artifacts and policy links
+### 17:23 KST — VERIFIED
+- Task: PC2 앱 연동 유지, CLI 제외
+- Summary: SSH 종료 후 저장소 전체 검사 통과
+- Evidence: powershell -ExecutionPolicy Bypass -File .\scripts\verify.ps1 exit 0; 32 JS, 132 formula parity, 301 Python, 18 studio, 1 isolated GUI test passed
+### 17:24 KST — MODIFIED
+- Task: PC2 앱 연동 유지, CLI 제외
+- Summary: 일회용 관리자 명령과 진단 결과 파일 삭제
+- Artifacts: .test-tmp/ssh-pc2-cleanup/
+- Evidence: Temporary admin script and receipt removed; task record retains non-sensitive result
+### 17:25 KST — VERIFIED
+- Task: PC2 앱 연동 유지, CLI 제외
+- Summary: 일회용 관리자 파일 정리 확인
+- Evidence: Test-Path .test-tmp/ssh-pc2-cleanup returned False; git status showed only prior PROJECT_STATUS.md and control_center_profile.json changes plus task record/event log
+### 17:35 KST — MODIFIED
+- Task: 3대 AI 연구소 구축
+- Summary: 이전 SSH 작업의 대상 장비를 Galaxy Book6 Pro 연구소 노트북으로 바로잡음
+- Artifacts: specs/tasks/TASK-SSH-PC2-20261112.md
+- Evidence: Local Win32_ComputerSystem model Galaxy Book6 Pro - PAMB; user confirmed separate desktop device 성찬컴
+### 17:36 KST — MODIFIED
+- Task: 3대 AI 연구소 구축
+- Summary: 실측 장비 구분과 단계별 검증 기준을 새 작업 명세에 기록
+- Artifacts: specs/tasks/TASK-AI-LAB-SETUP-20261112.md
+- Evidence: Research laptop Win32 hardware and WSL smoke checks; desktop mapping confirmed by user
+### 17:36 KST — VERIFIED
+- Task: 3대 AI 연구소 구축
+- Summary: Harness 검사 통과
+- Evidence: powershell -ExecutionPolicy Bypass -File .\scripts\harness_check.ps1 exit 0; 10 required artifacts and policy links
+### 17:38 KST — VERIFIED
+- Task: 3대 AI 연구소 구축
+- Summary: 전체 저장소 검증 통과
+- Evidence: powershell -ExecutionPolicy Bypass -File .\scripts\verify.ps1 exit 0; 32 JS, 132 formula parity, 301 Python, 18 studio, 1 isolated GUI test passed
+### 17:46 KST — MODIFIED
+- Task: 블로그 채널 운영 변경
+- Summary: 현재 채널 배정과 이전 계획의 적용 경계를 갱신
+- Artifacts: docs/blog-channel-operating-model.md
+### 17:47 KST — MODIFIED
+- Task: 블로그 채널 운영 변경
+- Summary: 구 채널 주차표를 과거 기획으로 표시
+- Artifacts: docs/blog-year2-weekly-roadmap.md
+### 17:47 KST — MODIFIED
+- Task: 블로그 채널 운영 변경
+- Summary: 새 블로그 채널 결정을 활성 결정에 기록
+- Artifacts: docs/decisions.md
+### 17:47 KST — MODIFIED
+- Task: 블로그 채널 운영 변경
+- Summary: 블로그 운영 변경과 미확정 항목을 현황에 기록
+- Artifacts: PROJECT_STATUS.md
+### 17:47 KST — MODIFIED
+- Task: 블로그 채널 운영 변경
+- Summary: 변경 범위와 완료 기준 기록
+- Artifacts: specs/tasks/TASK-BLOG-CHANNEL-REALIGNMENT-20261112.md
+### 17:47 KST — VERIFIED
+- Task: 블로그 채널 운영 변경
+- Summary: 필수 아티팩트 및 정책 링크 검사 통과
+- Evidence: scripts/harness_check.ps1: exit 0; 10 required artifacts and policy links verified
+### 17:48 KST — VERIFY_FAILED
+- Task: 블로그 채널 운영 변경
+- Summary: 샌드박스에서 Python 테스트 9건 오류 후 중단
+- Evidence: scripts/verify.ps1: sandbox run exited 1 after 9 pytest errors; rerun in host environment pending
+### 17:50 KST — VERIFIED
+- Task: 블로그 채널 운영 변경
+- Summary: 일반 PC 환경 전체 검증 통과
+- Evidence: scripts/verify.ps1: exit 0; 301 passed; 18 passed and 1 deselected; 1 passed; product gate passed
+### 17:50 KST — MODIFIED
+- Task: 블로그 채널 운영 변경
+- Summary: 검증 결과와 남은 미정 항목을 작업 기록에 추가
+- Artifacts: specs/tasks/TASK-BLOG-CHANNEL-REALIGNMENT-20261112.md
+### 17:57 KST — MODIFIED
+- Task: 블로그 채널 주소 매핑
+- Summary: 채널별 제공 주소와 Blogger 관리 ID, NVIDIA 전담 채널을 반영
+- Artifacts: docs/blog-channel-operating-model.md
+### 17:57 KST — MODIFIED
+- Task: 블로그 채널 주소 매핑
+- Summary: 블로그 주소와 식별자 및 미확인 항목을 현황에 추가
+- Artifacts: PROJECT_STATUS.md
+### 17:57 KST — MODIFIED
+- Task: 블로그 채널 주소 매핑
+- Summary: NVIDIA 전담 채널 결정을 추가
+- Artifacts: docs/decisions.md
+### 17:57 KST — MODIFIED
+- Task: 블로그 채널 주소 매핑
+- Summary: 추가 채널과 주소 확인 범위를 작업 기록에 반영
+- Artifacts: specs/tasks/TASK-BLOG-CHANNEL-REALIGNMENT-20261112.md
+### 17:57 KST — VERIFIED
+- Task: 블로그 채널 주소 매핑
+- Summary: 필수 아티팩트 및 정책 링크 검사 통과
+- Evidence: scripts/harness_check.ps1: exit 0; 10 required artifacts and policy links verified
+### 17:59 KST — VERIFIED
+- Task: 블로그 채널 주소 매핑
+- Summary: 일반 PC 환경 전체 검증 통과
+- Evidence: scripts/verify.ps1: exit 0; 301 passed; 18 passed and 1 deselected; 1 passed; product gate passed
+### 18:03 KST — MODIFIED
+- Task: 블로그 단계별 목표
+- Summary: 단기 중기 장기 목표와 근거 및 수익 집계 범위를 기록
+- Artifacts: docs/blog-channel-operating-model.md
+### 18:03 KST — MODIFIED
+- Task: 블로그 단계별 목표
+- Summary: 블로그 주간 프로젝트와 단계별 수익 목표를 현황에 추가
+- Artifacts: PROJECT_STATUS.md
+### 18:03 KST — MODIFIED
+- Task: 블로그 단계별 목표
+- Summary: 블로그 목표 변경 작업의 범위와 완료 기준 작성
+- Artifacts: specs/tasks/TASK-BLOG-GOALS-20261112.md
+### 18:04 KST — VERIFIED
+- Task: 블로그 단계별 목표
+- Summary: 필수 아티팩트 및 정책 링크 검사 통과
+- Evidence: scripts/harness_check.ps1: exit 0; 10 required artifacts and policy links verified
+### 18:06 KST — VERIFIED
+- Task: 블로그 단계별 목표
+- Summary: 일반 PC 환경 전체 검증 통과
+- Evidence: scripts/verify.ps1: exit 0; 301 passed; 18 passed and 1 deselected; 1 passed; product gate passed
+### 18:06 KST — MODIFIED
+- Task: 블로그 단계별 목표
+- Summary: 검증 결과를 작업 완료 기록에 반영
+- Artifacts: specs/tasks/TASK-BLOG-GOALS-20261112.md
+### 18:34 KST — MODIFIED
+- Task: 전담 블로그 2주 운영안
+- Summary: 6개 전담 채널의 주간 프로젝트 12개와 검증 게시 기준을 작성
+- Artifacts: docs/blog-two-week-plan-20261116.md
+### 18:34 KST — MODIFIED
+- Task: 전담 블로그 2주 운영안
+- Summary: 현행 운영 기준에서 2주 프로젝트 계획 연결
+- Artifacts: docs/blog-channel-operating-model.md
+### 18:34 KST — MODIFIED
+- Task: 전담 블로그 2주 운영안
+- Summary: 11월 16일부터 29일까지 2주 운영안과 실행 게이트 기록
+- Artifacts: PROJECT_STATUS.md
+### 18:34 KST — MODIFIED
+- Task: 전담 블로그 2주 운영안
+- Summary: 2주 계획 작업 범위와 검증 기준 작성
+- Artifacts: specs/tasks/TASK-BLOG-TWO-WEEK-PLAN-20261112.md
+### 18:35 KST — VERIFIED
+- Task: 전담 블로그 2주 운영안
+- Summary: 필수 아티팩트 및 정책 링크 검사 통과
+- Evidence: scripts/harness_check.ps1: exit 0; 10 required artifacts and policy links verified
+### 18:37 KST — VERIFIED
+- Task: 전담 블로그 2주 운영안
+- Summary: 일반 PC 환경 전체 검증 통과
+- Evidence: scripts/verify.ps1: exit 0; 301 passed; 18 passed and 1 deselected; 1 passed; product gate passed
+### 18:37 KST — MODIFIED
+- Task: 전담 블로그 2주 운영안
+- Summary: 검증 결과와 남은 실행 조건을 작업 기록에 반영
+- Artifacts: specs/tasks/TASK-BLOG-TWO-WEEK-PLAN-20261112.md
+### 18:42 KST — MODIFIED
+- Task: 무료 블로그 2주 운영
+- Summary: 새 지출 0원 기준으로 Claude AWS NVIDIA 프로젝트와 검증 범위를 수정
+- Artifacts: docs/blog-two-week-plan-20261116.md
+### 18:42 KST — MODIFIED
+- Task: 무료 블로그 2주 운영
+- Summary: 초기 새 지출 0원 운영 원칙과 로컬 검증 경계를 추가
+- Artifacts: docs/blog-channel-operating-model.md
+### 18:42 KST — MODIFIED
+- Task: 무료 블로그 2주 운영
+- Summary: 무료 시작 제약과 2주 운영안 변경을 현황에 기록
+- Artifacts: PROJECT_STATUS.md
+### 18:42 KST — MODIFIED
+- Task: 무료 블로그 2주 운영
+- Summary: 0원 비용 기준을 완료 조건과 남은 위험에 반영
+- Artifacts: specs/tasks/TASK-BLOG-TWO-WEEK-PLAN-20261112.md
+### 18:43 KST — VERIFIED
+- Task: 무료 블로그 2주 운영
+- Summary: 필수 아티팩트 및 정책 링크 검사 통과
+- Evidence: scripts/harness_check.ps1: exit 0; 10 required artifacts and policy links verified
+### 18:44 KST — VERIFIED
+- Task: 무료 블로그 2주 운영
+- Summary: 일반 PC 환경 전체 검증 통과
+- Evidence: scripts/verify.ps1: exit 0; 301 passed; 18 passed and 1 deselected; 1 passed; product gate passed
+### 19:00 KST — MODIFIED
+- Task: 첫해 4개 분야 앰배서더 목표
+- Summary: 공식 프로그램별 글과 기여 증거 및 1년 단계 계획 작성
+- Artifacts: docs/blog-year1-recognition-plan-20261116.md
+### 19:01 KST — MODIFIED
+- Task: 첫해 4개 분야 앰배서더 목표
+- Summary: 첫해 네 분야 공식 프로그램 근거 축적 방향 연결
+- Artifacts: docs/blog-channel-operating-model.md
+### 19:01 KST — MODIFIED
+- Task: 첫해 4개 분야 앰배서더 목표
+- Summary: 네 분야 1년 목표와 Unity 별도 운영을 현황에 반영
+- Artifacts: PROJECT_STATUS.md
+### 19:01 KST — MODIFIED
+- Task: 첫해 4개 분야 앰배서더 목표
+- Summary: 첫해 네 분야 목표를 활성 결정으로 기록
+- Artifacts: docs/decisions.md
+### 19:01 KST — MODIFIED
+- Task: 첫해 4개 분야 앰배서더 목표
+- Summary: 1년 목표 작업 범위와 검증 기준 작성
+- Artifacts: specs/tasks/TASK-BLOG-YEAR1-RECOGNITION-20261112.md
+### 19:01 KST — VERIFIED
+- Task: 첫해 4개 분야 앰배서더 목표
+- Summary: 필수 아티팩트 및 정책 링크 검사 통과
+- Evidence: scripts/harness_check.ps1: exit 0; 10 required artifacts and policy links verified
+### 19:03 KST — VERIFIED
+- Task: 첫해 4개 분야 앰배서더 목표
+- Summary: 일반 PC 환경 전체 검증 통과
+- Evidence: scripts/verify.ps1: exit 0; 301 passed; 18 passed and 1 deselected; 1 passed; product gate passed
+### 19:03 KST — MODIFIED
+- Task: 첫해 4개 분야 앰배서더 목표
+- Summary: 검증 결과와 프로그램 변동 가능성을 작업 기록에 반영
+- Artifacts: specs/tasks/TASK-BLOG-YEAR1-RECOGNITION-20261112.md
+### 19:09 KST — MODIFIED
+- Task: 블로그 채널 번호 정정
+- Summary: 블로그스팟 1 Unity 2 NVIDIA 3 AWS 4 Unreal 및 티스토리 Anthropic으로 정정
+- Artifacts: docs/blog-channel-operating-model.md
+### 19:09 KST — MODIFIED
+- Task: 블로그 채널 번호 정정
+- Summary: Anthropic 첫해 근거 채널을 티스토리 하나로 정정
+- Artifacts: docs/blog-year1-recognition-plan-20261116.md
+### 19:09 KST — MODIFIED
+- Task: 블로그 채널 번호 정정
+- Summary: 현재 블로그 채널 결정을 사용자 정정에 맞게 변경
+- Artifacts: docs/decisions.md
+### 19:10 KST — MODIFIED
+- Task: 블로그 채널 번호 정정
+- Summary: 2주 계획을 전담 5채널 주 5개 총 10개 프로젝트로 재배정
+- Artifacts: docs/blog-two-week-plan-20261116.md
+### 19:11 KST — MODIFIED
+- Task: 블로그 채널 번호 정정
+- Summary: 최종 채널 번호와 2주 프로젝트 수를 현황에서 정정
+- Artifacts: PROJECT_STATUS.md
+### 19:11 KST — MODIFIED
+- Task: 블로그 채널 번호 정정
+- Summary: 블로그 채널 배정 완료 기준을 사용자 정정에 맞춤
+- Artifacts: specs/tasks/TASK-BLOG-CHANNEL-REALIGNMENT-20261112.md
+### 19:11 KST — MODIFIED
+- Task: 블로그 채널 번호 정정
+- Summary: 2주 계획 완료 기준을 전담 5채널 총 10개 프로젝트로 정정
+- Artifacts: specs/tasks/TASK-BLOG-TWO-WEEK-PLAN-20261112.md
+### 19:12 KST — VERIFIED
+- Task: 블로그 채널 번호 정정
+- Summary: 필수 아티팩트 및 정책 링크 검사 통과
+- Evidence: scripts/harness_check.ps1: exit 0; 10 required artifacts and policy links verified
+### 19:14 KST — VERIFIED
+- Task: 블로그 채널 번호 정정
+- Summary: 일반 PC 환경 전체 검증 통과
+- Evidence: scripts/verify.ps1: exit 0; 301 passed; 18 passed and 1 deselected; 1 passed; product gate passed
+### 19:26 KST — MODIFIED
+- Task: 2주 블로그 프로젝트 제작
+- Summary: 10개 프로젝트 및 원고 초안 작업 명세 추가
+- Artifacts: specs/tasks/TASK-BLOG-PROJECTS-20261116.md
+### 19:27 KST — MODIFIED
+- Task: 2주 블로그 프로젝트 제작
+- Summary: 프로젝트 소스와 합성 입력 추가
+- Artifacts: projects\blog-20261116\aws\iam_review.py
+### 19:27 KST — MODIFIED
+- Task: 2주 블로그 프로젝트 제작
+- Summary: 프로젝트 소스와 합성 입력 추가
+- Artifacts: projects\blog-20261116\aws\policy.json
+### 19:27 KST — MODIFIED
+- Task: 2주 블로그 프로젝트 제작
+- Summary: 프로젝트 소스와 합성 입력 추가
+- Artifacts: projects\blog-20261116\aws\template_check.py
+### 19:27 KST — MODIFIED
+- Task: 2주 블로그 프로젝트 제작
+- Summary: 프로젝트 소스와 합성 입력 추가
+- Artifacts: projects\blog-20261116\aws\template.json
+### 19:27 KST — MODIFIED
+- Task: 2주 블로그 프로젝트 제작
+- Summary: 프로젝트 소스와 합성 입력 추가
+- Artifacts: projects\blog-20261116\claude\checklist.py
+### 19:27 KST — MODIFIED
+- Task: 2주 블로그 프로젝트 제작
+- Summary: 프로젝트 소스와 합성 입력 추가
+- Artifacts: projects\blog-20261116\claude\PROMPT.md
+### 19:27 KST — MODIFIED
+- Task: 2주 블로그 프로젝트 제작
+- Summary: 프로젝트 소스와 합성 입력 추가
+- Artifacts: projects\blog-20261116\claude\review_case.py
+### 19:27 KST — MODIFIED
+- Task: 2주 블로그 프로젝트 제작
+- Summary: 프로젝트 소스와 합성 입력 추가
+- Artifacts: projects\blog-20261116\claude\sample.json
+### 19:27 KST — MODIFIED
+- Task: 2주 블로그 프로젝트 제작
+- Summary: 프로젝트 소스와 합성 입력 추가
+- Artifacts: projects\blog-20261116\nvidia\benchmark.py
+### 19:27 KST — MODIFIED
+- Task: 2주 블로그 프로젝트 제작
+- Summary: 프로젝트 소스와 합성 입력 추가
+- Artifacts: projects\blog-20261116\nvidia\diagnose.py
+### 19:28 KST — MODIFIED
+- Task: 2주 블로그 프로젝트 제작
+- Summary: 로컬 프로젝트 단위검사 추가
+- Artifacts: projects/blog-20261116/test_local_projects.py
+### 19:28 KST — VERIFIED
+- Task: 2주 블로그 프로젝트 제작
+- Summary: 로컬 Python 프로젝트 단위검사 통과
+- Evidence: python -m unittest discover -s projects/blog-20261116 -p test_local_projects.py -v: 6 tests passed
+### 19:29 KST — MODIFIED
+- Task: 2주 블로그 프로젝트 제작
+- Summary: Unity 이동·로컬 저장 예제 추가
+- Artifacts: projects\blog-20261116\unity\README.md
+### 19:29 KST — MODIFIED
+- Task: 2주 블로그 프로젝트 제작
+- Summary: Unity 이동·로컬 저장 예제 추가
+- Artifacts: projects\blog-20261116\unity\Assets\Editor\BlogProjectChecks.cs
+### 19:29 KST — MODIFIED
+- Task: 2주 블로그 프로젝트 제작
+- Summary: Unity 이동·로컬 저장 예제 추가
+- Artifacts: projects\blog-20261116\unity\Assets\Scripts\LocalSave.cs
+### 19:29 KST — MODIFIED
+- Task: 2주 블로그 프로젝트 제작
+- Summary: Unity 이동·로컬 저장 예제 추가
+- Artifacts: projects\blog-20261116\unity\Assets\Scripts\TopDownMover.cs
+### 19:29 KST — MODIFIED
+- Task: 2주 블로그 프로젝트 제작
+- Summary: Unity 이동·로컬 저장 예제 추가
+- Artifacts: projects\blog-20261116\unity\Packages\manifest.json
+### 19:29 KST — MODIFIED
+- Task: 2주 블로그 프로젝트 제작
+- Summary: Unity 이동·로컬 저장 예제 추가
+- Artifacts: projects\blog-20261116\unity\ProjectSettings\ProjectVersion.txt
+### 19:30 KST — MODIFIED
+- Task: 2주 블로그 프로젝트 제작
+- Summary: Unreal 문·일시정지 예제 소스 추가
+- Artifacts: projects\blog-20261116\unreal\.gitignore
+### 19:30 KST — MODIFIED
+- Task: 2주 블로그 프로젝트 제작
+- Summary: Unreal 문·일시정지 예제 소스 추가
+- Artifacts: projects\blog-20261116\unreal\BlogProjects.uproject
+### 19:30 KST — MODIFIED
+- Task: 2주 블로그 프로젝트 제작
+- Summary: Unreal 문·일시정지 예제 소스 추가
+- Artifacts: projects\blog-20261116\unreal\README.md
+### 19:31 KST — MODIFIED
+- Task: 2주 블로그 프로젝트 제작
+- Summary: Unreal 문·일시정지 예제 소스 추가
+- Artifacts: projects\blog-20261116\unreal\Source\BlogProjects.Target.cs
+### 19:31 KST — MODIFIED
+- Task: 2주 블로그 프로젝트 제작
+- Summary: Unreal 문·일시정지 예제 소스 추가
+- Artifacts: projects\blog-20261116\unreal\Source\BlogProjectsEditor.Target.cs
+### 19:31 KST — MODIFIED
+- Task: 2주 블로그 프로젝트 제작
+- Summary: Unreal 문·일시정지 예제 소스 추가
+- Artifacts: projects\blog-20261116\unreal\Source\BlogProjects\BlogDoor.cpp
+### 19:31 KST — MODIFIED
+- Task: 2주 블로그 프로젝트 제작
+- Summary: Unreal 문·일시정지 예제 소스 추가
+- Artifacts: projects\blog-20261116\unreal\Source\BlogProjects\BlogDoor.h
+### 19:31 KST — MODIFIED
+- Task: 2주 블로그 프로젝트 제작
+- Summary: Unreal 문·일시정지 예제 소스 추가
+- Artifacts: projects\blog-20261116\unreal\Source\BlogProjects\BlogPauseController.cpp
+### 19:31 KST — MODIFIED
+- Task: 2주 블로그 프로젝트 제작
+- Summary: Unreal 문·일시정지 예제 소스 추가
+- Artifacts: projects\blog-20261116\unreal\Source\BlogProjects\BlogPauseController.h
+### 19:31 KST — MODIFIED
+- Task: 2주 블로그 프로젝트 제작
+- Summary: Unreal 문·일시정지 예제 소스 추가
+- Artifacts: projects\blog-20261116\unreal\Source\BlogProjects\BlogProjects.Build.cs
+### 19:31 KST — MODIFIED
+- Task: 2주 블로그 프로젝트 제작
+- Summary: Unreal 문·일시정지 예제 소스 추가
+- Artifacts: projects\blog-20261116\unreal\Source\BlogProjects\BlogProjects.cpp
+### 19:31 KST — MODIFIED
+- Task: 2주 블로그 프로젝트 제작
+- Summary: Unity 생성 파일 제외 규칙 추가
+- Artifacts: projects/blog-20261116/unity/.gitignore
+### 19:31 KST — VERIFY_FAILED
+- Task: 2주 블로그 프로젝트 제작
+- Summary: Unreal 에디터 빌드가 샌드박스 ProgramData 접근 거부로 중단
+- Evidence: Build.bat BlogProjectsEditor Win64 Development: exit 1, UnauthorizedAccessException C:\ProgramData\Epic\UnrealBuildAccelerator
+### 19:31 KST — VERIFY_FAILED
+- Task: 2주 블로그 프로젝트 제작
+- Summary: Unreal 타깃 빌드 설정 충돌 확인
+- Evidence: Build.bat BlogProjectsEditor: exit 1, V5 settings conflict with UE 5.8 shared build products
+### 19:31 KST — MODIFIED
+- Task: 2주 블로그 프로젝트 제작
+- Summary: Unreal 5.8 타깃 설정으로 갱신
+- Artifacts: projects\blog-20261116\unreal\Source\BlogProjects.Target.cs
+### 19:31 KST — MODIFIED
+- Task: 2주 블로그 프로젝트 제작
+- Summary: Unreal 5.8 타깃 설정으로 갱신
+- Artifacts: projects\blog-20261116\unreal\Source\BlogProjectsEditor.Target.cs
+### 19:34 KST — VERIFIED
+- Task: 2주 블로그 프로젝트 제작
+- Summary: Unreal 5.8 에디터 모듈 컴파일 통과
+- Evidence: Build.bat BlogProjectsEditor Win64 Development: Result Succeeded, 10 actions
+### 19:38 KST — MODIFIED
+- Task: 2주 블로그 프로젝트 제작
+- Summary: 전담 블로그 원고 초안 또는 검증기 추가
+- Artifacts: projects\blog-20261116\drafts\01-claude-checklist.md
+### 19:38 KST — MODIFIED
+- Task: 2주 블로그 프로젝트 제작
+- Summary: 전담 블로그 원고 초안 또는 검증기 추가
+- Artifacts: projects\blog-20261116\drafts\02-unity-movement.md
+### 19:38 KST — MODIFIED
+- Task: 2주 블로그 프로젝트 제작
+- Summary: 전담 블로그 원고 초안 또는 검증기 추가
+- Artifacts: projects\blog-20261116\drafts\03-nvidia-gpu-check.md
+### 19:38 KST — MODIFIED
+- Task: 2주 블로그 프로젝트 제작
+- Summary: 전담 블로그 원고 초안 또는 검증기 추가
+- Artifacts: projects\blog-20261116\drafts\04-aws-iam.md
+### 19:38 KST — MODIFIED
+- Task: 2주 블로그 프로젝트 제작
+- Summary: 전담 블로그 원고 초안 또는 검증기 추가
+- Artifacts: projects\blog-20261116\drafts\05-unreal-door.md
+### 19:38 KST — MODIFIED
+- Task: 2주 블로그 프로젝트 제작
+- Summary: 전담 블로그 원고 초안 또는 검증기 추가
+- Artifacts: projects\blog-20261116\drafts\06-claude-code-review.md
+### 19:38 KST — MODIFIED
+- Task: 2주 블로그 프로젝트 제작
+- Summary: 전담 블로그 원고 초안 또는 검증기 추가
+- Artifacts: projects\blog-20261116\drafts\07-unity-json-save.md
+### 19:38 KST — MODIFIED
+- Task: 2주 블로그 프로젝트 제작
+- Summary: 전담 블로그 원고 초안 또는 검증기 추가
+- Artifacts: projects\blog-20261116\drafts\08-nvidia-benchmark.md
+### 19:38 KST — MODIFIED
+- Task: 2주 블로그 프로젝트 제작
+- Summary: 전담 블로그 원고 초안 또는 검증기 추가
+- Artifacts: projects\blog-20261116\drafts\09-aws-cloudformation.md
+### 19:38 KST — MODIFIED
+- Task: 2주 블로그 프로젝트 제작
+- Summary: 전담 블로그 원고 초안 또는 검증기 추가
+- Artifacts: projects\blog-20261116\drafts\10-unreal-pause-hud.md
+### 19:38 KST — MODIFIED
+- Task: 2주 블로그 프로젝트 제작
+- Summary: 전담 블로그 원고 초안 또는 검증기 추가
+- Artifacts: projects\blog-20261116\validate_drafts.py
+### 19:39 KST — MODIFIED
+- Task: 2주 블로그 프로젝트 제작
+- Summary: Unity 이동 실습 장면 생성 명령 추가
+- Artifacts: projects/blog-20261116/unity/Assets/Editor/BlogProjectChecks.cs
+### 19:43 KST — MODIFIED
+- Task: 2주 블로그 프로젝트 제작
+- Summary: Unity 에디터 생성 장면·메타데이터 저장
+- Artifacts: projects\blog-20261116\unity\Assets\Editor.meta
+### 19:43 KST — MODIFIED
+- Task: 2주 블로그 프로젝트 제작
+- Summary: Unity 에디터 생성 장면·메타데이터 저장
+- Artifacts: projects\blog-20261116\unity\Assets\Scenes.meta
+### 19:43 KST — MODIFIED
+- Task: 2주 블로그 프로젝트 제작
+- Summary: Unity 에디터 생성 장면·메타데이터 저장
+- Artifacts: projects\blog-20261116\unity\Assets\Scripts.meta
+### 19:43 KST — MODIFIED
+- Task: 2주 블로그 프로젝트 제작
+- Summary: Unity 에디터 생성 장면·메타데이터 저장
+- Artifacts: projects\blog-20261116\unity\Assets\Editor\BlogProjectChecks.cs.meta
+### 19:43 KST — MODIFIED
+- Task: 2주 블로그 프로젝트 제작
+- Summary: Unity 에디터 생성 장면·메타데이터 저장
+- Artifacts: projects\blog-20261116\unity\Assets\Scenes\MovementDemo.unity
+### 19:43 KST — MODIFIED
+- Task: 2주 블로그 프로젝트 제작
+- Summary: Unity 에디터 생성 장면·메타데이터 저장
+- Artifacts: projects\blog-20261116\unity\Assets\Scenes\MovementDemo.unity.meta
+### 19:43 KST — MODIFIED
+- Task: 2주 블로그 프로젝트 제작
+- Summary: Unity 에디터 생성 장면·메타데이터 저장
+- Artifacts: projects\blog-20261116\unity\Assets\Scripts\LocalSave.cs.meta
+### 19:43 KST — MODIFIED
+- Task: 2주 블로그 프로젝트 제작
+- Summary: Unity 에디터 생성 장면·메타데이터 저장
+- Artifacts: projects\blog-20261116\unity\Assets\Scripts\TopDownMover.cs.meta
+### 19:43 KST — VERIFIED
+- Task: 2주 블로그 프로젝트 제작
+- Summary: Unity 장면 생성·저장 배치 실행 완료
+- Evidence: unity-scene.log: BLOG_MOVEMENT_SCENE_CREATED; Exiting batchmode successfully; MovementDemo.unity exists
+### 19:44 KST — MODIFIED
+- Task: 2주 블로그 프로젝트 제작
+- Summary: 원고 및 프로젝트 검증 기록 갱신
+- Artifacts: projects/blog-20261116/README.md
+### 19:44 KST — MODIFIED
+- Task: 2주 블로그 프로젝트 제작
+- Summary: 원고 및 프로젝트 검증 기록 갱신
+- Artifacts: projects/blog-20261116/test_local_projects.py
+### 19:44 KST — MODIFIED
+- Task: 2주 블로그 프로젝트 제작
+- Summary: 원고 및 프로젝트 검증 기록 갱신
+- Artifacts: projects/blog-20261116/drafts/08-nvidia-benchmark.md
+### 19:44 KST — MODIFIED
+- Task: 2주 블로그 프로젝트 제작
+- Summary: 원고 및 프로젝트 검증 기록 갱신
+- Artifacts: specs/tasks/TASK-BLOG-PROJECTS-20261116.md
+### 19:44 KST — MODIFIED
+- Task: 2주 블로그 프로젝트 제작
+- Summary: 원고 및 프로젝트 검증 기록 갱신
+- Artifacts: docs/blog-two-week-plan-20261116.md
+### 19:44 KST — MODIFIED
+- Task: 2주 블로그 프로젝트 제작
+- Summary: Unity 에디터 프로젝트 설정 생성
+- Artifacts: projects\blog-20261116\unity\ProjectSettings\AudioManager.asset
+### 19:44 KST — MODIFIED
+- Task: 2주 블로그 프로젝트 제작
+- Summary: Unity 에디터 프로젝트 설정 생성
+- Artifacts: projects\blog-20261116\unity\ProjectSettings\ClusterInputManager.asset
+### 19:44 KST — MODIFIED
+- Task: 2주 블로그 프로젝트 제작
+- Summary: Unity 에디터 프로젝트 설정 생성
+- Artifacts: projects\blog-20261116\unity\ProjectSettings\DynamicsManager.asset
+### 19:44 KST — MODIFIED
+- Task: 2주 블로그 프로젝트 제작
+- Summary: Unity 에디터 프로젝트 설정 생성
+- Artifacts: projects\blog-20261116\unity\ProjectSettings\EditorBuildSettings.asset
+### 19:44 KST — MODIFIED
+- Task: 2주 블로그 프로젝트 제작
+- Summary: Unity 에디터 프로젝트 설정 생성
+- Artifacts: projects\blog-20261116\unity\ProjectSettings\EditorSettings.asset
+### 19:44 KST — MODIFIED
+- Task: 2주 블로그 프로젝트 제작
+- Summary: Unity 에디터 프로젝트 설정 생성
+- Artifacts: projects\blog-20261116\unity\ProjectSettings\GraphicsSettings.asset
+### 19:44 KST — MODIFIED
+- Task: 2주 블로그 프로젝트 제작
+- Summary: Unity 에디터 프로젝트 설정 생성
+- Artifacts: projects\blog-20261116\unity\ProjectSettings\InputManager.asset
+### 19:44 KST — MODIFIED
+- Task: 2주 블로그 프로젝트 제작
+- Summary: Unity 에디터 프로젝트 설정 생성
+- Artifacts: projects\blog-20261116\unity\ProjectSettings\MemorySettings.asset
+### 19:44 KST — MODIFIED
+- Task: 2주 블로그 프로젝트 제작
+- Summary: Unity 에디터 프로젝트 설정 생성
+- Artifacts: projects\blog-20261116\unity\ProjectSettings\MultiplayerManager.asset
+### 19:44 KST — MODIFIED
+- Task: 2주 블로그 프로젝트 제작
+- Summary: Unity 에디터 프로젝트 설정 생성
+- Artifacts: projects\blog-20261116\unity\ProjectSettings\NavMeshAreas.asset
+### 19:44 KST — MODIFIED
+- Task: 2주 블로그 프로젝트 제작
+- Summary: Unity 에디터 프로젝트 설정 생성
+- Artifacts: projects\blog-20261116\unity\ProjectSettings\Physics2DSettings.asset
+### 19:44 KST — MODIFIED
+- Task: 2주 블로그 프로젝트 제작
+- Summary: Unity 에디터 프로젝트 설정 생성
+- Artifacts: projects\blog-20261116\unity\ProjectSettings\PresetManager.asset
+### 19:44 KST — MODIFIED
+- Task: 2주 블로그 프로젝트 제작
+- Summary: Unity 에디터 프로젝트 설정 생성
+- Artifacts: projects\blog-20261116\unity\ProjectSettings\ProjectSettings.asset
+### 19:44 KST — MODIFIED
+- Task: 2주 블로그 프로젝트 제작
+- Summary: Unity 에디터 프로젝트 설정 생성
+- Artifacts: projects\blog-20261116\unity\ProjectSettings\ProjectVersion.txt
+### 19:44 KST — MODIFIED
+- Task: 2주 블로그 프로젝트 제작
+- Summary: Unity 에디터 프로젝트 설정 생성
+- Artifacts: projects\blog-20261116\unity\ProjectSettings\QualitySettings.asset
+### 19:44 KST — MODIFIED
+- Task: 2주 블로그 프로젝트 제작
+- Summary: Unity 에디터 프로젝트 설정 생성
+- Artifacts: projects\blog-20261116\unity\ProjectSettings\SceneTemplateSettings.json
+### 19:44 KST — MODIFIED
+- Task: 2주 블로그 프로젝트 제작
+- Summary: Unity 에디터 프로젝트 설정 생성
+- Artifacts: projects\blog-20261116\unity\ProjectSettings\TagManager.asset
+### 19:44 KST — MODIFIED
+- Task: 2주 블로그 프로젝트 제작
+- Summary: Unity 에디터 프로젝트 설정 생성
+- Artifacts: projects\blog-20261116\unity\ProjectSettings\TimeManager.asset
+### 19:44 KST — MODIFIED
+- Task: 2주 블로그 프로젝트 제작
+- Summary: Unity 에디터 프로젝트 설정 생성
+- Artifacts: projects\blog-20261116\unity\ProjectSettings\UnityConnectSettings.asset
+### 19:44 KST — MODIFIED
+- Task: 2주 블로그 프로젝트 제작
+- Summary: Unity 에디터 프로젝트 설정 생성
+- Artifacts: projects\blog-20261116\unity\ProjectSettings\VersionControlSettings.asset
+### 19:44 KST — MODIFIED
+- Task: 2주 블로그 프로젝트 제작
+- Summary: Unity 에디터 프로젝트 설정 생성
+- Artifacts: projects\blog-20261116\unity\ProjectSettings\VFXManager.asset
+### 19:44 KST — MODIFIED
+- Task: 2주 블로그 프로젝트 제작
+- Summary: Unity 에디터 프로젝트 설정 생성
+- Artifacts: projects\blog-20261116\unity\Packages\manifest.json
+### 19:44 KST — MODIFIED
+- Task: 2주 블로그 프로젝트 제작
+- Summary: Unity 에디터 프로젝트 설정 생성
+- Artifacts: projects\blog-20261116\unity\Packages\packages-lock.json
+### 19:44 KST — VERIFIED
+- Task: 2주 블로그 프로젝트 제작
+- Summary: 로컬 Python 프로젝트 검사 7건 통과
+- Evidence: python -m unittest discover: 7 tests passed
+### 19:45 KST — VERIFIED
+- Task: 2주 블로그 프로젝트 제작
+- Summary: 블로그 원고 10편 기본 규칙 검사 통과
+- Evidence: validate_drafts.py: 10 drafts passed deterministic checks
+### 19:45 KST — VERIFIED
+- Task: 2주 블로그 프로젝트 제작
+- Summary: Harness 계약 검사 통과
+- Evidence: scripts/harness_check.ps1: exit 0, 10 required artifacts and policy links verified
+### 19:48 KST — VERIFY_FAILED
+- Task: 2주 블로그 프로젝트 제작
+- Summary: 전체 검증이 샌드박스 테스트 오류 후 응답 없이 대기해 중단
+- Evidence: scripts/verify.ps1: product gate passed, pytest showed 9 E then no output for over 2 minutes; interrupted, exit 1
+### 19:52 KST — VERIFIED
+- Task: 2주 블로그 프로젝트 제작
+- Summary: 전체 저장소 검증 일반 환경에서 통과
+- Evidence: scripts/verify.ps1: exit 0; 301 passed, 18 passed and 1 deselected, fresh-process 1 passed; product gate passed
+### 19:52 KST — MODIFIED
+- Task: 2주 블로그 프로젝트 제작
+- Summary: 저장 교체와 입력 검증 보완
+- Artifacts: projects/blog-20261116/unity/Assets/Scripts/LocalSave.cs
+### 19:52 KST — MODIFIED
+- Task: 2주 블로그 프로젝트 제작
+- Summary: 저장 교체와 입력 검증 보완
+- Artifacts: projects/blog-20261116/unity/README.md
+### 19:52 KST — MODIFIED
+- Task: 2주 블로그 프로젝트 제작
+- Summary: 저장 교체와 입력 검증 보완
+- Artifacts: projects/blog-20261116/drafts/07-unity-json-save.md
+### 19:52 KST — MODIFIED
+- Task: 2주 블로그 프로젝트 제작
+- Summary: 저장 교체와 입력 검증 보완
+- Artifacts: projects/blog-20261116/aws/iam_review.py
+### 19:52 KST — MODIFIED
+- Task: 2주 블로그 프로젝트 제작
+- Summary: 저장 교체와 입력 검증 보완
+- Artifacts: projects/blog-20261116/aws/template_check.py
+### 19:52 KST — MODIFIED
+- Task: 2주 블로그 프로젝트 제작
+- Summary: 저장 교체와 입력 검증 보완
+- Artifacts: projects/blog-20261116/test_local_projects.py
+### 20:01 KST — VERIFIED
+- Task: 2주 블로그 프로젝트 제작
+- Summary: Unity 저장 로직 수정 후 배치 검사 통과
+- Evidence: unity-check-final.log: BLOG_PROJECT_CHECKS_PASSED; exit code 0
+### 20:02 KST — MODIFIED
+- Task: 2주 블로그 프로젝트 제작
+- Summary: Notion 일정의 NVIDIA 2주차 제목을 실제 행렬 연산 실습에 맞춤
+- Artifacts: https://app.notion.com/p/3ebae9408624810db8dfe8c63acd828b
+### 20:02 KST — UPLOADED
+- Task: 2주 블로그 프로젝트 제작
+- Summary: Notion 주간 주제를 프로젝트 범위와 맞게 갱신
+- Artifacts: https://app.notion.com/p/3ebae9408624810db8dfe8c63acd828b
+- Evidence: Notion update_page returned page_id 3ebae940-8624-810d-b8df-e8c63acd828b
+### 20:02 KST — MODIFIED
+- Task: 2주 블로그 프로젝트 제작
+- Summary: 프로젝트 제작 결과와 미검증 범위 기록
+- Artifacts: specs/tasks/TASK-BLOG-PROJECTS-20261116.md
+### 20:02 KST — MODIFIED
+- Task: 2주 블로그 프로젝트 제작
+- Summary: 프로젝트 제작 결과와 미검증 범위 기록
+- Artifacts: PROJECT_STATUS.md
+### 20:25 KST — VERIFIED
+- Task: 2주 블로그 프로젝트 제작
+- Summary: 최종 Python 단위검사 통과
+- Evidence: python unittest discover: 7 tests passed
+### 20:25 KST — VERIFIED
+- Task: 2주 블로그 프로젝트 제작
+- Summary: 최종 원고 규칙 검사 통과
+- Evidence: validate_drafts.py: 10 drafts passed deterministic checks
+### 20:25 KST — VERIFIED
+- Task: 2주 블로그 프로젝트 제작
+- Summary: Git diff 공백 오류 검사 통과
+- Evidence: git diff --check: exit 0; line ending warnings only
+### 20:25 KST — VERIFIED
+- Task: 2주 블로그 프로젝트 제작
+- Summary: 최종 Harness 계약 검사 통과
+- Evidence: scripts/harness_check.ps1: exit 0, 10 required artifacts and policy links verified
+### 20:27 KST — VERIFIED
+- Task: 2주 블로그 프로젝트 제작
+- Summary: 최종 저장소 전체 검증 통과
+- Evidence: scripts/verify.ps1: exit 0; product gate passed; 301 passed, 18 passed and 1 deselected, isolated GUI 1 passed
+### 20:27 KST — MODIFIED
+- Task: 2주 블로그 프로젝트 제작
+- Summary: 최종 전체 검증 통과 결과를 작업 기록에 반영
+- Artifacts: specs/tasks/TASK-BLOG-PROJECTS-20261116.md
+### 20:28 KST — MODIFIED
+- Task: 2주 블로그 프로젝트 제작
+- Summary: 티스토리 원고 메타 문장 명시
+- Artifacts: projects/blog-20261116/drafts/01-claude-checklist.md
+### 20:28 KST — MODIFIED
+- Task: 2주 블로그 프로젝트 제작
+- Summary: 티스토리 원고 메타 문장 명시
+- Artifacts: projects/blog-20261116/drafts/06-claude-code-review.md
+### 20:28 KST — VERIFIED
+- Task: 2주 블로그 프로젝트 제작
+- Summary: 메타 문장 추가 후 원고 10편 검사 통과
+- Evidence: validate_drafts.py: 10 drafts passed deterministic checks
+### 20:34 KST — MODIFIED
+- Task: 로보틱스 2주 블로그 재구성
+- Summary: 가상 이동 로봇 중심의 새 작업 명세·일정 저장
+- Artifacts: specs/tasks/TASK-ROBOTICS-BLOG-TWO-WEEK-20261112.md
+### 20:34 KST — MODIFIED
+- Task: 로보틱스 2주 블로그 재구성
+- Summary: 가상 이동 로봇 중심의 새 작업 명세·일정 저장
+- Artifacts: docs/blog-robotics-two-week-plan-20261116.md
+### 20:37 KST — MODIFIED
+- Task: 로보틱스 2주 블로그 재구성
+- Summary: 가상 로봇 안전·Isaac 준비·텔레메트리 예제 추가
+- Artifacts: projects\robotics-blog-20261116\robot_core.py
+### 20:37 KST — MODIFIED
+- Task: 로보틱스 2주 블로그 재구성
+- Summary: 가상 로봇 안전·Isaac 준비·텔레메트리 예제 추가
+- Artifacts: projects\robotics-blog-20261116\test_robotics.py
+### 20:37 KST — MODIFIED
+- Task: 로보틱스 2주 블로그 재구성
+- Summary: 가상 로봇 안전·Isaac 준비·텔레메트리 예제 추가
+- Artifacts: projects\robotics-blog-20261116\aws\replay_queue.py
+### 20:37 KST — MODIFIED
+- Task: 로보틱스 2주 블로그 재구성
+- Summary: 가상 로봇 안전·Isaac 준비·텔레메트리 예제 추가
+- Artifacts: projects\robotics-blog-20261116\aws\replay_sample.jsonl
+### 20:37 KST — MODIFIED
+- Task: 로보틱스 2주 블로그 재구성
+- Summary: 가상 로봇 안전·Isaac 준비·텔레메트리 예제 추가
+- Artifacts: projects\robotics-blog-20261116\aws\telemetry_sample.json
+### 20:37 KST — MODIFIED
+- Task: 로보틱스 2주 블로그 재구성
+- Summary: 가상 로봇 안전·Isaac 준비·텔레메트리 예제 추가
+- Artifacts: projects\robotics-blog-20261116\aws\telemetry.py
+### 20:37 KST — MODIFIED
+- Task: 로보틱스 2주 블로그 재구성
+- Summary: 가상 로봇 안전·Isaac 준비·텔레메트리 예제 추가
+- Artifacts: projects\robotics-blog-20261116\claude\checklist.py
+### 20:37 KST — MODIFIED
+- Task: 로보틱스 2주 블로그 재구성
+- Summary: 가상 로봇 안전·Isaac 준비·텔레메트리 예제 추가
+- Artifacts: projects\robotics-blog-20261116\claude\fault_review.py
+### 20:37 KST — MODIFIED
+- Task: 로보틱스 2주 블로그 재구성
+- Summary: 가상 로봇 안전·Isaac 준비·텔레메트리 예제 추가
+- Artifacts: projects\robotics-blog-20261116\claude\PROMPT.md
+### 20:37 KST — MODIFIED
+- Task: 로보틱스 2주 블로그 재구성
+- Summary: 가상 로봇 안전·Isaac 준비·텔레메트리 예제 추가
+- Artifacts: projects\robotics-blog-20261116\claude\requirements.json
+### 20:37 KST — MODIFIED
+- Task: 로보틱스 2주 블로그 재구성
+- Summary: 가상 로봇 안전·Isaac 준비·텔레메트리 예제 추가
+- Artifacts: projects\robotics-blog-20261116\nvidia\isaac_readiness.py
+### 20:37 KST — MODIFIED
+- Task: 로보틱스 2주 블로그 재구성
+- Summary: 가상 로봇 안전·Isaac 준비·텔레메트리 예제 추가
+- Artifacts: projects\robotics-blog-20261116\nvidia\ros_contract.py
+### 20:37 KST — MODIFIED
+- Task: 로보틱스 2주 블로그 재구성
+- Summary: 가상 로봇 안전·Isaac 준비·텔레메트리 예제 추가
+- Artifacts: projects\robotics-blog-20261116\nvidia\ros_messages.json
+### 20:37 KST — VERIFIED
+- Task: 로보틱스 2주 블로그 재구성
+- Summary: 로컬 로보틱스 단위검사 통과
+- Evidence: python unittest discover: 7 tests passed
+### 20:39 KST — MODIFIED
+- Task: 로보틱스 2주 블로그 재구성
+- Summary: Unity 가상 이동 로봇 소스·검사 추가
+- Artifacts: projects\robotics-blog-20261116\unity\.gitignore
+### 20:39 KST — MODIFIED
+- Task: 로보틱스 2주 블로그 재구성
+- Summary: Unity 가상 이동 로봇 소스·검사 추가
+- Artifacts: projects\robotics-blog-20261116\unity\README.md
+### 20:39 KST — MODIFIED
+- Task: 로보틱스 2주 블로그 재구성
+- Summary: Unity 가상 이동 로봇 소스·검사 추가
+- Artifacts: projects\robotics-blog-20261116\unity\Assets\Editor\RobotProjectChecks.cs
+### 20:39 KST — MODIFIED
+- Task: 로보틱스 2주 블로그 재구성
+- Summary: Unity 가상 이동 로봇 소스·검사 추가
+- Artifacts: projects\robotics-blog-20261116\unity\Assets\Scripts\RoverDemo.cs
+### 20:39 KST — MODIFIED
+- Task: 로보틱스 2주 블로그 재구성
+- Summary: Unity 가상 이동 로봇 소스·검사 추가
+- Artifacts: projects\robotics-blog-20261116\unity\Assets\Scripts\RoverMath.cs
+### 20:39 KST — MODIFIED
+- Task: 로보틱스 2주 블로그 재구성
+- Summary: Unity 가상 이동 로봇 소스·검사 추가
+- Artifacts: projects\robotics-blog-20261116\unity\Assets\Scripts\RoverSafety.cs
+### 20:39 KST — MODIFIED
+- Task: 로보틱스 2주 블로그 재구성
+- Summary: Unity 가상 이동 로봇 소스·검사 추가
+- Artifacts: projects\robotics-blog-20261116\unity\Packages\manifest.json
+### 20:39 KST — MODIFIED
+- Task: 로보틱스 2주 블로그 재구성
+- Summary: Unity 가상 이동 로봇 소스·검사 추가
+- Artifacts: projects\robotics-blog-20261116\unity\ProjectSettings\ProjectVersion.txt
+### 20:40 KST — MODIFIED
+- Task: 로보틱스 2주 블로그 재구성
+- Summary: Unity 에디터 장면·프로젝트 설정 저장
+- Artifacts: projects\robotics-blog-20261116\unity\Assets\Editor.meta
+### 20:40 KST — MODIFIED
+- Task: 로보틱스 2주 블로그 재구성
+- Summary: Unity 에디터 장면·프로젝트 설정 저장
+- Artifacts: projects\robotics-blog-20261116\unity\Assets\Scenes.meta
+### 20:40 KST — MODIFIED
+- Task: 로보틱스 2주 블로그 재구성
+- Summary: Unity 에디터 장면·프로젝트 설정 저장
+- Artifacts: projects\robotics-blog-20261116\unity\Assets\Scripts.meta
+### 20:40 KST — MODIFIED
+- Task: 로보틱스 2주 블로그 재구성
+- Summary: Unity 에디터 장면·프로젝트 설정 저장
+- Artifacts: projects\robotics-blog-20261116\unity\Assets\Editor\RobotProjectChecks.cs.meta
+### 20:40 KST — MODIFIED
+- Task: 로보틱스 2주 블로그 재구성
+- Summary: Unity 에디터 장면·프로젝트 설정 저장
+- Artifacts: projects\robotics-blog-20261116\unity\Assets\Scenes\RobotDemo.unity
+### 20:40 KST — MODIFIED
+- Task: 로보틱스 2주 블로그 재구성
+- Summary: Unity 에디터 장면·프로젝트 설정 저장
+- Artifacts: projects\robotics-blog-20261116\unity\Assets\Scenes\RobotDemo.unity.meta
+### 20:40 KST — MODIFIED
+- Task: 로보틱스 2주 블로그 재구성
+- Summary: Unity 에디터 장면·프로젝트 설정 저장
+- Artifacts: projects\robotics-blog-20261116\unity\Assets\Scripts\RoverDemo.cs.meta
+### 20:40 KST — MODIFIED
+- Task: 로보틱스 2주 블로그 재구성
+- Summary: Unity 에디터 장면·프로젝트 설정 저장
+- Artifacts: projects\robotics-blog-20261116\unity\Assets\Scripts\RoverMath.cs.meta
+### 20:40 KST — MODIFIED
+- Task: 로보틱스 2주 블로그 재구성
+- Summary: Unity 에디터 장면·프로젝트 설정 저장
+- Artifacts: projects\robotics-blog-20261116\unity\Assets\Scripts\RoverSafety.cs.meta
+### 20:40 KST — MODIFIED
+- Task: 로보틱스 2주 블로그 재구성
+- Summary: Unity 에디터 장면·프로젝트 설정 저장
+- Artifacts: projects\robotics-blog-20261116\unity\Packages\manifest.json
+### 20:40 KST — MODIFIED
+- Task: 로보틱스 2주 블로그 재구성
+- Summary: Unity 에디터 장면·프로젝트 설정 저장
+- Artifacts: projects\robotics-blog-20261116\unity\Packages\packages-lock.json
+### 20:40 KST — MODIFIED
+- Task: 로보틱스 2주 블로그 재구성
+- Summary: Unity 에디터 장면·프로젝트 설정 저장
+- Artifacts: projects\robotics-blog-20261116\unity\ProjectSettings\AudioManager.asset
+### 20:40 KST — MODIFIED
+- Task: 로보틱스 2주 블로그 재구성
+- Summary: Unity 에디터 장면·프로젝트 설정 저장
+- Artifacts: projects\robotics-blog-20261116\unity\ProjectSettings\ClusterInputManager.asset
+### 20:40 KST — MODIFIED
+- Task: 로보틱스 2주 블로그 재구성
+- Summary: Unity 에디터 장면·프로젝트 설정 저장
+- Artifacts: projects\robotics-blog-20261116\unity\ProjectSettings\DynamicsManager.asset
+### 20:40 KST — MODIFIED
+- Task: 로보틱스 2주 블로그 재구성
+- Summary: Unity 에디터 장면·프로젝트 설정 저장
+- Artifacts: projects\robotics-blog-20261116\unity\ProjectSettings\EditorBuildSettings.asset
+### 20:40 KST — MODIFIED
+- Task: 로보틱스 2주 블로그 재구성
+- Summary: Unity 에디터 장면·프로젝트 설정 저장
+- Artifacts: projects\robotics-blog-20261116\unity\ProjectSettings\EditorSettings.asset
+### 20:40 KST — MODIFIED
+- Task: 로보틱스 2주 블로그 재구성
+- Summary: Unity 에디터 장면·프로젝트 설정 저장
+- Artifacts: projects\robotics-blog-20261116\unity\ProjectSettings\GraphicsSettings.asset
+### 20:40 KST — MODIFIED
+- Task: 로보틱스 2주 블로그 재구성
+- Summary: Unity 에디터 장면·프로젝트 설정 저장
+- Artifacts: projects\robotics-blog-20261116\unity\ProjectSettings\InputManager.asset
+### 20:40 KST — MODIFIED
+- Task: 로보틱스 2주 블로그 재구성
+- Summary: Unity 에디터 장면·프로젝트 설정 저장
+- Artifacts: projects\robotics-blog-20261116\unity\ProjectSettings\MemorySettings.asset
+### 20:40 KST — MODIFIED
+- Task: 로보틱스 2주 블로그 재구성
+- Summary: Unity 에디터 장면·프로젝트 설정 저장
+- Artifacts: projects\robotics-blog-20261116\unity\ProjectSettings\MultiplayerManager.asset
+### 20:40 KST — MODIFIED
+- Task: 로보틱스 2주 블로그 재구성
+- Summary: Unity 에디터 장면·프로젝트 설정 저장
+- Artifacts: projects\robotics-blog-20261116\unity\ProjectSettings\NavMeshAreas.asset
+### 20:40 KST — MODIFIED
+- Task: 로보틱스 2주 블로그 재구성
+- Summary: Unity 에디터 장면·프로젝트 설정 저장
+- Artifacts: projects\robotics-blog-20261116\unity\ProjectSettings\Physics2DSettings.asset
+### 20:40 KST — MODIFIED
+- Task: 로보틱스 2주 블로그 재구성
+- Summary: Unity 에디터 장면·프로젝트 설정 저장
+- Artifacts: projects\robotics-blog-20261116\unity\ProjectSettings\PresetManager.asset
+### 20:40 KST — MODIFIED
+- Task: 로보틱스 2주 블로그 재구성
+- Summary: Unity 에디터 장면·프로젝트 설정 저장
+- Artifacts: projects\robotics-blog-20261116\unity\ProjectSettings\ProjectSettings.asset
+### 20:40 KST — MODIFIED
+- Task: 로보틱스 2주 블로그 재구성
+- Summary: Unity 에디터 장면·프로젝트 설정 저장
+- Artifacts: projects\robotics-blog-20261116\unity\ProjectSettings\ProjectVersion.txt
+### 20:40 KST — MODIFIED
+- Task: 로보틱스 2주 블로그 재구성
+- Summary: Unity 에디터 장면·프로젝트 설정 저장
+- Artifacts: projects\robotics-blog-20261116\unity\ProjectSettings\QualitySettings.asset
+### 20:40 KST — MODIFIED
+- Task: 로보틱스 2주 블로그 재구성
+- Summary: Unity 에디터 장면·프로젝트 설정 저장
+- Artifacts: projects\robotics-blog-20261116\unity\ProjectSettings\SceneTemplateSettings.json
+### 20:40 KST — MODIFIED
+- Task: 로보틱스 2주 블로그 재구성
+- Summary: Unity 에디터 장면·프로젝트 설정 저장
+- Artifacts: projects\robotics-blog-20261116\unity\ProjectSettings\TagManager.asset
+### 20:40 KST — MODIFIED
+- Task: 로보틱스 2주 블로그 재구성
+- Summary: Unity 에디터 장면·프로젝트 설정 저장
+- Artifacts: projects\robotics-blog-20261116\unity\ProjectSettings\TimeManager.asset
+### 20:40 KST — MODIFIED
+- Task: 로보틱스 2주 블로그 재구성
+- Summary: Unity 에디터 장면·프로젝트 설정 저장
+- Artifacts: projects\robotics-blog-20261116\unity\ProjectSettings\UnityConnectSettings.asset
+### 20:40 KST — MODIFIED
+- Task: 로보틱스 2주 블로그 재구성
+- Summary: Unity 에디터 장면·프로젝트 설정 저장
+- Artifacts: projects\robotics-blog-20261116\unity\ProjectSettings\VersionControlSettings.asset
+### 20:40 KST — MODIFIED
+- Task: 로보틱스 2주 블로그 재구성
+- Summary: Unity 에디터 장면·프로젝트 설정 저장
+- Artifacts: projects\robotics-blog-20261116\unity\ProjectSettings\VFXManager.asset
+### 20:40 KST — VERIFIED
+- Task: 로보틱스 2주 블로그 재구성
+- Summary: Unity 로봇 장면 생성과 에디터 수치 검사 통과
+- Evidence: scene.log ROBOT_UNITY_SCENE_CREATED; check.log ROBOT_UNITY_CHECKS_PASSED; both batchmode exited successfully
+### 20:41 KST — MODIFIED
+- Task: 로보틱스 2주 블로그 재구성
+- Summary: Unreal 장애물 센서·비상정지 소스 추가
+- Artifacts: projects\robotics-blog-20261116\unreal\.gitignore
+### 20:41 KST — MODIFIED
+- Task: 로보틱스 2주 블로그 재구성
+- Summary: Unreal 장애물 센서·비상정지 소스 추가
+- Artifacts: projects\robotics-blog-20261116\unreal\README.md
+### 20:41 KST — MODIFIED
+- Task: 로보틱스 2주 블로그 재구성
+- Summary: Unreal 장애물 센서·비상정지 소스 추가
+- Artifacts: projects\robotics-blog-20261116\unreal\RobotBlog.uproject
+### 20:41 KST — MODIFIED
+- Task: 로보틱스 2주 블로그 재구성
+- Summary: Unreal 장애물 센서·비상정지 소스 추가
+- Artifacts: projects\robotics-blog-20261116\unreal\Source\RobotBlog.Target.cs
+### 20:41 KST — MODIFIED
+- Task: 로보틱스 2주 블로그 재구성
+- Summary: Unreal 장애물 센서·비상정지 소스 추가
+- Artifacts: projects\robotics-blog-20261116\unreal\Source\RobotBlogEditor.Target.cs
+### 20:41 KST — MODIFIED
+- Task: 로보틱스 2주 블로그 재구성
+- Summary: Unreal 장애물 센서·비상정지 소스 추가
+- Artifacts: projects\robotics-blog-20261116\unreal\Source\RobotBlog\RobotBlog.Build.cs
+### 20:41 KST — MODIFIED
+- Task: 로보틱스 2주 블로그 재구성
+- Summary: Unreal 장애물 센서·비상정지 소스 추가
+- Artifacts: projects\robotics-blog-20261116\unreal\Source\RobotBlog\RobotBlog.cpp
+### 20:41 KST — MODIFIED
+- Task: 로보틱스 2주 블로그 재구성
+- Summary: Unreal 장애물 센서·비상정지 소스 추가
+- Artifacts: projects\robotics-blog-20261116\unreal\Source\RobotBlog\RobotObstacleSensor.cpp
+### 20:41 KST — MODIFIED
+- Task: 로보틱스 2주 블로그 재구성
+- Summary: Unreal 장애물 센서·비상정지 소스 추가
+- Artifacts: projects\robotics-blog-20261116\unreal\Source\RobotBlog\RobotObstacleSensor.h
+### 20:41 KST — MODIFIED
+- Task: 로보틱스 2주 블로그 재구성
+- Summary: Unreal 장애물 센서·비상정지 소스 추가
+- Artifacts: projects\robotics-blog-20261116\unreal\Source\RobotBlog\RobotStopController.cpp
+### 20:41 KST — MODIFIED
+- Task: 로보틱스 2주 블로그 재구성
+- Summary: Unreal 장애물 센서·비상정지 소스 추가
+- Artifacts: projects\robotics-blog-20261116\unreal\Source\RobotBlog\RobotStopController.h
+### 20:43 KST — VERIFIED
+- Task: 로보틱스 2주 블로그 재구성
+- Summary: Unreal 5.8 로봇 모듈 컴파일 통과
+- Evidence: Build.bat RobotBlogEditor Win64 Development: Result Succeeded, 10 actions
+### 20:51 KST — MODIFIED
+- Task: 로보틱스 2주 전담 블로그 재구성
+- Summary: 로보틱스 프로젝트 및 원고 산출물 저장
+- Artifacts: PROJECT_STATUS.md
+### 20:51 KST — MODIFIED
+- Task: 로보틱스 2주 전담 블로그 재구성
+- Summary: 로보틱스 프로젝트 및 원고 산출물 저장
+- Artifacts: docs/blog-two-week-plan-20261116.md
+### 20:51 KST — MODIFIED
+- Task: 로보틱스 2주 전담 블로그 재구성
+- Summary: 로보틱스 프로젝트 및 원고 산출물 저장
+- Artifacts: docs/blog-robotics-two-week-plan-20261116.md
+### 20:51 KST — MODIFIED
+- Task: 로보틱스 2주 전담 블로그 재구성
+- Summary: 로보틱스 프로젝트 및 원고 산출물 저장
+- Artifacts: specs/tasks/TASK-ROBOTICS-BLOG-TWO-WEEK-20261112.md
+### 20:51 KST — MODIFIED
+- Task: 로보틱스 2주 전담 블로그 재구성
+- Summary: 로보틱스 프로젝트 및 원고 산출물 저장
+- Artifacts: projects\robotics-blog-20261116\README.md
+### 20:51 KST — MODIFIED
+- Task: 로보틱스 2주 전담 블로그 재구성
+- Summary: 로보틱스 프로젝트 및 원고 산출물 저장
+- Artifacts: projects\robotics-blog-20261116\robot_core.py
+### 20:51 KST — MODIFIED
+- Task: 로보틱스 2주 전담 블로그 재구성
+- Summary: 로보틱스 프로젝트 및 원고 산출물 저장
+- Artifacts: projects\robotics-blog-20261116\test_robotics.py
+### 20:52 KST — MODIFIED
+- Task: 로보틱스 2주 전담 블로그 재구성
+- Summary: 로보틱스 프로젝트 및 원고 산출물 저장
+- Artifacts: projects\robotics-blog-20261116\validate_drafts.py
+### 20:52 KST — MODIFIED
+- Task: 로보틱스 2주 전담 블로그 재구성
+- Summary: 로보틱스 프로젝트 및 원고 산출물 저장
+- Artifacts: projects\robotics-blog-20261116\aws\replay_queue.py
+### 20:52 KST — MODIFIED
+- Task: 로보틱스 2주 전담 블로그 재구성
+- Summary: 로보틱스 프로젝트 및 원고 산출물 저장
+- Artifacts: projects\robotics-blog-20261116\aws\replay_sample.jsonl
+### 20:52 KST — MODIFIED
+- Task: 로보틱스 2주 전담 블로그 재구성
+- Summary: 로보틱스 프로젝트 및 원고 산출물 저장
+- Artifacts: projects\robotics-blog-20261116\aws\telemetry_sample.json
+### 20:52 KST — MODIFIED
+- Task: 로보틱스 2주 전담 블로그 재구성
+- Summary: 로보틱스 프로젝트 및 원고 산출물 저장
+- Artifacts: projects\robotics-blog-20261116\aws\telemetry.py
+### 20:52 KST — MODIFIED
+- Task: 로보틱스 2주 전담 블로그 재구성
+- Summary: 로보틱스 프로젝트 및 원고 산출물 저장
+- Artifacts: projects\robotics-blog-20261116\claude\checklist.py
+### 20:52 KST — MODIFIED
+- Task: 로보틱스 2주 전담 블로그 재구성
+- Summary: 로보틱스 프로젝트 및 원고 산출물 저장
+- Artifacts: projects\robotics-blog-20261116\claude\fault_review.py
+### 20:52 KST — MODIFIED
+- Task: 로보틱스 2주 전담 블로그 재구성
+- Summary: 로보틱스 프로젝트 및 원고 산출물 저장
+- Artifacts: projects\robotics-blog-20261116\claude\PROMPT.md
+### 20:52 KST — MODIFIED
+- Task: 로보틱스 2주 전담 블로그 재구성
+- Summary: 로보틱스 프로젝트 및 원고 산출물 저장
+- Artifacts: projects\robotics-blog-20261116\claude\requirements.json
+### 20:52 KST — MODIFIED
+- Task: 로보틱스 2주 전담 블로그 재구성
+- Summary: 로보틱스 프로젝트 및 원고 산출물 저장
+- Artifacts: projects\robotics-blog-20261116\drafts\01-claude-robot-safety.md
+### 20:52 KST — MODIFIED
+- Task: 로보틱스 2주 전담 블로그 재구성
+- Summary: 로보틱스 프로젝트 및 원고 산출물 저장
+- Artifacts: projects\robotics-blog-20261116\drafts\02-unity-differential-drive.md
+### 20:52 KST — MODIFIED
+- Task: 로보틱스 2주 전담 블로그 재구성
+- Summary: 로보틱스 프로젝트 및 원고 산출물 저장
+- Artifacts: projects\robotics-blog-20261116\drafts\03-nvidia-isaac-readiness.md
+### 20:52 KST — MODIFIED
+- Task: 로보틱스 2주 전담 블로그 재구성
+- Summary: 로보틱스 프로젝트 및 원고 산출물 저장
+- Artifacts: projects\robotics-blog-20261116\drafts\04-aws-telemetry.md
+### 20:52 KST — MODIFIED
+- Task: 로보틱스 2주 전담 블로그 재구성
+- Summary: 로보틱스 프로젝트 및 원고 산출물 저장
+- Artifacts: projects\robotics-blog-20261116\drafts\05-unreal-obstacle-trace.md
+### 20:52 KST — MODIFIED
+- Task: 로보틱스 2주 전담 블로그 재구성
+- Summary: 로보틱스 프로젝트 및 원고 산출물 저장
+- Artifacts: projects\robotics-blog-20261116\drafts\06-claude-fault-review.md
+### 20:52 KST — MODIFIED
+- Task: 로보틱스 2주 전담 블로그 재구성
+- Summary: 로보틱스 프로젝트 및 원고 산출물 저장
+- Artifacts: projects\robotics-blog-20261116\drafts\07-unity-odometry-safety.md
+### 20:52 KST — MODIFIED
+- Task: 로보틱스 2주 전담 블로그 재구성
+- Summary: 로보틱스 프로젝트 및 원고 산출물 저장
+- Artifacts: projects\robotics-blog-20261116\drafts\08-nvidia-ros-contract.md
+### 20:52 KST — MODIFIED
+- Task: 로보틱스 2주 전담 블로그 재구성
+- Summary: 로보틱스 프로젝트 및 원고 산출물 저장
+- Artifacts: projects\robotics-blog-20261116\drafts\09-aws-replay-queue.md
+### 20:52 KST — MODIFIED
+- Task: 로보틱스 2주 전담 블로그 재구성
+- Summary: 로보틱스 프로젝트 및 원고 산출물 저장
+- Artifacts: projects\robotics-blog-20261116\drafts\10-unreal-emergency-stop.md
+### 20:52 KST — MODIFIED
+- Task: 로보틱스 2주 전담 블로그 재구성
+- Summary: 로보틱스 프로젝트 및 원고 산출물 저장
+- Artifacts: projects\robotics-blog-20261116\nvidia\isaac_readiness.py
+### 20:52 KST — MODIFIED
+- Task: 로보틱스 2주 전담 블로그 재구성
+- Summary: 로보틱스 프로젝트 및 원고 산출물 저장
+- Artifacts: projects\robotics-blog-20261116\nvidia\ros_contract.py
+### 20:52 KST — MODIFIED
+- Task: 로보틱스 2주 전담 블로그 재구성
+- Summary: 로보틱스 프로젝트 및 원고 산출물 저장
+- Artifacts: projects\robotics-blog-20261116\nvidia\ros_messages.json
+### 20:52 KST — MODIFIED
+- Task: 로보틱스 2주 전담 블로그 재구성
+- Summary: 로보틱스 프로젝트 및 원고 산출물 저장
+- Artifacts: projects\robotics-blog-20261116\unity\README.md
+### 20:52 KST — MODIFIED
+- Task: 로보틱스 2주 전담 블로그 재구성
+- Summary: 로보틱스 프로젝트 및 원고 산출물 저장
+- Artifacts: projects\robotics-blog-20261116\unity\Assets\Editor.meta
+### 20:52 KST — MODIFIED
+- Task: 로보틱스 2주 전담 블로그 재구성
+- Summary: 로보틱스 프로젝트 및 원고 산출물 저장
+- Artifacts: projects\robotics-blog-20261116\unity\Assets\Scenes.meta
+### 20:52 KST — MODIFIED
+- Task: 로보틱스 2주 전담 블로그 재구성
+- Summary: 로보틱스 프로젝트 및 원고 산출물 저장
+- Artifacts: projects\robotics-blog-20261116\unity\Assets\Scripts.meta
+### 20:52 KST — MODIFIED
+- Task: 로보틱스 2주 전담 블로그 재구성
+- Summary: 로보틱스 프로젝트 및 원고 산출물 저장
+- Artifacts: projects\robotics-blog-20261116\unity\Assets\Editor\RobotProjectChecks.cs
+### 20:52 KST — MODIFIED
+- Task: 로보틱스 2주 전담 블로그 재구성
+- Summary: 로보틱스 프로젝트 및 원고 산출물 저장
+- Artifacts: projects\robotics-blog-20261116\unity\Assets\Editor\RobotProjectChecks.cs.meta
+### 20:52 KST — MODIFIED
+- Task: 로보틱스 2주 전담 블로그 재구성
+- Summary: 로보틱스 프로젝트 및 원고 산출물 저장
+- Artifacts: projects\robotics-blog-20261116\unity\Assets\Scenes\RobotDemo.unity
+### 20:52 KST — MODIFIED
+- Task: 로보틱스 2주 전담 블로그 재구성
+- Summary: 로보틱스 프로젝트 및 원고 산출물 저장
+- Artifacts: projects\robotics-blog-20261116\unity\Assets\Scenes\RobotDemo.unity.meta
+### 20:52 KST — MODIFIED
+- Task: 로보틱스 2주 전담 블로그 재구성
+- Summary: 로보틱스 프로젝트 및 원고 산출물 저장
+- Artifacts: projects\robotics-blog-20261116\unity\Assets\Scripts\RoverDemo.cs
+### 20:52 KST — MODIFIED
+- Task: 로보틱스 2주 전담 블로그 재구성
+- Summary: 로보틱스 프로젝트 및 원고 산출물 저장
+- Artifacts: projects\robotics-blog-20261116\unity\Assets\Scripts\RoverDemo.cs.meta
+### 20:52 KST — MODIFIED
+- Task: 로보틱스 2주 전담 블로그 재구성
+- Summary: 로보틱스 프로젝트 및 원고 산출물 저장
+- Artifacts: projects\robotics-blog-20261116\unity\Assets\Scripts\RoverMath.cs
+### 20:52 KST — MODIFIED
+- Task: 로보틱스 2주 전담 블로그 재구성
+- Summary: 로보틱스 프로젝트 및 원고 산출물 저장
+- Artifacts: projects\robotics-blog-20261116\unity\Assets\Scripts\RoverMath.cs.meta
+### 20:52 KST — MODIFIED
+- Task: 로보틱스 2주 전담 블로그 재구성
+- Summary: 로보틱스 프로젝트 및 원고 산출물 저장
+- Artifacts: projects\robotics-blog-20261116\unity\Assets\Scripts\RoverSafety.cs
+### 20:52 KST — MODIFIED
+- Task: 로보틱스 2주 전담 블로그 재구성
+- Summary: 로보틱스 프로젝트 및 원고 산출물 저장
+- Artifacts: projects\robotics-blog-20261116\unity\Assets\Scripts\RoverSafety.cs.meta
+### 20:52 KST — MODIFIED
+- Task: 로보틱스 2주 전담 블로그 재구성
+- Summary: 로보틱스 프로젝트 및 원고 산출물 저장
+- Artifacts: projects\robotics-blog-20261116\unity\Packages\manifest.json
+### 20:52 KST — MODIFIED
+- Task: 로보틱스 2주 전담 블로그 재구성
+- Summary: 로보틱스 프로젝트 및 원고 산출물 저장
+- Artifacts: projects\robotics-blog-20261116\unity\Packages\packages-lock.json
+### 20:52 KST — MODIFIED
+- Task: 로보틱스 2주 전담 블로그 재구성
+- Summary: 로보틱스 프로젝트 및 원고 산출물 저장
+- Artifacts: projects\robotics-blog-20261116\unity\ProjectSettings\AudioManager.asset
+### 20:52 KST — MODIFIED
+- Task: 로보틱스 2주 전담 블로그 재구성
+- Summary: 로보틱스 프로젝트 및 원고 산출물 저장
+- Artifacts: projects\robotics-blog-20261116\unity\ProjectSettings\ClusterInputManager.asset
+### 20:52 KST — MODIFIED
+- Task: 로보틱스 2주 전담 블로그 재구성
+- Summary: 로보틱스 프로젝트 및 원고 산출물 저장
+- Artifacts: projects\robotics-blog-20261116\unity\ProjectSettings\DynamicsManager.asset
+### 20:52 KST — MODIFIED
+- Task: 로보틱스 2주 전담 블로그 재구성
+- Summary: 로보틱스 프로젝트 및 원고 산출물 저장
+- Artifacts: projects\robotics-blog-20261116\unity\ProjectSettings\EditorBuildSettings.asset
+### 20:52 KST — MODIFIED
+- Task: 로보틱스 2주 전담 블로그 재구성
+- Summary: 로보틱스 프로젝트 및 원고 산출물 저장
+- Artifacts: projects\robotics-blog-20261116\unity\ProjectSettings\EditorSettings.asset
+### 20:52 KST — MODIFIED
+- Task: 로보틱스 2주 전담 블로그 재구성
+- Summary: 로보틱스 프로젝트 및 원고 산출물 저장
+- Artifacts: projects\robotics-blog-20261116\unity\ProjectSettings\GraphicsSettings.asset
+### 20:52 KST — MODIFIED
+- Task: 로보틱스 2주 전담 블로그 재구성
+- Summary: 로보틱스 프로젝트 및 원고 산출물 저장
+- Artifacts: projects\robotics-blog-20261116\unity\ProjectSettings\InputManager.asset
+### 20:52 KST — MODIFIED
+- Task: 로보틱스 2주 전담 블로그 재구성
+- Summary: 로보틱스 프로젝트 및 원고 산출물 저장
+- Artifacts: projects\robotics-blog-20261116\unity\ProjectSettings\MemorySettings.asset
+### 20:52 KST — MODIFIED
+- Task: 로보틱스 2주 전담 블로그 재구성
+- Summary: 로보틱스 프로젝트 및 원고 산출물 저장
+- Artifacts: projects\robotics-blog-20261116\unity\ProjectSettings\MultiplayerManager.asset
+### 20:52 KST — MODIFIED
+- Task: 로보틱스 2주 전담 블로그 재구성
+- Summary: 로보틱스 프로젝트 및 원고 산출물 저장
+- Artifacts: projects\robotics-blog-20261116\unity\ProjectSettings\NavMeshAreas.asset
+### 20:52 KST — MODIFIED
+- Task: 로보틱스 2주 전담 블로그 재구성
+- Summary: 로보틱스 프로젝트 및 원고 산출물 저장
+- Artifacts: projects\robotics-blog-20261116\unity\ProjectSettings\Physics2DSettings.asset
+### 20:52 KST — MODIFIED
+- Task: 로보틱스 2주 전담 블로그 재구성
+- Summary: 로보틱스 프로젝트 및 원고 산출물 저장
+- Artifacts: projects\robotics-blog-20261116\unity\ProjectSettings\PresetManager.asset
+### 20:52 KST — MODIFIED
+- Task: 로보틱스 2주 전담 블로그 재구성
+- Summary: 로보틱스 프로젝트 및 원고 산출물 저장
+- Artifacts: projects\robotics-blog-20261116\unity\ProjectSettings\ProjectSettings.asset
+### 20:52 KST — MODIFIED
+- Task: 로보틱스 2주 전담 블로그 재구성
+- Summary: 로보틱스 프로젝트 및 원고 산출물 저장
+- Artifacts: projects\robotics-blog-20261116\unity\ProjectSettings\ProjectVersion.txt
+### 20:52 KST — MODIFIED
+- Task: 로보틱스 2주 전담 블로그 재구성
+- Summary: 로보틱스 프로젝트 및 원고 산출물 저장
+- Artifacts: projects\robotics-blog-20261116\unity\ProjectSettings\QualitySettings.asset
+### 20:52 KST — MODIFIED
+- Task: 로보틱스 2주 전담 블로그 재구성
+- Summary: 로보틱스 프로젝트 및 원고 산출물 저장
+- Artifacts: projects\robotics-blog-20261116\unity\ProjectSettings\SceneTemplateSettings.json
+### 20:52 KST — MODIFIED
+- Task: 로보틱스 2주 전담 블로그 재구성
+- Summary: 로보틱스 프로젝트 및 원고 산출물 저장
+- Artifacts: projects\robotics-blog-20261116\unity\ProjectSettings\TagManager.asset
+### 20:52 KST — MODIFIED
+- Task: 로보틱스 2주 전담 블로그 재구성
+- Summary: 로보틱스 프로젝트 및 원고 산출물 저장
+- Artifacts: projects\robotics-blog-20261116\unity\ProjectSettings\TimeManager.asset
+### 20:52 KST — MODIFIED
+- Task: 로보틱스 2주 전담 블로그 재구성
+- Summary: 로보틱스 프로젝트 및 원고 산출물 저장
+- Artifacts: projects\robotics-blog-20261116\unity\ProjectSettings\UnityConnectSettings.asset
+### 20:52 KST — MODIFIED
+- Task: 로보틱스 2주 전담 블로그 재구성
+- Summary: 로보틱스 프로젝트 및 원고 산출물 저장
+- Artifacts: projects\robotics-blog-20261116\unity\ProjectSettings\VersionControlSettings.asset
+### 20:52 KST — MODIFIED
+- Task: 로보틱스 2주 전담 블로그 재구성
+- Summary: 로보틱스 프로젝트 및 원고 산출물 저장
+- Artifacts: projects\robotics-blog-20261116\unity\ProjectSettings\VFXManager.asset
+### 20:52 KST — MODIFIED
+- Task: 로보틱스 2주 전담 블로그 재구성
+- Summary: 로보틱스 프로젝트 및 원고 산출물 저장
+- Artifacts: projects\robotics-blog-20261116\unity\UserSettings\EditorUserSettings.asset
+### 20:52 KST — MODIFIED
+- Task: 로보틱스 2주 전담 블로그 재구성
+- Summary: 로보틱스 프로젝트 및 원고 산출물 저장
+- Artifacts: projects\robotics-blog-20261116\unity\UserSettings\Search.settings
+### 20:52 KST — MODIFIED
+- Task: 로보틱스 2주 전담 블로그 재구성
+- Summary: 로보틱스 프로젝트 및 원고 산출물 저장
+- Artifacts: projects\robotics-blog-20261116\unreal\README.md
+### 20:52 KST — MODIFIED
+- Task: 로보틱스 2주 전담 블로그 재구성
+- Summary: 로보틱스 프로젝트 및 원고 산출물 저장
+- Artifacts: projects\robotics-blog-20261116\unreal\RobotBlog.uproject
+### 20:52 KST — MODIFIED
+- Task: 로보틱스 2주 전담 블로그 재구성
+- Summary: 로보틱스 프로젝트 및 원고 산출물 저장
+- Artifacts: projects\robotics-blog-20261116\unreal\Source\RobotBlog.Target.cs
+### 20:52 KST — MODIFIED
+- Task: 로보틱스 2주 전담 블로그 재구성
+- Summary: 로보틱스 프로젝트 및 원고 산출물 저장
+- Artifacts: projects\robotics-blog-20261116\unreal\Source\RobotBlogEditor.Target.cs
+### 20:52 KST — MODIFIED
+- Task: 로보틱스 2주 전담 블로그 재구성
+- Summary: 로보틱스 프로젝트 및 원고 산출물 저장
+- Artifacts: projects\robotics-blog-20261116\unreal\Source\RobotBlog\RobotBlog.Build.cs
+### 20:52 KST — MODIFIED
+- Task: 로보틱스 2주 전담 블로그 재구성
+- Summary: 로보틱스 프로젝트 및 원고 산출물 저장
+- Artifacts: projects\robotics-blog-20261116\unreal\Source\RobotBlog\RobotBlog.cpp
+### 20:52 KST — MODIFIED
+- Task: 로보틱스 2주 전담 블로그 재구성
+- Summary: 로보틱스 프로젝트 및 원고 산출물 저장
+- Artifacts: projects\robotics-blog-20261116\unreal\Source\RobotBlog\RobotObstacleSensor.cpp
+### 20:52 KST — MODIFIED
+- Task: 로보틱스 2주 전담 블로그 재구성
+- Summary: 로보틱스 프로젝트 및 원고 산출물 저장
+- Artifacts: projects\robotics-blog-20261116\unreal\Source\RobotBlog\RobotObstacleSensor.h
+### 20:52 KST — MODIFIED
+- Task: 로보틱스 2주 전담 블로그 재구성
+- Summary: 로보틱스 프로젝트 및 원고 산출물 저장
+- Artifacts: projects\robotics-blog-20261116\unreal\Source\RobotBlog\RobotStopController.cpp
+### 20:52 KST — MODIFIED
+- Task: 로보틱스 2주 전담 블로그 재구성
+- Summary: 로보틱스 프로젝트 및 원고 산출물 저장
+- Artifacts: projects\robotics-blog-20261116\unreal\Source\RobotBlog\RobotStopController.h
+### 20:52 KST — UPLOAD_ATTEMPTED
+- Task: 로보틱스 2주 전담 블로그 재구성
+- Summary: Notion 전체 블로그 관리 2주 일정 갱신 시도
+- Artifacts: https://app.notion.com/p/3ebae9408624810db8dfe8c63acd828b
+### 20:52 KST — UPLOADED
+- Task: 로보틱스 2주 전담 블로그 재구성
+- Summary: Notion 2주 로보틱스 일정 10행 갱신 성공
+- Artifacts: https://app.notion.com/p/3ebae9408624810db8dfe8c63acd828b
+- Evidence: notion_update_page returned page_id 3ebae940-8624-810d-b8df-e8c63acd828b without error
+### 20:52 KST — VERIFIED
+- Task: 로보틱스 2주 전담 블로그 재구성
+- Summary: Harness 구성 검사 통과
+- Evidence: scripts/harness_check.ps1 exit 0; 10 required artifacts and policy links verified
+### 20:53 KST — VERIFY_FAILED
+- Task: 로보틱스 2주 전담 블로그 재구성
+- Summary: 기본 샌드박스 전체 검증에서 접근 오류 9건 발생, 중단 후 관리자 범위 재실행 예정
+- Evidence: scripts/verify.ps1 showed EEEEEEEEE after 52 test files and did not complete in sandbox; interrupted with exit 1
+### 20:55 KST — VERIFIED
+- Task: 로보틱스 2주 전담 블로그 재구성
+- Summary: 권한 범위 전체 검증 통과
+- Evidence: scripts/verify.ps1 exit 0; 301 passed, 18 passed and 1 isolated passed
+### 20:55 KST — VERIFIED
+- Task: 로보틱스 2주 전담 블로그 재구성
+- Summary: 로보틱스 Python 단위 테스트 통과
+- Evidence: python -m unittest discover -s projects/robotics-blog-20261116 -p test_robotics.py -v; 7 tests OK
+### 20:55 KST — VERIFIED
+- Task: 로보틱스 2주 전담 블로그 재구성
+- Summary: 로보틱스 원고 10편 구조 검사 통과
+- Evidence: python projects/robotics-blog-20261116/validate_drafts.py; 10 drafts passed
+### 21:01 KST — MODIFIED
+- Task: 수요 우선 블로그 주제 재선정
+- Summary: 월 300만 원 반복 수익 기준의 2주 주제 후보 기록
+- Artifacts: docs/blog-demand-first-two-week-plan-20261116.md
+### 21:01 KST — MODIFIED
+- Task: 수요 우선 블로그 주제 재선정
+- Summary: 월 300만 원 반복 수익 기준의 2주 주제 후보 기록
+- Artifacts: docs/blog-robotics-two-week-plan-20261116.md
+### 21:01 KST — MODIFIED
+- Task: 수요 우선 블로그 주제 재선정
+- Summary: 월 300만 원 반복 수익 기준의 2주 주제 후보 기록
+- Artifacts: PROJECT_STATUS.md
+### 21:01 KST — UPLOAD_ATTEMPTED
+- Task: 수요 우선 블로그 주제 재선정
+- Summary: Notion 전체 블로그 관리의 수요 우선 일정 수정 시도
+- Artifacts: https://app.notion.com/p/3ebae9408624810db8dfe8c63acd828b
+### 21:01 KST — UPLOADED
+- Task: 수요 우선 블로그 주제 재선정
+- Summary: Notion 수요 우선 후보 10행 및 월 반복 수익 목표 반영
+- Artifacts: https://app.notion.com/p/3ebae9408624810db8dfe8c63acd828b
+- Evidence: notion_update_page returned page_id 3ebae940-8624-810d-b8df-e8c63acd828b; read-back confirmed 10 candidate rows
+### 21:02 KST — VERIFIED
+- Task: 수요 우선 블로그 주제 재선정
+- Summary: Harness 구성 검사 통과
+- Evidence: scripts/harness_check.ps1 exit 0; 10 required artifacts and policy links verified
+### 21:04 KST — VERIFIED
+- Task: 수요 우선 블로그 주제 재선정
+- Summary: 권한 범위 전체 검증 통과
+- Evidence: scripts/verify.ps1 exit 0; 301 passed, 18 passed, isolated 1 passed
+### 21:11 KST — MODIFIED
+- Task: 전담 블로그 평일 50편 일정 정정
+- Summary: 채널별 평일 매일 글, 주 25편·2주 50편 일정 기록
+- Artifacts: docs/blog-demand-first-50-post-calendar-20261116.md
+### 21:11 KST — MODIFIED
+- Task: 전담 블로그 평일 50편 일정 정정
+- Summary: 채널별 평일 매일 글, 주 25편·2주 50편 일정 기록
+- Artifacts: docs/blog-demand-first-two-week-plan-20261116.md
+### 21:11 KST — MODIFIED
+- Task: 전담 블로그 평일 50편 일정 정정
+- Summary: 채널별 평일 매일 글, 주 25편·2주 50편 일정 기록
+- Artifacts: PROJECT_STATUS.md
+### 21:11 KST — UPLOAD_ATTEMPTED
+- Task: 전담 블로그 평일 50편 일정 정정
+- Summary: Notion 발행 빈도와 50편 주제 수정 시도
+- Artifacts: https://app.notion.com/p/3ebae9408624810db8dfe8c63acd828b
+### 21:11 KST — UPLOADED
+- Task: 전담 블로그 평일 50편 일정 정정
+- Summary: Notion 평일 10일 × 5개 블로그 주제표 저장
+- Artifacts: https://app.notion.com/p/3ebae9408624810db8dfe8c63acd828b
+- Evidence: notion_update_page success; read-back confirmed 10 date rows with 5 blog columns and weekly 25-post frequency
+### 21:11 KST — VERIFIED
+- Task: 전담 블로그 평일 50편 일정 정정
+- Summary: 날짜 10행과 블로그별 제목 50칸 확인
+- Evidence: PowerShell calendar count exit 0; 10 weekday rows and 50 topic cells
+### 21:11 KST — VERIFIED
+- Task: 전담 블로그 평일 50편 일정 정정
+- Summary: Harness 구성 검사 통과
+- Evidence: scripts/harness_check.ps1 exit 0; 10 required artifacts and policy links verified
+### 21:13 KST — VERIFIED
+- Task: 전담 블로그 평일 50편 일정 정정
+- Summary: 권한 범위 전체 검증 통과
+- Evidence: scripts/verify.ps1 exit 0; 301 passed, 18 passed, isolated 1 passed
+### 21:18 KST — UPLOAD_ATTEMPTED
+- Task: 11월 16일 노션 블로그 주제 연결
+- Summary: 노션 일일 페이지와 원고 작업 페이지 연결 시도
+- Artifacts: https://app.notion.com/p/416ae9408624801ca9e6f11ba62ab697
+### 21:18 KST — UPLOADED
+- Task: 11월 16일 노션 블로그 주제 연결
+- Summary: 5개 전담 플랫폼 아래 주제 및 원고 작업 링크 저장
+- Artifacts: https://app.notion.com/p/416ae9408624801ca9e6f11ba62ab697
+- Evidence: Notion read-back: 5 topic mentions, 5 child pages, 5 checkboxes; all child pages fetched successfully
+### 21:18 KST — VERIFIED
+- Task: 11월 16일 노션 블로그 주제 연결
+- Summary: Harness 구성 검사 통과
+- Evidence: scripts/harness_check.ps1 exit 0; 10 required artifacts and policy links verified
+### 21:20 KST — VERIFIED
+- Task: 11월 16일 노션 블로그 주제 연결
+- Summary: 권한 범위 전체 검증 통과
+- Evidence: scripts/verify.ps1 exit 0; 301 passed, 18 passed, isolated 1 passed
+### 21:23 KST — UPLOAD_ATTEMPTED
+- Task: 2주 평일 블로그 일정 개별 등록
+- Summary: 노션 평일 10개 일정과 50개 원고 작업 페이지 생성·연결 시도
+- Artifacts: https://app.notion.com/p/416ae9408624801ca9e6f11ba62ab697; https://app.notion.com/p/416ae94086248105b442cf3144ac7e60; https://app.notion.com/p/416ae9408624817a86c4e1772acf94b6; https://app.notion.com/p/416ae940862481d1895add9be6bd1398; https://app.notion.com/p/416ae940862481a1bb92e04eb780d0b5; https://app.notion.com/p/416ae9408624816a8fdfe2f0371b4bea; https://app.notion.com/p/416ae940862481738074fc18002253ff; https://app.notion.com/p/416ae940862481828dbccc88dbce6f00; https://app.notion.com/p/416ae940862481e4b615cdc29db8806f; https://app.notion.com/p/416ae940862481e6b7b0fde838b2be96
+### 21:23 KST — UPLOADED
+- Task: 2주 평일 블로그 일정 개별 등록
+- Summary: 노션 날짜별 일정 10개 및 주제 링크 50개 저장
+- Artifacts: https://app.notion.com/p/416ae9408624801ca9e6f11ba62ab697; https://app.notion.com/p/416ae94086248105b442cf3144ac7e60; https://app.notion.com/p/416ae9408624817a86c4e1772acf94b6; https://app.notion.com/p/416ae940862481d1895add9be6bd1398; https://app.notion.com/p/416ae940862481a1bb92e04eb780d0b5; https://app.notion.com/p/416ae9408624816a8fdfe2f0371b4bea; https://app.notion.com/p/416ae940862481738074fc18002253ff; https://app.notion.com/p/416ae940862481828dbccc88dbce6f00; https://app.notion.com/p/416ae940862481e4b615cdc29db8806f; https://app.notion.com/p/416ae940862481e6b7b0fde838b2be96
+- Evidence: Notion query: 10 daily rows dated 2026-11-16..27, all date:end NULL; fetch: each page has 5 topic mentions, 5 child work pages, 5 checkboxes
+### 21:24 KST — VERIFIED
+- Task: 2주 평일 블로그 일정 개별 등록
+- Summary: Harness 구성 검사 통과
+- Evidence: scripts/harness_check.ps1 exit 0; 10 required artifacts and policy links verified
+### 21:27 KST — VERIFIED
+- Task: 2주 평일 블로그 일정 개별 등록
+- Summary: 권한 범위 전체 검증 통과
+- Evidence: scripts/verify.ps1 exit 0; 301 passed, 18 passed, isolated 1 passed
+### 21:49 KST — MODIFIED
+- Task: 블로그 2주 원고 50편
+- Summary: 블로그 원고 초안 저장
+- Artifacts: C:\AleFrontier\projects\blog-demand-20261116\articles\2026-11-16-aws-free-tier-usage.md
+### 21:49 KST — MODIFIED
+- Task: 블로그 2주 원고 50편
+- Summary: 블로그 원고 초안 저장
+- Artifacts: C:\AleFrontier\projects\blog-demand-20261116\articles\2026-11-16-claude-windows-install.md
+### 21:49 KST — MODIFIED
+- Task: 블로그 2주 원고 50편
+- Summary: 블로그 원고 초안 저장
+- Artifacts: C:\AleFrontier\projects\blog-demand-20261116\articles\2026-11-16-nvidia-smi-not-found.md
+### 21:49 KST — MODIFIED
+- Task: 블로그 2주 원고 50편
+- Summary: 블로그 원고 초안 저장
+- Artifacts: C:\AleFrontier\projects\blog-demand-20261116\articles\2026-11-16-unity-input-handling.md
+### 21:49 KST — MODIFIED
+- Task: 블로그 2주 원고 50편
+- Summary: 블로그 원고 초안 저장
+- Artifacts: C:\AleFrontier\projects\blog-demand-20261116\articles\2026-11-16-unreal-accessed-none.md
+### 21:49 KST — MODIFIED
+- Task: 블로그 2주 원고 50편
+- Summary: 블로그 원고 초안 저장
+- Artifacts: C:\AleFrontier\projects\blog-demand-20261116\articles\2026-11-17-aws.md
+### 21:49 KST — MODIFIED
+- Task: 블로그 2주 원고 50편
+- Summary: 블로그 원고 초안 저장
+- Artifacts: C:\AleFrontier\projects\blog-demand-20261116\articles\2026-11-17-claude.md
+### 21:49 KST — MODIFIED
+- Task: 블로그 2주 원고 50편
+- Summary: 블로그 원고 초안 저장
+- Artifacts: C:\AleFrontier\projects\blog-demand-20261116\articles\2026-11-17-nvidia.md
+### 21:49 KST — MODIFIED
+- Task: 블로그 2주 원고 50편
+- Summary: 블로그 원고 초안 저장
+- Artifacts: C:\AleFrontier\projects\blog-demand-20261116\articles\2026-11-17-unity.md
+### 21:49 KST — MODIFIED
+- Task: 블로그 2주 원고 50편
+- Summary: 블로그 원고 초안 저장
+- Artifacts: C:\AleFrontier\projects\blog-demand-20261116\articles\2026-11-17-unreal.md
+### 21:49 KST — MODIFIED
+- Task: 블로그 2주 원고 50편
+- Summary: 블로그 원고 초안 저장
+- Artifacts: C:\AleFrontier\projects\blog-demand-20261116\articles\2026-11-18-aws.md
+### 21:49 KST — MODIFIED
+- Task: 블로그 2주 원고 50편
+- Summary: 블로그 원고 초안 저장
+- Artifacts: C:\AleFrontier\projects\blog-demand-20261116\articles\2026-11-18-claude.md
+### 21:49 KST — MODIFIED
+- Task: 블로그 2주 원고 50편
+- Summary: 블로그 원고 초안 저장
+- Artifacts: C:\AleFrontier\projects\blog-demand-20261116\articles\2026-11-18-nvidia.md
+### 21:49 KST — MODIFIED
+- Task: 블로그 2주 원고 50편
+- Summary: 블로그 원고 초안 저장
+- Artifacts: C:\AleFrontier\projects\blog-demand-20261116\articles\2026-11-18-unity.md
+### 21:49 KST — MODIFIED
+- Task: 블로그 2주 원고 50편
+- Summary: 블로그 원고 초안 저장
+- Artifacts: C:\AleFrontier\projects\blog-demand-20261116\articles\2026-11-18-unreal.md
+### 21:49 KST — MODIFIED
+- Task: 블로그 2주 원고 50편
+- Summary: 블로그 원고 초안 저장
+- Artifacts: C:\AleFrontier\projects\blog-demand-20261116\articles\2026-11-19-aws.md
+### 21:49 KST — MODIFIED
+- Task: 블로그 2주 원고 50편
+- Summary: 블로그 원고 초안 저장
+- Artifacts: C:\AleFrontier\projects\blog-demand-20261116\articles\2026-11-19-claude.md
+### 21:49 KST — MODIFIED
+- Task: 블로그 2주 원고 50편
+- Summary: 블로그 원고 초안 저장
+- Artifacts: C:\AleFrontier\projects\blog-demand-20261116\articles\2026-11-19-nvidia.md
+### 21:49 KST — MODIFIED
+- Task: 블로그 2주 원고 50편
+- Summary: 블로그 원고 초안 저장
+- Artifacts: C:\AleFrontier\projects\blog-demand-20261116\articles\2026-11-19-unity.md
+### 21:49 KST — MODIFIED
+- Task: 블로그 2주 원고 50편
+- Summary: 블로그 원고 초안 저장
+- Artifacts: C:\AleFrontier\projects\blog-demand-20261116\articles\2026-11-19-unreal.md
+### 21:49 KST — MODIFIED
+- Task: 블로그 2주 원고 50편
+- Summary: 블로그 원고 초안 저장
+- Artifacts: C:\AleFrontier\projects\blog-demand-20261116\articles\2026-11-20-aws.md
+### 21:49 KST — MODIFIED
+- Task: 블로그 2주 원고 50편
+- Summary: 블로그 원고 초안 저장
+- Artifacts: C:\AleFrontier\projects\blog-demand-20261116\articles\2026-11-20-claude.md
+### 21:49 KST — MODIFIED
+- Task: 블로그 2주 원고 50편
+- Summary: 블로그 원고 초안 저장
+- Artifacts: C:\AleFrontier\projects\blog-demand-20261116\articles\2026-11-20-nvidia.md
+### 21:49 KST — MODIFIED
+- Task: 블로그 2주 원고 50편
+- Summary: 블로그 원고 초안 저장
+- Artifacts: C:\AleFrontier\projects\blog-demand-20261116\articles\2026-11-20-unity.md
+### 21:49 KST — MODIFIED
+- Task: 블로그 2주 원고 50편
+- Summary: 블로그 원고 초안 저장
+- Artifacts: C:\AleFrontier\projects\blog-demand-20261116\articles\2026-11-20-unreal.md
+### 21:49 KST — MODIFIED
+- Task: 블로그 2주 원고 50편
+- Summary: 블로그 원고 초안 저장
+- Artifacts: C:\AleFrontier\projects\blog-demand-20261116\articles\2026-11-23-aws.md
+### 21:49 KST — MODIFIED
+- Task: 블로그 2주 원고 50편
+- Summary: 블로그 원고 초안 저장
+- Artifacts: C:\AleFrontier\projects\blog-demand-20261116\articles\2026-11-23-claude.md
+### 21:49 KST — MODIFIED
+- Task: 블로그 2주 원고 50편
+- Summary: 블로그 원고 초안 저장
+- Artifacts: C:\AleFrontier\projects\blog-demand-20261116\articles\2026-11-23-nvidia.md
+### 21:49 KST — MODIFIED
+- Task: 블로그 2주 원고 50편
+- Summary: 블로그 원고 초안 저장
+- Artifacts: C:\AleFrontier\projects\blog-demand-20261116\articles\2026-11-23-unity.md
+### 21:49 KST — MODIFIED
+- Task: 블로그 2주 원고 50편
+- Summary: 블로그 원고 초안 저장
+- Artifacts: C:\AleFrontier\projects\blog-demand-20261116\articles\2026-11-23-unreal.md
+### 21:49 KST — MODIFIED
+- Task: 블로그 2주 원고 50편
+- Summary: 블로그 원고 초안 저장
+- Artifacts: C:\AleFrontier\projects\blog-demand-20261116\articles\2026-11-24-aws.md
+### 21:49 KST — MODIFIED
+- Task: 블로그 2주 원고 50편
+- Summary: 블로그 원고 초안 저장
+- Artifacts: C:\AleFrontier\projects\blog-demand-20261116\articles\2026-11-24-claude.md
+### 21:49 KST — MODIFIED
+- Task: 블로그 2주 원고 50편
+- Summary: 블로그 원고 초안 저장
+- Artifacts: C:\AleFrontier\projects\blog-demand-20261116\articles\2026-11-24-nvidia.md
+### 21:49 KST — MODIFIED
+- Task: 블로그 2주 원고 50편
+- Summary: 블로그 원고 초안 저장
+- Artifacts: C:\AleFrontier\projects\blog-demand-20261116\articles\2026-11-24-unity.md
+### 21:49 KST — MODIFIED
+- Task: 블로그 2주 원고 50편
+- Summary: 블로그 원고 초안 저장
+- Artifacts: C:\AleFrontier\projects\blog-demand-20261116\articles\2026-11-24-unreal.md
+### 21:49 KST — MODIFIED
+- Task: 블로그 2주 원고 50편
+- Summary: 블로그 원고 초안 저장
+- Artifacts: C:\AleFrontier\projects\blog-demand-20261116\articles\2026-11-25-aws.md
+### 21:49 KST — MODIFIED
+- Task: 블로그 2주 원고 50편
+- Summary: 블로그 원고 초안 저장
+- Artifacts: C:\AleFrontier\projects\blog-demand-20261116\articles\2026-11-25-claude.md
+### 21:49 KST — MODIFIED
+- Task: 블로그 2주 원고 50편
+- Summary: 블로그 원고 초안 저장
+- Artifacts: C:\AleFrontier\projects\blog-demand-20261116\articles\2026-11-25-nvidia.md
+### 21:49 KST — MODIFIED
+- Task: 블로그 2주 원고 50편
+- Summary: 블로그 원고 초안 저장
+- Artifacts: C:\AleFrontier\projects\blog-demand-20261116\articles\2026-11-25-unity.md
+### 21:49 KST — MODIFIED
+- Task: 블로그 2주 원고 50편
+- Summary: 블로그 원고 초안 저장
+- Artifacts: C:\AleFrontier\projects\blog-demand-20261116\articles\2026-11-25-unreal.md
+### 21:49 KST — MODIFIED
+- Task: 블로그 2주 원고 50편
+- Summary: 블로그 원고 초안 저장
+- Artifacts: C:\AleFrontier\projects\blog-demand-20261116\articles\2026-11-26-aws.md
+### 21:49 KST — MODIFIED
+- Task: 블로그 2주 원고 50편
+- Summary: 블로그 원고 초안 저장
+- Artifacts: C:\AleFrontier\projects\blog-demand-20261116\articles\2026-11-26-claude.md
+### 21:49 KST — MODIFIED
+- Task: 블로그 2주 원고 50편
+- Summary: 블로그 원고 초안 저장
+- Artifacts: C:\AleFrontier\projects\blog-demand-20261116\articles\2026-11-26-nvidia.md
+### 21:49 KST — MODIFIED
+- Task: 블로그 2주 원고 50편
+- Summary: 블로그 원고 초안 저장
+- Artifacts: C:\AleFrontier\projects\blog-demand-20261116\articles\2026-11-26-unity.md
+### 21:49 KST — MODIFIED
+- Task: 블로그 2주 원고 50편
+- Summary: 블로그 원고 초안 저장
+- Artifacts: C:\AleFrontier\projects\blog-demand-20261116\articles\2026-11-26-unreal.md
+### 21:49 KST — MODIFIED
+- Task: 블로그 2주 원고 50편
+- Summary: 블로그 원고 초안 저장
+- Artifacts: C:\AleFrontier\projects\blog-demand-20261116\articles\2026-11-27-aws.md
+### 21:49 KST — MODIFIED
+- Task: 블로그 2주 원고 50편
+- Summary: 블로그 원고 초안 저장
+- Artifacts: C:\AleFrontier\projects\blog-demand-20261116\articles\2026-11-27-claude.md
+### 21:49 KST — MODIFIED
+- Task: 블로그 2주 원고 50편
+- Summary: 블로그 원고 초안 저장
+- Artifacts: C:\AleFrontier\projects\blog-demand-20261116\articles\2026-11-27-nvidia.md
+### 21:49 KST — MODIFIED
+- Task: 블로그 2주 원고 50편
+- Summary: 블로그 원고 초안 저장
+- Artifacts: C:\AleFrontier\projects\blog-demand-20261116\articles\2026-11-27-unity.md
+### 21:49 KST — MODIFIED
+- Task: 블로그 2주 원고 50편
+- Summary: 블로그 원고 초안 저장
+- Artifacts: C:\AleFrontier\projects\blog-demand-20261116\articles\2026-11-27-unreal.md
+### 21:49 KST — MODIFIED
+- Task: 블로그 2주 원고 50편
+- Summary: 원고 검증 스크립트 수정
+- Artifacts: projects/blog-demand-20261116/validate_articles.py
+### 21:49 KST — VERIFY_FAILED
+- Task: 블로그 2주 원고 50편
+- Summary: 초기 검증 실패
+- Evidence: 초기 검사에서 Tistory 파일명을 Blogger로 오인했고, 샌드박스 Python 실행은 액세스 거부됨
+### 21:49 KST — VERIFIED
+- Task: 블로그 2주 원고 50편
+- Summary: 원고 50편 구조 및 필드 검사 통과
+- Evidence: python projects/blog-demand-20261116/validate_articles.py: 50 articles passed deterministic checks
+### 21:49 KST — VERIFIED
+- Task: 블로그 2주 원고 50편
+- Summary: Harness 점검 통과
+- Evidence: scripts/harness_check.ps1: Harness check passed: 10 required artifacts and policy links verified.
+### 21:52 KST — VERIFY_FAILED
+- Task: 블로그 2주 원고 50편
+- Summary: 샌드박스 전체 검증 중단
+- Evidence: scripts/verify.ps1: test run reported EEEEEEEEE and stalled under sandbox; interrupted after 90 seconds
+### 21:53 KST — MODIFIED
+- Task: AleFrontier hourly automation
+- Summary: Recorded the remote-sync safety-gate result in automation memory.
+- Artifacts: C:\Users\ahnse\.codex\automations\alefrontier-3\memory.md
+- Next action: Retry git fetch after DNS resolution recovers.
+### 21:54 KST — VERIFIED
+- Task: 블로그 2주 원고 50편
+- Summary: 전체 저장소 검증 통과
+- Evidence: scripts/verify.ps1: 301 passed, 18 passed, isolated GUI 1 passed; AleFrontier verification passed
+### 21:56 KST — UPLOAD_ATTEMPTED
+- Task: 블로그 2주 원고 50편
+- Summary: 노션 첫날 Claude 원고 초안 저장 시도
+- Artifacts: https://app.notion.com/p/416ae9408624814a9eb4cb3a636b20b1
+### 21:56 KST — UPLOADED
+- Task: 블로그 2주 원고 50편
+- Summary: 노션 첫날 Claude 원고 초안 저장
+- Artifacts: https://app.notion.com/p/416ae9408624814a9eb4cb3a636b20b1
+- Evidence: notion_update_page returned page_id 416ae940-8624-814a-9eb4-cb3a636b20b1
+### 21:57 KST — UPLOAD_ATTEMPTED
+- Task: 블로그 2주 원고 50편
+- Summary: 노션 원고 초안 저장 시도
+- Artifacts: https://app.notion.com/p/416ae940862481029537c0c600ccc6d4
+### 21:57 KST — UPLOADED
+- Task: 블로그 2주 원고 50편
+- Summary: 노션 원고 초안 저장
+- Artifacts: https://app.notion.com/p/416ae940862481029537c0c600ccc6d4
+- Evidence: notion_update_page returned page_id 416ae940862481029537c0c600ccc6d4
+### 21:57 KST — UPLOAD_ATTEMPTED
+- Task: 블로그 2주 원고 50편
+- Summary: 노션 원고 초안 저장 시도
+- Artifacts: https://app.notion.com/p/416ae940862481cab704de9d10ca3355
+### 21:57 KST — UPLOADED
+- Task: 블로그 2주 원고 50편
+- Summary: 노션 원고 초안 저장
+- Artifacts: https://app.notion.com/p/416ae940862481cab704de9d10ca3355
+- Evidence: notion_update_page returned page_id 416ae940862481cab704de9d10ca3355
+### 21:57 KST — UPLOAD_ATTEMPTED
+- Task: 블로그 2주 원고 50편
+- Summary: 노션 원고 초안 저장 시도
+- Artifacts: https://app.notion.com/p/416ae940862481f6b4cbff5a93033fc9
+### 21:57 KST — UPLOADED
+- Task: 블로그 2주 원고 50편
+- Summary: 노션 원고 초안 저장
+- Artifacts: https://app.notion.com/p/416ae940862481f6b4cbff5a93033fc9
+- Evidence: notion_update_page returned page_id 416ae940862481f6b4cbff5a93033fc9
+### 21:57 KST — UPLOAD_ATTEMPTED
+- Task: 블로그 2주 원고 50편
+- Summary: 노션 원고 초안 저장 시도
+- Artifacts: https://app.notion.com/p/416ae9408624816098fcd4adf92d498b
+### 21:57 KST — UPLOADED
+- Task: 블로그 2주 원고 50편
+- Summary: 노션 원고 초안 저장
+- Artifacts: https://app.notion.com/p/416ae9408624816098fcd4adf92d498b
+- Evidence: notion_update_page returned page_id 416ae9408624816098fcd4adf92d498b
+### 21:57 KST — UPLOAD_ATTEMPTED
+- Task: 블로그 2주 원고 50편
+- Summary: 노션 원고 초안 저장 시도
+- Artifacts: https://app.notion.com/p/416ae9408624814bb681d36727e827a3
+### 21:57 KST — UPLOADED
+- Task: 블로그 2주 원고 50편
+- Summary: 노션 원고 초안 저장
+- Artifacts: https://app.notion.com/p/416ae9408624814bb681d36727e827a3
+- Evidence: notion_update_page returned page_id 416ae9408624814bb681d36727e827a3
+### 21:57 KST — UPLOAD_ATTEMPTED
+- Task: 블로그 2주 원고 50편
+- Summary: 노션 원고 초안 저장 시도
+- Artifacts: https://app.notion.com/p/416ae94086248114912ef50b68a40ee2
+### 21:57 KST — UPLOADED
+- Task: 블로그 2주 원고 50편
+- Summary: 노션 원고 초안 저장
+- Artifacts: https://app.notion.com/p/416ae94086248114912ef50b68a40ee2
+- Evidence: notion_update_page returned page_id 416ae94086248114912ef50b68a40ee2
+### 21:57 KST — UPLOAD_ATTEMPTED
+- Task: 블로그 2주 원고 50편
+- Summary: 노션 원고 초안 저장 시도
+- Artifacts: https://app.notion.com/p/416ae940862481689495c3a9943852be
+### 21:57 KST — UPLOADED
+- Task: 블로그 2주 원고 50편
+- Summary: 노션 원고 초안 저장
+- Artifacts: https://app.notion.com/p/416ae940862481689495c3a9943852be
+- Evidence: notion_update_page returned page_id 416ae940862481689495c3a9943852be
+### 21:57 KST — UPLOAD_ATTEMPTED
+- Task: 블로그 2주 원고 50편
+- Summary: 노션 원고 초안 저장 시도
+- Artifacts: https://app.notion.com/p/416ae94086248152822bc0e980e49093
+### 21:57 KST — UPLOADED
+- Task: 블로그 2주 원고 50편
+- Summary: 노션 원고 초안 저장
+- Artifacts: https://app.notion.com/p/416ae94086248152822bc0e980e49093
+- Evidence: notion_update_page returned page_id 416ae94086248152822bc0e980e49093
+### 21:57 KST — UPLOAD_ATTEMPTED
+- Task: 블로그 2주 원고 50편
+- Summary: 노션 원고 초안 저장 시도
+- Artifacts: https://app.notion.com/p/416ae940862481b78e7fe35e4233a2e4
+### 21:57 KST — UPLOADED
+- Task: 블로그 2주 원고 50편
+- Summary: 노션 원고 초안 저장
+- Artifacts: https://app.notion.com/p/416ae940862481b78e7fe35e4233a2e4
+- Evidence: notion_update_page returned page_id 416ae940862481b78e7fe35e4233a2e4
+### 21:58 KST — UPLOAD_ATTEMPTED
+- Task: 블로그 2주 원고 50편
+- Summary: 노션 원고 초안 저장 시도
+- Artifacts: https://app.notion.com/p/416ae94086248179ad45cf2672a1fad8
+### 21:58 KST — UPLOADED
+- Task: 블로그 2주 원고 50편
+- Summary: 노션 원고 초안 저장
+- Artifacts: https://app.notion.com/p/416ae94086248179ad45cf2672a1fad8
+- Evidence: notion_update_page returned page_id 416ae94086248179ad45cf2672a1fad8
+### 21:58 KST — UPLOAD_ATTEMPTED
+- Task: 블로그 2주 원고 50편
+- Summary: 노션 원고 초안 저장 시도
+- Artifacts: https://app.notion.com/p/416ae940862481cf96d0f92f1ea798fd
+### 21:58 KST — UPLOADED
+- Task: 블로그 2주 원고 50편
+- Summary: 노션 원고 초안 저장
+- Artifacts: https://app.notion.com/p/416ae940862481cf96d0f92f1ea798fd
+- Evidence: notion_update_page returned page_id 416ae940862481cf96d0f92f1ea798fd
+### 21:58 KST — UPLOAD_ATTEMPTED
+- Task: 블로그 2주 원고 50편
+- Summary: 노션 원고 초안 저장 시도
+- Artifacts: https://app.notion.com/p/416ae940862481e08326f63ebc891e01
+### 21:58 KST — UPLOADED
+- Task: 블로그 2주 원고 50편
+- Summary: 노션 원고 초안 저장
+- Artifacts: https://app.notion.com/p/416ae940862481e08326f63ebc891e01
+- Evidence: notion_update_page returned page_id 416ae940862481e08326f63ebc891e01
+### 21:58 KST — UPLOAD_ATTEMPTED
+- Task: 블로그 2주 원고 50편
+- Summary: 노션 원고 초안 저장 시도
+- Artifacts: https://app.notion.com/p/416ae940862481ac870bdd9f34b33ae3
+### 21:58 KST — UPLOADED
+- Task: 블로그 2주 원고 50편
+- Summary: 노션 원고 초안 저장
+- Artifacts: https://app.notion.com/p/416ae940862481ac870bdd9f34b33ae3
+- Evidence: notion_update_page returned page_id 416ae940862481ac870bdd9f34b33ae3
+### 21:58 KST — UPLOAD_ATTEMPTED
+- Task: 블로그 2주 원고 50편
+- Summary: 노션 원고 초안 저장 시도
+- Artifacts: https://app.notion.com/p/416ae9408624818289c4c8e252741cf5
+### 21:58 KST — UPLOADED
+- Task: 블로그 2주 원고 50편
+- Summary: 노션 원고 초안 저장
+- Artifacts: https://app.notion.com/p/416ae9408624818289c4c8e252741cf5
+- Evidence: notion_update_page returned page_id 416ae9408624818289c4c8e252741cf5
+### 21:58 KST — UPLOAD_ATTEMPTED
+- Task: 블로그 2주 원고 50편
+- Summary: 노션 원고 초안 저장 시도
+- Artifacts: https://app.notion.com/p/416ae940862481ef908ed54a2fbc5926
+### 21:58 KST — UPLOADED
+- Task: 블로그 2주 원고 50편
+- Summary: 노션 원고 초안 저장
+- Artifacts: https://app.notion.com/p/416ae940862481ef908ed54a2fbc5926
+- Evidence: notion_update_page returned page_id 416ae940862481ef908ed54a2fbc5926
+### 21:58 KST — UPLOAD_ATTEMPTED
+- Task: 블로그 2주 원고 50편
+- Summary: 노션 원고 초안 저장 시도
+- Artifacts: https://app.notion.com/p/416ae940862481d5865ad88fdd5797b8
+### 21:58 KST — UPLOADED
+- Task: 블로그 2주 원고 50편
+- Summary: 노션 원고 초안 저장
+- Artifacts: https://app.notion.com/p/416ae940862481d5865ad88fdd5797b8
+- Evidence: notion_update_page returned page_id 416ae940862481d5865ad88fdd5797b8
+### 21:58 KST — UPLOAD_ATTEMPTED
+- Task: 블로그 2주 원고 50편
+- Summary: 노션 원고 초안 저장 시도
+- Artifacts: https://app.notion.com/p/416ae940862481b6bdefca9bad3111f7
+### 21:58 KST — UPLOADED
+- Task: 블로그 2주 원고 50편
+- Summary: 노션 원고 초안 저장
+- Artifacts: https://app.notion.com/p/416ae940862481b6bdefca9bad3111f7
+- Evidence: notion_update_page returned page_id 416ae940862481b6bdefca9bad3111f7
+### 21:58 KST — UPLOAD_ATTEMPTED
+- Task: 블로그 2주 원고 50편
+- Summary: 노션 원고 초안 저장 시도
+- Artifacts: https://app.notion.com/p/416ae940862481ca98bdf004483cb3d7
+### 21:58 KST — UPLOADED
+- Task: 블로그 2주 원고 50편
+- Summary: 노션 원고 초안 저장
+- Artifacts: https://app.notion.com/p/416ae940862481ca98bdf004483cb3d7
+- Evidence: notion_update_page returned page_id 416ae940862481ca98bdf004483cb3d7
+### 21:58 KST — UPLOAD_ATTEMPTED
+- Task: 블로그 2주 원고 50편
+- Summary: 노션 원고 초안 저장 시도
+- Artifacts: https://app.notion.com/p/416ae940862481b8a6dccf7969a0502c
+### 21:58 KST — UPLOADED
+- Task: 블로그 2주 원고 50편
+- Summary: 노션 원고 초안 저장
+- Artifacts: https://app.notion.com/p/416ae940862481b8a6dccf7969a0502c
+- Evidence: notion_update_page returned page_id 416ae940862481b8a6dccf7969a0502c
+### 21:58 KST — UPLOAD_ATTEMPTED
+- Task: 블로그 2주 원고 50편
+- Summary: 노션 원고 초안 저장 시도
+- Artifacts: https://app.notion.com/p/416ae940862481929ffecc73f61f4fd8
+### 21:58 KST — UPLOADED
+- Task: 블로그 2주 원고 50편
+- Summary: 노션 원고 초안 저장
+- Artifacts: https://app.notion.com/p/416ae940862481929ffecc73f61f4fd8
+- Evidence: notion_update_page returned page_id 416ae940862481929ffecc73f61f4fd8
+### 21:58 KST — UPLOAD_ATTEMPTED
+- Task: 블로그 2주 원고 50편
+- Summary: 노션 원고 초안 저장 시도
+- Artifacts: https://app.notion.com/p/416ae940862481fbbdbfca2740471f8d
+### 21:58 KST — UPLOADED
+- Task: 블로그 2주 원고 50편
+- Summary: 노션 원고 초안 저장
+- Artifacts: https://app.notion.com/p/416ae940862481fbbdbfca2740471f8d
+- Evidence: notion_update_page returned page_id 416ae940862481fbbdbfca2740471f8d
+### 21:58 KST — UPLOAD_ATTEMPTED
+- Task: 블로그 2주 원고 50편
+- Summary: 노션 원고 초안 저장 시도
+- Artifacts: https://app.notion.com/p/416ae940862481399fcbe76fb0220aed
+### 21:59 KST — UPLOADED
+- Task: 블로그 2주 원고 50편
+- Summary: 노션 원고 초안 저장
+- Artifacts: https://app.notion.com/p/416ae940862481399fcbe76fb0220aed
+- Evidence: notion_update_page returned page_id 416ae940862481399fcbe76fb0220aed
+### 21:59 KST — UPLOAD_ATTEMPTED
+- Task: 블로그 2주 원고 50편
+- Summary: 노션 원고 초안 저장 시도
+- Artifacts: https://app.notion.com/p/416ae940862481d0bd92d9fd6d350f54
+### 21:59 KST — UPLOADED
+- Task: 블로그 2주 원고 50편
+- Summary: 노션 원고 초안 저장
+- Artifacts: https://app.notion.com/p/416ae940862481d0bd92d9fd6d350f54
+- Evidence: notion_update_page returned page_id 416ae940862481d0bd92d9fd6d350f54
+### 21:59 KST — UPLOAD_ATTEMPTED
+- Task: 블로그 2주 원고 50편
+- Summary: 노션 원고 초안 저장 시도
+- Artifacts: https://app.notion.com/p/416ae94086248105b17cc105eff50183
+### 21:59 KST — UPLOADED
+- Task: 블로그 2주 원고 50편
+- Summary: 노션 원고 초안 저장
+- Artifacts: https://app.notion.com/p/416ae94086248105b17cc105eff50183
+- Evidence: notion_update_page returned page_id 416ae94086248105b17cc105eff50183
+### 21:59 KST — UPLOAD_ATTEMPTED
+- Task: 블로그 2주 원고 50편
+- Summary: 노션 원고 초안 저장 시도
+- Artifacts: https://app.notion.com/p/416ae9408624813eba9de4a329fa93b9
+### 21:59 KST — UPLOADED
+- Task: 블로그 2주 원고 50편
+- Summary: 노션 원고 초안 저장
+- Artifacts: https://app.notion.com/p/416ae9408624813eba9de4a329fa93b9
+- Evidence: notion_update_page returned page_id 416ae9408624813eba9de4a329fa93b9
+### 21:59 KST — UPLOAD_ATTEMPTED
+- Task: 블로그 2주 원고 50편
+- Summary: 노션 원고 초안 저장 시도
+- Artifacts: https://app.notion.com/p/416ae940862481d4983ceb24e1a73f13
+### 21:59 KST — UPLOADED
+- Task: 블로그 2주 원고 50편
+- Summary: 노션 원고 초안 저장
+- Artifacts: https://app.notion.com/p/416ae940862481d4983ceb24e1a73f13
+- Evidence: notion_update_page returned page_id 416ae940862481d4983ceb24e1a73f13
+### 21:59 KST — UPLOAD_ATTEMPTED
+- Task: 블로그 2주 원고 50편
+- Summary: 노션 원고 초안 저장 시도
+- Artifacts: https://app.notion.com/p/416ae940862481008baad06f3fc585f8
+### 21:59 KST — UPLOADED
+- Task: 블로그 2주 원고 50편
+- Summary: 노션 원고 초안 저장
+- Artifacts: https://app.notion.com/p/416ae940862481008baad06f3fc585f8
+- Evidence: notion_update_page returned page_id 416ae940862481008baad06f3fc585f8
+### 21:59 KST — UPLOAD_ATTEMPTED
+- Task: 블로그 2주 원고 50편
+- Summary: 노션 원고 초안 저장 시도
+- Artifacts: https://app.notion.com/p/416ae940862481b495a9da7ea160a325
+### 21:59 KST — UPLOADED
+- Task: 블로그 2주 원고 50편
+- Summary: 노션 원고 초안 저장
+- Artifacts: https://app.notion.com/p/416ae940862481b495a9da7ea160a325
+- Evidence: notion_update_page returned page_id 416ae940862481b495a9da7ea160a325
+### 21:59 KST — UPLOAD_ATTEMPTED
+- Task: 블로그 2주 원고 50편
+- Summary: 노션 원고 초안 저장 시도
+- Artifacts: https://app.notion.com/p/416ae940862481dfa2a4c4bc44f1f2d4
+### 21:59 KST — UPLOADED
+- Task: 블로그 2주 원고 50편
+- Summary: 노션 원고 초안 저장
+- Artifacts: https://app.notion.com/p/416ae940862481dfa2a4c4bc44f1f2d4
+- Evidence: notion_update_page returned page_id 416ae940862481dfa2a4c4bc44f1f2d4
+### 21:59 KST — UPLOAD_ATTEMPTED
+- Task: 블로그 2주 원고 50편
+- Summary: 노션 원고 초안 저장 시도
+- Artifacts: https://app.notion.com/p/416ae940862481b3acb0c83d27396763
+### 21:59 KST — UPLOADED
+- Task: 블로그 2주 원고 50편
+- Summary: 노션 원고 초안 저장
+- Artifacts: https://app.notion.com/p/416ae940862481b3acb0c83d27396763
+- Evidence: notion_update_page returned page_id 416ae940862481b3acb0c83d27396763
+### 21:59 KST — UPLOAD_ATTEMPTED
+- Task: 블로그 2주 원고 50편
+- Summary: 노션 원고 초안 저장 시도
+- Artifacts: https://app.notion.com/p/416ae9408624812bb5adc51ed2f02cb9
+### 21:59 KST — UPLOADED
+- Task: 블로그 2주 원고 50편
+- Summary: 노션 원고 초안 저장
+- Artifacts: https://app.notion.com/p/416ae9408624812bb5adc51ed2f02cb9
+- Evidence: notion_update_page returned page_id 416ae9408624812bb5adc51ed2f02cb9
+### 21:59 KST — UPLOAD_ATTEMPTED
+- Task: 블로그 2주 원고 50편
+- Summary: 노션 원고 초안 저장 시도
+- Artifacts: https://app.notion.com/p/416ae9408624810ba142fdd9bafc47d4
+### 21:59 KST — UPLOADED
+- Task: 블로그 2주 원고 50편
+- Summary: 노션 원고 초안 저장
+- Artifacts: https://app.notion.com/p/416ae9408624810ba142fdd9bafc47d4
+- Evidence: notion_update_page returned page_id 416ae9408624810ba142fdd9bafc47d4
+### 21:59 KST — UPLOAD_ATTEMPTED
+- Task: 블로그 2주 원고 50편
+- Summary: 노션 원고 초안 저장 시도
+- Artifacts: https://app.notion.com/p/416ae94086248193b3efd4d30c2ec265
+### 21:59 KST — UPLOADED
+- Task: 블로그 2주 원고 50편
+- Summary: 노션 원고 초안 저장
+- Artifacts: https://app.notion.com/p/416ae94086248193b3efd4d30c2ec265
+- Evidence: notion_update_page returned page_id 416ae94086248193b3efd4d30c2ec265
+### 21:59 KST — UPLOAD_ATTEMPTED
+- Task: 블로그 2주 원고 50편
+- Summary: 노션 원고 초안 저장 시도
+- Artifacts: https://app.notion.com/p/416ae9408624811f913fc6e6169b3d45
+### 21:59 KST — UPLOADED
+- Task: 블로그 2주 원고 50편
+- Summary: 노션 원고 초안 저장
+- Artifacts: https://app.notion.com/p/416ae9408624811f913fc6e6169b3d45
+- Evidence: notion_update_page returned page_id 416ae9408624811f913fc6e6169b3d45
+### 21:59 KST — UPLOAD_ATTEMPTED
+- Task: 블로그 2주 원고 50편
+- Summary: 노션 원고 초안 저장 시도
+- Artifacts: https://app.notion.com/p/416ae940862481408bb9cc678e6aea16
+### 21:59 KST — UPLOADED
+- Task: 블로그 2주 원고 50편
+- Summary: 노션 원고 초안 저장
+- Artifacts: https://app.notion.com/p/416ae940862481408bb9cc678e6aea16
+- Evidence: notion_update_page returned page_id 416ae940862481408bb9cc678e6aea16
+### 21:59 KST — UPLOAD_ATTEMPTED
+- Task: 블로그 2주 원고 50편
+- Summary: 노션 원고 초안 저장 시도
+- Artifacts: https://app.notion.com/p/416ae9408624815896c8d1d68f686414
+### 22:00 KST — UPLOADED
+- Task: 블로그 2주 원고 50편
+- Summary: 노션 원고 초안 저장
+- Artifacts: https://app.notion.com/p/416ae9408624815896c8d1d68f686414
+- Evidence: notion_update_page returned page_id 416ae9408624815896c8d1d68f686414
+### 22:00 KST — UPLOAD_ATTEMPTED
+- Task: 블로그 2주 원고 50편
+- Summary: 노션 원고 초안 저장 시도
+- Artifacts: https://app.notion.com/p/416ae940862481699437f5bd80fe0ae0
+### 22:00 KST — UPLOADED
+- Task: 블로그 2주 원고 50편
+- Summary: 노션 원고 초안 저장
+- Artifacts: https://app.notion.com/p/416ae940862481699437f5bd80fe0ae0
+- Evidence: notion_update_page returned page_id 416ae940862481699437f5bd80fe0ae0
+### 22:00 KST — UPLOAD_ATTEMPTED
+- Task: 블로그 2주 원고 50편
+- Summary: 노션 원고 초안 저장 시도
+- Artifacts: https://app.notion.com/p/416ae94086248114a9eee98aa6cb283f
+### 22:00 KST — UPLOADED
+- Task: 블로그 2주 원고 50편
+- Summary: 노션 원고 초안 저장
+- Artifacts: https://app.notion.com/p/416ae94086248114a9eee98aa6cb283f
+- Evidence: notion_update_page returned page_id 416ae94086248114a9eee98aa6cb283f
+### 22:00 KST — UPLOAD_ATTEMPTED
+- Task: 블로그 2주 원고 50편
+- Summary: 노션 원고 초안 저장 시도
+- Artifacts: https://app.notion.com/p/416ae9408624817c8e82d0dc34037284
+### 22:00 KST — UPLOADED
+- Task: 블로그 2주 원고 50편
+- Summary: 노션 원고 초안 저장
+- Artifacts: https://app.notion.com/p/416ae9408624817c8e82d0dc34037284
+- Evidence: notion_update_page returned page_id 416ae9408624817c8e82d0dc34037284
+### 22:00 KST — UPLOAD_ATTEMPTED
+- Task: 블로그 2주 원고 50편
+- Summary: 노션 원고 초안 저장 시도
+- Artifacts: https://app.notion.com/p/416ae94086248112b030e33714b9a352
+### 22:00 KST — UPLOADED
+- Task: 블로그 2주 원고 50편
+- Summary: 노션 원고 초안 저장
+- Artifacts: https://app.notion.com/p/416ae94086248112b030e33714b9a352
+- Evidence: notion_update_page returned page_id 416ae94086248112b030e33714b9a352
+### 22:00 KST — UPLOAD_ATTEMPTED
+- Task: 블로그 2주 원고 50편
+- Summary: 노션 원고 초안 저장 시도
+- Artifacts: https://app.notion.com/p/416ae94086248127a96fc107fb852ddc
+### 22:00 KST — UPLOADED
+- Task: 블로그 2주 원고 50편
+- Summary: 노션 원고 초안 저장
+- Artifacts: https://app.notion.com/p/416ae94086248127a96fc107fb852ddc
+- Evidence: notion_update_page returned page_id 416ae94086248127a96fc107fb852ddc
+### 22:00 KST — UPLOAD_ATTEMPTED
+- Task: 블로그 2주 원고 50편
+- Summary: 노션 원고 초안 저장 시도
+- Artifacts: https://app.notion.com/p/416ae94086248106b74bd224c5b5ccab
+### 22:00 KST — UPLOADED
+- Task: 블로그 2주 원고 50편
+- Summary: 노션 원고 초안 저장
+- Artifacts: https://app.notion.com/p/416ae94086248106b74bd224c5b5ccab
+- Evidence: notion_update_page returned page_id 416ae94086248106b74bd224c5b5ccab
+### 22:00 KST — UPLOAD_ATTEMPTED
+- Task: 블로그 2주 원고 50편
+- Summary: 노션 원고 초안 저장 시도
+- Artifacts: https://app.notion.com/p/416ae940862481a39cfcd33025d5a480
+### 22:00 KST — UPLOADED
+- Task: 블로그 2주 원고 50편
+- Summary: 노션 원고 초안 저장
+- Artifacts: https://app.notion.com/p/416ae940862481a39cfcd33025d5a480
+- Evidence: notion_update_page returned page_id 416ae940862481a39cfcd33025d5a480
+### 22:00 KST — UPLOAD_ATTEMPTED
+- Task: 블로그 2주 원고 50편
+- Summary: 노션 원고 초안 저장 시도
+- Artifacts: https://app.notion.com/p/416ae940862481df93e6ffedf9272bd3
+### 22:00 KST — UPLOADED
+- Task: 블로그 2주 원고 50편
+- Summary: 노션 원고 초안 저장
+- Artifacts: https://app.notion.com/p/416ae940862481df93e6ffedf9272bd3
+- Evidence: notion_update_page returned page_id 416ae940862481df93e6ffedf9272bd3
+### 22:00 KST — UPLOAD_ATTEMPTED
+- Task: 블로그 2주 원고 50편
+- Summary: 노션 원고 초안 저장 시도
+- Artifacts: https://app.notion.com/p/416ae9408624810785faef9416e1df81
+### 22:00 KST — UPLOADED
+- Task: 블로그 2주 원고 50편
+- Summary: 노션 원고 초안 저장
+- Artifacts: https://app.notion.com/p/416ae9408624810785faef9416e1df81
+- Evidence: notion_update_page returned page_id 416ae9408624810785faef9416e1df81
+### 22:00 KST — UPLOAD_ATTEMPTED
+- Task: 블로그 2주 원고 50편
+- Summary: 노션 원고 초안 저장 시도
+- Artifacts: https://app.notion.com/p/416ae9408624817a9e1fca1e29039517
+### 22:00 KST — UPLOADED
+- Task: 블로그 2주 원고 50편
+- Summary: 노션 원고 초안 저장
+- Artifacts: https://app.notion.com/p/416ae9408624817a9e1fca1e29039517
+- Evidence: notion_update_page returned page_id 416ae9408624817a9e1fca1e29039517
+### 22:00 KST — UPLOAD_ATTEMPTED
+- Task: 블로그 2주 원고 50편
+- Summary: 노션 원고 초안 저장 시도
+- Artifacts: https://app.notion.com/p/416ae94086248100a93feb65c9e04cff
+### 22:00 KST — UPLOADED
+- Task: 블로그 2주 원고 50편
+- Summary: 노션 원고 초안 저장
+- Artifacts: https://app.notion.com/p/416ae94086248100a93feb65c9e04cff
+- Evidence: notion_update_page returned page_id 416ae94086248100a93feb65c9e04cff
+### 22:00 KST — UPLOAD_ATTEMPTED
+- Task: 블로그 2주 원고 50편
+- Summary: 노션 원고 초안 저장 시도
+- Artifacts: https://app.notion.com/p/416ae940862481b998d5feb82951acca
+### 22:00 KST — UPLOADED
+- Task: 블로그 2주 원고 50편
+- Summary: 노션 원고 초안 저장
+- Artifacts: https://app.notion.com/p/416ae940862481b998d5feb82951acca
+- Evidence: notion_update_page returned page_id 416ae940862481b998d5feb82951acca
+### 22:00 KST — UPLOAD_ATTEMPTED
+- Task: 블로그 2주 원고 50편
+- Summary: 노션 원고 초안 저장 시도
+- Artifacts: https://app.notion.com/p/416ae940862481558d3ad98e1f56f8fb
+### 22:00 KST — UPLOADED
+- Task: 블로그 2주 원고 50편
+- Summary: 노션 원고 초안 저장
+- Artifacts: https://app.notion.com/p/416ae940862481558d3ad98e1f56f8fb
+- Evidence: notion_update_page returned page_id 416ae940862481558d3ad98e1f56f8fb
+### 22:08 KST — MODIFIED
+- Task: 네이버 템플릿 주간 일정
+- Summary: 네이버 운영 원칙에 주당 플랫폼 프로젝트 하나를 반영
+- Artifacts: docs/blog-channel-operating-model.md
+### 22:08 KST — MODIFIED
+- Task: 네이버 템플릿 주간 일정
+- Summary: Figma 이번 주, Office 365 다음 주 일정을 기록
+- Artifacts: docs/naver-template-weekly-plan-20261112.md
+### 22:08 KST — VERIFIED
+- Task: 네이버 템플릿 주간 일정
+- Summary: Harness 점검 통과
+- Evidence: scripts/harness_check.ps1: Harness check passed: 10 required artifacts and policy links verified.
+### 22:12 KST — VERIFIED
+- Task: 네이버 템플릿 주간 일정
+- Summary: 저장소 전체 검증 통과
+- Evidence: scripts/verify.ps1: 301 passed, 18 passed, isolated GUI 1 passed; AleFrontier verification passed
+### 22:13 KST — UPLOAD_ATTEMPTED
+- Task: 2주 원고 링크 모음
+- Summary: 노션 Claude Code 원고 페이지에 50편 바로가기 추가 시도
+- Artifacts: https://app.notion.com/p/416ae9408624814a9eb4cb3a636b20b1
+### 22:13 KST — UPLOADED
+- Task: 2주 원고 링크 모음
+- Summary: 노션 Claude Code 원고 페이지에 50편 바로가기 추가
+- Artifacts: https://app.notion.com/p/416ae9408624814a9eb4cb3a636b20b1
+- Evidence: notion_update_page insert_content returned page_id 416ae940-8624-814a-9eb4-cb3a636b20b1
+### 22:13 KST — VERIFIED
+- Task: 2주 원고 링크 모음
+- Summary: Harness 점검 통과
+- Evidence: scripts/harness_check.ps1: Harness check passed: 10 required artifacts and policy links verified.
+### 22:18 KST — VERIFIED
+- Task: 2주 원고 링크 모음
+- Summary: 저장소 전체 검증 통과
+- Evidence: scripts/verify.ps1: 301 passed, 18 passed, isolated GUI 1 passed; AleFrontier verification passed
+### 22:19 KST — UPLOAD_ATTEMPTED
+- Task: 2주 원고 링크 위치 수정
+- Summary: 요청한 일정 페이지에 50편 원고 링크 추가 시도
+- Artifacts: https://app.notion.com/p/416ae9408624801ca9e6f11ba62ab697
+### 22:20 KST — UPLOADED
+- Task: 2주 원고 링크 위치 수정
+- Summary: 요청한 일정 페이지에 50편 원고 링크 추가
+- Artifacts: https://app.notion.com/p/416ae9408624801ca9e6f11ba62ab697
+- Evidence: notion_update_page insert_content returned page_id 416ae940-8624-801c-a9e6-f11ba62ab697
+### 22:20 KST — UPLOAD_ATTEMPTED
+- Task: 2주 원고 링크 위치 수정
+- Summary: 잘못 추가한 Claude 원고 페이지의 링크 모음 제거 시도
+- Artifacts: https://app.notion.com/p/416ae9408624814a9eb4cb3a636b20b1
+### 22:20 KST — UPLOADED
+- Task: 2주 원고 링크 위치 수정
+- Summary: Claude 원고 페이지에서 잘못 넣은 링크 모음 제거
+- Artifacts: https://app.notion.com/p/416ae9408624814a9eb4cb3a636b20b1
+- Evidence: notion_update_page update_content returned page_id 416ae940-8624-814a-9eb4-cb3a636b20b1
+### 22:20 KST — VERIFIED
+- Task: 2주 원고 링크 위치 수정
+- Summary: 노션 두 페이지를 다시 읽어 링크 위치 확인
+- Evidence: 요청한 일정 페이지: 바로가기 50개와 기존 링크 5개, 기존 자식 페이지 5개 확인; Claude 원고 페이지: 바로가기 없음, 원고 초안 유지
+### 22:20 KST — VERIFIED
+- Task: 2주 원고 링크 위치 수정
+- Summary: Harness 점검 통과
+- Evidence: scripts/harness_check.ps1: Harness check passed: 10 required artifacts and policy links verified.
+### 22:22 KST — VERIFIED
+- Task: 2주 원고 링크 위치 수정
+- Summary: 저장소 전체 검증 통과
+- Evidence: scripts/verify.ps1: 301 passed, 18 passed, isolated GUI 1 passed; AleFrontier verification passed
+### 22:36 KST — MODIFIED
+- Task: 네이버 날짜별 원고 10편
+- Summary: Figma와 Office 365 주제별 원고 생성 스크립트 저장
+- Artifacts: projects/blog-demand-20261116/naver/build_drafts.py
+### 22:36 KST — MODIFIED
+- Task: 네이버 날짜별 원고 10편
+- Summary: 날짜별 네이버 원고 초안 저장
+- Artifacts: C:\AleFrontier\projects\blog-demand-20261116\naver\articles\2026-11-16-figma-auto-layout.md
+### 22:36 KST — MODIFIED
+- Task: 네이버 날짜별 원고 10편
+- Summary: 날짜별 네이버 원고 초안 저장
+- Artifacts: C:\AleFrontier\projects\blog-demand-20261116\naver\articles\2026-11-17-figma-text-resize.md
+### 22:36 KST — MODIFIED
+- Task: 네이버 날짜별 원고 10편
+- Summary: 날짜별 네이버 원고 초안 저장
+- Artifacts: C:\AleFrontier\projects\blog-demand-20261116\naver\articles\2026-11-18-figma-button-variants.md
+### 22:36 KST — MODIFIED
+- Task: 네이버 날짜별 원고 10편
+- Summary: 날짜별 네이버 원고 초안 저장
+- Artifacts: C:\AleFrontier\projects\blog-demand-20261116\naver\articles\2026-11-19-figma-prototype.md
+### 22:36 KST — MODIFIED
+- Task: 네이버 날짜별 원고 10편
+- Summary: 날짜별 네이버 원고 초안 저장
+- Artifacts: C:\AleFrontier\projects\blog-demand-20261116\naver\articles\2026-11-20-figma-share.md
+### 22:36 KST — MODIFIED
+- Task: 네이버 날짜별 원고 10편
+- Summary: 날짜별 네이버 원고 초안 저장
+- Artifacts: C:\AleFrontier\projects\blog-demand-20261116\naver\articles\2026-11-23-excel-request-table.md
+### 22:36 KST — MODIFIED
+- Task: 네이버 날짜별 원고 10편
+- Summary: 날짜별 네이버 원고 초안 저장
+- Artifacts: C:\AleFrontier\projects\blog-demand-20261116\naver\articles\2026-11-24-excel-status-validation.md
+### 22:36 KST — MODIFIED
+- Task: 네이버 날짜별 원고 10편
+- Summary: 날짜별 네이버 원고 초안 저장
+- Artifacts: C:\AleFrontier\projects\blog-demand-20261116\naver\articles\2026-11-25-excel-overdue-format.md
+### 22:36 KST — MODIFIED
+- Task: 네이버 날짜별 원고 10편
+- Summary: 날짜별 네이버 원고 초안 저장
+- Artifacts: C:\AleFrontier\projects\blog-demand-20261116\naver\articles\2026-11-26-excel-assignee-xlookup.md
+### 22:36 KST — MODIFIED
+- Task: 네이버 날짜별 원고 10편
+- Summary: 날짜별 네이버 원고 초안 저장
+- Artifacts: C:\AleFrontier\projects\blog-demand-20261116\naver\articles\2026-11-27-excel-countifs-summary.md
+### 22:36 KST — MODIFIED
+- Task: 네이버 날짜별 원고 10편
+- Summary: 네이버 원고 10편의 형식 검사 추가
+- Artifacts: projects/blog-demand-20261116/naver/validate_drafts.py
+### 22:38 KST — MODIFIED
+- Task: 네이버 날짜별 원고 10편
+- Summary: 모바일 문단·수식·메타 정보 보강
+- Artifacts: projects/blog-demand-20261116/naver/build_drafts.py
+### 22:38 KST — MODIFIED
+- Task: 네이버 날짜별 원고 10편
+- Summary: 네이버 원고 수정본 저장
+- Artifacts: C:\AleFrontier\projects\blog-demand-20261116\naver\articles\2026-11-16-figma-auto-layout.md
+### 22:38 KST — MODIFIED
+- Task: 네이버 날짜별 원고 10편
+- Summary: 네이버 원고 수정본 저장
+- Artifacts: C:\AleFrontier\projects\blog-demand-20261116\naver\articles\2026-11-17-figma-text-resize.md
+### 22:38 KST — MODIFIED
+- Task: 네이버 날짜별 원고 10편
+- Summary: 네이버 원고 수정본 저장
+- Artifacts: C:\AleFrontier\projects\blog-demand-20261116\naver\articles\2026-11-18-figma-button-variants.md
+### 22:38 KST — MODIFIED
+- Task: 네이버 날짜별 원고 10편
+- Summary: 네이버 원고 수정본 저장
+- Artifacts: C:\AleFrontier\projects\blog-demand-20261116\naver\articles\2026-11-19-figma-prototype.md
+### 22:38 KST — MODIFIED
+- Task: 네이버 날짜별 원고 10편
+- Summary: 네이버 원고 수정본 저장
+- Artifacts: C:\AleFrontier\projects\blog-demand-20261116\naver\articles\2026-11-20-figma-share.md
+### 22:38 KST — MODIFIED
+- Task: 네이버 날짜별 원고 10편
+- Summary: 네이버 원고 수정본 저장
+- Artifacts: C:\AleFrontier\projects\blog-demand-20261116\naver\articles\2026-11-23-excel-request-table.md
+### 22:38 KST — MODIFIED
+- Task: 네이버 날짜별 원고 10편
+- Summary: 네이버 원고 수정본 저장
+- Artifacts: C:\AleFrontier\projects\blog-demand-20261116\naver\articles\2026-11-24-excel-status-validation.md
+### 22:38 KST — MODIFIED
+- Task: 네이버 날짜별 원고 10편
+- Summary: 네이버 원고 수정본 저장
+- Artifacts: C:\AleFrontier\projects\blog-demand-20261116\naver\articles\2026-11-25-excel-overdue-format.md
+### 22:38 KST — MODIFIED
+- Task: 네이버 날짜별 원고 10편
+- Summary: 네이버 원고 수정본 저장
+- Artifacts: C:\AleFrontier\projects\blog-demand-20261116\naver\articles\2026-11-26-excel-assignee-xlookup.md
+### 22:38 KST — MODIFIED
+- Task: 네이버 날짜별 원고 10편
+- Summary: 네이버 원고 수정본 저장
+- Artifacts: C:\AleFrontier\projects\blog-demand-20261116\naver\articles\2026-11-27-excel-countifs-summary.md
+### 22:38 KST — VERIFIED
+- Task: 네이버 날짜별 원고 10편
+- Summary: 원고 10편 형식 검사 통과
+- Evidence: phi-worker/.venv/Scripts/python.exe projects/blog-demand-20261116/naver/validate_drafts.py: 10 Naver drafts passed deterministic checks
+### 22:38 KST — UPLOAD_ATTEMPTED
+- Task: 네이버 날짜별 원고 10편
+- Summary: 11월 16일 네이버 노션 원고 페이지 생성 시도
+- Artifacts: projects/blog-demand-20261116/naver/articles/2026-11-16-figma-auto-layout.md
+### 22:39 KST — UPLOADED
+- Task: 네이버 날짜별 원고 10편
+- Summary: 11월 16일 네이버 노션 원고 페이지 생성
+- Artifacts: https://app.notion.com/p/416ae940862481879a8cead72a8f7e9b
+- Evidence: notion_create_pages returned page_id 416ae940-8624-8187-9a8c-ead72a8f7e9b
+### 22:39 KST — UPLOAD_ATTEMPTED
+- Task: 네이버 날짜별 원고 10편
+- Summary: 노션 원고 페이지 생성 시도
+- Artifacts: projects/blog-demand-20261116/naver/articles/2026-11-17-figma-text-resize.md
+### 22:39 KST — UPLOADED
+- Task: 네이버 날짜별 원고 10편
+- Summary: 11월 17일 네이버 원고 페이지 생성 확인
+- Artifacts: https://app.notion.com/p/416ae9408624810081b7ff2cb50a735c
+- Evidence: Parent page fetch lists child 416ae9408624810081b7ff2cb50a735c
+### 22:39 KST — UPLOAD_ATTEMPTED
+- Task: 네이버 날짜별 원고 10편
+- Summary: 11월 18일 네이버 원고 페이지 생성 시도
+- Artifacts: projects/blog-demand-20261116/naver/articles/2026-11-18-figma-button-variants.md
+### 22:39 KST — UPLOADED
+- Task: 네이버 날짜별 원고 10편
+- Summary: 11월 18일 네이버 원고 페이지 생성
+- Artifacts: https://app.notion.com/p/416ae94086248145a468dfa4021a89e1
+- Evidence: notion_create_pages returned page_id 416ae940-8624-8145-a468-dfa4021a89e1
+### 22:40 KST — UPLOAD_ATTEMPTED
+- Task: 네이버 날짜별 원고 10편
+- Summary: 노션 원고 페이지 생성 시도
+- Artifacts: projects/blog-demand-20261116/naver/articles/2026-11-19-figma-prototype.md
+### 22:40 KST — UPLOADED
+- Task: 네이버 날짜별 원고 10편
+- Summary: 노션 원고 페이지 생성
+- Artifacts: https://app.notion.com/p/416ae940862481de9fa5e98cee164771
+- Evidence: notion_create_pages returned page_id 416ae940862481de9fa5e98cee164771
+### 22:40 KST — UPLOAD_ATTEMPTED
+- Task: 네이버 날짜별 원고 10편
+- Summary: 노션 원고 페이지 생성 시도
+- Artifacts: projects/blog-demand-20261116/naver/articles/2026-11-20-figma-share.md
+### 22:40 KST — UPLOADED
+- Task: 네이버 날짜별 원고 10편
+- Summary: 노션 원고 페이지 생성
+- Artifacts: https://app.notion.com/p/416ae94086248103b190fc1e14945613
+- Evidence: notion_create_pages returned page_id 416ae94086248103b190fc1e14945613
+### 22:40 KST — UPLOAD_ATTEMPTED
+- Task: 네이버 날짜별 원고 10편
+- Summary: 노션 원고 페이지 생성 시도
+- Artifacts: projects/blog-demand-20261116/naver/articles/2026-11-23-excel-request-table.md
+### 22:40 KST — UPLOADED
+- Task: 네이버 날짜별 원고 10편
+- Summary: 노션 원고 페이지 생성
+- Artifacts: https://app.notion.com/p/416ae940862481adb1dee573357cac02
+- Evidence: notion_create_pages returned page_id 416ae940862481adb1dee573357cac02
+### 22:40 KST — UPLOAD_ATTEMPTED
+- Task: 네이버 날짜별 원고 10편
+- Summary: 노션 원고 페이지 생성 시도
+- Artifacts: projects/blog-demand-20261116/naver/articles/2026-11-24-excel-status-validation.md
+### 22:40 KST — UPLOADED
+- Task: 네이버 날짜별 원고 10편
+- Summary: 노션 원고 페이지 생성
+- Artifacts: https://app.notion.com/p/416ae9408624818ba1e6c760479d6c0f
+- Evidence: notion_create_pages returned page_id 416ae9408624818ba1e6c760479d6c0f
+### 22:40 KST — UPLOAD_ATTEMPTED
+- Task: 네이버 날짜별 원고 10편
+- Summary: 노션 원고 페이지 생성 시도
+- Artifacts: projects/blog-demand-20261116/naver/articles/2026-11-25-excel-overdue-format.md
+### 22:40 KST — UPLOADED
+- Task: 네이버 날짜별 원고 10편
+- Summary: 노션 원고 페이지 생성
+- Artifacts: https://app.notion.com/p/416ae940862481cca4a7f7e541ded81d
+- Evidence: notion_create_pages returned page_id 416ae940862481cca4a7f7e541ded81d
+### 22:40 KST — UPLOAD_ATTEMPTED
+- Task: 네이버 날짜별 원고 10편
+- Summary: 노션 원고 페이지 생성 시도
+- Artifacts: projects/blog-demand-20261116/naver/articles/2026-11-26-excel-assignee-xlookup.md
+### 22:40 KST — UPLOADED
+- Task: 네이버 날짜별 원고 10편
+- Summary: 노션 원고 페이지 생성
+- Artifacts: https://app.notion.com/p/416ae9408624819a93bfd6f354fa3c89
+- Evidence: notion_create_pages returned page_id 416ae9408624819a93bfd6f354fa3c89
+### 22:40 KST — UPLOAD_ATTEMPTED
+- Task: 네이버 날짜별 원고 10편
+- Summary: 노션 원고 페이지 생성 시도
+- Artifacts: projects/blog-demand-20261116/naver/articles/2026-11-27-excel-countifs-summary.md
+### 22:40 KST — UPLOADED
+- Task: 네이버 날짜별 원고 10편
+- Summary: 노션 원고 페이지 생성
+- Artifacts: https://app.notion.com/p/416ae940862481c2a8dcda9ec86885c5
+- Evidence: notion_create_pages returned page_id 416ae940862481c2a8dcda9ec86885c5
+### 22:41 KST — UPLOAD_ATTEMPTED
+- Task: 네이버 날짜별 원고 10편
+- Summary: 날짜별 일정 네이버 링크 추가 시도
+- Artifacts: https://app.notion.com/p/416ae9408624801ca9e6f11ba62ab697
+### 22:41 KST — UPLOADED
+- Task: 네이버 날짜별 원고 10편
+- Summary: 날짜별 일정 네이버 링크 추가
+- Artifacts: https://app.notion.com/p/416ae9408624801ca9e6f11ba62ab697
+- Evidence: notion_update_page returned page_id 416ae9408624801ca9e6f11ba62ab697
+### 22:41 KST — UPLOAD_ATTEMPTED
+- Task: 네이버 날짜별 원고 10편
+- Summary: 날짜별 일정 네이버 링크 추가 시도
+- Artifacts: https://app.notion.com/p/416ae94086248105b442cf3144ac7e60
+### 22:41 KST — UPLOADED
+- Task: 네이버 날짜별 원고 10편
+- Summary: 날짜별 일정 네이버 링크 추가
+- Artifacts: https://app.notion.com/p/416ae94086248105b442cf3144ac7e60
+- Evidence: notion_update_page returned page_id 416ae94086248105b442cf3144ac7e60
+### 22:41 KST — UPLOAD_ATTEMPTED
+- Task: 네이버 날짜별 원고 10편
+- Summary: 날짜별 일정 네이버 링크 추가 시도
+- Artifacts: https://app.notion.com/p/416ae9408624817a86c4e1772acf94b6
+### 22:41 KST — UPLOADED
+- Task: 네이버 날짜별 원고 10편
+- Summary: 날짜별 일정 네이버 링크 추가
+- Artifacts: https://app.notion.com/p/416ae9408624817a86c4e1772acf94b6
+- Evidence: notion_update_page returned page_id 416ae9408624817a86c4e1772acf94b6
+### 22:41 KST — UPLOAD_ATTEMPTED
+- Task: 네이버 날짜별 원고 10편
+- Summary: 날짜별 일정 네이버 링크 추가 시도
+- Artifacts: https://app.notion.com/p/416ae940862481d1895add9be6bd1398
+### 22:41 KST — UPLOADED
+- Task: 네이버 날짜별 원고 10편
+- Summary: 날짜별 일정 네이버 링크 추가
+- Artifacts: https://app.notion.com/p/416ae940862481d1895add9be6bd1398
+- Evidence: notion_update_page returned page_id 416ae940862481d1895add9be6bd1398
+### 22:41 KST — UPLOAD_ATTEMPTED
+- Task: 네이버 날짜별 원고 10편
+- Summary: 날짜별 일정 네이버 링크 추가 시도
+- Artifacts: https://app.notion.com/p/416ae940862481a1bb92e04eb780d0b5
+### 22:41 KST — UPLOADED
+- Task: 네이버 날짜별 원고 10편
+- Summary: 날짜별 일정 네이버 링크 추가
+- Artifacts: https://app.notion.com/p/416ae940862481a1bb92e04eb780d0b5
+- Evidence: notion_update_page returned page_id 416ae940862481a1bb92e04eb780d0b5
+### 22:41 KST — UPLOAD_ATTEMPTED
+- Task: 네이버 날짜별 원고 10편
+- Summary: 날짜별 일정 네이버 링크 추가 시도
+- Artifacts: https://app.notion.com/p/416ae9408624816a8fdfe2f0371b4bea
+### 22:41 KST — UPLOADED
+- Task: 네이버 날짜별 원고 10편
+- Summary: 날짜별 일정 네이버 링크 추가
+- Artifacts: https://app.notion.com/p/416ae9408624816a8fdfe2f0371b4bea
+- Evidence: notion_update_page returned page_id 416ae9408624816a8fdfe2f0371b4bea
+### 22:41 KST — UPLOAD_ATTEMPTED
+- Task: 네이버 날짜별 원고 10편
+- Summary: 날짜별 일정 네이버 링크 추가 시도
+- Artifacts: https://app.notion.com/p/416ae940862481738074fc18002253ff
+### 22:41 KST — UPLOADED
+- Task: 네이버 날짜별 원고 10편
+- Summary: 날짜별 일정 네이버 링크 추가
+- Artifacts: https://app.notion.com/p/416ae940862481738074fc18002253ff
+- Evidence: notion_update_page returned page_id 416ae940862481738074fc18002253ff
+### 22:41 KST — UPLOAD_ATTEMPTED
+- Task: 네이버 날짜별 원고 10편
+- Summary: 날짜별 일정 네이버 링크 추가 시도
+- Artifacts: https://app.notion.com/p/416ae940862481828dbccc88dbce6f00
+### 22:41 KST — UPLOADED
+- Task: 네이버 날짜별 원고 10편
+- Summary: 날짜별 일정 네이버 링크 추가
+- Artifacts: https://app.notion.com/p/416ae940862481828dbccc88dbce6f00
+- Evidence: notion_update_page returned page_id 416ae940862481828dbccc88dbce6f00
+### 22:41 KST — UPLOAD_ATTEMPTED
+- Task: 네이버 날짜별 원고 10편
+- Summary: 날짜별 일정 네이버 링크 추가 시도
+- Artifacts: https://app.notion.com/p/416ae940862481e4b615cdc29db8806f
+### 22:41 KST — UPLOADED
+- Task: 네이버 날짜별 원고 10편
+- Summary: 날짜별 일정 네이버 링크 추가
+- Artifacts: https://app.notion.com/p/416ae940862481e4b615cdc29db8806f
+- Evidence: notion_update_page returned page_id 416ae940862481e4b615cdc29db8806f
+### 22:41 KST — UPLOAD_ATTEMPTED
+- Task: 네이버 날짜별 원고 10편
+- Summary: 날짜별 일정 네이버 링크 추가 시도
+- Artifacts: https://app.notion.com/p/416ae940862481e6b7b0fde838b2be96
+### 22:41 KST — UPLOADED
+- Task: 네이버 날짜별 원고 10편
+- Summary: 날짜별 일정 네이버 링크 추가
+- Artifacts: https://app.notion.com/p/416ae940862481e6b7b0fde838b2be96
+- Evidence: notion_update_page returned page_id 416ae940862481e6b7b0fde838b2be96
+### 22:42 KST — UPLOAD_ATTEMPTED
+- Task: 네이버 날짜별 원고 10편
+- Summary: 2주 바로가기 목록을 60편으로 갱신 시도
+- Artifacts: https://app.notion.com/p/416ae9408624801ca9e6f11ba62ab697
+### 22:42 KST — UPLOADED
+- Task: 네이버 날짜별 원고 10편
+- Summary: 2주 바로가기 목록을 60편으로 갱신
+- Artifacts: https://app.notion.com/p/416ae9408624801ca9e6f11ba62ab697
+- Evidence: notion_update_page returned page_id 416ae940-8624-801c-a9e6-f11ba62ab697
+### 22:42 KST — MODIFIED
+- Task: 네이버 날짜별 원고 10편
+- Summary: 네이버 Figma와 Office 365 날짜별 일정 확정
+- Artifacts: docs/naver-template-weekly-plan-20261112.md
+### 22:43 KST — MODIFIED
+- Task: 네이버 날짜별 원고 10편
+- Summary: 전담 50편과 네이버 10편의 전체 원고 수 반영
+- Artifacts: docs/blog-demand-first-50-post-calendar-20261116.md
+### 22:43 KST — VERIFIED
+- Task: 네이버 날짜별 원고 10편
+- Summary: 노션 날짜별 링크와 원고 내용 확인
+- Evidence: 10 daily parent pages each contain Naver mention and child page; 10 child pages contain article sections; 11/16 index says 60 drafts and contains 66 mentions including daily links
+### 22:43 KST — VERIFIED
+- Task: 네이버 날짜별 원고 10편
+- Summary: Harness 점검 통과
+- Evidence: scripts/harness_check.ps1: Harness check passed: 10 required artifacts and policy links verified.
+### 22:45 KST — VERIFIED
+- Task: 네이버 날짜별 원고 10편
+- Summary: 저장소 전체 검증 통과
+- Evidence: scripts/verify.ps1: 301 passed, 18 passed, isolated GUI 1 passed; AleFrontier verification passed
+### 23:09 KST — MODIFIED
+- Task: Figma 블로그 썸네일
+- Summary: 흰 배경에 제목과 Figma 로고만 있는 썸네일 저장
+- Artifacts: projects/blog-demand-20261116/naver/thumbnails/2026-11-16-figma-auto-layout.png
+### 23:09 KST — VERIFIED
+- Task: Figma 블로그 썸네일
+- Summary: 저장 이미지 무결성과 크기 확인
+- Evidence: SHA256 source/target match; PNG 1672x941
+### 23:09 KST — VERIFIED
+- Task: Figma 블로그 썸네일
+- Summary: Harness 점검 통과
+- Evidence: scripts/harness_check.ps1: Harness check passed: 10 required artifacts and policy links verified.
+### 23:11 KST — VERIFIED
+- Task: Figma 블로그 썸네일
+- Summary: 저장소 전체 검증 통과
+- Evidence: scripts/verify.ps1: 301 passed, 18 passed, isolated GUI 1 passed; AleFrontier verification passed
+
+## 2026-11-13
+
+### 21:59 KST — MODIFIED
+- Task: AleFrontier hourly commit automation
+- Summary: Recorded remote preflight failure in automation memory; no repository content was staged.
+- Artifacts: C:\Users\ahnse\.codex\automations\alefrontier-3\memory.md
+### 22:48 KST — VERIFIED
+- Task: hourly-status-sync
+- Summary: 시간별 동기화 전 검증 통과
+- Evidence: harness_check.ps1 exit 0; verify.ps1 exit 0 (301+18+1 passed)
+### 22:48 KST — MODIFIED
+- Task: hourly-status-sync
+- Summary: 미커밋 블로그 문서·프로젝트 패키지·Unity 경로 이동·gitignore 캐시 패턴 커밋 준비, 상태 22:44 항목 추가
+- Artifacts: PROJECT_STATUS.md
+### 23:04 KST — VERIFIED
+- Task: hourly-status-sync
+- Summary: 22:58 재실행 검증 통과
+- Evidence: harness_check.ps1 exit 0; verify.ps1 exit 0 (301+18+1 passed)
+### 23:04 KST — MODIFIED
+- Task: hourly-status-sync
+- Summary: 22:44 준비분(블로그 문서·프로젝트 패키지·Unity 경로 이동·gitignore) 미커밋 상태 재확인 후 커밋, 상태 22:58 줄 추가
+- Artifacts: PROJECT_STATUS.md
+### 23:59 KST — VERIFIED
+- Task: hourly-status-sync
+- Summary: 23:56 재실행 검증 통과
+- Evidence: harness_check.ps1 exit 0; verify.ps1 exit 0 (301+18+1 passed)
+### 23:59 KST — MODIFIED
+- Task: hourly-status-sync
+- Summary: 미커밋 블로그 문서·프로젝트 패키지·Unity 경로 이동 커밋, Unity IDE 생성 파일 gitignore 추가, 상태 23:56 줄 추가
+- Artifacts: PROJECT_STATUS.md,.gitignore

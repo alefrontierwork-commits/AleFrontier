@@ -1,0 +1,7 @@
+{
+  "FileVersion": 3,
+  "EngineAssociation": "5.8",
+  "Category": "Samples",
+  "Description": "Simulated rover obstacle sensing and emergency stop",
+  "Modules": [{"Name": "RobotBlog", "Type": "Runtime", "LoadingPhase": "Default"}]
+}

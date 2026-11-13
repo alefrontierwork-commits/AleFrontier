@@ -1,0 +1,3 @@
+{"event_id":"evt-001","robot_id":"sim-rover-1","timestamp_ms":1000,"x_m":0.3,"y_m":0.0,"obstacle_m":1.2,"estop":false}
+{"event_id":"evt-001","robot_id":"sim-rover-1","timestamp_ms":1000,"x_m":0.3,"y_m":0.0,"obstacle_m":1.2,"estop":false}
+{"event_id":"evt-002","robot_id":"sim-rover-1","timestamp_ms":2000,"x_m":0.4,"y_m":0.0,"obstacle_m":0.3,"estop":true}

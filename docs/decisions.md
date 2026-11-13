@@ -2,6 +2,8 @@
 
 | Decision | Status | Source of truth |
 |---|---|---|
+| For 2026-11-16 through 2027-11-15, blog work builds evidence toward NVIDIA, Unreal, AWS, and Anthropic recognition programs; Unity blogging continues outside these four application targets | Active | `docs/blog-year1-recognition-plan-20261116.md`, `PROJECT_STATUS.md` |
+| Blog channels: Naver unchanged; Tistory focuses on Anthropic/Claude; Blogspot 1 on Unity, 2 on NVIDIA, 3 on AWS, and 4 on Unreal; WordPress remains as is | Active | `docs/blog-channel-operating-model.md`, `PROJECT_STATUS.md` |
 | Laptop Ollama runs the local Gemma4 draft and Qwen3.5 completeness-review stages; the PC remains optional for task-specific services | Active | `PROJECT_STATUS.md`, `docs/ai-workflow.md` |
 | Gemma4 drafts, Qwen3.5 performs first-pass completeness review, Claude reviews only approved sanitized packets, Codex Sol implements and verifies, and Codex Astra independently reviews evidence | Active | `PROJECT_STATUS.md`, `docs/ai-workflow.md` |
 | All external actions require human approval | Active | `AGENTS.md`, `docs/security.md` |

@@ -1,0 +1,10 @@
+{
+  "requirements": [
+    {"id": "R1", "text": "빈 제목은 저장하지 않는다"},
+    {"id": "R2", "text": "같은 작업 ID는 중복 저장하지 않는다"}
+  ],
+  "checklist": [
+    {"requirement_id": "R1", "test": "제목을 공백만 넣고 저장", "expected": "검증 오류이며 파일이 바뀌지 않음"},
+    {"requirement_id": "R2", "test": "같은 ID를 두 번 저장", "expected": "두 번째 요청이 거절됨"}
+  ]
+}

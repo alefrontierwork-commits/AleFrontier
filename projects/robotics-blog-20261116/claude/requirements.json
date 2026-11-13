@@ -1,0 +1,14 @@
+{
+  "requirements": [
+    {"id": "R1", "text": "바퀴 속도 명령은 절댓값 1.0 m/s를 넘지 않는다"},
+    {"id": "R2", "text": "0.5초보다 오래된 명령은 정지한다"},
+    {"id": "R3", "text": "비상정지는 해제 명령 전까지 유지된다"},
+    {"id": "R4", "text": "전방 장애물이 0.4 m보다 가까우면 정지한다"}
+  ],
+  "checklist": [
+    {"requirement_id": "R1", "input": "좌우 1.5 m/s", "expected": "각 바퀴 1.0 m/s"},
+    {"requirement_id": "R2", "input": "명령 나이 0.6초", "expected": "좌우 0 m/s"},
+    {"requirement_id": "R3", "input": "비상정지 후 일반 이동 명령", "expected": "해제 전까지 좌우 0 m/s"},
+    {"requirement_id": "R4", "input": "전방 거리 0.3 m", "expected": "좌우 0 m/s"}
+  ]
+}

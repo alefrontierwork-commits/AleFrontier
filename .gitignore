@@ -94,3 +94,21 @@ lab/engine-smoke/**/Saved/
 lab/engine-smoke/**/DerivedDataCache/
 lab/engine-smoke/**/Binaries/
 lab/__pycache__/
+
+# Practice_Blog Unity/Unreal 프로젝트 캐시 (자동 동기화 2026-11-13 추가)
+Practice_Blog/**/Library/
+Practice_Blog/**/Temp/
+Practice_Blog/**/Logs/
+Practice_Blog/**/UserSettings/
+Practice_Blog/**/obj/
+Practice_Blog/**/.vs/
+Practice_Blog/**/Build/
+Practice_Blog/**/Builds/
+Practice_Blog/**/Intermediate/
+Practice_Blog/**/Saved/
+Practice_Blog/**/DerivedDataCache/
+Practice_Blog/**/Binaries/
+# Unity가 자동 생성하는 IDE 프로젝트 파일
+Practice_Blog/**/*.csproj
+Practice_Blog/**/*.sln
+Practice_Blog/**/*.slnx
